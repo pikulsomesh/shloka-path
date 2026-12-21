@@ -10,13 +10,23 @@ export const sets = setsOfTen(items.map((item) => item.verse))
 class Session {
   readonly player = sharedPlayer()
   preferences = $state.raw<Preferences>(this.repair(loadPreferences()))
-  chosen = $derived(between(items, this.preferences.from, this.preferences.to))
-  playable = $derived(this.chosen.filter((item) => item.lines.length > 0))
-  /** Lines among the chosen verses that have no sound. */
-  missing = $derived(this.chosen.reduce((sum, item) => sum + item.verse.lines.length - item.lines.length, 0))
 
   constructor() {
     this.player.configure(this.preferences)
+  }
+
+  // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.
+  get chosen(): PlayerItem[] {
+    return between(items, this.preferences.from, this.preferences.to)
+  }
+
+  get playable(): PlayerItem[] {
+    return this.chosen.filter((item) => item.lines.length > 0)
+  }
+
+  /** Lines among the chosen verses that have no sound. */
+  get missing(): number {
+    return this.chosen.reduce((sum, item) => sum + item.verse.lines.length - item.lines.length, 0)
   }
 
   start(): void {

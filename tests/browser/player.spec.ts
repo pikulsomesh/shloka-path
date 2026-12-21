@@ -85,3 +85,21 @@ test('player screens fit the width', async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
   }
 })
+
+test('a new choice counts after leaving the screen and coming back', async ({ page }) => {
+  const heading = page.getByRole('region', { name: 'Now playing' }).locator('strong')
+  await page.goto('./#/listen/vsn-names-3')
+  await expect(heading).toContainText('Verse 3')
+  await page.getByRole('link', { name: 'Read', exact: true }).click()
+  await expect(heading).toBeHidden()
+  await page.goto('./#/listen/vsn-names-9')
+  await expect(heading).toContainText('Verse 9')
+  await page.getByRole('radio', { name: 'A set of ten' }).check()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('1 of 10')
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await page.getByRole('link', { name: 'Open driving mode' }).click()
+  await expect(place(page)).toHaveText('1 of 10')
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText('Verse 1 to Verse 10')).toBeVisible()
+})
