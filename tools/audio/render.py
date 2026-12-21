@@ -2,8 +2,9 @@
 
     python tools/audio/render.py --jobs jobs.json --out clips
 
-jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps", "tries" and "extra".
+jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps", "tries", "wav" and "extra".
 "text" is Devanagari, or Roman with marks. "extra" is copied into the result.
+"wav": true also keeps the sound as it was before levelling and compression.
 Each clip gives clips/<id>.mp3 and clips/<id>.json. Finished clips are skipped, so a run can resume.
 """
 import argparse
@@ -151,6 +152,10 @@ def make(voice, ears, job, out, tries):
         if check["result"] == "pass":
             break
     _, audio, rate, seed, check = best
+    if job.get("wav"):
+        import soundfile
+
+        soundfile.write(os.path.join(out, job["id"] + ".wav"), audio, rate, subtype="PCM_16")
     mp3 = os.path.join(out, job["id"] + ".mp3")
     save_mp3(level(audio, rate), rate, mp3)
     data = open(mp3, "rb").read()
