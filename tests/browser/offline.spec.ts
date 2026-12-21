@@ -89,6 +89,14 @@ test('every file of the build is saved, apart from those left out on purpose', a
   expect(kept.sort()).toEqual(built.sort())
 })
 
+test('a first visit downloads each file once', async ({ page, site }) => {
+  await page.goto(site.url)
+  await saved(page)
+  const assets = site.requests.filter((path) => path.startsWith('assets/'))
+  expect(assets.length).toBeGreaterThan(0)
+  expect(assets.sort()).toEqual([...new Set(assets)].sort())
+})
+
 test('a new release replaces the old copy and keeps progress and audio', async ({ page, context, site }) => {
   await page.goto(site.url)
   await saved(page)
