@@ -173,7 +173,7 @@
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
-  .row button { padding: 0; border: 0; background: none; color: var(--mark); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
+  .row button { padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
   .place { overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
