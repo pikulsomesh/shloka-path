@@ -64,6 +64,8 @@ export interface Word {
   inside?: string[]
   /** Sound change where it meets the word before it. */
   join?: string
+  /** True when the printed line keeps it apart from the word before it, against the usual sound change. Needs a note. */
+  apart?: true
   /** A short meaning, for words that are not names. */
   meaning?: string
   confidence: Confidence

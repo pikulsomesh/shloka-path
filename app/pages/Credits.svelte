@@ -22,6 +22,11 @@
   <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
+<p>
+  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is
+  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
+  yet.
+</p>
 
 <h2>This app</h2>
 <p>
