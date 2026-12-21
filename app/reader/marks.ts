@@ -26,7 +26,16 @@ const LONG = new Set(['ā', 'ī', 'ū', 'ṝ', 'e', 'ai', 'o', 'au'])
  * Finds the sounds of the printed line that differ from the separate words where those words meet. The answer holds
  * positions in the line's sounds, counted without spaces.
  */
-export function changedSounds({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<number> {
+export function changedSounds(line: Pick<Line, 'printed' | 'words'>): Set<number> {
+  let changed = known.get(line)
+  if (!changed) known.set(line, (changed = compare(line)))
+  return changed
+}
+
+/** Lines never change while the app is open, and the comparison is slow on a phone. */
+const known = new WeakMap<object, Set<number>>()
+
+function compare({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<number> {
   const said = toSounds(printed.replaceAll(' ', ''))
   const alone = words.flatMap(({ form }, word) => toSounds(form.replaceAll(' ', '')).map((sound) => ({ sound, word })))
 
