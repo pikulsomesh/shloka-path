@@ -14,3 +14,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The service worker is written by hand, in `tools/sw-template.js` | It is about 50 lines, and the rule that an update never leaves an old copy stuck is easier to test |
 | 2026-12-21 | Page addresses sit behind a `#` | They then work from a subfolder and offline with no server rules |
 | 2026-12-21 | TypeScript 6 rather than 7 | The Svelte type checker calls its TypeScript 7 support experimental |
+| 2026-12-21 | Audio may be published | NVIDIA's BigVGAN-v2 code and weights are under the MIT licence, Vāgdhenu is Apache-2.0 and IndicF5 is MIT. None restricts the audio made with them |
+| 2026-12-21 | Clips are stored in the `audio-v1` release under a name that includes part of their checksum, and `content/audio/clips.json` lists them | Remaking a clip cannot break a site built from an older list |
+| 2026-12-21 | A clip passes screening with at most 6% wrong letters, the right number of syllables and no pause over 0.45 seconds | The listening model itself gets about 4% of letters wrong. A pass is a filter, so the clip stays unreviewed |
