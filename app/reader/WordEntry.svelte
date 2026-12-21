@@ -19,6 +19,9 @@
   {#if name}
     <p class="number">Name {name.n}</p>
     <p class="meaning">{name.meaning}</p>
+    {#if name.other}
+      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: {name.other.meaning}</p>
+    {/if}
   {:else if word.meaning}
     <p class="meaning">{word.meaning}</p>
   {/if}
@@ -43,6 +46,13 @@
   {/if}
   {#if name?.commentary}
     <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={name.commentary} />
+  {/if}
+  {#if name?.vyakhya}
+    <details>
+      <summary>Notes from another commentary</summary>
+      <p>{name.vyakhya}</p>
+      <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
+    </details>
   {/if}
 </section>
 
