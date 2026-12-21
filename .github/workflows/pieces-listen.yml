@@ -1,0 +1,35 @@
+name: Listen to pieces
+
+# Temporary: checks the Ninada clips with the listening model. Removed before this branch merges.
+on:
+  push:
+    branches: [claude/project-thread-cg8f7u]
+    paths: ['.github/workflows/pieces-listen.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      VOICE_HOME: ${{ github.workspace }}/voice
+    steps:
+      - uses: actions/checkout@v7
+      - run: git fetch -q --depth 1 origin claude/project-thread-catodm && git checkout -q FETCH_HEAD -- tools/audio
+      - uses: actions/checkout@v7
+        with:
+          repository: hemanth/ninada
+          ref: 4812293cba2ceae6ee7483ed03164dbb094c5c91
+          path: ninada
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+      - run: pip install -q numpy==1.26.4 librosa==0.11.0 soundfile==0.13.1 huggingface_hub==0.36.0 indic-transliteration==2.3.75 onnxruntime==1.23.2
+      - run: python tools/pieces/render_ninada.py ninada wavs
+      - run: python tools/pieces/listen.py wavs screen.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: screen
+          path: screen.json
