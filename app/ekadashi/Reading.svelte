@@ -167,8 +167,7 @@
   .quiet, .note, .speaker { color: var(--muted); }
   h2 { margin: 2.5rem 0 0.5rem; }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
+  h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
-  .unreviewed { font: 400 0.8rem/1.5 var(--ui); white-space: nowrap; color: var(--mark); background: var(--mark-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
   .end { margin: 2.5rem 0 1rem; }
-  .filled { display: inline-block; padding: 0 1.4rem; line-height: 3rem; border-radius: 0.6rem; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; }
 </style>

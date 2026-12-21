@@ -20,5 +20,4 @@
 <style>
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }
   .actions a { line-height: 3rem; }
-  .filled { padding: 0 1.4rem; border-radius: 0.6rem; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; }
 </style>
