@@ -1,12 +1,10 @@
 name: Speech trial
 
-# Chants the clips in tools/speech-trial/clips.json, some with planted mistakes, runs the
-# browser's listening model over them and saves its raw output for scoring. The clips are kept
-# as they first come out: remaking the ones the model mishears would flatter the result.
+# Runs the browser's listening model over the trial clips and scores what it heard.
+# The clips are the ones in tools/speech-trial/clips.json, chanted by tools/audio/render.py with
+# --tries 1. They are kept as they first come out: remaking the ones the model mishears would
+# flatter the result. They wait as zip files in the speech-trial release.
 on:
-  push:
-    branches: [claude/project-thread-leaexv]
-    paths: [.github/workflows/speech-trial.yml]
   workflow_dispatch:
 
 permissions:
@@ -17,47 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # A few minutes on one machine, so that a broken setup does not take up four of them for hours.
-  try-setup:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/voice-setup
-      - run: |
-          jq '[.[0] | {id, text: .spoken}]' tools/speech-trial/clips.json > jobs.json
-          python tools/audio/render.py --jobs jobs.json --out clips --tries 1 --steps 4
-
-  chant:
-    needs: try-setup
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      # GitHub's 20 free machines are shared with the other work in this repository.
-      max-parallel: 4
-      matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/voice-setup
-      - name: Choose this part's clips
-        run: |
-          jq --argjson part "$PART" '[.[($part * 8):(($part + 1) * 8)][] | {id, text: .spoken}]' \
-            tools/speech-trial/clips.json > jobs.json
-          jq length jobs.json
-        env:
-          PART: ${{ matrix.part }}
-      - run: python tools/audio/render.py --jobs jobs.json --out clips --tries 1 --steps 32
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: trial-clips-${{ matrix.part }}
-          path: clips/
-
   listen:
-    needs: chant
-    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -68,18 +26,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
-      - uses: actions/download-artifact@v8
-        with:
-          pattern: trial-clips-*
-          path: clips
-          merge-multiple: true
+      - run: |
+          gh release download speech-trial --pattern '*.zip' --dir zips
+          for z in zips/*.zip; do unzip -qo "$z" 'trial-*' -d clips; done
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: node tools/speech-trial/listen.ts clips heard
+      - run: node tools/speech-trial/score.ts heard heard/results.json
       - uses: actions/upload-artifact@v7
+        if: always()
         with:
           name: trial-heard
           path: heard/
-      - run: node tools/speech-trial/score.ts heard heard/results.json
-      - uses: actions/upload-artifact@v7
-        with:
-          name: trial-results
-          path: heard/results.json
