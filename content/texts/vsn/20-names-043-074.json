@@ -1,0 +1,4808 @@
+{
+  "section": "names",
+  "title": "The thousand names",
+  "verses": [
+    {
+      "id": "vsn-names-43",
+      "section": "names",
+      "number": 43,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmo virāmo virato mārgo neyo nayo’nayaḥ",
+          "easy": "rāmo virāmo virato mārgo neyo nayo-’nayaḥ",
+          "words": [
+            {
+              "name": 394,
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 395,
+              "form": "virāmaḥ",
+              "parts": [
+                "virāmaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 396,
+              "form": "virataḥ",
+              "parts": [
+                "virataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high",
+              "note": "The PDF has virataḥ, \"withdrawn, at rest\". The other reading is virajaḥ, \"free from passion\", which the commentary explains."
+            },
+            {
+              "name": 397,
+              "form": "mārgaḥ",
+              "parts": [
+                "mārgaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "medium",
+              "note": "Sastry notes that some count names 396 and 397 as one name."
+            },
+            {
+              "name": 398,
+              "form": "neyaḥ",
+              "parts": [
+                "neyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 399,
+              "form": "nayaḥ",
+              "parts": [
+                "nayaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 400,
+              "form": "anayaḥ",
+              "parts": [
+                "a",
+                "nayaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "rāmo virāmo virajo (or virato) mārgo neyo nayo’nayaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "vīraḥ śaktimatāṃ śreṣṭho dharmo dharmaviduttamaḥ",
+          "easy": "vīraḥ śaktimatāṃ śreṣṭho dharmo dharma-viduttamaḥ",
+          "words": [
+            {
+              "name": 401,
+              "form": "vīraḥ",
+              "parts": [
+                "vīraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 402,
+              "form": "śaktimatāṃ śreṣṭhaḥ",
+              "parts": [
+                "śaktimatām",
+                "śreṣṭhaḥ"
+              ],
+              "at": [
+                1,
+                2
+              ],
+              "inside": [
+                "m before ś becomes ṃ"
+              ],
+              "confidence": "high",
+              "note": "Two words that make one name."
+            },
+            {
+              "name": 403,
+              "form": "dharmaḥ",
+              "parts": [
+                "dharmaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before dh becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 404,
+              "form": "dharmaviduttamaḥ",
+              "parts": [
+                "dharma",
+                "vid",
+                "uttamaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before dh becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-44",
+      "section": "names",
+      "number": 44,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇamaḥ pṛthuḥ",
+          "easy": "vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇamaḥ pṛthuḥ",
+          "words": [
+            {
+              "name": 405,
+              "form": "vaikuṇṭhaḥ",
+              "parts": [
+                "vaikuṇṭhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 406,
+              "form": "puruṣaḥ",
+              "parts": [
+                "puruṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 407,
+              "form": "prāṇaḥ",
+              "parts": [
+                "prāṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 408,
+              "form": "prāṇadaḥ",
+              "parts": [
+                "prāṇa",
+                "daḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high",
+              "note": "The split is certain. The ending -da can mean \"giver\" or \"one who cuts off\", and commentators use both."
+            },
+            {
+              "name": 409,
+              "form": "praṇamaḥ",
+              "parts": [
+                "praṇamaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high",
+              "note": "The PDF has praṇamaḥ, \"to whom one bows\". The commentary explains the other reading, praṇavaḥ, the syllable Om."
+            },
+            {
+              "name": 410,
+              "form": "pṛthuḥ",
+              "parts": [
+                "pṛthuḥ"
+              ],
+              "at": [
+                5
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇavaḥ pṛthuḥ"
+            }
+          ]
+        },
+        {
+          "printed": "hiraṇyagarbhaḥ śatrughno vyāpto vāyuradhokṣajaḥ",
+          "easy": "hiraṇya-garbhaḥ śatrughno vyāpto vāyu-radhokṣajaḥ",
+          "words": [
+            {
+              "name": 411,
+              "form": "hiraṇyagarbhaḥ",
+              "parts": [
+                "hiraṇya",
+                "garbhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 412,
+              "form": "śatrughnaḥ",
+              "parts": [
+                "śatru",
+                "ghnaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 413,
+              "form": "vyāptaḥ",
+              "parts": [
+                "vyāptaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 414,
+              "form": "vāyuḥ",
+              "parts": [
+                "vāyuḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 415,
+              "form": "adhokṣajaḥ",
+              "parts": [
+                "adhokṣajaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before a becomes r",
+              "confidence": "low",
+              "note": "Left undivided, because the commentary gives two explanations and does not settle on one.",
+              "alternatives": [
+                "adhaḥ (down): he whose vitality never flows downward",
+                "adhaḥ (earth) + akṣa (heaven) + ja (born): born between earth and heaven"
+              ]
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-45",
+      "section": "names",
+      "number": 45,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ṛtuḥ sudarśanaḥ kālaḥ parameṣṭhī parigrahaḥ",
+          "easy": "ṛtuḥ sudarśanaḥ kālaḥ parameṣṭhī parigrahaḥ",
+          "words": [
+            {
+              "name": 416,
+              "form": "ṛtuḥ",
+              "parts": [
+                "ṛtuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 417,
+              "form": "sudarśanaḥ",
+              "parts": [
+                "su",
+                "darśanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 418,
+              "form": "kālaḥ",
+              "parts": [
+                "kālaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 419,
+              "form": "parameṣṭhī",
+              "parts": [
+                "parame",
+                "sthī"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "s after e becomes ṣ, and the th after it becomes ṭh"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 420,
+              "form": "parigrahaḥ",
+              "parts": [
+                "parigrahaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ugraḥ saṃvatsaro dakṣo viśrāmo viśvadakṣiṇaḥ",
+          "easy": "ugraḥ saṃvatsaro dakṣo viśrāmo viśva-dakṣiṇaḥ",
+          "words": [
+            {
+              "name": 421,
+              "form": "ugraḥ",
+              "parts": [
+                "ugraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 422,
+              "form": "saṃvatsaraḥ",
+              "parts": [
+                "saṃvatsaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 423,
+              "form": "dakṣaḥ",
+              "parts": [
+                "dakṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 424,
+              "form": "viśrāmaḥ",
+              "parts": [
+                "viśrāmaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 425,
+              "form": "viśvadakṣiṇaḥ",
+              "parts": [
+                "viśva",
+                "dakṣiṇaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-46",
+      "section": "names",
+      "number": 46,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vistāraḥ sthāvarasthāṇuḥ pramāṇaṃ bījamavyayam",
+          "easy": "vistāraḥ sthāvara-sthāṇuḥ pramāṇaṃ bīja-mavyayam",
+          "words": [
+            {
+              "name": 426,
+              "form": "vistāraḥ",
+              "parts": [
+                "vistāraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 427,
+              "form": "sthāvarasthāṇuḥ",
+              "parts": [
+                "sthāvara",
+                "sthāṇuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "medium",
+              "note": "The recited text joins the two words. Sastry and the critical edition read sthāvaraḥ sthāṇuḥ. It is one name either way."
+            },
+            {
+              "name": 428,
+              "form": "pramāṇam",
+              "parts": [
+                "pramāṇam"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 429,
+              "form": "bījamavyayam",
+              "parts": [
+                "bījam",
+                "avyayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before b becomes ṃ",
+              "confidence": "high",
+              "note": "Two words that count as one name."
+            }
+          ]
+        },
+        {
+          "printed": "artho’nartho mahākośo mahābhogo mahādhanaḥ",
+          "easy": "artho-’nartho mahākośo mahābhogo mahādhanaḥ",
+          "words": [
+            {
+              "name": 430,
+              "form": "arthaḥ",
+              "parts": [
+                "arthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 431,
+              "form": "anarthaḥ",
+              "parts": [
+                "an",
+                "arthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            },
+            {
+              "name": 432,
+              "form": "mahākośaḥ",
+              "parts": [
+                "mahā",
+                "kośaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 433,
+              "form": "mahābhogaḥ",
+              "parts": [
+                "mahā",
+                "bhogaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 434,
+              "form": "mahādhanaḥ",
+              "parts": [
+                "mahā",
+                "dhanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-47",
+      "section": "names",
+      "number": 47,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anirviṇṇaḥ sthaviṣṭho bhūrdharmayūpo mahāmakhaḥ",
+          "easy": "anirviṇṇaḥ sthaviṣṭho bhūr-dharma-yūpo mahāmakhaḥ",
+          "words": [
+            {
+              "name": 435,
+              "form": "anirviṇṇaḥ",
+              "parts": [
+                "a",
+                "nirviṇṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 436,
+              "form": "sthaviṣṭhaḥ",
+              "parts": [
+                "sthaviṣṭhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 437,
+              "form": "bhūḥ",
+              "parts": [
+                "bhūḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "confidence": "low",
+              "note": "The PDF has bhūḥ, \"the earth\". The commentary puts abhūḥ first and allows bhūḥ. After sthaviṣṭho the two sound the same.",
+              "alternatives": [
+                "a + bhūḥ: unborn"
+              ]
+            },
+            {
+              "name": 438,
+              "form": "dharmayūpaḥ",
+              "parts": [
+                "dharma",
+                "yūpaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before dh becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 439,
+              "form": "mahāmakhaḥ",
+              "parts": [
+                "mahā",
+                "makhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "anirviṇṇaḥ sthaviṣṭho’bhūrdharmayūpo mahāmakhaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "nakṣatranemirnakṣatrī kṣamaḥ kṣāmaḥ samīhanaḥ",
+          "easy": "nakṣatra-nemir-nakṣatrī kṣamaḥ kṣāmaḥ samīhanaḥ",
+          "words": [
+            {
+              "name": 440,
+              "form": "nakṣatranemiḥ",
+              "parts": [
+                "nakṣatra",
+                "nemiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 441,
+              "form": "nakṣatrī",
+              "parts": [
+                "nakṣatrī"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before n becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 442,
+              "form": "kṣamaḥ",
+              "parts": [
+                "kṣamaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 443,
+              "form": "kṣāmaḥ",
+              "parts": [
+                "kṣāmaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 444,
+              "form": "samīhanaḥ",
+              "parts": [
+                "samīhanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-48",
+      "section": "names",
+      "number": 48,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yajña ijyo mahejyaśca kratuḥ satraṃ satāṃ gatiḥ",
+          "easy": "yajña ijyo mahejyaśca kratuḥ satraṃ satāṃ gatiḥ",
+          "words": [
+            {
+              "name": 445,
+              "form": "yajñaḥ",
+              "parts": [
+                "yajñaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 446,
+              "form": "ijyaḥ",
+              "parts": [
+                "ijyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before i",
+              "confidence": "high"
+            },
+            {
+              "name": 447,
+              "form": "mahejyaḥ",
+              "parts": [
+                "mahā",
+                "ijyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + i becomes e"
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "confidence": "high"
+            },
+            {
+              "name": 448,
+              "form": "kratuḥ",
+              "parts": [
+                "kratuḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 449,
+              "form": "satram",
+              "parts": [
+                "satram"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "low",
+              "note": "Shown as one word, \"sacrificial session\".",
+              "alternatives": [
+                "sat + tra: protector of the good, as the commentary also says"
+              ]
+            },
+            {
+              "name": 450,
+              "form": "satāṃ gatiḥ",
+              "parts": [
+                "satām",
+                "gatiḥ"
+              ],
+              "at": [
+                5,
+                6
+              ],
+              "inside": [
+                "m before g becomes ṃ"
+              ],
+              "join": "m before s becomes ṃ",
+              "confidence": "high",
+              "note": "Two words that count as one name."
+            }
+          ]
+        },
+        {
+          "printed": "sarvadarśī nivṛttātmā sarvajño jñānamuttamam",
+          "easy": "sarvadarśī nivṛttātmā sarvajño jñāna-muttamam",
+          "words": [
+            {
+              "name": 451,
+              "form": "sarvadarśī",
+              "parts": [
+                "sarva",
+                "darśī"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 452,
+              "form": "nivṛttātmā",
+              "parts": [
+                "nivṛtta",
+                "ātmā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high",
+              "note": "The PDF has nivṛttātmā here, as in name 597. The commentary explains the other reading, vimuktātmā, \"the freed self\"."
+            },
+            {
+              "name": 453,
+              "form": "sarvajñaḥ",
+              "parts": [
+                "sarva",
+                "jñaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 454,
+              "form": "jñānamuttamam",
+              "parts": [
+                "jñānam",
+                "uttamam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before j becomes o",
+              "confidence": "high",
+              "note": "Two words that count as one name."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "sarvadarśī vimuktātmā sarvajño jñānamuttamam"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-49",
+      "section": "names",
+      "number": 49,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "suvrataḥ sumukhaḥ sūkṣmaḥ sughoṣaḥ sukhadaḥ suhṛt",
+          "easy": "suvrataḥ sumukhaḥ sūkṣmaḥ sughoṣaḥ sukhadaḥ suhṛt",
+          "words": [
+            {
+              "name": 455,
+              "form": "suvrataḥ",
+              "parts": [
+                "su",
+                "vrataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 456,
+              "form": "sumukhaḥ",
+              "parts": [
+                "su",
+                "mukhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 457,
+              "form": "sūkṣmaḥ",
+              "parts": [
+                "sūkṣmaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 458,
+              "form": "sughoṣaḥ",
+              "parts": [
+                "su",
+                "ghoṣaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 459,
+              "form": "sukhadaḥ",
+              "parts": [
+                "sukha",
+                "daḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 460,
+              "form": "suhṛt",
+              "parts": [
+                "su",
+                "hṛt"
+              ],
+              "at": [
+                5
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "manoharo jitakrodho vīrabāhurvidāraṇaḥ",
+          "easy": "manoharo jitakrodho vīra-bāhur-vidāraṇaḥ",
+          "words": [
+            {
+              "name": 461,
+              "form": "manoharaḥ",
+              "parts": [
+                "manaḥ",
+                "haraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ before h becomes o"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 462,
+              "form": "jitakrodhaḥ",
+              "parts": [
+                "jita",
+                "krodhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 463,
+              "form": "vīrabāhuḥ",
+              "parts": [
+                "vīra",
+                "bāhuḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 464,
+              "form": "vidāraṇaḥ",
+              "parts": [
+                "vidāraṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before v becomes r",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-50",
+      "section": "names",
+      "number": 50,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "svāpanaḥ svavaśo vyāpī naikātmā naikakarmakṛt",
+          "easy": "svāpanaḥ svavaśo vyāpī naikātmā naika-karmakṛt",
+          "words": [
+            {
+              "name": 465,
+              "form": "svāpanaḥ",
+              "parts": [
+                "svāpanaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 466,
+              "form": "svavaśaḥ",
+              "parts": [
+                "sva",
+                "vaśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 467,
+              "form": "vyāpī",
+              "parts": [
+                "vyāpī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 468,
+              "form": "naikātmā",
+              "parts": [
+                "na",
+                "eka",
+                "ātmā"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + e becomes ai",
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 469,
+              "form": "naikakarmakṛt",
+              "parts": [
+                "na",
+                "eka",
+                "karma",
+                "kṛt"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vatsaro vatsalo vatsī ratnagarbho dhaneśvaraḥ",
+          "easy": "vatsaro vatsalo vatsī ratnagarbho dhaneśvaraḥ",
+          "words": [
+            {
+              "name": 470,
+              "form": "vatsaraḥ",
+              "parts": [
+                "vatsaraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 471,
+              "form": "vatsalaḥ",
+              "parts": [
+                "vatsalaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 472,
+              "form": "vatsī",
+              "parts": [
+                "vatsī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 473,
+              "form": "ratnagarbhaḥ",
+              "parts": [
+                "ratna",
+                "garbhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 474,
+              "form": "dhaneśvaraḥ",
+              "parts": [
+                "dhana",
+                "īśvaraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before dh becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-51",
+      "section": "names",
+      "number": 51,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dharmagubdharmakṛddharmī sadakṣaramasatkṣaram",
+          "easy": "dharmagub-dharmakṛd-dharmī sada-kṣara-masat-kṣaram",
+          "words": [
+            {
+              "name": 475,
+              "form": "dharmagup",
+              "parts": [
+                "dharma",
+                "gup"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 476,
+              "form": "dharmakṛt",
+              "parts": [
+                "dharma",
+                "kṛt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "p before dh becomes b",
+              "confidence": "high"
+            },
+            {
+              "name": 477,
+              "form": "dharmī",
+              "parts": [
+                "dharmī"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before dh becomes d",
+              "confidence": "high"
+            },
+            {
+              "name": 478,
+              "form": "sat",
+              "parts": [
+                "sat"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high",
+              "note": "The PDF puts these names in the order sat, akṣaram, asat, kṣaram. The numbering follows the other reading, sadasatkṣaramakṣaram."
+            },
+            {
+              "name": 481,
+              "form": "akṣaram",
+              "parts": [
+                "a",
+                "kṣaram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before a becomes d",
+              "confidence": "high"
+            },
+            {
+              "name": 479,
+              "form": "asat",
+              "parts": [
+                "a",
+                "sat"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 480,
+              "form": "kṣaram",
+              "parts": [
+                "kṣaram"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "dharmagubdharmakṛddharmī sadasatkṣaramakṣaram"
+            }
+          ]
+        },
+        {
+          "printed": "avijñātā sahasrāṃśurvidhātā kṛtalakṣaṇaḥ",
+          "easy": "avijñātā sahasrāṃśur-vidhātā kṛta-lakṣaṇaḥ",
+          "words": [
+            {
+              "name": 482,
+              "form": "avijñātā",
+              "parts": [
+                "a",
+                "vijñātā"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 483,
+              "form": "sahasrāṃśuḥ",
+              "parts": [
+                "sahasra",
+                "aṃśuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 484,
+              "form": "vidhātā",
+              "parts": [
+                "vidhātā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before v becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 485,
+              "form": "kṛtalakṣaṇaḥ",
+              "parts": [
+                "kṛta",
+                "lakṣaṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-52",
+      "section": "names",
+      "number": 52,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gabhastinemiḥ sattvasthaḥ siṃho bhūtamaheśvaraḥ",
+          "easy": "gabhasti-nemiḥ sattvasthaḥ siṃho bhūta-maheśvaraḥ",
+          "words": [
+            {
+              "name": 486,
+              "form": "gabhastinemiḥ",
+              "parts": [
+                "gabhasti",
+                "nemiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 487,
+              "form": "sattvasthaḥ",
+              "parts": [
+                "sattva",
+                "sthaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 488,
+              "form": "siṃhaḥ",
+              "parts": [
+                "siṃhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 489,
+              "form": "bhūtamaheśvaraḥ",
+              "parts": [
+                "bhūta",
+                "mahā",
+                "īśvaraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "aḥ before bh becomes o",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+          "easy": "ādidevo mahādevo deveśo devabhṛd-guruḥ",
+          "words": [
+            {
+              "name": 490,
+              "form": "ādidevaḥ",
+              "parts": [
+                "ādi",
+                "devaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 491,
+              "form": "mahādevaḥ",
+              "parts": [
+                "mahā",
+                "devaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 492,
+              "form": "deveśaḥ",
+              "parts": [
+                "deva",
+                "īśaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 493,
+              "form": "devabhṛdguruḥ",
+              "parts": [
+                "deva",
+                "bhṛt",
+                "guruḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "medium",
+              "note": "The parts are clear, but not how they combine: \"teacher of Indra, who sustains the gods\", or \"sustainer and teacher of the gods\"."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-53",
+      "section": "names",
+      "number": 53,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "uttaro gopatirgoptā jñānagamyaḥ purātanaḥ",
+          "easy": "uttaro gopatir-goptā jñānagamyaḥ purātanaḥ",
+          "words": [
+            {
+              "name": 494,
+              "form": "uttaraḥ",
+              "parts": [
+                "uttaraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 495,
+              "form": "gopatiḥ",
+              "parts": [
+                "go",
+                "patiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 496,
+              "form": "goptā",
+              "parts": [
+                "goptā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before g becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 497,
+              "form": "jñānagamyaḥ",
+              "parts": [
+                "jñāna",
+                "gamyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 498,
+              "form": "purātanaḥ",
+              "parts": [
+                "purātanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śarīrabhūtabhṛdbhoktā kapīndro bhūridakṣiṇaḥ",
+          "easy": "śarīra-bhūtabhṛd-bhoktā kapīndro bhūri-dakṣiṇaḥ",
+          "words": [
+            {
+              "name": 499,
+              "form": "śarīrabhūtabhṛt",
+              "parts": [
+                "śarīra",
+                "bhūta",
+                "bhṛt"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 500,
+              "form": "bhoktā",
+              "parts": [
+                "bhoktā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before bh becomes d",
+              "confidence": "high"
+            },
+            {
+              "name": 501,
+              "form": "kapīndraḥ",
+              "parts": [
+                "kapi",
+                "indraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 502,
+              "form": "bhūridakṣiṇaḥ",
+              "parts": [
+                "bhūri",
+                "dakṣiṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-54",
+      "section": "names",
+      "number": 54,
+      "metre": "anushtubh",
+      "metreNote": "The second line has 17 syllables, one more than usual, in \"vinayo jayaḥ\". Both sources agree on these words, so this is the wording and not a mistake.",
+      "lines": [
+        {
+          "printed": "somapo’mṛtapaḥ somaḥ purujitpurusattamaḥ",
+          "easy": "somapo-’mṛtapaḥ somaḥ purujit-puru-sattamaḥ",
+          "words": [
+            {
+              "name": 503,
+              "form": "somapaḥ",
+              "parts": [
+                "soma",
+                "paḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 504,
+              "form": "amṛtapaḥ",
+              "parts": [
+                "amṛta",
+                "paḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            },
+            {
+              "name": 505,
+              "form": "somaḥ",
+              "parts": [
+                "somaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low",
+              "note": "Shown as one word, \"the moon\".",
+              "alternatives": [
+                "sa + umā: he who is with Umā, that is Śiva, as the commentary also says"
+              ]
+            },
+            {
+              "name": 506,
+              "form": "purujit",
+              "parts": [
+                "puru",
+                "jit"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 507,
+              "form": "purusattamaḥ",
+              "parts": [
+                "puru",
+                "sattamaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vinayo jayaḥ satyasaṃdho dāśārhaḥ sātvatāṃ patiḥ",
+          "easy": "vinayo jayaḥ satyasaṃdho dāśārhaḥ sātvatāṃ patiḥ",
+          "words": [
+            {
+              "name": 508,
+              "form": "vinayaḥ",
+              "parts": [
+                "vinayaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 509,
+              "form": "jayaḥ",
+              "parts": [
+                "jayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 510,
+              "form": "satyasandhaḥ",
+              "parts": [
+                "satya",
+                "saṃdhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 511,
+              "form": "dāśārhaḥ",
+              "parts": [
+                "dāśa",
+                "arhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "low",
+              "note": "Shown as dāśa (gift) and arha (deserving), which matches the meaning given.",
+              "alternatives": [
+                "dāśārhaḥ, undivided: born in the Daśārha clan, as the commentary also says"
+              ]
+            },
+            {
+              "name": 512,
+              "form": "sātvatāṃ patiḥ",
+              "parts": [
+                "sātvatām",
+                "patiḥ"
+              ],
+              "at": [
+                4,
+                5
+              ],
+              "inside": [
+                "m before p becomes ṃ"
+              ],
+              "confidence": "high",
+              "note": "Two words that count as one name."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "vinayo jayaḥ satyasaṃdho dāśārhaḥ sāttvatāṃpatiḥ"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-55",
+      "section": "names",
+      "number": 55,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jīvo vinayitā sākṣī mukundo’mitavikramaḥ",
+          "easy": "jīvo vinayitā sākṣī mukundo-’mita-vikramaḥ",
+          "words": [
+            {
+              "name": 513,
+              "form": "jīvaḥ",
+              "parts": [
+                "jīvaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 514,
+              "form": "vinayitāsākṣī",
+              "parts": [
+                "vinayitā",
+                "sākṣī"
+              ],
+              "at": [
+                1,
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "low",
+              "note": "Counted here as one name, \"witness of modesty\". Sastry notes that this can make two names.",
+              "alternatives": [
+                "vinayitā + asākṣī: the second word would mean \"who sees nothing outside himself\", as the commentary also says"
+              ]
+            },
+            {
+              "name": 515,
+              "form": "mukundaḥ",
+              "parts": [
+                "mukundaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 516,
+              "form": "amitavikramaḥ",
+              "parts": [
+                "a",
+                "mita",
+                "vikramaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ambhonidhiranantātmā mahodadhiśayo’ntakaḥ",
+          "easy": "ambhonidhi-ranantātmā mahodadhi-śayo’ntakaḥ",
+          "words": [
+            {
+              "name": 517,
+              "form": "ambhonidhiḥ",
+              "parts": [
+                "ambhaḥ",
+                "nidhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ before n becomes o"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 518,
+              "form": "anantātmā",
+              "parts": [
+                "an",
+                "anta",
+                "ātmā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 519,
+              "form": "mahodadhiśayaḥ",
+              "parts": [
+                "mahā",
+                "udadhi",
+                "śayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 520,
+              "form": "antakaḥ",
+              "parts": [
+                "antakaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-56",
+      "section": "names",
+      "number": 56,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ajo mahārhaḥ svābhāvyo jitāmitraḥ pramodanaḥ",
+          "easy": "ajo mahārhaḥ svābhāvyo jitāmitraḥ pramodanaḥ",
+          "words": [
+            {
+              "name": 521,
+              "form": "ajaḥ",
+              "parts": [
+                "a",
+                "jaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 522,
+              "form": "mahārhaḥ",
+              "parts": [
+                "maha",
+                "arhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "low",
+              "note": "Shown with maha (worship), which matches the meaning \"deserving worship\".",
+              "alternatives": [
+                "mahā + arhaḥ: greatly worthy, with the same sound"
+              ]
+            },
+            {
+              "name": 523,
+              "form": "svābhāvyaḥ",
+              "parts": [
+                "svābhāvyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low",
+              "note": "Left undivided, as a word built from svabhāva (own nature). The division still needs checking against the Sanskrit commentary.",
+              "alternatives": [
+                "sva + ābhāvya: to be claimed by his devotees as their own, in another commentary"
+              ]
+            },
+            {
+              "name": 524,
+              "form": "jitāmitraḥ",
+              "parts": [
+                "jita",
+                "amitraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before j becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 525,
+              "form": "pramodanaḥ",
+              "parts": [
+                "pramodanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ānando nandano nandaḥ satyadharmā trivikramaḥ",
+          "easy": "ānando nandano nandaḥ satyadharmā trivikramaḥ",
+          "words": [
+            {
+              "name": 526,
+              "form": "ānandaḥ",
+              "parts": [
+                "ānandaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 527,
+              "form": "nandanaḥ",
+              "parts": [
+                "nandanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 528,
+              "form": "nandaḥ",
+              "parts": [
+                "nandaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "low",
+              "note": "The meaning given, \"freed from the worldly pleasures\", belongs to anandaḥ, which heads Sastry's entry. He records nandaḥ too. After nandano the two sound the same.",
+              "alternatives": [
+                "a + nandaḥ: free from worldly pleasures"
+              ]
+            },
+            {
+              "name": 529,
+              "form": "satyadharmā",
+              "parts": [
+                "satya",
+                "dharmā"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 530,
+              "form": "trivikramaḥ",
+              "parts": [
+                "tri",
+                "vikramaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-57",
+      "section": "names",
+      "number": 57,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "maharṣiḥ kapilācāryaḥ kṛtajño medinīpatiḥ",
+          "easy": "maharṣiḥ kapilā-cāryaḥ kṛtajño medinī-patiḥ",
+          "words": [
+            {
+              "name": 531,
+              "form": "maharṣiḥ kapilācāryaḥ",
+              "parts": [
+                "mahā",
+                "ṛṣiḥ",
+                "kapila",
+                "ācāryaḥ"
+              ],
+              "at": [
+                0,
+                1
+              ],
+              "inside": [
+                "ā + ṛ becomes ar",
+                "a + ā becomes ā"
+              ],
+              "confidence": "medium",
+              "note": "Counted here as one name. Sastry notes that others count two names."
+            },
+            {
+              "name": 532,
+              "form": "kṛtajñaḥ",
+              "parts": [
+                "kṛta",
+                "jñaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 533,
+              "form": "medinīpatiḥ",
+              "parts": [
+                "medinī",
+                "patiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tripadastridaśādhyakṣo mahāśṛṅgaḥ kṛtāntakṛt",
+          "easy": "tripadas-tridaśā-dhyakṣo mahāśṛṅgaḥ kṛtāntakṛt",
+          "words": [
+            {
+              "name": 534,
+              "form": "tripadaḥ",
+              "parts": [
+                "tri",
+                "padaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 535,
+              "form": "tridaśādhyakṣaḥ",
+              "parts": [
+                "tri",
+                "daśā",
+                "adhyakṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "ḥ before t becomes s",
+              "confidence": "medium",
+              "note": "Divided to match the meaning \"lord of the three states\" (daśā). Tridaśa is also a common word for the gods."
+            },
+            {
+              "name": 536,
+              "form": "mahāśṛṅgaḥ",
+              "parts": [
+                "mahā",
+                "śṛṅgaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 537,
+              "form": "kṛtāntakṛt",
+              "parts": [
+                "kṛta",
+                "anta",
+                "kṛt"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-58",
+      "section": "names",
+      "number": 58,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mahāvarāho govindaḥ suṣeṇaḥ kanakāṅgadī",
+          "easy": "mahā-varāho govindaḥ suṣeṇaḥ kanakāṅ-gadī",
+          "words": [
+            {
+              "name": 538,
+              "form": "mahāvarāhaḥ",
+              "parts": [
+                "mahā",
+                "varāhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 539,
+              "form": "govindaḥ",
+              "parts": [
+                "go",
+                "vindaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 540,
+              "form": "suṣeṇaḥ",
+              "parts": [
+                "su",
+                "senaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "s after u becomes ṣ, and the n after it becomes ṇ"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 541,
+              "form": "kanakāṅgadī",
+              "parts": [
+                "kanaka",
+                "aṅgadī"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "guhyo gabhīro gahano guptaścakragadādharaḥ",
+          "easy": "guhyo gabhīro gahano guptaś-cakra-gadādharaḥ",
+          "words": [
+            {
+              "name": 542,
+              "form": "guhyaḥ",
+              "parts": [
+                "guhyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 543,
+              "form": "gabhīraḥ",
+              "parts": [
+                "gabhīraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 544,
+              "form": "gahanaḥ",
+              "parts": [
+                "gahanaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 545,
+              "form": "guptaḥ",
+              "parts": [
+                "guptaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high",
+              "note": "Another commentary reads aguptaḥ, \"not concealed\". The two sound the same here."
+            },
+            {
+              "name": 546,
+              "form": "cakragadādharaḥ",
+              "parts": [
+                "cakra",
+                "gadā",
+                "dharaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before c becomes ś",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-59",
+      "section": "names",
+      "number": 59,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vedhāḥ svāṅgo’jitaḥ kṛṣṇo dṛḍhaḥ saṃkarṣaṇo’cyutaḥ",
+          "easy": "vedhāḥ svāṅgo-’jitaḥ kṛṣṇo dṛḍhaḥ saṃkarṣaṇo-’cyutaḥ",
+          "words": [
+            {
+              "name": 547,
+              "form": "vedhāḥ",
+              "parts": [
+                "vedhāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 548,
+              "form": "svāṅgaḥ",
+              "parts": [
+                "sva",
+                "aṅgaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 549,
+              "form": "ajitaḥ",
+              "parts": [
+                "a",
+                "jitaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            },
+            {
+              "name": 550,
+              "form": "kṛṣṇaḥ",
+              "parts": [
+                "kṛṣṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 551,
+              "form": "dṛḍhaḥ",
+              "parts": [
+                "dṛḍhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "high",
+              "note": "Another commentary reads adṛḍhaḥ, \"not firm\". The two sound the same here."
+            },
+            {
+              "name": 552,
+              "form": "saṅkarṣaṇo’cyutaḥ",
+              "parts": [
+                "saṅkarṣaṇaḥ",
+                "a",
+                "cyutaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "aḥ + a becomes o, and the a falls silent"
+              ],
+              "confidence": "medium",
+              "note": "Counted here as one name, so that the total stays at 1,000. Acyutaḥ is also a name on its own, 100 and 318."
+            }
+          ]
+        },
+        {
+          "printed": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+          "easy": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+          "words": [
+            {
+              "name": 553,
+              "form": "varuṇaḥ",
+              "parts": [
+                "varuṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 554,
+              "form": "vāruṇaḥ",
+              "parts": [
+                "vāruṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high",
+              "note": "Another commentary reads avāruṇaḥ, \"never veiled\". The two sound the same here."
+            },
+            {
+              "name": 555,
+              "form": "vṛkṣaḥ",
+              "parts": [
+                "vṛkṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 556,
+              "form": "puṣkarākṣaḥ",
+              "parts": [
+                "puṣkara",
+                "akṣaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 557,
+              "form": "mahāmanāḥ",
+              "parts": [
+                "mahā",
+                "manāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-60",
+      "section": "names",
+      "number": 60,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "bhagavān bhagahā nandī vanamālī halāyudhaḥ",
+          "easy": "bhagavān bhagahā nandī vanamālī halāyudhaḥ",
+          "words": [
+            {
+              "name": 558,
+              "form": "bhagavān",
+              "parts": [
+                "bhagavān"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 559,
+              "form": "bhagahā",
+              "parts": [
+                "bhaga",
+                "hā"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 560,
+              "form": "nandī",
+              "parts": [
+                "nandī"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low",
+              "note": "The PDF has nandī, \"the joyful one\". The commentary explains ānandī, \"the blissful one\". After bhagahā the two sound the same.",
+              "alternatives": [
+                "ānandī: the blissful one"
+              ]
+            },
+            {
+              "name": 561,
+              "form": "vanamālī",
+              "parts": [
+                "vana",
+                "mālī"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 562,
+              "form": "halāyudhaḥ",
+              "parts": [
+                "hala",
+                "āyudhaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "bhagavān bhagahā’’nandī vanamālī halāyudhaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "ādityo jyotirādityaḥ sahiṣṇurgatisattamaḥ",
+          "easy": "ādityo jyoti-rādityaḥ sahiṣṇur-gati-sattamaḥ",
+          "words": [
+            {
+              "name": 563,
+              "form": "ādityaḥ",
+              "parts": [
+                "ādityaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 564,
+              "form": "jyotirādityaḥ",
+              "parts": [
+                "jyotiḥ",
+                "ādityaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before ā becomes r"
+              ],
+              "join": "aḥ before j becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 565,
+              "form": "sahiṣṇuḥ",
+              "parts": [
+                "sahiṣṇuḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 566,
+              "form": "gatisattamaḥ",
+              "parts": [
+                "gati",
+                "sattamaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before g becomes r",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-61",
+      "section": "names",
+      "number": 61,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sudhanvā khaṇḍaparaśurdāruṇo draviṇapradaḥ",
+          "easy": "sudhanvā khaṇḍa-paraśur-dāruṇo draviṇa-pradaḥ",
+          "words": [
+            {
+              "name": 567,
+              "form": "sudhanvā",
+              "parts": [
+                "su",
+                "dhanvā"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 568,
+              "form": "khaṇḍaparaśuḥ",
+              "parts": [
+                "khaṇḍa",
+                "paraśuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low",
+              "note": "Shown as khaṇḍa (cutting) and paraśu (axe).",
+              "alternatives": [
+                "a + khaṇḍa + paraśuḥ: whose axe is unbroken, as the commentary also allows. After sudhanvā the two sound the same"
+              ]
+            },
+            {
+              "name": 569,
+              "form": "dāruṇaḥ",
+              "parts": [
+                "dāruṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before d becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 570,
+              "form": "draviṇapradaḥ",
+              "parts": [
+                "draviṇa",
+                "pradaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "divispṛksarvadṛgvyāso vācaspatirayonijaḥ",
+          "easy": "divispṛk-sarvadṛg-vyāso vācaspati-rayonijaḥ",
+          "words": [
+            {
+              "name": 571,
+              "form": "divispṛk",
+              "parts": [
+                "divi",
+                "spṛk"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high",
+              "note": "The PDF has divispṛk. The other reading is divaḥspṛk. Both mean \"touching the sky\"."
+            },
+            {
+              "name": 572,
+              "form": "sarvadṛgvyāsaḥ",
+              "parts": [
+                "sarva",
+                "dṛk",
+                "vyāsaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "k before v becomes g"
+              ],
+              "confidence": "medium",
+              "note": "Counted here as one name. The commentary also explains sarvadṛk, \"eye of all\", and vyāsaḥ, \"the arranger\", separately."
+            },
+            {
+              "name": 573,
+              "form": "vācaspatirayonijaḥ",
+              "parts": [
+                "vācaḥ",
+                "patiḥ",
+                "a",
+                "yoni",
+                "jaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before p becomes s in this title",
+                "ḥ before a becomes r"
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "medium",
+              "note": "Two words, vācaspatiḥ and ayonijaḥ, counted here as one name."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "divaḥspṛk sarvadṛgvyāso vācaspatirayonijaḥ"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-62",
+      "section": "names",
+      "number": 62,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "trisāmā sāmagaḥ sāma nirvāṇaṃ bheṣajaṃ bhiṣak",
+          "easy": "trisāmā sāmagaḥ sāma nirvāṇaṃ bheṣajaṃ bhiṣak",
+          "words": [
+            {
+              "name": 574,
+              "form": "trisāmā",
+              "parts": [
+                "tri",
+                "sāmā"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 575,
+              "form": "sāmagaḥ",
+              "parts": [
+                "sāma",
+                "gaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 576,
+              "form": "sāma",
+              "parts": [
+                "sāma"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 577,
+              "form": "nirvāṇam",
+              "parts": [
+                "nirvāṇam"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 578,
+              "form": "bheṣajam",
+              "parts": [
+                "bheṣajam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "confidence": "high"
+            },
+            {
+              "name": 579,
+              "form": "bhiṣak",
+              "parts": [
+                "bhiṣak"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before bh becomes ṃ",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃnyāsakṛcchamaḥ śānto niṣṭhā śāntiḥ parāyaṇam",
+          "easy": "saṃnyāsakṛc-chamaḥ śānto niṣṭhā śāntiḥ parāyaṇam",
+          "words": [
+            {
+              "name": 580,
+              "form": "saṃnyāsakṛt",
+              "parts": [
+                "saṃnyāsa",
+                "kṛt"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 581,
+              "form": "śamaḥ",
+              "parts": [
+                "śamaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t + ś becomes cch",
+              "confidence": "high"
+            },
+            {
+              "name": 582,
+              "form": "śāntaḥ",
+              "parts": [
+                "śāntaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 583,
+              "form": "niṣṭhā",
+              "parts": [
+                "niṣṭhā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 584,
+              "form": "śāntiḥ",
+              "parts": [
+                "śāntiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 585,
+              "form": "parāyaṇam",
+              "parts": [
+                "para",
+                "ayanam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā, and the r turns n into ṇ"
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-63",
+      "section": "names",
+      "number": 63,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śubhāṅgaḥ śāntidaḥ sraṣṭā kumudaḥ kuvaleśayaḥ",
+          "easy": "śubhāṅgaḥ śāntidaḥ sraṣṭā kumudaḥ kuvale-śayaḥ",
+          "words": [
+            {
+              "name": 586,
+              "form": "śubhāṅgaḥ",
+              "parts": [
+                "śubha",
+                "aṅgaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 587,
+              "form": "śāntidaḥ",
+              "parts": [
+                "śānti",
+                "daḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 588,
+              "form": "sraṣṭā",
+              "parts": [
+                "sraṣṭā"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 589,
+              "form": "kumudaḥ",
+              "parts": [
+                "ku",
+                "mudaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "medium",
+              "note": "Split to match the meaning \"delighting in the earth (ku)\". As an ordinary word, kumuda is the white water lily."
+            },
+            {
+              "name": 590,
+              "form": "kuvaleśayaḥ",
+              "parts": [
+                "kuvale",
+                "śayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "medium",
+              "note": "The split is clear, but not the first word: \"on the waters\", or by other explanations a fruit or a serpent."
+            }
+          ]
+        },
+        {
+          "printed": "gohito gopatirgoptā vṛṣabhākṣo vṛṣapriyaḥ",
+          "easy": "gohito gopatir-goptā vṛṣabhākṣo vṛṣapriyaḥ",
+          "words": [
+            {
+              "name": 591,
+              "form": "gohitaḥ",
+              "parts": [
+                "go",
+                "hitaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 592,
+              "form": "gopatiḥ",
+              "parts": [
+                "go",
+                "patiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 593,
+              "form": "goptā",
+              "parts": [
+                "goptā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before g becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 594,
+              "form": "vṛṣabhākṣaḥ",
+              "parts": [
+                "vṛṣabha",
+                "akṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 595,
+              "form": "vṛṣapriyaḥ",
+              "parts": [
+                "vṛṣa",
+                "priyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-64",
+      "section": "names",
+      "number": 64,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anivartī nivṛttātmā saṃkṣeptā kṣemakṛcchivaḥ",
+          "easy": "anivartī nivṛttātmā saṃkṣeptā kṣemakṛc-chivaḥ",
+          "words": [
+            {
+              "name": 596,
+              "form": "anivartī",
+              "parts": [
+                "a",
+                "nivartī"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 597,
+              "form": "nivṛttātmā",
+              "parts": [
+                "nivṛtta",
+                "ātmā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 598,
+              "form": "saṃkṣeptā",
+              "parts": [
+                "saṃkṣeptā"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high",
+              "note": "Another commentary reads asaṃkṣeptā, \"who does not abandon his devotees\". The two sound the same here."
+            },
+            {
+              "name": 599,
+              "form": "kṣemakṛt",
+              "parts": [
+                "kṣema",
+                "kṛt"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high",
+              "note": "Another commentary reads akṣemakṛt, \"who destroys the evils of his devotees\". The two sound the same here."
+            },
+            {
+              "name": 600,
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + ś becomes cch",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+          "easy": "śrīvatsa-vakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃ-varaḥ",
+          "words": [
+            {
+              "name": 601,
+              "form": "śrīvatsavakṣāḥ",
+              "parts": [
+                "śrīvatsa",
+                "vakṣāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 602,
+              "form": "śrīvāsaḥ",
+              "parts": [
+                "śrī",
+                "vāsaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 603,
+              "form": "śrīpatiḥ",
+              "parts": [
+                "śrī",
+                "patiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 604,
+              "form": "śrīmatāṃ varaḥ",
+              "parts": [
+                "śrīmatām",
+                "varaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "m before v becomes ṃ"
+              ],
+              "confidence": "high",
+              "note": "Two words that count as one name."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-65",
+      "section": "names",
+      "number": 65,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+          "easy": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrī-vibhāvanaḥ",
+          "words": [
+            {
+              "name": 605,
+              "form": "śrīdaḥ",
+              "parts": [
+                "śrī",
+                "daḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 606,
+              "form": "śrīśaḥ",
+              "parts": [
+                "śrī",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 607,
+              "form": "śrīnivāsaḥ",
+              "parts": [
+                "śrī",
+                "nivāsaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 608,
+              "form": "śrīnidhiḥ",
+              "parts": [
+                "śrī",
+                "nidhiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 609,
+              "form": "śrīvibhāvanaḥ",
+              "parts": [
+                "śrī",
+                "vibhāvanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīdharaḥ śrīkaraḥ śreyaḥ śrīmān lokatrayāśrayaḥ",
+          "easy": "śrīdharaḥ śrīkaraḥ śreyaḥ śrīmān loka-trayāśrayaḥ",
+          "words": [
+            {
+              "name": 610,
+              "form": "śrīdharaḥ",
+              "parts": [
+                "śrī",
+                "dharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 611,
+              "form": "śrīkaraḥ",
+              "parts": [
+                "śrī",
+                "karaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 612,
+              "form": "śreyaḥ",
+              "parts": [
+                "śreyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "medium",
+              "note": "Sastry's book has a note that 612 and 613 make one name. Here they are counted as two."
+            },
+            {
+              "name": 613,
+              "form": "śrīmān",
+              "parts": [
+                "śrīmān"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "medium",
+              "note": "A note in Sastry's book makes 612 and 613 one name. The PDF keeps the n of śrīmān. When the words are run together, n before l becomes a nasal l."
+            },
+            {
+              "name": 614,
+              "form": "lokatrayāśrayaḥ",
+              "parts": [
+                "loka",
+                "traya",
+                "āśrayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "śrīdharaḥ śrīkaraḥ śreyaḥ śrīmām̐llokatrayāśrayaḥ"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-66",
+      "section": "names",
+      "number": 66,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "svakṣaḥ svaṅgaḥ śatānando nandirjyotirgaṇeśvaraḥ",
+          "easy": "svakṣaḥ svaṅgaḥ śatānando nandir-jyotir-gaṇeśvaraḥ",
+          "words": [
+            {
+              "name": 615,
+              "form": "svakṣaḥ",
+              "parts": [
+                "su",
+                "akṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "u + a becomes va"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 616,
+              "form": "svaṅgaḥ",
+              "parts": [
+                "su",
+                "aṅgaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "u + a becomes va"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 617,
+              "form": "śatānandaḥ",
+              "parts": [
+                "śata",
+                "ānandaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 618,
+              "form": "nandiḥ",
+              "parts": [
+                "nandiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before n becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 619,
+              "form": "jyotirgaṇeśvaraḥ",
+              "parts": [
+                "jyotiḥ",
+                "gaṇa",
+                "īśvaraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ḥ before g becomes r",
+                "a + ī becomes e"
+              ],
+              "join": "ḥ before j becomes r",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vijitātmā vidheyātmā satkīrtiśchinnasaṃśayaḥ",
+          "easy": "vijitātmā vidheyātmā satkīrtiś-chinna-saṃśayaḥ",
+          "words": [
+            {
+              "name": 620,
+              "form": "vijitātmā",
+              "parts": [
+                "vijita",
+                "ātmā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 621,
+              "form": "vidheyātmā",
+              "parts": [
+                "vidheya",
+                "ātmā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "low",
+              "note": "The PDF has vidheyātmā, \"whose self is under control\". The commentary explains avidheyātmā. After vijitātmā the two sound the same.",
+              "alternatives": [
+                "a + vidheya + ātmā: not to be directed by anyone"
+              ]
+            },
+            {
+              "name": 622,
+              "form": "satkīrtiḥ",
+              "parts": [
+                "sat",
+                "kīrtiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 623,
+              "form": "chinnasaṃśayaḥ",
+              "parts": [
+                "chinna",
+                "saṃśayaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before ch becomes ś",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "vijitātmā’vidheyātmā satkīrtiśchinnasaṃśayaḥ"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-67",
+      "section": "names",
+      "number": 67,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "udīrṇaḥ sarvataścakṣuranīśaḥ śāśvatasthiraḥ",
+          "easy": "udīrṇaḥ sarvataś-cakṣu-ranīśaḥ śāśvata-sthiraḥ",
+          "words": [
+            {
+              "name": 624,
+              "form": "udīrṇaḥ",
+              "parts": [
+                "udīrṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 625,
+              "form": "sarvataścakṣuḥ",
+              "parts": [
+                "sarvataḥ",
+                "cakṣuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before c becomes ś"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 626,
+              "form": "anīśaḥ",
+              "parts": [
+                "an",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 627,
+              "form": "śāśvatasthiraḥ",
+              "parts": [
+                "śāśvata",
+                "sthiraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhūśayo bhūṣaṇo bhūtiraśokaḥ śokanāśanaḥ",
+          "easy": "bhūśayo bhūṣaṇo bhūti-raśokaḥ śoka-nāśanaḥ",
+          "words": [
+            {
+              "name": 628,
+              "form": "bhūśayaḥ",
+              "parts": [
+                "bhū",
+                "śayaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 629,
+              "form": "bhūṣaṇaḥ",
+              "parts": [
+                "bhūṣaṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before bh becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 630,
+              "form": "bhūtiḥ",
+              "parts": [
+                "bhūtiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 631,
+              "form": "aśokaḥ",
+              "parts": [
+                "a",
+                "śokaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "confidence": "high",
+              "note": "The PDF has aśokaḥ. The commentary explains the other reading, viśokaḥ. Both mean \"free from sorrow\"."
+            },
+            {
+              "name": 632,
+              "form": "śokanāśanaḥ",
+              "parts": [
+                "śoka",
+                "nāśanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-68",
+      "section": "names",
+      "number": 68,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "arciṣmānarcitaḥ kumbho viśuddhātmā viśodhanaḥ",
+          "easy": "arciṣmā-narcitaḥ kumbho viśuddhātmā viśodhanaḥ",
+          "words": [
+            {
+              "name": 633,
+              "form": "arciṣmān",
+              "parts": [
+                "arciṣmān"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 634,
+              "form": "arcitaḥ",
+              "parts": [
+                "arcitaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 635,
+              "form": "kumbhaḥ",
+              "parts": [
+                "kumbhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 636,
+              "form": "viśuddhātmā",
+              "parts": [
+                "viśuddha",
+                "ātmā"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 637,
+              "form": "viśodhanaḥ",
+              "parts": [
+                "viśodhanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high",
+              "note": "Another commentary reads aviśodhanaḥ, \"who does not purify\" the sins of evil-doers. The two sound the same here."
+            }
+          ]
+        },
+        {
+          "printed": "aniruddho’pratirathaḥ pradyumno’mitavikramaḥ",
+          "easy": "aniruddho-’pratirathaḥ pradyumno-’mita-vikramaḥ",
+          "words": [
+            {
+              "name": 638,
+              "form": "aniruddhaḥ",
+              "parts": [
+                "a",
+                "niruddhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 639,
+              "form": "apratirathaḥ",
+              "parts": [
+                "a",
+                "pratirathaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            },
+            {
+              "name": 640,
+              "form": "pradyumnaḥ",
+              "parts": [
+                "pra",
+                "dyumnaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 641,
+              "form": "amitavikramaḥ",
+              "parts": [
+                "a",
+                "mita",
+                "vikramaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-69",
+      "section": "names",
+      "number": 69,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kālaneminihā śauriḥ śūraḥ śūrajaneśvaraḥ",
+          "easy": "kālanemi-nihā śauriḥ śūraḥ śūra-janeśvaraḥ",
+          "words": [
+            {
+              "name": 642,
+              "form": "kālaneminihā",
+              "parts": [
+                "kālanemi",
+                "nihā"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 644,
+              "form": "śauriḥ",
+              "parts": [
+                "śauriḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 643,
+              "form": "śūraḥ",
+              "parts": [
+                "śūraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "medium",
+              "note": "The PDF has śauriḥ and then śūraḥ, \"the hero\". The other reading has vīraḥ, \"valiant\", and then śauriḥ, so the numbers run 644, 643 here."
+            },
+            {
+              "name": 645,
+              "form": "śūrajaneśvaraḥ",
+              "parts": [
+                "śūra",
+                "jana",
+                "īśvaraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ"
+            }
+          ]
+        },
+        {
+          "printed": "trilokātmā trilokeśaḥ keśavaḥ keśihā hariḥ",
+          "easy": "trilokātmā trilokeśaḥ keśavaḥ keśihā hariḥ",
+          "words": [
+            {
+              "name": 646,
+              "form": "trilokātmā",
+              "parts": [
+                "tri",
+                "loka",
+                "ātmā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 647,
+              "form": "trilokeśaḥ",
+              "parts": [
+                "tri",
+                "loka",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 648,
+              "form": "keśavaḥ",
+              "parts": [
+                "keśavaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "medium",
+              "note": "Shown as one word. The commentary explains it from keśa, \"rays\", and also as \"ruler of Brahmā, Viṣṇu and Rudra\"."
+            },
+            {
+              "name": 649,
+              "form": "keśihā",
+              "parts": [
+                "keśi",
+                "hā"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 650,
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-70",
+      "section": "names",
+      "number": 70,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kāmadevaḥ kāmapālaḥ kāmī kāntaḥ kṛtāgamaḥ",
+          "easy": "kāmadevaḥ kāmapālaḥ kāmī kāntaḥ kṛtāgamaḥ",
+          "words": [
+            {
+              "name": 651,
+              "form": "kāmadevaḥ",
+              "parts": [
+                "kāma",
+                "devaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 652,
+              "form": "kāmapālaḥ",
+              "parts": [
+                "kāma",
+                "pālaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 653,
+              "form": "kāmī",
+              "parts": [
+                "kāmī"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 654,
+              "form": "kāntaḥ",
+              "parts": [
+                "kāntaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "low",
+              "note": "Shown as one word, \"handsome\".",
+              "alternatives": [
+                "ka (Brahmā) + anta (end): he who brings about the end of Brahmā, as the commentary also says"
+              ]
+            },
+            {
+              "name": 655,
+              "form": "kṛtāgamaḥ",
+              "parts": [
+                "kṛta",
+                "āgamaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anirdeśyavapurviṣṇurvīro’nanto dhanaṃjayaḥ",
+          "easy": "anirdeśya-vapur-viṣṇur-vīro-’nanto dhanaṃjayaḥ",
+          "words": [
+            {
+              "name": 656,
+              "form": "anirdeśyavapuḥ",
+              "parts": [
+                "a",
+                "nirdeśya",
+                "vapuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 657,
+              "form": "viṣṇuḥ",
+              "parts": [
+                "viṣṇuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 658,
+              "form": "vīraḥ",
+              "parts": [
+                "vīraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 659,
+              "form": "anantaḥ",
+              "parts": [
+                "an",
+                "antaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "confidence": "high"
+            },
+            {
+              "name": 660,
+              "form": "dhanañjayaḥ",
+              "parts": [
+                "dhanam",
+                "jayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "m before j becomes ṃ"
+              ],
+              "join": "aḥ before dh becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-71",
+      "section": "names",
+      "number": 71,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "brahmaṇyo brahmakṛd brahmā brahma brahmavivardhanaḥ",
+          "easy": "brahmaṇyo brahmakṛd brahmā brahma brahma-vivardhanaḥ",
+          "words": [
+            {
+              "name": 661,
+              "form": "brahmaṇyaḥ",
+              "parts": [
+                "brahmaṇyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 662,
+              "form": "brahmakṛt",
+              "parts": [
+                "brahma",
+                "kṛt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before b becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 663,
+              "form": "brahmā",
+              "parts": [
+                "brahmā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before b becomes d",
+              "confidence": "high"
+            },
+            {
+              "name": 664,
+              "form": "brahma",
+              "parts": [
+                "brahma"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 665,
+              "form": "brahmavivardhanaḥ",
+              "parts": [
+                "brahma",
+                "vivardhanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "brahmavid brāhmaṇo brahmī brahmajño brāhmaṇapriyaḥ",
+          "easy": "brahmavid brāhmaṇo brahmī brahmajño brāhmaṇa-priyaḥ",
+          "words": [
+            {
+              "name": 666,
+              "form": "brahmavid",
+              "parts": [
+                "brahma",
+                "vid"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 667,
+              "form": "brāhmaṇaḥ",
+              "parts": [
+                "brāhmaṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 668,
+              "form": "brahmī",
+              "parts": [
+                "brahmī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before b becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 669,
+              "form": "brahmajñaḥ",
+              "parts": [
+                "brahma",
+                "jñaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 670,
+              "form": "brāhmaṇapriyaḥ",
+              "parts": [
+                "brāhmaṇa",
+                "priyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before b becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-72",
+      "section": "names",
+      "number": 72,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mahākramo mahākarmā mahātejā mahoragaḥ",
+          "easy": "mahākramo mahākarmā mahātejā mahoragaḥ",
+          "words": [
+            {
+              "name": 671,
+              "form": "mahākramaḥ",
+              "parts": [
+                "mahā",
+                "kramaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 672,
+              "form": "mahākarmā",
+              "parts": [
+                "mahā",
+                "karmā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 673,
+              "form": "mahātejāḥ",
+              "parts": [
+                "mahā",
+                "tejāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 674,
+              "form": "mahoragaḥ",
+              "parts": [
+                "mahā",
+                "uragaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "join": "ḥ drops before m",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahākraturmahāyajvā mahāyajño mahāhaviḥ",
+          "easy": "mahākratur-mahāyajvā mahāyajño mahāhaviḥ",
+          "words": [
+            {
+              "name": 675,
+              "form": "mahākratuḥ",
+              "parts": [
+                "mahā",
+                "kratuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 676,
+              "form": "mahāyajvā",
+              "parts": [
+                "mahā",
+                "yajvā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before m becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 677,
+              "form": "mahāyajñaḥ",
+              "parts": [
+                "mahā",
+                "yajñaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 678,
+              "form": "mahāhaviḥ",
+              "parts": [
+                "mahā",
+                "haviḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-73",
+      "section": "names",
+      "number": 73,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "stavyaḥ stavapriyaḥ stotraṃ stutaḥ stotā raṇapriyaḥ",
+          "easy": "stavyaḥ stavapriyaḥ stotraṃ stutaḥ stotā raṇapriyaḥ",
+          "words": [
+            {
+              "name": 679,
+              "form": "stavyaḥ",
+              "parts": [
+                "stavyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 680,
+              "form": "stavapriyaḥ",
+              "parts": [
+                "stava",
+                "priyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 681,
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 682,
+              "form": "stutaḥ",
+              "parts": [
+                "stutaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "confidence": "high",
+              "note": "The PDF has stutaḥ, \"the praised one\". Sastry has the other reading, stutiḥ, \"the act of praise\"."
+            },
+            {
+              "name": 683,
+              "form": "stotā",
+              "parts": [
+                "stotā"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 684,
+              "form": "raṇapriyaḥ",
+              "parts": [
+                "raṇa",
+                "priyaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Open data, from Wikisource",
+              "reading": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "pūrṇaḥ pūrayitā puṇyaḥ puṇyakīrtiranāmayaḥ",
+          "easy": "pūrṇaḥ pūrayitā puṇyaḥ puṇya-kīrti-ranāmayaḥ",
+          "words": [
+            {
+              "name": 685,
+              "form": "pūrṇaḥ",
+              "parts": [
+                "pūrṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 686,
+              "form": "pūrayitā",
+              "parts": [
+                "pūrayitā"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 687,
+              "form": "puṇyaḥ",
+              "parts": [
+                "puṇyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 688,
+              "form": "puṇyakīrtiḥ",
+              "parts": [
+                "puṇya",
+                "kīrtiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 689,
+              "form": "anāmayaḥ",
+              "parts": [
+                "an",
+                "āmayaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before a becomes r",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-names-74",
+      "section": "names",
+      "number": 74,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "manojavastīrthakaro vasuretā vasupradaḥ",
+          "easy": "manojavas-tīrthakaro vasuretā vasupradaḥ",
+          "words": [
+            {
+              "name": 690,
+              "form": "manojavaḥ",
+              "parts": [
+                "manaḥ",
+                "javaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ before j becomes o"
+              ],
+              "confidence": "high"
+            },
+            {
+              "name": 691,
+              "form": "tīrthakaraḥ",
+              "parts": [
+                "tīrtha",
+                "karaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "confidence": "high"
+            },
+            {
+              "name": 692,
+              "form": "vasuretāḥ",
+              "parts": [
+                "vasu",
+                "retāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 693,
+              "form": "vasupradaḥ",
+              "parts": [
+                "vasu",
+                "pradaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before v",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vasuprado vāsudevo vasurvasumanā haviḥ",
+          "easy": "vasuprado vāsudevo vasur-vasumanā haviḥ",
+          "words": [
+            {
+              "name": 694,
+              "form": "vasupradaḥ",
+              "parts": [
+                "vasu",
+                "pradaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "high",
+              "note": "The same word as name 693, counted again with a second meaning."
+            },
+            {
+              "name": 695,
+              "form": "vāsudevaḥ",
+              "parts": [
+                "vāsudevaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "low",
+              "note": "Shown as one word, \"son of Vasudeva\", the meaning given here.",
+              "alternatives": [
+                "vāsu + devaḥ: the god who dwells in all, as the commentary explains at name 332"
+              ]
+            },
+            {
+              "name": 696,
+              "form": "vasuḥ",
+              "parts": [
+                "vasuḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "confidence": "high"
+            },
+            {
+              "name": 697,
+              "form": "vasumanāḥ",
+              "parts": [
+                "vasu",
+                "manāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before v becomes r",
+              "confidence": "high"
+            },
+            {
+              "name": 698,
+              "form": "haviḥ",
+              "parts": [
+                "haviḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before h",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

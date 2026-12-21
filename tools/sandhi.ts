@@ -78,12 +78,22 @@ export function join(first: string, second: string): Join {
   return same
 }
 
+// Changes that belong to one compound and not to every meeting of the same sounds.
+const SPECIAL: Record<string, Join> = {
+  'parame sthī': { text: 'parameṣṭhī', change: 's after e becomes ṣ, and the th after it becomes ṭh' },
+  'su senaḥ': { text: 'suṣeṇaḥ', change: 's after u becomes ṣ, and the n after it becomes ṇ' },
+  'para ayanam': { text: 'parāyaṇam', change: 'a + a becomes ā, and the r turns n into ṇ' },
+  'vācaḥ patiḥ': { text: 'vācaspatiḥ', change: 'ḥ before p becomes s in this title' },
+}
+
 /** Joins several parts and lists every change. */
 export function joinAll(parts: string[]): { text: string; changes: string[] } {
   let text = parts[0]!
   const changes: string[] = []
-  for (const part of parts.slice(1)) {
-    const joined = join(text, part)
+  for (const [i, part] of parts.slice(1).entries()) {
+    const previous = parts[i]!
+    const special = SPECIAL[`${previous} ${part}`]
+    const joined = special ? { ...special, text: text.slice(0, -previous.length) + special.text } : join(text, part)
     text = joined.text
     if (joined.change) changes.push(joined.change)
   }
