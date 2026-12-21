@@ -46,12 +46,14 @@ export function join(first: string, second: string): Join {
     if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
 
   if (isVowel(last)) {
+    if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
     if (!isVowel(next)) return same
     const merged = joinVowels(last, next)
     return make(merged, '', `${last} + ${next} becomes ${merged}`)
   }
 
   if (last === 'ḥ') {
+    if (first === 'saḥ' && isConsonant(next)) return { text: `sa${second}`, change: 'saḥ loses its ḥ before a consonant' }
     if (HARD.has(next)) {
       const hiss = next === 't' || next === 'th' ? 's' : next === 'c' || next === 'ch' ? 'ś' : null
       return hiss ? make(hiss, next, `ḥ before ${next} becomes ${hiss}`) : same
