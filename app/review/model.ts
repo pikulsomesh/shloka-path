@@ -27,6 +27,9 @@ export interface Content<V extends Verse = Verse> {
   comparisons: Comparison[]
 }
 
+/** A remade recording keeps its name, so its address carries its contents. The browser then never replays the old one. */
+export const soundPath = ({ src, sha256 }: { src: string; sha256?: string }): string => (sha256 ? `${src}?v=${sha256.slice(0, 8)}` : src)
+
 export type Meaning = Pick<Word, 'form' | 'parts'>
 /** A line by its place in the verse, counted from 1, or the line that says who speaks. */
 export type LineKey = `${number}` | 'speaker'
