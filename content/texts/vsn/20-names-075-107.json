@@ -205,19 +205,24 @@
               "name": 711,
               "form": "analaḥ",
               "parts": [
-                "analaḥ"
+                "an",
+                "alaḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ + a becomes o, and the a falls silent",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "Split to fit the meaning given, the unlimited. Undivided, analaḥ is the ordinary word for fire.",
+              "alternatives": [
+                "analaḥ, undivided: fire"
+              ]
             }
           ]
         },
         {
           "printed": "darpahā darpado’dṛpto durdharo’thāparājitaḥ",
-          "easy": "darpahā darpado-’dṛpto durdharo-’thāpa-rājitaḥ",
+          "easy": "darpahā darpado-’dṛpto durdharo’thā-parājitaḥ",
           "words": [
             {
               "name": 712,
@@ -382,7 +387,8 @@
               "name": 721,
               "form": "anekamūrtiḥ",
               "parts": [
-                "aneka",
+                "an",
+                "eka",
                 "mūrtiḥ"
               ],
               "at": [
@@ -540,7 +546,8 @@
               "form": "padamanuttamam",
               "parts": [
                 "padam",
-                "anuttamam"
+                "an",
+                "uttamam"
               ],
               "at": [
                 6
@@ -1027,7 +1034,7 @@
               ],
               "join": "aḥ before v becomes o",
               "confidence": "low",
-              "note": "The line sounds the same for vyagraḥ and avyagraḥ. The PDF and Sastry have vyagraḥ. The Critical Edition prints avyagraḥ (unruffled).",
+              "note": "The meaning given, indestructible, may come from vi + agra (without end), which would support vyagraḥ. That derivation is our inference. The line sounds the same for vyagraḥ and avyagraḥ. The PDF and Sastry have vyagraḥ. The Critical Edition prints avyagraḥ (unruffled).",
               "alternatives": [
                 "avyagraḥ"
               ]
@@ -1642,7 +1649,7 @@
       "lines": [
         {
           "printed": "suvarṇabindurakṣobhyaḥ sarvavāgīśvareśvaraḥ",
-          "easy": "suvarṇa-bindu-rakṣobhyaḥ sarva-vāgīśva-reśvaraḥ",
+          "easy": "suvarṇa-bindu-rakṣobhyaḥ sarva-vāgīśvare-śvaraḥ",
           "words": [
             {
               "name": 800,
@@ -1654,7 +1661,11 @@
               "at": [
                 0
               ],
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "Split as in the main meaning, limbs radiant like gold. The commentary also takes it as the one whose mantra has the auspicious letter (su + varṇa) and the bindu.",
+              "alternatives": [
+                "su + varṇa + binduḥ"
+              ]
             },
             {
               "name": 801,
@@ -1877,9 +1888,10 @@
                 "a + ā becomes ā"
               ],
               "confidence": "low",
-              "note": "The PDF and Sastry have amṛtāśaḥ, drinker of nectar. The open source verse and the Critical Edition print amṛtāṃśaḥ, which splits as amṛta + aṃśaḥ.",
+              "note": "The commentary also takes it as amṛta + āśā, the one whose desire is for immortality. The PDF and Sastry have amṛtāśaḥ, drinker of nectar. The open source verse and the Critical Edition print amṛtāṃśaḥ, which splits as amṛta + aṃśaḥ.",
               "alternatives": [
-                "amṛta + aṃśaḥ"
+                "amṛta + aṃśaḥ",
+                "amṛta + āśā (desire)"
               ]
             },
             {
@@ -2023,7 +2035,11 @@
               "at": [
                 0
               ],
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "Left whole, as the ordinary word for the banyan. The meanings given, above all and controlling all beings, rest on nyak + rodhaḥ.",
+              "alternatives": [
+                "nyak + rodhaḥ"
+              ]
             },
             {
               "name": 823,
@@ -2036,7 +2052,10 @@
               ],
               "join": "aḥ + u becomes o here, against the usual rule",
               "confidence": "medium",
-              "note": "The join is irregular. By the usual rule nyagrodhaḥ + udumbaraḥ would give nyagrodha udumbaraḥ. The open source text prints a dropped-vowel mark (nyagrodho’dumbaro), but the name is still udumbaraḥ."
+              "note": "The join is irregular. By the usual rule nyagrodhaḥ + udumbaraḥ would give nyagrodha udumbaraḥ. The open source text prints a dropped-vowel mark (nyagrodho’dumbaro), but the name is still udumbaraḥ. The meaning given, transcending the ether, rests on ut + ambara.",
+              "alternatives": [
+                "ut + ambara"
+              ]
             },
             {
               "name": 824,
@@ -2048,7 +2067,11 @@
                 0
               ],
               "join": "aḥ + a becomes o, and the a falls silent",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "Left whole, as the ordinary word for the sacred fig tree. The commentary's sense, uncertain of tomorrow, rests on a + śvas (tomorrow) + a form of sthā (to stay).",
+              "alternatives": [
+                "a + śvas + stha"
+              ]
             },
             {
               "name": 825,
@@ -3008,7 +3031,8 @@
               "name": 886,
               "form": "ananta",
               "parts": [
-                "ananta"
+                "an",
+                "anta"
               ],
               "at": [
                 0
@@ -3736,7 +3760,8 @@
               "name": 932,
               "form": "anantarūpaḥ",
               "parts": [
-                "ananta",
+                "an",
+                "anta",
                 "rūpaḥ"
               ],
               "at": [
@@ -3748,7 +3773,8 @@
               "name": 933,
               "form": "anantaśrīḥ",
               "parts": [
-                "ananta",
+                "an",
+                "anta",
                 "śrīḥ"
               ],
               "at": [

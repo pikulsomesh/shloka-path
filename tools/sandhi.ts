@@ -15,7 +15,17 @@ const HARD = new Set('k kh c ch ṭ ṭh t th p ph ś ṣ s'.split(' '))
 const NASAL = new Set('ṅ ñ ṇ n m'.split(' '))
 
 // Pairs that the text joins in its own way: [first, second, joined, what happens].
-const IRREGULAR = [['nyagrodhaḥ', 'udumbaraḥ', 'nyagrodhodumbaraḥ', 'aḥ + u becomes o here, against the usual rule']] as const
+const IRREGULAR = [
+  ['nyagrodhaḥ', 'udumbaraḥ', 'nyagrodhodumbaraḥ', 'aḥ + u becomes o here, against the usual rule'],
+  // vartata idam would be regular. The metre merges the vowels a second time.
+  ['vartate', 'idam', 'vartatedam', 'e + i becomes e (irregular)'],
+  // The refrain pauses before om, so u does not become v.
+  ['bhirakṣatu', 'om', 'bhirakṣatuom', 'u stays before om, because of the pause'],
+  // śiraūru would be regular.
+  ['śiras', 'ūru', 'śiroru', 'as + ū becomes o (irregular)'],
+] as const
+/** Words whose ḥ stands for an older r, which returns before a soft sound. */
+const HIDDEN_R = /punaḥ$/
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 
@@ -48,6 +58,8 @@ export function join(first: string, second: string): Join {
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
     if (!isVowel(next)) return same
+    if (last === 'e' && next !== 'a') return make('a', next, `e before ${next} becomes a`)
+    if (last === 'au') return make('āv', next, `au before ${next} becomes āv`)
     const merged = joinVowels(last, next)
     return make(merged, '', `${last} + ${next} becomes ${merged}`)
   }
@@ -60,6 +72,8 @@ export function join(first: string, second: string): Join {
     }
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
+    if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
+    if ((first === 'eṣaḥ' || first === 'saḥ') && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
@@ -69,6 +83,16 @@ export function join(first: string, second: string): Join {
     if (next === 'r') throw new Error(`No rule for ${first} + ${second}`)
     return make('r', next, `ḥ before ${next} becomes r`)
   }
+
+  // Stems in -as, -us and -is inside a compound, such as tapas and dhanus, and r before a hiss, as in antar.
+  if (last === 's' && isConsonant(next) && next !== 't' && next !== 'th') {
+    if (isSoft(next) && before === 'a') return { text: a.slice(0, -2).join('') + 'o' + second, change: `as before ${next} becomes o` }
+    if (isSoft(next)) return make('r', next, `s before ${next} becomes r`)
+    if (next === 's') return make('ḥ', next, 's before s becomes ḥ')
+    if (before !== 'a' && 'k kh p ph'.split(' ').includes(next)) return make('ṣ', next, `s before ${next} becomes ṣ`)
+    throw new Error(`No rule for ${first} + ${second}`)
+  }
+  if (last === 'r' && next === 's') return make('ḥ', next, 'r before s becomes ḥ')
 
   if (last === 'm') return isVowel(next) ? same : make('ṃ', next, `m before ${next} becomes ṃ`)
 
@@ -82,7 +106,8 @@ export function join(first: string, second: string): Join {
   if (soft) return isSoft(next) ? make(soft, next, `${last} before ${next} becomes ${soft}`) : same
   const plain = PLAIN[last]
   if (plain && isConsonant(next)) return make(plain, next, `${last} before ${next} becomes ${plain}`)
-  if (last === 'n' && (next === 'c' || next === 'ch' || next === 't')) throw new Error(`No rule for ${first} + ${second}`)
+  if (last === 'n' && (next === 'c' || next === 'ch')) return make('ṃś', next, `n before ${next} becomes ṃś`)
+  if (last === 'n' && next === 't') throw new Error(`No rule for ${first} + ${second}`)
   return same
 }
 
@@ -109,8 +134,8 @@ export function joinAll(parts: string[]): { text: string; changes: string[] } {
 }
 
 /**
- * Removes spaces and hyphens, and treats ṃ and a nasal of the same class as one spelling. The mark in damayitā’damaḥ
- * is dropped too: after ā it only shows which vowels merged.
+ * Removes spaces and hyphens, and treats ṃ and a nasal of the same class as one spelling. So is a final m that is printed
+ * ṃ because the next line starts with a consonant, and an avagraha that only marks a merged ā, as in vā’pi.
  */
 export const comparable = (text: string): string =>
-  text.replace(/[\s-]|(?<=ā)’/g, '').replace(/ṅ(?=[kg])|ñ(?=[cj])|ṇ(?=[ṭḍ])|n(?=[td])|m(?=[pb])/g, 'ṃ')
+  text.replace(/[\s-]/g, '').replace(/ā’+/g, 'ā').replace(/m$/, 'ṃ').replace(/ṅ(?=[kg])|ñ(?=[cj])|ṇ(?=[ṭḍ])|n(?=[td])|m(?=[pb])/g, 'ṃ')
