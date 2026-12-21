@@ -1,6 +1,7 @@
 <script lang="ts">
   import { dayOf } from './days'
   import { FormatError, parseProgress } from './format'
+  import { noteExport } from './progress.svelte'
   import type { ProgressStore } from './store'
 
   let { store }: { store: ProgressStore } = $props()
@@ -24,12 +25,14 @@
 
   const exportFile = () =>
     attempt(async () => {
-      const name = `shloka-path-progress-${dayOf(Date.now())}.json`
+      const now = Date.now()
+      const name = `shloka-path-progress-${dayOf(now)}.json`
       const url = URL.createObjectURL(new Blob([JSON.stringify(await store.read())], { type: 'application/json' }))
       const link = document.createElement('a')
       link.href = url
       link.download = name
       link.click()
+      noteExport(now)
       setTimeout(() => URL.revokeObjectURL(url), 60_000)
       return `Your progress was sent to your downloads as ${name}.`
     }, 'Your progress could not be exported. Try again.')

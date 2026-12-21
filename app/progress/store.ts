@@ -54,6 +54,13 @@ function openDatabase(name: string): Promise<IDBDatabase> {
 /** IndexedDB refuses the reactive objects that Svelte components pass around, so it is given plain copies. */
 const plain = <T>(value: T): T => JSON.parse(JSON.stringify(value))
 
+/** Fills in what the store adds to an event. */
+export function stamp(event: NewEvent, clearedAt: number): ProgressEvent {
+  const now = Date.now()
+  // A clock that runs behind must not put a new event among the deleted ones.
+  return { ...event, id: crypto.randomUUID(), at: Math.max(now, clearedAt + 1), day: dayOf(now) }
+}
+
 async function readAll(transaction: IDBTransaction): Promise<SavedProgress> {
   const settings = transaction.objectStore('settings')
   const [clearedAt, events, keys, values] = await Promise.all([
@@ -159,10 +166,7 @@ export async function openStore(name = 'shloka-path'): Promise<ProgressStore> {
     addEvent: (event) =>
       write(async (transaction) => {
         const clearedAt = await finished<number | undefined>(transaction.objectStore('meta').get('clearedAt'))
-        const now = Date.now()
-        // A clock that runs behind must not put a new event among the deleted ones.
-        const at = Math.max(now, (clearedAt ?? 0) + 1)
-        const saved = plain({ ...event, id: crypto.randomUUID(), at, day: dayOf(now) }) as ProgressEvent
+        const saved = plain(stamp(event, clearedAt ?? 0))
         await finished(transaction.objectStore('events').add(saved))
         return saved
       }),

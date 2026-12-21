@@ -1,0 +1,79 @@
+<script lang="ts">
+  import type { Rating, WordKey } from './format'
+  import type { PathWord } from './path'
+  import { show } from './show.svelte'
+
+  let { words = [], save }: {
+    /** The words to choose from when a try was not easy. With none, a rating is saved at once. */
+    words?: PathWord[]
+    save: (rating: Rating, words: WordKey[]) => Promise<void>
+  } = $props()
+
+  const choices: { rating: Rating; label: string }[] = [
+    { rating: 'easy', label: 'Easy' },
+    { rating: 'shaky', label: 'Shaky' },
+    { rating: 'missed', label: 'Missed' },
+  ]
+
+  let rating = $state<Rating>()
+  let hard = $state<WordKey[]>([])
+  let busy = $state(false)
+  let failed = $state(false)
+
+  async function finish(value: Rating) {
+    busy = true
+    failed = false
+    try {
+      await save(value, value === 'easy' ? [] : hard)
+      rating = undefined
+      hard = []
+    } catch {
+      failed = true
+    } finally {
+      busy = false
+    }
+  }
+
+  function choose(value: Rating) {
+    rating = value
+    if (value === 'easy' || words.length === 0) void finish(value)
+  }
+
+  const toggle = (key: WordKey) => {
+    hard = hard.includes(key) ? hard.filter((each) => each !== key) : [...hard, key]
+  }
+</script>
+
+<div role="group" aria-labelledby="rate-question">
+  <p id="rate-question" class="question">How did it go?</p>
+  <div class="row">
+    {#each choices as choice (choice.rating)}
+      <button type="button" class="button" aria-pressed={rating === choice.rating} disabled={busy} onclick={() => choose(choice.rating)}>
+        {choice.label}
+      </button>
+    {/each}
+  </div>
+</div>
+
+{#if rating && rating !== 'easy' && words.length > 0}
+  <div role="group" aria-labelledby="hard-question">
+    <p id="hard-question" class="question">Which words were difficult? They will come back for review.</p>
+    <div class="row">
+      {#each words as word (word.key)}
+        <button type="button" class={['button', 'word', show.script === 'devanagari' && 'deva']} lang={show.lang}
+          aria-pressed={hard.includes(word.key)} disabled={busy} onclick={() => toggle(word.key)}>{show.text(word.printed)}</button>
+      {/each}
+    </div>
+    <button type="button" class="button main" disabled={busy} onclick={() => rating && finish(rating)}>
+      {hard.length > 0 ? 'Save and go on' : 'Go on without choosing'}
+    </button>
+  </div>
+{/if}
+{#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+
+<style>
+  .question { margin: 1.25rem 0 0.6rem; font-weight: 600; }
+  .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
+  .word { font: 1.15rem/1.4 var(--verse); overflow-wrap: anywhere; }
+  .deva { font-family: var(--deva); }
+</style>
