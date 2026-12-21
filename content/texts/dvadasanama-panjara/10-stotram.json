@@ -1,0 +1,1246 @@
+{
+  "section": "stotram",
+  "title": "Śrī Dvādaśanāma-pañjara Stotram",
+  "verses": [
+    {
+      "id": "dvadasanama-panjara-1",
+      "section": "stotram",
+      "number": 1,
+      "metre": "anushtubh",
+      "meaning": "May Keśava, bearer of the discus, shining like gold, protect me in the east, and Nārāyaṇa, bearer of the conch, like a dark blue rain cloud, in the west.",
+      "lines": [
+        {
+          "printed": "purastāt keśavaḥ pātu cakrī jāmbūnadaprabhaḥ",
+          "easy": "purastāt keśavaḥ pātu cakrī jāmbū-nada-prabhaḥ",
+          "words": [
+            {
+              "form": "purastāt",
+              "parts": [
+                "purastāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in front, in the east",
+              "confidence": "medium",
+              "note": "The word means both \"in front\" and \"in the east\"."
+            },
+            {
+              "form": "keśavaḥ",
+              "parts": [
+                "keśavaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Keśava",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "cakrī",
+              "parts": [
+                "cakrī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "bearer of the discus",
+              "confidence": "high"
+            },
+            {
+              "form": "jāmbūnadaprabhaḥ",
+              "parts": [
+                "jāmbūnada",
+                "prabhaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "shining like gold",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paścānnārāyaṇaḥ śaṅkhī nīlajīmūtasannibhaḥ",
+          "easy": "paścān-nārāyaṇaḥ śaṅkhī nīla-jīmūta-sannibhaḥ",
+          "words": [
+            {
+              "form": "paścāt",
+              "parts": [
+                "paścāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "behind, in the west",
+              "confidence": "medium",
+              "note": "The word means both \"behind\" and \"in the west\"."
+            },
+            {
+              "form": "nārāyaṇaḥ",
+              "parts": [
+                "nārāyaṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhī",
+              "parts": [
+                "śaṅkhī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bearer of the conch",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlajīmūtasannibhaḥ",
+              "parts": [
+                "nīla",
+                "jīmūta",
+                "sannibhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "like a dark blue rain cloud",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-2",
+      "section": "stotram",
+      "number": 2,
+      "metre": "anushtubh",
+      "meaning": "May Mādhava, bearer of the mace, dark as a blue lotus petal, protect me above, and Govinda, the great one, bearer of the bow, bright as the moon, on the southern side.",
+      "lines": [
+        {
+          "printed": "indīvaradalaśyāmo mādhavordhvaṃ gadādharaḥ",
+          "easy": "indīvara-dala-śyāmo mādhavordhvaṃ gadā-dharaḥ",
+          "words": [
+            {
+              "form": "indīvaradalaśyāmaḥ",
+              "parts": [
+                "indīvara",
+                "dala",
+                "śyāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dark as a blue lotus petal",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhavordhvam",
+              "parts": [
+                "mādhava",
+                "ūrdhvam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ū becomes o"
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "Mādhava, above",
+              "confidence": "medium",
+              "note": "Two words, mādhavaḥ and ūrdhvam. Regular sandhi stops at \"mādhava ūrdhvam\". Joining them again as \"mādhavordhvam\" is irregular, but both sources have it and the metre needs it."
+            },
+            {
+              "form": "gadādharaḥ",
+              "parts": [
+                "gadā",
+                "dharaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "bearer of the mace",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "govindo dakṣiṇe pārśve dhanvī candraprabho mahān",
+          "easy": "govindo dakṣiṇe pārśve dhanvī candra-prabho mahān",
+          "words": [
+            {
+              "form": "govindaḥ",
+              "parts": [
+                "go",
+                "vindaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "dakṣiṇe",
+              "parts": [
+                "dakṣiṇe"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "southern, right",
+              "confidence": "medium",
+              "note": "The word means both \"right\" and \"southern\". The other directions in the hymn favour \"southern\"."
+            },
+            {
+              "form": "pārśve",
+              "parts": [
+                "pārśve"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the side",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanvī",
+              "parts": [
+                "dhanvī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "bearer of the bow",
+              "confidence": "high"
+            },
+            {
+              "form": "candraprabhaḥ",
+              "parts": [
+                "candra",
+                "prabhaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "bright as the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "mahān",
+              "parts": [
+                "mahān"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "great",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-3",
+      "section": "stotram",
+      "number": 3,
+      "metre": "anushtubh",
+      "meaning": "May Viṣṇu, bearer of the plough, coloured like the filaments of a lotus, protect me in the north, and Madhusūdana, bearer of the pestle, like a lotus, in the south-east.",
+      "lines": [
+        {
+          "printed": "uttare halabhṛdviṣṇuḥ padmakiñjalkasannibhaḥ",
+          "easy": "uttare halabhṛd-viṣṇuḥ padma-kiñjalka-sannibhaḥ",
+          "words": [
+            {
+              "form": "uttare",
+              "parts": [
+                "uttare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the north",
+              "confidence": "high"
+            },
+            {
+              "form": "halabhṛt",
+              "parts": [
+                "hala",
+                "bhṛt"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bearer of the plough",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuḥ",
+              "parts": [
+                "viṣṇuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before v becomes d",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "padmakiñjalkasannibhaḥ",
+              "parts": [
+                "padma",
+                "kiñjalka",
+                "sannibhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "like lotus filaments",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "āgneyyāmaravindābho musalī madhusūdanaḥ",
+          "easy": "āgneyyā-mara-vindābho musalī madhu-sūdanaḥ",
+          "words": [
+            {
+              "form": "āgneyyām",
+              "parts": [
+                "āgneyyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the south-east, the direction of Agni",
+              "confidence": "high"
+            },
+            {
+              "form": "aravindābhaḥ",
+              "parts": [
+                "aravinda",
+                "ābhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "like a lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "musalī",
+              "parts": [
+                "musalī"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "bearer of the pestle",
+              "confidence": "high"
+            },
+            {
+              "form": "madhusūdanaḥ",
+              "parts": [
+                "madhu",
+                "sūdanaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Madhusūdana, slayer of Madhu",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-4",
+      "section": "stotram",
+      "number": 4,
+      "metre": "anushtubh",
+      "meaning": "May Trivikrama, sword in hand, blazing like fire, protect me in the south-west, and Vāmana, bearer of the thunderbolt, radiant as the young sun, in the north-west.",
+      "lines": [
+        {
+          "printed": "trivikramaḥ khaḍgapāṇirnirṛtyāṃ jvalanaprabhaḥ",
+          "easy": "trivikramaḥ khaḍga-pāṇir-nirṛtyāṃ jvalana-prabhaḥ",
+          "words": [
+            {
+              "form": "trivikramaḥ",
+              "parts": [
+                "tri",
+                "vikramaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Trivikrama, of the three strides",
+              "confidence": "high"
+            },
+            {
+              "form": "khaḍgapāṇiḥ",
+              "parts": [
+                "khaḍga",
+                "pāṇiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sword in hand",
+              "confidence": "high"
+            },
+            {
+              "form": "nirṛtyām",
+              "parts": [
+                "nirṛtyām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "in the south-west, the direction of Nirṛti",
+              "confidence": "high"
+            },
+            {
+              "form": "jvalanaprabhaḥ",
+              "parts": [
+                "jvalana",
+                "prabhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "blazing like fire",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vāyavyāṃ vāmano vajrī taruṇādityadīptimān",
+          "easy": "vāyavyāṃ vāmano vajrī taruṇā-ditya-dīptimān",
+          "words": [
+            {
+              "form": "vāyavyām",
+              "parts": [
+                "vāyavyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the north-west, the direction of Vāyu",
+              "confidence": "high"
+            },
+            {
+              "form": "vāmanaḥ",
+              "parts": [
+                "vāmanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Vāmana",
+              "confidence": "high"
+            },
+            {
+              "form": "vajrī",
+              "parts": [
+                "vajrī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "bearer of the thunderbolt",
+              "confidence": "high"
+            },
+            {
+              "form": "taruṇādityadīptimān",
+              "parts": [
+                "taruṇa",
+                "āditya",
+                "dīptimān"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "radiant as the young sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-5",
+      "section": "stotram",
+      "number": 5,
+      "metre": "anushtubh",
+      "meaning": "May Śrīdhara, armed with the spear, like a white lotus, protect me in the north-east, and Hṛṣīkeśa, bearer of the hammer, bright as lightning, in the direction below.",
+      "lines": [
+        {
+          "printed": "aiśānyāṃ puṇḍarīkābhaḥ śrīdharaḥ paṭṭasāyudhaḥ",
+          "easy": "aiśānyāṃ puṇḍarī-kābhaḥ śrīdharaḥ paṭṭasā-yudhaḥ",
+          "words": [
+            {
+              "form": "aiśānyām",
+              "parts": [
+                "aiśānyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the north-east, the direction of Īśāna",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇḍarīkābhaḥ",
+              "parts": [
+                "puṇḍarīka",
+                "ābhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "like a white lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdharaḥ",
+              "parts": [
+                "śrī",
+                "dharaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Śrīdhara",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭṭasāyudhaḥ",
+              "parts": [
+                "paṭṭasa",
+                "āyudhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "armed with the paṭṭasa, a sharp-edged spear",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vidyutprabho hṛṣīkeśo hyavācyāṃ diśi mudgarī",
+          "easy": "vidyut-prabho hṛṣīkeśo hyavācyāṃ diśi mudgarī",
+          "words": [
+            {
+              "form": "vidyutprabhaḥ",
+              "parts": [
+                "vidyut",
+                "prabhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bright as lightning",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛṣīkeśaḥ",
+              "parts": [
+                "hṛṣīka",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "Hṛṣīkeśa, lord of the senses",
+              "confidence": "medium",
+              "note": "The usual split is hṛṣīka, \"senses\", and īśa, \"lord\".",
+              "alternatives": [
+                "hṛṣī + keśa: he whose rays, as sun and moon, delight the world"
+              ]
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "avācyām",
+              "parts": [
+                "avācyām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "below",
+              "confidence": "medium",
+              "note": "avācī can mean \"downward\" or \"southern\". Govinda already guards the south, so \"below\" is chosen."
+            },
+            {
+              "form": "diśi",
+              "parts": [
+                "diśi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "in the direction",
+              "confidence": "high"
+            },
+            {
+              "form": "mudgarī",
+              "parts": [
+                "mudgarī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "bearer of the hammer",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "V. Sadagopan, AV089, in brackets",
+              "reading": "vidyutprabho hṛṣīkeśaḥ sa bāhyāṃ diśi mudgarī",
+              "note": "\"In the outer direction\". The source gives only \"sa bāhyāṃ diśi\" as the alternative, so the rest of the line is filled in here."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-6",
+      "section": "stotram",
+      "number": 6,
+      "metre": "anushtubh",
+      "meaning": "Padmanābha dwells in the lotus of my heart, bright as a thousand suns, bearing every weapon, having every power, knowing everything, facing every direction.",
+      "lines": [
+        {
+          "printed": "hṛtpadme padmanābho me sahasrārkasamaprabhaḥ",
+          "easy": "hṛt-padme padma-nābho me sahasrārka-sama-prabhaḥ",
+          "words": [
+            {
+              "form": "hṛtpadme",
+              "parts": [
+                "hṛt",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the lotus of the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "padmanābhaḥ",
+              "parts": [
+                "padma",
+                "nābhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Padmanābha, from whose navel a lotus rises",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasrārkasamaprabhaḥ",
+              "parts": [
+                "sahasra",
+                "arka",
+                "sama",
+                "prabhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "bright as a thousand suns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvāyudhaḥ sarvaśaktiḥ sarvajñaḥ sarvatomukhaḥ",
+          "easy": "sarvāyudhaḥ sarva-śaktiḥ sarvajñaḥ sarvato-mukhaḥ",
+          "words": [
+            {
+              "form": "sarvāyudhaḥ",
+              "parts": [
+                "sarva",
+                "āyudhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "bearing every weapon",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaśaktiḥ",
+              "parts": [
+                "sarva",
+                "śaktiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having every power",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvajñaḥ",
+              "parts": [
+                "sarva",
+                "jñaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "knowing everything",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvatomukhaḥ",
+              "parts": [
+                "sarvataḥ",
+                "mukhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "aḥ before m becomes o"
+              ],
+              "meaning": "facing every direction",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-7",
+      "section": "stotram",
+      "number": 7,
+      "metre": "anushtubh",
+      "meaning": "Dāmodara, red as the indragopa insect, noose in hand, never defeated, stands pervading my body outside and within.",
+      "lines": [
+        {
+          "printed": "indragopakasaṅkāśaḥ pāśahasto’parājitaḥ",
+          "easy": "indra-gopaka-saṅkāśaḥ pāśa-hasto-’parājitaḥ",
+          "words": [
+            {
+              "form": "indragopakasaṅkāśaḥ",
+              "parts": [
+                "indragopaka",
+                "saṅkāśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "like the indragopa, a bright red insect",
+              "confidence": "high"
+            },
+            {
+              "form": "pāśahastaḥ",
+              "parts": [
+                "pāśa",
+                "hastaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "noose in hand",
+              "confidence": "high"
+            },
+            {
+              "form": "aparājitaḥ",
+              "parts": [
+                "aparājitaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "undefeated",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "V. Sadagopan, AV089",
+              "reading": "indrakopakasaṅkāśaḥ pāśahasto’parājitaḥ",
+              "note": "Probably a spelling slip. The indragopa is a red insect."
+            }
+          ]
+        },
+        {
+          "printed": "sa bāhyābhyantaraṃ dehaṃ vyāpya dāmodaraḥ sthitaḥ",
+          "easy": "sa bāhyā-bhyantaraṃ dehaṃ vyāpya dāmodaraḥ sthitaḥ",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he",
+              "confidence": "medium",
+              "note": "See bāhyābhyantaram for the other division."
+            },
+            {
+              "form": "bāhyābhyantaram",
+              "parts": [
+                "bāhya",
+                "abhyantaram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "outside and inside",
+              "confidence": "medium",
+              "note": "The last part may also be ābhyantaram, \"inner\", with the same sense.",
+              "alternatives": [
+                "sabāhyābhyantaram, one word: \"the body together with its outside and inside\""
+              ]
+            },
+            {
+              "form": "deham",
+              "parts": [
+                "deham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the body",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāpya",
+              "parts": [
+                "vyāpya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "having pervaded",
+              "confidence": "high"
+            },
+            {
+              "form": "dāmodaraḥ",
+              "parts": [
+                "dāma",
+                "udaraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "Dāmodara, bound with a cord at the waist",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitaḥ",
+              "parts": [
+                "sthitaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "stands",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-8",
+      "section": "stotram",
+      "number": 8,
+      "metre": "anushtubh",
+      "meaning": "So I have entered the cage of the twelve names, without a gap on any side. No fear of any kind is mine at any time. There is no fear at any time.",
+      "lines": [
+        {
+          "printed": "evaṃ sarvatra macchidraṃ nāmadvādaśapañjaram",
+          "easy": "evaṃ sarvatra macchidraṃ nāma-dvādaśa-pañjaram",
+          "words": [
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvatra",
+              "parts": [
+                "sarvatra"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "on every side",
+              "confidence": "medium",
+              "note": "Its division from the next word is uncertain. See macchidram."
+            },
+            {
+              "form": "macchidram",
+              "parts": [
+                "m",
+                "acchidram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "without a gap",
+              "confidence": "low",
+              "note": "Both sources have an m here that ordinary grammar does not explain. It is taken as a sound that only fills the gap between two vowels.",
+              "alternatives": [
+                "sarvatram + acchidram: the m belongs to an irregular form of sarvatra",
+                "mat + chidram, \"my weak point\", which fits the sentence poorly"
+              ]
+            },
+            {
+              "form": "nāmadvādaśapañjaram",
+              "parts": [
+                "nāma",
+                "dvādaśa",
+                "pañjaram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the cage of the twelve names",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "praviṣṭo’haṃ na me kiñcidbhayamasti kadācana",
+          "easy": "praviṣṭo’haṃ na me kiñcid-bhaya-masti kadācana",
+          "words": [
+            {
+              "form": "praviṣṭaḥ",
+              "parts": [
+                "praviṣṭaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "entered",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of me, mine",
+              "confidence": "high"
+            },
+            {
+              "form": "kiñcit",
+              "parts": [
+                "kiñcit"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "any",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayam",
+              "parts": [
+                "bhayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before bh becomes d",
+              "meaning": "fear",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "kadācana",
+              "parts": [
+                "kadācana"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "at any time",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhayaṃ nāsti kadācana",
+          "easy": "bhayaṃ nāsti kadācana",
+          "words": [
+            {
+              "form": "bhayam",
+              "parts": [
+                "bhayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fear",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "kadācana",
+              "parts": [
+                "kadācana"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "at any time",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "dvadasanama-panjara-8-refrain",
+      "section": "stotram",
+      "metre": "prose",
+      "meaning": "Oṃ, homage.",
+      "lines": [
+        {
+          "printed": "oṃ nama iti",
+          "easy": "oṃ nama iti",
+          "words": [
+            {
+              "form": "oṃ",
+              "parts": [
+                "oṃ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Oṃ",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "homage",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "thus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
