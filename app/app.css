@@ -76,6 +76,7 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 
 /* A block that stands apart from the page. */
 .card {
+  max-width: none;
   margin: 1rem 0;
   padding: 1.1rem 1.25rem;
   border: 1px solid var(--line);
