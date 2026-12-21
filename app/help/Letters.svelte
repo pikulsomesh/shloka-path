@@ -47,7 +47,7 @@
   tr { border-top: 1px solid var(--line); }
   th, td { padding: 0.55rem 0; text-align: left; vertical-align: baseline; }
   tbody th { width: 6rem; font-weight: 400; white-space: nowrap; }
-  .roman { display: inline-block; min-width: 2.2rem; font: 700 1.35rem var(--verse); color: var(--mark); }
+  .roman { display: inline-block; min-width: 2.2rem; font: 700 1.35rem var(--verse); color: var(--accent); }
   .deva { font: 1.2rem var(--deva); color: var(--muted); }
   .example { display: block; font: 1.15rem var(--verse); }
   [data-script='devanagari'] .example { font-family: var(--deva); }

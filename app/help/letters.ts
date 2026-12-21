@@ -41,7 +41,7 @@ export const letterGroups: LetterGroup[] = [
   {
     title: 'After a vowel',
     letters: [
-      { letter: 'ṃ', say: 'a hum through the nose. Before a consonant it moves to where that consonant is made, so saṃbhavo sounds like “sambhavo”', example: 'viśvaṃ' },
+      { letter: 'ṃ', say: 'a hum through the nose. Before a consonant it moves to where that consonant is made, so saṃbhavo sounds like “sambhavo”. A final m is written this way before a consonant, which is so common that it is not shaded', example: 'viśvaṃ' },
       { letter: 'ḥ', say: 'a breath of h. At the end of a line many reciters add a faint echo of the vowel: gatiḥ sounds like “gatihi”', example: 'gatiḥ' },
     ],
   },
