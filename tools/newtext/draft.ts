@@ -192,7 +192,7 @@ export function draftText(id: string, source: string, lexicon: Lexicon, nextOrde
   const report = [
     `## Draft of ${info.title}`,
     '',
-    `Read as ${scheme}. ${counts.verses} verses, ${counts.prose} prose lines, ${counts.words} words. Everything is marked unreviewed.`,
+    `Read as ${scheme}. Verses: ${counts.verses}. Prose lines: ${counts.prose}. Words: ${counts.words}. Everything is marked unreviewed.`,
     '',
     ...list('Must be fixed before this can merge', mustFix),
     ...list('Letters to check', warnings),

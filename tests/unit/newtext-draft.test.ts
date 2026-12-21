@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { TIMED_METRES, fitsMetre } from '../../app/lib/metre'
 import { countSyllables, toDevanagari } from '../../app/lib/sanskrit'
@@ -100,4 +101,12 @@ test.for(texts)('$id: drafting it again gives the same lines and metres', ({ ver
 test('verses in a timed metre have the right length', () => {
   for (const verse of texts.flatMap((text) => text.verses).filter((verse) => TIMED_METRES.has(verse.metre) && !verse.metreNote))
     expect(identifyMetre(verse.lines.map((line) => line.printed)), verse.id).toMatchObject({ id: verse.metre, issues: [] })
+})
+
+test('the template drafts cleanly, and the link in the guide opens the same template', () => {
+  const read = (path: string) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8')
+  const template = read('texts/_template.txt')
+  const { report } = draftText('test', template, lexicon, 1)
+  expect(report).not.toMatch(/Must be fixed|Letters to check|usual rules/)
+  expect(read('docs/adding-a-text.md')).toContain(`&value=${encodeURIComponent(template)})`)
 })

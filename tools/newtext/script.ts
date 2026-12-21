@@ -115,6 +115,8 @@ function warnIfMerged(before: string, after: string, warn: Warn): void {
 function readDevanagari(line: string, warn: Warn): string {
   // NFD splits every nukta letter into a plain letter and a dot.
   const chars = [...line.normalize('NFD')]
+  const latin = line.match(/[a-z]+/gi)
+  if (latin) warn(`Latin letters in a Devanagari text: ${latin.join(' ')}`)
   let out = ''
   for (let i = 0; i < chars.length; i++) {
     const c = chars[i]
@@ -148,7 +150,6 @@ function readDevanagari(line: string, warn: Warn): string {
       warn('a special visarga (before k or p) was read as plain ḥ')
       out += 'ḥ'
     } else {
-      if (/[a-z]/i.test(c)) warn(`Latin letter "${c}" in a Devanagari text`)
       if (c === ':' && /\p{L}$/u.test(out)) warn('":" right after a letter, perhaps meant as visarga')
       out += MARKS[c] ?? c
     }

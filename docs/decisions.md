@@ -22,5 +22,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | A new text is one plain file in `texts/`, which a job turns into content files inside the same pull request | It can be done from GitHub's website, needs no code change, and a person sees the draft before it goes live |
 | 2026-12-21 | The job never divides compounds by meaning. It marks them low confidence, or medium when the division is copied from another text | A guess would look like an analysis |
 | 2026-12-21 | A line with the wrong number of syllables stops a new text until a person corrects it or gives a reason | The job could write a reason by itself, but that would only hide the problem |
+| 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
+| 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
+| 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
+| 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
 | 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
 | 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |

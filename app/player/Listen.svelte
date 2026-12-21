@@ -1,0 +1,186 @@
+<script lang="ts">
+  import { untrack } from 'svelte'
+  import Choice from '../lib/Choice.svelte'
+  import { settings, show } from '../lib/settings.svelte'
+  import { describeRange } from './catalog'
+  import Controls from './Controls.svelte'
+  import { pauses, repeatCounts, speeds, type ChoiceKind } from './preferences'
+  import { playerSession, sets } from './session.svelte'
+  import { catalog } from './source'
+
+  /** #/listen/vsn-names-5 opens with that verse chosen. */
+  let { rest }: { rest: string[] } = $props()
+  const verse = $derived(rest[0])
+
+  const session = playerSession()
+  const { player } = session
+  const sections = [...new Set(catalog.items.map((item) => item.verse.section))]
+
+  $effect(() => {
+    if (verse && catalog.items.some((item) => item.verse.id === verse)) {
+      untrack(() => {
+        if (session.preferences.from !== verse || session.preferences.to !== verse) session.choose(verse, verse, 'one')
+      })
+    }
+  })
+
+  const choices = $derived(session.preferences)
+  const shown = $derived(player.active ? player.item : (session.playable[0] ?? session.chosen[0]))
+
+  const kinds: { value: ChoiceKind; label: string }[] = [
+    { value: 'one', label: 'One shloka' },
+    { value: 'ten', label: 'A set of ten' },
+    { value: 'range', label: 'Any range' },
+  ]
+</script>
+
+{#snippet verses()}
+  {#each sections as section (section)}
+    <optgroup label={section}>
+      {#each catalog.items.filter((item) => item.verse.section === section) as { verse } (verse.id)}
+        <option value={verse.id}>{verse.label}</option>
+      {/each}
+    </optgroup>
+  {/each}
+{/snippet}
+
+<h1>Listen</h1>
+
+{#if catalog.items.length === 0}
+  <p>There are no verses to play yet.</p>
+{:else}
+  <div class="page">
+    <section class="stage" aria-label="Now playing">
+      {#if shown}
+        <p class="where">
+          <strong>{describeRange(shown.verse, shown.verse)}</strong>
+          {#if player.active}
+            <span data-testid="place">
+              {player.index + 1} of {player.items.length}{choices.repeats > 1 ? `, time ${player.round} of ${choices.repeats}` : ''}
+            </span>
+          {/if}
+        </p>
+        <div class="verse" lang="sa" data-script={settings.script}>
+          {#each shown.verse.lines as line, index (index)}
+            <p class={{ now: player.active && player.cue?.kind !== 'gap' && player.cue?.line === index }}>{show(line.easy)}</p>
+          {/each}
+        </div>
+      {/if}
+      <p class="turn" role="status">
+        {#if player.state === 'failed'}
+          The sound could not be loaded. Check your connection, then press Play.
+        {:else if player.state === 'finished'}
+          Finished.
+        {:else if player.state === 'playing' && player.loading}
+          Loading the sound…
+        {:else if player.active && player.cue?.kind === 'turn'}
+          Your turn. Say it aloud.
+        {/if}
+      </p>
+      <Controls {player} onstart={() => session.start()} disabled={session.playable.length === 0} />
+      <div class="notes">
+        {#if catalog.placeholder}
+          <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
+        {:else if shown && shown.verse.audioReview !== 'approved'}
+          <p><span class="label">Unreviewed</span> A computer voice made this chanting, and no person has checked it yet.</p>
+        {/if}
+        {#if session.missing > 0}
+          <p>{session.missing} {session.missing === 1 ? 'line has' : 'lines have'} no sound yet and will be passed over.</p>
+        {/if}
+        {#if player.skipped.length > 0}
+          <p>Could not be loaded: {player.skipped.join(', ')}.</p>
+        {/if}
+      </div>
+      <p><a href="#/drive">Open driving mode with these choices</a></p>
+    </section>
+
+    <section class="choices" aria-label="Choices">
+      <Choice
+        label="What to hear"
+        options={kinds}
+        bind:value={() => choices.kind, (kind) => session.choose(choices.from, choices.to, kind)}
+      />
+      {#if choices.kind === 'one'}
+        <label class="field">
+          <span>Shloka</span>
+          <select value={choices.from} onchange={(event) => session.choose(event.currentTarget.value, event.currentTarget.value)}>
+            {@render verses()}
+          </select>
+        </label>
+      {:else if choices.kind === 'ten'}
+        <label class="field">
+          <span>Set</span>
+          <select value={choices.from} onchange={(event) => session.choose(event.currentTarget.value, '')}>
+            {#each sets as set (set.from)}<option value={set.from}>{set.label}</option>{/each}
+          </select>
+        </label>
+      {:else}
+        <div class="pair">
+          <label class="field">
+            <span>From</span>
+            <select value={choices.from} onchange={(event) => session.choose(event.currentTarget.value, choices.to)}>
+              {@render verses()}
+            </select>
+          </label>
+          <label class="field">
+            <span>To</span>
+            <select value={choices.to} onchange={(event) => session.choose(choices.from, event.currentTarget.value)}>
+              {@render verses()}
+            </select>
+          </label>
+        </div>
+      {/if}
+      <Choice
+        label="Speed"
+        options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
+        bind:value={() => String(choices.speed), (value) => session.adjust({ speed: Number(value) })}
+      />
+      <Choice
+        label="Times to hear each shloka"
+        options={repeatCounts.map((value) => ({ value: String(value), label: String(value) }))}
+        bind:value={() => String(choices.repeats), (value) => session.adjust({ repeats: Number(value) })}
+      />
+      <Choice
+        label="Pause to repeat aloud"
+        options={pauses}
+        bind:value={() => choices.pause, (pause) => session.adjust({ pause })}
+      />
+      <label class="loop">
+        <input type="checkbox" checked={choices.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
+        Start again after the last shloka
+      </label>
+    </section>
+  </div>
+{/if}
+
+<style>
+  .page { display: grid; gap: 2rem; margin-top: 1.25rem; }
+  .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: 0.75rem; }
+  .where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0; }
+  .where span { color: var(--muted); }
+  .verse { font: calc(1.4rem * var(--scale))/1.5 var(--verse); margin: 0.75rem 0; }
+  .verse[data-script='devanagari'] { font-family: var(--deva); line-height: 1.75; }
+  .verse p { margin: 0 -0.5rem; padding: 0.15rem 0.5rem; border-radius: 0.35rem; overflow-wrap: anywhere; }
+  .verse .now { background: var(--mark-wash); }
+  .turn { min-height: 1.55em; margin: 0 0 0.75rem; font-weight: 600; }
+  .notes { margin-top: 1rem; color: var(--muted); }
+  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--mark); border-radius: 0.3rem; color: var(--mark); font-size: 0.875rem; }
+  .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+  .field { display: grid; gap: 0.35rem; min-width: 0; }
+  .field span { color: var(--muted); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  select {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--raised);
+  }
+  .loop { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
+  .loop input { width: 1.25rem; height: 1.25rem; accent-color: var(--mark); }
+  @media (min-width: 52rem) {
+    .page { grid-template-columns: 1.1fr 1fr; }
+    .stage { align-self: start; position: sticky; top: 1rem; }
+  }
+</style>
