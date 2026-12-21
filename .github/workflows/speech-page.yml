@@ -61,8 +61,14 @@ jobs:
             get "$file" "$base/$file"
           done
           get sushrota-sample.wav "$SAMPLE_URL"
-          echo "$MODEL_SHA256  sushrota_sanskrit_ctc_int8.onnx" | shasum --algorithm 256 --check
-          echo "$SAMPLE_SHA256  sushrota-sample.wav" | shasum --algorithm 256 --check
+          # Node is on every system, and the usual checksum commands are not.
+          matches() {
+            node -e 'const [, file, sum] = process.argv
+              const hash = require("crypto").createHash("sha256").update(require("fs").readFileSync(file)).digest("hex")
+              if (hash !== sum) throw new Error(`${file} is damaged: ${hash}`)' "$1" "$2"
+          }
+          matches sushrota_sanskrit_ctc_int8.onnx "$MODEL_SHA256"
+          matches sushrota-sample.wav "$SAMPLE_SHA256"
           test "$(wc -c < preprocessor.onnx)" -eq 152338
           jq --exit-status 'length == 257' sanskrit_vocab.json
       - run: npm ci
