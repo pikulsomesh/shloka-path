@@ -45,6 +45,9 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
     ...(style === 'short' && { year: 'numeric' }),
   })
 
+/** True from the day before the first day to the end of the last. */
+export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 1
+
 /** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
 export function whenIs(date: Ekadashi, day: string): string {
   const away = daysBetween(day, date.smarta)

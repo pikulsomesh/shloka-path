@@ -1,0 +1,32 @@
+# Offline use and updates
+
+## What is kept on the device
+
+| What | Where | Removed when |
+|---|---|---|
+| The app and the whole text | Cache `shloka-path-app-<version>`, one per release | Three newer releases have been saved |
+| Audio | Cache `shloka-path-audio`, saved from Settings | The learner removes it, or saves audio again after a clip was remade or dropped |
+| Progress and settings | IndexedDB and `localStorage` | Never by an update |
+
+## Rules the service worker keeps
+
+`tools/build-sw.mjs` writes `dist/sw.js` from `tools/sw-template.js` with the SHA-256 of every file.
+
+1. **A release is saved whole or not at all.** Every file is checked against its SHA-256. If the server is still handing out a file from the previous release, saving fails, the current release stays in use, and the browser tries again at a later visit.
+2. **The page and its scripts come from the same release.** The saved copy opens first, also when there is a connection.
+3. **An old copy cannot get stuck.** The browser looks for a new `sw.js` at each visit, whatever state the app is in, and a new release takes over as soon as it is saved. A release that cannot even start is still replaced.
+4. **Nobody is interrupted.** An open page keeps running and offers a Reload button. Two earlier releases are kept so that such a page can still load its files.
+5. **Unchanged files are not downloaded again.**
+6. **Lost files are replaced.** At each start the page asks the worker whether everything is still saved. Missing files are saved again, and only then does the app say that it works offline.
+
+The practical effect: after a release, the first visit shows the previous version with the Reload button, and the next one shows the new version.
+
+## Adding large files
+
+The build fails if every visitor would have to download more than 15 MB. Files in `audio/` and `.wasm`, `.onnx` and `.map` files are left out of the automatic download. Audio addresses come from `clipUrl()` in `app/offline/audio.ts`, which adds part of the clip's SHA-256, so a remade clip is never mistaken for the old one.
+
+## Limits
+
+Browsers may clear a site's data when space runs low, and Safari may do so after a week without a visit unless the app is on the Home Screen. The app can ask for it to be kept (`keepData()` in `app/offline/storage.ts`), but the browser decides. Exported or synced progress is the only safe copy.
+
+`tests/browser/offline.spec.ts` tests all of this in Chromium. Safari on iPhone still needs a check by hand.

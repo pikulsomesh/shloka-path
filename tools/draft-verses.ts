@@ -7,6 +7,7 @@
 //   prabhūtaḥ tri+kakubh+dhāma? ...          under it, its words in order, split by meaning
 //   ! 62 note: ...                           optional notes, by name number
 //   ! 62 other: ...                          optional other division, may be repeated
+//   ! metre: ...                             why a line has an unusual number of syllables
 // + joins parts and _ joins the separate words of one name. ? marks medium confidence and ?? low.
 // = marks a small word that is not a name. A name out of order starts with its number, as in 481:sat.
 // A printed line may differ from the open data, whose reading is then kept as a variant.
@@ -80,7 +81,12 @@ function draftVerse(block: string): Verse {
   })
   if (queue.length) throw new Error(`Verse ${number}: no words for names ${queue.map((name) => name.n).join(', ')}`)
 
+  let metreNote: string | undefined
   for (const remark of remarks) {
+    if (remark.startsWith('! metre: ')) {
+      metreNote = remark.slice('! metre: '.length)
+      continue
+    }
     const [, n, kind, text] = /^! (\d+) (note|other): (.+)$/.exec(remark) ?? []
     const word = words.get(Number(n))
     if (!word || !text) throw new Error(`Verse ${number}: cannot place "${remark}"`)
@@ -93,6 +99,7 @@ function draftVerse(block: string): Verse {
     section: 'names',
     number,
     metre: 'anushtubh',
+    ...(metreNote ? { metreNote } : {}),
     lines,
     review: { breaks: 'unreviewed', audio: 'unreviewed' },
   }

@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 
-const commit = process.env.GITHUB_SHA?.slice(0, 7)
+const commit = process.env.LIVE_COMMIT?.slice(0, 7)
 
 test('the published site loads, is this version, and works offline', async ({ page, context }, info) => {
   // GitHub Pages can take a minute or two to show a new version.

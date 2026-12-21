@@ -1,6 +1,9 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import type { Verse } from '../../content/types'
+  import { sharedPlayer } from '../player/player.svelte'
+  import { recordedVerse } from '../player/source'
+  import VersePlayer from '../player/VersePlayer.svelte'
   import { steps, type Rating, type Step, type WordKey } from './format'
   import { nextStep, wordsOf } from './path'
   import { progress } from './progress.svelte'
@@ -12,8 +15,13 @@
   let { verse }: { verse: Verse } = $props()
 
   const names: Record<Step, string> = { hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory' }
-  const advice: Record<Step, string> = {
-    hear: 'There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.',
+  const recorded = $derived(recordedVerse(verse.id)?.lines.length ?? 0)
+  const hearing = $derived.by(() => {
+    if (recorded === 0) return 'There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.'
+    if (recorded < verse.lines.length) return 'Only part of this verse has a recording. Listen to that part, and read the rest slowly.'
+    return 'Listen and follow the pieces with your eyes. Hear it as often as you like.'
+  })
+  const advice: Record<Exclude<Step, 'hear'>, string> = {
     pieces: 'Say it aloud, pausing at each hyphen. Then join the pieces.',
     line: 'Say each line aloud in one breath, without pausing inside words.',
     memory: 'Recite the verse aloud without looking. Then show it and compare.',
@@ -27,6 +35,15 @@
   const finished = $derived(progress.done.get(verse.id))
   const next = $derived(verseAfter(verse))
   const words = $derived(wordsOf(verse).flat())
+
+  // The other steps are for the learner's own voice.
+  $effect(() => {
+    if (step !== 'hear') return
+    return () => {
+      const player = sharedPlayer()
+      if (player.item?.verse.id === verse.id) player.stop()
+    }
+  })
 
   function go(to: Step | 'done') {
     step = to
@@ -83,14 +100,15 @@
   <p>You have finished this verse. Open any step above to practise it again.</p>
   {#if next}<p><a class="progress-button main" href="#/practise/{next.id}">Next: {titleOf(next)}</a></p>{/if}
 {:else}
-  <p class="advice">{advice[step]}</p>
+  <p class="advice">{step === 'hear' ? hearing : advice[step]}</p>
   {#if step === 'memory' && !shown}
     <button type="button" class="progress-button main" onclick={() => (shown = true)}>Show the verse</button>
   {:else}
     <VerseText {verse} view={step === 'hear' || step === 'pieces' ? 'pieces' : 'whole'} />
     {#if step === 'hear' || step === 'pieces'}<Unreviewed {verse} />{/if}
     {#if step === 'hear'}
-      <button type="button" class="progress-button main" onclick={heard}>I have read it</button>
+      {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+      <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
       {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
     {:else}
       {#key step}<Rate {words} save={rate} />{/key}
@@ -106,9 +124,10 @@
     width: 100%; height: 100%; min-height: 2.75rem; padding: 0.5rem 0.15rem;
     background: none; border: 0; border-bottom: 3px solid var(--line); color: var(--muted); cursor: pointer; font-size: 0.9rem; line-height: 1.3;
   }
-  .steps button[aria-current] { color: var(--ink); border-color: var(--mark); font-weight: 600; }
+  .steps button[aria-current] { color: var(--ink); border-color: var(--accent); font-weight: 600; }
   .hidden { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
   .message { font-weight: 600; margin: 0.75rem 0 0; }
+  .player { margin: 1.25rem 0; }
   .advice { color: var(--muted); }
   .level { margin: 0; color: var(--muted); }
 </style>

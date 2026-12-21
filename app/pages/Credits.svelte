@@ -17,6 +17,11 @@
   Name derivations from <a href="https://github.com/tbdasap/vyutpatti">Vyutpatti</a> (MIT) are used as evidence for the
   word breaks.
 </p>
+<p>
+  The three closing stotrams are traditional. They were typed from the
+  <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
+  compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
+</p>
 
 <h2>This app</h2>
 <p>

@@ -76,8 +76,15 @@ export interface Name {
   n: number
   verse: number
   devanagari: string
+  /** The form as we print it, standing alone. */
   roman: string
   meaning: string
+  /** Missing when the meaning is Sastry's own heading. "editorial" is ours. */
   meaningSource?: string
+  /** The open data's form and its meaning, where the verse we print has another reading. */
+  other?: { roman: string; meaning: string; meaningSource?: string }
+  /** Śaṅkara's commentary. Where there is another reading, it usually explains the open data's. */
   commentary?: string
+  /** The Vyākhyā that Sastry prints after it, mostly from Parāśara Bhaṭṭar. */
+  vyakhya?: string
 }
