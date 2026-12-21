@@ -1,9 +1,9 @@
 .progress-button {
   display: inline-block;
   min-height: 2.75rem;
-  padding: 0.55rem 1.1rem;
+  padding: 0.55rem 1.25rem;
   border: 1px solid var(--line);
-  border-radius: 0.6rem;
+  border-radius: 1.4rem;
   background: var(--raised);
   color: var(--ink);
   line-height: 1.5;
