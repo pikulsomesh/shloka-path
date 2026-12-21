@@ -1,0 +1,57 @@
+import dates from '../../content/ekadashi/dallas.json'
+
+/** Why the Smarta and Vaishnava days differ. */
+export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
+
+export interface Ekadashi {
+  name: string
+  /** Days are written YYYY-MM-DD. The Smarta day is never the later one. */
+  smarta: string
+  vaishnava: string
+  reason?: Reason
+  /** The choice of day rests on a few minutes. */
+  close?: boolean
+}
+
+/** Every Ekadashi in Dallas from 2026 to 2040, made by tools/ekadashi/write.ts. */
+export const allDates = dates as Ekadashi[]
+
+export const reasons: Record<Reason, string> = {
+  'no-sunrise': 'The eleventh lunar day begins after one sunrise and ends before the next.',
+  'two-sunrises': 'The eleventh lunar day covers two sunrises.',
+  'dashami-before-dawn': 'The tenth lunar day runs into the last 96 minutes before sunrise.',
+  'long-dvadashi': 'The twelfth lunar day covers two sunrises.',
+  'short-dvadashi': 'The twelfth lunar day, when the fast is broken, ends before the next sunrise.',
+}
+
+/** The device's own date, as YYYY-MM-DD. */
+export function today(now = new Date()): string {
+  const two = (n: number) => String(n).padStart(2, '0')
+  return `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`
+}
+
+/** Ekadashis that are not over yet, soonest first. */
+export const upcoming = (day: string, dates = allDates): Ekadashi[] => dates.filter((date) => date.vaishnava >= day)
+
+export const daysBetween = (from: string, to: string): number => Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000)
+
+/** "Saturday, January 2", or "Sat, Jan 2, 2027" for lists that run into the next year. */
+export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string =>
+  new Date(day).toLocaleDateString('en-US', {
+    timeZone: 'UTC',
+    weekday: style,
+    month: style,
+    day: 'numeric',
+    ...(style === 'short' && { year: 'numeric' }),
+  })
+
+/** True from the day before the first day to the end of the last. */
+export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 1
+
+/** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
+export function whenIs(date: Ekadashi, day: string): string {
+  const away = daysBetween(day, date.smarta)
+  if (away < 0) return 'today for Vaishnavas'
+  if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
+  return away === 1 ? 'tomorrow' : `in ${away} days`
+}

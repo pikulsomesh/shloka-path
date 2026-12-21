@@ -48,7 +48,7 @@
     outline: none;
     overscroll-behavior: contain;
   }
-  dialog::backdrop { background: rgb(8 10 30 / 0.55); }
+  dialog::backdrop { background: rgb(24 14 8 / 0.55); }
   @media (min-width: 48rem) {
     dialog { margin: auto; border-radius: 1rem; }
   }
