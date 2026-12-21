@@ -1,0 +1,560 @@
+{
+  "section": "closing",
+  "title": "Closing prayers",
+  "verses": [
+    {
+      "id": "apaduddharaka-rama-closing-1",
+      "section": "closing",
+      "metre": "trishtubh",
+      "meaning": "Whatever I do with body, speech, mind or senses, with intellect or self, or from natural disposition, all of it I offer to the supreme Nārāyaṇa.",
+      "lines": [
+        {
+          "printed": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛteḥ svabhāvāt",
+          "easy": "kāyena vācā manasen-driyair-vā buddhyātmanā vā prakṛteḥ svabhāvāt",
+          "words": [
+            {
+              "form": "kāyena",
+              "parts": [
+                "kāyena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with the body",
+              "confidence": "high"
+            },
+            {
+              "form": "vācā",
+              "parts": [
+                "vācā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with speech",
+              "confidence": "high"
+            },
+            {
+              "form": "manasā",
+              "parts": [
+                "manasā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "indriyaiḥ",
+              "parts": [
+                "indriyaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + i becomes e",
+              "meaning": "with the senses",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "buddhyā",
+              "parts": [
+                "buddhyā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with the intellect",
+              "confidence": "high"
+            },
+            {
+              "form": "ātmanā",
+              "parts": [
+                "ātmanā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "with the self",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "prakṛteḥ",
+              "parts": [
+                "prakṛteḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "of nature",
+              "confidence": "high"
+            },
+            {
+              "form": "svabhāvāt",
+              "parts": [
+                "sva",
+                "bhāvāt"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "from the disposition",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam",
+              "reading": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛtisvabhāvāt",
+              "note": "The same sense, as one compound."
+            }
+          ]
+        },
+        {
+          "printed": "karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi",
+          "easy": "karomi yadyat sakalaṃ parasmai nārāyaṇā-yeti samar-payāmi",
+          "words": [
+            {
+              "form": "karomi",
+              "parts": [
+                "karomi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I do",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before y becomes d",
+              "meaning": "ever",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalam",
+              "parts": [
+                "sakalam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all of it",
+              "confidence": "high"
+            },
+            {
+              "form": "parasmai",
+              "parts": [
+                "parasmai"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "to the supreme",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇāya",
+              "parts": [
+                "nārāyaṇāya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "samarpayāmi",
+              "parts": [
+                "samarpayāmi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I offer",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "apaduddharaka-rama-closing-2",
+      "section": "closing",
+      "metre": "anushtubh",
+      "meaning": "Whatever syllable or word has been dropped, and whatever lacks its proper length, may all that be forgiven, O Lord. Nārāyaṇa, homage to you.",
+      "lines": [
+        {
+          "printed": "yadakṣarapadabhraṣṭaṃ mātrāhīnaṃ tu yadbhavet",
+          "easy": "yadakṣara-pada-bhraṣṭaṃ mātrā-hīnaṃ tu yadbhavet",
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whatever",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣarapadabhraṣṭam",
+              "parts": [
+                "akṣara",
+                "pada",
+                "bhraṣṭam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before a becomes d",
+              "meaning": "missing a syllable or word",
+              "confidence": "high"
+            },
+            {
+              "form": "mātrāhīnam",
+              "parts": [
+                "mātrā",
+                "hīnam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "lacking its proper length",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "and, but",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "whatever",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before bh becomes d",
+              "meaning": "may be",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tatsarvaṃ kṣamyatāṃ deva nārāyaṇa namo’stu te",
+          "easy": "tatsarvaṃ kṣamyatāṃ deva nārāyaṇa namo’stu te",
+          "words": [
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamyatām",
+              "parts": [
+                "kṣamyatām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "may it be forgiven",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": [
+                "deva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇa",
+              "parts": [
+                "nārāyaṇa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "homage",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "may there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "apaduddharaka-rama-closing-3",
+      "section": "closing",
+      "metre": "anushtubh",
+      "meaning": "The visargas, nasal dots and vowel lengths, the words, verse quarters and syllables that were too few or too many: forgive them, O Puruṣottama.",
+      "lines": [
+        {
+          "printed": "visargabindumātrāṇi padapādākṣarāṇi ca",
+          "easy": "visarga-bindu-mātrāṇi pada-pādā-kṣarāṇi ca",
+          "words": [
+            {
+              "form": "visargabindumātrāṇi",
+              "parts": [
+                "visarga",
+                "bindu",
+                "mātrāṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "visargas, nasal dots and vowel lengths",
+              "confidence": "high"
+            },
+            {
+              "form": "padapādākṣarāṇi",
+              "parts": [
+                "pada",
+                "pāda",
+                "akṣarāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "words, verse quarters and syllables",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Stotra Samhita",
+              "reading": "visargabindumātrāśca padapādākṣarāṇi ca"
+            }
+          ]
+        },
+        {
+          "printed": "nyūnāni cātiriktāni kṣamasva puruṣottama",
+          "easy": "nyūnāni cāti-riktāni kṣamasva puru-ṣottama",
+          "words": [
+            {
+              "form": "nyūnāni",
+              "parts": [
+                "nyūnāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "too few",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "atiriktāni",
+              "parts": [
+                "atiriktāni"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "too many",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamasva",
+              "parts": [
+                "kṣamasva"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "forgive",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣottama",
+              "parts": [
+                "puruṣa",
+                "uttama"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "O Puruṣottama, supreme person",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
