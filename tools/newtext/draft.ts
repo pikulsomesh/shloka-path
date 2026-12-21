@@ -56,7 +56,7 @@ function readHeader(lines: string[]): { header: Record<string, string>, bodyStar
 }
 
 /** Finds the verses. It converts nothing except the lines of Sanskrit. */
-function readBody(lines: string[], bodyStart: number, title: string, script: Scheme | undefined, warnings: string[]): { sections: SourceSection[], scheme: Scheme } {
+export function readBody(lines: string[], bodyStart: number, title: string, script: Scheme | undefined, warnings: string[]): { sections: SourceSection[], scheme: Scheme } {
   const isSanskrit = (line: string) => line.trim() !== '' && !/^\s*(#|\/\/)/.test(line) && !VERSE_FIELDS.test(line.trim())
   const scheme = script ?? detectScheme(lines.slice(bodyStart).filter(isSanskrit).join('\n'))
   const sections: SourceSection[] = []
@@ -101,7 +101,7 @@ function readBody(lines: string[], bodyStart: number, title: string, script: Sch
   return { sections: sections.filter((section) => section.blocks.length), scheme }
 }
 
-const isSpeaker = (text: string) => /(^|\s)[’\p{L}\p{M}-]*(uvāca|ūcuḥ|ūcatuḥ)$/u.test(text) && countSyllables(text) <= 12
+export const isSpeaker = (text: string) => /(^|\s)[’\p{L}\p{M}-]*(uvāca|ūcuḥ|ūcatuḥ)$/u.test(text) && countSyllables(text) <= 12
 
 export function draftText(id: string, source: string, lexicon: Lexicon, nextOrder: number): Draft {
   if (!/^[a-z][a-z0-9-]*$/.test(id)) throw new Error(`"${id}" cannot be a file name here: use small letters, digits and hyphens, such as "narayana-kavacha.txt"`)
