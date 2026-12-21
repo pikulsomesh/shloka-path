@@ -19,6 +19,12 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
 | 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
 | 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | A new learner sees one card on Today, not a tour, and a Help page that Settings and the reader link to | Reading starts in one tap, and the explanations are there when they are wanted |
+| 2026-12-21 | The pronunciation key gives near matches in English and says where customs differ (ṛ, jñ, ḥ) | No English word matches exactly, and a learner's teacher has the last word |
+| 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
+| 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |
+| 2026-12-21 | Reading marks: hyphens, a row for each quarter verse, a line under long vowels, and shading where words change each other's sounds | They help reading aloud. The shading is worked out by lining up the printed line with the separate words, so it needs no extra data, and it is as unreviewed as the word splits. One setting turns the underlines and shading off |
+| 2026-12-21 | Accessibility is checked with axe on every page, in day and night colours and both scripts | It catches weak contrast and missing labels before they go live. It is used only in tests and is not part of the app |
 | 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
 | 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
 | 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
@@ -43,3 +49,7 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | An answer in review mode counts only while the content says exactly what the reviewer saw | A later edit then puts the item back in the list, and a check fails if a verse says "approved" without a matching answer in `content/review/decisions.json` |
 | 2026-12-21 | A verse's breaks are approved when every line has been approved as a whole. Uncertain and long words are asked about first, on their own | Approving a line takes one tap, and nothing in it is skipped |
 | 2026-12-21 | Approving a split leaves its confidence level alone | Confidence describes the evidence, and approval says who checked it |
+| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
+| 2026-12-21 | The menu has five entries: Today, Read, Listen, Practise, Ekadashi. It sits at the bottom on phones. Settings is at the top right, and other pages are linked from Settings | Six or more entries wrapped onto two lines on a phone |
+| 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
+| 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |

@@ -37,7 +37,7 @@
     <button class="end" onclick={() => player.stop()}>End</button>
   </div>
 {:else}
-  <h1>Drive</h1>
+  <h1>Drive mode</h1>
   {#if session.playable.length === 0}
     <p>The chosen verses have no sound yet.</p>
   {:else}

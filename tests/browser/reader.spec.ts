@@ -28,6 +28,16 @@ test('a tapped word explains its names and can be reported', async ({ page }) =>
   await expect(details).toBeVisible()
 })
 
+test('a word opens from the keyboard and gets the focus back', async ({ page }) => {
+  await page.goto('./#/read')
+  const word = page.locator('#vsn-names-2').getByRole('button', { name: /jño/ })
+  await word.focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(word).toBeFocused()
+})
+
 test('an address opens a verse and a name', async ({ page }) => {
   await page.goto('./#/read/vsn-names-7/62')
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'trikakubdhāma' })).toBeVisible()
@@ -76,4 +86,17 @@ test('a verse opened by its address is not hidden behind the bar on a small phon
   await expect(page.locator('#vsn-names-6')).toBeInViewport()
   expect((await bar.boundingBox())!.height).toBeLessThan(75)
   expect(await topOf(page, 'vsn-names-6')).toBeGreaterThanOrEqual(Math.round((await bar.boundingBox())!.height))
+})
+
+test('a word opens from the keyboard', async ({ page }) => {
+  await page.goto('./#/read')
+  await page.locator('#vsn-names-1').getByRole('button', { name: /viśvaṃ/ }).press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+})
+
+test('contents lead to a section and to every tenth verse', async ({ page }) => {
+  await page.goto('./#/read')
+  await page.getByText('Contents', { exact: true }).click()
+  await page.getByRole('link', { name: 'Verse 41', exact: true }).click()
+  await expect(page.locator('#vsn-names-41')).toBeInViewport()
 })

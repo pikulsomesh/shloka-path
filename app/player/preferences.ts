@@ -15,7 +15,7 @@ export const repeatCounts = [1, 2, 3, 5, 11]
 export const pauses: { value: PauseMode; label: string }[] = [
   { value: 'none', label: 'No pause' },
   { value: 'half', label: 'After each line' },
-  { value: 'shloka', label: 'After each shloka' },
+  { value: 'shloka', label: 'After each verse' },
 ]
 
 const KEY = 'shloka-path.player'
