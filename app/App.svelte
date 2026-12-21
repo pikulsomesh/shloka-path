@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import Lotus from './lib/Lotus.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
   import { bars, pluginPages } from './lib/plugins'
   import { parseRoute } from './lib/route'
@@ -67,7 +68,7 @@
 
 {#if !quiet}
   <header>
-    <a class="name" href="#/today">Shloka Path</a>
+    <a class="name" href="#/today"><Lotus />Shloka Path</a>
     <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>Settings</a>
     <nav aria-label="Main">
       {#each links as link (link.page)}
@@ -103,24 +104,25 @@
 {/if}
 
 <style>
-  .skip { position: absolute; top: 0; left: 0; z-index: 20; padding: 0.75rem 1.25rem; border: 0; background: var(--ink); color: var(--paper); }
+  .skip { position: absolute; top: 0; left: 0; z-index: 20; padding: 0.75rem 1.25rem; border: 0; background: var(--action); color: var(--on-action); }
   .skip:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; overflow: hidden; }
   header {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     gap: 0 1.5rem;
     max-width: 60rem;
     margin: 0 auto;
     padding: max(0.5rem, env(safe-area-inset-top)) 1.25rem 0;
   }
   header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
-  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; }
-  header a[aria-current] { color: var(--ink); }
+  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
+  .name :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
+  header a[aria-current] { color: var(--accent); }
   nav { display: flex; gap: 0 1.5rem; }
   nav a { display: flex; align-items: center; gap: 0.4rem; border-bottom: 2px solid transparent; }
   nav a[aria-current] { border-color: var(--accent); }
-  svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
   main {
     max-width: 60rem;
@@ -150,12 +152,13 @@
       gap: 0.15rem;
       min-height: 3.5rem;
       padding: 0 0.25rem;
-      border-top: 2px solid transparent;
       border-bottom: 0;
       font-size: 0.8rem;
       line-height: 1.2;
     }
+    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
     nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: var(--accent-wash); }
     main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
     .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
   }

@@ -25,7 +25,7 @@
   fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   legend { padding: 0; margin-bottom: 0.4rem; }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .options { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 0.6rem; overflow: hidden; background: var(--raised); }
+  .options { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 1.4rem; overflow: hidden; background: var(--raised); }
   label { position: relative; cursor: pointer; }
   input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
   span { display: block; padding: 0 clamp(0.6rem, 2.6vw, 0.9rem); line-height: 2.75rem; white-space: nowrap; }

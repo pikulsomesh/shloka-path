@@ -60,6 +60,9 @@
   @media (hover: hover) {
     .word:hover { background: var(--accent-wash); }
   }
+  @media (min-width: 60rem) {
+    .line { font-size: calc(var(--line-size, 1.45rem) * 1.12 * var(--scale)); }
+  }
   /* The first half of a word that runs on into the next quarter. The margin takes back the space between them. */
   .joined { margin-right: -0.25em; }
   @media (max-width: 40rem) {

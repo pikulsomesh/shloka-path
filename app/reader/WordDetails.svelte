@@ -65,5 +65,5 @@
     border-top: 1px solid var(--line);
   }
   footer a { line-height: 2.75rem; }
-  button { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--paper); cursor: pointer; }
+  button { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); cursor: pointer; }
 </style>
