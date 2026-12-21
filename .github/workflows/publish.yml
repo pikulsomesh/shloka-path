@@ -23,8 +23,8 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: node tools/audio/fetch.mjs
       - run: npm run build
+      - run: node tools/audio/fetch.mjs
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
