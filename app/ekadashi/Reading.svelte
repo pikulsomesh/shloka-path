@@ -141,7 +141,7 @@
   <MarksKey />
 
   {#each text.sections as section (section.id)}
-    <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help">Unreviewed</a>{/if}</h2>
+    <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
     {#each section.verses as verse (verse.id)}
       <article id={verse.id} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
