@@ -11,6 +11,8 @@
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
+  let { onfinish }: { onfinish: () => void } = $props()
+
   const text = texts.find(({ id }) => id === 'vsn')!
   const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
   const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
@@ -83,6 +85,7 @@
     }
     ready = false
     savePlace(null)
+    onfinish()
     location.hash = '#/ekadashi'
   }
 

@@ -57,9 +57,13 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
 
   await page.getByRole('button', { name: 'Finish the reading' }).click()
   await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Reading finished. That makes 1 full reading.' })).toBeVisible()
   expect(await place()).toBeNull()
   await page.goto('./#/today')
   await expect(page.getByText('Full readings: 1')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByText('Reading finished.')).toHaveCount(0)
 })
 
 test('the screen is kept on only while reading', async ({ page }) => {
