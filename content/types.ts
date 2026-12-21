@@ -1,0 +1,83 @@
+export type Confidence = 'high' | 'medium' | 'low'
+export type Review = 'unreviewed' | 'approved'
+
+/** content/texts/<id>/text.json */
+export interface TextInfo {
+  id: string
+  title: string
+  /** Place in the list of texts, lowest first. */
+  order: number
+  source: string
+  licence: string
+}
+
+/**
+ * Every other .json file in content/texts/<id>/, except names.data.json. Files are read in order of file name, so a
+ * long section can be spread over several files, such as 20-names-001-010.json and 20-names-011-042.json.
+ */
+export interface Part {
+  section: string
+  title: string
+  verses: Verse[]
+}
+
+export interface Verse {
+  /** Unique in the whole app, such as "vsn-names-7". It is the address of the verse, so it must never change. */
+  id: string
+  section: string
+  /** The printed verse number. Missing for prose and unnumbered verses. */
+  number?: number
+  /** A key of METRES in app/lib/metre.ts, or "prose". */
+  metre: string
+  /** Why a line does not have the usual number of syllables. Required when one does not. */
+  metreNote?: string
+  /** Who speaks, when it is printed above the verse, such as "arjuna uvāca". */
+  speaker?: Line
+  /** What the whole verse means, for verses that are not lists of names. */
+  meaning?: string
+  meaningSource?: string
+  commentary?: string
+  lines: Line[]
+  review: { breaks: Review; audio: Review }
+}
+
+export interface Line {
+  /** Roman, with plain e and o, single spaces, no daṇḍa and no verse number. Devanagari is made from it. */
+  printed: string
+  /** The printed line with hyphens added, and nothing else changed. */
+  easy: string
+  words: Word[]
+  /** Other wordings of this line. Required when "printed" differs from the open data. */
+  variants?: { source: string; reading: string; note?: string }[]
+}
+
+export interface Word {
+  /** Number of the name, 1 to 1000. Missing for words that are not names. */
+  name?: number
+  /** The word on its own, before it meets its neighbours. */
+  form: string
+  /** Its parts, which join back into the form by regular sound changes. */
+  parts: string[]
+  /** Which printed words of the line it appears in, counted from 0. */
+  at: number[]
+  /** Sound changes between the parts. */
+  inside?: string[]
+  /** Sound change where it meets the word before it. */
+  join?: string
+  /** A short meaning, for words that are not names. */
+  meaning?: string
+  confidence: Confidence
+  note?: string
+  /** Other ways of dividing or explaining it that a source gives. */
+  alternatives?: string[]
+}
+
+export interface Name {
+  n: number
+  verse: number
+  devanagari: string
+  roman: string
+  meaning: string
+  meaningSource?: string
+  commentary?: string
+}

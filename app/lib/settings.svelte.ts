@@ -1,46 +1,52 @@
-import type { Script } from './translit'
+import { toDevanagari, withLongMarks } from './sanskrit'
 
-export interface Settings {
-  script: Script
-  /** Show ē and ō, as some books do, in place of plain e and o. */
-  longEO: boolean
-}
+export const choices = {
+  view: ['printed', 'easy', 'meaning'],
+  script: ['roman', 'devanagari'],
+  longMarks: ['plain', 'marked'],
+  size: ['small', 'medium', 'large', 'huge'],
+  theme: ['auto', 'light', 'dark'],
+} as const
+
+export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
+const defaults: Settings = { view: 'easy', script: 'roman', longMarks: 'plain', size: 'medium', theme: 'auto' }
 
-/** Every setting, its default, and how to tell that a saved value can be used. */
-const rules: { [K in keyof Settings]: { start: Settings[K]; valid: (value: unknown) => boolean } } = {
-  script: { start: 'roman', valid: (value) => value === 'roman' || value === 'devanagari' },
-  longEO: { start: false, valid: (value) => typeof value === 'boolean' },
-}
-
-/** Reads what is saved. Anything missing or damaged falls back to its default. */
+/** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
-  let found: Record<string, unknown> = {}
+  const result: Record<string, string> = { ...defaults }
   try {
-    found = Object(JSON.parse(saved ?? '{}'))
+    const values: unknown = JSON.parse(saved ?? '{}')
+    for (const [key, allowed] of Object.entries(choices)) {
+      const value = (values as Record<string, unknown> | null)?.[key]
+      if ((allowed as readonly unknown[]).includes(value)) result[key] = value as string
+    }
   } catch {
-    // Not readable, so start again from the defaults.
+    // Damaged settings fall back to the defaults.
   }
-  const entries = Object.entries(rules).map(([key, { start, valid }]) => [key, valid(found[key]) ? found[key] : start])
-  return Object.fromEntries(entries) as Settings
+  return result as Settings
 }
 
-function load(): string | null {
+function load(): Settings {
   try {
-    return localStorage.getItem(KEY)
+    return readSettings(localStorage.getItem(KEY))
   } catch {
-    return null // Storage can be switched off in the browser.
+    return { ...defaults } // Storage is blocked.
   }
 }
 
-export const settings: Settings = $state(readSettings(load()))
+export const settings = $state(load())
 
-export function change<K extends keyof Settings>(key: K, value: Settings[K]): void {
-  settings[key] = value
+export function saveSettings(): void {
+  const text = JSON.stringify(settings)
   try {
-    localStorage.setItem(KEY, JSON.stringify(settings))
+    localStorage.setItem(KEY, text)
   } catch {
-    // The choice still holds until the page is closed.
+    // Storage is blocked, so the choice lasts until the app closes.
   }
 }
+
+/** Sanskrit in the learner's chosen script and spelling. */
+export const show = (roman: string): string =>
+  settings.script === 'devanagari' ? toDevanagari(roman) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman

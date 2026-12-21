@@ -1,78 +1,119 @@
-<script lang="ts">
-  import { settings } from '../lib/settings.svelte'
-  import { display } from '../lib/translit'
-  import { buildIndex, search, type Hit, type SearchableVerse } from './search'
+<script lang="ts" module>
+  import { nameOf, texts, verseTitle } from '../lib/text'
+  import { buildIndex, type SearchIndex } from './search'
 
-  let { verses }: { verses: SearchableVerse[] } = $props()
+  let saved: SearchIndex | undefined
+
+  /** Built once, the first time somebody searches. */
+  const everything = () =>
+    (saved ??= buildIndex(
+      texts.flatMap((text) =>
+        text.sections.flatMap((section) =>
+          section.verses.map((verse) => ({
+            id: verse.id,
+            title: section.id === 'names' || !verse.number ? verseTitle(verse, section) : `${section.title}, verse ${verse.number}`,
+            number: verse.number,
+            meaning: verse.meaning,
+            lines: verse.lines.map((line) => ({
+              printed: line.printed,
+              words: line.words.map((word) => ({ name: word.name, form: word.form, meaning: nameOf(word)?.meaning ?? word.meaning })),
+            })),
+          })),
+        ),
+      ),
+    ))
+</script>
+
+<script lang="ts">
+  import { settings, show } from '../lib/settings.svelte'
+  import { search, type Hit } from './search'
 
   let query = $state('')
-  const index = $derived(buildIndex(verses))
-  const found = $derived(search(index, query))
-  const typed = $derived(query.trim() !== '')
+  const typed = $derived(query.trim())
+  const found = $derived(typed ? search(everything(), typed) : { hits: [], total: 0 })
 
   const message = $derived.by(() => {
     if (!typed) return ''
-    if (found.total === 0) return 'Nothing found. Try fewer letters, an English word from the meaning, or a number.'
-    if (found.total > found.hits.length) return `${found.total} found. Showing the closest ${found.hits.length}.`
-    return `${found.total} found`
+    if (found.total > found.hits.length) return `${found.total} found. These are the closest ${found.hits.length}.`
+    if (found.total > 0) return `${found.total} found`
+    return typed.length < 2 ? 'Type at least two letters, or a number.' : 'Nothing found. Try the start of the word, or an English word from its meaning.'
   })
 
-  const verseLabel = (hit: Hit) => (hit.number === undefined ? hit.place : `${hit.place} ${hit.number}`)
   const address = (hit: Hit) => `#/read/${hit.verse}${hit.kind === 'name' ? `/${hit.name}` : ''}`
+
+  /** Closes the list, and goes to the verse even when it is already the page's address. */
+  function open(hit: Hit) {
+    query = ''
+    if (location.hash === address(hit)) dispatchEvent(new HashChangeEvent('hashchange'))
+    else location.hash = address(hit)
+  }
+
+  function submit(event: SubmitEvent) {
+    event.preventDefault()
+    if (found.hits[0]) open(found.hits[0])
+  }
+
+  function follow(event: MouseEvent, hit: Hit) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return
+    event.preventDefault()
+    open(hit)
+  }
 </script>
 
-<div role="search">
-  <label for="find">Find a verse or name</label>
-  <input
-    id="find"
-    type="search"
-    bind:value={query}
-    autocomplete="off"
-    autocapitalize="none"
-    spellcheck="false"
-    enterkeyhint="search"
-    aria-describedby="find-help"
-  />
-  <p id="find-help">Type a number, a word in Roman or Devanagari, or part of a meaning. Accents are not needed: vishnu finds viṣṇu.</p>
+<search data-script={settings.script}>
+  <form onsubmit={submit}>
+    <label for="find">Find a verse, name or meaning</label>
+    <input
+      id="find"
+      type="search"
+      bind:value={query}
+      placeholder="43, vishnu, विष्णु, lotus"
+      autocomplete="off"
+      autocapitalize="none"
+      spellcheck="false"
+      enterkeyhint="go"
+    />
+  </form>
   <p class="count" role="status">{message}</p>
-</div>
-
-{#if found.hits.length > 0}
-  <ul>
-    {#each found.hits as hit (hit.kind === 'name' ? `n${hit.name}` : hit.verse + hit.line)}
-      <li>
-        <a href={address(hit)}>
-          <span class={['sanskrit', settings.script === 'devanagari' && 'deva']} lang={settings.script === 'devanagari' ? 'sa-Deva' : 'sa-Latn'}>
-            {display(hit.kind === 'name' ? hit.form : hit.line, settings.script, settings.longEO)}
-          </span>
-          {#if hit.kind === 'name' && hit.meaning}<span class="meaning">{hit.meaning}</span>{/if}
-          <span class="place">{hit.kind === 'name' ? `Name ${hit.name}, ${verseLabel(hit).toLowerCase()}` : verseLabel(hit)}</span>
-        </a>
-      </li>
-    {/each}
-  </ul>
-{/if}
+  {#if found.hits.length > 0}
+    <ul>
+      {#each found.hits as hit, i (i)}
+        <li>
+          <a href={address(hit)} onclick={(event) => follow(event, hit)}>
+            <span class="sanskrit" lang="sa">{show(hit.kind === 'name' ? hit.form : hit.line)}</span>
+            {#if hit.kind === 'name' && hit.meaning}<span>{hit.meaning}</span>{/if}
+            <span class="place">{hit.kind === 'name' ? `Name ${hit.name} · ` : ''}{hit.title}</span>
+          </a>
+        </li>
+      {/each}
+    </ul>
+  {/if}
+</search>
 
 <style>
-  label { display: block; font: 700 1.35rem/1.2 var(--verse); margin-bottom: 0.6rem; }
+  search { display: block; margin: 1.25rem 0; }
+  label { display: block; margin-bottom: 0.4rem; }
   input {
     width: 100%;
     max-width: 40rem;
     min-height: 3rem;
-    padding: 0.5rem 0.9rem;
-    font: 1.25rem/1.5 var(--verse), var(--deva);
+    padding: 0.4rem 0.9rem;
+    font: 1.2rem/1.5 var(--verse), var(--deva);
     color: var(--ink);
     background: var(--raised);
     border: 1px solid var(--muted);
-    border-radius: 0.5rem;
+    border-radius: 0.6rem;
   }
-  #find-help, .count, .place { color: var(--muted); }
-  .count { min-height: 1.55em; }
-  ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
+  input::placeholder { color: var(--muted); opacity: 1; }
+  .count, .place { color: var(--muted); }
+  .count:empty { display: none; }
+  ul { list-style: none; margin: 0.5rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  a { display: grid; gap: 0.1rem; padding: 0.8rem 0; color: var(--ink); text-decoration: none; }
-  a:hover .sanskrit { color: var(--mark); }
+  a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
   .sanskrit { font: 1.35rem/1.5 var(--verse); overflow-wrap: anywhere; }
-  .deva { font-family: var(--deva); }
+  [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
   .place { font-size: 0.9rem; }
+  @media (hover: hover) {
+    a:hover { background: var(--mark-wash); }
+  }
 </style>

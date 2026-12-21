@@ -1,14 +1,10 @@
 /** Pages live behind the # so that every address works from a subfolder and offline. */
-export const pages = ['today', 'status', 'credits'] as const
-export type Page = (typeof pages)[number]
-
 export interface Route {
-  page: Page
+  page: string
   rest: string[]
 }
 
-export function parseRoute(hash: string): Route {
+export function parseRoute(hash: string, pages: readonly string[]): Route {
   const [first = '', ...rest] = hash.replace(/^#\/?/, '').split('/').filter(Boolean)
-  const page = pages.find((name) => name === first)
-  return page ? { page, rest } : { page: 'today', rest: [] }
+  return pages.includes(first) ? { page: first, rest: rest.map(decodeURIComponent) } : { page: 'today', rest: [] }
 }
