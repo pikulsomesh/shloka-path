@@ -77,7 +77,7 @@
   }
 </script>
 
-<h1>Review</h1>
+<h1>Check breaks and audio</h1>
 <nav aria-label="What to review">
   {#each groups as { id, label, has } (id)}
     <a href="#/review/{id}" aria-current={group.id === id ? 'page' : undefined}>{label} <span>{store.queue.open.filter(has).length}</span></a>

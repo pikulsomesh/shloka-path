@@ -8,8 +8,8 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 
 test.beforeEach(async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('link', { name: 'Check word breaks and recordings' }).click()
-  await expect(page.getByRole('heading', { name: 'Review', exact: true })).toBeVisible()
+  await page.getByRole('link', { name: 'Check breaks and audio' }).click()
+  await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible()
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')
 })
 
