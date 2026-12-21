@@ -1,5 +1,8 @@
 import { expect, test } from '@playwright/test'
-import { readFileSync } from 'node:fs'
+import { createReadStream } from 'node:fs'
+import { createServer } from 'node:http'
+import type { AddressInfo } from 'node:net'
+import { basename } from 'node:path'
 import { modelFiles } from '../../app/coach/model-files.ts'
 
 const cache = 'speech-model-cache/'
@@ -7,10 +10,16 @@ const cache = 'speech-model-cache/'
 const sample = cache + 'sushrota-sample.wav'
 
 test('the real model hears a real voice, and keeps it on the device', async ({ page, context }) => {
-  // The files come from the workflow's saved copy, so each run does not download them again.
-  await context.route(modelFiles.baseUrl + '*', (route) =>
-    route.fulfill({ path: cache + new URL(route.request().url()).pathname.split('/').at(-1), headers: { 'access-control-allow-origin': '*' } }),
-  )
+  // The files come from the workflow's saved copy, so each run does not download them again. They need a real server:
+  // Playwright's own way of answering requests closes the browser when a file is this large.
+  const host = createServer((request, response) => {
+    response.setHeader('access-control-allow-origin', '*')
+    createReadStream(cache + basename(request.url!)).pipe(response)
+  })
+  await new Promise<void>((resolve) => host.listen(0, () => resolve()))
+  await page.addInitScript((model) => {
+    globalThis.speechTestModel = model
+  }, { ...modelFiles, baseUrl: `http://localhost:${(host.address() as AddressInfo).port}/` })
   const sent: string[] = []
   context.on('request', (request) => request.method() !== 'GET' && sent.push(request.url()))
   await page.goto('./#/speech-test')
@@ -30,4 +39,6 @@ test('the real model hears a real voice, and keeps it on the device', async ({ p
   const plain = result.readings.find((reading: { name: string }) => reading.name === 'plain').text
   expect(plain.replaceAll(' ', '')).toBe('परस्परानुकथनं')
   expect(sent).toEqual([])
+  host.closeAllConnections()
+  host.close()
 })
