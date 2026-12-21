@@ -47,3 +47,12 @@ test('a reading that is not in its line is refused', () => {
 test('docs/variants.md is up to date', () => {
   expect(readFileSync(new URL('../../docs/variants.md', import.meta.url), 'utf8')).toBe(variantsDoc(readings))
 })
+
+test('every verse outside the names has a meaning, and Sastry covers the dialogue and the closing praise', () => {
+  const others = texts.find((text) => text.id === 'vsn')!.verses.filter(({ id, metre }) => !id.startsWith('vsn-names-') && metre !== 'prose')
+  expect(others).toHaveLength(64)
+  for (const { id, section, number, meaning, commentary } of others) {
+    expect(meaning, id).toBeTruthy()
+    if (section === 'phalashruti' || (section === 'dialogue' && number! <= 13)) expect(commentary, id).toBeTruthy()
+  }
+})
