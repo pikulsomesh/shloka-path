@@ -19,6 +19,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
 | 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
 | 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | A new text is one plain file in `texts/`, which a job turns into content files inside the same pull request | It can be done from GitHub's website, needs no code change, and a person sees the draft before it goes live |
+| 2026-12-21 | The job never divides compounds by meaning. It marks them low confidence, or medium when the division is copied from another text | A guess would look like an analysis |
+| 2026-12-21 | A line with the wrong number of syllables stops a new text until a person corrects it or gives a reason | The job could write a reason by itself, but that would only hide the problem |
 | 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
 | 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |
 | 2026-12-21 | Corrections to the scanned commentary are kept as a separate list, in `content/corrections/sastry.json`, and applied on import | Each change stays visible with its reason, and the source text can be compared with the original |
