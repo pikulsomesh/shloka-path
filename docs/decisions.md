@@ -25,5 +25,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
 | 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
 | 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
+| 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
+| 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
+| 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
+| 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
 | 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
 | 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |
