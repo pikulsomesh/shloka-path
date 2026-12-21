@@ -1,0 +1,79 @@
+import { expect, test, type Page } from '@playwright/test'
+
+test('shows a verse in three views, with its label', async ({ page }) => {
+  await page.goto('./#/read')
+  const verse = page.locator('#vsn-names-1')
+  await expect(verse.getByText('Unreviewed')).toBeVisible()
+  await expect(verse).toContainText('viṣṇur-vaṣaṭ-kāro')
+  await page.getByRole('radio', { name: 'As printed' }).check()
+  await expect(verse).toContainText('viṣṇurvaṣaṭkāro')
+  await page.getByRole('radio', { name: 'By meaning' }).check()
+  await expect(verse).toContainText('bhūta + bhavya + bhavat + prabhuḥ')
+  await expect(verse).toContainText('The Lord of the past, present and future')
+})
+
+test('a tapped word explains its names and can be reported', async ({ page }) => {
+  await page.goto('./#/read')
+  await page.locator('#vsn-names-2').getByRole('button', { name: /jño/ }).click()
+  const details = page.getByRole('dialog')
+  await expect(details.getByRole('heading', { name: 'kṣetrajñaḥ' })).toBeVisible()
+  await expect(details.getByRole('heading', { name: 'akṣaraḥ' })).toBeVisible()
+  await expect(details).toContainText('aḥ + a becomes o, and the a falls silent')
+  const report = new URL((await details.getByRole('link', { name: 'Report a mistake' }).getAttribute('href'))!)
+  expect(report.pathname).toBe('/pikulsomesh/shloka-path/issues/new')
+  expect(report.searchParams.get('body')).toContain('vsn-names-2, line 2')
+  await page.keyboard.press('Escape')
+  await expect(details).toBeHidden()
+  await page.locator('#vsn-names-2').getByRole('button', { name: /jño/ }).click()
+  await expect(details).toBeVisible()
+})
+
+test('an address opens a verse and a name', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-7/62')
+  await expect(page.getByRole('dialog').getByRole('heading', { name: 'trikakubdhāma' })).toBeVisible()
+  await expect(page.locator('#vsn-names-7')).toBeInViewport()
+})
+
+test('settings change the text and are remembered', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByRole('radio', { name: 'Devanagari' }).check()
+  await page.getByRole('radio', { name: 'Night' }).check()
+  await page.reload()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await page.getByRole('link', { name: 'Read', exact: true }).click()
+  await expect(page.locator('#vsn-names-1')).toContainText('विष्णुर्-वषट्-कारो')
+})
+
+const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => Math.round(verse.getBoundingClientRect().top))
+
+test('Back returns to the place the learner had reached', async ({ page }) => {
+  for (const address of ['./#/read', './#/read/vsn-names-2']) {
+    await page.goto('./#/today')
+    await page.goto(address)
+    await page.locator('#vsn-names-6').evaluate((verse) => window.scrollBy(0, verse.getBoundingClientRect().top - 100))
+    await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-6')
+    await page.getByRole('link', { name: 'Settings' }).click()
+    await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
+    await page.goBack()
+    await expect.poll(() => topOf(page, 'vsn-names-6'), address).toBe(100)
+  }
+})
+
+test('changing the view keeps the verse where it is', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-6')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  const before = await topOf(page, 'vsn-names-6')
+  for (const name of ['By meaning', 'As printed', 'Easy to say']) {
+    await page.getByRole('radio', { name }).check()
+    await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), name).toBeLessThanOrEqual(1)
+  }
+})
+
+test('a verse opened by its address is not hidden behind the bar on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 })
+  await page.goto('./#/read/vsn-names-6')
+  const bar = page.locator('.views')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  expect((await bar.boundingBox())!.height).toBeLessThan(75)
+  expect(await topOf(page, 'vsn-names-6')).toBeGreaterThanOrEqual(Math.round((await bar.boundingBox())!.height))
+})

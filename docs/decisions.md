@@ -14,3 +14,33 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The service worker is written by hand, in `tools/sw-template.js` | It is about 50 lines, and the rule that an update never leaves an old copy stuck is easier to test |
 | 2026-12-21 | Page addresses sit behind a `#` | They then work from a subfolder and offline with no server rules |
 | 2026-12-21 | TypeScript 6 rather than 7 | The Svelte type checker calls its TypeScript 7 support experimental |
+| 2026-12-21 | Texts live in `content/texts/<id>/`, and the app finds them by itself | A new text then needs no change to the code |
+| 2026-12-21 | Features join the app through `app/<feature>/plugin.ts` | Several people can add screens at once without editing the same files |
+| 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
+| 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
+| 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | Corrections to the scanned commentary are kept as a separate list, in `content/corrections/sastry.json`, and applied on import | Each change stays visible with its reason, and the source text can be compared with the original |
+| 2026-12-21 | Where the sources have different words, the name verses print the PDF's word and keep the open data's beside it. Spelling follows the usual standard | The plan names the PDF as the guide for wording. Every difference is in `docs/variants.md` |
+| 2026-12-21 | A name keeps its number when its word or place differs. The PDF's order gives 478, 481, 479, 480 in verse 51 and 642, 644, 643 in verse 69 | The meanings and commentary are linked by number |
+| 2026-12-21 | Where the printed word differs from the one that Sastry translates, a short meaning of our own comes first, marked "editorial" in the data | Sastry's heading would describe a different word |
+| 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
+| 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
+| 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
+| 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
+| 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
+| 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |
+| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
+| 2026-12-21 | Saved progress is a history of tries that is only ever added to. Levels, reviews and streaks are worked out from it | Two devices can then be combined in any order, and nothing is counted twice |
+| 2026-12-21 | The name verses come first on the learning path, and the opening and closing sections follow | They are what most learners come for. Any verse can still be opened at any time |
+| 2026-12-21 | A shaky try finishes a step and a missed one does not | Learners keep moving, and difficult words come back in review anyway |
+| 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
+| 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
+| 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
+| 2026-12-21 | An answer in review mode counts only while the content says exactly what the reviewer saw | A later edit then puts the item back in the list, and a check fails if a verse says "approved" without a matching answer in `content/review/decisions.json` |
+| 2026-12-21 | A verse's breaks are approved when every line has been approved as a whole. Uncertain and long words are asked about first, on their own | Approving a line takes one tap, and nothing in it is skipped |
+| 2026-12-21 | Approving a split leaves its confidence level alone | Confidence describes the evidence, and approval says who checked it |
+| 2026-12-21 | The saved copy opens first, and a new version is offered with a Reload button instead of reloading by itself | It opens at once on a poor connection, the page and its scripts always match, and a recitation is never interrupted. See `docs/offline.md` |
+| 2026-12-21 | Audio is saved only when the learner asks | It is by far the largest download, and may be on mobile data |
+| 2026-12-21 | Audio may be published | NVIDIA's BigVGAN-v2 code and weights are under the MIT licence, Vāgdhenu is Apache-2.0 and IndicF5 is MIT. None restricts the audio made with them |
+| 2026-12-21 | Clips are stored in the `audio-v1` release under a name that includes part of their checksum, and `content/audio/clips.json` lists them | Remaking a clip cannot break a site built from an older list |
+| 2026-12-21 | A clip passes screening with at most 6% wrong letters, the right number of syllables and no pause over 0.45 seconds | The listening model itself gets about 4% of letters wrong. A pass is a filter, so the clip stays unreviewed |

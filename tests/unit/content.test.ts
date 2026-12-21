@@ -1,0 +1,102 @@
+import { expect, test } from 'vitest'
+import { fitsMetre } from '../../app/lib/metre'
+import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
+import { names, texts } from '../../app/lib/text'
+import sourceList from '../../content/sources/vsn-name-verses.json'
+import { comparable, join, joinAll } from '../../tools/sandhi'
+
+const verses = texts.flatMap((text) => text.verses)
+const lines = verses.flatMap((verse) => [
+  ...(verse.speaker ? [{ ...verse.speaker, where: `${verse.id}, speaker` }] : []),
+  ...verse.lines.map((line, i) => ({ ...line, where: `${verse.id}, line ${i + 1}` })),
+])
+
+test('names run from 1 to 1000 with no gaps or repeats', () => {
+  expect(names.map((name) => name.n)).toEqual(Array.from({ length: 1000 }, (_, i) => i + 1))
+  for (const name of names) expect(name.meaning, String(name.n)).toBeTruthy()
+})
+
+test('the open data says the same thing in both scripts', () => {
+  for (const { n, lines: source } of sourceList)
+    for (const { devanagari, roman } of source) if (!roman.includes('(')) expect(toRoman(devanagari), `verse ${n}`).toBe(roman)
+})
+
+test('every verse has its own id, and the id starts with the text', () => {
+  expect(new Set(verses.map((verse) => verse.id)).size).toBe(verses.length)
+  for (const text of texts) for (const { id } of text.verses) expect(id).toMatch(new RegExp(`^${text.id}-[a-z0-9-]+$`))
+})
+
+test('every text names its source and licence', () => {
+  for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+const nameVerses = verses.filter((verse) => verse.id.startsWith('vsn-names-'))
+
+test('name verses run in order and hold every one of their names once', () => {
+  const numbers = nameVerses.map((verse) => verse.number!)
+  expect(numbers).toEqual(numbers.toSorted((a, b) => a - b))
+  for (const verse of nameVerses) {
+    const used = verse.lines.flatMap((line) => line.words.flatMap((word) => word.name ?? []))
+    expect(used.toSorted((a, b) => a - b), verse.id).toEqual(names.filter((name) => name.verse === verse.number).map((name) => name.n))
+  }
+})
+
+test.for(nameVerses)('$id: the printed lines match the open data, or say how they differ', ({ number, lines: printed }) => {
+  const source = sourceList.find((item) => item.n === number)!.lines
+  expect(printed.length).toBe(source.length)
+  printed.forEach((line, i) => {
+    if (line.printed !== source[i]!.roman) expect(line.variants?.map((variant) => variant.reading)).toContain(source[i]!.roman)
+  })
+})
+
+test.for(verses)('$id: the metre is right, or the reason is given', ({ metre, metreNote, lines: printed }) => {
+  const fits = printed.every((line) => fitsMetre(countSyllables(line.printed), metre))
+  if (metreNote) expect(fits, 'has a metreNote that it does not need').toBe(false)
+  else expect(printed.map((line) => countSyllables(line.printed)), metre).toSatisfy(() => fits)
+})
+
+test.for(lines)('$where: is clean text that survives a change of script', ({ printed }) => {
+  expect(printed).toMatch(/^\S+( \S+)*$/)
+  expect(printed).not.toMatch(/[ēō|।॥\d()'-]/)
+  expect(printed).toBe(printed.normalize('NFC'))
+  expect(toRoman(toDevanagari(printed))).toBe(printed)
+})
+
+test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllables', ({ printed, easy, words }) => {
+  expect(easy.replaceAll('-', '')).toBe(printed)
+  const openingOf = (text: string) => /^[^aāiīuūṛṝḷeo]*[aāiīuūṛṝḷeo]/.exec(text)?.[0]
+  // A piece of one syllable is only allowed when it is a real word or part, such as śrīr in śrīr-vijayo.
+  const short = new Set(words.flatMap((word) => word.parts).filter((part) => countSyllables(part) === 1).map(openingOf))
+  for (const word of easy.split(' ')) {
+    const pieces = word.split('-')
+    expect(pieceProblem(pieces)).toBeNull()
+    for (const piece of pieces) expect(countSyllables(piece), piece).toBeLessThanOrEqual(4)
+    if (pieces.length > 1) for (const piece of pieces) expect(countSyllables(piece) > 1 || short.has(openingOf(piece)), `${piece} is one syllable`).toBe(true)
+  }
+})
+
+test.for(lines)('$where: the parts join back into the printed line', ({ printed, words }) => {
+  const changes: (string | undefined)[] = []
+  let text = ''
+  for (const word of words) {
+    const whole = joinAll(word.parts)
+    expect(comparable(whole.text), word.form).toBe(comparable(word.form))
+    expect(word.inside ?? [], word.form).toEqual(whole.changes)
+    const joined = text ? join(text, whole.text) : { text: whole.text, change: null }
+    changes.push(joined.change ?? undefined)
+    text = joined.text
+  }
+  expect(comparable(text)).toBe(comparable(printed))
+  expect(words.map((word) => word.join)).toEqual(changes)
+})
+
+test.for(lines)('$where: every printed word leads to a word that explains it', ({ printed, words }) => {
+  const covered = new Set(words.flatMap((word) => word.at))
+  expect([...covered].sort((a, b) => a - b)).toEqual(printed.split(' ').map((_, i) => i))
+})
+
+test('uncertain splits say why', () => {
+  for (const { words, where } of lines)
+    for (const word of words)
+      if (word.confidence !== 'high') expect(word.note ?? word.alternatives, `${where}: ${word.form}`).toBeTruthy()
+})

@@ -1,0 +1,99 @@
+name: Audio
+
+# Makes a clip for each half verse that has none, or whose wording changed, and stores it in the audio-v1 release.
+# Clips reach the site when content/audio/clips.json lists them. That list goes through a pull request.
+on:
+  push:
+    branches: [main]
+    paths: ['content/**.json', '!content/audio/**']
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: Also remake clips that failed screening
+        type: boolean
+        default: false
+      limit:
+        description: Make at most this many clips (0 for all)
+        type: number
+        default: 0
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q indic-transliteration==2.3.75 && python -m unittest discover -s tools/audio
+      - id: plan
+        run: |
+          if gh release view audio-v1 >/dev/null 2>&1; then gh release download audio-v1 --pattern index.json; fi
+          echo "shards=$(python tools/audio/lines.py plan --index index.json --out jobs --shards 40 --limit "$LIMIT" $RETRY)" >> "$GITHUB_OUTPUT"
+        env:
+          LIMIT: ${{ inputs.limit || 0 }}
+          RETRY: ${{ inputs.retry && '--retry' || '' }}
+      - uses: actions/upload-artifact@v7
+        if: steps.plan.outputs.shards != '[]'
+        with:
+          name: jobs
+          path: jobs/
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8  # GitHub allows 20 jobs at once for the whole account
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/voice-setup
+      - uses: actions/download-artifact@v7
+        with:
+          name: jobs
+          path: jobs
+      - run: python tools/audio/render.py --jobs jobs/${{ matrix.shard }}.json --out clips --minutes 210
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: clips-${{ matrix.shard }}
+          path: clips/
+
+  collect:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: clips-*
+          path: clips
+      - run: |
+          gh release view audio-v1 >/dev/null 2>&1 || gh release create audio-v1 --latest=false --title "Chanting clips" --notes-file tools/audio/RELEASE.md
+          gh release download audio-v1 --pattern index.json || true
+          python tools/audio/lines.py merge --index index.json --clips clips --assets assets
+          find assets -name '*.mp3' -print0 | xargs -0 -r -n 50 gh release upload audio-v1 --clobber
+          gh release upload audio-v1 index.json --clobber
+      - uses: actions/upload-artifact@v7
+        with:
+          name: index
+          path: index.json
