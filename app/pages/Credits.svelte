@@ -22,6 +22,11 @@
   <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
+<p>
+  The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
+  five public copies, among them the Tirumala temple's worship book, V. Sadagopan's copy and
+  <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>. The English meanings were written for this app.
+</p>
 
 <h2>This app</h2>
 <p>

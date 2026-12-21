@@ -7,6 +7,7 @@ export const METRES: Record<string, number> = {
   shalini: 11,
   jagati: 12,
   vamshastha: 12,
+  manjubhashini: 13,
   vasantatilaka: 14,
   malini: 15,
   mandakranta: 17,
