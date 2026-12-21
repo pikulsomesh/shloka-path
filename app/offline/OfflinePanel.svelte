@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import { everythingSaved } from '../lib/offline'
   import { removeClips, removeStaleClips, savedClips, saveClips, type Clip, type SaveResult } from './audio'
   import { dataKept, keepData, type Kept } from './storage'
 
@@ -28,7 +29,7 @@
   onMount(() => {
     checkApp()
     dataKept().then((answer) => (kept = answer))
-    removeStaleClips(clips).catch(() => {}).then(count)
+    count()
     return () => saving?.abort()
   })
 
@@ -45,9 +46,9 @@
     const worker = navigator.serviceWorker
     if (!worker) return (app = 'unsupported')
     try {
-      app = worker.controller || (await worker.getRegistration())?.active ? 'saved' : 'not-saved'
+      app = (await everythingSaved()) ? 'saved' : 'not-saved'
       // The first visit may still be saving the app.
-      if (app === 'not-saved') worker.ready.then(() => (app = 'saved'))
+      if (app === 'not-saved') worker.ready.then(everythingSaved).then((all) => (app = all ? 'saved' : 'not-saved'))
     } catch {
       app = 'unsupported'
     }
@@ -155,7 +156,7 @@
     {:else if kept === 'may-be-cleared' && refused}
       The browser did not agree this time. It may agree after you have used the app more or installed it.
     {:else if kept === 'may-be-cleared'}
-      The browser has not promised to keep what is saved here. It may clear it when space runs low.
+      The browser has not promised to keep what is saved here. It may clear it when space runs low, and Safari may after a week without a visit.
     {:else if kept === 'unknown'}
       This browser does not say whether it will keep what is saved here.
     {/if}
@@ -163,7 +164,7 @@
   {#if kept === 'may-be-cleared'}
     <button type="button" onclick={ask}>Ask the browser to keep it</button>
   {/if}
-  <p class="note">Browsers can clear saved data, and so can you by accident. Export your progress now and then.</p>
+  <p class="note">On a phone, adding the app to your Home Screen makes this less likely. Open it from there once while connected, so that it can save its own copy.</p>
 </section>
 
 <style>

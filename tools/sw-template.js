@@ -25,6 +25,18 @@ self.addEventListener('fetch', (event) => {
   else event.respondWith(openFile(request))
 })
 
+// A page asks whether everything is still here. Browsers can lose saved files, so missing ones are saved again.
+self.addEventListener('message', (event) => {
+  if (event.data !== 'is-everything-saved') return
+  const [port] = event.ports
+  event.waitUntil(repair().then(() => port.postMessage(true), () => port.postMessage(false)))
+})
+
+async function repair() {
+  const saved = new Set((await (await caches.open(CACHE)).keys()).map((request) => request.url))
+  if (!Object.keys(FILES).every((path) => saved.has(new URL(ROOT + path).href))) await saveRelease()
+}
+
 /** Saves every file of this release, or fails and is tried again at the next visit. */
 async function saveRelease() {
   const cache = await caches.open(CACHE)
@@ -66,12 +78,12 @@ async function sha256(body) {
 
 const releases = async () => (await caches.keys()).filter((name) => name.startsWith(PREFIX))
 
-/** Keeps one earlier release for pages that are still open on it. Progress and audio are never touched here. */
+/** Keeps two earlier releases for pages that are still open on them. Progress and audio are never touched here. */
 async function removeOldReleases() {
-  let kept = false
+  let kept = 0
   for (const name of (await releases()).reverse()) {
     if (name === CACHE) continue
-    if (!kept && (await (await caches.open(name)).match(INDEX))) kept = true
+    if (kept < 2 && (await (await caches.open(name)).match(INDEX))) kept++
     else await caches.delete(name)
   }
 }
@@ -87,7 +99,6 @@ async function openFile(request) {
 }
 
 async function openAudio(request) {
-  if (request.cache === 'no-store') return fetch(request)
   const cache = await caches.open(AUDIO)
   const saved = await cache.match(request.url)
   if (saved) return part(request, saved)

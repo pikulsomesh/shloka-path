@@ -90,8 +90,13 @@ export async function saveClips(
   const waiting = clips.filter((clip) => !already.has(clip.id))
   onProgress?.(already.size, clips.length)
 
-  const full = new AbortController()
-  const stop = signal ? AbortSignal.any([signal, full.signal]) : full.signal
+  // One controller for both reasons to stop, because AbortSignal.any is missing in older Safari versions.
+  const stopper = new AbortController()
+  const stop = stopper.signal
+  const cancel = () => stopper.abort()
+  if (signal?.aborted) cancel()
+  signal?.addEventListener('abort', cancel)
+  let full = false
 
   async function work() {
     while (!stop.aborted) {
@@ -100,7 +105,10 @@ export async function saveClips(
       try {
         await saveClip(cache!, clip, stop)
       } catch (error) {
-        if ((error as Error).name === 'QuotaExceededError') full.abort()
+        if ((error as Error).name === 'QuotaExceededError') {
+          full = true
+          cancel()
+        }
         else if (!stop.aborted) result.failed.push(clip.id)
         continue
       }
@@ -109,8 +117,9 @@ export async function saveClips(
     }
   }
   await Promise.all(Array.from({ length: AT_ONCE }, work))
+  signal?.removeEventListener('abort', cancel)
 
-  if (full.signal.aborted) result.stopped = 'full'
+  if (full) result.stopped = 'full'
   else if (signal?.aborted && already.size + result.saved + result.failed.length < clips.length) result.stopped = 'aborted'
   return result
 }

@@ -151,10 +151,12 @@ test('a page left open through an update can still load its own files', async ({
   await eventually(other, 'Second release')
   expect(await page.evaluate(async () => (await fetch('assets/early-1.js')).text())).toContain('first')
 
-  retitle(site, 'Third release')
-  site.release()
-  await eventually(other, 'Third release')
-  await expect.poll(() => appCopies(page), 'only one earlier release is kept').toHaveLength(2)
+  for (const title of ['Third release', 'Fourth release']) {
+    retitle(site, title)
+    site.release()
+    await eventually(other, title)
+  }
+  await expect.poll(() => appCopies(page), 'only two earlier releases are kept').toHaveLength(3)
   expect(await appCopies(page)).not.toContain(first)
 })
 
@@ -192,6 +194,18 @@ test('a release that cannot start is still replaced by the next one', async ({ p
   retitle(site, 'Repaired release')
   site.release()
   await eventually(page, 'Repaired release')
+  await saved(page)
+})
+
+test('files the browser has lost are saved again at the next visit', async ({ page, context }) => {
+  await page.goto('./')
+  await saved(page)
+  await page.evaluate(async () => { for (const name of await caches.keys()) await caches.delete(name) })
+  await page.reload()
+  await saved(page)
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   await saved(page)
 })
 

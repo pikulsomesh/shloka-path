@@ -11,11 +11,23 @@ export async function prepareOffline(report: (state: OfflineState) => void): Pro
     const registration = await navigator.serviceWorker.register(`${base}sw.js`, { scope: base, updateViaCache: 'none' })
     lookForUpdates(registration)
     if (!registration.active) await installed(registration.installing ?? registration.waiting)
-    report('ready')
   } catch {
     // Without a connection registering can fail even though a saved copy is already in use.
-    report((await navigator.serviceWorker.getRegistration().catch(() => undefined))?.active ? 'ready' : 'failed')
   }
+  report((await everythingSaved()) ? 'ready' : 'failed')
+}
+
+/** Asks the service worker whether all files are there. It first saves any that have gone missing. */
+export async function everythingSaved(): Promise<boolean> {
+  const registration = await navigator.serviceWorker?.getRegistration().catch(() => undefined)
+  const worker = registration?.active
+  if (!worker) return false
+  return new Promise((answer) => {
+    const { port1, port2 } = new MessageChannel()
+    port1.onmessage = ({ data }) => answer(data === true)
+    setTimeout(() => answer(false), 60_000)
+    worker.postMessage('is-everything-saved', [port2])
+  })
 }
 
 function installed(worker: ServiceWorker | null): Promise<void> {
