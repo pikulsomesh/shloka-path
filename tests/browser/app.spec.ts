@@ -19,7 +19,7 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
 })
 
 test('nothing is wider than the screen', async ({ page }) => {
-  for (const name of ['today', 'status', 'credits']) {
+  for (const name of ['today', 'read', 'settings', 'status', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const extra = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
