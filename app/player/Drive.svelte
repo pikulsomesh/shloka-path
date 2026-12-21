@@ -43,7 +43,7 @@
   {:else}
     <p class="what">{what}</p>
     <p class="how">{how[0]!.toUpperCase() + how.slice(1)}.</p>
-    <button class="start" onclick={() => session.start()}>Start</button>
+    <button class="start filled" onclick={() => session.start()}>Start</button>
     <p role="status">
       {#if player.state === 'finished'}Finished.{:else if player.state === 'failed'}The sound could not be loaded. Check your
         connection, then press Start.{/if}
@@ -66,14 +66,12 @@
     width: 100%;
     height: min(45vh, 20rem);
     margin: 1.25rem 0;
-    border: 0;
     border-radius: 1.25rem;
-    background: var(--mark);
-    color: var(--paper);
     font: 700 3.5rem/1 var(--verse);
     cursor: pointer;
   }
-  /* Dark whatever the theme, so that the phone does not light up the car at night. */
+  /* Dark whatever the theme, so that the phone does not light up the car at night. The colours are fixed because the
+     build settles the theme's variables for the whole page, so they cannot be dark in one place. */
   .road { position: fixed; inset: 0; z-index: 10; background: #05060f; color: #a9afd0; color-scheme: dark; }
   .whole {
     display: grid;

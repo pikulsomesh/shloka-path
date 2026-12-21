@@ -8,7 +8,7 @@
   <button onclick={() => player.previous()} disabled={!player.active} aria-label="Previous verse">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.5v14H6zM19 5v14L9.5 12z" /></svg>
   </button>
-  <button class="main" onclick={() => (player.active ? player.toggle() : onstart())} {disabled}>
+  <button class="main filled" onclick={() => (player.active ? player.toggle() : onstart())} {disabled}>
     <svg viewBox="0 0 24 24" aria-hidden="true">
       {#if player.state === 'playing'}<path d="M6 5h4v14H6zM14 5h4v14h-4z" />{:else}<path d="M7 4.5v15L20 12z" />{/if}
     </svg>
@@ -28,12 +28,10 @@
     gap: 0.5rem;
     min-width: 3.25rem;
     height: 3.25rem;
-    border: 1px solid var(--line);
-    border-radius: 0.5rem;
-    background: none;
     cursor: pointer;
   }
+  button:not(.filled) { border: 1px solid var(--line); border-radius: 0.5rem; background: none; }
   button:disabled { opacity: 0.4; cursor: default; }
-  .main { min-width: 9rem; background: var(--mark); border-color: var(--mark); color: var(--paper); font-weight: 600; }
+  .main { min-width: 9rem; }
   svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
 </style>
