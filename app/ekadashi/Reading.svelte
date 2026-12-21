@@ -133,7 +133,7 @@
   {#each text.sections as section (section.id)}
     <h2>{section.title} {#if isUnreviewed(section)}<span class="unreviewed">Unreviewed</span>{/if}</h2>
     {#each section.verses as verse (verse.id)}
-      <article id={verse.id} aria-label={verseTitle(verse, section)}>
+      <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
           <p class="note">
             {verse.number ?? ''}
@@ -170,11 +170,11 @@
   h2 { margin: 2.5rem 0 0.5rem; }
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    /* A close guess at the height until then: the number, and two lines that take two rows each on a phone. */
-    article { --rows: 2; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + (var(--rows) * 1.75 + 0.7) * 1.5rem * var(--scale)); }
+    /* A close guess at the height until then: the number, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.5rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
-    article { --rows: 4; }
+    article { --rows: 2; }
   }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
