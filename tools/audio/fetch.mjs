@@ -1,10 +1,11 @@
-// Downloads every published clip from the audio release into dist/audio, after the site is built,
-// so that they stay out of the service worker's list of files to save.
-// Clips are named in content/audio/clips.json and content/audio/comparisons.json. With neither file it does nothing.
-// In the release, audio/<name>.mp3 is stored as <name>.<first 8 characters of its sha256>.mp3,
-// so remaking a clip never breaks a site built from an older list.
+// Puts the published clips into dist/audio, after the site is built, so that they stay out of the
+// service worker's list of files to save.
+// The clips are in one zip in the audio-v1 release. content/audio/release.json names it with its checksum.
+// Without that file there is no audio yet, and this does nothing.
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
@@ -12,36 +13,31 @@ const RELEASE = 'https://github.com/pikulsomesh/shloka-path/releases/download/au
 
 const hash = (data) => createHash('sha256').update(data).digest('hex')
 
-async function list(path) {
+async function read(path, otherwise) {
   try {
     return JSON.parse(await readFile(path, 'utf8'))
   } catch (error) {
-    if (error.code === 'ENOENT') return {}
+    if (error.code === 'ENOENT') return otherwise
     throw error
   }
 }
 
-export function assets(clips, comparisons) {
+/** Every clip the app may ask for, with the checksum it must have. */
+export function wanted(clips, comparisons) {
   const all = [...(clips.clips ?? []), ...(comparisons.comparisons ?? []).flatMap((c) => c.options)]
   return all.map(({ src, sha256 }) => {
     if (!/^audio\/[a-z0-9-]+\.mp3$/.test(src)) throw new Error(`Unexpected clip path: ${src}`)
     if (!/^[0-9a-f]{64}$/.test(sha256)) throw new Error(`No checksum for ${src}`)
-    const file = basename(src)
-    return { file, sha256, url: `${RELEASE}/${file.replace(/\.mp3$/, `.${sha256.slice(0, 8)}.mp3`)}` }
+    return { file: basename(src), sha256 }
   })
 }
 
-async function download({ file, sha256, url }, folder) {
-  const target = join(folder, file)
-  const saved = await readFile(target).catch(() => null)
-  if (saved && hash(saved) === sha256) return
+async function download(url) {
   for (let attempt = 1; ; attempt++) {
     try {
       const response = await fetch(url)
       if (!response.ok) throw new Error(`${response.status} for ${url}`)
-      const data = Buffer.from(await response.arrayBuffer())
-      if (hash(data) !== sha256) throw new Error(`Checksum differs for ${url}`)
-      return await writeFile(target, data)
+      return Buffer.from(await response.arrayBuffer())
     } catch (error) {
       if (attempt === 4) throw error
       await new Promise((done) => setTimeout(done, 1000 * 2 ** attempt))
@@ -49,15 +45,28 @@ async function download({ file, sha256, url }, folder) {
   }
 }
 
+export async function place(files, clips, folder, get = download) {
+  await mkdir(folder, { recursive: true })
+  for (const { name, sha256 } of files) {
+    if (!/^[a-z0-9-]+\.zip$/.test(name)) throw new Error(`Unexpected file name: ${name}`)
+    const data = await get(`${RELEASE}/${name}`)
+    if (hash(data) !== sha256) throw new Error(`Checksum differs for ${name}`)
+    const zip = join(await mkdtemp(join(tmpdir(), 'clips-')), name)
+    await writeFile(zip, data)
+    execFileSync('unzip', ['-qo', zip, '*.mp3', '-d', folder])
+  }
+  for (const { file, sha256 } of clips) {
+    if (hash(await readFile(join(folder, file))) !== sha256) throw new Error(`Checksum differs for ${file}`)
+  }
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const folder = process.argv[2] ?? 'dist/audio'
-  const queue = assets(await list('content/audio/clips.json'), await list('content/audio/comparisons.json'))
-  const total = queue.length
-  if (total) await mkdir(folder, { recursive: true })
-  await Promise.all(
-    Array.from({ length: 8 }, async () => {
-      for (let next; (next = queue.pop()); ) await download(next, folder)
-    }),
-  )
-  console.log(`${total} clips in ${folder}`)
+  const { files } = await read('content/audio/release.json', { files: [] })
+  if (files.length) {
+    const clips = wanted(await read('content/audio/clips.json', {}), await read('content/audio/comparisons.json', {}))
+    await place(files, clips, process.argv[2] ?? 'dist/audio')
+    console.log(`${clips.length} clips in place`)
+  } else {
+    console.log('No audio has been published yet')
+  }
 }

@@ -30,8 +30,7 @@ if [ ! -f "$VOICE_HOME/ready" ]; then
   touch "$VOICE_HOME/ready"
 fi
 
-curl -fsSL -o "$VOICE_HOME/index.json" \
-  https://github.com/pikulsomesh/shloka-path/releases/download/audio-v1/index.json || echo '{}' > "$VOICE_HOME/index.json"
+[ -f "$VOICE_HOME/index.json" ] || echo '{}' > "$VOICE_HOME/index.json"
 rm -rf "$VOICE_HOME/jobs"
 python tools/audio/lines.py plan --index "$VOICE_HOME/index.json" --out "$VOICE_HOME/jobs" --shards 1
 if [ -f "$VOICE_HOME/jobs/0.json" ]; then

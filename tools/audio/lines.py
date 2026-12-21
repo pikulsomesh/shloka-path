@@ -2,9 +2,10 @@
 
     python tools/audio/lines.py plan --index index.json --out jobs --shards 20
     python tools/audio/lines.py merge --index index.json --clips clips
-    python tools/audio/lines.py manifest --index index.json
+    python tools/audio/lines.py manifest --index index.json --assets assets --zip clips-1.zip
 
-index.json is kept in the audio release. It holds the last result for every clip.
+index.json holds the last result for every clip. It travels inside the zip, so that later runs can start from it.
+The zip goes in the audio-v1 release, and content/audio/release.json names it with its checksum.
 content/audio/hold.json lists lines not to make yet, because their wording is not settled.
 """
 import argparse
@@ -13,6 +14,8 @@ import hashlib
 import json
 import os
 import re
+import shutil
+import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENT = os.path.join(ROOT, "content")
@@ -112,11 +115,11 @@ def merge(a):
         if old and old["text"] == new["text"] and rank(old) >= rank(new):
             continue
         index[new["id"]] = new
-        fresh.append((path[:-5] + ".mp3", f"{new['id']}.{new['sha256'][:8]}.mp3"))
+        fresh.append((path[:-5] + ".mp3", new["id"] + ".mp3"))
     write(a.index, dict(sorted(index.items())))
     os.makedirs(a.assets, exist_ok=True)
     for source, name in fresh:
-        os.replace(source, os.path.join(a.assets, name))
+        shutil.copyfile(source, os.path.join(a.assets, name))
     print(f"{len(fresh)} new clips, {len(index)} in all")
 
 
@@ -129,6 +132,16 @@ def manifest(a):
             entry = {**made, **job["extra"], "src": f"audio/{clip}.mp3"}
             clips.append({k: entry[k] for k in FIELDS})
     write(os.path.join(CONTENT, "audio", "clips.json"), {"clips": clips})
+    names = [c["id"] + ".mp3" for c in clips]
+    pieces = read(os.path.join(CONTENT, "audio", "comparisons.json"), {"comparisons": []})
+    names += [os.path.basename(o["src"]) for c in pieces["comparisons"] for o in c["options"]]
+    with zipfile.ZipFile(a.zip, "w") as z:  # MP3s are already compressed
+        z.write(a.index, "index.json")
+        for name in names:
+            z.write(os.path.join(a.assets, name), name)
+    with open(a.zip, "rb") as f:
+        digest = hashlib.sha256(f.read()).hexdigest()
+    write(os.path.join(CONTENT, "audio", "release.json"), {"files": [{"name": os.path.basename(a.zip), "sha256": digest}]})
     failing = [c["id"] for c in clips if c["screen"]["result"] != "pass"]
     print(f"{len(clips)} clips listed, {len(failing)} failed screening: {', '.join(failing)}")
 
@@ -140,6 +153,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="jobs")
     ap.add_argument("--clips", default="clips")
     ap.add_argument("--assets", default="assets")
+    ap.add_argument("--zip", default="clips.zip")
     ap.add_argument("--shards", type=int, default=20)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--retry", action="store_true")
