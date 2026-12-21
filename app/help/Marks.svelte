@@ -24,11 +24,19 @@
   <dl class="marks">
     <div>
       <dt class="sanskrit">-</dt>
-      <dd>A place to split a long word while you learn it. It is not a pause.</dd>
+      <dd>A place to split a long word. Say the pieces one after another, without a pause.</dd>
+    </div>
+    <div>
+      <dt class="sanskrit"><span class="long" lang="sa">{show('e')}</span></dt>
+      <dd>A line under a letter means its vowel is long. Hold it for two beats.</dd>
+    </div>
+    <div>
+      <dt class="sanskrit"><span class="changed" lang="sa">{show('ro')}</span></dt>
+      <dd>A shaded letter is a sound that changed because two words meet. Say it as written.</dd>
     </div>
     <div>
       <dt class="sanskrit">ā ī ū</dt>
-      <dd>A line on top means a long vowel. Hold it for two beats.</dd>
+      <dd>In Roman letters, a line on top also means a long vowel.</dd>
     </div>
     <div>
       <dt class="sanskrit">’</dt>
@@ -39,6 +47,7 @@
       <dd>The end of a line, and the end of a verse. Breathe here.</dd>
     </div>
   </dl>
+  <p><a href="#/settings">Turn the underlines and shading on or off</a></p>
 </div>
 
 <style>
@@ -48,7 +57,9 @@
   .views dt { color: var(--muted); font-size: 0.9rem; }
   .views .sanskrit { display: block; font-size: 1.45rem; line-height: 1.5; }
   .sanskrit, .inline { font-family: var(--verse); }
-  [data-script='devanagari'] :is(.views .sanskrit, .inline), .danda { font-family: var(--deva); }
+  [data-script='devanagari'] :is(.views .sanskrit, .inline, .long, .changed), .danda { font-family: var(--deva); }
   .marks > div { display: grid; grid-template-columns: 5rem 1fr; align-items: baseline; }
   .marks dt { font-size: 1.3rem; color: var(--mark); }
+  .marks .long { color: var(--ink); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 0.22em; }
+  .marks .changed { background: var(--mark-wash); border-radius: 0.2em; }
 </style>

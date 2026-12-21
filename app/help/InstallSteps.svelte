@@ -48,7 +48,7 @@
 {:else}
   <p>The app then has its own icon and opens without the browser’s bars. It is free, and there is no app store to go through.</p>
   {#if install.canAsk}
-    <p><button type="button" onclick={() => install.ask()}>Install Shloka Path</button></p>
+    <p><button class="filled" type="button" onclick={() => install.ask()}>Install Shloka Path</button></p>
   {:else}
     <h3>{own.title}</h3>
     {@render list(own)}
@@ -70,5 +70,4 @@
   ol, ul { max-width: 40rem; padding-left: 1.4rem; }
   li { margin: 0.35rem 0; }
   summary { line-height: 2.75rem; color: var(--mark); cursor: pointer; }
-  button { min-height: 3rem; padding: 0 1.4rem; border: 0; border-radius: 0.6rem; background: var(--ink); color: var(--paper); font-weight: 600; cursor: pointer; }
 </style>

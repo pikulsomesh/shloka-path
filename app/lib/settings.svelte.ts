@@ -4,6 +4,7 @@ export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: ['roman', 'devanagari'],
   longMarks: ['plain', 'marked'],
+  marks: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],
   theme: ['auto', 'light', 'dark'],
 } as const
@@ -11,7 +12,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', longMarks: 'plain', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {

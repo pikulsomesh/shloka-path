@@ -33,3 +33,32 @@ button, select { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* The one main action on a screen, as a link or a button. */
+.filled {
+  display: inline-block;
+  padding: 0 1.4rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  line-height: 3rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+/* The label on word breaks and audio that no person has approved. */
+.unreviewed {
+  padding: 0.1rem 0.5rem;
+  border-radius: 1rem;
+  background: var(--mark-wash);
+  color: var(--mark);
+  font: 0.8rem/1.55 var(--ui);
+  text-decoration: none;
+}
+a.unreviewed { position: relative; }
+/* The label is small, so the area around it can be tapped too. */
+a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
+@media (forced-colors: active) {
+  .filled, .unreviewed { outline: 1px solid; }
+}
