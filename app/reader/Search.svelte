@@ -44,8 +44,11 @@
   /** Closes the list, and goes to the verse even when it is already the page's address. */
   function open(hit: Hit) {
     query = ''
-    if (location.hash === address(hit)) dispatchEvent(new HashChangeEvent('hashchange'))
-    else location.hash = address(hit)
+    if (location.hash === address(hit)) {
+      // Forget the place that the reader saved here, or it would stay there.
+      history.replaceState(null, '')
+      dispatchEvent(new HashChangeEvent('hashchange'))
+    } else location.hash = address(hit)
   }
 
   function submit(event: SubmitEvent) {
