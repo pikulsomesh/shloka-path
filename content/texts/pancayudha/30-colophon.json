@@ -1,0 +1,64 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "pancayudha-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the Śrī Pañcāyudha Stotram.",
+      "lines": [
+        {
+          "printed": "iti śrīpañcāyudhastotraṃ samāptam",
+          "easy": "iti śrī-pañcā-yudha-stotraṃ samāptam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīpañcāyudhastotram",
+              "parts": [
+                "śrī",
+                "pañca",
+                "āyudha",
+                "stotram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the hymn of the five weapons",
+              "confidence": "high"
+            },
+            {
+              "form": "samāptam",
+              "parts": [
+                "samāptam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "is complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
