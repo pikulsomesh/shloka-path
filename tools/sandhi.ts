@@ -14,15 +14,16 @@ const PLAIN: Record<string, string> = { bh: 'b', dh: 'd', gh: 'g' }
 const HARD = new Set('k kh c ch ṭ ṭh t th p ph ś ṣ s'.split(' '))
 const NASAL = new Set('ṅ ñ ṇ n m'.split(' '))
 
-/** Joins that follow no regular rule, written "end of the first|start of the second". */
-const IRREGULAR: Record<string, { joined: string; change: string }> = {
+// Pairs that the text joins in its own way: [first, second, joined, what happens].
+const IRREGULAR = [
+  ['nyagrodhaḥ', 'udumbaraḥ', 'nyagrodhodumbaraḥ', 'aḥ + u becomes o here, against the usual rule'],
   // vartata idam would be regular. The metre merges the vowels a second time.
-  'vartate|idam': { joined: 'vartatedam', change: 'e + i becomes e (irregular)' },
+  ['vartate', 'idam', 'vartatedam', 'e + i becomes e (irregular)'],
   // The refrain pauses before om, so u does not become v.
-  'bhirakṣatu|om': { joined: 'bhirakṣatuom', change: 'u stays before om, because of the pause' },
+  ['bhirakṣatu', 'om', 'bhirakṣatuom', 'u stays before om, because of the pause'],
   // śiraūru would be regular.
-  'śiras|ūru': { joined: 'śiroru', change: 'as + ū becomes o (irregular)' },
-}
+  ['śiras', 'ūru', 'śiroru', 'as + ū becomes o (irregular)'],
+] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
 
@@ -51,11 +52,8 @@ export function join(first: string, second: string): Join {
   })
   const same = make(last, next, null)
 
-  for (const [pair, { joined, change }] of Object.entries(IRREGULAR)) {
-    const [end, start] = pair.split('|') as [string, string]
-    if (first.endsWith(end) && second.startsWith(start))
-      return { text: first.slice(0, -end.length) + joined + second.slice(start.length), change }
-  }
+  for (const [one, two, joined, change] of IRREGULAR)
+    if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
 
   if (isVowel(last)) {
     if (!isVowel(next)) return same
