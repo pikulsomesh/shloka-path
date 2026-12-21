@@ -91,16 +91,31 @@ async function removeOldReleases() {
 /** The page always comes from the same release as its scripts. The browser looks for a newer one after each visit. */
 async function openApp(request) {
   const page = (await (await caches.open(CACHE)).match(INDEX)) ?? (await fetch(request))
-  if (!new URL(request.url).searchParams.has('isolated')) return page
-  // Lets the listening model use several processor cores. Unlike the older headers, this one leaves sign-in pop-ups alone.
-  const headers = new Headers(page.headers)
-  headers.set('document-isolation-policy', 'isolate-and-credentialless')
-  return new Response(page.body, { status: page.status, headers })
+  const isolated = new URL(request.url).searchParams.get('isolated')
+  if (isolated === null) return page
+  // Lets the listening model use several processor cores. The strict pair is for browsers that do not know the newer
+  // header yet. It cuts the page off from sign-in pop-ups, so it is only ever sent to this address.
+  return withHeaders(
+    page,
+    isolated === 'strict'
+      ? { 'cross-origin-opener-policy': 'same-origin', ...EMBEDDER }
+      : { 'document-isolation-policy': 'isolate-and-credentialless' },
+  )
+}
+
+const EMBEDDER = { 'cross-origin-embedder-policy': 'require-corp' }
+
+function withHeaders(response, extra) {
+  const headers = new Headers(response.headers)
+  for (const [name, value] of Object.entries(extra)) headers.set(name, value)
+  return new Response(response.body, { status: response.status, headers })
 }
 
 async function openFile(request) {
   const own = await (await caches.open(CACHE)).match(request, { ignoreVary: true })
-  return own ?? (await caches.match(request, { ignoreVary: true })) ?? fetch(request)
+  const file = own ?? (await caches.match(request, { ignoreVary: true })) ?? (await fetch(request))
+  // A strict page refuses to start a worker without this. Other pages ignore it.
+  return request.destination === 'worker' ? withHeaders(file, EMBEDDER) : file
 }
 
 async function openAudio(request) {

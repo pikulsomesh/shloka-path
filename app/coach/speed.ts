@@ -49,7 +49,7 @@ export function knownSpeed(): Speed | undefined {
 export const forgetSpeed = () => localStorage.removeItem(STORE)
 
 /** Phones and Macs mix fast and slow cores, so more threads can be slower. Only measuring tells. */
-export const choices = (count: number, isolated: boolean): number[] => (isolated ? [1, 2, 4, 6, 8].filter((n) => n <= count) : [1])
+export const choices = (count: number, isolated: boolean): number[] => (isolated ? [1, 2, 4, 6, 8, 12].filter((n) => n <= count) : [1])
 
 export function fastest(tried: Speed['tried']): number {
   const best = Math.min(...tried.map((t) => t.ms))
@@ -103,6 +103,8 @@ export async function measureSpeed(onStep: (done: number, total: number) => void
       }
       expected ??= heard
       if (heard === expected) tried.push({ threads, ms: Math.round(times.sort((a, b) => a - b)[Math.floor(RUNS / 2)]!) })
+      // Once more threads are clearly slower, even more will not help.
+      if (tried.at(-1)!.ms > 1.3 * Math.min(...tried.map((t) => t.ms))) break
     } catch (error) {
       if (threads === 1) throw error
     } finally {
@@ -116,18 +118,25 @@ export async function measureSpeed(onStep: (done: number, total: number) => void
 }
 
 /**
- * Chrome lets a page use several cores only if it arrives with a special header. The service worker adds that header
- * when the address has "?isolated". Safari and Firefox do not know the header, so they stay on one thread.
+ * A browser lets a page use several cores only if it arrives with special headers. The service worker adds them when the
+ * address has "?isolated". Chrome, Edge and other Chromium browsers know a header that leaves the rest of the app alone.
+ * Safari and Firefox need the older, strict pair.
  */
 export async function isolate(isBusy: () => boolean): Promise<void> {
   const address = new URL(location.href)
-  const chromium = 'userAgentData' in navigator
-  if (crossOriginIsolated || !chromium || address.searchParams.has('isolated') || !('serviceWorker' in navigator)) return
-  if (import.meta.env.DEV) return
+  if (crossOriginIsolated || address.searchParams.has('isolated') || !('serviceWorker' in navigator) || import.meta.env.DEV) return
   if (!navigator.serviceWorker.controller) {
     await new Promise((resolve) => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }))
   }
-  if (isBusy()) return
-  address.searchParams.set('isolated', '')
+  if (isBusy() || location.hash !== address.hash) return
+  address.searchParams.set('isolated', 'userAgentData' in navigator ? '' : 'strict')
+  location.replace(address)
+}
+
+/** The rest of the app goes back to its normal address, where signing in works in every browser. */
+export function leaveIsolation() {
+  const address = new URL(location.href)
+  if (!address.searchParams.has('isolated')) return
+  address.searchParams.delete('isolated')
   location.replace(address)
 }

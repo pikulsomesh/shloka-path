@@ -3,6 +3,7 @@ import { choices, fastest } from '../../app/coach/speed.ts'
 
 test('tries only what the device and the browser allow', () => {
   expect(choices(8, true)).toEqual([1, 2, 4, 6, 8])
+  expect(choices(16, true)).toEqual([1, 2, 4, 6, 8, 12])
   expect(choices(4, true)).toEqual([1, 2, 4])
   expect(choices(8, false)).toEqual([1])
 })

@@ -5,6 +5,8 @@ on:
   pull_request:
     paths:
       - app/coach/**
+      - tests/speech/**
+      - playwright.speech.config.ts
       - .github/workflows/speech-page.yml
 
 permissions:
@@ -24,9 +26,17 @@ env:
 
 jobs:
   real-model:
-    name: real model
-    runs-on: ubuntu-latest
+    name: real model on ${{ matrix.system }}
+    # Each system also prints how long the model takes with each number of threads.
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.system }}
     timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -36,6 +46,7 @@ jobs:
       - uses: actions/cache@v6
         with:
           path: speech-model-cache/
+          enableCrossOsArchive: true
           key: speech-model-${{ env.MODEL_REVISION }}
       - name: Download the model and the sample recording
         run: |
@@ -50,9 +61,9 @@ jobs:
             get "$file" "$base/$file"
           done
           get sushrota-sample.wav "$SAMPLE_URL"
-          echo "$MODEL_SHA256  sushrota_sanskrit_ctc_int8.onnx" | sha256sum --check --strict
-          echo "$SAMPLE_SHA256  sushrota-sample.wav" | sha256sum --check --strict
-          test "$(stat --format=%s preprocessor.onnx)" -eq 152338
+          echo "$MODEL_SHA256  sushrota_sanskrit_ctc_int8.onnx" | shasum --algorithm 256 --check
+          echo "$SAMPLE_SHA256  sushrota-sample.wav" | shasum --algorithm 256 --check
+          test "$(wc -c < preprocessor.onnx)" -eq 152338
           jq --exit-status 'length == 257' sanskrit_vocab.json
       - run: npm ci
       - run: npm run build
@@ -61,7 +72,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: speech-page-report
+          name: speech-page-report-${{ matrix.system }}
           path: |
             playwright-report/
             test-results/

@@ -22,13 +22,14 @@ test.beforeAll(async () => {
 test.afterAll(() => host.close())
 test.beforeEach(() => void (asked = []))
 
-/** Chrome opens the page a second time, at an address where it may use several processor cores. */
-async function open(page: Page, browserName: string) {
+/** The page opens a second time, at an address where it may use several processor cores. */
+async function open(page: Page, address = './#/speech-test') {
   await page.addInitScript((model) => {
     globalThis.speechTestModel = model
   }, testModel(`http://localhost:${(host.address() as AddressInfo).port}/`))
-  await page.goto('./#/speech-test')
-  if (browserName === 'chromium') await page.waitForURL(/isolated/)
+  await page.goto(address)
+  await page.waitForURL(/isolated/)
+  await page.waitForLoadState()
   await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
 }
 
@@ -40,22 +41,22 @@ async function say(page: Page, roman: string) {
 }
 const verdicts = (page: Page) => page.locator('.syllables button').evaluateAll((all) => all.map((b) => b.getAttribute('data-verdict')))
 
-test('is not linked from the app, and downloads nothing until asked', async ({ page, browserName }) => {
+test('is not linked from the app, and downloads nothing until asked', async ({ page }) => {
   for (const name of ['today', 'read', 'settings', 'status', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     await expect(page.locator('a[href*="speech-test"]')).toHaveCount(0)
   }
-  await open(page, browserName)
+  await open(page)
   await expect(page.getByRole('button', { name: 'Record', exact: true })).toBeDisabled()
   expect(asked).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
 
-test('scores a line, counts the results and keeps no sound', async ({ page, browserName }) => {
+test('scores a line, counts the results and keeps no sound', async ({ page }) => {
   const sent: string[] = []
   page.on('request', (request) => request.method() !== 'GET' && sent.push(request.url()))
-  await open(page, browserName)
+  await open(page)
   await page.getByRole('button', { name: 'Download the model' }).click()
   await expect(page.getByRole('button', { name: 'Record', exact: true })).toBeEnabled()
   await page.getByText('Use a sound file instead').click()
@@ -84,8 +85,8 @@ test('scores a line, counts the results and keeps no sound', async ({ page, brow
   await expect(page.getByRole('button', { name: 'Start the model' })).toBeVisible()
 })
 
-test('keeps recordings only when asked, and deletes everything', async ({ page, browserName }) => {
-  await open(page, browserName)
+test('keeps recordings only when asked, and deletes everything', async ({ page }) => {
+  await open(page)
   await page.getByLabel(/Keep my recordings/).check()
   await page.getByRole('button', { name: 'Download the model' }).click()
   await page.getByText('Use a sound file instead').click()
@@ -120,7 +121,7 @@ test('records from the microphone', async ({ page, browserName, context }) => {
       return out.stream
     }
   })
-  await open(page, browserName)
+  await open(page)
   await page.getByRole('button', { name: 'Download the model' }).click()
   await page.getByRole('button', { name: 'Record', exact: true }).click()
   const stop = page.getByRole('button', { name: 'Stop and score' })
@@ -135,17 +136,28 @@ test('records from the microphone', async ({ page, browserName, context }) => {
   })
 })
 
-test('times the model on several cores, and pop-ups still work', async ({ page, browserName, context }) => {
-  test.skip(browserName !== 'chromium', 'Other browsers do not support the header yet.')
-  await open(page, browserName)
+async function timed(page: Page) {
   expect(await page.evaluate(() => crossOriginIsolated)).toBe(true)
   await page.getByRole('button', { name: 'Download the model' }).click()
   const rows = page.locator('.speed tbody tr')
-  await expect(rows.first()).toBeVisible()
+  await expect(rows.first()).toBeVisible({ timeout: 20_000 })
   expect(await rows.count()).toBeGreaterThan(1)
   await expect(page.locator('.speed')).toContainText('in use')
+}
 
-  // Sign-in works like this: a window from another site opens, answers, and is closed.
+test('times the model on several cores, and leaves the rest of the app alone', async ({ page }) => {
+  await open(page)
+  await timed(page)
+  await page.getByRole('link', { name: 'Today' }).click()
+  await page.waitForURL((url) => !url.search)
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  expect(await page.evaluate(() => crossOriginIsolated)).toBe(false)
+})
+
+test('Chrome keeps sign-in pop-ups and works offline while it uses several cores', async ({ page, browserName, context }) => {
+  test.skip(browserName !== 'chromium', 'Only Chromium knows this header.')
+  await open(page)
+  // Sign-in works like this: a window from another site opens and answers.
   await context.route('https://sign-in.test/', (route) =>
     route.fulfill({ contentType: 'text/html', body: '<script>opener.postMessage("signed in", "*")</script>' }),
   )
@@ -162,6 +174,12 @@ test('times the model on several cores, and pop-ups still work', async ({ page, 
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
   expect(await page.evaluate(() => crossOriginIsolated)).toBe(true)
-  await page.goto('./#/today')
-  expect(await page.evaluate(() => crossOriginIsolated)).toBe(false)
+})
+
+test('the strict headers for Safari and Firefox work too', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Other browsers get them in the tests above.')
+  await page.goto('./')
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  await open(page, './?isolated=strict#/speech-test')
+  await timed(page)
 })

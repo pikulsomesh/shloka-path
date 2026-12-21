@@ -7,7 +7,7 @@
   import { modelFiles } from './model-files.ts'
   import { Recorder } from './recorder.ts'
   import { scoreLine, SETTINGS } from './score.ts'
-  import { forgetSpeed, isolate, knownSpeed, measureSpeed, type Speed } from './speed.ts'
+  import { forgetSpeed, isolate, knownSpeed, leaveIsolation, measureSpeed, type Speed } from './speed.ts'
   import { deleteAllTakes, readTake, saveTake } from './takes.ts'
   import { buildTasks, LIMITS, summarise, type TakeResult, type TrialSet } from './trial.ts'
 
@@ -93,6 +93,7 @@
     recorder.cancel()
     listener.close()
     URL.revokeObjectURL(playback)
+    leaveIsolation()
   })
 
   const explain = (error: unknown) => (message = error instanceof Error ? error.message : String(error))
@@ -124,7 +125,23 @@
     speed = await measureSpeed((done, total) => (step = `Test ${done + 1} of ${total}`))
   }
 
+  // Chrome says roughly how much memory a device has, up to 8 GB. Others say nothing.
+  const memory = (navigator as { deviceMemory?: number }).deviceMemory
+  let copied = $state(false)
+
+  async function copySpeed() {
+    const times = speed!.tried.map(({ threads, ms }) => `${threads} threads: ${ms} ms`).join(', ')
+    const text = `Speech speed, 8 seconds of sound. ${times}. Cores: ${navigator.hardwareConcurrency}. Memory: ${memory ?? 'unknown'} GB. ${navigator.userAgent}`
+    try {
+      await navigator.clipboard.writeText(text)
+      copied = true
+    } catch {
+      message = text
+    }
+  }
+
   async function measureAgain() {
+    copied = false
     listener.close()
     forgetSpeed()
     speed = undefined
@@ -283,6 +300,7 @@
       <button class="main" onclick={loadModel}>Start the model</button>
     {:else}
       <p>It is a download of about 200 MB, needed once. Use Wi-Fi.</p>
+      {#if memory && memory < 4}<p>This device has little memory, so the model may not start.</p>{/if}
       <button class="main" onclick={loadModel}>Download the model</button>
     {/if}
   </section>
@@ -380,8 +398,11 @@
         {/each}
       </tbody>
     </table>
-    {#if speed.tried.length === 1}<p class="quiet">This browser only allows one thread here. Chrome allows more.</p>{/if}
-    <button disabled={model !== 'ready' || phase !== 'idle'} onclick={measureAgain}>Measure again</button>
+    {#if speed.tried.length === 1}<p class="quiet">This browser allows only one thread here.</p>{/if}
+    <div class="row">
+      <button disabled={model !== 'ready' || phase !== 'idle'} onclick={measureAgain}>Measure again</button>
+      <button onclick={copySpeed}>{copied ? 'Copied' : 'Copy the timings'}</button>
+    </div>
   </section>
 {/if}
 
