@@ -1,4 +1,4 @@
-# Python 3.10. torch comes first, from the CPU index, in setup.sh.
+# Python 3.10. setup.sh adds torch from the CPU index.
 # The versions follow Vāgdhenu's requirements.txt at commit 8bd7733d.
 f5_tts @ git+https://github.com/ai4bharat/IndicF5.git@13f7c4d627cc10111aea8fe9c0039462cacacdc7
 transformers==4.46.3

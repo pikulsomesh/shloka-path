@@ -1,14 +1,9 @@
-"""Fetches the voice weights and the listening model into the Hugging Face cache.
-
-Prints the exact revision of each, so that REVISIONS can pin them.
-"""
-import os
-
-from huggingface_hub import HfApi, hf_hub_download
+"""Fetches the voice weights and the listening model into the Hugging Face cache., at pinned revisions."""
+from huggingface_hub import hf_hub_download
 
 REVISIONS = {
-    "prathoshap/vagdhenu": "main",
-    "gnumanth/sushrota-sanskrit-asr-onnx": "main",
+    "prathoshap/vagdhenu": "0b8b7474c1899471b3d2b6a3ee919ab6c9373ebc",
+    "gnumanth/sushrota-sanskrit-asr-onnx": "d320b7aada7f844b2c78d4f6c935aba77d0327a0",
 }
 FILES = {
     "prathoshap/vagdhenu": [
@@ -30,7 +25,5 @@ def path(repo, name):
 
 if __name__ == "__main__":
     for repo, names in FILES.items():
-        if os.environ.get("SHOW_REVISIONS"):
-            print(repo, HfApi().model_info(repo, revision=REVISIONS[repo]).sha)
         for name in names:
             print(path(repo, name))
