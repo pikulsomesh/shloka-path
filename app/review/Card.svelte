@@ -21,8 +21,8 @@
     : item.kind === 'clip' ? (item.reason === 'mismatch' ? 'Recording that may not match the text' : 'Recording')
     : item.kind === 'voice' ? 'Choose a voice'
     : item.reason === 'long' ? 'Long word'
-    : item.reason === 'low' ? 'Uncertain split'
-    : 'Less certain split',
+    : item.reason === 'low' ? 'Uncertain word'
+    : 'Less certain word',
   )
 
   let mode = $state<'view' | 'correct' | 'note'>('view')
@@ -107,7 +107,7 @@
           <h2>{voices[option.voice] ?? option.voice}</h2>
           <Sound src={option.src} label="{voices[option.voice] ?? option.voice} recording" onmissing={(is) => (missing[option.voice] = is)} />
           {#if mode === 'view'}
-            <button type="button" class="main" disabled={unheard} onclick={() => onanswer({ verdict: 'approve', choice: option.voice })}>{voices[option.voice] ?? option.voice} is better</button>
+            <button type="button" disabled={unheard} onclick={() => onanswer({ verdict: 'approve', choice: option.voice })}>{voices[option.voice] ?? option.voice} is better</button>
           {/if}
         </section>
       {/each}

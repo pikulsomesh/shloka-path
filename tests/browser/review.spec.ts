@@ -7,7 +7,8 @@ const idOf = async (page: Page) => (await card(page).getAttribute('data-item'))!
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('./#/review')
+  await page.goto('./#/settings')
+  await page.getByRole('link', { name: 'Check word breaks and recordings' }).click()
   await expect(page.getByRole('heading', { name: 'Review', exact: true })).toBeVisible()
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')
 })
