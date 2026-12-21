@@ -13,3 +13,13 @@ Do this once the first pull request shows a finished `check`. Until then, auto-m
 5. Tick **Require status checks to pass**, choose **Add checks**, type `check` and pick it.
 6. Leave **Block force pushes** ticked.
 7. Choose **Create**.
+
+## Review word breaks and recordings (step D4)
+
+Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
+
+1. Open <https://pikulsomesh.github.io/shloka-path/#/review>.
+2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
+3. Choose **Save review file** and attach the file in the project chat.
+
+Answers stay on the device you used until you hand over the file.
