@@ -113,8 +113,7 @@
   ul { list-style: none; margin: 0.5rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
-  .sanskrit { font: 1.35rem/1.5 var(--verse); overflow-wrap: anywhere; }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
+  .sanskrit { font: 1.35rem/1.5 var(--script); overflow-wrap: anywhere; }
   .place { font-size: 0.9rem; }
   @media (hover: hover) {
     a:hover { background: var(--accent-wash); }

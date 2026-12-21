@@ -60,3 +60,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
 | 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
 | 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
+| 2026-12-21 | Seven more Indian scripts are written from the Roman text by rule, following ordinary print in each. Tamil uses raised numbers for missing sounds | One stored text cannot disagree with itself, and learners read what they know from books. The rules and what is lost are in `docs/scripts.md` |
+| 2026-12-21 | The font of a script is downloaded and saved only when the script is chosen | Nobody needs more than one of the seven |

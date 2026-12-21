@@ -3,8 +3,11 @@ import { expect, test } from '@playwright/test'
 
 const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'settings', 'status', 'credits']
 
+const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
+
 for (const theme of ['light', 'dark']) {
-  for (const script of ['roman', 'devanagari']) {
+  // Colours do not depend on the script, so one theme is enough for the others.
+  for (const script of ['roman', 'devanagari', ...(theme === 'light' ? scripts : [])]) {
     test(`every page can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
       await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
       for (const name of pages) {
@@ -19,9 +22,9 @@ for (const theme of ['light', 'dark']) {
   }
 }
 
-test('the largest text still fits a narrow phone', async ({ page }) => {
+for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text still fits a narrow phone in ${script}`, async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
-  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge' })))
+  await page.addInitScript((script) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge', script })), script)
   for (const name of pages) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()

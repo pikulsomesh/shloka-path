@@ -18,7 +18,7 @@
   const lines = $derived(wordsOf(verse).filter((_, index) => only === undefined || index === only))
 </script>
 
-<div class={{ deva: settings.script === 'devanagari', context: mark !== undefined }} lang="sa" data-testid="verse">
+<div class={{ indian: settings.script !== 'roman', context: mark !== undefined }} lang="sa" data-testid="verse">
   {#if verse.speaker && only === undefined}
     <p class="speaker">{show(view === 'pieces' ? verse.speaker.easy : verse.speaker.printed)}</p>
   {/if}
@@ -32,8 +32,8 @@
 </div>
 
 <style>
-  div { margin: 1.25rem 0; font: calc(1.6rem * var(--scale)) / 1.75 var(--verse); overflow-wrap: anywhere; }
-  .deva { font-family: var(--deva); line-height: 1.95; }
+  div { margin: 1.25rem 0; font: calc(1.6rem * var(--scale)) / 1.75 var(--script); overflow-wrap: anywhere; }
+  .indian { line-height: 1.95; }
   p { margin: 0; max-width: none; }
   .speaker { font-size: 0.8em; color: var(--muted); }
   .context { font-size: calc(1.2rem * var(--scale)); color: var(--muted); }

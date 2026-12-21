@@ -19,11 +19,22 @@
   --mark-wash: light-dark(#d0ece8, #15403c);
   --verse: 'Gentium Plus', 'Gentium', 'Charis SIL', Georgia, serif;
   --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif;
+  --script: var(--verse); /* the typeface of the chosen script */
   --scale: 1;
   --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
+
+:root[data-script='devanagari'] { --script: var(--deva); }
+:root[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Noto Serif Bengali', serif; }
+:root[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', serif; }
+:root[data-script='kannada'] { --script: 'Tiro Kannada', 'Noto Serif Kannada', serif; }
+:root[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Noto Serif Malayalam', serif; }
+:root[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', serif; }
+/* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
+:root[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva); }
+:root[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Noto Serif Telugu', serif; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }

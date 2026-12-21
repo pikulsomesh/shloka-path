@@ -33,8 +33,9 @@
   Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
 </p>
 <p>
-  Typefaces: Gentium Plus by SIL International and Tiro Devanagari Sanskrit by Tiro Typeworks, both under the SIL Open Font
-  License.
+  Typefaces: Gentium Plus by SIL International; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro
+  Typeworks; Noto Serif Gujarati and Oriya by the Noto Project; and Gayathri by Swathanthra Malayalam Computing. All are under
+  the SIL Open Font License.
 </p>
 
 <h2>Privacy</h2>

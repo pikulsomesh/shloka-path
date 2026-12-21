@@ -23,7 +23,7 @@
 
 {#if now}
   <p class="muted" role="status">{due.length === 1 ? '1 word left today' : `${due.length} words left today`}</p>
-  <p class={{ word: true, deva: settings.script === 'devanagari' }} lang="sa" data-testid="review-word"><Pieces easy={now.easy} /></p>
+  <p class={{ word: true, indian: settings.script !== 'roman' }} lang="sa" data-testid="review-word"><Pieces easy={now.easy} /></p>
   {#if now.easy.includes('-')}<Unreviewed verse={now.verse} />{/if}
   <p class="muted">Say it aloud in pieces, then whole, then in its line.</p>
   <VerseText verse={now.verse} view="whole" only={now.line} mark={now.key} />
@@ -37,6 +37,6 @@
 <style>
   .back { margin: 0 0 0.25rem; }
   .muted { color: var(--muted); }
-  .word { font: calc(2.1rem * var(--scale)) / 1.5 var(--verse); margin: 1.25rem 0 0.75rem; max-width: none; overflow-wrap: anywhere; }
-  .deva { font-family: var(--deva); line-height: 1.8; }
+  .word { font: calc(2.1rem * var(--scale)) / 1.5 var(--script); margin: 1.25rem 0 0.75rem; max-width: none; overflow-wrap: anywhere; }
+  .indian { line-height: 1.8; }
 </style>

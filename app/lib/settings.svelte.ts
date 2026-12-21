@@ -1,8 +1,9 @@
-import { toDevanagari, withLongMarks } from './sanskrit'
+import { withLongMarks } from './sanskrit'
+import { scripts, toScript, type Script } from './scripts'
 
 export const choices = {
   view: ['printed', 'easy', 'meaning'],
-  script: ['roman', 'devanagari'],
+  script: Object.keys(scripts) as Script[],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],
@@ -48,6 +49,6 @@ export function saveSettings(): void {
   }
 }
 
-/** Sanskrit in the learner's chosen script and spelling. */
-export const show = (roman: string): string =>
-  settings.script === 'devanagari' ? toDevanagari(roman) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman
+/** Sanskrit in the learner's chosen script and spelling. `before` is what comes just before in the same word. */
+export const show = (roman: string, before = ''): string =>
+  settings.script !== 'roman' ? toScript(roman, settings.script, before) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman
