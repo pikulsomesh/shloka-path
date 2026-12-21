@@ -1,0 +1,58 @@
+# Temporary: downloads the public source text of the Padma Purana chapters once, as Somesh approved. Removed before review.
+name: Fetch source
+on:
+  push:
+    branches: [claude/project-thread-m4r2kw]
+    paths: [.github/workflows/fetch-source.yml]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - run: |
+          mkdir out && cd out
+          cat > ../get.py <<'P'
+          import json, re, time, urllib.parse, urllib.request
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'text-fetch/1.0'}), timeout=90).read()
+          def save(name, u):
+              try:
+                  data = get(u); open(name, 'wb').write(data); return data
+              except Exception as e:
+                  print('FAILED', name, e)
+          api = 'https://sa.wikisource.org/w/api.php?format=json&formatversion=2&'
+          save('rights.json', api + 'action=query&meta=siteinfo&siprop=general|rightsinfo')
+          dev = str.maketrans('0123456789', '०१२३४५६७८९')
+          for n in [38, 39, 40, 41, 42, 43, 51, 64]:
+              t = 'पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ' + f'{n:03d}'.translate(dev)
+              q = urllib.parse.urlencode({'action': 'query', 'titles': t, 'prop': 'revisions|info|contributors', 'rvprop': 'ids|timestamp|user|comment|content', 'rvslots': 'main', 'redirects': 1})
+              save(f'ch{n:03d}.json', api + q); time.sleep(1)
+          q = urllib.parse.urlencode({'action': 'query', 'titles': 'पद्मपुराणम्|सम्भाषणम्:पद्मपुराणम्', 'prop': 'revisions', 'rvprop': 'content|ids', 'rvslots': 'main'})
+          save('parent.json', api + q)
+          q = urllib.parse.urlencode({'q': 'title:(padma purana OR padmapurana OR padmapuranam OR "padma puranam") AND mediatype:texts', 'rows': 200, 'output': 'json'}) + ''.join('&fl[]=' + f for f in ['identifier', 'title', 'year', 'date', 'publisher', 'language'])
+          found = save('ia.json', 'https://archive.org/advancedsearch.php?' + q)
+          docs = json.loads(found)['response']['docs'] if found else []
+          for d in docs[:120]:
+              i = d['identifier']
+              try:
+                  files = json.loads(get(f'https://archive.org/metadata/{i}/files'))['result']
+                  for f in files:
+                      if not f['name'].endswith('_djvu.txt'): continue
+                      text = get(f'https://archive.org/download/{i}/' + urllib.parse.quote(f['name'])).decode('utf8', 'replace')
+                      hits = [m.start() for m in re.finditer('लुंपक|लुम्पक|सफलाना', text)]
+                      if hits:
+                          a, b = max(0, hits[0] - 9000), hits[0] + 16000
+                          open('ocr-' + re.sub(r'\W+', '_', i + f['name'])[:120] + '.txt', 'w').write(f"{d}\n{len(hits)} hits\n" + text[a:b])
+              except Exception as e:
+                  print('skip', i, e)
+              time.sleep(0.3)
+          P
+          python3 ../get.py; ls -l
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: source
+          path: out/
+          retention-days: 1
