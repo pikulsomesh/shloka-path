@@ -9,7 +9,7 @@
 </details>
 
 <style>
-  summary { cursor: pointer; line-height: 2.75rem; color: var(--mark); }
+  summary { cursor: pointer; line-height: 2.75rem; color: var(--accent); }
   p { margin: 0.35rem 0; }
   .source { color: var(--muted); font-size: 0.9rem; }
 </style>

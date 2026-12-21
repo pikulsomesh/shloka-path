@@ -66,7 +66,7 @@
   .quiet { color: var(--muted); }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin-top: 1.25rem; }
   .actions a { line-height: 3rem; }
-  .start { padding: 0 1.4rem; border-radius: 0.6rem; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; }
+  .start { padding: 0 1.4rem; border-radius: 0.6rem; background: var(--action); color: var(--on-action); text-decoration: none; font-weight: 600; }
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   li { display: grid; grid-template-columns: minmax(8.5rem, 1fr) 3fr; gap: 0 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   strong { padding-top: 0.25rem; font: 700 1.1rem/1.4 var(--verse); }

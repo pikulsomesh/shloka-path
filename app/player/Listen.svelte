@@ -167,7 +167,7 @@
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
   .verse div { margin: 0 -0.75rem; padding: 0.25rem 0.5rem 0.25rem 0.75rem; }
   /* A bar, because the shaded background already marks joined sounds. */
-  .verse .now { background: var(--paper); box-shadow: inset 4px 0 var(--mark); }
+  .verse .now { background: var(--paper); box-shadow: inset 4px 0 var(--accent); }
   .turn { min-height: 1.55em; margin: 0 0 0.75rem; font-weight: 600; }
   .drive {
     display: grid;
@@ -181,7 +181,7 @@
   }
   h2 { margin-top: 0.5rem; }
   .notes { margin-top: 1rem; color: var(--muted); }
-  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--mark); border-radius: 0.3rem; color: var(--mark); font-size: 0.875rem; }
+  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
@@ -195,7 +195,7 @@
     background: var(--raised);
   }
   .loop { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
-  .loop input { width: 1.25rem; height: 1.25rem; accent-color: var(--mark); }
+  .loop input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
   @media (min-width: 52rem) {
     .page { grid-template-columns: 1.1fr 1fr; }
     .stage { align-self: start; position: sticky; top: 1rem; }

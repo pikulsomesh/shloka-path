@@ -65,6 +65,6 @@
   .number { color: var(--muted); font-size: 0.9rem; }
   .meaning { font-size: 1.1rem; }
   .parts { font-size: 1.25rem; }
-  .doubt { color: var(--mark); }
+  .doubt { color: var(--accent); }
   ul { margin: 0.35rem 0; padding-left: 1.2rem; }
 </style>

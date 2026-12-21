@@ -19,6 +19,6 @@
   ol { list-style: none; margin: 1.5rem 0; padding: 0; border-top: 1px solid var(--line); }
   li { display: grid; grid-template-columns: 4rem 1fr; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
   .state { color: var(--muted); }
-  [data-state='live'] .state { color: var(--mark); font-weight: 600; }
+  [data-state='live'] .state { color: var(--accent); font-weight: 600; }
   .build { color: var(--muted); }
 </style>

@@ -22,7 +22,7 @@
 
 <style>
   details { margin: 0.75rem 0; }
-  summary { line-height: 2.75rem; cursor: pointer; color: var(--mark); }
+  summary { line-height: 2.75rem; cursor: pointer; color: var(--accent); }
   ul { list-style: none; margin: 0; padding: 0; }
   li { margin: 0.5rem 0; max-width: 40rem; }
   .sample { font-family: var(--verse); font-size: 1.2rem; }
