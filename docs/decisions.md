@@ -22,3 +22,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | An answer in review mode counts only while the content says exactly what the reviewer saw | A later edit then puts the item back in the list, and a check fails if a verse says "approved" without a matching answer in `content/review/decisions.json` |
 | 2026-12-21 | A verse's breaks are approved when every line has been approved as a whole. Uncertain and long words are asked about first, on their own | Approving a line takes one tap, and nothing in it is skipped |
 | 2026-12-21 | Approving a split leaves its confidence level alone | Confidence describes the evidence, and approval says who checked it |
+| 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
+| 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
+| 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
+| 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
+| 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
+| 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |

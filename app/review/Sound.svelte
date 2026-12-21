@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { sharedPlayer } from '../player/player.svelte'
+
   let { src, label, onmissing }: { src: string; label: string; onmissing: (missing: boolean) => void } = $props()
   let missing = $state(false)
 
@@ -7,8 +9,9 @@
     onmissing(value)
   }
 
-  /** Only one recording plays at a time, so two voices never overlap. */
+  /** Only one recording plays at a time, so two voices never overlap. The player's sound is not in the page. */
   function pauseOthers(event: Event) {
+    sharedPlayer().pause()
     for (const other of document.querySelectorAll('audio')) if (other !== event.currentTarget) other.pause()
   }
 </script>
