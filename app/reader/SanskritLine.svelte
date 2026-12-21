@@ -65,7 +65,7 @@
   }
   .break { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
   .danda { color: var(--muted); font-family: var(--deva); }
-  .marked .long { text-decoration: underline; text-decoration-color: var(--muted); text-decoration-thickness: 0.07em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
+  .marked .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked[data-script='devanagari'] .long { text-underline-offset: 0.42em; }
   .marked .changed { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   @media (forced-colors: active) {

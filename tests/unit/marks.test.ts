@@ -14,6 +14,11 @@ test('marks only the sounds that changed where words meet', () => {
   expect(shown).toBe('avyayaḥpuruṣaḥsākṣīkṣetrajñ[o][’]kṣar[a]evaca')
 })
 
+test('leaves a final m written as ṃ unmarked', () => {
+  const marked = markLine(lineOf('vsn-names-1', 0), 'easy', 'anushtubh', false).flat().flatMap((piece) => piece.runs)
+  expect(marked.filter((run) => run.changed).map((run) => run.roman)).toEqual(['r', 'o'])
+})
+
 test('underlines long vowels, with e and o among them', () => {
   const long = markLine(lineOf('vsn-names-3', 0), 'easy', 'anushtubh', false).flat().flatMap((piece) => piece.runs)
   expect(long.filter((run) => run.long).map((run) => run.roman)).toEqual(['o', 'o', 'o', 'ā', 'e', 'ā', 'ā', 'e'])

@@ -58,7 +58,8 @@ export function changedSounds({ printed, words }: Pick<Line, 'printed' | 'words'
       i++
       j++
     } else if (i < alone.length && j < said.length && here === 1 + cost[i + 1]![j + 1]!) {
-      if (atJoin(i)) changed.add(j)
+      // A final m written as ṃ is so regular that marking it would hide the changes that matter.
+      if (atJoin(i) && !(alone[i]!.sound === 'm' && said[j] === 'ṃ')) changed.add(j)
       i++
       j++
     } else if (i < alone.length && here === 1 + cost[i + 1]![j]!) {

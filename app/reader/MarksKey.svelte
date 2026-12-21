@@ -10,7 +10,7 @@
     ['c', '“ch” as in “church”'],
     ['th dh ph bh', 't, d, p and b with a puff of breath'],
     ['ṛ', 'an r that works as a vowel, close to “ri”'],
-    ['ṃ', 'a hum that follows the vowel'],
+    ['ṃ', 'a hum that follows the vowel. At the end of a word it is an m that meets a consonant, which is so common that it is not shaded'],
     ['ḥ', 'a short breath after the vowel'],
     ['’', 'an a that has fallen silent'],
   ]
@@ -45,7 +45,7 @@
   li { margin: 0.5rem 0; max-width: 40rem; }
   .sample { font-family: var(--verse); font-size: 1.2rem; }
   .break { color: var(--mark); }
-  .long { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 0.22em; }
+  .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-underline-offset: 0.22em; }
   .changed { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.4rem 2rem; margin: 1rem 0; }
   dl div { display: grid; grid-template-columns: 6.5rem 1fr; align-items: baseline; }
