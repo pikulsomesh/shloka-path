@@ -67,7 +67,8 @@ export function join(first: string, second: string): Join {
   if (last === 't') {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
     if (next === 'c' || next === 'j' || next === 'l') return make(next, next, `t before ${next} becomes ${next}`)
-    if (next === 'ś' || next === 'h') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
+    if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
   }
   const soft = VOICED[last]
   if (soft) return isSoft(next) ? make(soft, next, `${last} before ${next} becomes ${soft}`) : same
