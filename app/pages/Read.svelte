@@ -1,10 +1,11 @@
 <script lang="ts">
-  import { tick } from 'svelte'
+  import { onMount, tick } from 'svelte'
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import MarksKey from '../reader/MarksKey.svelte'
+  import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
 
@@ -22,8 +23,30 @@
     { value: 'meaning' as const, label: 'By meaning' },
   ]
 
+  let bar = $state(0)
+  let waiting: ReturnType<typeof setTimeout> | undefined
+
+  function noteScroll() {
+    clearTimeout(waiting)
+    waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
+  }
+
+  async function changeView(view: typeof settings.view) {
+    const place = currentPlace(bar)
+    settings.view = view
+    await tick()
+    returnTo(place)
+  }
+
+  onMount(() => {
+    // An address with a verse opens there, unless the learner had already moved on from it.
+    const place = placeInHistory() ?? (target ? null : lastPlace())
+    if (place) tick().then(() => returnTo(place))
+    return () => clearTimeout(waiting)
+  })
+
   $effect(() => {
-    if (!target) return
+    if (!target || placeInHistory()) return
     const { verse } = target
     const name = Number(rest[1])
     tick().then(() => document.getElementById(verse.id)?.scrollIntoView())
@@ -31,6 +54,8 @@
     if (line >= 0) picked = { verse, line, words: verse.lines[line]!.words.filter((word) => word.name === name) }
   })
 </script>
+
+<svelte:window onscroll={noteScroll} />
 
 <h1>{text.title}</h1>
 <p>Tap a word for its parts and meaning.</p>
@@ -45,9 +70,11 @@
   </nav>
 {/if}
 
-<div class="views">
-  <Choice label="View" hideLabel options={views} bind:value={settings.view} />
+<div class="views" bind:offsetHeight={bar}>
+  <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
 </div>
+
+<div style:--bar="{bar}px">
 
 {#each text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
@@ -55,6 +82,7 @@
     <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => (picked = { verse, line, words })} />
   {/each}
 {/each}
+</div>
 
 {#if picked}
   {#key picked}<WordDetails {...picked} onclose={() => (picked = null)} />{/key}

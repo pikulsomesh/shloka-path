@@ -8,7 +8,7 @@
     view: 'easy' | 'printed'
     metre: string
     /** How the line closes: a single bar, a double bar at the end of a verse, or nothing. */
-    end?: '।' | '॥'
+    end?: '' | '।' | '॥'
     /** Makes each word a button. */
     onpick?: (words: Word[]) => void
   }
@@ -38,7 +38,7 @@
   wrap inside a quarter are indented, so the two cannot be confused. -->
 <p class={{ line: true, marked: settings.marks === 'on' }} data-script={settings.script} lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}>
   {#each quarters as pieces, q (q)}
-    <span class="quarter"
+    <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
       >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
             class={{ word: true, short: isShort(piece) }}
             role="button"
@@ -58,8 +58,10 @@
   .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
   .short:first-child { text-align: start; }
   @media (hover: hover) {
-    .word:hover { background: var(--mark-wash); }
+    .word:hover { background: var(--accent-wash); }
   }
+  /* The first half of a word that runs on into the next quarter. The margin takes back the space between them. */
+  .joined { margin-right: -0.25em; }
   @media (max-width: 40rem) {
     .quarter { display: block; margin-right: 0; }
   }
