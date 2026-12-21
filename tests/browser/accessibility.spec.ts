@@ -1,0 +1,42 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, test } from '@playwright/test'
+
+const pages = ['today', 'read', 'ekadashi', 'ekadashi/read', 'settings', 'status', 'credits']
+
+for (const theme of ['light', 'dark']) {
+  for (const script of ['roman', 'devanagari']) {
+    test(`every page can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
+      await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
+      for (const name of pages) {
+        await page.goto(`./#/${name}`)
+        await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+        const keys = page.locator('summary')
+        if ((await keys.count()) > 0) await keys.first().click()
+        const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+        expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
+      }
+    })
+  }
+}
+
+test('the largest text still fits a narrow phone', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge' })))
+  for (const name of pages) {
+    await page.goto(`./#/${name}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
+  }
+})
+
+test('the reading marks can be turned off', async ({ page }) => {
+  await page.goto('./#/read')
+  const changed = page.locator('#vsn-names-1 .changed').first()
+  const plain = 'rgba(0, 0, 0, 0)'
+  await expect(changed).not.toHaveCSS('background-color', plain)
+  await page.goto('./#/settings')
+  await page.getByRole('group', { name: /Reading marks/ }).getByRole('radio', { name: 'Off' }).check()
+  await page.goto('./#/read')
+  await expect(changed).toHaveCSS('background-color', plain)
+  await expect(page.locator('#vsn-names-1')).toContainText('viṣṇur-vaṣaṭ-kāro')
+})

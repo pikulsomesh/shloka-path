@@ -4,6 +4,7 @@
   import Choice from '../lib/Choice.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
+  import MarksKey from '../reader/MarksKey.svelte'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
 
@@ -34,6 +35,7 @@
 <h1>{text.title}</h1>
 <p>Tap a word for its parts and meaning.</p>
 <p class="review">The word breaks marked “Unreviewed” have not been checked by a person yet.</p>
+{#if settings.view === 'easy'}<MarksKey />{/if}
 
 {#if texts.length > 1}
   <nav aria-label="Texts">

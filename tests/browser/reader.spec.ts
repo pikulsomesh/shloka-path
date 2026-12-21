@@ -28,6 +28,16 @@ test('a tapped word explains its names and can be reported', async ({ page }) =>
   await expect(details).toBeVisible()
 })
 
+test('a word opens from the keyboard and gets the focus back', async ({ page }) => {
+  await page.goto('./#/read')
+  const word = page.locator('#vsn-names-2').getByRole('button', { name: /jño/ })
+  await word.focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(word).toBeFocused()
+})
+
 test('an address opens a verse and a name', async ({ page }) => {
   await page.goto('./#/read/vsn-names-7/62')
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'trikakubdhāma' })).toBeVisible()
