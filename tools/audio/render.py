@@ -2,7 +2,7 @@
 
     python tools/audio/render.py --jobs jobs.json --out clips
 
-jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps" and "extra".
+jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps", "tries" and "extra".
 "text" is Devanagari, or Roman with marks. "extra" is copied into the result.
 Each clip gives clips/<id>.mp3 and clips/<id>.json. Finished clips are skipped, so a run can resume.
 """
@@ -52,7 +52,7 @@ def load_voice(steps, threads, backend):
         path(VOICE, "voice_steer_ema_2026-06-17.pt"),
         path(VOICE, "voc_bigvgan_EMA_2026-06-11.pth"),
         bank,
-        device="cpu",
+        device=backend,
         vocab_file=path(VOICE, "vocab.txt"),
         nfe=steps,
     )
@@ -122,20 +122,22 @@ def save_mp3(audio, rate, out):
 
 
 def pick_metre(voice, job):
-    """The metre found in the whole verse, then the one named in the job. Prose uses anuṣṭubh."""
+    """The metre found in the whole verse, then the one named in the job. Prose uses anuṣṭubh.
+
+    A metre with no reference recording, such as mandākrāntā, uses vasantatilakā, as Vāgdhenu itself does."""
     from chant_text import detect_meter_key
 
     found = detect_meter_key(devanagari(job["verse_text"])) if job.get("verse_text") else ""
     for name in (found, job.get("metre") or ""):
         if name.lower() in voice._lut:
             return name.lower()
-    return "anushtubh"
+    return "anushtubh" if job.get("metre", "prose") in ("", "prose") else "vasantatilaka"
 
 
 def make(voice, ears, job, out, tries):
     metre, text = pick_metre(voice, job), devanagari(job["text"])
     best, attempts = None, []
-    for n in range(tries):
+    for n in range(int(job.get("tries", tries))):
         # The renderer itself moves to seed + 1 when a clip is almost silent, so step by ten.
         seed = int(job.get("seed", 60)) + 10 * n
         start = time.time()
@@ -178,7 +180,7 @@ def main():
     ap.add_argument("--threads", type=int, default=os.cpu_count())
     ap.add_argument("--tries", type=int, default=4, help="the first attempt plus remakes")
     ap.add_argument("--minutes", type=float, default=0, help="start no new clip after this long")
-    ap.add_argument("--backend", choices=["cpu", "mlx"], default="cpu", help="mlx is for Apple silicon")
+    ap.add_argument("--backend", choices=["cpu", "cuda", "mlx"], default="cpu", help="cuda is for NVIDIA, mlx for Apple silicon")
     a = ap.parse_args()
 
     os.makedirs(a.out, exist_ok=True)
