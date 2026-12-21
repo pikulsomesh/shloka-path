@@ -3,6 +3,7 @@
   import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
+  import Commentary from './Commentary.svelte'
 
   interface Props {
     verse: Verse
@@ -53,6 +54,9 @@
     {/each}
   {/if}
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
+  {#if verse.commentary}
+    <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
+  {/if}
 </article>
 
 <style>
