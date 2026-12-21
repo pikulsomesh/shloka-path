@@ -1,0 +1,12 @@
+{
+  "milestones": [
+    { "id": "M0", "title": "Live empty site", "state": "live" },
+    { "id": "M1", "title": "Reader with 10 verses", "state": "next" },
+    { "id": "M2", "title": "Full reader, Ekadashi mode and review mode", "state": "later" },
+    { "id": "M3", "title": "Audio for every verse, and driving mode", "state": "later" },
+    { "id": "M4", "title": "Lessons and review schedule", "state": "later" },
+    { "id": "M5", "title": "Speech checking, only if it proves accurate", "state": "later" },
+    { "id": "M6", "title": "Sync between devices", "state": "later" },
+    { "id": "M7", "title": "More texts", "state": "later" }
+  ]
+}
