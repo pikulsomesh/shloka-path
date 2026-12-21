@@ -18,11 +18,13 @@
     "check": "npm run check:types && npm test && npm run build && npm run test:browser"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@fontsource/gentium-plus": "^5.3.1",
     "@fontsource/tiro-devanagari-sanskrit": "^5.3.1",
     "@playwright/test": "^1.66.1",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
+    "firebase": "^13.5.1",
     "svelte": "^5.63.0",
     "svelte-check": "^4.8.2",
     "typescript": "^6.0.3",

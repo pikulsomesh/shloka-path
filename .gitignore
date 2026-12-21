@@ -9,3 +9,6 @@ screenshots/
 .env*
 # The reading PDF is for comparison only and must never be published.
 *.pdf
+firestore-debug.log
+firebase-debug.log
+ui-debug.log
