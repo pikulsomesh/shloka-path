@@ -13,13 +13,13 @@ jobs:
       - shell: python
         run: |
           import json, os, time, urllib.error, urllib.parse, urllib.request
-          API = 'https://sa.wikisource.org/w/api.php?'
+          API = 'https://sa.wikisource.org/w/api.php'
           os.makedirs('out')
           def ask(**q):
               q = {'action': 'query', 'format': 'json', 'formatversion': '2', 'maxlag': '5', **q}
               for wait in (5, 15, 45, 0):
                   try:
-                      r = urllib.request.Request(API + urllib.parse.urlencode(q), headers={'User-Agent': 'text-import/1.0 (one-time download)'})
+                      r = urllib.request.Request(API, data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'text-import/1.0 (one-time download)'})
                       d = json.load(urllib.request.urlopen(r, timeout=60))
                       if 'error' not in d: return d
                       print(d['error'])
@@ -48,13 +48,16 @@ jobs:
           save('search', hits)
           titles = list(dict.fromkeys(titles))
           print(len(titles), 'pages')
-          pages = []
+          found = {}
           for i in range(0, len(titles), 40):
-              d = ask(prop='revisions|info', rvprop='content|ids|timestamp|user|comment', rvslots='main', inprop='url', redirects='1', titles='|'.join(titles[i:i + 40]))
-              pages += d['query']['pages']; time.sleep(1)
+              for d in every(prop='revisions|info', rvprop='content|ids|timestamp|user|comment', rvslots='main', inprop='url', redirects='1', titles='|'.join(titles[i:i + 40])):
+                  for p in d['query']['pages']:
+                      if 'revisions' in p or p['title'] not in found: found[p['title']] = p
+          pages = list(found.values())
           save('pages', pages)
           for i, t in enumerate(titles[:3]):
               save(f'history-{i}', [d['query']['pages'] for d in every(prop='revisions', titles=t, rvprop='ids|timestamp|user|comment|size', rvlimit='max')])
           for p in pages: print(p['title'], p.get('lastrevid'), p.get('length'), 'MISSING' if p.get('missing') else '')
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: wikisource, path: out, retention-days: 3 }
