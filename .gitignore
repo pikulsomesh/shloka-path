@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-*/
+test-results/
+playwright-report/
+screenshots/
+.svelte-kit/
+*.local
+.env*
+# The reading PDF is for comparison only and must never be published.
+*.pdf

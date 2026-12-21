@@ -1,0 +1,14 @@
+import { defineConfig, devices } from '@playwright/test'
+
+const launchOptions = process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {}
+
+export default defineConfig({
+  testDir: 'tests/live',
+  timeout: 180_000,
+  reporter: 'list',
+  use: { baseURL: process.env.LIVE_URL ?? 'https://pikulsomesh.github.io/shloka-path/' },
+  projects: [
+    { name: 'phone', use: { ...devices['Pixel 7'], launchOptions } },
+    { name: 'laptop', use: { ...devices['Desktop Chrome'], launchOptions } },
+  ],
+})

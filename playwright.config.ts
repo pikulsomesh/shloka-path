@@ -1,0 +1,18 @@
+import { defineConfig, devices } from '@playwright/test'
+
+const launchOptions = process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {}
+
+export default defineConfig({
+  testDir: 'tests/browser',
+  fullyParallel: true,
+  forbidOnly: !!process.env.CI,
+  reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
+  use: { baseURL: 'http://localhost:4173/shloka-path/', trace: 'retain-on-failure' },
+  webServer: { command: 'npm run preview', url: 'http://localhost:4173/shloka-path/', reuseExistingServer: !process.env.CI },
+  projects: [
+    { name: 'phone', use: { ...devices['Pixel 7'], launchOptions } },
+    { name: 'laptop', use: { ...devices['Desktop Chrome'], launchOptions } },
+    // Safari's engine is only installed on GitHub's machines.
+    ...(process.env.CI ? [{ name: 'iphone', use: devices['iPhone 15'], testIgnore: '**/offline.spec.ts' }] : []),
+  ],
+})
