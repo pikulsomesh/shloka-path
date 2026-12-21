@@ -4,20 +4,23 @@ import { expect, test } from '@playwright/test'
 const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'settings', 'status', 'credits']
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
+const cases = [
+  ...['light', 'dark'].flatMap((theme) => ['roman', 'devanagari'].map((script) => ({ theme, script, pages }))),
+  // Colours do not depend on the script, so the others are checked once, on the pages that differ.
+  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'help', 'settings'] })),
+]
 
-for (const theme of ['light', 'dark']) {
-  // Colours do not depend on the script, so one theme is enough for the others.
-  for (const script of ['roman', 'devanagari', ...(theme === 'light' ? scripts : [])]) {
-    test(`every page can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
+// One test for each page, because checking the whole text takes a few seconds by itself.
+for (const { theme, script, pages } of cases) {
+  for (const name of pages) {
+    test(`${name} can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
       await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
-      for (const name of pages) {
-        await page.goto(`./#/${name}`)
-        await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-        const keys = page.locator('summary')
-        if ((await keys.count()) > 0) await keys.first().click()
-        const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
-        expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
-      }
+      await page.goto(`./#/${name}`)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      const keys = page.locator('summary')
+      if ((await keys.count()) > 0) await keys.first().click()
+      const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+      expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
     })
   }
 }

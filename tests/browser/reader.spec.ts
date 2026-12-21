@@ -80,6 +80,26 @@ test('changing the view keeps the verse where it is', async ({ page }) => {
   }
 })
 
+test('the display choices open over the text and keep the verse where it is', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-6')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  const before = await topOf(page, 'vsn-names-6')
+  const display = page.getByRole('button', { name: 'Display' })
+  await display.click()
+  expect(await topOf(page, 'vsn-names-6')).toBe(before)
+  const kept = (what: string) => expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), what).toBeLessThanOrEqual(1)
+  await page.getByRole('radio', { name: 'Huge' }).check()
+  await kept('Huge')
+  for (const script of ['devanagari', 'tamil']) {
+    await page.getByLabel('Script').selectOption(script)
+    await page.evaluate(() => document.fonts.ready)
+    await kept(script)
+  }
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('radio', { name: 'Huge' })).toBeHidden()
+  await expect(display).toBeFocused()
+})
+
 test('a verse opened by its address is not hidden behind the bar on a small phone', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 })
   // The widest letters a device is likely to use.
