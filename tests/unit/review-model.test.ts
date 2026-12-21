@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { applyDecisions, labels, listItems, piecesProblem, queue, readReviewFile, type Content, type Decision, type Item, type Word } from '../../app/review/model'
+import { applyDecisions, labels, listItems, piecesProblem, queue, readReviewFile, soundPath, type Content, type Decision, type Item, type Word } from '../../app/review/model'
 
 const long = 'rathāṅgapāṇirakṣobhyaḥ'
 
@@ -177,4 +177,14 @@ test('refuses files with damaged entries', () => {
     expect(() => readReviewFile(text(bad))).toThrow(/damaged/)
   }
   expect(() => readReviewFile('null')).toThrow()
+})
+
+test('a remade recording has a new address and needs a new answer', () => {
+  const content = sample()
+  content.clips[0]!.sha256 = 'aaaaaaaa1'
+  const old = answer(content, 'clip/c1')
+  expect(soundPath(content.clips[0]!)).toBe('c1.mp3?v=aaaaaaaa')
+  content.clips[0]!.sha256 = 'bbbbbbbb1'
+  expect(soundPath(content.clips[0]!)).toBe('c1.mp3?v=bbbbbbbb')
+  expect(applyDecisions(content, [old]).accepted).toEqual([])
 })

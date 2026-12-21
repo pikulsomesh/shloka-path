@@ -2,7 +2,7 @@
   import { nameOf } from '../lib/text'
   import BreakEditor from './BreakEditor.svelte'
   import MeaningEditor from './MeaningEditor.svelte'
-  import { corrected, lineAt, type Decision, type Item, type Verse, type Word } from './model'
+  import { corrected, lineAt, soundPath, type Decision, type Item, type Verse, type Word } from './model'
   import Sound from './Sound.svelte'
 
   type Answer = Pick<Decision, 'verdict' | 'correction' | 'choice' | 'note'>
@@ -98,14 +98,14 @@
   {:else if item.kind === 'clip'}
     <p class="big">{line?.printed}</p>
     {#if item.clip.screen?.result === 'mismatch' && item.clip.screen.heard}<p>The automatic check heard: <span class="heard">{item.clip.screen.heard}</span></p>{/if}
-    <Sound src={item.clip.src} label="Recording of this line" onmissing={(is) => (missing[item.id] = is)} />
+    <Sound src={soundPath(item.clip)} label="Recording of this line" onmissing={(is) => (missing[item.id] = is)} />
   {:else}
     <p class="big">{item.comparison.text}</p>
     <div class="voices">
       {#each item.comparison.options as option (option.voice)}
         <section>
           <h2>{voices[option.voice] ?? option.voice}</h2>
-          <Sound src={option.src} label="{voices[option.voice] ?? option.voice} recording" onmissing={(is) => (missing[option.voice] = is)} />
+          <Sound src={soundPath(option)} label="{voices[option.voice] ?? option.voice} recording" onmissing={(is) => (missing[option.voice] = is)} />
           {#if mode === 'view'}
             <button type="button" disabled={unheard} onclick={() => onanswer({ verdict: 'approve', choice: option.voice })}>{voices[option.voice] ?? option.voice} is better</button>
           {/if}
