@@ -41,6 +41,10 @@
 </article>
 
 <style>
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    article { content-visibility: auto; contain-intrinsic-size: auto 12rem; }
+  }
   article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4.5rem; }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   h2 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }

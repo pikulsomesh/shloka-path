@@ -2,6 +2,7 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { holdInView } from '../lib/scroll'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import MarksKey from '../reader/MarksKey.svelte'
@@ -60,11 +61,10 @@
     void [view, settings.size, settings.script, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() =>
-      requestAnimationFrame(() => {
-        if (verse) document.getElementById(verse)?.scrollIntoView()
-      }),
-    )
+    tick().then(() => {
+      const article = verse && document.getElementById(verse)
+      if (article) void holdInView(article)
+    })
   })
 
   $effect(() => saveView(view))
@@ -78,10 +78,11 @@
     const saved = savedPlace()
     // Lines move while the typefaces load, so the place is found after that.
     document.fonts.ready.then(() =>
-      requestAnimationFrame(() => {
+      requestAnimationFrame(async () => {
         const verse = saved && page && document.getElementById(saved)
-        if (verse) verse.scrollIntoView()
+        if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
+        if (!page) return
         ready = true
         place = describe(verseOnScreen())
       }),
@@ -166,6 +167,10 @@
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
   .quiet, .note, .speaker { color: var(--muted); }
   h2 { margin: 2.5rem 0 0.5rem; }
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    article { content-visibility: auto; contain-intrinsic-size: auto 10rem; }
+  }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
