@@ -24,6 +24,10 @@
   <a href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
 <p>
+  Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
+  Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
+</p>
+<p>
   Typefaces: Gentium Plus by SIL International and Tiro Devanagari Sanskrit by Tiro Typeworks, both under the SIL Open Font
   License.
 </p>
