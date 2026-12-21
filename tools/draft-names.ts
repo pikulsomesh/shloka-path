@@ -12,7 +12,7 @@
 //   ! 2 note: ...                            optional notes, here for the second word of the verse
 //   ! 2 other: ...                           optional other division, may be repeated
 //   ! metre: ...                             why a line has an unusual number of syllables
-//   ! reading: ...                           for a line where the source has a different word, and not only a slip in typing
+//   ! reading 2: ...                         for line 2, where the source has a different word, and not only a slip in typing
 // + joins parts and _ joins the separate words of one name. ? marks medium confidence and ?? low.
 // = marks a small word that is not a name. Names are numbered in order from 1.
 // Every line that differs from the source, apart from its spaces, is listed in docs/variants-<id>.md.
@@ -57,9 +57,9 @@ function draftVerse(block: string): Verse {
 
   const words: Word[] = []
   const why = (kind: string) => remarks.find((remark) => remark.startsWith(`! ${kind}: `))?.slice(kind.length + 4)
-  const reading = why('reading')
 
   const lines = verse.lines.map((from, i) => {
+    const reading = why(`reading ${i + 1}`)
     const [easy, split, meaningRow] = body.slice(i * 3, i * 3 + 3) as [string, string, string]
     const items = split.split(' ')
     const meanings = meaningRow.split(';').map((meaning) => meaning.trim())
@@ -81,7 +81,7 @@ function draftVerse(block: string): Verse {
   })
 
   for (const remark of remarks) {
-    if (/^! (metre|reading): /.test(remark)) continue
+    if (/^! (metre|reading [12]): /.test(remark)) continue
     const [, k, kind, text] = /^! (\d+) (note|other): (.+)$/.exec(remark) ?? []
     const word = words[Number(k) - 1]
     if (!word || !text) throw new Error(`${where}: cannot place "${remark}"`)

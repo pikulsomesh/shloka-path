@@ -39,3 +39,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
 | 2026-12-21 | The commentary is a separate file that is loaded when somebody opens a name | It is about a quarter of the first download and few visits need it. It is still saved for use without a connection |
 | 2026-12-21 | Verses far from the screen are laid out only when they come near it, except in browsers without scroll anchoring | Long pages open and change view faster. Without anchoring, the text would jump when scrolling up |
+| 2026-12-21 | The Lalitā Sahasranāma follows the page on Sanskrit Wikisource, with its typing slips corrected. Another Wikisource copy was left out because it seems to come from sanskritdocuments.org | The licence allows it, and every change is listed in `docs/variants-lsn.md` |
+| 2026-12-21 | Its names are divided and numbered as Bhāskararāya does, so tat, tvam and ayī are three names | His is the commentary that the usual count of 1,000 follows |
+| 2026-12-21 | Its meanings are our own short ones | No translation with a clear licence was found |

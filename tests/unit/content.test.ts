@@ -41,6 +41,18 @@ test('each text numbers its own names from 1, and every numbered word finds its 
   }
 })
 
+test('the Lalitā Sahasranāma has 183 verses in order and 1,000 names, each with a meaning', () => {
+  expect(verses.filter((verse) => verse.id.startsWith('lsn-names-')).map((verse) => verse.number)).toEqual(Array.from({ length: 183 }, (_, i) => i + 1))
+  const list = namesOf('lsn')
+  expect(list).toHaveLength(1000)
+  for (const { n, devanagari, roman, meaning } of list) {
+    expect(meaning, String(n)).toBeTruthy()
+    expect(toRoman(devanagari)).toBe(roman)
+  }
+  // The fifth and eighth hundreds end here in the 1985 edition of Bhāskararāya's commentary too.
+  expect([500, 800, 1000].map((n) => list[n - 1]!.roman)).toEqual(['māṃsaniṣṭhā', 'rasaśevadhiḥ', 'lalitāmbikā'])
+})
+
 const nameVerses = verses.filter((verse) => verse.id.startsWith('vsn-names-'))
 
 test('name verses run in order and hold every one of their names once', () => {
