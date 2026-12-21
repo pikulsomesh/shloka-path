@@ -36,7 +36,7 @@
     </ul>
   {:else}
     {#each verse.lines as line, i (i)}
-      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i) || undefined} onpick={(words) => onpick(i, words)} />
+      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
     {/each}
   {/if}
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}

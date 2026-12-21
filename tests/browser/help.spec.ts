@@ -48,3 +48,11 @@ test('an “Unreviewed” label explains itself', async ({ page }) => {
   await page.locator('#vsn-names-1').getByRole('link', { name: 'Unreviewed' }).click()
   await expect(page.getByText('not been checked by a person yet')).toBeInViewport()
 })
+
+test('a first visit has one way to start, and lessons follow once the welcome is closed', async ({ page }) => {
+  await page.goto('./')
+  await expect(page.getByRole('link', { name: 'Start with verse 1' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Start learning/ })).toBeHidden()
+  await page.getByRole('button', { name: 'Not now' }).click()
+  await expect(page.getByRole('link', { name: /^Start learning/ })).toBeVisible()
+})
