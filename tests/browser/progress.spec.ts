@@ -28,10 +28,11 @@ test('a verse is learned in four steps, and Today carries on from there', async 
   await page.goto('./')
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
-  await expect(page.getByText('Word breaks unreviewed')).toBeVisible()
+  await expect(page.getByText('These word breaks have not been checked by a person yet.')).toBeVisible()
   await noSideways(page)
   await finishVerse(page)
-  await page.getByRole('link', { name: 'Next: Verse 2' }).click()
+  await page.getByRole('link', { name: 'All levels' }).click()
+  await page.getByRole('link', { name: 'Continue: Verse 2' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 2', exact: true })).toBeVisible()
 
   await page.goto('./')
@@ -102,12 +103,17 @@ test('progress and settings survive export, deletion and import', async ({ page 
   expect(saved.events).toHaveLength(4)
   expect(saved.settings.theme.value).toBe('dark')
 
+  await page.evaluate(() => {
+    localStorage.setItem('shloka-path-ekadashi-place', 'x')
+    localStorage.setItem('shloka-path-review', 'kept')
+  })
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Keep my data' }).click()
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
   await expect(page.getByLabel('Same as device')).toBeChecked()
+  expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
   await page.getByRole('link', { name: 'Today' }).click()
   await expect(page.getByRole('link', { name: 'Start learning: Verse 1' })).toBeVisible()
 
