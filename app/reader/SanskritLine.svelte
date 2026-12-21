@@ -12,10 +12,18 @@
     end?: '' | '।' | '॥'
     /** Makes each word a button. */
     onpick?: (words: Word[]) => void
+    /** Shows just this printed word, counted from 0, with the marks it has in the line. */
+    only?: number
+    /** Points out this printed word, and quietens the rest. */
+    point?: number
   }
-  let { line, view, metre, end, onpick }: Props = $props()
+  let { line, view, metre, end, onpick, only, point }: Props = $props()
 
-  const quarters = $derived(markLine(line, view, metre, settings.script))
+  const quarters = $derived.by(() => {
+    const all = markLine(line, view, metre, settings.script)
+    if (only === undefined) return all
+    return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
+  })
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
 
   /** A word of a letter or two, which would be too narrow to tap. */
@@ -37,7 +45,7 @@
 
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
-<p class={{ line: true, marked: settings.marks === 'on' }} data-script={settings.script} lang={scripts[settings.script].lang}>
+<p class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }} data-script={settings.script} lang={scripts[settings.script].lang}>
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
       >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
@@ -46,7 +54,7 @@
             tabindex="0"
             onclick={() => pick(piece.at)}
             onkeydown={(event) => onkeydown(event, piece.at)}>{@render runs(piece, q, i)}</span
-          >{:else}{@render runs(piece, q, i)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+          >{:else if piece.at === point}<strong>{@render runs(piece, q, i)}</strong>{:else}{@render runs(piece, q, i)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
     >
   {/each}
 </p>
@@ -61,12 +69,17 @@
   @media (hover: hover) {
     .word:hover { background: var(--accent-wash); }
   }
+  @media (min-width: 60rem) {
+    .line { font-size: calc(var(--line-size, 1.45rem) * 1.12 * var(--scale)); }
+  }
   /* The first half of a word that runs on into the next quarter. The margin takes back the space between them. */
   .joined { margin-right: -0.25em; }
   @media (max-width: 40rem) {
     .quarter { display: block; margin-right: 0; }
   }
   .break { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
+  .pointing { color: var(--muted); }
+  .pointing strong { color: var(--ink); }
   .danda { color: var(--muted); font-family: var(--deva); }
   .marked .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked:not([data-script='roman']) .long { text-underline-offset: 0.42em; }

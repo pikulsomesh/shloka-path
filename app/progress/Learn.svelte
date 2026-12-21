@@ -1,18 +1,10 @@
 <script lang="ts">
   import './buttons.css'
   import { welcome } from '../help/welcome.svelte'
-  import type { Step } from './format'
-  import { nextLesson } from './path'
   import { lastExport, needsBackup, progress } from './progress.svelte'
-  import { path, titleOf } from './verses'
 
-  const doing: Record<Step, string> = {
-    hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
-  }
   const days = (count: number) => (count === 1 ? '1 day' : `${count} days`)
 
-  const next = $derived(nextLesson(path, progress.done))
-  const started = $derived(progress.done.size > 0)
   const remind = $derived(progress.state === 'ready' && needsBackup(progress.saved.events, lastExport()))
   const rest = $derived.by(() => {
     const { days: count, restDaysLeft: left, practisedToday } = progress.streak
@@ -27,16 +19,8 @@
   })
 </script>
 
-<!-- A first-time visitor sees only the welcome card, which has its own button, unless nothing can be saved here. -->
-{#if progress.state !== 'loading' && !(progress.state === 'ready' && welcome.open && progress.saved.events.length === 0)}
-  <section aria-label="Practice">
-    {#if next}
-      <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(next.verse)}</a></p>
-      <p class="muted">Next step: {doing[next.step]}.</p>
-    {:else}
-      <p>You have finished every lesson. <a href="#/practise">Practise any verse again</a>.</p>
-    {/if}
-
+{#if progress.state === 'unsaved' || progress.due.length > 0 || progress.streak.days > 0 || progress.readings > 0 || remind}
+  <section class="card" aria-label="Practice">
     {#if progress.due.length > 0}
       <p><a class="progress-button" href="#/practise/review">Review {progress.due.length} {progress.due.length === 1 ? 'word' : 'words'}</a></p>
     {/if}
@@ -54,8 +38,3 @@
     {/if}
   </section>
 {/if}
-
-<style>
-  section { margin: 1.25rem 0; }
-  .muted { color: var(--muted); }
-</style>

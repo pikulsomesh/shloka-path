@@ -30,7 +30,7 @@
     height: 3.25rem;
     cursor: pointer;
   }
-  button:not(.filled) { border: 1px solid var(--line); border-radius: 0.5rem; background: none; }
+  button:not(.filled) { border: 1px solid var(--line); border-radius: 1.65rem; background: none; }
   button:disabled { opacity: 0.4; cursor: default; }
   .main { min-width: 9rem; }
   svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
