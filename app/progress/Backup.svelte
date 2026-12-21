@@ -10,6 +10,17 @@
   let busy = $state(false)
   let picker: HTMLInputElement
 
+  /** What other pages keep about the learner on this device. They read it again when they open. */
+  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported']
+
+  function clearDevice() {
+    try {
+      for (const key of placesAndChoices) localStorage.removeItem(key)
+    } catch {
+      // Storage is blocked, so there was nothing to clear.
+    }
+  }
+
   function saving() {
     if (!progress.store) throw new FormatError('This browser is not letting the app save, so there is nothing to export, import or delete.')
     return progress.store
@@ -64,6 +75,7 @@
     attempt(async () => {
       await saving().clear()
       resetSettings()
+      clearDevice()
       asking = false
       return 'Your progress was deleted.'
     }, 'Your progress could not be deleted. Try again.')
@@ -84,8 +96,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak and settings. It can’t be undone unless you have exported a file, so
-        export one first if you might want them back.
+        This deletes your practice history, streak, settings and reading places. Export a file first if you might want
+        your history and settings back. Saved audio and any answers from review mode stay on this device.
       </p>
       <div class="actions">
         <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>

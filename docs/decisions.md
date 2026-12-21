@@ -25,6 +25,12 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Where the sources have different words, the name verses print the PDF's word and keep the open data's beside it. Spelling follows the usual standard | The plan names the PDF as the guide for wording. Every difference is in `docs/variants.md` |
 | 2026-12-21 | A name keeps its number when its word or place differs. The PDF's order gives 478, 481, 479, 480 in verse 51 and 642, 644, 643 in verse 69 | The meanings and commentary are linked by number |
 | 2026-12-21 | Where the printed word differs from the one that Sastry translates, a short meaning of our own comes first, marked "editorial" in the data | Sastry's heading would describe a different word |
+| 2026-12-21 | Saved progress is a history of tries that is only ever added to. Levels, reviews and streaks are worked out from it | Two devices can then be combined in any order, and nothing is counted twice |
+| 2026-12-21 | The name verses come first on the learning path, and the opening and closing sections follow | They are what most learners come for. Any verse can still be opened at any time |
+| 2026-12-21 | A shaky try finishes a step and a missed one does not | Learners keep moving, and difficult words come back in review anyway |
+| 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
+| 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
+| 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
 | 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
 | 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
 | 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |

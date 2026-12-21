@@ -3,13 +3,19 @@
   import { progress } from './progress.svelte'
   import { path, titleOf } from './verses'
 
+  const started = $derived(progress.done.size > 0)
   const next = $derived(nextLesson(path, progress.done))
 </script>
 
 <h1>Practise</h1>
-<p>Each verse has four steps: hear it, say it in pieces, say whole lines, then recite from memory. You rate each try yourself.</p>
+{#if next}
+  <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(next.verse)}</a></p>
+{/if}
 {#if progress.due.length > 0}
-  <p><a href="#/practise/review">Review {progress.due.length} {progress.due.length === 1 ? 'word' : 'words'}</a></p>
+  <p><a class="progress-button" href="#/practise/review">Review {progress.due.length} {progress.due.length === 1 ? 'word' : 'words'}</a></p>
+{/if}
+{#if !started}
+  <p>Each verse has four steps: hear it, say it in pieces, say whole lines, then recite from memory. You rate each try yourself.</p>
 {/if}
 
 {#each path as level (level.id)}
