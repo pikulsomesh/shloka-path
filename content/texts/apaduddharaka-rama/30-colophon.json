@@ -1,0 +1,73 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "apaduddharaka-rama-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the Āpaduddhāraka Śrī Rāma Stotram.",
+      "lines": [
+        {
+          "printed": "ityāpaduddhārakaśrīrāmastotraṃ samāptam",
+          "easy": "ityāpa-duddhāraka-śrī-rāma-stotraṃ samāptam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "āpaduddhārakaśrīrāmastotram",
+              "parts": [
+                "āpat",
+                "uddhāraka",
+                "śrī",
+                "rāma",
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before u becomes d"
+              ],
+              "join": "i + ā becomes yā",
+              "meaning": "the hymn to Śrī Rāma, rescuer from misfortune",
+              "confidence": "high"
+            },
+            {
+              "form": "samāptam",
+              "parts": [
+                "samāptam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "is complete",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Prapatti PDF",
+              "reading": "iti āpaduddhāraka śrīrāmastotraṃ samāptam",
+              "note": "The PDF leaves iti and āpad unjoined. Here they are joined by the normal rule."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
