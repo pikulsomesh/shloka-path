@@ -40,7 +40,7 @@ jobs:
       - id: plan
         run: |
           if gh release view audio-v1 >/dev/null 2>&1; then gh release download audio-v1 --pattern index.json; fi
-          echo "shards=$(python tools/audio/lines.py plan --index index.json --out jobs --shards 40 --limit "$LIMIT" $RETRY)" >> "$GITHUB_OUTPUT"
+          echo "shards=$(python tools/audio/lines.py plan --index index.json --out jobs --shards 200 --limit "$LIMIT" $RETRY)" >> "$GITHUB_OUTPUT"
         env:
           LIMIT: ${{ inputs.limit || 0 }}
           RETRY: ${{ inputs.retry && '--retry' || '' }}
@@ -57,7 +57,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 8  # GitHub allows 20 jobs at once for the whole account
+      max-parallel: 1  # GitHub runs few jobs at once for the account, and pull request checks come first
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
@@ -67,7 +67,7 @@ jobs:
         with:
           name: jobs
           path: jobs
-      - run: python tools/audio/render.py --jobs jobs/${{ matrix.shard }}.json --out clips --minutes 210
+      - run: python tools/audio/render.py --jobs jobs/${{ matrix.shard }}.json --out clips --minutes 12
       - uses: actions/upload-artifact@v7
         if: always()
         with:

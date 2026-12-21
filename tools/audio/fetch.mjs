@@ -1,4 +1,5 @@
-// Downloads every published clip from the audio release into public/audio, before the site is built.
+// Downloads every published clip from the audio release into dist/audio, after the site is built,
+// so that they stay out of the service worker's list of files to save.
 // Clips are named in content/audio/clips.json and content/audio/comparisons.json. With neither file it does nothing.
 // In the release, audio/<name>.mp3 is stored as <name>.<first 8 characters of its sha256>.mp3,
 // so remaking a clip never breaks a site built from an older list.
@@ -49,7 +50,7 @@ async function download({ file, sha256, url }, folder) {
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const folder = process.argv[2] ?? 'public/audio'
+  const folder = process.argv[2] ?? 'dist/audio'
   const queue = assets(await list('content/audio/clips.json'), await list('content/audio/comparisons.json'))
   const total = queue.length
   if (total) await mkdir(folder, { recursive: true })

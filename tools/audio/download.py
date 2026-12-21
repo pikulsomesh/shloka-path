@@ -1,4 +1,4 @@
-"""Fetches the voice weights and the listening model into the Hugging Face cache., at pinned revisions."""
+"""Fetches the voice weights and the listening model into the Hugging Face cache, at pinned revisions."""
 from huggingface_hub import hf_hub_download
 
 REVISIONS = {
