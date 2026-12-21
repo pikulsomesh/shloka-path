@@ -24,6 +24,7 @@
   const Plugin = $derived(pluginPages.find((page) => page.route === route.page)?.component)
 
   onMount(() => {
+    history.scrollRestoration = 'manual'
     prepareOffline((state) => (offline = state))
   })
 
@@ -41,8 +42,8 @@
     const before = route.page
     route = parseRoute(location.hash, pages)
     if (route.page === before) return
+    window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
-    window.scrollTo(0, 0)
     main.focus({ preventScroll: true })
   }
 </script>
@@ -102,7 +103,7 @@
     text-decoration: none;
     border-bottom: 2px solid transparent;
   }
-  nav a[aria-current] { color: var(--ink); border-color: var(--mark); }
+  nav a[aria-current] { color: var(--ink); border-color: var(--accent); }
   main {
     max-width: 60rem;
     margin: 0 auto;

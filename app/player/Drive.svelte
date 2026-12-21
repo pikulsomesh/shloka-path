@@ -68,13 +68,13 @@
     margin: 1.25rem 0;
     border: 0;
     border-radius: 1.25rem;
-    background: var(--mark);
-    color: var(--paper);
+    background: var(--action);
+    color: var(--on-action);
     font: 700 3.5rem/1 var(--verse);
     cursor: pointer;
   }
   /* Dark whatever the theme, so that the phone does not light up the car at night. */
-  .road { position: fixed; inset: 0; z-index: 10; background: #05060f; color: #a9afd0; color-scheme: dark; }
+  .road { position: fixed; inset: 0; z-index: 10; background: #0d0906; color: #cbae9d; color-scheme: dark; }
   .whole {
     display: grid;
     place-content: center;
@@ -96,9 +96,9 @@
     right: 1rem;
     min-width: 5rem;
     height: 3.25rem;
-    border: 1px solid #2d3466;
+    border: 1px solid #463127;
     border-radius: 0.5rem;
-    background: #05060f;
+    background: #0d0906;
     cursor: pointer;
   }
 </style>

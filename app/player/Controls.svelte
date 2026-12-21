@@ -34,6 +34,6 @@
     cursor: pointer;
   }
   button:disabled { opacity: 0.4; cursor: default; }
-  .main { min-width: 9rem; background: var(--mark); border-color: var(--mark); color: var(--paper); font-weight: 600; }
+  .main { min-width: 9rem; background: var(--action); border-color: var(--action); color: var(--on-action); font-weight: 600; }
   svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
 </style>

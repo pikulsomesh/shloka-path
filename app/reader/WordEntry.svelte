@@ -2,6 +2,7 @@
   import type { Word } from '../../content/types'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
+  import Commentary from './Commentary.svelte'
 
   let { word }: { word: Word } = $props()
   const name = $derived(nameOf(word))
@@ -9,7 +10,7 @@
   const sure = {
     high: 'The sources agree on this split.',
     medium: 'This split is likely, but not certain.',
-    low: 'This split is uncertain. The sources give more than one.',
+    low: 'This split is uncertain.',
   }
 </script>
 
@@ -41,11 +42,7 @@
     </ul>
   {/if}
   {#if name?.commentary}
-    <details>
-      <summary>Śaṅkara’s commentary</summary>
-      <p>{name.commentary}</p>
-      <p class="source">Translated by R. A. Sastry, 1927. The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
-    </details>
+    <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={name.commentary} />
   {/if}
 </section>
 
@@ -55,10 +52,9 @@
   .sanskrit { font-family: var(--verse); }
   [data-script='devanagari'] .sanskrit { font-family: var(--deva); font-weight: 400; }
   p { margin: 0.35rem 0; }
-  .number, .source { color: var(--muted); font-size: 0.9rem; }
+  .number { color: var(--muted); font-size: 0.9rem; }
   .meaning { font-size: 1.1rem; }
   .parts { font-size: 1.25rem; }
-  .doubt { color: var(--mark); }
+  .doubt { color: var(--accent); }
   ul { margin: 0.35rem 0; padding-left: 1.2rem; }
-  summary { cursor: pointer; line-height: 2.75rem; color: var(--mark); }
 </style>

@@ -161,10 +161,10 @@
   .verse { font: calc(1.4rem * var(--scale))/1.5 var(--verse); margin: 0.75rem 0; }
   .verse[data-script='devanagari'] { font-family: var(--deva); line-height: 1.75; }
   .verse p { margin: 0 -0.5rem; padding: 0.15rem 0.5rem; border-radius: 0.35rem; overflow-wrap: anywhere; }
-  .verse .now { background: var(--mark-wash); }
+  .verse .now { background: var(--accent-wash); }
   .turn { min-height: 1.55em; margin: 0 0 0.75rem; font-weight: 600; }
   .notes { margin-top: 1rem; color: var(--muted); }
-  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--mark); border-radius: 0.3rem; color: var(--mark); font-size: 0.875rem; }
+  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
@@ -178,7 +178,7 @@
     background: var(--raised);
   }
   .loop { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
-  .loop input { width: 1.25rem; height: 1.25rem; accent-color: var(--mark); }
+  .loop input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
   @media (min-width: 52rem) {
     .page { grid-template-columns: 1.1fr 1fr; }
     .stage { align-self: start; position: sticky; top: 1rem; }

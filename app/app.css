@@ -1,12 +1,22 @@
+/*
+ * Every colour of the app is here, by day and by night. Accent is for links and choices, action for the filled button,
+ * panel for the opening panel, and mark only for the reading marks, so that nothing else looks like one.
+ */
 :root {
   color-scheme: light dark;
-  --paper: light-dark(#f4f6fa, #0e1230);
-  --raised: light-dark(#ffffff, #171c42);
-  --ink: light-dark(#1b2145, #e8eaf6);
-  --muted: light-dark(#565d82, #a9afd0);
-  --line: light-dark(#d5dae8, #2d3466);
-  --mark: light-dark(#7d5200, #f5c23c);
-  --mark-wash: light-dark(#fbeec7, #3a3218);
+  --paper: light-dark(#fff8f1, #1a110d);
+  --raised: light-dark(#ffffff, #281b15);
+  --ink: light-dark(#33201a, #f8e9de);
+  --muted: light-dark(#75574a, #cbae9d);
+  --line: light-dark(#f0dccb, #463127);
+  --accent: light-dark(#b0430c, #ff9f5c);
+  --accent-wash: light-dark(#ffe6d3, #472816);
+  --action: light-dark(#bd480b, #ff9f5c);
+  --on-action: light-dark(#ffffff, #2a1206);
+  --panel: light-dark(#ffe1c4, #3a2013);
+  --panel-end: light-dark(#ffc797, #5c2d14);
+  --mark: light-dark(#0b655e, #78d9cc);
+  --mark-wash: light-dark(#d0ece8, #15403c);
   --verse: 'Gentium Plus', 'Gentium', 'Charis SIL', Georgia, serif;
   --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif;
   --scale: 1;
@@ -27,9 +37,34 @@ h1, h2, h3 { font-family: var(--verse); line-height: 1.2; margin: 0; text-wrap: 
 h1 { font-size: 2rem; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
 p { margin: 0.6rem 0; max-width: 40rem; }
-a { color: var(--mark); text-underline-offset: 0.2em; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
 button, select { font: inherit; color: inherit; }
-:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* The one main action on a screen, as a link or a button. */
+.filled {
+  display: inline-block;
+  padding: 0 1.5rem;
+  border: 0;
+  border-radius: 1.5rem;
+  background: var(--action);
+  color: var(--on-action);
+  font-weight: 600;
+  line-height: 3rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+/* The label on word breaks and audio that no person has approved. */
+.unreviewed {
+  padding: 0.1rem 0.5rem;
+  border-radius: 1rem;
+  background: var(--accent-wash);
+  color: var(--accent);
+  font: 0.8rem/1.55 var(--ui);
+}
+@media (forced-colors: active) {
+  .filled, .unreviewed { outline: 1px solid; }
 }

@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
 
 test('shows a verse in three views, with its label', async ({ page }) => {
   await page.goto('./#/read')
@@ -28,6 +28,16 @@ test('a tapped word explains its names and can be reported', async ({ page }) =>
   await expect(details).toBeVisible()
 })
 
+test('a word opens from the keyboard and gets the focus back', async ({ page }) => {
+  await page.goto('./#/read')
+  const word = page.locator('#vsn-names-2').getByRole('button', { name: /jño/ })
+  await word.focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(word).toBeFocused()
+})
+
 test('an address opens a verse and a name', async ({ page }) => {
   await page.goto('./#/read/vsn-names-7/62')
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'trikakubdhāma' })).toBeVisible()
@@ -42,4 +52,38 @@ test('settings change the text and are remembered', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.getByRole('link', { name: 'Read', exact: true }).click()
   await expect(page.locator('#vsn-names-1')).toContainText('विष्णुर्-वषट्-कारो')
+})
+
+const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => Math.round(verse.getBoundingClientRect().top))
+
+test('Back returns to the place the learner had reached', async ({ page }) => {
+  for (const address of ['./#/read', './#/read/vsn-names-2']) {
+    await page.goto('./#/today')
+    await page.goto(address)
+    await page.locator('#vsn-names-6').evaluate((verse) => window.scrollBy(0, verse.getBoundingClientRect().top - 100))
+    await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-6')
+    await page.getByRole('link', { name: 'Settings' }).click()
+    await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
+    await page.goBack()
+    await expect.poll(() => topOf(page, 'vsn-names-6'), address).toBe(100)
+  }
+})
+
+test('changing the view keeps the verse where it is', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-6')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  const before = await topOf(page, 'vsn-names-6')
+  for (const name of ['By meaning', 'As printed', 'Easy to say']) {
+    await page.getByRole('radio', { name }).check()
+    await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), name).toBeLessThanOrEqual(1)
+  }
+})
+
+test('a verse opened by its address is not hidden behind the bar on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 })
+  await page.goto('./#/read/vsn-names-6')
+  const bar = page.locator('.views')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  expect((await bar.boundingBox())!.height).toBeLessThan(75)
+  expect(await topOf(page, 'vsn-names-6')).toBeGreaterThanOrEqual(Math.round((await bar.boundingBox())!.height))
 })
