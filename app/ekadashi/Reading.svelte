@@ -99,7 +99,7 @@
         {#if verse.number || verse.review.breaks === 'unreviewed'}
           <p class="note">
             {verse.number ?? ''}
-            {#if verse.review.breaks === 'unreviewed'}<span class="label">Unreviewed</span>{/if}
+            {#if verse.review.breaks === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
           </p>
         {/if}
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
@@ -110,7 +110,7 @@
     {/each}
   {/each}
 
-  <p class="end"><a class="finish" href="#/ekadashi" onclick={finish}>Finish the reading</a></p>
+  <p class="end"><a class="filled" href="#/ekadashi" onclick={finish}>Finish the reading</a></p>
 </div>
 
 <style>
@@ -119,7 +119,5 @@
   h2 { margin: 2.5rem 0 0.5rem; }
   article { padding: 0.75rem 0; scroll-margin-top: 1rem; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
-  .label { font-size: 0.8rem; color: var(--mark); background: var(--mark-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
   .end { margin: 2.5rem 0 1rem; }
-  .finish { display: inline-block; padding: 0 1.4rem; line-height: 3rem; border-radius: 0.6rem; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; }
 </style>
