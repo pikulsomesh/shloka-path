@@ -1,0 +1,70 @@
+"""Compares what the listening model heard with the line that was meant to be chanted.
+
+A pass means the two agree closely. It is a filter for bad clips, not proof that a clip is right:
+the listening model makes mistakes of its own, so every clip stays unreviewed until a person hears it.
+"""
+import re
+
+from indic_transliteration import sanscript
+
+# About two wrong letters in a 16-syllable half verse. The listening model's authors report 4.36%.
+MAX_ERROR = 0.06
+MAX_PAUSE = 0.45  # seconds of silence inside a half verse
+
+VOWELS = "aAiIuUfFxXeEoO"
+
+
+def to_slp1(text):
+    """Devanagari, Kannada or Roman with marks, to SLP1, where one sound is one letter."""
+    if re.search("[\u0900-\u097f]", text):
+        scheme = sanscript.DEVANAGARI
+    elif re.search("[\u0c80-\u0cff]", text):
+        scheme = sanscript.KANNADA
+    else:
+        scheme, text = sanscript.IAST, text.lower()
+    return sanscript.transliterate(text, scheme, sanscript.SLP1)
+
+
+def normalise(text):
+    """Makes spellings that are chanted alike equal, and keeps real differences such as vowel length."""
+    s = re.sub(r"[^A-Za-z]", "", to_slp1(text))
+    s = s.replace("F", "rU")
+    s = re.sub(r"H(?=[sSz])", lambda m: s[m.end()], s)
+    s = re.sub(r"H(?=[tT])", "s", s)
+    s = re.sub(r"H(?=[cC])", "S", s)
+    s = re.sub(r"H(?=[wW])", "z", s)
+    s = re.sub(r"[NYRnm](?=[kKgGcCjJwWqQtTdDpPbB])", "M", s)
+    s = re.sub(r"m$", "M", s)
+    s = re.sub(r"h([Rn])", r"\1h", s)
+    return re.sub(rf"([{VOWELS}])h\1$", r"\1H", s)
+
+
+def distance(a, b):
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        last, row[0] = row[0], i
+        for j, y in enumerate(b, 1):
+            last, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, last + (x != y))
+    return row[-1]
+
+
+def syllables(slp):
+    return sum(c in VOWELS for c in slp)
+
+
+def compare(expected, heard, pause=0.0):
+    want, got = normalise(expected), normalise(heard)
+    error = distance(want, got) / max(len(want), 1)
+    problems = []
+    if error > MAX_ERROR:
+        problems.append("letters")
+    if syllables(want) != syllables(got):
+        problems.append("syllables")
+    if pause > MAX_PAUSE:
+        problems.append("pause")
+    return {
+        "result": "mismatch" if problems else "pass",
+        "score": round(max(0.0, 1 - error), 3),
+        "heard": heard,
+        "problems": problems,
+    }

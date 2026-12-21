@@ -1,0 +1,30 @@
+name: Voice setup
+description: Installs Vāgdhenu for CPU, with its weights and the Su-śrotā listening model, all at pinned versions.
+
+# After this step, run: python tools/audio/render.py --jobs jobs.json --out clips
+# Every path the renderer needs is exported below as an environment variable.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.10'
+    - name: Versions and folders
+      shell: bash
+      run: |
+        {
+          echo "VOICE_HOME=$RUNNER_TEMP/voice"
+          echo "HF_HOME=$RUNNER_TEMP/voice/hf"
+          echo "VAGDHENU_COMMIT=8bd7733d"
+        } >> "$GITHUB_ENV"
+    - uses: actions/cache@v5
+      with:
+        path: |
+          ${{ runner.temp }}/voice/hf
+          ~/.cache/pip
+        key: voice-v1-${{ hashFiles('tools/audio/requirements.txt', 'tools/audio/setup.sh', 'tools/audio/download.py') }}
+        restore-keys: voice-v1-
+    - name: Install
+      shell: bash
+      run: bash tools/audio/setup.sh

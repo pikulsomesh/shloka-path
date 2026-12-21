@@ -9,3 +9,5 @@ screenshots/
 .env*
 # The reading PDF is for comparison only and must never be published.
 *.pdf
+__pycache__/
+public/audio/
