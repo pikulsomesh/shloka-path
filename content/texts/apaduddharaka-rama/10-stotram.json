@@ -76,7 +76,7 @@
         },
         {
           "printed": "lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
-          "easy": "lokābhi-rāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+          "easy": "lokā-bhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
           "words": [
             {
               "form": "lokābhirāmam",
@@ -369,7 +369,7 @@
         },
         {
           "printed": "khaṇḍitākhiladaityāya rāmāyāpannivāriṇe",
-          "easy": "khaṇḍitā-khila-daityāya rāmā-yāpanni-vāriṇe",
+          "easy": "khaṇḍitā-khila-daityāya rāmā-yāpan-nivāriṇe",
           "words": [
             {
               "form": "khaṇḍitākhiladaityāya",
@@ -866,7 +866,7 @@
       "lines": [
         {
           "printed": "acyutānantagovindanāmoccāraṇabheṣajāt",
-          "easy": "acyutā-nanta-govinda-nāmoccā-raṇa-bheṣajāt",
+          "easy": "acyutā-nanta-govinda-nāmoc-cāraṇa-bheṣajāt",
           "words": [
             {
               "form": "acyutānantagovindanāmoccāraṇabheṣajāt",
@@ -886,7 +886,11 @@
                 "a + u becomes o"
               ],
               "meaning": "by the medicine of uttering the names Acyuta, Ananta and Govinda",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "Read as one compound. The PDF prints a space after govinda, which allows another reading.",
+              "alternatives": [
+                "\"O Acyuta, Ananta, Govinda, by the medicine of uttering your names\""
+              ]
             }
           ]
         },

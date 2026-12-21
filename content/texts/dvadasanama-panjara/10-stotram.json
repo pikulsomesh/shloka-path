@@ -7,7 +7,7 @@
       "section": "stotram",
       "number": 1,
       "metre": "anushtubh",
-      "meaning": "May Keśava, bearer of the discus, shining like gold, protect me in the east. Nārāyaṇa, bearer of the conch, like a dark blue rain cloud, guards the west.",
+      "meaning": "May Keśava, bearer of the discus, shining like gold, protect me in the east, and Nārāyaṇa, bearer of the conch, like a dark blue rain cloud, in the west.",
       "lines": [
         {
           "printed": "purastāt keśavaḥ pātu cakrī jāmbūnadaprabhaḥ",
@@ -22,7 +22,8 @@
                 0
               ],
               "meaning": "in front, in the east",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "The word means both \"in front\" and \"in the east\"."
             },
             {
               "form": "keśavaḥ",
@@ -84,7 +85,8 @@
                 0
               ],
               "meaning": "behind, in the west",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "The word means both \"behind\" and \"in the west\"."
             },
             {
               "form": "nārāyaṇaḥ",
@@ -135,7 +137,7 @@
       "section": "stotram",
       "number": 2,
       "metre": "anushtubh",
-      "meaning": "Mādhava, bearer of the mace, dark as a blue lotus petal, guards above. Govinda, the great one, bearer of the bow, bright as the moon, guards the southern side.",
+      "meaning": "May Mādhava, bearer of the mace, dark as a blue lotus petal, protect me above, and Govinda, the great one, bearer of the bow, bright as the moon, on the southern side.",
       "lines": [
         {
           "printed": "indīvaradalaśyāmo mādhavordhvaṃ gadādharaḥ",
@@ -274,7 +276,7 @@
       "section": "stotram",
       "number": 3,
       "metre": "anushtubh",
-      "meaning": "Viṣṇu, bearer of the plough, coloured like the filaments of a lotus, guards the north. Madhusūdana, bearer of the pestle, like a lotus, guards the south-east.",
+      "meaning": "May Viṣṇu, bearer of the plough, coloured like the filaments of a lotus, protect me in the north, and Madhusūdana, bearer of the pestle, like a lotus, in the south-east.",
       "lines": [
         {
           "printed": "uttare halabhṛdviṣṇuḥ padmakiñjalkasannibhaḥ",
@@ -397,7 +399,7 @@
       "section": "stotram",
       "number": 4,
       "metre": "anushtubh",
-      "meaning": "Trivikrama, sword in hand, blazing like fire, guards the south-west. Vāmana, bearer of the thunderbolt, radiant as the young sun, guards the north-west.",
+      "meaning": "May Trivikrama, sword in hand, blazing like fire, protect me in the south-west, and Vāmana, bearer of the thunderbolt, radiant as the young sun, in the north-west.",
       "lines": [
         {
           "printed": "trivikramaḥ khaḍgapāṇirnirṛtyāṃ jvalanaprabhaḥ",
@@ -522,7 +524,7 @@
       "section": "stotram",
       "number": 5,
       "metre": "anushtubh",
-      "meaning": "Śrīdhara, armed with the spear, like a white lotus, guards the north-east. Hṛṣīkeśa, bearer of the hammer, bright as lightning, guards the direction below.",
+      "meaning": "May Śrīdhara, armed with the spear, like a white lotus, protect me in the north-east, and Hṛṣīkeśa, bearer of the hammer, bright as lightning, in the direction below.",
       "lines": [
         {
           "printed": "aiśānyāṃ puṇḍarīkābhaḥ śrīdharaḥ paṭṭasāyudhaḥ",
@@ -614,7 +616,11 @@
               ],
               "join": "aḥ before h becomes o",
               "meaning": "Hṛṣīkeśa, lord of the senses",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "The usual split is hṛṣīka, \"senses\", and īśa, \"lord\".",
+              "alternatives": [
+                "hṛṣī + keśa: he whose rays, as sun and moon, delight the world"
+              ]
             },
             {
               "form": "hi",
@@ -880,7 +886,8 @@
                 0
               ],
               "meaning": "he",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "See bāhyābhyantaram for the other division."
             },
             {
               "form": "bāhyābhyantaram",
@@ -896,7 +903,11 @@
               ],
               "join": "saḥ loses its ḥ before a consonant",
               "meaning": "outside and inside",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "The last part may also be ābhyantaram, \"inner\", with the same sense.",
+              "alternatives": [
+                "sabāhyābhyantaram, one word: \"the body together with its outside and inside\""
+              ]
             },
             {
               "form": "deham",
