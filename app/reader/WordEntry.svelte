@@ -9,7 +9,7 @@
   const sure = {
     high: 'The sources agree on this split.',
     medium: 'This split is likely, but not certain.',
-    low: 'This split is uncertain. The sources give more than one.',
+    low: 'This split is uncertain.',
   }
 </script>
 
