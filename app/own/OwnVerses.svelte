@@ -86,7 +86,7 @@
     {#if typeof reading === 'string'}
       <p role="alert">{reading}</p>
     {:else}
-      <p><span class="unreviewed">Unreviewed</span> A program made these word breaks. Nobody has checked them.</p>
+      <p><span class="unreviewed">Unreviewed</span> These word breaks were made automatically and may be wrong.</p>
       {#if reading.scheme === 'itrans' || reading.scheme === 'hk'}
         <Choice
           label="Roman spelling it was typed in"

@@ -1,0 +1,710 @@
+{
+  "section": "viniyoga",
+  "title": "Purpose of the recitation (viniyoga)",
+  "verses": [
+    {
+      "id": "vsn-viniyoga-1",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "asya śrīviṣṇordivyasahasranāmastotramahāmantrasya",
+          "easy": "asya śrīviṣṇor-divya-sahasra-nāma-stotra-mahā-mantrasya",
+          "words": [
+            {
+              "form": "asya",
+              "parts": ["asya"],
+              "at": [0],
+              "meaning": "of this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīviṣṇoḥ",
+              "parts": ["śrī", "viṣṇoḥ"],
+              "at": [1],
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "divyasahasranāmastotramahāmantrasya",
+              "parts": ["divya", "sahasra", "nāma", "stotra", "mahā", "mantrasya"],
+              "at": [1],
+              "join": "ḥ before d becomes r",
+              "meaning": "of the great mantra, the hymn of the thousand divine names",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-2",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīvedavyāso bhagavān ṛṣiḥ",
+          "easy": "śrīveda-vyāso bhagavān ṛṣiḥ",
+          "words": [
+            {
+              "form": "śrīvedavyāsaḥ",
+              "parts": ["śrī", "veda", "vyāsaḥ"],
+              "at": [0],
+              "meaning": "Vedavyāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavān",
+              "parts": ["bhagavān"],
+              "at": [1],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the blessed Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṣiḥ",
+              "parts": ["ṛṣiḥ"],
+              "at": [2],
+              "meaning": "the seer",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-3",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "anuṣṭup chandaḥ",
+          "easy": "anuṣṭup chandaḥ",
+          "words": [
+            {
+              "form": "anuṣṭup",
+              "parts": ["anuṣṭup"],
+              "at": [0],
+              "meaning": "the anuṣṭubh metre",
+              "confidence": "high"
+            },
+            {
+              "form": "chandaḥ",
+              "parts": ["chandaḥ"],
+              "at": [1],
+              "meaning": "the metre",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-4",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīmahāviṣṇuḥ paramātmā śrīmannārāyaṇo devatā",
+          "easy": "śrīmahā-viṣṇuḥ paramātmā śrīman-nārāyaṇo devatā",
+          "words": [
+            {
+              "form": "śrīmahāviṣṇuḥ",
+              "parts": ["śrī", "mahā", "viṣṇuḥ"],
+              "at": [0],
+              "meaning": "great Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "paramātmā",
+              "parts": ["parama", "ātmā"],
+              "at": [1],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "the supreme Self",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmannārāyaṇaḥ",
+              "parts": ["śrīmat", "nārāyaṇaḥ"],
+              "at": [2],
+              "inside": ["t before n becomes n"],
+              "meaning": "glorious Nārāyaṇa",
+              "confidence": "high",
+              "note": "t + n becomes nn inside the compound"
+            },
+            {
+              "form": "devatā",
+              "parts": ["devatā"],
+              "at": [3],
+              "join": "aḥ before d becomes o",
+              "meaning": "the deity",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-5",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "amṛtāṃśūdbhavo bhānuriti bījam",
+          "easy": "amṛtāṃśūd-bhavo bhānuriti bījam",
+          "words": [
+            {
+              "form": "amṛtāṃśūdbhavaḥ",
+              "parts": ["amṛta", "aṃśu", "udbhavaḥ"],
+              "at": [0],
+              "inside": ["a + a becomes ā", "u + u becomes ū"],
+              "meaning": "source of the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "bhānuḥ",
+              "parts": ["bhānuḥ"],
+              "at": [1],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the shining one, the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "bījam",
+              "parts": ["bījam"],
+              "at": [2],
+              "meaning": "the seed",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-6",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "devakīnandanaḥ sraṣṭeti śaktiḥ",
+          "easy": "devakī-nandanaḥ sraṣṭeti śaktiḥ",
+          "words": [
+            {
+              "form": "devakīnandanaḥ",
+              "parts": ["devakī", "nandanaḥ"],
+              "at": [0],
+              "meaning": "joy of Devakī, her son",
+              "confidence": "high"
+            },
+            {
+              "form": "sraṣṭā",
+              "parts": ["sraṣṭā"],
+              "at": [1],
+              "meaning": "creator",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "ā + i becomes e",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktiḥ",
+              "parts": ["śaktiḥ"],
+              "at": [2],
+              "meaning": "the power",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-7",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "udbhavaḥ kṣobhaṇo deva iti paramo mantraḥ",
+          "easy": "udbhavaḥ kṣobhaṇo deva iti paramo mantraḥ",
+          "words": [
+            {
+              "form": "udbhavaḥ",
+              "parts": ["udbhavaḥ"],
+              "at": [0],
+              "meaning": "origin",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣobhaṇaḥ",
+              "parts": ["kṣobhaṇaḥ"],
+              "at": [1],
+              "meaning": "the one who stirs",
+              "confidence": "high"
+            },
+            {
+              "form": "devaḥ",
+              "parts": ["devaḥ"],
+              "at": [2],
+              "join": "aḥ before d becomes o",
+              "meaning": "the deity",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "paramaḥ",
+              "parts": ["paramaḥ"],
+              "at": [4],
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "mantraḥ",
+              "parts": ["mantraḥ"],
+              "at": [5],
+              "join": "aḥ before m becomes o",
+              "meaning": "mantra",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-8",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śaṅkhabhṛnnandakī cakrīti kīlakam",
+          "easy": "śaṅkhabhṛn-nandakī cakrīti kīlakam",
+          "words": [
+            {
+              "form": "śaṅkhabhṛt",
+              "parts": ["śaṅkha", "bhṛt"],
+              "at": [0],
+              "meaning": "bearer of the conch",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakī",
+              "parts": ["nandakī"],
+              "at": [0],
+              "join": "t before n becomes n",
+              "meaning": "bearer of the sword Nandaka",
+              "confidence": "high"
+            },
+            {
+              "form": "cakrī",
+              "parts": ["cakrī"],
+              "at": [1],
+              "meaning": "bearer of the discus",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "ī + i becomes ī",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "kīlakam",
+              "parts": ["kīlakam"],
+              "at": [2],
+              "meaning": "the pin that holds the mantra",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-9",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śārṅgadhanvā gadādhara ityastram",
+          "easy": "śārṅgadhanvā gadādhara ityastram",
+          "words": [
+            {
+              "form": "śārṅgadhanvā",
+              "parts": ["śārṅga", "dhanvā"],
+              "at": [0],
+              "meaning": "whose bow is Śārṅga",
+              "confidence": "high"
+            },
+            {
+              "form": "gadādharaḥ",
+              "parts": ["gadā", "dharaḥ"],
+              "at": [1],
+              "meaning": "bearer of the mace",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "astram",
+              "parts": ["astram"],
+              "at": [2],
+              "join": "i + a becomes ya",
+              "meaning": "the weapon",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-10",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "rathāṅgapāṇirakṣobhya iti netram",
+          "easy": "rathāṅga-pāṇi-rakṣobhya iti netram",
+          "words": [
+            {
+              "form": "rathāṅgapāṇiḥ",
+              "parts": ["ratha", "aṅga", "pāṇiḥ"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "who holds the discus, a chariot wheel, in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣobhyaḥ",
+              "parts": ["akṣobhyaḥ"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "who cannot be shaken",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "netram",
+              "parts": ["netram"],
+              "at": [2],
+              "meaning": "the eye",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-11",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "trisāmā sāmagaḥ sāmeti kavacam",
+          "easy": "trisāmā sāmagaḥ sāmeti kavacam",
+          "words": [
+            {
+              "form": "trisāmā",
+              "parts": ["tri", "sāmā"],
+              "at": [0],
+              "meaning": "praised by three sāman chants",
+              "confidence": "high"
+            },
+            {
+              "form": "sāmagaḥ",
+              "parts": ["sāma", "gaḥ"],
+              "at": [1],
+              "meaning": "singer of the sāman chants",
+              "confidence": "high"
+            },
+            {
+              "form": "sāma",
+              "parts": ["sāma"],
+              "at": [2],
+              "meaning": "the sāman chant",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "join": "a + i becomes e",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "kavacam",
+              "parts": ["kavacam"],
+              "at": [3],
+              "meaning": "the armour",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-12",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "ānandaṃ parabrahmeti yoniḥ",
+          "easy": "ānandaṃ para-brahmeti yoniḥ",
+          "words": [
+            {
+              "form": "ānandam",
+              "parts": ["ānandam"],
+              "at": [0],
+              "meaning": "bliss",
+              "confidence": "high",
+              "note": "neuter here, agreeing with parabrahma; the usual noun is ānandaḥ"
+            },
+            {
+              "form": "parabrahma",
+              "parts": ["para", "brahma"],
+              "at": [1],
+              "join": "m before p becomes ṃ",
+              "meaning": "the supreme Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "a + i becomes e",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "yoniḥ",
+              "parts": ["yoniḥ"],
+              "at": [2],
+              "meaning": "the source",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-13",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "ṛtuḥ sudarśanaḥ kāla iti digbandhaḥ",
+          "easy": "ṛtuḥ sudarśanaḥ kāla iti digbandhaḥ",
+          "words": [
+            {
+              "form": "ṛtuḥ",
+              "parts": ["ṛtuḥ"],
+              "at": [0],
+              "meaning": "the season",
+              "confidence": "high"
+            },
+            {
+              "form": "sudarśanaḥ",
+              "parts": ["su", "darśanaḥ"],
+              "at": [1],
+              "meaning": "good to see",
+              "confidence": "high"
+            },
+            {
+              "form": "kālaḥ",
+              "parts": ["kālaḥ"],
+              "at": [2],
+              "meaning": "time",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "digbandhaḥ",
+              "parts": ["dik", "bandhaḥ"],
+              "at": [4],
+              "inside": ["k before b becomes g"],
+              "meaning": "the sealing of the directions",
+              "confidence": "high",
+              "note": "dik (stem diś, direction) becomes dig before b"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-14",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīviśvarūpa iti dhyānam",
+          "easy": "śrīviśva-rūpa iti dhyānam",
+          "words": [
+            {
+              "form": "śrīviśvarūpaḥ",
+              "parts": ["śrī", "viśva", "rūpaḥ"],
+              "at": [0],
+              "meaning": "whose form is the universe",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [1],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyānam",
+              "parts": ["dhyānam"],
+              "at": [2],
+              "meaning": "the meditation",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-viniyoga-15",
+      "section": "viniyoga",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīmahāviṣṇuprītyarthe śrīsahasranāmajape viniyogaḥ",
+          "easy": "śrīmahā-viṣṇu-prītyarthe śrīsahasra-nāma-jape viniyogaḥ",
+          "words": [
+            {
+              "form": "śrīmahāviṣṇuprītyarthe",
+              "parts": ["śrī", "mahā", "viṣṇu", "prīti", "arthe"],
+              "at": [0],
+              "inside": ["i + a becomes ya"],
+              "meaning": "to please great Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīsahasranāmajape",
+              "parts": ["śrī", "sahasra", "nāma", "jape"],
+              "at": [1],
+              "meaning": "in reciting the thousand names",
+              "confidence": "high"
+            },
+            {
+              "form": "viniyogaḥ",
+              "parts": ["viniyogaḥ"],
+              "at": [2],
+              "meaning": "the use, the purpose",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "śrīmahāviṣṇuprītyarthaṃ sahasranāmajape viniyogaḥ",
+              "note": "prītyartham for prītyarthe, and no śrī before sahasranāma. The sense is the same."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

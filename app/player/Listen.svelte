@@ -1,7 +1,9 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import Choice from '../lib/Choice.svelte'
-  import { settings, show } from '../lib/settings.svelte'
+  import { dandaAfter } from '../lib/metre'
+  import { findVerse } from '../lib/text'
+  import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
   import Controls from './Controls.svelte'
   import { pauses, repeatCounts, speeds, type ChoiceKind } from './preferences'
@@ -26,9 +28,10 @@
 
   const choices = $derived(session.preferences)
   const shown = $derived(player.active ? player.item : (session.playable[0] ?? session.chosen[0]))
+  const verseShown = $derived(shown && findVerse(shown.verse.id)?.verse)
 
   const kinds: { value: ChoiceKind; label: string }[] = [
-    { value: 'one', label: 'One shloka' },
+    { value: 'one', label: 'One verse' },
     { value: 'ten', label: 'A set of ten' },
     { value: 'range', label: 'Any range' },
   ]
@@ -51,7 +54,7 @@
 {:else}
   <div class="page">
     <section class="stage" aria-label="Now playing">
-      {#if shown}
+      {#if shown && verseShown}
         <p class="where">
           <strong>{describeRange(shown.verse, shown.verse)}</strong>
           {#if player.active}
@@ -60,9 +63,11 @@
             </span>
           {/if}
         </p>
-        <div class="verse" lang="sa" data-script={settings.script}>
-          {#each shown.verse.lines as line, index (index)}
-            <p class={{ now: player.active && player.cue?.kind !== 'gap' && player.cue?.line === index }}>{show(line.easy)}</p>
+        <div class="verse">
+          {#each verseShown.lines as line, index (index)}
+            <div class={{ now: player.active && player.cue?.kind !== 'gap' && player.cue?.line === index }}>
+              <SanskritLine {line} view="easy" metre={verseShown.metre} end={dandaAfter(verseShown, index) || undefined} />
+            </div>
           {/each}
         </div>
       {/if}
@@ -78,6 +83,7 @@
         {/if}
       </p>
       <Controls {player} onstart={() => session.start()} disabled={session.playable.length === 0} />
+      <a class="drive" href="#/drive">Drive mode</a>
       <div class="notes">
         {#if catalog.placeholder}
           <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
@@ -91,7 +97,6 @@
           <p>Could not be loaded: {player.skipped.join(', ')}.</p>
         {/if}
       </div>
-      <p><a href="#/drive">Open driving mode with these choices</a></p>
     </section>
 
     <section class="choices" aria-label="Choices">
@@ -102,7 +107,7 @@
       />
       {#if choices.kind === 'one'}
         <label class="field">
-          <span>Shloka</span>
+          <span>Verse</span>
           <select value={choices.from} onchange={(event) => session.choose(event.currentTarget.value, event.currentTarget.value)}>
             {@render verses()}
           </select>
@@ -130,13 +135,14 @@
           </label>
         </div>
       {/if}
+      <h2>How it plays</h2>
       <Choice
         label="Speed"
         options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
         bind:value={() => String(choices.speed), (value) => session.adjust({ speed: Number(value) })}
       />
       <Choice
-        label="Times to hear each shloka"
+        label="Times to hear each verse"
         options={repeatCounts.map((value) => ({ value: String(value), label: String(value) }))}
         bind:value={() => String(choices.repeats), (value) => session.adjust({ repeats: Number(value) })}
       />
@@ -147,7 +153,7 @@
       />
       <label class="loop">
         <input type="checkbox" checked={choices.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
-        Start again after the last shloka
+        Start again after the last verse
       </label>
     </section>
   </div>
@@ -158,11 +164,22 @@
   .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: 0.75rem; }
   .where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0; }
   .where span { color: var(--muted); }
-  .verse { font: calc(1.4rem * var(--scale))/1.5 var(--verse); margin: 0.75rem 0; }
-  .verse[data-script='devanagari'] { font-family: var(--deva); line-height: 1.75; }
-  .verse p { margin: 0 -0.5rem; padding: 0.15rem 0.5rem; border-radius: 0.35rem; overflow-wrap: anywhere; }
-  .verse .now { background: var(--accent-wash); }
+  .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
+  .verse div { margin: 0 -0.75rem; padding: 0.25rem 0.5rem 0.25rem 0.75rem; }
+  /* A bar, because the shaded background already marks joined sounds. */
+  .verse .now { background: var(--paper); box-shadow: inset 4px 0 var(--accent); }
   .turn { min-height: 1.55em; margin: 0 0 0.75rem; font-weight: 600; }
+  .drive {
+    display: grid;
+    place-items: center;
+    min-height: 3.25rem;
+    margin-top: 0.75rem;
+    border: 1px solid var(--accent);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  h2 { margin-top: 0.5rem; }
   .notes { margin-top: 1rem; color: var(--muted); }
   .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }

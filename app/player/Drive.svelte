@@ -37,13 +37,13 @@
     <button class="end" onclick={() => player.stop()}>End</button>
   </div>
 {:else}
-  <h1>Drive</h1>
+  <h1>Drive mode</h1>
   {#if session.playable.length === 0}
     <p>The chosen verses have no sound yet.</p>
   {:else}
     <p class="what">{what}</p>
     <p class="how">{how[0]!.toUpperCase() + how.slice(1)}.</p>
-    <button class="start" onclick={() => session.start()}>Start</button>
+    <button class="start filled" onclick={() => session.start()}>Start</button>
     <p role="status">
       {#if player.state === 'finished'}Finished.{:else if player.state === 'failed'}The sound could not be loaded. Check your
         connection, then press Start.{/if}
@@ -66,14 +66,12 @@
     width: 100%;
     height: min(45vh, 20rem);
     margin: 1.25rem 0;
-    border: 0;
     border-radius: 1.25rem;
-    background: var(--action);
-    color: var(--on-action);
     font: 700 3.5rem/1 var(--verse);
     cursor: pointer;
   }
-  /* Dark whatever the theme, so that the phone does not light up the car at night. */
+  /* Dark whatever the theme, so that the phone does not light up the car at night. The colours are fixed because the
+     build settles the theme's variables for the whole page, so they cannot be dark in one place. */
   .road { position: fixed; inset: 0; z-index: 10; background: #0d0906; color: #cbae9d; color-scheme: dark; }
   .whole {
     display: grid;

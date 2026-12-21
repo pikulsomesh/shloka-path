@@ -4,8 +4,10 @@
   import Choice from '../lib/Choice.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
-  import MarksKey from '../reader/MarksKey.svelte'
   import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
+  import Contents from '../reader/Contents.svelte'
+  import Search from '../reader/Search.svelte'
+  import MarksKey from '../reader/MarksKey.svelte'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
 
@@ -18,8 +20,8 @@
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
   const views = [
-    { value: 'printed' as const, label: 'As printed' },
     { value: 'easy' as const, label: 'Easy to say' },
+    { value: 'printed' as const, label: 'As printed' },
     { value: 'meaning' as const, label: 'By meaning' },
   ]
 
@@ -58,17 +60,12 @@
 <svelte:window onscroll={noteScroll} />
 
 <h1>{text.title}</h1>
-<p>Tap a word for its parts and meaning.</p>
-<p class="review">The word breaks marked “Unreviewed” have not been checked by a person yet.</p>
-{#if settings.view === 'easy'}<MarksKey />{/if}
+<p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
+{#if text.id === 'vsn'}<p><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
 
-{#if texts.length > 1}
-  <nav aria-label="Texts">
-    {#each texts as other (other.id)}
-      <a href="#/read/{other.verses[0]?.id}" aria-current={other === text ? 'true' : undefined}>{other.title}</a>
-    {/each}
-  </nav>
-{/if}
+<Search />
+<Contents {text} />
+{#if settings.view === 'easy'}<MarksKey />{/if}
 
 <div class="views" bind:offsetHeight={bar}>
   <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
@@ -90,8 +87,6 @@
 
 <style>
   .review { color: var(--muted); }
-  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-  nav a { line-height: 2.75rem; }
-  nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
+  h2 { margin-bottom: 0.75rem; }
   .views { position: sticky; top: 0; z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
 </style>

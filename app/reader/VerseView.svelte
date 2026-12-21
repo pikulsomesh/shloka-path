@@ -16,8 +16,8 @@
 
 <article id={verse.id} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
-    <h2 id="{verse.id}-title">{title}</h2>
-    {#if verse.review.breaks === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
+    <h3 id="{verse.id}-title">{title}</h3>
+    {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   </header>
 
   {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
@@ -48,7 +48,7 @@
 <style>
   article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
-  h2 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
+  h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
   .sanskrit { font-family: var(--verse); }
   [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }

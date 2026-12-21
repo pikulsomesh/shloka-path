@@ -4,7 +4,7 @@
   const words: Record<string, string> = { live: 'Live', next: 'Next', later: 'Later' }
 </script>
 
-<h1>Progress</h1>
+<h1>What is new and next</h1>
 <ol>
   {#each roadmap.milestones as item (item.id)}
     <li data-state={item.state}>

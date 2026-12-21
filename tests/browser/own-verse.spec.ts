@@ -5,8 +5,10 @@ const VERSE = 'कर्मण्येवाधिकारस्ते मा 
 const BROKEN = /karma\S*-\S*kāraste/
 
 test('a pasted verse is shown with breaks, kept, and deleted', async ({ page }) => {
-  await page.goto('./#/settings')
+  await page.goto('./#/read')
+  await page.getByText('Contents', { exact: true }).click()
   await page.getByRole('link', { name: 'Read your own verse' }).click()
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
   const box = page.getByLabel('Paste a verse')
   await page.getByRole('button', { name: 'Show the verse' }).click()
   await expect(page.getByRole('alert')).toHaveText('Paste a verse first.')
@@ -61,4 +63,19 @@ test('a long verse fits a narrow phone with the largest text', async ({ page }) 
     await page.getByRole('radio', { name: view }).check()
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), view).toBeLessThanOrEqual(0)
   }
+})
+
+test('Delete my data removes pasted verses too', async ({ page }) => {
+  await page.goto('./#/my-verses')
+  await page.getByLabel('Paste a verse').fill(VERSE)
+  await page.getByRole('button', { name: 'Show the verse' }).click()
+  await expect(page.getByRole('region', { name: 'Your verse' })).toContainText(BROKEN)
+  await page.goto('./#/settings')
+  await page.getByRole('button', { name: 'Delete my data' }).click()
+  await expect(page.getByRole('group', { name: 'Delete my data' })).toContainText('the verses you pasted')
+  await page.getByRole('button', { name: 'Delete it all' }).click()
+  await expect(page.getByText('Your progress was deleted.')).toBeVisible()
+  await page.goto('./#/my-verses')
+  await expect(page.getByLabel('Paste a verse')).toBeVisible()
+  await expect(page.getByText('Saved on this device')).toBeHidden()
 })

@@ -45,10 +45,19 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
     ...(style === 'short' && { year: 'numeric' }),
   })
 
+/** True from the day before the first day to the end of the last. */
+export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 1
+
 /** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
 export function whenIs(date: Ekadashi, day: string): string {
   const away = daysBetween(day, date.smarta)
   if (away < 0) return 'today for Vaishnavas'
   if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
   return away === 1 ? 'tomorrow' : `in ${away} days`
+}
+
+/** True on an Ekadashi and the day before, when the full reading is the main thing on Today. */
+export function readingLeads(day = today()): boolean {
+  const next = upcoming(day)[0]
+  return next !== undefined && isSoon(next, day)
 }
