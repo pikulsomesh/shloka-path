@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
-import { names, texts } from '../../app/lib/text'
+import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
 import { comparable, join, joinAll } from '../../tools/sandhi'
 
@@ -28,6 +28,17 @@ test('every verse has its own id, and the id starts with the text', () => {
 
 test('every text names its source and licence', () => {
   for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+test('each text numbers its own names from 1, and every numbered word finds its name there', () => {
+  for (const text of texts) {
+    const list = namesOf(text.id)
+    expect(list.map((name) => name.n), text.id).toEqual(list.map((_, i) => i + 1))
+    for (const verse of text.verses)
+      for (const word of verse.lines.flatMap((line) => line.words)) expect(nameOf(word), `${verse.id}: ${word.form}`).toBe(word.name ? list[word.name - 1] : undefined)
+    const used = text.verses.flatMap((verse) => verse.lines.flatMap((line) => line.words.flatMap((word) => word.name ?? [])))
+    if (text.id !== 'vsn') expect(used.toSorted((a, b) => a - b), text.id).toEqual(list.map((name) => name.n))
+  }
 })
 
 const nameVerses = verses.filter((verse) => verse.id.startsWith('vsn-names-'))
