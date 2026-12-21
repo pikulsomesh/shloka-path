@@ -6,7 +6,7 @@ const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'settings',
 for (const theme of ['light', 'dark']) {
   for (const script of ['roman', 'devanagari']) {
     test(`every page can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
-      await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script }))
+      await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
       for (const name of pages) {
         await page.goto(`./#/${name}`)
         await expect(page.getByRole('heading', { level: 1 })).toBeVisible()

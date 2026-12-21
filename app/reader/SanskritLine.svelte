@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Line, Word } from '../../content/types'
   import { settings, show } from '../lib/settings.svelte'
-  import { markLine } from './marks'
+  import { markLine, type Piece } from './marks'
 
   interface Props {
     line: Line
@@ -16,6 +16,9 @@
 
   const quarters = $derived(markLine(line, view, metre, settings.script === 'devanagari'))
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
+
+  /** A word of a letter or two, which would be too narrow to tap. */
+  const isShort = (piece: Piece) => piece.runs.reduce((length, run) => length + run.roman.length, 0) <= 3
 
   // The words are spans because a real button cannot wrap onto a second row like text.
   function onkeydown(event: KeyboardEvent, at: number) {
@@ -37,7 +40,7 @@
   {#each quarters as pieces, q (q)}
     <span class="quarter"
       >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
-            class="word"
+            class={{ word: true, short: isShort(piece) }}
             role="button"
             tabindex="0"
             onclick={() => pick(piece.at)}
@@ -52,6 +55,8 @@
   .line[data-script='devanagari'] { font-family: var(--deva); line-height: 1.95; }
   .quarter { display: inline-block; max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
   .word { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
+  .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
+  .short:first-child { text-align: start; }
   @media (hover: hover) {
     .word:hover { background: var(--mark-wash); }
   }
@@ -60,7 +65,7 @@
   }
   .break { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
   .danda { color: var(--muted); font-family: var(--deva); }
-  .marked .long { text-decoration: underline; text-decoration-color: var(--muted); text-decoration-thickness: 0.07em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
+  .marked .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked[data-script='devanagari'] .long { text-underline-offset: 0.42em; }
   .marked .changed { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   @media (forced-colors: active) {
