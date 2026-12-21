@@ -40,3 +40,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
 | 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
 | 2026-12-21 | The colours are built on orange and its shades, with green-blue only for the reading marks | Somesh asked for a calm, tropical palette based on orange, like their own site. A second colour keeps the marks from looking like links. All colours sit in `app/app.css` |
+| 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
