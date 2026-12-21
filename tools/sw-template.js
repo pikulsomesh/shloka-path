@@ -1,49 +1,121 @@
 // Makes the app work without a connection. tools/build-sw.mjs fills in the two values below.
+// The rules it keeps are explained in docs/offline.md.
 const VERSION = '__VERSION__'
-const FILES = __FILES__
+const FILES = __FILES__ // path: SHA-256
 const PREFIX = 'shloka-path-app-'
 const CACHE = PREFIX + VERSION
-const INDEX = new URL('index.html', self.registration.scope).href
+const AUDIO = 'shloka-path-audio'
+const ROOT = self.registration.scope
+const INDEX = ROOT + 'index.html'
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    (async () => {
-      const cache = await caches.open(CACHE)
-      await cache.addAll(FILES.map((file) => new Request(new URL(file, self.registration.scope), { cache: 'reload' })))
-      await self.skipWaiting()
-    })(),
-  )
+  event.waitUntil(saveRelease().then(() => self.skipWaiting()))
 })
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    (async () => {
-      // Only old copies of the app are removed. Progress is kept elsewhere and is never touched here.
-      const names = await caches.keys()
-      await Promise.all(names.filter((name) => name.startsWith(PREFIX) && name !== CACHE).map((name) => caches.delete(name)))
-      await self.clients.claim()
-    })(),
-  )
+  event.waitUntil(removeOldReleases().then(() => self.clients.claim()))
 })
 
 self.addEventListener('fetch', (event) => {
   const { request } = event
-  if (request.method !== 'GET' || !request.url.startsWith(self.registration.scope)) return
-  event.respondWith(request.mode === 'navigate' ? openPage(request) : openFile(request))
+  const address = request.url.split(/[?#]/)[0]
+  if (request.method !== 'GET' || !address.startsWith(ROOT)) return
+  if (address.startsWith(ROOT + 'audio/')) event.respondWith(openAudio(request))
+  else if (request.mode === 'navigate' && (address === ROOT || address === INDEX)) event.respondWith(openApp(request))
+  else event.respondWith(openFile(request))
 })
 
-// The newest page when there is a connection, so that nobody is stuck on an old copy.
-async function openPage(request) {
-  const saved = await caches.match(INDEX, { cacheName: CACHE, ignoreVary: true })
-  try {
-    const response = await fetch(request.url, { cache: 'no-cache', signal: AbortSignal.timeout(saved ? 4000 : 60000) })
-    if (response.ok || !saved) return response
-  } catch (error) {
-    if (!saved) throw error
+/** Saves every file of this release, or fails and is tried again at the next visit. */
+async function saveRelease() {
+  const cache = await caches.open(CACHE)
+  const names = (await releases()).filter((name) => name !== CACHE).reverse()
+  const older = await Promise.all(names.map((name) => caches.open(name)))
+  const { 'index.html': index, ...rest } = FILES
+  await Promise.all(Object.entries(rest).map(([path, hash]) => saveFile(cache, older, path, hash)))
+  // The page goes in last, so a release that has one is complete.
+  await saveFile(cache, older, 'index.html', index)
+}
+
+async function saveFile(cache, older, path, hash) {
+  const url = ROOT + path
+  for (const place of [cache, ...older]) {
+    const saved = await place.match(url, { ignoreVary: true })
+    if (!saved) continue
+    const body = await saved.arrayBuffer()
+    if ((await sha256(body)) !== hash) continue
+    if (place !== cache) await cache.put(url, copy(body, saved))
+    return
   }
-  return saved
+  // Just after a release the server can still hand out the previous file. The second address avoids its cache.
+  for (const address of [url, `${url}?v=${hash.slice(0, 8)}`]) {
+    const response = await fetch(address, { cache: 'reload' })
+    if (!response.ok) continue
+    const body = await response.arrayBuffer()
+    if ((await sha256(body)) === hash) return cache.put(url, copy(body, response))
+  }
+  throw new Error(`${path} does not belong to this release`)
+}
+
+const copy = (body, { headers }) =>
+  new Response(body, { headers: { 'content-type': headers.get('content-type') ?? 'application/octet-stream' } })
+
+async function sha256(body) {
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', body))
+  return Array.from(digest, (byte) => byte.toString(16).padStart(2, '0')).join('')
+}
+
+const releases = async () => (await caches.keys()).filter((name) => name.startsWith(PREFIX))
+
+/** Keeps one earlier release for pages that are still open on it. Progress and audio are never touched here. */
+async function removeOldReleases() {
+  let kept = false
+  for (const name of (await releases()).reverse()) {
+    if (name === CACHE) continue
+    if (!kept && (await (await caches.open(name)).match(INDEX))) kept = true
+    else await caches.delete(name)
+  }
+}
+
+/** The page always comes from the same release as its scripts. The browser looks for a newer one after each visit. */
+async function openApp(request) {
+  return (await (await caches.open(CACHE)).match(INDEX)) ?? fetch(request)
 }
 
 async function openFile(request) {
-  return (await caches.match(request, { cacheName: CACHE, ignoreVary: true })) ?? fetch(request)
+  const own = await (await caches.open(CACHE)).match(request, { ignoreVary: true })
+  return own ?? (await caches.match(request, { ignoreVary: true })) ?? fetch(request)
+}
+
+async function openAudio(request) {
+  if (request.cache === 'no-store') return fetch(request)
+  const cache = await caches.open(AUDIO)
+  const saved = await cache.match(request.url)
+  if (saved) return part(request, saved)
+  try {
+    return await fetch(request)
+  } catch (error) {
+    // A remade clip has a new ?v=. Until it is saved, the earlier recording is better than silence.
+    const earlier = await cache.match(request.url, { ignoreSearch: true })
+    if (earlier) return part(request, earlier)
+    throw error
+  }
+}
+
+/** Safari asks for audio in pieces and will not play it unless it gets them. */
+async function part(request, response) {
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('range') ?? '')
+  if (!range || !(range[1] || range[2])) return response
+  const body = await response.blob()
+  const start = range[1] ? Number(range[1]) : Math.max(0, body.size - Number(range[2]))
+  const end = range[1] && range[2] ? Math.min(Number(range[2]), body.size - 1) : body.size - 1
+  if (start > end) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${body.size}` } })
+  return new Response(body.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'content-type': response.headers.get('content-type') ?? 'audio/mpeg',
+      'content-length': String(end - start + 1),
+      'content-range': `bytes ${start}-${end}/${body.size}`,
+      'accept-ranges': 'bytes',
+    },
+  })
 }
