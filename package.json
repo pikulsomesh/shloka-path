@@ -1,0 +1,32 @@
+{
+  "name": "shloka-path",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/build-sw.mjs dist",
+    "preview": "vite preview --port 4173 --strictPort",
+    "check:types": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "test": "vitest run",
+    "test:browser": "playwright test --config playwright.config.ts",
+    "test:live": "playwright test --config playwright.live.config.ts",
+    "check": "npm run check:types && npm test && npm run build && npm run test:browser"
+  },
+  "devDependencies": {
+    "@fontsource/gentium-plus": "^5.3.1",
+    "@fontsource/tiro-devanagari-sanskrit": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
