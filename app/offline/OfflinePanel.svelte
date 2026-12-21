@@ -1,0 +1,184 @@
+<script lang="ts">
+  import { onMount, tick } from 'svelte'
+  import { everythingSaved } from '../lib/offline'
+  import { removeClips, removeStaleClips, savedClips, saveClips, type Clip, type SaveResult } from './audio'
+  import { dataKept, keepData, type Kept } from './storage'
+
+  // A glob, unlike an import, allows for the file not being there yet.
+  const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
+  const clips = Object.values(lists)[0]?.clips ?? []
+
+  let app = $state<'checking' | 'saved' | 'not-saved' | 'unsupported'>('checking')
+  let kept = $state<Kept>()
+  let refused = $state(false)
+  let saved = $state.raw<Set<string>>()
+  let done = $state(0)
+  let saving = $state.raw<AbortController>()
+  let message = $state('')
+
+  let cancelButton = $state<HTMLButtonElement>()
+  let status = $state<HTMLElement>()
+
+  const missing = $derived(clips.filter((clip) => !saved?.has(clip.id)))
+  const size = $derived(
+    missing.every((clip) => clip.bytes !== undefined)
+      ? ` (${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`
+      : '',
+  )
+
+  onMount(() => {
+    checkApp()
+    dataKept().then((answer) => (kept = answer))
+    count()
+    return () => saving?.abort()
+  })
+
+  function megabytes(bytes: number): string {
+    const value = Math.max(bytes / 1e6, 0.1)
+    return value.toFixed(value < 10 ? 1 : 0)
+  }
+
+  function clipCount(count: number): string {
+    return count === 1 ? '1 clip' : `${count} clips`
+  }
+
+  async function checkApp() {
+    const worker = navigator.serviceWorker
+    if (!worker) return (app = 'unsupported')
+    try {
+      app = (await everythingSaved()) ? 'saved' : 'not-saved'
+      // The first visit may still be saving the app.
+      if (app === 'not-saved') worker.ready.then(everythingSaved).then((all) => (app = all ? 'saved' : 'not-saved'))
+    } catch {
+      app = 'unsupported'
+    }
+  }
+
+  async function count() {
+    saved = await savedClips(clips).catch(() => new Set<string>())
+  }
+
+  function explain({ saved, failed, stopped }: SaveResult): string {
+    if (stopped === 'full')
+      return `Storage is full. ${clipCount(saved)} saved this time. Free some space on this device, then save the rest.`
+    if (stopped === 'unsupported')
+      return 'This browser did not allow saving. If this is a private window, open the app in a normal one.'
+    if (stopped === 'aborted') return 'Stopped. The clips saved so far are kept.'
+    if (failed.length)
+      return `${clipCount(failed.length)} could not be saved. Check your connection and save again. Only the missing clips are downloaded.`
+    return 'Done. All audio is saved.'
+  }
+
+  // The button that was pressed goes away, so keyboard focus is moved to what replaces it.
+  async function moveFocus(target: () => HTMLElement | undefined) {
+    await tick()
+    if (!document.activeElement || document.activeElement === document.body) target()?.focus()
+  }
+
+  async function save() {
+    const controller = new AbortController()
+    saving = controller
+    done = saved?.size ?? 0
+    message = ''
+    moveFocus(() => cancelButton)
+    // Not awaited: the download should not wait for an answer to the browser's prompt.
+    keepData().then((answer) => (kept = answer))
+    try {
+      message = explain(await saveClips(clips, (now) => (done = now), controller.signal))
+      await removeStaleClips(clips)
+    } catch {
+      message ||= 'Audio could not be saved. Try again.'
+    }
+    await count()
+    saving = undefined
+    moveFocus(() => status)
+  }
+
+  async function remove() {
+    if (!confirm('Remove all saved audio from this device? You need a connection to save it again.')) return
+    await removeClips()
+    await count()
+    message = saved?.size ? 'The audio could not be removed. Try again.' : 'Saved audio removed.'
+    moveFocus(() => status)
+  }
+
+  async function ask() {
+    kept = await keepData()
+    refused = kept !== 'kept'
+  }
+</script>
+
+<section aria-labelledby="offline-title">
+  <h2 id="offline-title">Offline use</h2>
+  <p>
+    {#if app === 'saved'}
+      The app and its text are saved on this device. They open without a connection.
+    {:else if app === 'not-saved'}
+      The app and its text are not saved yet. Stay connected for a moment, or reload the page.
+    {:else if app === 'unsupported'}
+      This browser cannot save the app. You need a connection to use it here.
+    {:else}
+      Checking what is saved…
+    {/if}
+  </p>
+
+  <h3>Audio</h3>
+  {#if !clips.length}
+    <p>There is no audio yet.</p>
+  {:else}
+    {#if saved && !saving}
+      <p>{saved.size} of {clipCount(clips.length)} saved on this device.</p>
+    {/if}
+    {#if saving}
+      <progress max={clips.length} value={done} aria-label="Saving audio"></progress>
+    {/if}
+    <p role="status" tabindex="-1" bind:this={status}>
+      {saving ? `Saving audio: ${done} of ${clips.length}. Stay on this page.` : message}
+    </p>
+    {#if saving}
+      <button type="button" bind:this={cancelButton} onclick={() => saving?.abort()}>Cancel</button>
+    {:else if saved}
+      <div class="actions">
+        {#if missing.length}
+          <button type="button" onclick={save}>{saved.size ? 'Save the rest' : 'Save all audio'}{size}</button>
+        {/if}
+        {#if saved.size}
+          <button type="button" onclick={remove}>Remove saved audio</button>
+        {/if}
+      </div>
+    {/if}
+  {/if}
+
+  <h3>Keeping your data</h3>
+  <p role="status">
+    {#if kept === 'kept'}
+      The browser has agreed to keep what is saved here.
+    {:else if kept === 'may-be-cleared' && refused}
+      The browser did not agree this time. It may agree after you have used the app more or installed it.
+    {:else if kept === 'may-be-cleared'}
+      The browser has not promised to keep what is saved here. It may clear it when space runs low, and Safari may after a week without a visit.
+    {:else if kept === 'unknown'}
+      This browser does not say whether it will keep what is saved here.
+    {/if}
+  </p>
+  {#if kept === 'may-be-cleared'}
+    <button type="button" onclick={ask}>Ask the browser to keep it</button>
+  {/if}
+  <p class="note">On a phone, adding the app to your Home Screen makes this less likely. Open it from there once while connected, so that it can save its own copy.</p>
+</section>
+
+<style>
+  h3 { font-size: 1.1rem; margin-top: 1.5rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  button {
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    background: var(--raised);
+    border: 1px solid var(--muted);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  progress { display: block; width: 100%; max-width: 40rem; accent-color: var(--accent); }
+  [role='status']:empty { margin: 0; }
+  .note { color: var(--muted); }
+</style>

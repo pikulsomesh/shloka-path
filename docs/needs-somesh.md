@@ -2,14 +2,29 @@
 
 Each item has exact steps. Nothing here stops other work unless it says so.
 
-## Protect `main` (step B1)
+## Check breaks and audio (step D4)
 
-Do this once the first pull request shows a finished `check`. Until then, auto-merge has nothing to wait for.
+Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
 
-1. Open <https://github.com/pikulsomesh/shloka-path/settings/rules/new?target=branch>.
-2. Name the ruleset `main` and set **Enforcement status** to **Active**.
-3. Under **Target branches**, choose **Add target**, then **Include default branch**.
-4. Tick **Require a pull request before merging** and leave required approvals at **0**.
-5. Tick **Require status checks to pass**, choose **Add checks**, type `check` and pick it.
-6. Leave **Block force pushes** ticked.
-7. Choose **Create**.
+1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
+2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
+3. Choose **Save review file** and attach the file in the project chat.
+
+Answers stay on the device you used until you hand over the file.
+
+## Try the speech checking page on your phone, then record the trial
+
+Nothing else waits for this. The page is not linked from the app.
+
+1. On Wi-Fi, open <https://pikulsomesh.github.io/shloka-path/#/speech-test> and press **Download the model** (about 200 MB, once).
+2. The page then finds the fastest setting for the phone by itself, which can take a minute. Press **Copy the timings** and paste them into the Claude project. Please do this step on the Mac too.
+3. Tick **Keep my recordings on this device and put them in the results file**. If the scoring improves later, you will not have to record again.
+4. Under **Say it well**, record the line shown, then press **Next line**. There are 20 lines, two for each shloka.
+5. Choose **With a mistake** and do the same. The page shows which mistake to make. If you said something else, tap the syllables you got wrong.
+6. Press **Save the results file** and add the file to the Claude project. It holds your voice, so never add it to this repository.
+
+If the page reloads by itself, or will not record, note the phone model and what you had just pressed. A phone with little memory may not manage the model.
+
+## Done
+
+- Step B1, protecting `main`: 2026-12-21.

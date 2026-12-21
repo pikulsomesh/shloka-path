@@ -1,0 +1,40 @@
+name: Live test
+
+# Runs on its own, so that waiting for a machine never holds up the next release.
+on:
+  workflow_run:
+    workflows: [Publish]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: live-test
+  cancel-in-progress: true
+
+jobs:
+  live-test:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:live
+        env:
+          LIVE_COMMIT: ${{ github.event.workflow_run.head_sha }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: live-screenshots
+          path: screenshots/
+          retention-days: 30

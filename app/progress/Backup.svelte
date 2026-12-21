@@ -1,0 +1,121 @@
+<script lang="ts">
+  import './buttons.css'
+  import { dayOf } from './days'
+  import { FormatError, parseProgress } from './format'
+  import { noteExport, progress } from './progress.svelte'
+  import { resetSettings } from './settings-link.svelte'
+
+  let message = $state('')
+  let asking = $state(false)
+  let busy = $state(false)
+  let picker: HTMLInputElement
+
+  /** What other pages keep about the learner on this device. They read it again when they open. */
+  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported']
+
+  function clearDevice() {
+    try {
+      for (const key of placesAndChoices) localStorage.removeItem(key)
+    } catch {
+      // Storage is blocked, so there was nothing to clear.
+    }
+  }
+
+  function saving() {
+    if (!progress.store) throw new FormatError('This browser is not letting the app save, so there is nothing to export, import or delete.')
+    return progress.store
+  }
+
+  async function attempt(work: () => Promise<string>, failed: string) {
+    busy = true
+    message = ''
+    try {
+      message = await work()
+    } catch (error) {
+      message = error instanceof FormatError ? error.message : failed
+    } finally {
+      busy = false
+    }
+  }
+
+  const exportFile = () =>
+    attempt(async () => {
+      const now = Date.now()
+      const name = `shloka-path-progress-${dayOf(now)}.json`
+      const url = URL.createObjectURL(new Blob([JSON.stringify(await saving().read())], { type: 'application/json' }))
+      const link = document.createElement('a')
+      link.href = url
+      link.download = name
+      link.click()
+      noteExport(now)
+      setTimeout(() => URL.revokeObjectURL(url), 60_000)
+      return `Your progress was sent to your downloads as ${name}.`
+    }, 'Your progress could not be exported. Try again.')
+
+  async function importFile() {
+    const file = picker.files?.[0]
+    if (!file) return
+    await attempt(async () => {
+      const text = await file.text()
+      let data: unknown
+      try {
+        data = JSON.parse(text)
+      } catch {
+        throw new FormatError('This is not a Shloka Path progress file.')
+      }
+      const added = await saving().importFile(parseProgress(data))
+      if (added === 0) return 'Imported. Everything in your practice history was already here.'
+      return `Imported. ${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
+    }, 'The file could not be imported. Nothing was changed.')
+    // Lets the same file be chosen again.
+    picker.value = ''
+  }
+
+  const remove = () =>
+    attempt(async () => {
+      await saving().clear()
+      resetSettings()
+      clearDevice()
+      asking = false
+      return 'Your progress was deleted.'
+    }, 'Your progress could not be deleted. Try again.')
+</script>
+
+<section aria-labelledby="backup-heading">
+  <h2 id="backup-heading">Your progress</h2>
+  <p>
+    Your progress is saved in this browser, which may clear it if space runs low. Export a file to keep a copy, or to
+    import on another device. Importing adds to what is there and never removes anything.
+  </p>
+  <div class="actions">
+    <button type="button" class="progress-button" onclick={exportFile} disabled={busy}>Export my progress</button>
+    <button type="button" class="progress-button" onclick={() => picker.click()} disabled={busy}>Import a file</button>
+    <input bind:this={picker} type="file" accept=".json,application/json" onchange={importFile} aria-label="Progress file" hidden />
+  </div>
+
+  {#if asking}
+    <div class="confirm" role="group" aria-label="Delete my data">
+      <p>
+        This deletes your practice history, streak, settings and reading places. Export a file first if you might want
+        your history and settings back. Saved audio and any answers from review mode stay on this device.
+      </p>
+      <div class="actions">
+        <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>
+        <button type="button" class="progress-button delete" onclick={remove} disabled={busy}>Delete it all</button>
+      </div>
+    </div>
+  {:else}
+    <div class="actions">
+      <button type="button" class="progress-button" onclick={() => { message = ''; asking = true }} disabled={busy}>Delete my data</button>
+    </div>
+  {/if}
+
+  <p class="message" role="status">{message}</p>
+</section>
+
+<style>
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+  .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--accent); background: var(--accent-wash); }
+  .delete { border-color: var(--accent); font-weight: 600; }
+  .message { color: var(--muted); min-height: 1.55em; }
+</style>

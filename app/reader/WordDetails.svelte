@@ -1,0 +1,69 @@
+<script lang="ts">
+  import type { Verse, Word } from '../../content/types'
+  import WordEntry from './WordEntry.svelte'
+  import { reportLink } from '../lib/text'
+
+  interface Props {
+    verse: Verse
+    line: number
+    words: Word[]
+    onclose: () => void
+  }
+  let { verse, line, words, onclose }: Props = $props()
+
+  function open(dialog: HTMLDialogElement) {
+    dialog.showModal()
+    dialog.focus() // Otherwise the first link or button inside is highlighted.
+  }
+</script>
+
+<dialog
+  {@attach open}
+  {onclose}
+  tabindex="-1"
+  onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}
+  aria-label="About {words.map((word) => word.form).join(', ')}"
+>
+  <div class="body">
+    {#each words as word, i (i)}<WordEntry {word} />{/each}
+    <footer>
+      <a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>
+      <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
+    </footer>
+  </div>
+</dialog>
+
+<style>
+  dialog {
+    width: 100%;
+    max-width: 34rem;
+    max-height: 80dvh;
+    margin: auto auto 0;
+    padding: 0;
+    border: 0;
+    border-radius: 1rem 1rem 0 0;
+    background: var(--raised);
+    color: var(--ink);
+    overflow: auto;
+    outline: none;
+    overscroll-behavior: contain;
+  }
+  dialog::backdrop { background: rgb(24 14 8 / 0.55); }
+  @media (min-width: 48rem) {
+    dialog { margin: auto; border-radius: 1rem; }
+  }
+  .body { padding: 1.25rem 1.25rem 0; }
+  footer {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 1rem -1.25rem 0;
+    padding: 0.6rem 1.25rem max(0.6rem, env(safe-area-inset-bottom));
+    background: var(--raised);
+    border-top: 1px solid var(--line);
+  }
+  footer a { line-height: 2.75rem; }
+  button { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--paper); cursor: pointer; }
+</style>
