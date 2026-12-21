@@ -10,6 +10,7 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | English commentary | R. Ananthakrishna Sastry, *The Vishnu Sahasranama with the Bhashya of Sri Sankaracharya*, 1927 | Public domain in the US. Unconfirmed in India, because the translator's year of death is not known |
 | Name derivations, used as evidence for word breaks | [tbdasap/vyutpatti](https://github.com/tbdasap/vyutpatti), commit `fec7f1cf` | MIT |
 | Reading order and wording, for comparison only | [Prapatti PDF](https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf), prepared by Sunder Kidāmbi | No licence note, so the file is not published here |
+| Positions of the sun and moon, for the Ekadashi dates | [Astronomy Engine](https://github.com/cosinekitty/astronomy) by Don Cross. Used to make the dates, not included in the app | MIT |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
 | Tiro Devanagari Sanskrit | Tiro Typeworks | SIL Open Font License 1.1 |
 
