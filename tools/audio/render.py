@@ -132,6 +132,8 @@ def pick_metre(voice, job):
     for name in (found, job.get("metre") or ""):
         if name.lower() in voice._lut:
             return name.lower()
+    if job.get("metre") == "trishtubh":
+        return "upajati"
     return "anushtubh" if job.get("metre", "prose") in ("", "prose") else "vasantatilaka"
 
 

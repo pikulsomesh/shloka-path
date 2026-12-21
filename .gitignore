@@ -10,3 +10,5 @@ screenshots/
 # The reading PDF is for comparison only and must never be published.
 *.pdf
 __pycache__/
+# Saved by hand or by the speech page workflow. Never published.
+speech-model-cache/

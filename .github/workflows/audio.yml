@@ -1,11 +1,9 @@
 name: Audio
 
+# A spare for tools/audio/colab.ipynb, which is much faster. Started by hand only.
 # Makes a clip for each half verse that has none, or whose wording changed, and stores it in the audio-v1 release.
 # Clips reach the site when content/audio/clips.json lists them. That list goes through a pull request.
 on:
-  push:
-    branches: [main]
-    paths: ['content/**.json', '!content/audio/**']
   workflow_dispatch:
     inputs:
       retry:

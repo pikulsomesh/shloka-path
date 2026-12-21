@@ -1,0 +1,131 @@
+import type { Clip, PlayerItem, PlayerLine } from './catalog'
+
+export const SAMPLE_RATE = 24000
+
+/** Where the learner gets time to repeat aloud. */
+export type PauseMode = 'none' | 'half' | 'shloka'
+
+export interface Cue {
+  kind: 'line' | 'turn' | 'gap'
+  /** Index in the verse's lines. A turn after the whole shloka has none. */
+  line?: number
+  start: number
+  end: number
+}
+
+const LINE_GAP = 0.5
+const VERSE_GAP = 1.2
+/** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
+const SHORTEST_TRACK = 6
+
+/** Time to repeat something aloud: as long as it took to hear, plus a breath. */
+export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
+
+/** Lays out one verse as a single track, so that the phone never has a silent moment in which to stop the app. */
+export function layOut(lines: { line: number; seconds: number }[], pause: PauseMode): Cue[] {
+  const cues: Cue[] = []
+  let at = 0
+  const add = (kind: Cue['kind'], seconds: number, line?: number) => {
+    cues.push({ kind, line, start: at, end: at + seconds })
+    at += seconds
+  }
+  lines.forEach(({ line, seconds }, index) => {
+    if (index > 0) add('gap', LINE_GAP)
+    add('line', seconds, line)
+    if (pause === 'half') add('turn', turnSeconds(seconds), line)
+  })
+  if (pause === 'shloka') add('turn', turnSeconds(at))
+  add('gap', Math.max(VERSE_GAP, SHORTEST_TRACK - at))
+  return cues
+}
+
+export const cueAt = (cues: Cue[], time: number) => cues.find((cue) => time < cue.end) ?? cues.at(-1)
+
+export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
+  const buffer = new ArrayBuffer(44 + samples.length * 2)
+  const view = new DataView(buffer)
+  const text = (at: number, value: string) => [...value].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)))
+  text(0, 'RIFF')
+  view.setUint32(4, 36 + samples.length * 2, true)
+  text(8, 'WAVEfmt ')
+  view.setUint32(16, 16, true)
+  view.setUint16(20, 1, true)
+  view.setUint16(22, 1, true)
+  view.setUint32(24, rate, true)
+  view.setUint32(28, rate * 2, true)
+  view.setUint16(32, 2, true)
+  view.setUint16(34, 16, true)
+  text(36, 'data')
+  view.setUint32(40, samples.length * 2, true)
+  const out = new Int16Array(buffer, 44)
+  for (let i = 0; i < samples.length; i++) out[i] = Math.max(-1, Math.min(1, samples[i]!)) * 32767
+  return buffer
+}
+
+/** Soft notes, one for each syllable. They stand in for chanting that has not been made and cannot be mistaken for it. */
+export function placeholderTones(syllables: number, rate = SAMPLE_RATE): Float32Array {
+  const step = Math.round(rate * 0.28)
+  const samples = new Float32Array(step * syllables)
+  for (let n = 0; n < syllables; n++) {
+    const pitch = n === syllables - 1 ? 196 : [220, 220, 247, 220][n % 4]!
+    for (let i = 0; i < step; i++) {
+      const t = i / step
+      const envelope = Math.min(1, t * 12) * (1 - t) ** 1.5
+      samples[n * step + i] = 0.16 * envelope * Math.sin((2 * Math.PI * pitch * i) / rate)
+    }
+  }
+  return samples
+}
+
+export function clipUrl(clip: Clip): string {
+  const version = clip.sha256 ? `?v=${clip.sha256.slice(0, 8)}` : ''
+  return import.meta.env.BASE_URL + clip.src + version
+}
+
+const wait = (ms: number) => new Promise((done) => setTimeout(done, ms))
+
+/** Tries again after a lost connection, as in a tunnel, but not when the server says the file does not exist. */
+async function download(url: string): Promise<ArrayBuffer> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(15000) })
+      if (response.ok) return await response.arrayBuffer()
+      if (response.status < 500) throw new MissingSound(`${response.status} ${url}`)
+      throw new Error(`${response.status} ${url}`)
+    } catch (error) {
+      if (error instanceof MissingSound || attempt === 3) throw error
+      await wait(attempt * 1500)
+    }
+  }
+}
+class MissingSound extends Error {}
+
+async function lineSamples({ source }: PlayerLine): Promise<Float32Array> {
+  if (source.kind === 'tones') return placeholderTones(source.syllables)
+  const file = await download(clipUrl(source.clip))
+  const decoded = await new OfflineAudioContext(1, 1, SAMPLE_RATE).decodeAudioData(file)
+  return decoded.getChannelData(0)
+}
+
+export interface Track {
+  url: string
+  cues: Cue[]
+}
+
+/** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
+export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
+  const sounds = await Promise.all(item.lines.map(lineSamples))
+  const cues = layOut(
+    item.lines.map(({ line }, index) => ({ line, seconds: sounds[index]!.length / SAMPLE_RATE })),
+    pause,
+  )
+  const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
+  cues.filter((cue) => cue.kind === 'line').forEach((cue, index) => {
+    samples.set(sounds[index]!, Math.round(cue.start * SAMPLE_RATE))
+  })
+  return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
+}
+
+/** Ten seconds of nothing. It keeps the phone's sound going while a verse is still loading. */
+export const makeSilence = () =>
+  URL.createObjectURL(new Blob([encodeWav(new Float32Array(80000), 8000)], { type: 'audio/wav' }))

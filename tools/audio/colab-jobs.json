@@ -3930,7 +3930,7 @@
    },
    {
     "id": "piece-010-vagdhenu",
-    "text": "स्थविष्ठोऽभूर्धर्मयूपो",
+    "text": "स्थविष्ठो भूर्धर्मयूपो",
     "metre": "anushtubh",
     "extra": {
      "piece": "piece-010"
@@ -3957,7 +3957,7 @@
    },
    {
     "id": "piece-013-vagdhenu",
-    "text": "श्रीमाँल्लोकत्रयाश्रयः",
+    "text": "शत्रुजिच्छत्रुतापनः",
     "metre": "anushtubh",
     "extra": {
      "piece": "piece-013"
@@ -4893,6 +4893,636 @@
     "tries": 1,
     "extra": {
      "trial": "held-out"
+    }
+   }
+  ],
+  [
+   {
+    "id": "piece-010-vagdhenu-new",
+    "text": "स्थविष्ठो भूर्धर्मयूपो",
+    "metre": "anushtubh",
+    "extra": {
+     "piece": "piece-010"
+    },
+    "wav": true
+   },
+   {
+    "id": "piece-013-vagdhenu-new",
+    "text": "शत्रुजिच्छत्रुतापनः",
+    "metre": "anushtubh",
+    "extra": {
+     "piece": "piece-013"
+    },
+    "wav": true
+   },
+   {
+    "id": "apaduddharaka-rama-1-1",
+    "text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām",
+    "verse_text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām । lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-1",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-1-2",
+    "text": "lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+    "verse_text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām । lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-1",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-2-1",
+    "text": "ārtānāmārtihantāraṃ bhītānāṃ bhītināśanam",
+    "verse_text": "ārtānāmārtihantāraṃ bhītānāṃ bhītināśanam । dviṣatāṃ kāladaṇḍaṃ taṃ rāmacandraṃ namāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-2",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-2-2",
+    "text": "dviṣatāṃ kāladaṇḍaṃ taṃ rāmacandraṃ namāmyaham",
+    "verse_text": "ārtānāmārtihantāraṃ bhītānāṃ bhītināśanam । dviṣatāṃ kāladaṇḍaṃ taṃ rāmacandraṃ namāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-2",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-3-1",
+    "text": "namaḥ kodaṇḍahastāya sandhīkṛtaśarāya ca",
+    "verse_text": "namaḥ kodaṇḍahastāya sandhīkṛtaśarāya ca । khaṇḍitākhiladaityāya rāmāyāpannivāriṇe",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-3",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-3-2",
+    "text": "khaṇḍitākhiladaityāya rāmāyāpannivāriṇe",
+    "verse_text": "namaḥ kodaṇḍahastāya sandhīkṛtaśarāya ca । khaṇḍitākhiladaityāya rāmāyāpannivāriṇe",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-3",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-4-1",
+    "text": "rāmāya rāmabhadrāya rāmacandrāya vedhase",
+    "verse_text": "rāmāya rāmabhadrāya rāmacandrāya vedhase । raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-4",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-4-2",
+    "text": "raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+    "verse_text": "rāmāya rāmabhadrāya rāmacandrāya vedhase । raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-4",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-5-1",
+    "text": "agrataḥ pṛṣṭhataścaiva pārśvataśca mahābalau",
+    "verse_text": "agrataḥ pṛṣṭhataścaiva pārśvataśca mahābalau । ākarṇapūrṇadhanvānau rakṣetāṃ rāmalakṣmaṇau",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-5",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-5-2",
+    "text": "ākarṇapūrṇadhanvānau rakṣetāṃ rāmalakṣmaṇau",
+    "verse_text": "agrataḥ pṛṣṭhataścaiva pārśvataśca mahābalau । ākarṇapūrṇadhanvānau rakṣetāṃ rāmalakṣmaṇau",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-5",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-6-1",
+    "text": "sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā",
+    "verse_text": "sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā । gacchan mamāgrato nityaṃ rāmaḥ pātu salakṣmaṇaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-6",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-6-2",
+    "text": "gacchan mamāgrato nityaṃ rāmaḥ pātu salakṣmaṇaḥ",
+    "verse_text": "sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā । gacchan mamāgrato nityaṃ rāmaḥ pātu salakṣmaṇaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-6",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-7-1",
+    "text": "acyutānantagovindanāmoccāraṇabheṣajāt",
+    "verse_text": "acyutānantagovindanāmoccāraṇabheṣajāt । naśyanti sakalā rogāḥ satyaṃ satyaṃ vadāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-7",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-7-2",
+    "text": "naśyanti sakalā rogāḥ satyaṃ satyaṃ vadāmyaham",
+    "verse_text": "acyutānantagovindanāmoccāraṇabheṣajāt । naśyanti sakalā rogāḥ satyaṃ satyaṃ vadāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-7",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-8-1",
+    "text": "satyaṃ satyaṃ punaḥ satyamuddhṛtya bhujamucyate",
+    "verse_text": "satyaṃ satyaṃ punaḥ satyamuddhṛtya bhujamucyate । vedācchāstraṃ paraṃ nāsti na daivaṃ keśavātparam",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-8",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-8-2",
+    "text": "vedācchāstraṃ paraṃ nāsti na daivaṃ keśavātparam",
+    "verse_text": "satyaṃ satyaṃ punaḥ satyamuddhṛtya bhujamucyate । vedācchāstraṃ paraṃ nāsti na daivaṃ keśavātparam",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-8",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-9-1",
+    "text": "śarīre jarjharībhūte vyādhigraste kalebare",
+    "verse_text": "śarīre jarjharībhūte vyādhigraste kalebare । auṣadhaṃ jāhnavītoyaṃ vaidyo nārāyaṇo hariḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-9",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-9-2",
+    "text": "auṣadhaṃ jāhnavītoyaṃ vaidyo nārāyaṇo hariḥ",
+    "verse_text": "śarīre jarjharībhūte vyādhigraste kalebare । auṣadhaṃ jāhnavītoyaṃ vaidyo nārāyaṇo hariḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-9",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-10-1",
+    "text": "āloḍya sarvaśāstrāṇi vicārya ca punaḥ punaḥ",
+    "verse_text": "āloḍya sarvaśāstrāṇi vicārya ca punaḥ punaḥ । idamekaṃ suniṣpannaṃ dhyeyo nārāyaṇo hariḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-10",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-10-2",
+    "text": "idamekaṃ suniṣpannaṃ dhyeyo nārāyaṇo hariḥ",
+    "verse_text": "āloḍya sarvaśāstrāṇi vicārya ca punaḥ punaḥ । idamekaṃ suniṣpannaṃ dhyeyo nārāyaṇo hariḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-10",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-1-1",
+    "text": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛteḥ svabhāvāt",
+    "verse_text": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛteḥ svabhāvāt । karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-1",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-1-2",
+    "text": "karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi",
+    "verse_text": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛteḥ svabhāvāt । karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-1",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-2-1",
+    "text": "yadakṣarapadabhraṣṭaṃ mātrāhīnaṃ tu yadbhavet",
+    "verse_text": "yadakṣarapadabhraṣṭaṃ mātrāhīnaṃ tu yadbhavet । tatsarvaṃ kṣamyatāṃ deva nārāyaṇa namo’stu te",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-2",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-2-2",
+    "text": "tatsarvaṃ kṣamyatāṃ deva nārāyaṇa namo’stu te",
+    "verse_text": "yadakṣarapadabhraṣṭaṃ mātrāhīnaṃ tu yadbhavet । tatsarvaṃ kṣamyatāṃ deva nārāyaṇa namo’stu te",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-2",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-3-1",
+    "text": "visargabindumātrāṇi padapādākṣarāṇi ca",
+    "verse_text": "visargabindumātrāṇi padapādākṣarāṇi ca । nyūnāni cātiriktāni kṣamasva puruṣottama",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-3",
+     "line": 0
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-closing-3-2",
+    "text": "nyūnāni cātiriktāni kṣamasva puruṣottama",
+    "verse_text": "visargabindumātrāṇi padapādākṣarāṇi ca । nyūnāni cātiriktāni kṣamasva puruṣottama",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-closing-3",
+     "line": 1
+    }
+   },
+   {
+    "id": "apaduddharaka-rama-colophon-1",
+    "text": "ityāpaduddhārakaśrīrāmastotraṃ samāptam",
+    "verse_text": "ityāpaduddhārakaśrīrāmastotraṃ samāptam",
+    "metre": "prose",
+    "extra": {
+     "verse": "apaduddharaka-rama-colophon",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-1-1",
+    "text": "purastāt keśavaḥ pātu cakrī jāmbūnadaprabhaḥ",
+    "verse_text": "purastāt keśavaḥ pātu cakrī jāmbūnadaprabhaḥ । paścānnārāyaṇaḥ śaṅkhī nīlajīmūtasannibhaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-1",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-1-2",
+    "text": "paścānnārāyaṇaḥ śaṅkhī nīlajīmūtasannibhaḥ",
+    "verse_text": "purastāt keśavaḥ pātu cakrī jāmbūnadaprabhaḥ । paścānnārāyaṇaḥ śaṅkhī nīlajīmūtasannibhaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-1",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-2-1",
+    "text": "indīvaradalaśyāmo mādhavordhvaṃ gadādharaḥ",
+    "verse_text": "indīvaradalaśyāmo mādhavordhvaṃ gadādharaḥ । govindo dakṣiṇe pārśve dhanvī candraprabho mahān",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-2",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-2-2",
+    "text": "govindo dakṣiṇe pārśve dhanvī candraprabho mahān",
+    "verse_text": "indīvaradalaśyāmo mādhavordhvaṃ gadādharaḥ । govindo dakṣiṇe pārśve dhanvī candraprabho mahān",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-2",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-3-1",
+    "text": "uttare halabhṛdviṣṇuḥ padmakiñjalkasannibhaḥ",
+    "verse_text": "uttare halabhṛdviṣṇuḥ padmakiñjalkasannibhaḥ । āgneyyāmaravindābho musalī madhusūdanaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-3",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-3-2",
+    "text": "āgneyyāmaravindābho musalī madhusūdanaḥ",
+    "verse_text": "uttare halabhṛdviṣṇuḥ padmakiñjalkasannibhaḥ । āgneyyāmaravindābho musalī madhusūdanaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-3",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-4-1",
+    "text": "trivikramaḥ khaḍgapāṇirnirṛtyāṃ jvalanaprabhaḥ",
+    "verse_text": "trivikramaḥ khaḍgapāṇirnirṛtyāṃ jvalanaprabhaḥ । vāyavyāṃ vāmano vajrī taruṇādityadīptimān",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-4",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-4-2",
+    "text": "vāyavyāṃ vāmano vajrī taruṇādityadīptimān",
+    "verse_text": "trivikramaḥ khaḍgapāṇirnirṛtyāṃ jvalanaprabhaḥ । vāyavyāṃ vāmano vajrī taruṇādityadīptimān",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-4",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-5-1",
+    "text": "aiśānyāṃ puṇḍarīkābhaḥ śrīdharaḥ paṭṭasāyudhaḥ",
+    "verse_text": "aiśānyāṃ puṇḍarīkābhaḥ śrīdharaḥ paṭṭasāyudhaḥ । vidyutprabho hṛṣīkeśo hyavācyāṃ diśi mudgarī",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-5",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-5-2",
+    "text": "vidyutprabho hṛṣīkeśo hyavācyāṃ diśi mudgarī",
+    "verse_text": "aiśānyāṃ puṇḍarīkābhaḥ śrīdharaḥ paṭṭasāyudhaḥ । vidyutprabho hṛṣīkeśo hyavācyāṃ diśi mudgarī",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-5",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-6-1",
+    "text": "hṛtpadme padmanābho me sahasrārkasamaprabhaḥ",
+    "verse_text": "hṛtpadme padmanābho me sahasrārkasamaprabhaḥ । sarvāyudhaḥ sarvaśaktiḥ sarvajñaḥ sarvatomukhaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-6",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-6-2",
+    "text": "sarvāyudhaḥ sarvaśaktiḥ sarvajñaḥ sarvatomukhaḥ",
+    "verse_text": "hṛtpadme padmanābho me sahasrārkasamaprabhaḥ । sarvāyudhaḥ sarvaśaktiḥ sarvajñaḥ sarvatomukhaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-6",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-7-1",
+    "text": "indragopakasaṅkāśaḥ pāśahasto’parājitaḥ",
+    "verse_text": "indragopakasaṅkāśaḥ pāśahasto’parājitaḥ । sa bāhyābhyantaraṃ dehaṃ vyāpya dāmodaraḥ sthitaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-7",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-7-2",
+    "text": "sa bāhyābhyantaraṃ dehaṃ vyāpya dāmodaraḥ sthitaḥ",
+    "verse_text": "indragopakasaṅkāśaḥ pāśahasto’parājitaḥ । sa bāhyābhyantaraṃ dehaṃ vyāpya dāmodaraḥ sthitaḥ",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-7",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-8-1",
+    "text": "evaṃ sarvatra macchidraṃ nāmadvādaśapañjaram",
+    "verse_text": "evaṃ sarvatra macchidraṃ nāmadvādaśapañjaram । praviṣṭo’haṃ na me kiñcidbhayamasti kadācana । bhayaṃ nāsti kadācana",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-8",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-8-2",
+    "text": "praviṣṭo’haṃ na me kiñcidbhayamasti kadācana",
+    "verse_text": "evaṃ sarvatra macchidraṃ nāmadvādaśapañjaram । praviṣṭo’haṃ na me kiñcidbhayamasti kadācana । bhayaṃ nāsti kadācana",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-8",
+     "line": 1
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-8-3",
+    "text": "bhayaṃ nāsti kadācana",
+    "verse_text": "evaṃ sarvatra macchidraṃ nāmadvādaśapañjaram । praviṣṭo’haṃ na me kiñcidbhayamasti kadācana । bhayaṃ nāsti kadācana",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "dvadasanama-panjara-8",
+     "line": 2
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-8-refrain-1",
+    "text": "oṃ nama iti",
+    "verse_text": "oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "dvadasanama-panjara-8-refrain",
+     "line": 0
+    }
+   },
+   {
+    "id": "dvadasanama-panjara-colophon-1",
+    "text": "iti śrīdvādaśanāmapañjarastotraṃ samāptam",
+    "verse_text": "iti śrīdvādaśanāmapañjarastotraṃ samāptam",
+    "metre": "prose",
+    "extra": {
+     "verse": "dvadasanama-panjara-colophon",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-1-1",
+    "text": "sphuratsahasrāraśikhātitīvraṃ sudarśanaṃ bhāskarakoṭitulyam",
+    "verse_text": "sphuratsahasrāraśikhātitīvraṃ sudarśanaṃ bhāskarakoṭitulyam । suradviṣāṃ prāṇavināśi viṣṇoścakraṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-1",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-1-2",
+    "text": "suradviṣāṃ prāṇavināśi viṣṇoścakraṃ sadāhaṃ śaraṇaṃ prapadye",
+    "verse_text": "sphuratsahasrāraśikhātitīvraṃ sudarśanaṃ bhāskarakoṭitulyam । suradviṣāṃ prāṇavināśi viṣṇoścakraṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-1",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-2-1",
+    "text": "viṣṇormukhotthānilapūritasya yasya dhvanirdānavadarpahantā",
+    "verse_text": "viṣṇormukhotthānilapūritasya yasya dhvanirdānavadarpahantā । taṃ pāñcajanyaṃ śaśikoṭiśubhraṃ śaṅkhaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-2",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-2-2",
+    "text": "taṃ pāñcajanyaṃ śaśikoṭiśubhraṃ śaṅkhaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "verse_text": "viṣṇormukhotthānilapūritasya yasya dhvanirdānavadarpahantā । taṃ pāñcajanyaṃ śaśikoṭiśubhraṃ śaṅkhaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-2",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-3-1",
+    "text": "hiraṇmayīṃ merusamānasārāṃ kaumodakīṃ daityakulaikahantrīm",
+    "verse_text": "hiraṇmayīṃ merusamānasārāṃ kaumodakīṃ daityakulaikahantrīm । vaikuṇṭhavāmāgrakarābhimṛṣṭāṃ gadāṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-3",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-3-2",
+    "text": "vaikuṇṭhavāmāgrakarābhimṛṣṭāṃ gadāṃ sadāhaṃ śaraṇaṃ prapadye",
+    "verse_text": "hiraṇmayīṃ merusamānasārāṃ kaumodakīṃ daityakulaikahantrīm । vaikuṇṭhavāmāgrakarābhimṛṣṭāṃ gadāṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-3",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-4-1",
+    "text": "rakṣo’surāṇāṃ kaṭhinograkaṇṭhacchedakṣaracchoṇitadigdhadhāram",
+    "verse_text": "rakṣo’surāṇāṃ kaṭhinograkaṇṭhacchedakṣaracchoṇitadigdhadhāram । taṃ nandakaṃ nāma hareḥ pradīptaṃ khaḍgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-4",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-4-2",
+    "text": "taṃ nandakaṃ nāma hareḥ pradīptaṃ khaḍgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "verse_text": "rakṣo’surāṇāṃ kaṭhinograkaṇṭhacchedakṣaracchoṇitadigdhadhāram । taṃ nandakaṃ nāma hareḥ pradīptaṃ khaḍgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-4",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-5-1",
+    "text": "yajjyāninādaśravaṇāt surāṇāṃ cetāṃsi nirmuktabhayāni sadyaḥ",
+    "verse_text": "yajjyāninādaśravaṇāt surāṇāṃ cetāṃsi nirmuktabhayāni sadyaḥ । bhavanti daityāśanibāṇavarṣi śārṅgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-5",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-5-2",
+    "text": "bhavanti daityāśanibāṇavarṣi śārṅgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "verse_text": "yajjyāninādaśravaṇāt surāṇāṃ cetāṃsi nirmuktabhayāni sadyaḥ । bhavanti daityāśanibāṇavarṣi śārṅgaṃ sadāhaṃ śaraṇaṃ prapadye",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-5",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-6-1",
+    "text": "imaṃ hareḥ pañcamahāyudhānāṃ stavaṃ paṭhedyo’nudinaṃ prabhāte",
+    "verse_text": "imaṃ hareḥ pañcamahāyudhānāṃ stavaṃ paṭhedyo’nudinaṃ prabhāte । samastaduḥkhāni bhayāni sadyaḥ pāpāni naśyanti sukhāni santi",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-6",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-6-2",
+    "text": "samastaduḥkhāni bhayāni sadyaḥ pāpāni naśyanti sukhāni santi",
+    "verse_text": "imaṃ hareḥ pañcamahāyudhānāṃ stavaṃ paṭhedyo’nudinaṃ prabhāte । samastaduḥkhāni bhayāni sadyaḥ pāpāni naśyanti sukhāni santi",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-6",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-7-1",
+    "text": "vane raṇe śatrujalāgnimadhye yadṛcchayāpatsu mahābhayeṣu",
+    "verse_text": "vane raṇe śatrujalāgnimadhye yadṛcchayāpatsu mahābhayeṣu । idaṃ paṭhan stotramanākulātmā sukhī bhavet tatkṛtasarvarakṣaḥ",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-7",
+     "line": 0
+    }
+   },
+   {
+    "id": "pancayudha-7-2",
+    "text": "idaṃ paṭhan stotramanākulātmā sukhī bhavet tatkṛtasarvarakṣaḥ",
+    "verse_text": "vane raṇe śatrujalāgnimadhye yadṛcchayāpatsu mahābhayeṣu । idaṃ paṭhan stotramanākulātmā sukhī bhavet tatkṛtasarvarakṣaḥ",
+    "metre": "trishtubh",
+    "extra": {
+     "verse": "pancayudha-7",
+     "line": 1
+    }
+   },
+   {
+    "id": "pancayudha-colophon-1",
+    "text": "iti śrīpañcāyudhastotraṃ samāptam",
+    "verse_text": "iti śrīpañcāyudhastotraṃ samāptam",
+    "metre": "prose",
+    "extra": {
+     "verse": "pancayudha-colophon",
+     "line": 0
     }
    }
   ]

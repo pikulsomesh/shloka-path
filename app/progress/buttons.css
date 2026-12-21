@@ -1,0 +1,16 @@
+.progress-button {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--raised);
+  color: var(--ink);
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.progress-button[aria-pressed='true'] { border-color: var(--accent); background: var(--accent-wash); color: var(--accent); }
+.progress-button.main { border-color: var(--action); background: var(--action); color: var(--on-action); font-weight: 600; }
+.progress-button:disabled { opacity: 0.6; cursor: default; }
