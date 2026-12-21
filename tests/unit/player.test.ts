@@ -1,0 +1,277 @@
+import { beforeEach, describe, expect, test, vi } from 'vitest'
+import { between, buildCatalog, describeRange, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { Player } from '../../app/player/player.svelte'
+import { loadPreferences } from '../../app/player/preferences'
+import { cueAt, encodeWav, layOut, placeholderTones, turnSeconds, type Track } from '../../app/player/sound'
+
+const verse = (id: string, section = 'Names'): PlayerVerse => ({
+  id,
+  label: id,
+  section,
+  lines: [{ printed: 'viśvaṃ viṣṇur', easy: 'viśvaṃ viṣṇur' }, { printed: 'vaṣaṭkāro', easy: 'vaṣaṭ-kāro' }],
+  audioReview: 'unreviewed',
+})
+const clip = (id: string, line: number, more = {}) => ({ id: `${id}-${line + 1}`, verse: id, line, src: `audio/${id}-${line + 1}.mp3`, ...more })
+
+describe('catalog', () => {
+  test('uses test tones only while there is no chanting at all', () => {
+    const none = buildCatalog([verse('a'), verse('b')], [])
+    expect(none.placeholder).toBe(true)
+    expect(none.items.map((item) => item.lines.length)).toEqual([2, 2])
+    const some = buildCatalog([verse('a'), verse('b')], [clip('a', 0)])
+    expect(some.placeholder).toBe(false)
+    expect(some.items.map((item) => item.lines.length)).toEqual([1, 0])
+  })
+
+  test('leaves out clips that failed their check or no longer match the text', () => {
+    const lines = buildCatalog(
+      [verse('a'), verse('b')],
+      [
+        clip('a', 0, { screen: { result: 'mismatch' } }),
+        clip('a', 1, { screen: { result: 'pass' }, text: 'vaṣaṭkāro' }),
+        clip('b', 0, { screen: { result: 'unscreened' } }),
+        clip('b', 1, { screen: { result: 'pass' }, text: 'an older spelling' }),
+      ],
+    ).items.map((item) => item.lines.map(({ line }) => line))
+    expect(lines).toEqual([[1], [0]])
+  })
+
+  test('makes sets of ten inside each section', () => {
+    const verses = [
+      ...Array.from({ length: 13 }, (_, i) => verse(`o${i + 1}`, 'Opening')),
+      ...Array.from({ length: 11 }, (_, i) => verse(`n${i + 1}`)),
+    ]
+    expect(setsOfTen(verses).map(({ label }) => label)).toEqual([
+      'Opening, o1 to o10',
+      'Opening, o11 to o13',
+      'Names, n1 to n10',
+      'Names, n11',
+    ])
+  })
+
+  test('a range works in either direction', () => {
+    const { items } = buildCatalog(['a', 'b', 'c', 'd'].map((id) => verse(id)), [])
+    expect(between(items, 'c', 'b').map((item) => item.verse.id)).toEqual(['b', 'c'])
+    expect(between(items, 'a', 'gone')).toEqual([])
+  })
+
+  test('says which verses a range covers', () => {
+    expect(describeRange(verse('n1'), verse('n1'))).toBe('Names, n1')
+    expect(describeRange(verse('o9', 'Opening'), verse('n2'))).toBe('Opening, o9 to Names, n2')
+  })
+})
+
+describe('track layout', () => {
+  const lines = [{ line: 0, seconds: 5 }, { line: 1, seconds: 4 }]
+
+  test('leaves time to repeat each line, or the whole shloka', () => {
+    expect(layOut(lines, 'none').map((cue) => cue.kind)).toEqual(['line', 'gap', 'line', 'gap'])
+    const half = layOut(lines, 'half')
+    expect(half.map((cue) => cue.kind)).toEqual(['line', 'turn', 'gap', 'line', 'turn', 'gap'])
+    expect(half[1]!.end - half[1]!.start).toBeCloseTo(turnSeconds(5))
+    const whole = layOut(lines, 'shloka')
+    expect(whole.map((cue) => cue.kind)).toEqual(['line', 'gap', 'line', 'turn', 'gap'])
+    expect(whole[3]!.end - whole[3]!.start).toBeGreaterThan(9)
+  })
+
+  test('is never too short for lock-screen controls', () => {
+    expect(layOut([{ line: 0, seconds: 1 }], 'none').at(-1)!.end).toBeGreaterThan(5)
+  })
+
+  test('finds what is playing', () => {
+    const cues = layOut(lines, 'none')
+    expect(cueAt(cues, 0)?.line).toBe(0)
+    expect(cueAt(cues, 5.6)?.line).toBe(1)
+    expect(cueAt(cues, 999)?.kind).toBe('gap')
+  })
+
+  test('writes a valid sound file', () => {
+    const samples = placeholderTones(16)
+    const view = new DataView(encodeWav(samples))
+    expect(view.byteLength).toBe(44 + samples.length * 2)
+    expect(view.getUint32(4, true)).toBe(view.byteLength - 8)
+    expect(samples.some((sample) => Math.abs(sample) > 0.05)).toBe(true)
+  })
+})
+
+test('damaged or unknown preferences fall back', () => {
+  const read = (value: string | null) => loadPreferences({ getItem: () => value })
+  expect(read(null)).toMatchObject({ kind: 'ten', speed: 1, repeats: 1, pause: 'none', loop: false })
+  expect(read('{oops')).toMatchObject({ kind: 'ten' })
+  expect(read('{"speed":9,"repeats":3,"pause":"x"}')).toMatchObject({ speed: 1, repeats: 3, pause: 'none' })
+})
+
+/** Stands in for the browser's audio element, and lets a test decide when a sound ends. */
+class FakeAudio extends EventTarget {
+  src = ''
+  loop = false
+  paused = true
+  ended = false
+  currentTime = 0
+  playbackRate = 1
+  defaultPlaybackRate = 1
+  preload = ''
+  play() {
+    this.paused = false
+    this.ended = false
+    return Promise.resolve()
+  }
+  pause() {
+    this.paused = true
+    this.dispatchEvent(new Event('pause'))
+  }
+  end() {
+    this.paused = true
+    this.ended = true
+    this.dispatchEvent(new Event('pause'))
+    this.dispatchEvent(new Event('ended'))
+  }
+}
+
+describe('player', () => {
+  const settle = () => new Promise((done) => setTimeout(done))
+  const items: PlayerItem[] = buildCatalog(['a', 'b', 'c', 'd', 'e'].map((id) => verse(id)), []).items
+  const options = { speed: 1, repeats: 1, pause: 'none' as const, loop: false }
+  let audio: FakeAudio
+  let broken: Set<string>
+  let made: string[]
+  let revoked: string[]
+  let player: Player
+
+  beforeEach(() => {
+    audio = new FakeAudio()
+    broken = new Set()
+    made = []
+    revoked = []
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:silence')
+    vi.spyOn(URL, 'revokeObjectURL').mockImplementation((url) => void revoked.push(url))
+    player = new Player(audio as unknown as HTMLAudioElement, async (item, pause): Promise<Track> => {
+      if (broken.has(item.verse.id)) throw new Error('no connection')
+      const url = `blob:${item.verse.id}/${pause}/${made.length}`
+      made.push(url)
+      return { url, cues: layOut([{ line: 0, seconds: 5 }], pause) }
+    })
+  })
+
+  const playing = () => audio.src.replace(/^blob:/, '').split('/')[0]
+
+  test('starts sound inside the tap, then plays to the end with no further tap', async () => {
+    player.start(items)
+    expect(audio.paused).toBe(false)
+    expect(audio.src).toBe('blob:silence')
+    const heard: (string | undefined)[] = []
+    for (let i = 0; i < items.length; i++) {
+      await settle()
+      heard.push(playing())
+      expect(audio.paused).toBe(false)
+      audio.end()
+    }
+    expect(heard).toEqual(['a', 'b', 'c', 'd', 'e'])
+    expect(player.state).toBe('finished')
+  })
+
+  test('goes straight to the next verse when it is ready', async () => {
+    player.start(items)
+    await settle()
+    audio.end()
+    expect(playing()).toBe('b')
+  })
+
+  test('repeats, then moves on', async () => {
+    player.configure({ ...options, repeats: 3 })
+    player.start(items)
+    await settle()
+    audio.end()
+    audio.end()
+    expect([playing(), player.round]).toEqual(['a', 3])
+    audio.end()
+    expect([playing(), player.round]).toEqual(['b', 1])
+  })
+
+  test('starts again at the end when asked, even with one verse', async () => {
+    player.configure({ ...options, loop: true })
+    player.start(items.slice(0, 1))
+    await settle()
+    for (let i = 0; i < 4; i++) {
+      audio.end()
+      await settle()
+      expect([playing(), player.state]).toEqual(['a', 'playing'])
+    }
+  })
+
+  test('passes over a verse that cannot be loaded, and says so', async () => {
+    broken.add('b')
+    player.start(items)
+    await settle()
+    audio.end()
+    await settle()
+    expect(playing()).toBe('c')
+    expect(player.skipped).toEqual(['b'])
+  })
+
+  test('gives up when nothing can be loaded', async () => {
+    for (const { verse } of items) broken.add(verse.id)
+    player.start(items)
+    await settle()
+    expect(player.state).toBe('failed')
+    expect(audio.paused).toBe(true)
+    broken.clear()
+    player.play()
+    await settle()
+    expect([playing(), player.state]).toEqual(['a', 'playing'])
+  })
+
+  test('follows a pause made by the phone', async () => {
+    player.start(items)
+    await settle()
+    audio.pause()
+    expect(player.state).toBe('paused')
+    player.play()
+    expect([player.state, audio.paused, playing()]).toEqual(['playing', false, 'a'])
+  })
+
+  test('stays paused if the sound arrives after a pause', async () => {
+    player.start(items)
+    player.pause()
+    await settle()
+    expect([player.state, audio.paused, playing()]).toEqual(['paused', true, 'a'])
+  })
+
+  test('uses a new pause setting from the next verse', async () => {
+    player.start(items)
+    await settle()
+    const before = audio.src
+    player.configure({ ...options, pause: 'half' })
+    await settle()
+    expect(audio.src).toBe(before)
+    expect(revoked).not.toContain(before)
+    audio.end()
+    expect(audio.src).toMatch(/^blob:b\/half/)
+  })
+
+  test('goes back to the start of a verse, then to the one before', async () => {
+    player.start(items, 1)
+    await settle()
+    audio.currentTime = 4
+    player.previous()
+    await settle()
+    expect(playing()).toBe('b')
+    audio.currentTime = 1
+    player.previous()
+    await settle()
+    expect(playing()).toBe('a')
+  })
+
+  test('lets go of every track except the one playing and the next two', async () => {
+    player.start(items)
+    for (let i = 0; i < 4; i++) {
+      await settle()
+      audio.end()
+    }
+    await settle()
+    player.stop()
+    audio.src = ''
+    await settle()
+    expect(new Set(revoked).size).toBeGreaterThanOrEqual(made.length - 1)
+  })
+})
