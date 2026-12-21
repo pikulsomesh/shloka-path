@@ -56,7 +56,7 @@
 </article>
 
 <style>
-  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4.5rem; }
+  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   h2 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
   .label { font-size: 0.8rem; color: var(--mark); background: var(--mark-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
