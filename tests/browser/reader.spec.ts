@@ -62,10 +62,11 @@ test('Back returns to the place the learner had reached', async ({ page }) => {
     await page.goto(address)
     await page.locator('#vsn-names-6').evaluate((verse) => window.scrollBy(0, verse.getBoundingClientRect().top - 100))
     await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-6')
+    const before = await topOf(page, 'vsn-names-6') // Safari scrolls by whole pixels, so this can be 101.
     await page.getByRole('link', { name: 'Settings' }).click()
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
     await page.goBack()
-    await expect.poll(() => topOf(page, 'vsn-names-6'), address).toBe(100)
+    await expect.poll(() => topOf(page, 'vsn-names-6'), address).toBe(before)
   }
 })
 
@@ -81,6 +82,8 @@ test('changing the view keeps the verse where it is', async ({ page }) => {
 
 test('a verse opened by its address is not hidden behind the bar on a small phone', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 })
+  // The widest letters a device is likely to use.
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('--ui', "'DejaVu Sans', Verdana, sans-serif")))
   await page.goto('./#/read/vsn-names-6')
   const bar = page.locator('.views')
   await expect(page.locator('#vsn-names-6')).toBeInViewport()

@@ -31,4 +31,8 @@
   span { display: block; padding: 0 clamp(0.6rem, 2.6vw, 0.9rem); line-height: 2.75rem; white-space: nowrap; }
   input:checked + span { background: var(--accent-wash); color: var(--accent); font-weight: 600; }
   input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: -3px; border-radius: 0.6rem; }
+  /* Three choices stay on one row of a small phone, even where the device's own letters are wide. */
+  @media (max-width: 24rem) {
+    span { padding: 0 0.5rem; font-size: 0.9rem; }
+  }
 </style>
