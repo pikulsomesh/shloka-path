@@ -27,7 +27,7 @@
   li { margin: 0.5rem 0; max-width: 40rem; }
   .sample { font-family: var(--verse); font-size: 1.2rem; }
   .break { color: var(--mark); }
-  .long { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 0.22em; }
+  .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-underline-offset: 0.22em; }
   .changed { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   .quiet { color: var(--muted); }
 </style>
