@@ -64,5 +64,5 @@
     color: var(--muted);
     cursor: pointer;
   }
-  button[aria-pressed='true'] { color: var(--mark); background: var(--mark-wash); font-weight: 700; }
+  button[aria-pressed='true'] { color: var(--accent); background: var(--accent-wash); font-weight: 700; }
 </style>

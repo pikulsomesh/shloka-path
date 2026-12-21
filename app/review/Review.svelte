@@ -126,11 +126,11 @@
 <style>
   nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0.75rem 0; }
   nav a { line-height: 2.75rem; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
-  nav a[aria-current] { color: var(--ink); border-color: var(--mark); }
+  nav a[aria-current] { color: var(--ink); border-color: var(--accent); }
   nav span { font-variant-numeric: tabular-nums; }
   [role='group'] { outline: none; scroll-margin-top: 1rem; }
   .progress { color: var(--muted); }
-  .problem { color: var(--mark); font-weight: 600; }
+  .problem { color: var(--accent); font-weight: 600; }
   .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
   button, .file {
     min-height: 2.75rem;
@@ -142,6 +142,6 @@
   }
   button:disabled { opacity: 0.55; cursor: default; }
   .file { position: relative; }
-  .file:focus-within { outline: 3px solid var(--mark); outline-offset: 2px; }
+  .file:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
   .file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
 </style>

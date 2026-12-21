@@ -20,5 +20,5 @@
 
 <style>
   audio { display: block; width: 100%; max-width: 32rem; margin: 0.75rem 0; }
-  .missing { color: var(--mark); }
+  .missing { color: var(--accent); }
 </style>

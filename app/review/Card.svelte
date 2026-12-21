@@ -188,5 +188,5 @@
     color: var(--ink);
     font: inherit;
   }
-  .problem { color: var(--mark); font-weight: 600; }
+  .problem { color: var(--accent); font-weight: 600; }
 </style>

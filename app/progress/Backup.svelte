@@ -115,7 +115,7 @@
 
 <style>
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
-  .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--mark); background: var(--mark-wash); }
-  .delete { border-color: var(--mark); font-weight: 600; }
+  .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--accent); background: var(--accent-wash); }
+  .delete { border-color: var(--accent); font-weight: 600; }
   .message { color: var(--muted); min-height: 1.55em; }
 </style>

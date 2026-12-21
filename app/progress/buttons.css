@@ -11,6 +11,6 @@
   text-decoration: none;
   cursor: pointer;
 }
-.progress-button[aria-pressed='true'] { border-color: var(--mark); background: var(--mark-wash); color: var(--mark); }
+.progress-button[aria-pressed='true'] { border-color: var(--accent); background: var(--accent-wash); color: var(--accent); }
 .progress-button.main { border-color: var(--ink); background: var(--ink); color: var(--paper); font-weight: 600; }
 .progress-button:disabled { opacity: 0.6; cursor: default; }

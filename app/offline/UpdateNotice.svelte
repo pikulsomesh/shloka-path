@@ -24,12 +24,12 @@
     max-width: 60rem;
     margin: 0 auto;
     padding: 0.25rem 1.25rem;
-    background: var(--mark-wash);
+    background: var(--accent-wash);
   }
   button {
     min-height: 2.75rem;
     padding: 0 1rem;
-    border: 1px solid var(--mark);
+    border: 1px solid var(--accent);
     border-radius: 0.4rem;
     background: none;
   }

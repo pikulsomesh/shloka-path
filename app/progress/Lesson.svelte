@@ -124,7 +124,7 @@
     width: 100%; height: 100%; min-height: 2.75rem; padding: 0.5rem 0.15rem;
     background: none; border: 0; border-bottom: 3px solid var(--line); color: var(--muted); cursor: pointer; font-size: 0.9rem; line-height: 1.3;
   }
-  .steps button[aria-current] { color: var(--ink); border-color: var(--mark); font-weight: 600; }
+  .steps button[aria-current] { color: var(--ink); border-color: var(--accent); font-weight: 600; }
   .hidden { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
   .message { font-weight: 600; margin: 0.75rem 0 0; }
   .player { margin: 1.25rem 0; }

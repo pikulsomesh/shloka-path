@@ -8,5 +8,5 @@
 
 <style>
   p { margin: 0.75rem 0; font-size: 0.9rem; color: var(--muted); }
-  span { margin-right: 0.35rem; font-size: 0.8rem; color: var(--mark); background: var(--mark-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
+  span { margin-right: 0.35rem; font-size: 0.8rem; color: var(--accent); background: var(--accent-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
 </style>

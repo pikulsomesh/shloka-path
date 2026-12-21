@@ -174,7 +174,7 @@
     place-items: center;
     min-height: 3.25rem;
     margin-top: 0.75rem;
-    border: 1px solid var(--mark);
+    border: 1px solid var(--accent);
     border-radius: 0.5rem;
     font-weight: 600;
     text-decoration: none;
