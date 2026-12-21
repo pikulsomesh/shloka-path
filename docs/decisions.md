@@ -33,3 +33,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
 | 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
 | 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
+| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
