@@ -26,6 +26,7 @@
     "@playwright/test": "^1.66.1",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
+    "astronomy-engine": "^2.1.19",
     "firebase": "^13.5.1",
     "svelte": "^5.63.0",
     "svelte-check": "^4.8.2",
