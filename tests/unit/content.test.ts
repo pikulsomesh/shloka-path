@@ -78,13 +78,15 @@ test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllab
 test.for(lines)('$where: the parts join back into the printed line', ({ printed, words }) => {
   const changes: (string | undefined)[] = []
   let text = ''
+  let previous = ''
   for (const word of words) {
     const whole = joinAll(word.parts)
     expect(comparable(whole.text), word.form).toBe(comparable(word.form))
     expect(word.inside ?? [], word.form).toEqual(whole.changes)
-    const joined = text ? join(text, whole.text) : { text: whole.text, change: null }
+    const joined = text ? join(text, whole.text, previous) : { text: whole.text, change: null }
     changes.push(joined.change ?? undefined)
     text = joined.text
+    previous = whole.text
   }
   expect(comparable(text)).toBe(comparable(printed))
   expect(words.map((word) => word.join)).toEqual(changes)

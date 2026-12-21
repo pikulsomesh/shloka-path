@@ -24,12 +24,14 @@ function draftLine(where: string, easy: string, division: string): Line {
   const printed = easy.replaceAll('-', '')
   const starts: number[] = []
   let line = ''
+  let previous = ''
   const words = division.split(' ; ').map((item): Word => {
     const [, division, doubt, meaning] = /^(\S+?)(\?*)(?: (.+))?$/.exec(item.trim())!
     const parts = division!.split('+')
     const { text, changes } = joinAll(parts)
-    const joined = line ? join(line, text) : { text, change: null }
+    const joined = line ? join(line, text, previous) : { text, change: null }
     line = joined.text
+    previous = text
     starts.push(line.length - text.length)
     return {
       form: text,

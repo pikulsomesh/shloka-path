@@ -63,3 +63,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
 | 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
 | 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
+| 2026-12-21 | The Padma Purāṇa chapter is Uttara Khaṇḍa 40, the story of Saphalā Ekādaśī | It is about keeping Ekadashi, has 49 verses, and belongs to the next one, on 2 January 2027 |
+| 2026-12-21 | Its text comes from Sanskrit Wikisource, whose site states CC BY-SA 4.0. The page names no printed edition, so its wording has not been compared with a book | It was the source found with a clear licence. Two doubtful words are marked low |
+| 2026-12-21 | In that chapter, nasals inside a word follow the next sound (rājendra, not rājeṃdra) and kartt- is written kart-. Two words that the source runs together are printed apart, in verses 1 and 45. Other changes are recorded on the line | These are spelling habits of the printing and do not change the sound or the metre |

@@ -15,6 +15,7 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | ONNX Runtime Web | Microsoft | MIT |
 | Positions of the sun and moon, for the Ekadashi dates | [Astronomy Engine](https://github.com/cosinekitty/astronomy) by Don Cross. Used to make the dates, not included in the app | MIT |
 | Closing stotrams | Traditional. Typed from the Prapatti PDF, and compared with V. Sadagopan's AV086 and AV089 (kept in [vishvAsa/puranam_vaishnavam](https://github.com/vishvAsa/puranam_vaishnavam), commit `488e6b6e`), [stotrasamhita/stotra-sangrahah](https://github.com/stotrasamhita/stotra-sangrahah), commit `14617e66`, and pbommidi/vishnu-sahasra-namam | The Sanskrit is traditional. The first two sources carry no licence note, so they were used for comparison only |
+| Padma Purāṇa, Uttara Khaṇḍa, chapter 40 | [Sanskrit Wikisource](https://sa.wikisource.org/w/index.php?oldid=336363), revision 336363, added by user Puranastudy. The page does not name the printed edition it was typed from. Spelling was made regular, and a changed word keeps the source's reading beside it. Breaks and meanings are ours | CC BY-SA 4.0 |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
 | Tiro Devanagari Sanskrit | Tiro Typeworks | SIL Open Font License 1.1 |
 
