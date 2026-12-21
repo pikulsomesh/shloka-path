@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
+  import { dandaAfter } from '../lib/metre'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
   import { holdInView } from '../lib/scroll'
   import { settings } from '../lib/settings.svelte'
@@ -141,7 +142,7 @@
         {/if}
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
-          <SanskritLine {line} {view} metre={verse.metre} end={i === verse.lines.length - 1 ? '॥' : '।'} />
+          <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
         {/each}
       </article>
     {/each}
@@ -161,7 +162,7 @@
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
-  .row button { padding: 0; border: 0; background: none; color: var(--mark); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
+  .row button { padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
   .place { overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
@@ -169,7 +170,11 @@
   h2 { margin: 2.5rem 0 0.5rem; }
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    article { content-visibility: auto; contain-intrinsic-size: auto 10rem; }
+    /* A close guess at the height until then: the number, and two lines that take two rows each on a phone. */
+    article { --rows: 2; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + (var(--rows) * 1.75 + 0.7) * 1.5rem * var(--scale)); }
+  }
+  @media (max-width: 40rem) {
+    article { --rows: 4; }
   }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }

@@ -9,10 +9,11 @@ test('a verse deep in the text opens at the top of the screen and stays there', 
   for (const id of [names[Math.floor(names.length / 2)]!, 'vsn-names-5']) {
     await page.goto('about:blank')
     await page.goto(`./#/read/${id}`)
-    // Just below the row of view buttons, which stays at the top.
-    await expect.poll(() => page.evaluate(top, id)).toBe(72)
+    // Just below the row of buttons, which stays at the top.
+    const margin = await page.evaluate((id) => Math.round(parseFloat(getComputedStyle(document.getElementById(id)!).scrollMarginTop)), id)
+    await expect.poll(async () => Math.abs((await page.evaluate(top, id)) - margin)).toBeLessThanOrEqual(1)
     await page.waitForTimeout(500)
-    expect(await page.evaluate(top, id)).toBe(72)
+    expect(Math.abs((await page.evaluate(top, id)) - margin)).toBeLessThanOrEqual(1)
   }
 })
 

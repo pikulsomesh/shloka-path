@@ -4,7 +4,15 @@ export interface Route {
   rest: string[]
 }
 
+function decode(part: string): string {
+  try {
+    return decodeURIComponent(part)
+  } catch {
+    return part // A stray percent sign.
+  }
+}
+
 export function parseRoute(hash: string, pages: readonly string[]): Route {
   const [first = '', ...rest] = hash.replace(/^#\/?/, '').split('/').filter(Boolean)
-  return pages.includes(first) ? { page: first, rest: rest.map(decodeURIComponent) } : { page: 'today', rest: [] }
+  return pages.includes(first) ? { page: first, rest: rest.map(decode) } : { page: 'today', rest: [] }
 }

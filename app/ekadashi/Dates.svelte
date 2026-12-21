@@ -75,6 +75,6 @@
   strong { padding-top: 0.25rem; font: 700 1.1rem/1.4 var(--verse); }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   details { margin-top: 1.5rem; }
-  summary { line-height: 2.75rem; cursor: pointer; color: var(--mark); }
+  summary { line-height: 2.75rem; cursor: pointer; color: var(--accent); }
   li p { margin: 0.25rem 0; }
 </style>

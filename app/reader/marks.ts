@@ -67,7 +67,8 @@ function compare({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<numbe
       i++
       j++
     } else if (i < alone.length && j < said.length && here === 1 + cost[i + 1]![j + 1]!) {
-      if (atJoin(i)) changed.add(j)
+      // A final m written as ṃ is so regular that marking it would hide the changes that matter.
+      if (atJoin(i) && !(alone[i]!.sound === 'm' && said[j] === 'ṃ')) changed.add(j)
       i++
       j++
     } else if (i < alone.length && here === 1 + cost[i + 1]![j]!) {
@@ -133,3 +134,19 @@ export function markLine(line: Line, view: 'easy' | 'printed', metre: string, by
   }
   return quarters
 }
+
+const escape = (text: string): string => text.replace(/[&<>"']/g, (sign) => `&#${sign.charCodeAt(0)};`)
+
+/**
+ * The marks as plain HTML. A long page has thousands of them, and a component block for each is slow on a phone.
+ * Everything from the text is escaped, so that a pasted verse cannot add tags of its own.
+ */
+export const runsToHtml = (runs: Run[], show: (roman: string) => string): string =>
+  runs
+    .map(({ roman, gap, long, changed }) => {
+      if (gap) return '<span class="break">-</span><wbr>'
+      const text = escape(show(roman))
+      const marks = [long && 'long', changed && 'changed'].filter(Boolean).join(' ')
+      return marks ? `<span class="${marks}">${text}</span>` : text
+    })
+    .join('')
