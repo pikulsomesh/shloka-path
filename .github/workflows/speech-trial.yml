@@ -1,0 +1,81 @@
+name: Speech trial
+
+# Chants the clips in tools/speech-trial/clips.json, some with planted mistakes, runs the
+# browser's listening model over them and saves its raw output for scoring. The clips are kept
+# as they first come out: remaking the ones the model mishears would flatter the result.
+on:
+  push:
+    branches: [claude/project-thread-leaexv]
+    paths: [.github/workflows/speech-trial.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: speech-trial
+  cancel-in-progress: true
+
+jobs:
+  chant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      # GitHub's 20 free machines are shared with the other work in this repository.
+      max-parallel: 4
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/voice-setup
+      - name: Choose this part's clips
+        run: |
+          jq --argjson part "$PART" '[.[($part * 8):(($part + 1) * 8)][] | {id, text: .spoken}]' \
+            tools/speech-trial/clips.json > jobs.json
+          jq length jobs.json
+        env:
+          PART: ${{ matrix.part }}
+      - run: python tools/audio/render.py --jobs jobs.json --out clips --tries 1 --steps 32
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: trial-clips-${{ matrix.part }}
+          path: clips/
+
+  listen:
+    needs: chant
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: trial-clips-*
+          path: clips
+          merge-multiple: true
+      - name: Fetch the listening model at the version the app uses
+        run: |
+          mkdir model
+          for f in preprocessor.onnx sanskrit_vocab.json sushrota_sanskrit_ctc_int8.onnx; do
+            curl -fsSL --retry 3 -o "model/$f" \
+              "https://huggingface.co/gnumanth/sushrota-sanskrit-asr-onnx/resolve/d320b7aada7f844b2c78d4f6c935aba77d0327a0/$f"
+          done
+          echo "6a52c782ecbc3cfc389eac2832d069677c587b6693c2ca4e68ea7ad7d59f3e64  model/sushrota_sanskrit_ctc_int8.onnx" | sha256sum -c
+      - run: node tools/speech-trial/listen.ts clips model heard
+      - uses: actions/upload-artifact@v7
+        with:
+          name: trial-heard
+          path: heard/
+      - run: node tools/speech-trial/score.ts heard heard/results.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: trial-results
+          path: heard/results.json
