@@ -10,6 +10,7 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | English commentary | R. Ananthakrishna Sastry, *The Vishnu Sahasranama with the Bhashya of Sri Sankaracharya*, 1927 | Public domain in the US. Unconfirmed in India, because the translator's year of death is not known |
 | Name derivations, used as evidence for word breaks | [tbdasap/vyutpatti](https://github.com/tbdasap/vyutpatti), commit `fec7f1cf` | MIT |
 | Reading order and wording, for comparison only | [Prapatti PDF](https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf), prepared by Sunder Kidāmbi | No licence note, so the file is not published here |
+| Closing stotrams | Traditional. Typed from the Prapatti PDF, and compared with V. Sadagopan's AV086 and AV089 (kept in [vishvAsa/puranam_vaishnavam](https://github.com/vishvAsa/puranam_vaishnavam), commit `488e6b6e`), [stotrasamhita/stotra-sangrahah](https://github.com/stotrasamhita/stotra-sangrahah), commit `14617e66`, and pbommidi/vishnu-sahasra-namam | The Sanskrit is traditional. The first two sources carry no licence note, so they were used for comparison only |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
 | Tiro Devanagari Sanskrit | Tiro Typeworks | SIL Open Font License 1.1 |
 
