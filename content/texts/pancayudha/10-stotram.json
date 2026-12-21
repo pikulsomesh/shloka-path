@@ -1,0 +1,1281 @@
+{
+  "section": "stotram",
+  "title": "Śrī Pañcāyudha Stotram",
+  "verses": [
+    {
+      "id": "pancayudha-1",
+      "section": "stotram",
+      "number": 1,
+      "metre": "trishtubh",
+      "meaning": "I always take refuge in Viṣṇu’s discus Sudarśana, exceedingly fierce with the flames of its thousand flashing spokes, bright as ten million suns, which ends the lives of the gods’ enemies.",
+      "lines": [
+        {
+          "printed": "sphuratsahasrāraśikhātitīvraṃ sudarśanaṃ bhāskarakoṭitulyam",
+          "easy": "sphurat-sahasrāra-śikhāti-tīvraṃ sudarśanaṃ bhāskara-koṭi-tulyam",
+          "words": [
+            {
+              "form": "sphuratsahasrāraśikhātitīvram",
+              "parts": [
+                "sphurat",
+                "sahasra",
+                "ara",
+                "śikhā",
+                "atitīvram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "ā + a becomes ā"
+              ],
+              "meaning": "exceedingly fierce with the flames of its thousand flashing spokes",
+              "confidence": "medium",
+              "note": "The parts are clear, but not what \"flashing\" describes.",
+              "alternatives": [
+                "\"the flashing flames of its thousand spokes\""
+              ]
+            },
+            {
+              "form": "sudarśanam",
+              "parts": [
+                "su",
+                "darśanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Sudarśana, \"beautiful to see\", Viṣṇu’s discus",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāskarakoṭitulyam",
+              "parts": [
+                "bhāskara",
+                "koṭi",
+                "tulyam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "equal to ten million suns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "suradviṣāṃ prāṇavināśi viṣṇoścakraṃ sadāhaṃ śaraṇaṃ prapadye",
+          "easy": "sura-dviṣāṃ prāṇa-vināśi viṣṇoś-cakraṃ sadāhaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "suradviṣām",
+              "parts": [
+                "sura",
+                "dviṣām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the enemies of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇavināśi",
+              "parts": [
+                "prāṇa",
+                "vināśi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "destroying the life",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇoḥ",
+              "parts": [
+                "viṣṇoḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "cakram",
+              "parts": [
+                "cakram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "the discus",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "as refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take, I resort to",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Prapatti PDF",
+              "reading": "suradviṣāṃ prāṇavināśi viṣṇoḥ cakraṃ sadā’haṃ śaraṇaṃ prapadye",
+              "note": "The PDF pauses between the quarters and keeps the ḥ. Here the words are joined by the normal rule."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-2",
+      "section": "stotram",
+      "number": 2,
+      "metre": "trishtubh",
+      "meaning": "I always take refuge in the conch Pāñcajanya, white as ten million moons, whose sound, when it is filled with the breath from Viṣṇu’s mouth, destroys the pride of the Dānavas.",
+      "lines": [
+        {
+          "printed": "viṣṇormukhotthānilapūritasya yasya dhvanirdānavadarpahantā",
+          "easy": "viṣṇor-mukhotthā-nila-pūritasya yasya dhvanir-dānava-darpa-hantā",
+          "words": [
+            {
+              "form": "viṣṇoḥ",
+              "parts": [
+                "viṣṇoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "mukhotthānilapūritasya",
+              "parts": [
+                "mukha",
+                "uttha",
+                "anila",
+                "pūritasya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "filled with the breath rising from the mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "dhvaniḥ",
+              "parts": [
+                "dhvaniḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "sound",
+              "confidence": "high"
+            },
+            {
+              "form": "dānavadarpahantā",
+              "parts": [
+                "dānava",
+                "darpa",
+                "hantā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "destroyer of the Dānavas’ pride",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "taṃ pāñcajanyaṃ śaśikoṭiśubhraṃ śaṅkhaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "easy": "taṃ pāñca-janyaṃ śaśi-koṭi-śubhraṃ śaṅkhaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "pāñcajanyam",
+              "parts": [
+                "pāñcajanyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "Pāñcajanya, Viṣṇu’s conch",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśikoṭiśubhram",
+              "parts": [
+                "śaśi",
+                "koṭi",
+                "śubhram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "white as ten million moons",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkham",
+              "parts": [
+                "śaṅkham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the conch",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "as refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take, I resort to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-3",
+      "section": "stotram",
+      "number": 3,
+      "metre": "trishtubh",
+      "meaning": "I always take refuge in the golden mace Kaumodakī, firm as Mount Meru, sole destroyer of the clan of the Daityas, clasped by the fingers of Vaikuṇṭha’s left hand.",
+      "lines": [
+        {
+          "printed": "hiraṇmayīṃ merusamānasārāṃ kaumodakīṃ daityakulaikahantrīm",
+          "easy": "hiraṇmayīṃ meru-samāna-sārāṃ kaumodakīṃ daitya-kulaika-hantrīm",
+          "words": [
+            {
+              "form": "hiraṇmayīm",
+              "parts": [
+                "hiraṇmayīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "golden",
+              "confidence": "high"
+            },
+            {
+              "form": "merusamānasārām",
+              "parts": [
+                "meru",
+                "samāna",
+                "sārām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "equal to Mount Meru in firmness",
+              "confidence": "high"
+            },
+            {
+              "form": "kaumodakīm",
+              "parts": [
+                "kaumodakīm"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kaumodakī, Viṣṇu’s mace",
+              "confidence": "high"
+            },
+            {
+              "form": "daityakulaikahantrīm",
+              "parts": [
+                "daitya",
+                "kula",
+                "eka",
+                "hantrīm"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "sole destroyer of the Daitya clan",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vaikuṇṭhavāmāgrakarābhimṛṣṭāṃ gadāṃ sadāhaṃ śaraṇaṃ prapadye",
+          "easy": "vaikuṇṭha-vāmāgra-karābhi-mṛṣṭāṃ gadāṃ sadāhaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "vaikuṇṭhavāmāgrakarābhimṛṣṭām",
+              "parts": [
+                "vaikuṇṭha",
+                "vāma",
+                "agra",
+                "kara",
+                "abhimṛṣṭām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "touched by the fingers of Vaikuṇṭha’s left hand",
+              "confidence": "medium",
+              "note": "agra-kara is read as \"front of the hand, fingers\". It could also be \"the foremost left hand\"."
+            },
+            {
+              "form": "gadām",
+              "parts": [
+                "gadām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the mace",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "as refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take, I resort to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-4",
+      "section": "stotram",
+      "number": 4,
+      "metre": "trishtubh",
+      "meaning": "I always take refuge in Hari’s blazing sword named Nandaka, its edge smeared with the blood that flows as it cuts the hard, fierce throats of demons and Asuras.",
+      "lines": [
+        {
+          "printed": "rakṣo’surāṇāṃ kaṭhinograkaṇṭhacchedakṣaracchoṇitadigdhadhāram",
+          "easy": "rakṣo-’surāṇāṃ kaṭhinogra-kaṇṭhac-cheda-kṣarac-choṇita-digdha-dhāram",
+          "words": [
+            {
+              "form": "rakṣo’surāṇām",
+              "parts": [
+                "rakṣaḥ",
+                "asurāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ + a becomes o, and the a falls silent"
+              ],
+              "meaning": "of the Rākṣasas and Asuras",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭhinograkaṇṭhacchedakṣaracchoṇitadigdhadhāram",
+              "parts": [
+                "kaṭhina",
+                "ugra",
+                "kaṇṭha",
+                "cheda",
+                "kṣarat",
+                "śoṇita",
+                "digdha",
+                "dhāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o",
+                "ch after a short vowel becomes cch",
+                "t + ś becomes cch"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "its edge smeared with blood flowing from the cutting of hard, fierce throats",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "taṃ nandakaṃ nāma hareḥ pradīptaṃ khaḍgaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "easy": "taṃ nandakaṃ nāma hareḥ pradīptaṃ khaḍgaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakam",
+              "parts": [
+                "nandakam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "Nandaka, Viṣṇu’s sword",
+              "confidence": "high"
+            },
+            {
+              "form": "nāma",
+              "parts": [
+                "nāma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "by name",
+              "confidence": "high"
+            },
+            {
+              "form": "hareḥ",
+              "parts": [
+                "hareḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "pradīptam",
+              "parts": [
+                "pradīptam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "blazing",
+              "confidence": "high"
+            },
+            {
+              "form": "khaḍgam",
+              "parts": [
+                "khaḍgam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before kh becomes ṃ",
+              "meaning": "the sword",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "as refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take, I resort to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-5",
+      "section": "stotram",
+      "number": 5,
+      "metre": "trishtubh",
+      "meaning": "I always take refuge in the bow Śārṅga, which rains thunderbolt arrows on the Daityas. When the gods hear the sound of its string, their minds are at once set free from fear.",
+      "lines": [
+        {
+          "printed": "yajjyāninādaśravaṇāt surāṇāṃ cetāṃsi nirmuktabhayāni sadyaḥ",
+          "easy": "yajjyā-nināda-śravaṇāt surāṇāṃ cetāṃsi nirmukta-bhayāni sadyaḥ",
+          "words": [
+            {
+              "form": "yajjyāninādaśravaṇāt",
+              "parts": [
+                "yat",
+                "jyā",
+                "nināda",
+                "śravaṇāt"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before j becomes j"
+              ],
+              "meaning": "from hearing the sound of whose bowstring",
+              "confidence": "high"
+            },
+            {
+              "form": "surāṇām",
+              "parts": [
+                "surāṇām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "cetāṃsi",
+              "parts": [
+                "cetāṃsi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "minds",
+              "confidence": "high"
+            },
+            {
+              "form": "nirmuktabhayāni",
+              "parts": [
+                "nirmukta",
+                "bhayāni"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "freed from fear",
+              "confidence": "high"
+            },
+            {
+              "form": "sadyaḥ",
+              "parts": [
+                "sadyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "at once",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavanti daityāśanibāṇavarṣi śārṅgaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "easy": "bhavanti daityāśani-bāṇa-varṣi śārṅgaṃ sadāhaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "bhavanti",
+              "parts": [
+                "bhavanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "become",
+              "confidence": "high"
+            },
+            {
+              "form": "daityāśanibāṇavarṣi",
+              "parts": [
+                "daitya",
+                "aśani",
+                "bāṇa",
+                "varṣi"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "raining thunderbolt arrows on the Daityas",
+              "confidence": "medium",
+              "note": "daitya-aśani could also mean \"a thunderbolt to the Daityas\". The sense is close either way."
+            },
+            {
+              "form": "śārṅgam",
+              "parts": [
+                "śārṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Śārṅga, Viṣṇu’s bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "as refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take, I resort to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-6",
+      "section": "stotram",
+      "number": 6,
+      "metre": "trishtubh",
+      "meaning": "Whoever recites this hymn to Hari’s five great weapons every day at dawn: all their sorrows, fears and sins perish at once, and joys arise.",
+      "lines": [
+        {
+          "printed": "imaṃ hareḥ pañcamahāyudhānāṃ stavaṃ paṭhedyo’nudinaṃ prabhāte",
+          "easy": "imaṃ hareḥ pañca-mahā-yudhānāṃ stavaṃ paṭhedyo-’nudinaṃ prabhāte",
+          "words": [
+            {
+              "form": "imam",
+              "parts": [
+                "imam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "hareḥ",
+              "parts": [
+                "hareḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcamahāyudhānām",
+              "parts": [
+                "pañca",
+                "mahā",
+                "āyudhānām"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "of the five great weapons",
+              "confidence": "high"
+            },
+            {
+              "form": "stavam",
+              "parts": [
+                "stavam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "should recite",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before y becomes d",
+              "meaning": "whoever",
+              "confidence": "high"
+            },
+            {
+              "form": "anudinam",
+              "parts": [
+                "anu",
+                "dinam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhāte",
+              "parts": [
+                "prabhāte"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "at dawn",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "samastaduḥkhāni bhayāni sadyaḥ pāpāni naśyanti sukhāni santi",
+          "easy": "samasta-duḥkhāni bhayāni sadyaḥ pāpāni naśyanti sukhāni santi",
+          "words": [
+            {
+              "form": "samastaduḥkhāni",
+              "parts": [
+                "samasta",
+                "duḥkhāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all sorrows",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayāni",
+              "parts": [
+                "bhayāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "fears",
+              "confidence": "high"
+            },
+            {
+              "form": "sadyaḥ",
+              "parts": [
+                "sadyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "at once",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpāni",
+              "parts": [
+                "pāpāni"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "sins",
+              "confidence": "high"
+            },
+            {
+              "form": "naśyanti",
+              "parts": [
+                "naśyanti"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "perish",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāni",
+              "parts": [
+                "sukhāni"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "joys",
+              "confidence": "high"
+            },
+            {
+              "form": "santi",
+              "parts": [
+                "santi"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "are, arise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "pancayudha-7",
+      "section": "stotram",
+      "number": 7,
+      "metre": "trishtubh",
+      "meaning": "In the forest, in battle, amid enemies, water or fire, in sudden misfortunes and great dangers, one who recites this hymn with an untroubled mind will be happy, fully protected by it.",
+      "lines": [
+        {
+          "printed": "vane raṇe śatrujalāgnimadhye yadṛcchayāpatsu mahābhayeṣu",
+          "easy": "vane raṇe śatru-jalāgni-madhye yadṛcchayā-patsu mahā-bhayeṣu",
+          "words": [
+            {
+              "form": "vane",
+              "parts": [
+                "vane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the forest",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇe",
+              "parts": [
+                "raṇe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "śatrujalāgnimadhye",
+              "parts": [
+                "śatru",
+                "jala",
+                "agni",
+                "madhye"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "amid enemies, water or fire",
+              "confidence": "high"
+            },
+            {
+              "form": "yadṛcchayā",
+              "parts": [
+                "yadṛcchayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by chance, unexpectedly",
+              "confidence": "high"
+            },
+            {
+              "form": "āpatsu",
+              "parts": [
+                "āpatsu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "in misfortunes",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābhayeṣu",
+              "parts": [
+                "mahā",
+                "bhayeṣu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "in great dangers",
+              "confidence": "medium",
+              "note": "It can stand alone, as here, or describe āpatsu.",
+              "alternatives": [
+                "\"in misfortunes that bring great fear\""
+              ]
+            }
+          ]
+        },
+        {
+          "printed": "idaṃ paṭhan stotramanākulātmā sukhī bhavet tatkṛtasarvarakṣaḥ",
+          "easy": "idaṃ paṭhan stotra-manāku-lātmā sukhī bhavet tatkṛta-sarva-rakṣaḥ",
+          "words": [
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhan",
+              "parts": [
+                "paṭhan"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "reciting",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "anākulātmā",
+              "parts": [
+                "anākula",
+                "ātmā"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "one whose mind is untroubled",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhī",
+              "parts": [
+                "sukhī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "will be, may be",
+              "confidence": "high"
+            },
+            {
+              "form": "tatkṛtasarvarakṣaḥ",
+              "parts": [
+                "tat",
+                "kṛta",
+                "sarva",
+                "rakṣaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "one whose full protection is brought about by that",
+              "confidence": "medium",
+              "note": "tat, \"that\", may point to the hymn, to the five weapons or to Hari."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

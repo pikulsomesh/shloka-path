@@ -1,0 +1,1783 @@
+{
+  "section": "closing",
+  "title": "Closing verses",
+  "verses": [
+    {
+      "id": "vsn-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "arjuna uvāca",
+        "easy": "arjuna uvāca",
+        "words": [
+          {
+            "form": "arjunaḥ",
+            "parts": ["arjunaḥ"],
+            "at": [0],
+            "meaning": "Arjuna",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "padmapatraviśālākṣa padmanābha surottama",
+          "easy": "padma-patra-viśālākṣa padmanābha surottama",
+          "words": [
+            {
+              "form": "padmapatraviśālākṣa",
+              "parts": ["padma", "patra", "viśāla", "akṣa"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "O you with eyes wide as lotus petals",
+              "confidence": "high",
+              "note": "akṣi, eye, becomes akṣa at the end of this compound"
+            },
+            {
+              "form": "padmanābha",
+              "parts": ["padma", "nābha"],
+              "at": [1],
+              "meaning": "O lotus-navelled one",
+              "confidence": "high"
+            },
+            {
+              "form": "surottama",
+              "parts": ["sura", "uttama"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "O highest of the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaktānāmanuraktānāṃ trātā bhava janārdana",
+          "easy": "bhaktānā-manu-raktānāṃ trātā bhava janārdana",
+          "words": [
+            {
+              "form": "bhaktānām",
+              "parts": ["bhaktānām"],
+              "at": [0],
+              "meaning": "of devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "anuraktānām",
+              "parts": ["anuraktānām"],
+              "at": [0],
+              "meaning": "of the loving",
+              "confidence": "high"
+            },
+            {
+              "form": "trātā",
+              "parts": ["trātā"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "protector",
+              "confidence": "high"
+            },
+            {
+              "form": "bhava",
+              "parts": ["bhava"],
+              "at": [2],
+              "meaning": "be",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdana",
+              "parts": ["jana", "ardana"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "meaning": "O Janārdana",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-2",
+      "section": "closing",
+      "number": 2,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "śrībhagavānuvāca",
+        "easy": "śrībhagavā-nuvāca",
+        "words": [
+          {
+            "form": "śrībhagavān",
+            "parts": ["śrī", "bhagavān"],
+            "at": [0],
+            "meaning": "the blessed Lord",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [0],
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "yo māṃ nāmasahasreṇa stotumicchati pāṇḍava",
+          "easy": "yo māṃ nāma-sahasreṇa stotu-micchati pāṇḍava",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": ["yaḥ"],
+              "at": [0],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": ["mām"],
+              "at": [1],
+              "join": "aḥ before m becomes o",
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmasahasreṇa",
+              "parts": ["nāma", "sahasreṇa"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "with a thousand names",
+              "confidence": "high"
+            },
+            {
+              "form": "stotum",
+              "parts": ["stotum"],
+              "at": [3],
+              "meaning": "to praise",
+              "confidence": "high"
+            },
+            {
+              "form": "icchati",
+              "parts": ["icchati"],
+              "at": [3],
+              "meaning": "wishes",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍava",
+              "parts": ["pāṇḍava"],
+              "at": [4],
+              "meaning": "O son of Pāṇḍu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "so’hamekena ślokena stuta eva na saṃśayaḥ",
+          "easy": "so’ha-mekena ślokena stuta eva na saṃśayaḥ",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": ["saḥ"],
+              "at": [0],
+              "meaning": "he, that one",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [0],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "ekena",
+              "parts": ["ekena"],
+              "at": [0],
+              "meaning": "by one",
+              "confidence": "high"
+            },
+            {
+              "form": "ślokena",
+              "parts": ["ślokena"],
+              "at": [1],
+              "meaning": "verse",
+              "confidence": "high"
+            },
+            {
+              "form": "stutaḥ",
+              "parts": ["stutaḥ"],
+              "at": [2],
+              "meaning": "praised",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [3],
+              "join": "ḥ drops before e",
+              "meaning": "indeed, only",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [4],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃśayaḥ",
+              "parts": ["saṃśayaḥ"],
+              "at": [5],
+              "meaning": "doubt",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-2-refrain",
+      "section": "closing",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "stuta eva na saṃśaya oṃ nama iti",
+          "easy": "stuta eva na saṃśaya oṃ nama iti",
+          "words": [
+            {
+              "form": "stutaḥ",
+              "parts": ["stutaḥ"],
+              "at": [0],
+              "meaning": "praised",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [1],
+              "join": "ḥ drops before e",
+              "meaning": "indeed, only",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [2],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃśayaḥ",
+              "parts": ["saṃśayaḥ"],
+              "at": [3],
+              "meaning": "doubt",
+              "confidence": "high"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [4],
+              "join": "ḥ drops before o",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [5],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [6],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-3",
+      "section": "closing",
+      "number": 3,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "vyāsa uvāca",
+        "easy": "vyāsa uvāca",
+        "words": [
+          {
+            "form": "vyāsaḥ",
+            "parts": ["vyāsaḥ"],
+            "at": [0],
+            "meaning": "Vyāsa",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "vāsanādvāsudevasya vāsitaṃ te jagattrayam",
+          "easy": "vāsanād-vāsu-devasya vāsitaṃ te jagattrayam",
+          "words": [
+            {
+              "form": "vāsanāt",
+              "parts": ["vāsanāt"],
+              "at": [0],
+              "meaning": "because of the indwelling",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsudevasya",
+              "parts": ["vāsudevasya"],
+              "at": [0],
+              "join": "t before v becomes d",
+              "meaning": "of Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsitam",
+              "parts": ["vāsitam"],
+              "at": [1],
+              "meaning": "is pervaded",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [2],
+              "join": "m before t becomes ṃ",
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "jagattrayam",
+              "parts": ["jagat", "trayam"],
+              "at": [3],
+              "meaning": "the three worlds",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "vāsanādvāsudevasya vāsitaṃ bhuvanatrayam",
+              "note": "bhuvanatrayam, \"the three worlds\", for te jagattrayam, which has the same sense with te, \"of you\"."
+            }
+          ]
+        },
+        {
+          "printed": "sarvabhūtanivāso’si vāsudeva namo’stu te",
+          "easy": "sarva-bhūta-nivāso’si vāsudeva namo’stu te",
+          "words": [
+            {
+              "form": "sarvabhūtanivāsaḥ",
+              "parts": ["sarva", "bhūta", "nivāsaḥ"],
+              "at": [0],
+              "meaning": "the dwelling of all beings",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": ["asi"],
+              "at": [0],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "you are",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsudeva",
+              "parts": ["vāsudeva"],
+              "at": [1],
+              "meaning": "O Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [2],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": ["astu"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [3],
+              "meaning": "they",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-3-refrain",
+      "section": "closing",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīvāsudeva namo’stu ta oṃ nama iti",
+          "easy": "śrīvāsu-deva namo’stu ta oṃ nama iti",
+          "words": [
+            {
+              "form": "śrīvāsudeva",
+              "parts": ["śrī", "vāsudeva"],
+              "at": [0],
+              "meaning": "O glorious Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [1],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": ["astu"],
+              "at": [1],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [2],
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [3],
+              "join": "e before o becomes a",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high",
+              "note": "te loses its final e to a before oṃ"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [4],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [5],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-4",
+      "section": "closing",
+      "number": 4,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "pārvatyuvāca",
+        "easy": "pārvat-yuvāca",
+        "words": [
+          {
+            "form": "pārvatī",
+            "parts": ["pārvatī"],
+            "at": [0],
+            "meaning": "Pārvatī",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [0],
+            "join": "ī + u becomes yu",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "kenopāyena laghunā viṣṇornāmasahasrakam",
+          "easy": "keno-pāyena laghunā viṣṇor-nāma-sahasrakam",
+          "words": [
+            {
+              "form": "kena",
+              "parts": ["kena"],
+              "at": [0],
+              "meaning": "by what",
+              "confidence": "high"
+            },
+            {
+              "form": "upāyena",
+              "parts": ["upāyena"],
+              "at": [0],
+              "join": "a + u becomes o",
+              "meaning": "means",
+              "confidence": "high"
+            },
+            {
+              "form": "laghunā",
+              "parts": ["laghunā"],
+              "at": [1],
+              "meaning": "easy, light",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇoḥ",
+              "parts": ["viṣṇoḥ"],
+              "at": [2],
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmasahasrakam",
+              "parts": ["nāma", "sahasrakam"],
+              "at": [2],
+              "join": "ḥ before n becomes r",
+              "meaning": "the thousand names",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṭhyate paṇḍitairnityaṃ śrotumicchāmyahaṃ prabho",
+          "easy": "paṭhyate paṇḍitair-nityaṃ śrotu-micchāmyahaṃ prabho",
+          "words": [
+            {
+              "form": "paṭhyate",
+              "parts": ["paṭhyate"],
+              "at": [0],
+              "meaning": "is recited",
+              "confidence": "high"
+            },
+            {
+              "form": "paṇḍitaiḥ",
+              "parts": ["paṇḍitaiḥ"],
+              "at": [1],
+              "meaning": "by the learned",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": ["nityam"],
+              "at": [1],
+              "join": "ḥ before n becomes r",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "śrotum",
+              "parts": ["śrotum"],
+              "at": [2],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to hear",
+              "confidence": "high"
+            },
+            {
+              "form": "icchāmi",
+              "parts": ["icchāmi"],
+              "at": [2],
+              "meaning": "I wish",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [2],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": ["prabho"],
+              "at": [3],
+              "join": "m before p becomes ṃ",
+              "meaning": "O Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-5",
+      "section": "closing",
+      "number": 5,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "īśvara uvāca",
+        "easy": "īśvara uvāca",
+        "words": [
+          {
+            "form": "īśvaraḥ",
+            "parts": ["īśvaraḥ"],
+            "at": [0],
+            "meaning": "Īśvara, Śiva",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "śrīrāma rāma rāmeti rame rāme manorame",
+          "easy": "śrīrāma rāma rāmeti rame rāme manorame",
+          "words": [
+            {
+              "form": "śrīrāma",
+              "parts": ["śrī", "rāma"],
+              "at": [0],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": ["rāma"],
+              "at": [1],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": ["rāma"],
+              "at": [2],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "join": "a + i becomes e",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "rame",
+              "parts": ["rame"],
+              "at": [3],
+              "meaning": "I delight",
+              "confidence": "high",
+              "note": "the verb I delight, not a form of the name rāma"
+            },
+            {
+              "form": "rāme",
+              "parts": ["rāme"],
+              "at": [4],
+              "meaning": "in Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "manorame",
+              "parts": ["manas", "rame"],
+              "at": [5],
+              "inside": ["as before r becomes o"],
+              "meaning": "who delights the mind",
+              "confidence": "medium",
+              "note": "taken with rāme, in delightful Rāma; it can also be a call to Pārvatī, O lovely one, as the form is the same"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "rāmarāmeti rāmeti rame rāme manorame",
+              "note": "The name is said as \"Rāma Rāma, Rāma\", without the opening śrī."
+            }
+          ]
+        },
+        {
+          "printed": "sahasranāmatattulyaṃ rāmanāma varānane",
+          "easy": "sahasra-nāma-tattulyaṃ rāmanāma varānane",
+          "words": [
+            {
+              "form": "sahasranāma",
+              "parts": ["sahasra", "nāma"],
+              "at": [0],
+              "meaning": "the thousand names",
+              "confidence": "medium",
+              "note": "taken as two words, \"the thousand names, equal to that\"; it could also be one compound, \"equal to the thousand names\""
+            },
+            {
+              "form": "tattulyam",
+              "parts": ["tat", "tulyam"],
+              "at": [0],
+              "meaning": "equal to that",
+              "confidence": "medium",
+              "note": "equal to that; if the line is one compound, this is its second half"
+            },
+            {
+              "form": "rāmanāma",
+              "parts": ["rāma", "nāma"],
+              "at": [1],
+              "join": "m before r becomes ṃ",
+              "meaning": "the name of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "varānane",
+              "parts": ["vara", "ānane"],
+              "at": [2],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "O fair-faced one",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-5-refrain",
+      "section": "closing",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīrāmanāma varānana oṃ nama iti",
+          "easy": "śrīrāma-nāma varānana oṃ nama iti",
+          "words": [
+            {
+              "form": "śrīrāmanāma",
+              "parts": ["śrī", "rāma", "nāma"],
+              "at": [0],
+              "meaning": "the name of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "varānane",
+              "parts": ["vara", "ānane"],
+              "at": [1],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "O fair-faced one",
+              "confidence": "high"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [2],
+              "join": "e before o becomes a",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high",
+              "note": "varānane loses its final e to a before oṃ"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [3],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [4],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-6",
+      "section": "closing",
+      "number": 6,
+      "metre": "vamshastha",
+      "speaker": {
+        "printed": "brahmovāca",
+        "easy": "brahmovāca",
+        "words": [
+          {
+            "form": "brahmā",
+            "parts": ["brahmā"],
+            "at": [0],
+            "meaning": "Brahmā",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [0],
+            "join": "ā + u becomes o",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "namo’stvanantāya sahasramūrtaye",
+          "easy": "namo’stva-nantāya sahasra-mūrtaye",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [0],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": ["astu"],
+              "at": [0],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "anantāya",
+              "parts": ["anantāya"],
+              "at": [0],
+              "join": "u + a becomes va",
+              "meaning": "to the endless one",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasramūrtaye",
+              "parts": ["sahasra", "mūrtaye"],
+              "at": [1],
+              "meaning": "of a thousand forms",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sahasrapādākṣiśirorubāhave",
+          "easy": "sahasra-pādākṣi-śiroru-bāhave",
+          "words": [
+            {
+              "form": "sahasrapādākṣiśirorubāhave",
+              "parts": ["sahasra", "pāda", "akṣi", "śiras", "ūru", "bāhave"],
+              "at": [0],
+              "inside": ["a + a becomes ā", "as + ū becomes o (irregular)"],
+              "meaning": "with a thousand feet, eyes, heads, thighs and arms",
+              "confidence": "medium",
+              "note": "read as feet, eyes, heads, thighs, arms; uru, broad, with arms is also possible as the joined vowel hides the length; śiras + ūru giving śiroru is irregular"
+            }
+          ]
+        },
+        {
+          "printed": "sahasranāmne puruṣāya śāśvate",
+          "easy": "sahasra-nāmne puruṣāya śāśvate",
+          "words": [
+            {
+              "form": "sahasranāmne",
+              "parts": ["sahasra", "nāmne"],
+              "at": [0],
+              "meaning": "of a thousand names",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣāya",
+              "parts": ["puruṣāya"],
+              "at": [1],
+              "meaning": "to the Person",
+              "confidence": "high"
+            },
+            {
+              "form": "śāśvate",
+              "parts": ["śāśvate"],
+              "at": [2],
+              "meaning": "everlasting",
+              "confidence": "medium",
+              "note": "looks like a locative, \"in the everlasting\"; usually understood with puruṣāya as \"to the everlasting\", for which the regular form is śāśvatāya"
+            }
+          ]
+        },
+        {
+          "printed": "sahasrakoṭīyugadhāriṇe namaḥ",
+          "easy": "sahasra-koṭī-yuga-dhāriṇe namaḥ",
+          "words": [
+            {
+              "form": "sahasrakoṭīyugadhāriṇe",
+              "parts": ["sahasra", "koṭī", "yuga", "dhāriṇe"],
+              "at": [0],
+              "meaning": "who upholds thousands of crores of ages",
+              "confidence": "high",
+              "note": "koṭī is a variant of the more common koṭi"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [1],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "sahasrakoṭiyugadhāriṇe namaḥ",
+              "note": "The usual short koṭi for koṭī. The PDF's long ī is the one that fits the metre."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-6-refrain",
+      "section": "closing",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "sahasrakoṭīyugadhāriṇa oṃ nama iti",
+          "easy": "sahasra-koṭī-yuga-dhāriṇa oṃ nama iti",
+          "words": [
+            {
+              "form": "sahasrakoṭīyugadhāriṇe",
+              "parts": ["sahasra", "koṭī", "yuga", "dhāriṇe"],
+              "at": [0],
+              "meaning": "who upholds thousands of crores of ages",
+              "confidence": "high",
+              "note": "koṭī is a variant of the more common koṭi"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [1],
+              "join": "e before o becomes a",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high",
+              "note": "dhāriṇe loses its final e to a before oṃ"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-7",
+      "section": "closing",
+      "number": 7,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "sañjaya uvāca",
+        "easy": "sañjaya uvāca",
+        "words": [
+          {
+            "form": "sañjayaḥ",
+            "parts": ["sañjayaḥ"],
+            "at": [0],
+            "meaning": "Sañjaya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ",
+          "easy": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ",
+          "words": [
+            {
+              "form": "yatra",
+              "parts": ["yatra"],
+              "at": [0],
+              "meaning": "where",
+              "confidence": "high"
+            },
+            {
+              "form": "yogeśvaraḥ",
+              "parts": ["yoga", "īśvaraḥ"],
+              "at": [1],
+              "inside": ["a + ī becomes e"],
+              "meaning": "Lord of yoga",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇaḥ",
+              "parts": ["kṛṣṇaḥ"],
+              "at": [2],
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "yatra",
+              "parts": ["yatra"],
+              "at": [3],
+              "join": "aḥ before y becomes o",
+              "meaning": "where",
+              "confidence": "high"
+            },
+            {
+              "form": "pārthaḥ",
+              "parts": ["pārthaḥ"],
+              "at": [4],
+              "meaning": "son of Pṛthā, Arjuna",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanurdharaḥ",
+              "parts": ["dhanus", "dharaḥ"],
+              "at": [5],
+              "inside": ["s before dh becomes r"],
+              "join": "aḥ before dh becomes o",
+              "meaning": "the archer",
+              "confidence": "high",
+              "note": "dhanus becomes dhanur before dh"
+            }
+          ]
+        },
+        {
+          "printed": "tatra śrīrvijayo bhūtirdhruvā nītirmatirmama",
+          "easy": "tatra śrīr-vijayo bhūtir-dhruvā nītir-matir-mama",
+          "words": [
+            {
+              "form": "tatra",
+              "parts": ["tatra"],
+              "at": [0],
+              "meaning": "there",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīḥ",
+              "parts": ["śrīḥ"],
+              "at": [1],
+              "meaning": "fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayaḥ",
+              "parts": ["vijayaḥ"],
+              "at": [1],
+              "join": "ḥ before v becomes r",
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtiḥ",
+              "parts": ["bhūtiḥ"],
+              "at": [2],
+              "join": "aḥ before bh becomes o",
+              "meaning": "prosperity",
+              "confidence": "high"
+            },
+            {
+              "form": "dhruvā",
+              "parts": ["dhruvā"],
+              "at": [2],
+              "join": "ḥ before dh becomes r",
+              "meaning": "firm, certain",
+              "confidence": "high"
+            },
+            {
+              "form": "nītiḥ",
+              "parts": ["nītiḥ"],
+              "at": [3],
+              "meaning": "right conduct",
+              "confidence": "high"
+            },
+            {
+              "form": "matiḥ",
+              "parts": ["matiḥ"],
+              "at": [3],
+              "join": "ḥ before m becomes r",
+              "meaning": "thought",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": ["mama"],
+              "at": [3],
+              "join": "ḥ before m becomes r",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-8",
+      "section": "closing",
+      "number": 8,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "śrībhagavānuvāca",
+        "easy": "śrībhagavā-nuvāca",
+        "words": [
+          {
+            "form": "śrībhagavān",
+            "parts": ["śrī", "bhagavān"],
+            "at": [0],
+            "meaning": "the blessed Lord",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [0],
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "printed": "ananyāścintayanto māṃ ye janāḥ paryupāsate",
+          "easy": "ananyāś-cintayanto māṃ ye janāḥ paryu-pāsate",
+          "words": [
+            {
+              "form": "ananyāḥ",
+              "parts": ["ananyāḥ"],
+              "at": [0],
+              "meaning": "thinking of no other",
+              "confidence": "high"
+            },
+            {
+              "form": "cintayantaḥ",
+              "parts": ["cintayantaḥ"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "contemplating",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": ["mām"],
+              "at": [1],
+              "join": "aḥ before m becomes o",
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": ["ye"],
+              "at": [2],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "janāḥ",
+              "parts": ["janāḥ"],
+              "at": [3],
+              "meaning": "people",
+              "confidence": "high"
+            },
+            {
+              "form": "paryupāsate",
+              "parts": ["paryupāsate"],
+              "at": [4],
+              "meaning": "worship",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "teṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham",
+          "easy": "teṣāṃ nityābhi-yuktānāṃ yoga-kṣemaṃ vahāmyaham",
+          "words": [
+            {
+              "form": "teṣām",
+              "parts": ["teṣām"],
+              "at": [0],
+              "meaning": "of them, for them",
+              "confidence": "high"
+            },
+            {
+              "form": "nityābhiyuktānām",
+              "parts": ["nitya", "abhiyuktānām"],
+              "at": [1],
+              "inside": ["a + a becomes ā"],
+              "join": "m before n becomes ṃ",
+              "meaning": "always devoted",
+              "confidence": "high"
+            },
+            {
+              "form": "yogakṣemam",
+              "parts": ["yoga", "kṣemam"],
+              "at": [2],
+              "join": "m before y becomes ṃ",
+              "meaning": "gain and safekeeping",
+              "confidence": "high"
+            },
+            {
+              "form": "vahāmi",
+              "parts": ["vahāmi"],
+              "at": [3],
+              "join": "m before v becomes ṃ",
+              "meaning": "I carry",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [3],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-9",
+      "section": "closing",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām",
+          "easy": "pari-trāṇāya sādhūnāṃ vināśāya ca duṣkṛtām",
+          "words": [
+            {
+              "form": "paritrāṇāya",
+              "parts": ["paritrāṇāya"],
+              "at": [0],
+              "meaning": "to protect",
+              "confidence": "high"
+            },
+            {
+              "form": "sādhūnām",
+              "parts": ["sādhūnām"],
+              "at": [1],
+              "meaning": "of the good",
+              "confidence": "high"
+            },
+            {
+              "form": "vināśāya",
+              "parts": ["vināśāya"],
+              "at": [2],
+              "join": "m before v becomes ṃ",
+              "meaning": "to destroy",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣkṛtām",
+              "parts": ["dus", "kṛtām"],
+              "at": [4],
+              "inside": ["s before k becomes ṣ"],
+              "meaning": "of those who do evil",
+              "confidence": "high",
+              "note": "of evildoers; dus becomes duṣ before k"
+            }
+          ]
+        },
+        {
+          "printed": "dharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge",
+          "easy": "dharma-saṃsthāpa-nārthāya saṃbhavāmi yuge yuge",
+          "words": [
+            {
+              "form": "dharmasaṃsthāpanārthāya",
+              "parts": ["dharma", "saṃsthāpana", "arthāya"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "to establish dharma firmly",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃbhavāmi",
+              "parts": ["saṃbhavāmi"],
+              "at": [1],
+              "meaning": "I come into being",
+              "confidence": "high"
+            },
+            {
+              "form": "yuge",
+              "parts": ["yuge"],
+              "at": [2],
+              "meaning": "in age after age",
+              "confidence": "high"
+            },
+            {
+              "form": "yuge",
+              "parts": ["yuge"],
+              "at": [3],
+              "meaning": "in age after age",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-10",
+      "section": "closing",
+      "number": 10,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "ārtā viṣaṇṇāḥ śithilāśca bhītāḥ",
+          "easy": "ārtā viṣaṇṇāḥ śithilāśca bhītāḥ",
+          "words": [
+            {
+              "form": "ārtāḥ",
+              "parts": ["ārtāḥ"],
+              "at": [0],
+              "meaning": "the suffering",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣaṇṇāḥ",
+              "parts": ["viṣaṇṇāḥ"],
+              "at": [1],
+              "join": "ḥ drops before v",
+              "meaning": "the dejected",
+              "confidence": "high"
+            },
+            {
+              "form": "śithilāḥ",
+              "parts": ["śithilāḥ"],
+              "at": [2],
+              "meaning": "the weakened",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bhītāḥ",
+              "parts": ["bhītāḥ"],
+              "at": [3],
+              "meaning": "the frightened",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ghoreṣu ca vyādhiṣu vartamānāḥ",
+          "easy": "ghoreṣu ca vyādhiṣu vartamānāḥ",
+          "words": [
+            {
+              "form": "ghoreṣu",
+              "parts": ["ghoreṣu"],
+              "at": [0],
+              "meaning": "in terrible",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vyādhiṣu",
+              "parts": ["vyādhiṣu"],
+              "at": [2],
+              "meaning": "illnesses",
+              "confidence": "high"
+            },
+            {
+              "form": "vartamānāḥ",
+              "parts": ["vartamānāḥ"],
+              "at": [3],
+              "meaning": "those who are in",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṅkīrtya nārāyaṇaśabdamātraṃ",
+          "easy": "saṅkīrtya nārāyaṇa-śabda-mātraṃ",
+          "words": [
+            {
+              "form": "saṅkīrtya",
+              "parts": ["saṅkīrtya"],
+              "at": [0],
+              "meaning": "having sung aloud",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇaśabdamātram",
+              "parts": ["nārāyaṇa", "śabda", "mātram"],
+              "at": [1],
+              "meaning": "just the word Nārāyaṇa",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vimuktaduḥkhāḥ sukhino bhavanti",
+          "easy": "vimukta-duḥkhāḥ sukhino bhavanti",
+          "words": [
+            {
+              "form": "vimuktaduḥkhāḥ",
+              "parts": ["vimukta", "duḥkhāḥ"],
+              "at": [0],
+              "meaning": "freed from sorrow",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhinaḥ",
+              "parts": ["sukhinaḥ"],
+              "at": [1],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavanti",
+              "parts": ["bhavanti"],
+              "at": [2],
+              "join": "aḥ before bh becomes o",
+              "meaning": "come to be",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "vimuktaduḥkhāḥ sukhino bhavantu",
+              "note": "bhavantu, \"may they become\", for bhavanti, \"they become\"."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-11",
+      "section": "closing",
+      "number": 11,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "kāyena vācā manasendriyairvā",
+          "easy": "kāyena vācā manasen-driyairvā",
+          "words": [
+            {
+              "form": "kāyena",
+              "parts": ["kāyena"],
+              "at": [0],
+              "meaning": "with the body",
+              "confidence": "high"
+            },
+            {
+              "form": "vācā",
+              "parts": ["vācā"],
+              "at": [1],
+              "meaning": "with speech",
+              "confidence": "high"
+            },
+            {
+              "form": "manasā",
+              "parts": ["manasā"],
+              "at": [2],
+              "meaning": "with the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "indriyaiḥ",
+              "parts": ["indriyaiḥ"],
+              "at": [2],
+              "join": "ā + i becomes e",
+              "meaning": "with the senses",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": ["vā"],
+              "at": [2],
+              "join": "ḥ before v becomes r",
+              "meaning": "or",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "buddhyā’’tmanā vā prakṛteḥ svabhāvāt",
+          "easy": "buddhyā’’tmanā vā prakṛteḥ svabhāvāt",
+          "words": [
+            {
+              "form": "buddhyā",
+              "parts": ["buddhyā"],
+              "at": [0],
+              "meaning": "with the intellect",
+              "confidence": "high"
+            },
+            {
+              "form": "ātmanā",
+              "parts": ["ātmanā"],
+              "at": [0],
+              "join": "ā + ā becomes ā",
+              "meaning": "with the self",
+              "confidence": "high",
+              "note": "the double ’’ marks the ā of ātmanā merged into the ā before it"
+            },
+            {
+              "form": "vā",
+              "parts": ["vā"],
+              "at": [1],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "prakṛteḥ",
+              "parts": ["prakṛteḥ"],
+              "at": [2],
+              "meaning": "of nature",
+              "confidence": "high"
+            },
+            {
+              "form": "svabhāvāt",
+              "parts": ["sva", "bhāvāt"],
+              "at": [3],
+              "meaning": "from the innate tendency",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "buddhyātmanā vā prakṛtisvabhāvāt",
+              "note": "prakṛtisvabhāvāt is one compound, for the two words prakṛteḥ svabhāvāt. The sense is the same."
+            }
+          ]
+        },
+        {
+          "printed": "karomi yadyat sakalaṃ parasmai",
+          "easy": "karomi yadyat sakalaṃ parasmai",
+          "words": [
+            {
+              "form": "karomi",
+              "parts": ["karomi"],
+              "at": [0],
+              "meaning": "I do",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": ["yat"],
+              "at": [1],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": ["yat"],
+              "at": [1],
+              "join": "t before y becomes d",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalam",
+              "parts": ["sakalam"],
+              "at": [2],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "parasmai",
+              "parts": ["parasmai"],
+              "at": [3],
+              "join": "m before p becomes ṃ",
+              "meaning": "to the Supreme",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nārāyaṇāyeti samarpayāmi",
+          "easy": "nārāyaṇā-yeti samar-payāmi",
+          "words": [
+            {
+              "form": "nārāyaṇāya",
+              "parts": ["nārāyaṇāya"],
+              "at": [0],
+              "meaning": "to Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [0],
+              "join": "a + i becomes e",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "samarpayāmi",
+              "parts": ["samarpayāmi"],
+              "at": [1],
+              "meaning": "I offer",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-closing-colophon",
+      "section": "closing",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "iti śrīviṣṇusahasranāmastotraṃ samāptam",
+          "easy": "iti śrīviṣṇu-sahasra-nāma-stotraṃ samāptam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [0],
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīviṣṇusahasranāmastotram",
+              "parts": ["śrī", "viṣṇu", "sahasra", "nāma", "stotram"],
+              "at": [1],
+              "meaning": "the hymn of the thousand names of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "samāptam",
+              "parts": ["samāptam"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "is complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

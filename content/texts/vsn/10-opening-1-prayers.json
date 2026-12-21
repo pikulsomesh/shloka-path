@@ -1,0 +1,592 @@
+{
+  "section": "prayers",
+  "title": "Opening prayers",
+  "verses": [
+    {
+      "id": "vsn-prayers-1",
+      "section": "prayers",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam",
+          "easy": "śuklāmbara-dharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam",
+          "words": [
+            {
+              "form": "śuklāmbaradharam",
+              "parts": ["śukla", "ambara", "dharam"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "wearing white clothes",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇum",
+              "parts": ["viṣṇum"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśivarṇam",
+              "parts": ["śaśi", "varṇam"],
+              "at": [2],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with the colour of the moon",
+              "confidence": "high",
+              "note": "stem śaśin loses its n inside the compound"
+            },
+            {
+              "form": "caturbhujam",
+              "parts": ["catur", "bhujam"],
+              "at": [3],
+              "join": "m before c becomes ṃ",
+              "meaning": "four-armed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prasannavadanaṃ dhyāyet sarvavighnopaśāntaye",
+          "easy": "prasanna-vadanaṃ dhyāyet sarva-vighno-paśāntaye",
+          "words": [
+            {
+              "form": "prasannavadanam",
+              "parts": ["prasanna", "vadanam"],
+              "at": [0],
+              "meaning": "with a gracious face",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyāyet",
+              "parts": ["dhyāyet"],
+              "at": [1],
+              "join": "m before dh becomes ṃ",
+              "meaning": "one should meditate on",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvavighnopaśāntaye",
+              "parts": ["sarva", "vighna", "upaśāntaye"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "to calm every obstacle",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-2",
+      "section": "prayers",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yasya dviradavaktrādyāḥ pāriṣadyāḥ paraḥśatam",
+          "easy": "yasya dvirada-vaktrādyāḥ pāriṣadyāḥ paraḥśatam",
+          "words": [
+            {
+              "form": "yasya",
+              "parts": ["yasya"],
+              "at": [0],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "dviradavaktrādyāḥ",
+              "parts": ["dvirada", "vaktra", "ādyāḥ"],
+              "at": [1],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "led by the elephant-faced one",
+              "confidence": "high",
+              "note": "dvirada, two-tusked, is the elephant; the leader meant is the elephant-faced one"
+            },
+            {
+              "form": "pāriṣadyāḥ",
+              "parts": ["pāriṣadyāḥ"],
+              "at": [2],
+              "meaning": "attendants",
+              "confidence": "high"
+            },
+            {
+              "form": "paraḥśatam",
+              "parts": ["paraḥ", "śatam"],
+              "at": [3],
+              "meaning": "more than a hundred",
+              "confidence": "high",
+              "note": "more than a hundred; one word, though paraḥ keeps its ḥ inside it"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "yasya dviradavaktrādyāḥ pāriṣadyāḥ paraḥ śatam",
+              "note": "The same word, printed apart. The PDF joins it with ś, as paraśśatam."
+            }
+          ]
+        },
+        {
+          "printed": "vighnaṃ nighnanti satataṃ viṣvaksenaṃ tamāśraye",
+          "easy": "vighnaṃ nighnanti satataṃ viṣvaksenaṃ tamāśraye",
+          "words": [
+            {
+              "form": "vighnam",
+              "parts": ["vighnam"],
+              "at": [0],
+              "meaning": "obstacle",
+              "confidence": "high"
+            },
+            {
+              "form": "nighnanti",
+              "parts": ["nighnanti"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "they destroy",
+              "confidence": "high"
+            },
+            {
+              "form": "satatam",
+              "parts": ["satatam"],
+              "at": [2],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣvaksenam",
+              "parts": ["viṣvak", "senam"],
+              "at": [3],
+              "join": "m before v becomes ṃ",
+              "meaning": "Viṣvaksena, commander of Viṣṇu's hosts",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": ["tam"],
+              "at": [4],
+              "join": "m before t becomes ṃ",
+              "meaning": "him, that one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": ["āśraye"],
+              "at": [4],
+              "meaning": "I take refuge in",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-3",
+      "section": "prayers",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vyāsaṃ vasiṣṭhanaptāraṃ śakteḥ pautramakalmaṣam",
+          "easy": "vyāsaṃ vasiṣṭha-naptāraṃ śakteḥ pautra-makalmaṣam",
+          "words": [
+            {
+              "form": "vyāsam",
+              "parts": ["vyāsam"],
+              "at": [0],
+              "meaning": "Vyāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "vasiṣṭhanaptāram",
+              "parts": ["vasiṣṭha", "naptāram"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "great-grandson of Vasiṣṭha",
+              "confidence": "high"
+            },
+            {
+              "form": "śakteḥ",
+              "parts": ["śakteḥ"],
+              "at": [2],
+              "join": "m before ś becomes ṃ",
+              "meaning": "of Śakti, Vasiṣṭha's son",
+              "confidence": "high"
+            },
+            {
+              "form": "pautram",
+              "parts": ["pautram"],
+              "at": [3],
+              "meaning": "grandson",
+              "confidence": "high"
+            },
+            {
+              "form": "akalmaṣam",
+              "parts": ["akalmaṣam"],
+              "at": [3],
+              "meaning": "without stain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "parāśarātmajaṃ vande śukatātaṃ taponidhim",
+          "easy": "parāśa-rātmajaṃ vande śukatātaṃ taponidhim",
+          "words": [
+            {
+              "form": "parāśarātmajam",
+              "parts": ["parāśara", "ātmajam"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "son of Parāśara",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": ["vande"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "śukatātam",
+              "parts": ["śuka", "tātam"],
+              "at": [2],
+              "meaning": "father of Śuka",
+              "confidence": "high"
+            },
+            {
+              "form": "taponidhim",
+              "parts": ["tapas", "nidhim"],
+              "at": [3],
+              "inside": ["as before n becomes o"],
+              "join": "m before t becomes ṃ",
+              "meaning": "treasury of austerity",
+              "confidence": "high",
+              "note": "tapas becomes tapo before n"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-4",
+      "section": "prayers",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vyāsāya viṣṇurūpāya vyāsarūpāya viṣṇave",
+          "easy": "vyāsāya viṣṇu-rūpāya vyāsa-rūpāya viṣṇave",
+          "words": [
+            {
+              "form": "vyāsāya",
+              "parts": ["vyāsāya"],
+              "at": [0],
+              "meaning": "to Vyāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇurūpāya",
+              "parts": ["viṣṇu", "rūpāya"],
+              "at": [1],
+              "meaning": "whose form is Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāsarūpāya",
+              "parts": ["vyāsa", "rūpāya"],
+              "at": [2],
+              "meaning": "whose form is Vyāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇave",
+              "parts": ["viṣṇave"],
+              "at": [3],
+              "meaning": "to Viṣṇu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namo vai brahmanidhaye vāsiṣṭhāya namo namaḥ",
+          "easy": "namo vai brahma-nidhaye vāsiṣṭhāya namo namaḥ",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [0],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": ["vai"],
+              "at": [1],
+              "join": "aḥ before v becomes o",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmanidhaye",
+              "parts": ["brahma", "nidhaye"],
+              "at": [2],
+              "meaning": "to the treasury of the Veda",
+              "confidence": "high",
+              "note": "stem brahman loses its n inside the compound"
+            },
+            {
+              "form": "vāsiṣṭhāya",
+              "parts": ["vāsiṣṭhāya"],
+              "at": [3],
+              "meaning": "to the descendant of Vasiṣṭha",
+              "confidence": "high",
+              "note": "descendant of Vasiṣṭha, with long first ā"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [4],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [5],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-5",
+      "section": "prayers",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "avikārāya śuddhāya nityāya paramātmane",
+          "easy": "avi-kārāya śuddhāya nityāya para-mātmane",
+          "words": [
+            {
+              "form": "avikārāya",
+              "parts": ["avikārāya"],
+              "at": [0],
+              "meaning": "to the changeless one",
+              "confidence": "high"
+            },
+            {
+              "form": "śuddhāya",
+              "parts": ["śuddhāya"],
+              "at": [1],
+              "meaning": "to the pure one",
+              "confidence": "high"
+            },
+            {
+              "form": "nityāya",
+              "parts": ["nityāya"],
+              "at": [2],
+              "meaning": "to the eternal one",
+              "confidence": "high"
+            },
+            {
+              "form": "paramātmane",
+              "parts": ["parama", "ātmane"],
+              "at": [3],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "to the supreme Self",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadaikarūparūpāya viṣṇave sarvajiṣṇave",
+          "easy": "sadaika-rūpa-rūpāya viṣṇave sarva-jiṣṇave",
+          "words": [
+            {
+              "form": "sadaikarūparūpāya",
+              "parts": ["sadā", "eka", "rūpa", "rūpāya"],
+              "at": [0],
+              "inside": ["ā + e becomes ai"],
+              "meaning": "whose form is always one and the same",
+              "confidence": "medium",
+              "note": "could also be two words, sadā (always) and ekarūparūpāya; taken as one because it is printed as one, and the sense is the same"
+            },
+            {
+              "form": "viṣṇave",
+              "parts": ["viṣṇave"],
+              "at": [1],
+              "meaning": "to Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvajiṣṇave",
+              "parts": ["sarva", "jiṣṇave"],
+              "at": [2],
+              "meaning": "to the conqueror of all",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-6",
+      "section": "prayers",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yasya smaraṇamātreṇa janmasaṃsārabandhanāt",
+          "easy": "yasya smaraṇa-mātreṇa janma-saṃsāra-bandhanāt",
+          "words": [
+            {
+              "form": "yasya",
+              "parts": ["yasya"],
+              "at": [0],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "smaraṇamātreṇa",
+              "parts": ["smaraṇa", "mātreṇa"],
+              "at": [1],
+              "meaning": "by merely remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "janmasaṃsārabandhanāt",
+              "parts": ["janma", "saṃsāra", "bandhanāt"],
+              "at": [2],
+              "meaning": "from the bondage of birth and worldly life",
+              "confidence": "high",
+              "note": "stem janman loses its n inside the compound"
+            }
+          ]
+        },
+        {
+          "printed": "vimucyate namastasmai viṣṇave prabhaviṣṇave",
+          "easy": "vimucyate namas-tasmai viṣṇave prabha-viṣṇave",
+          "words": [
+            {
+              "form": "vimucyate",
+              "parts": ["vimucyate"],
+              "at": [0],
+              "meaning": "one is freed",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [1],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": ["tasmai"],
+              "at": [1],
+              "join": "ḥ before t becomes s",
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇave",
+              "parts": ["viṣṇave"],
+              "at": [2],
+              "meaning": "to Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhaviṣṇave",
+              "parts": ["prabhaviṣṇave"],
+              "at": [3],
+              "meaning": "to the mighty one",
+              "confidence": "high",
+              "note": "one word, from prabhaviṣṇu (mighty); not a compound with the name viṣṇu"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-prayers-6-refrain",
+      "section": "prayers",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "oṃ namo viṣṇave prabhaviṣṇave",
+          "easy": "oṃ namo viṣṇave prabha-viṣṇave",
+          "words": [
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [0],
+              "meaning": "the sacred syllable Om",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇave",
+              "parts": ["viṣṇave"],
+              "at": [2],
+              "join": "aḥ before v becomes o",
+              "meaning": "to Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhaviṣṇave",
+              "parts": ["prabhaviṣṇave"],
+              "at": [3],
+              "meaning": "to the mighty one",
+              "confidence": "high",
+              "note": "one word, from prabhaviṣṇu (mighty); not a compound with the name viṣṇu"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
