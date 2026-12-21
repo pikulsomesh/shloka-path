@@ -7,7 +7,7 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | What | Source | Licence |
 |---|---|---|
 | Verses, names, English meanings, commentary | [pbommidi/vishnu-sahasra-namam](https://github.com/pbommidi/vishnu-sahasra-namam), commit `ce9541a4`. Its Sanskrit text derives from Sanskrit Wikisource | CC BY-SA 4.0 |
-| English commentary | R. Ananthakrishna Sastry, *The Vishnu Sahasranama with the Bhashya of Sri Sankaracharya*, 1927 | Public domain in the US. Unconfirmed in India, because the translator's year of death is not known |
+| English commentary, and the Vyākhyā notes printed after it | R. Ananthakrishna Sastry, *The Vishnu Sahasranama with the Bhashya of Sri Sankaracharya*, second edition, 1927, transcribed by [Ambuda](https://ambuda.org/) volunteers. Sastry says that the Vyākhyā quotes mostly from Parāśara Bhaṭṭar | Public domain in the US. Unconfirmed in India, because the translator's year of death is not known |
 | Name derivations, used as evidence for word breaks | [tbdasap/vyutpatti](https://github.com/tbdasap/vyutpatti), commit `fec7f1cf` | MIT |
 | Reading order and wording, for comparison only | [Prapatti PDF](https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf), prepared by Sunder Kidāmbi | No licence note, so the file is not published here |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
