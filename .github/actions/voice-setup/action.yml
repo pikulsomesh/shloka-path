@@ -18,13 +18,22 @@ runs:
           echo "HF_HOME=$RUNNER_TEMP/voice/hf"
           echo "VAGDHENU_COMMIT=8bd7733d"
         } >> "$GITHUB_ENV"
-    - uses: actions/cache@v5
+    - id: cache
+      uses: actions/cache/restore@v5
       with:
         path: |
           ${{ runner.temp }}/voice/hf
-          ~/.cache/pip
+          ~/.cache/uv
         key: voice-v1-${{ hashFiles('tools/audio/requirements.txt', 'tools/audio/setup.sh', 'tools/audio/download.py') }}
-        restore-keys: voice-v1-
     - name: Install
       shell: bash
       run: bash tools/audio/setup.sh
+    # Saved here rather than at the end, so that a failed clip does not lose the download.
+    - uses: actions/cache/save@v5
+      if: steps.cache.outputs.cache-hit != 'true'
+      continue-on-error: true
+      with:
+        path: |
+          ${{ runner.temp }}/voice/hf
+          ~/.cache/uv
+        key: ${{ steps.cache.outputs.cache-primary-key }}

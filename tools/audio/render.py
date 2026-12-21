@@ -1,4 +1,4 @@
-"""Chants a list of lines with Vāgdhenu on a CPU, checks each one and saves small MP3 files.
+"""Chants a list of lines with Vāgdhenu, checks each one and saves small MP3 files.
 
     python tools/audio/render.py --jobs jobs.json --out clips
 
@@ -38,7 +38,11 @@ def devanagari(text):
     return sanscript.transliterate(text.lower(), sanscript.IAST, sanscript.DEVANAGARI)
 
 
-def load_voice(steps, threads):
+def load_voice(steps, threads, backend):
+    if backend == "mlx":
+        from vagdhenu_mlx import Renderer
+
+        return Renderer(f"{HOME}/vagdhenu/models/mlx", nfe=steps)
     import torch
     from render_core import Renderer
 
@@ -119,7 +123,7 @@ def save_mp3(audio, rate, out):
 
 def pick_metre(voice, job):
     """The metre found in the whole verse, then the one named in the job. Prose uses anuṣṭubh."""
-    from render_core import detect_meter_key
+    from chant_text import detect_meter_key
 
     found = detect_meter_key(devanagari(job["verse_text"])) if job.get("verse_text") else ""
     for name in (found, job.get("metre") or ""):
@@ -174,13 +178,14 @@ def main():
     ap.add_argument("--threads", type=int, default=os.cpu_count())
     ap.add_argument("--tries", type=int, default=4, help="the first attempt plus remakes")
     ap.add_argument("--minutes", type=float, default=0, help="start no new clip after this long")
+    ap.add_argument("--backend", choices=["cpu", "mlx"], default="cpu", help="mlx is for Apple silicon")
     a = ap.parse_args()
 
     os.makedirs(a.out, exist_ok=True)
     jobs = [j for j in json.load(open(a.jobs, encoding="utf-8"))
             if not os.path.exists(os.path.join(a.out, j["id"] + ".json"))]
     begin = time.time()
-    voice, ears = load_voice(a.steps, a.threads), Listener()
+    voice, ears = load_voice(a.steps, a.threads, a.backend), Listener()
     print(f"loaded in {time.time() - begin:.0f}s, {len(jobs)} clips to make", flush=True)
     failed = []
     for job in jobs:

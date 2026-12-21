@@ -4,7 +4,7 @@ name: Audio timing test
 on:
   push:
     branches: [claude/project-thread-catodm]
-    paths: [.github/workflows/audio-test.yml]
+    paths: [.github/workflows/audio-test.yml, tools/audio/setup.sh]
   workflow_dispatch:
 
 permissions:
@@ -25,8 +25,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/voice-setup
-        env:
-          SHOW_REVISIONS: '1'
       - run: python -m unittest discover -s tools/audio
       - run: lscpu
       - name: Compare thread counts with a 4-step clip
