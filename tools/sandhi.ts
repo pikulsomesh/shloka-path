@@ -14,6 +14,9 @@ const PLAIN: Record<string, string> = { bh: 'b', dh: 'd', gh: 'g' }
 const HARD = new Set('k kh c ch ṭ ṭh t th p ph ś ṣ s'.split(' '))
 const NASAL = new Set('ṅ ñ ṇ n m'.split(' '))
 
+// Pairs that the text joins in its own way: [first, second, joined, what happens].
+const IRREGULAR = [['nyagrodhaḥ', 'udumbaraḥ', 'nyagrodhodumbaraḥ', 'aḥ + u becomes o here, against the usual rule']] as const
+
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 
 function joinVowels(a: string, b: string): string {
@@ -38,6 +41,9 @@ export function join(first: string, second: string): Join {
     change,
   })
   const same = make(last, next, null)
+
+  for (const [one, two, joined, change] of IRREGULAR)
+    if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
 
   if (isVowel(last)) {
     if (!isVowel(next)) return same
@@ -100,6 +106,9 @@ export function joinAll(parts: string[]): { text: string; changes: string[] } {
   return { text, changes }
 }
 
-/** Removes spaces and hyphens, and treats ṃ and a nasal of the same class as one spelling. */
+/**
+ * Removes spaces and hyphens, and treats ṃ and a nasal of the same class as one spelling. The mark in damayitā’damaḥ
+ * is dropped too: after ā it only shows which vowels merged.
+ */
 export const comparable = (text: string): string =>
-  text.replace(/[\s-]/g, '').replace(/ṅ(?=[kg])|ñ(?=[cj])|ṇ(?=[ṭḍ])|n(?=[td])|m(?=[pb])/g, 'ṃ')
+  text.replace(/[\s-]|(?<=ā)’/g, '').replace(/ṅ(?=[kg])|ñ(?=[cj])|ṇ(?=[ṭḍ])|n(?=[td])|m(?=[pb])/g, 'ṃ')
