@@ -3,6 +3,7 @@ import { addDays, dayOf } from '../../../app/progress/days'
 import {
   emptyProgress,
   FormatError,
+  importProgress,
   mergeProgress,
   parseProgress,
   type SavedEvent,
@@ -49,6 +50,32 @@ describe('combining two histories', () => {
   })
 })
 
+describe('deleting saved data', () => {
+  const settings = { theme: { value: 'dark', at: 5 } }
+  const cleared: SavedProgress = { ...emptyProgress(), clearedAt: 25 }
+
+  test('is not undone by another device', () => {
+    const other = saved([heard, line, reading], settings)
+    for (const both of [mergeProgress(cleared, other), mergeProgress(other, cleared)]) {
+      expect(both).toEqual({ ...cleared, events: [reading] })
+    }
+  })
+
+  test('can be undone from a file, on every device', () => {
+    const file = saved([heard, reading], settings)
+    const back = importProgress(cleared, file)
+    expect(back.events).toEqual([{ ...heard, restored: 26 }, reading])
+    expect(back.settings).toEqual({ theme: { value: 'dark', at: 26 } })
+    expect(mergeProgress(file, back)).toEqual(back)
+    expect(mergeProgress(cleared, back)).toEqual(back)
+    expect(importProgress(back, file)).toEqual(back)
+  })
+
+  test('importing never deletes', () => {
+    expect(importProgress(saved([heard]), cleared)).toEqual(saved([heard]))
+  })
+})
+
 describe('reading saved data', () => {
   test('survives a trip through a file, including events from a newer app', () => {
     const all = saved([heard, line, review, reading, future], { theme: { value: 'dark', at: 5 } })
@@ -60,6 +87,7 @@ describe('reading saved data', () => {
     ['a list', []],
     ['another format', { format: 'other', version: 1, events: [], settings: {} }],
     ['a newer format', { ...emptyProgress(), version: 2 }],
+    ['no deletion time', { ...emptyProgress(), clearedAt: undefined }],
     ['no events', { ...emptyProgress(), events: undefined }],
     ['an event with no id', saved([{ ...heard, id: '' }])],
     ['a day that does not exist', saved([{ ...heard, day: '2026-02-30' }])],

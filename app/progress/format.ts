@@ -28,6 +28,8 @@ interface EventBase {
   at: number
   /** The learner's own calendar day at that moment, so that travel does not break a streak. */
   day: Day
+  /** Set just after `clearedAt` when the learner brings the event back from a file they had kept. */
+  restored?: number
 }
 
 /** One try at one step of a verse. Listening is not rated. */
@@ -74,12 +76,14 @@ export interface Setting {
 export interface SavedProgress {
   format: typeof FORMAT
   version: typeof VERSION
+  /** When the learner last deleted their data, or 0. Anything older stays deleted on every device. */
+  clearedAt: number
   events: SavedEvent[]
   settings: Record<string, Setting>
 }
 
 export function emptyProgress(): SavedProgress {
-  return { format: FORMAT, version: VERSION, events: [], settings: {} }
+  return { format: FORMAT, version: VERSION, clearedAt: 0, events: [], settings: {} }
 }
 
 type Fields = Record<string, unknown>
@@ -98,6 +102,7 @@ export function isDay(value: unknown): value is Day {
 
 function isSavedEvent(event: unknown): event is SavedEvent {
   if (!isObject(event) || !isText(event.id) || !isTime(event.at) || !isDay(event.day) || !isText(event.kind)) return false
+  if (event.restored !== undefined && !isTime(event.restored)) return false
   switch (event.kind) {
     case 'step':
       return (
@@ -130,14 +135,14 @@ export function parseProgress(data: unknown): SavedProgress {
   if (data.version > VERSION) {
     throw new FormatError('This progress file was made by a newer version of the app. Reload the app, then try again.')
   }
-  if (!Array.isArray(data.events) || !data.events.every(isSavedEvent) || !isObject(data.settings)) {
+  if (!isTime(data.clearedAt) || !Array.isArray(data.events) || !data.events.every(isSavedEvent) || !isObject(data.settings)) {
     throw new FormatError('This progress file is damaged.')
   }
   const settings: [string, Setting][] = Object.entries(data.settings).map(([key, setting]) => {
     if (!isSetting(setting)) throw new FormatError('This progress file is damaged.')
     return [key, { value: setting.value, at: setting.at }]
   })
-  return { ...emptyProgress(), events: data.events, settings: Object.fromEntries(settings) }
+  return { ...emptyProgress(), clearedAt: data.clearedAt, events: data.events, settings: Object.fromEntries(settings) }
 }
 
 const inOrder = (a: SavedEvent, b: SavedEvent) => a.at - b.at || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
@@ -145,16 +150,41 @@ const inOrder = (a: SavedEvent, b: SavedEvent) => a.at - b.at || (a.id < b.id ? 
 const newer = (a: Setting | undefined, b: Setting): Setting =>
   !a || b.at > a.at || (b.at === a.at && JSON.stringify(b.value) > JSON.stringify(a.value)) ? b : a
 
+const lastSaved = (event: SavedEvent) => Math.max(event.at, event.restored ?? 0)
+
 /** Combines two histories. The result is the same whichever comes first. */
 export function mergeProgress(a: SavedProgress, b: SavedProgress): SavedProgress {
-  const events = new Map([...b.events, ...a.events].map((event) => [event.id, event]))
-  const settings = new Map(Object.entries(a.settings))
-  for (const [key, setting] of Object.entries(b.settings)) settings.set(key, newer(settings.get(key), setting))
+  const clearedAt = Math.max(a.clearedAt, b.clearedAt)
+  const events = new Map<string, SavedEvent>()
+  for (const event of [...a.events, ...b.events]) {
+    const other = events.get(event.id)
+    if (lastSaved(event) > clearedAt && (!other || lastSaved(event) > lastSaved(other))) events.set(event.id, event)
+  }
+  const settings = new Map<string, Setting>()
+  for (const [key, setting] of [...Object.entries(a.settings), ...Object.entries(b.settings)]) {
+    if (setting.at > clearedAt) settings.set(key, newer(settings.get(key), setting))
+  }
   return {
     ...emptyProgress(),
+    clearedAt,
     events: [...events.values()].sort(inOrder),
     settings: Object.fromEntries([...settings].sort(([x], [y]) => (x < y ? -1 : 1))),
   }
+}
+
+/**
+ * Adds a file the learner chose to import. Importing never deletes anything, and it brings back
+ * what the file holds even if the learner has deleted their data since the file was made.
+ */
+export function importProgress(current: SavedProgress, file: SavedProgress): SavedProgress {
+  const time = current.clearedAt + 1
+  const events = file.events.map((event) =>
+    lastSaved(event) > current.clearedAt ? event : { ...event, restored: time },
+  )
+  const settings = Object.entries(file.settings).map(([key, setting]): [string, Setting] =>
+    [key, setting.at > current.clearedAt ? setting : { ...setting, at: time }],
+  )
+  return mergeProgress(current, { ...file, clearedAt: 0, events, settings: Object.fromEntries(settings) })
 }
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
