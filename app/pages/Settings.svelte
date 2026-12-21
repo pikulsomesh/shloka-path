@@ -17,6 +17,11 @@
     options={[{ value: 'plain', label: 'e and o' }, { value: 'marked', label: 'ē and ō' }]}
   />
   <Choice
+    label="Reading marks (long vowels and joined sounds)"
+    bind:value={settings.marks}
+    options={[{ value: 'on', label: 'On' }, { value: 'off', label: 'Off' }]}
+  />
+  <Choice
     label="Verse size"
     bind:value={settings.size}
     options={[
