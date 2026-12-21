@@ -35,6 +35,6 @@ const verses = read('data/shlokas.json').map(({ n, dev, iast, tokens }) => {
 })
 
 const write = (file, items) => writeFileSync(file, `[\n${items.map((item) => JSON.stringify(item)).join(',\n')}\n]\n`)
-write('content/vsn/names.json', names)
-write('content/vsn/source-verses.json', verses)
+write('content/texts/vsn/names.data.json', names)
+write('content/sources/vsn-name-verses.json', verses)
 console.log(`${names.length} names, ${verses.length} verses`)

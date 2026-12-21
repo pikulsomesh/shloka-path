@@ -5,9 +5,10 @@
 
   interface Props {
     verse: Verse
+    title: string
     onpick: (line: number, words: Word[]) => void
   }
-  let { verse, onpick }: Props = $props()
+  let { verse, title, onpick }: Props = $props()
 
   const printedWords = (line: Verse['lines'][number]) => {
     const text = settings.view === 'easy' ? line.easy : line.printed
@@ -15,21 +16,21 @@
   }
 </script>
 
-<article id="verse-{verse.number}" data-script={settings.script} aria-labelledby="verse-{verse.number}-title">
+<article id={verse.id} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
-    <h2 id="verse-{verse.number}-title">Verse {verse.number}</h2>
+    <h2 id="{verse.id}-title">{title}</h2>
     {#if verse.review.breaks === 'unreviewed'}<span class="label">Unreviewed</span>{/if}
   </header>
 
+  {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
   {#if settings.view === 'meaning'}
     <ul class="names">
       {#each verse.lines as line, i (i)}
         {#each line.words as word, k (k)}
-          {@const name = nameOf(word)}
           <li>
             <button type="button" onclick={() => onpick(i, [word])}>
               <span class="sanskrit" lang="sa">{word.parts.map(show).join(' + ')}</span>
-              {#if name}<span class="meaning">{name.meaning}</span>{/if}
+              <span class="meaning">{nameOf(word)?.meaning ?? word.meaning ?? ''}</span>
             </button>
           </li>
         {/each}
@@ -47,6 +48,7 @@
       </p>
     {/each}
   {/if}
+  {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
 </article>
 
 <style>
@@ -65,6 +67,7 @@
   }
   .break { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
   .danda { color: var(--muted); font-family: var(--deva); }
+  .speaker { color: var(--muted); }
   .names { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
   .names button { display: block; width: 100%; padding: 0.5rem 0; }
   .names .sanskrit { display: block; font-size: calc(1.25rem * var(--scale)); line-height: 1.45; }

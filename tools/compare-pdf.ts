@@ -28,7 +28,7 @@ const sameSound = (line: string) =>
   comparable(line.replaceAll('ḻ', 'l').replace(/ḥ\s*(?=[sśṣ])/g, '=').replace(/(s|ś|ṣ)\s*(?=\1)/g, '='))
 
 const ours: { n: number; lines: { roman: string }[] }[] = JSON.parse(
-  readFileSync(new URL('../content/vsn/source-verses.json', import.meta.url), 'utf8'),
+  readFileSync(new URL('../content/sources/vsn-name-verses.json', import.meta.url), 'utf8'),
 )
 
 const wording: string[] = []

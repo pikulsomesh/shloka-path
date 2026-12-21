@@ -10,7 +10,7 @@
 </script>
 
 <fieldset>
-  <legend class:hidden={hideLabel}>{label}</legend>
+  <legend class={{ hidden: hideLabel }}>{label}</legend>
   <div class="options">
     {#each options as option (option.value)}
       <label>

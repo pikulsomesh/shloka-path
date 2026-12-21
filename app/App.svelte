@@ -1,7 +1,8 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
-  import { parseRoute, type Page } from './lib/route'
+  import { pluginPages } from './lib/plugins'
+  import { parseRoute } from './lib/route'
   import { saveSettings, settings } from './lib/settings.svelte'
   import Credits from './pages/Credits.svelte'
   import Read from './pages/Read.svelte'
@@ -9,15 +10,18 @@
   import Status from './pages/Status.svelte'
   import Today from './pages/Today.svelte'
 
-  const links: { page: Page; label: string }[] = [
-    { page: 'today', label: 'Today' },
-    { page: 'read', label: 'Read' },
-    { page: 'settings', label: 'Settings' },
-  ]
+  const links = [
+    { page: 'today', label: 'Today', order: 10 },
+    { page: 'read', label: 'Read', order: 20 },
+    { page: 'settings', label: 'Settings', order: 90 },
+    ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
+  ].sort((a, b) => a.order - b.order)
+  const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
 
-  let route = $state(parseRoute(location.hash))
+  let route = $state(parseRoute(location.hash, pages))
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
+  const Plugin = $derived(pluginPages.find((page) => page.route === route.page)?.component)
 
   onMount(() => {
     prepareOffline((state) => (offline = state))
@@ -35,7 +39,7 @@
 
   async function follow() {
     const before = route.page
-    route = parseRoute(location.hash)
+    route = parseRoute(location.hash, pages)
     if (route.page === before) return
     await tick()
     window.scrollTo(0, 0)
@@ -55,8 +59,10 @@
 </header>
 
 <main bind:this={main} tabindex="-1">
-  {#if route.page === 'read'}
-    <Read verse={Number(route.rest[0]) || null} />
+  {#if Plugin}
+    <Plugin rest={route.rest} />
+  {:else if route.page === 'read'}
+    <Read rest={route.rest} />
   {:else if route.page === 'settings'}
     <Settings />
   {:else if route.page === 'status'}
@@ -89,7 +95,7 @@
     color: var(--ink);
     text-decoration: none;
   }
-  nav { display: flex; gap: 1.25rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
   nav a {
     line-height: 2.75rem;
     color: var(--muted);

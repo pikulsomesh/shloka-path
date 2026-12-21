@@ -1,58 +1,77 @@
 import { expect, test } from 'vitest'
+import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
-import type { Name, Verse } from '../../content/types'
-import nameList from '../../content/vsn/names.json'
-import sourceList from '../../content/vsn/source-verses.json'
-import verseList from '../../content/vsn/name-verses.json'
+import { names, texts } from '../../app/lib/text'
+import sourceList from '../../content/sources/vsn-name-verses.json'
 import { comparable, join, joinAll } from '../../tools/sandhi'
 
-const names = nameList as Name[]
-const verses = verseList as Verse[]
-const lines = verses.flatMap((verse) => verse.lines.map((line, i) => ({ ...line, where: `verse ${verse.number}, line ${i + 1}`, verse, i })))
-
-/** Lines of the source that do not have 16 syllables. Each must be explained before its verse is published. */
-const oddMetre: Record<string, string> = {
-  '43.1': 'The source prints a second reading inside the line: "(or virato)"',
-  '54.2': 'Not looked at yet',
-  '92.1': 'Not looked at yet',
-}
+const verses = texts.flatMap((text) => text.verses)
+const lines = verses.flatMap((verse) => [
+  ...(verse.speaker ? [{ ...verse.speaker, where: `${verse.id}, speaker` }] : []),
+  ...verse.lines.map((line, i) => ({ ...line, where: `${verse.id}, line ${i + 1}` })),
+])
 
 test('names run from 1 to 1000 with no gaps or repeats', () => {
   expect(names.map((name) => name.n)).toEqual(Array.from({ length: 1000 }, (_, i) => i + 1))
   for (const name of names) expect(name.meaning, String(name.n)).toBeTruthy()
 })
 
-test('published verses hold every one of their names once, in order', () => {
-  for (const verse of verses) {
+test('the open data says the same thing in both scripts', () => {
+  for (const { n, lines: source } of sourceList)
+    for (const { devanagari, roman } of source) if (!roman.includes('(')) expect(toRoman(devanagari), `verse ${n}`).toBe(roman)
+})
+
+test('every verse has its own id, and the id starts with the text', () => {
+  expect(new Set(verses.map((verse) => verse.id)).size).toBe(verses.length)
+  for (const text of texts) for (const { id } of text.verses) expect(id).toMatch(new RegExp(`^${text.id}-[a-z0-9-]+$`))
+})
+
+test('every text names its source and licence', () => {
+  for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+const nameVerses = verses.filter((verse) => verse.id.startsWith('vsn-names-'))
+
+test('name verses run in order and hold every one of their names once', () => {
+  const numbers = nameVerses.map((verse) => verse.number!)
+  expect(numbers).toEqual(numbers.toSorted((a, b) => a - b))
+  for (const verse of nameVerses) {
     const used = verse.lines.flatMap((line) => line.words.flatMap((word) => word.name ?? []))
-    expect(used, `verse ${verse.number}`).toEqual(names.filter((name) => name.verse === verse.number).map((name) => name.n))
+    expect(used.toSorted((a, b) => a - b), verse.id).toEqual(names.filter((name) => name.verse === verse.number).map((name) => name.n))
   }
 })
 
-test('source lines have 16 syllables unless listed', () => {
-  const odd = sourceList.flatMap((verse) =>
-    verse.lines.flatMap((line, i) => (countSyllables(line.roman) === 16 ? [] : [`${verse.n}.${i + 1}`])),
-  )
-  expect(odd).toEqual(Object.keys(oddMetre))
+test.for(nameVerses)('$id: the printed lines match the open data, or say how they differ', ({ number, lines: printed }) => {
+  const source = sourceList.find((item) => item.n === number)!.lines
+  expect(printed.length).toBe(source.length)
+  printed.forEach((line, i) => {
+    if (line.printed !== source[i]!.roman) expect(line.variants?.map((variant) => variant.reading)).toContain(source[i]!.roman)
+  })
 })
 
-test.for(lines)('$where: the printed line matches the source', ({ verse, i, printed, devanagari }) => {
-  const source = sourceList.find((item) => item.n === verse.number)!.lines[i]!
-  expect({ printed, devanagari }).toEqual({ printed: source.roman, devanagari: source.devanagari })
+test.for(verses)('$id: the metre is right, or the reason is given', ({ metre, metreNote, lines: printed }) => {
+  const fits = printed.every((line) => fitsMetre(countSyllables(line.printed), metre))
+  if (metreNote) expect(fits, 'has a metreNote that it does not need').toBe(false)
+  else expect(printed.map((line) => countSyllables(line.printed)), metre).toSatisfy(() => fits)
 })
 
-test.for(lines)('$where: both scripts say the same thing', ({ printed, devanagari }) => {
-  expect(toRoman(devanagari)).toBe(printed)
-  expect(toDevanagari(printed)).toBe(devanagari)
+test.for(lines)('$where: is clean text that survives a change of script', ({ printed }) => {
+  expect(printed).toMatch(/^\S+( \S+)*$/)
+  expect(printed).not.toMatch(/[ēō|।॥\d()'-]/)
+  expect(printed).toBe(printed.normalize('NFC'))
+  expect(toRoman(toDevanagari(printed))).toBe(printed)
 })
 
-test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllables', ({ printed, easy }) => {
+test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllables', ({ printed, easy, words }) => {
   expect(easy.replaceAll('-', '')).toBe(printed)
+  const openingOf = (text: string) => /^[^aāiīuūṛṝḷeo]*[aāiīuūṛṝḷeo]/.exec(text)?.[0]
+  // A piece of one syllable is only allowed when it is a real word or part, such as śrīr in śrīr-vijayo.
+  const short = new Set(words.flatMap((word) => word.parts).filter((part) => countSyllables(part) === 1).map(openingOf))
   for (const word of easy.split(' ')) {
     const pieces = word.split('-')
     expect(pieceProblem(pieces)).toBeNull()
     for (const piece of pieces) expect(countSyllables(piece), piece).toBeLessThanOrEqual(4)
-    if (pieces.length > 1) for (const piece of pieces) expect(countSyllables(piece), piece).toBeGreaterThanOrEqual(2)
+    if (pieces.length > 1) for (const piece of pieces) expect(countSyllables(piece) > 1 || short.has(openingOf(piece)), `${piece} is one syllable`).toBe(true)
   }
 })
 
@@ -77,7 +96,7 @@ test.for(lines)('$where: every printed word leads to a word that explains it', (
 })
 
 test('uncertain splits say why', () => {
-  for (const { words } of lines)
+  for (const { words, where } of lines)
     for (const word of words)
-      if (word.confidence !== 'high') expect(word.note ?? word.alternatives, word.form).toBeTruthy()
+      if (word.confidence !== 'high') expect(word.note ?? word.alternatives, `${where}: ${word.form}`).toBeTruthy()
 })

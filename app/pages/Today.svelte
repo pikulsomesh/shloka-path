@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { OfflineState } from '../lib/offline'
+  import { todayPanels } from '../lib/plugins'
 
   let { offline }: { offline: OfflineState } = $props()
 
@@ -15,6 +16,9 @@
 <p>The first ten verses of the names are ready. See each one as printed, split into pieces that are easy to say, or by meaning.</p>
 <p><a class="start" href="#/read">Read verses 1 to 10</a></p>
 <p>The rest of the text, audio and lessons are on the way. <a href="#/status">See what is next</a>.</p>
+{#each todayPanels as { component: Panel }, i (i)}
+  <Panel />
+{/each}
 <p class="offline" data-offline={offline} role="status">{messages[offline]}</p>
 
 <style>

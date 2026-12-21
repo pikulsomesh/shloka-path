@@ -1,5 +1,6 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
+  import { settingsPanels } from '../lib/plugins'
   import { settings } from '../lib/settings.svelte'
 </script>
 
@@ -36,6 +37,9 @@
   />
 </div>
 <p>These choices are kept on this device.</p>
+{#each settingsPanels as { component: Panel }, i (i)}
+  <Panel />
+{/each}
 
 <style>
   .list { display: grid; gap: 1.5rem; margin: 1.5rem 0; justify-items: start; }
