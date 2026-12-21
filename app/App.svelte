@@ -4,6 +4,7 @@
   import { pluginPages } from './lib/plugins'
   import { parseRoute } from './lib/route'
   import { saveSettings, settings } from './lib/settings.svelte'
+  import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
@@ -57,6 +58,7 @@
     {/each}
   </nav>
 </header>
+<UpdateNotice />
 
 <main bind:this={main} tabindex="-1">
   {#if Plugin}
