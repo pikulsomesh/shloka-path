@@ -232,12 +232,11 @@ export interface Outcome<V extends Verse = Verse> {
 /** Applies answers to a copy of the content, single words before whole lines. */
 export function applyDecisions<V extends Verse>(content: Content<V>, decisions: Decision[]): Outcome<V> {
   const verses = structuredClone(content.verses)
-  const current: Content<V> = { ...content, verses }
   const accepted: Decision[] = []
   const rejected: Outcome['rejected'] = []
   const sorted = [...latest(decisions).values()].sort((a, b) => (rank[kindOf(a.id)] ?? 0) - (rank[kindOf(b.id)] ?? 0))
 
-  let items = new Map(listItems(current).map((item) => [item.id, item]))
+  const items = new Map(listItems({ ...content, verses }).map((item) => [item.id, item]))
   for (const decision of sorted) {
     const item = items.get(decision.id)
     if (!item) rejected.push({ decision, why: 'This item is no longer in the content.' })
@@ -253,7 +252,8 @@ export function applyDecisions<V extends Verse>(content: Content<V>, decisions: 
       const problem = verse ? correct(verse, item, decision.correction) : 'The verse is missing.'
       if (problem) rejected.push({ decision, why: problem })
       else {
-        items = new Map(listItems(current).map((entry) => [entry.id, entry]))
+        // Only this verse can have changed, and listing the whole text for every correction takes seconds.
+        for (const entry of listItems({ verses: [verse!], clips: [], comparisons: [] })) items.set(entry.id, entry)
         accepted.push({ ...decision, seen: items.get(decision.id)?.seen ?? decision.correction })
       }
     }

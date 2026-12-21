@@ -11,10 +11,18 @@
     end?: '' | '।' | '॥'
     /** Makes each word a button. */
     onpick?: (words: Word[]) => void
+    /** Shows just this printed word, counted from 0, with the marks it has in the line. */
+    only?: number
+    /** Points out this printed word, and quietens the rest. */
+    point?: number
   }
-  let { line, view, metre, end, onpick }: Props = $props()
+  let { line, view, metre, end, onpick, only, point }: Props = $props()
 
-  const quarters = $derived(markLine(line, view, metre, settings.script === 'devanagari'))
+  const quarters = $derived.by(() => {
+    const all = markLine(line, view, metre, settings.script === 'devanagari')
+    if (only === undefined) return all
+    return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
+  })
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
 
   const html = ({ runs }: Piece) => runsToHtml(runs, show)
@@ -23,8 +31,10 @@
   const isShort = (piece: Piece) => piece.runs.reduce((length, run) => length + run.roman.length, 0) <= 5
 
   // The words are spans because a real button cannot wrap onto a second row like text.
-  const word = (piece: Piece) =>
-    `<span class="word${isShort(piece) ? ' short' : ''}" role="button" tabindex="0" data-at="${piece.at}">${html(piece)}</span>`
+  function word(piece: Piece): string {
+    if (onpick) return `<span class="word${isShort(piece) ? ' short' : ''}" role="button" tabindex="0" data-at="${piece.at}">${html(piece)}</span>`
+    return piece.at === point ? `<strong>${html(piece)}</strong>` : html(piece)
+  }
 
   /** One pair of listeners serves every word of the line. */
   function listen(element: HTMLElement) {
@@ -44,10 +54,15 @@
 
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
-<p {@attach onpick && listen} class={{ line: true, marked: settings.marks === 'on' }} data-script={settings.script} lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}>
+<p
+  {@attach onpick && listen}
+  class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }}
+  data-script={settings.script}
+  lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}
+>
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
-      >{@html pieces.map(onpick ? word : html).join(' ')}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+      >{@html pieces.map(word).join(' ')}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
     >
   {/each}
 </p>
@@ -62,12 +77,17 @@
   @media (hover: hover) {
     .line :global(.word:hover) { background: var(--accent-wash); }
   }
+  @media (min-width: 60rem) {
+    .line { font-size: calc(var(--line-size, 1.45rem) * 1.12 * var(--scale)); }
+  }
   /* The first half of a word that runs on into the next quarter. The margin takes back the space between them. */
   .joined { margin-right: -0.25em; }
   @media (max-width: 40rem) {
     .quarter { display: block; margin-right: 0; }
   }
   .line :global(.break) { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
+  .pointing { color: var(--muted); }
+  .pointing :global(strong) { color: var(--ink); }
   .danda { color: var(--muted); font-family: var(--deva); }
   .marked :global(.long) { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked[data-script='devanagari'] :global(.long) { text-underline-offset: 0.42em; }

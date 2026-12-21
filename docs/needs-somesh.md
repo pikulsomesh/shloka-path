@@ -12,6 +12,16 @@ Whenever it suits you. This only removes "unreviewed" labels and holds nothing u
 
 Answers stay on the device you used until you hand over the file.
 
+## Try sync with your own Google account
+
+The tests use a stand-in for Google's window, so only you can check the real one. Do this once the site offers sync.
+
+1. On your phone, open <https://pikulsomesh.github.io/shloka-path/#/settings>.
+2. Under **Sync between your devices**, tap **Set up sync**, then **Sign in with Google**.
+3. Do the same on your laptop with the same account.
+4. Finish one step of a verse on the phone. On the laptop, choose **Sync now** and open the same verse.
+5. If you use an iPhone with the app on its home screen, try step 2 there too. That is the least certain case.
+
 ## Try the speech checking page on your phone, then record the trial
 
 Nothing else waits for this. The page is not linked from the app.
@@ -24,7 +34,17 @@ Nothing else waits for this. The page is not linked from the app.
 6. Press **Save the results file** and add the file to the Claude project. It holds your voice, so never add it to this repository.
 
 If the page reloads by itself, or will not record, note the phone model and what you had just pressed. A phone with little memory may not manage the model.
+## Check breaks and audio (step D4)
+
+Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
+
+1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
+2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
+3. Choose **Save review file** and attach the file in the project chat.
+
+Answers stay on the device you used until you hand over the file.
 
 ## Done
 
 - Step B1, protecting `main`: 2026-12-21.
+- Step D2, the Firebase project and its access rules: 2026-12-21.

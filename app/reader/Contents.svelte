@@ -30,14 +30,13 @@
       </li>
     {/each}
   </ul>
-  {#if texts.length > 1}
-    <h2>Other texts</h2>
-    <ul>
-      {#each texts.filter((other) => other !== text) as other (other.id)}
-        <li><a href="#/read/{other.verses[0]?.id}">{other.title}</a></li>
-      {/each}
-    </ul>
-  {/if}
+  <h2>Other texts</h2>
+  <ul>
+    {#each texts.filter((other) => other !== text) as other (other.id)}
+      <li><a href="#/read/{other.verses[0]?.id}">{other.title}</a></li>
+    {/each}
+    <li><a href="#/my-verses">Read your own verse</a></li>
+  </ul>
 </details>
 
 <style>
