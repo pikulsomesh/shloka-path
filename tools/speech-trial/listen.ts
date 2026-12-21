@@ -1,23 +1,32 @@
 // Runs the browser's listening model over the trial clips and saves its raw output,
 // so that a change to the scoring can be measured again without repeating the slow part.
-// Usage: node tools/speech-trial/listen.ts <folder of clips> <folder of model files> <output folder>
+// Usage: node tools/speech-trial/listen.ts <folder of clips> <output folder>
 // Needs ffmpeg and onnxruntime-web, the same engine that the app uses.
 
 import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, parse } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import * as ort from 'onnxruntime-web'
 import { padSilence } from '../../app/coach/audio.ts'
+import { modelFiles } from '../../app/coach/model-files.ts'
+import type { ModelFile } from '../../app/coach/model-files.ts'
 
-const [clips, model, out] = process.argv.slice(2)
+const [clips, out] = process.argv.slice(2)
 ort.env.wasm.numThreads = 1
 
-const load = (name: string) => ort.InferenceSession.create(readFileSync(join(model, name)))
-const prepare = await load('preprocessor.onnx')
-const listen = await load('sushrota_sanskrit_ctc_int8.onnx')
+async function download({ name, sha256 }: ModelFile) {
+  const response = await fetch(modelFiles.baseUrl + name)
+  if (!response.ok) throw new Error(`${name}: ${response.status}`)
+  const bytes = new Uint8Array(await response.arrayBuffer())
+  if (sha256 && createHash('sha256').update(bytes).digest('hex') !== sha256) throw new Error(`${name} is damaged`)
+  return bytes
+}
 
-const names: Record<string, string> = JSON.parse(readFileSync(join(model, 'sanskrit_vocab.json'), 'utf8'))
+const prepare = await ort.InferenceSession.create(await download(modelFiles.preprocessor))
+const listen = await ort.InferenceSession.create(await download(modelFiles.model))
+const names: Record<string, string> = JSON.parse(new TextDecoder().decode(await download(modelFiles.vocab)))
 const vocab = Array.from({ length: Object.keys(names).length }, (_, i) => names[i])
 if (vocab.length !== 257 || vocab.includes(undefined as never)) throw new Error('Unexpected vocabulary')
 

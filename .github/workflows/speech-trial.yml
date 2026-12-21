@@ -17,7 +17,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # A few minutes on one machine, so that a broken setup does not take up four of them for hours.
+  try-setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/voice-setup
+      - run: |
+          jq '[.[0] | {id, text: .spoken}]' tools/speech-trial/clips.json > jobs.json
+          python tools/audio/render.py --jobs jobs.json --out clips --tries 1 --steps 4
+
   chant:
+    needs: try-setup
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -61,15 +73,7 @@ jobs:
           pattern: trial-clips-*
           path: clips
           merge-multiple: true
-      - name: Fetch the listening model at the version the app uses
-        run: |
-          mkdir model
-          for f in preprocessor.onnx sanskrit_vocab.json sushrota_sanskrit_ctc_int8.onnx; do
-            curl -fsSL --retry 3 -o "model/$f" \
-              "https://huggingface.co/gnumanth/sushrota-sanskrit-asr-onnx/resolve/d320b7aada7f844b2c78d4f6c935aba77d0327a0/$f"
-          done
-          echo "6a52c782ecbc3cfc389eac2832d069677c587b6693c2ca4e68ea7ad7d59f3e64  model/sushrota_sanskrit_ctc_int8.onnx" | sha256sum -c
-      - run: node tools/speech-trial/listen.ts clips model heard
+      - run: node tools/speech-trial/listen.ts clips heard
       - uses: actions/upload-artifact@v7
         with:
           name: trial-heard
