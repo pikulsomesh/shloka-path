@@ -27,3 +27,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
 | 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
 | 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
+| 2026-12-21 | Saved progress is a history of tries that is only ever added to. Levels, reviews and streaks are worked out from it | Two devices can then be combined in any order, and nothing is counted twice |
+| 2026-12-21 | The name verses come first on the learning path, and the opening and closing sections follow | They are what most learners come for. Any verse can still be opened at any time |
+| 2026-12-21 | A shaky try finishes a step and a missed one does not | Learners keep moving, and difficult words come back in review anyway |
+| 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
+| 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
+| 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
