@@ -12,3 +12,4 @@ huggingface_hub==0.36.0
 indic-transliteration==2.3.75
 onnxruntime==1.23.2
 pyloudnorm==0.1.1
+pyarrow==20.0.0  # later versions break the older datasets package that f5_tts brings in
