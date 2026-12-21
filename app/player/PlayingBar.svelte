@@ -29,7 +29,7 @@
     min-width: 5.5rem;
     min-height: 2.75rem;
     border: 1px solid var(--line);
-    border-radius: 0.5rem;
+    border-radius: 1.4rem;
     background: none;
     cursor: pointer;
   }

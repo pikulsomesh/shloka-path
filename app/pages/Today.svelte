@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { OfflineState } from '../lib/offline'
   import { inOrder, todayPanels } from '../lib/plugins'
+  import Opening from './Opening.svelte'
 
   let { offline }: { offline: OfflineState } = $props()
 
@@ -13,6 +14,7 @@
 </script>
 
 <h1>Today</h1>
+<Opening />
 {#each inOrder(todayPanels) as { component: Panel }, i (i)}
   <Panel />
 {/each}
