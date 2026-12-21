@@ -107,3 +107,11 @@ test('a new choice counts after leaving the screen and coming back', async ({ pa
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText('verses 1 to 10')).toBeVisible()
 })
+
+test('Listen works when the browser refuses to store anything', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Refused', 'SecurityError') } })
+  })
+  await page.goto('./#/listen')
+  await expect(page.getByRole('button', { name: 'Play', exact: true })).toBeVisible()
+})
