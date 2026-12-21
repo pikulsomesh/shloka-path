@@ -18,6 +18,7 @@
     "check": "npm run check:types && npm test && npm run build && npm run test:browser"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@fontsource/gentium-plus": "^5.3.1",
     "@fontsource/tiro-devanagari-sanskrit": "^5.3.1",
     "@playwright/test": "^1.66.1",

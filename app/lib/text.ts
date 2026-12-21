@@ -1,5 +1,5 @@
-import type { Name, Part, TextInfo, Verse, Word } from '../../content/types'
-import nameList from '../../content/texts/vsn/names.data.json'
+import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
+import nameList from '../../content/texts/vsn/names.data.json?short'
 
 export interface Section {
   id: string
@@ -38,8 +38,21 @@ const byId = new Map(texts.flatMap((text) => text.verses.map((verse) => [verse.i
 
 export const findVerse = (id: string): { verse: Verse; text: Text } | undefined => byId.get(id)
 
-export const names = nameList as Name[]
+export const names = nameList
 export const nameOf = (word: Word): Name | undefined => (word.name ? names[word.name - 1] : undefined)
+
+let commentaries: Promise<Commentary[]> | undefined
+
+/** The commentary on a name. It is large, so it is loaded the first time somebody opens a name. */
+export async function commentaryOn(name: Name): Promise<Commentary> {
+  commentaries ??= import('../../content/texts/vsn/names.data.json?commentary').then((file) => file.default)
+  try {
+    return (await commentaries)[name.n - 1] ?? {}
+  } catch (error) {
+    commentaries = undefined // So that the next name tries again.
+    throw error
+  }
+}
 
 /** "Verse 7", or the section title for a verse with no number. */
 export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? `Verse ${verse.number}` : section.title)

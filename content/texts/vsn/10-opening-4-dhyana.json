@@ -1,0 +1,1117 @@
+{
+  "section": "dhyana",
+  "title": "Meditation verses (dhyāna)",
+  "verses": [
+    {
+      "id": "vsn-dhyana-1",
+      "section": "dhyana",
+      "metre": "sragdhara",
+      "lines": [
+        {
+          "printed": "kṣīrodanvatpradeśe śucimaṇivilasatsaikate mauktikānāṃ",
+          "easy": "kṣīro-danvat-pradeśe śuci-maṇi-vilasat-saikate mauktikānāṃ",
+          "words": [
+            {
+              "form": "kṣīrodanvatpradeśe",
+              "parts": ["kṣīra", "udanvat", "pradeśe"],
+              "at": [0],
+              "inside": ["a + u becomes o"],
+              "meaning": "in the region of the milk ocean",
+              "confidence": "high",
+              "note": "udanvat means ocean, so the region of the milk ocean"
+            },
+            {
+              "form": "śucimaṇivilasatsaikate",
+              "parts": ["śuci", "maṇi", "vilasat", "saikate"],
+              "at": [1],
+              "meaning": "on a sandbank gleaming with pure gems",
+              "confidence": "high"
+            },
+            {
+              "form": "mauktikānām",
+              "parts": ["mauktikānām"],
+              "at": [2],
+              "meaning": "of pearls",
+              "confidence": "high",
+              "note": "goes in sense with mālā, garlands of pearls, at the start of the next line, so the final m is printed ṃ"
+            }
+          ]
+        },
+        {
+          "printed": "mālākḷptāsanasthaḥ sphaṭikamaṇinibhairmauktikairmaṇḍitāṅgaḥ",
+          "easy": "mālā-kḷptā-sanasthaḥ sphaṭika-maṇi-nibhair-mauktikair-maṇḍitāṅgaḥ",
+          "words": [
+            {
+              "form": "mālākḷptāsanasthaḥ",
+              "parts": ["mālā", "kḷpta", "āsana", "sthaḥ"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "seated on a seat made of garlands",
+              "confidence": "high",
+              "note": "kḷpta has the rare vowel ḷ, and means made or arranged"
+            },
+            {
+              "form": "sphaṭikamaṇinibhaiḥ",
+              "parts": ["sphaṭika", "maṇi", "nibhaiḥ"],
+              "at": [1],
+              "meaning": "like crystal gems",
+              "confidence": "high"
+            },
+            {
+              "form": "mauktikaiḥ",
+              "parts": ["mauktikaiḥ"],
+              "at": [1],
+              "join": "ḥ before m becomes r",
+              "meaning": "with pearls",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇḍitāṅgaḥ",
+              "parts": ["maṇḍita", "aṅgaḥ"],
+              "at": [1],
+              "inside": ["a + a becomes ā"],
+              "join": "ḥ before m becomes r",
+              "meaning": "whose limbs are adorned",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śubhrairabhrairadabhrairupariviracitairmuktapīyūṣavarṣaiḥ",
+          "easy": "śubhrai-rabhrai-radabhrai-rupari-viracitair-mukta-pīyūṣa-varṣaiḥ",
+          "words": [
+            {
+              "form": "śubhraiḥ",
+              "parts": ["śubhraiḥ"],
+              "at": [0],
+              "meaning": "white, bright",
+              "confidence": "high"
+            },
+            {
+              "form": "abhraiḥ",
+              "parts": ["abhraiḥ"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "by clouds",
+              "confidence": "high"
+            },
+            {
+              "form": "adabhraiḥ",
+              "parts": ["adabhraiḥ"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "plentiful",
+              "confidence": "high",
+              "note": "adabhra means not scanty, plentiful"
+            },
+            {
+              "form": "upariviracitaiḥ",
+              "parts": ["upari", "viracitaiḥ"],
+              "at": [0],
+              "join": "ḥ before u becomes r",
+              "meaning": "formed above",
+              "confidence": "medium",
+              "note": "could also be two words, upari and viracitaiḥ, with the same sense; kept as one because it is printed joined"
+            },
+            {
+              "form": "muktapīyūṣavarṣaiḥ",
+              "parts": ["mukta", "pīyūṣa", "varṣaiḥ"],
+              "at": [0],
+              "join": "ḥ before m becomes r",
+              "meaning": "that release showers of nectar",
+              "confidence": "high",
+              "note": "the ḥ stays because of the pause; run on into the next line it would be varṣairānandī"
+            }
+          ]
+        },
+        {
+          "printed": "ānandī naḥ punīyādarinalinagadāśaṅkhapāṇirmukundaḥ",
+          "easy": "ānandī naḥ punīyā-dari-nalina-gadā-śaṅkha-pāṇir-mukundaḥ",
+          "words": [
+            {
+              "form": "ānandī",
+              "parts": ["ānandī"],
+              "at": [0],
+              "meaning": "blissful",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": ["naḥ"],
+              "at": [1],
+              "meaning": "us",
+              "confidence": "high"
+            },
+            {
+              "form": "punīyāt",
+              "parts": ["punīyāt"],
+              "at": [2],
+              "meaning": "may he purify",
+              "confidence": "high",
+              "note": "a wish: may he purify"
+            },
+            {
+              "form": "arinalinagadāśaṅkhapāṇiḥ",
+              "parts": ["ari", "nalina", "gadā", "śaṅkha", "pāṇiḥ"],
+              "at": [2],
+              "join": "t before a becomes d",
+              "meaning": "with discus, lotus, mace and conch in his hands",
+              "confidence": "high",
+              "note": "ari here is the discus, the spoked wheel, not ari meaning enemy"
+            },
+            {
+              "form": "mukundaḥ",
+              "parts": ["mukundaḥ"],
+              "at": [2],
+              "join": "ḥ before m becomes r",
+              "meaning": "Mukunda, giver of freedom",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-2",
+      "section": "dhyana",
+      "metre": "sragdhara",
+      "lines": [
+        {
+          "printed": "bhūḥ pādau yasya nābhirviyadasuranilaścandrasūryau ca netre",
+          "easy": "bhūḥ pādau yasya nābhir-viya-dasu-ranilaś-candra-sūryau ca netre",
+          "words": [
+            {
+              "form": "bhūḥ",
+              "parts": ["bhūḥ"],
+              "at": [0],
+              "meaning": "the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "pādau",
+              "parts": ["pādau"],
+              "at": [1],
+              "meaning": "the two feet",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": ["yasya"],
+              "at": [2],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "nābhiḥ",
+              "parts": ["nābhiḥ"],
+              "at": [3],
+              "meaning": "the navel",
+              "confidence": "high"
+            },
+            {
+              "form": "viyat",
+              "parts": ["viyat"],
+              "at": [3],
+              "join": "ḥ before v becomes r",
+              "meaning": "the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "asuḥ",
+              "parts": ["asuḥ"],
+              "at": [3],
+              "join": "t before a becomes d",
+              "meaning": "the breath",
+              "confidence": "high",
+              "note": "asu is breath; the sound sequence asura is only an accident of joining"
+            },
+            {
+              "form": "anilaḥ",
+              "parts": ["anilaḥ"],
+              "at": [3],
+              "join": "ḥ before a becomes r",
+              "meaning": "the wind",
+              "confidence": "high"
+            },
+            {
+              "form": "candrasūryau",
+              "parts": ["candra", "sūryau"],
+              "at": [3],
+              "join": "ḥ before c becomes ś",
+              "meaning": "moon and sun",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [4],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "netre",
+              "parts": ["netre"],
+              "at": [5],
+              "meaning": "the two eyes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "karṇāvāśāḥ śiro dyaurmukhamapi dahano yasya vāsteyamabdhiḥ",
+          "easy": "karṇā-vāśāḥ śiro dyaur-mukha-mapi dahano yasya vāsteya-mabdhiḥ",
+          "words": [
+            {
+              "form": "karṇau",
+              "parts": ["karṇau"],
+              "at": [0],
+              "meaning": "the two ears",
+              "confidence": "high"
+            },
+            {
+              "form": "āśāḥ",
+              "parts": ["āśāḥ"],
+              "at": [0],
+              "join": "au before ā becomes āv",
+              "meaning": "the directions",
+              "confidence": "high",
+              "note": "āśā here means a direction of space"
+            },
+            {
+              "form": "śiraḥ",
+              "parts": ["śiraḥ"],
+              "at": [1],
+              "meaning": "the head",
+              "confidence": "high"
+            },
+            {
+              "form": "dyauḥ",
+              "parts": ["dyauḥ"],
+              "at": [2],
+              "join": "aḥ before d becomes o",
+              "meaning": "heaven",
+              "confidence": "high"
+            },
+            {
+              "form": "mukham",
+              "parts": ["mukham"],
+              "at": [2],
+              "join": "ḥ before m becomes r",
+              "meaning": "the mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [2],
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "dahanaḥ",
+              "parts": ["dahanaḥ"],
+              "at": [3],
+              "meaning": "fire",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": ["yasya"],
+              "at": [4],
+              "join": "aḥ before y becomes o",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsteyam",
+              "parts": ["vāsteyam"],
+              "at": [5],
+              "meaning": "the lower belly",
+              "confidence": "medium",
+              "note": "taken as one word from vasti, the bladder or lower belly; some may read a word for dwelling or garment here, but those do not give this form cleanly"
+            },
+            {
+              "form": "abdhiḥ",
+              "parts": ["abdhiḥ"],
+              "at": [5],
+              "meaning": "the ocean",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "antaḥsthaṃ yasya viśvaṃ suranarakhagagobhogigandharvadaityaiḥ",
+          "easy": "antaḥsthaṃ yasya viśvaṃ sura-nara-khaga-gobhogi-gandharva-daityaiḥ",
+          "words": [
+            {
+              "form": "antaḥstham",
+              "parts": ["antar", "stham"],
+              "at": [0],
+              "inside": ["r before s becomes ḥ"],
+              "meaning": "standing within",
+              "confidence": "high",
+              "note": "r of antar becomes ḥ before s"
+            },
+            {
+              "form": "yasya",
+              "parts": ["yasya"],
+              "at": [1],
+              "join": "m before y becomes ṃ",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvam",
+              "parts": ["viśvam"],
+              "at": [2],
+              "meaning": "the universe",
+              "confidence": "high"
+            },
+            {
+              "form": "suranarakhagagobhogigandharvadaityaiḥ",
+              "parts": ["sura", "nara", "khaga", "go", "bhogi", "gandharva", "daityaiḥ"],
+              "at": [3],
+              "join": "m before s becomes ṃ",
+              "meaning": "with gods, people, birds, cattle, serpents, gandharvas and demons",
+              "confidence": "high",
+              "note": "bhogi is a serpent; the ḥ stays because of the pause, though the next line begins with c"
+            }
+          ]
+        },
+        {
+          "printed": "citraṃ raṃramyate taṃ tribhuvanavapuṣaṃ viṣṇumīśaṃ namāmi",
+          "easy": "citraṃ raṃramyate taṃ tribhuvana-vapuṣaṃ viṣṇu-mīśaṃ namāmi",
+          "words": [
+            {
+              "form": "citram",
+              "parts": ["citram"],
+              "at": [0],
+              "meaning": "wonderfully",
+              "confidence": "high",
+              "note": "best taken as an adverb, wonderfully"
+            },
+            {
+              "form": "raṃramyate",
+              "parts": ["raṃramyate"],
+              "at": [1],
+              "join": "m before r becomes ṃ",
+              "meaning": "plays with great delight",
+              "confidence": "high",
+              "note": "repeated-action form of ram, to play or delight"
+            },
+            {
+              "form": "tam",
+              "parts": ["tam"],
+              "at": [2],
+              "meaning": "him, that one",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanavapuṣam",
+              "parts": ["tri", "bhuvana", "vapuṣam"],
+              "at": [3],
+              "join": "m before t becomes ṃ",
+              "meaning": "whose body is the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇum",
+              "parts": ["viṣṇum"],
+              "at": [4],
+              "join": "m before v becomes ṃ",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "īśam",
+              "parts": ["īśam"],
+              "at": [4],
+              "meaning": "the Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": ["namāmi"],
+              "at": [5],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-2-refrain",
+      "section": "dhyana",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "oṃ namo bhagavate vāsudevāya",
+          "easy": "oṃ namo bhagavate vāsu-devāya",
+          "words": [
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [0],
+              "meaning": "the sacred syllable Om",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavate",
+              "parts": ["bhagavate"],
+              "at": [2],
+              "join": "aḥ before bh becomes o",
+              "meaning": "to the blessed Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsudevāya",
+              "parts": ["vāsudevāya"],
+              "at": [3],
+              "meaning": "to Vāsudeva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-3",
+      "section": "dhyana",
+      "metre": "mandakranta",
+      "lines": [
+        {
+          "printed": "śāntākāraṃ bhujagaśayanaṃ padmanābhaṃ sureśaṃ",
+          "easy": "śāntākāraṃ bhujaga-śayanaṃ padmanābhaṃ sureśaṃ",
+          "words": [
+            {
+              "form": "śāntākāram",
+              "parts": ["śānta", "ākāram"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "of peaceful form",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujagaśayanam",
+              "parts": ["bhujaga", "śayanam"],
+              "at": [1],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who lies on the serpent",
+              "confidence": "high"
+            },
+            {
+              "form": "padmanābham",
+              "parts": ["padma", "nābham"],
+              "at": [2],
+              "join": "m before p becomes ṃ",
+              "meaning": "with a lotus at his navel",
+              "confidence": "high",
+              "note": "nābhi, navel, becomes nābha at the end of this compound"
+            },
+            {
+              "form": "sureśam",
+              "parts": ["sura", "īśam"],
+              "at": [3],
+              "inside": ["a + ī becomes e"],
+              "join": "m before s becomes ṃ",
+              "meaning": "Lord of the gods",
+              "confidence": "high",
+              "note": "final m is printed ṃ because the next line begins with v"
+            }
+          ]
+        },
+        {
+          "printed": "viśvādhāraṃ gaganasadṛśaṃ meghavarṇaṃ śubhāṅgam",
+          "easy": "viśvādhāraṃ gagana-sadṛśaṃ meghavarṇaṃ śubhāṅgam",
+          "words": [
+            {
+              "form": "viśvādhāram",
+              "parts": ["viśva", "ādhāram"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "support of the universe",
+              "confidence": "high"
+            },
+            {
+              "form": "gaganasadṛśam",
+              "parts": ["gagana", "sadṛśam"],
+              "at": [1],
+              "join": "m before g becomes ṃ",
+              "meaning": "like the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "meghavarṇam",
+              "parts": ["megha", "varṇam"],
+              "at": [2],
+              "join": "m before m becomes ṃ",
+              "meaning": "with the colour of a cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhāṅgam",
+              "parts": ["śubha", "aṅgam"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with beautiful limbs",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lakṣmīkāntaṃ kamalanayanaṃ yogihṛddhyānagamyaṃ",
+          "easy": "lakṣmīkāntaṃ kamala-nayanaṃ yogihṛd-dhyāna-gamyaṃ",
+          "words": [
+            {
+              "form": "lakṣmīkāntam",
+              "parts": ["lakṣmī", "kāntam"],
+              "at": [0],
+              "meaning": "beloved of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalanayanam",
+              "parts": ["kamala", "nayanam"],
+              "at": [1],
+              "join": "m before k becomes ṃ",
+              "meaning": "lotus-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "yogihṛddhyānagamyam",
+              "parts": ["yogi", "hṛd", "dhyāna", "gamyam"],
+              "at": [2],
+              "join": "m before y becomes ṃ",
+              "meaning": "reached by meditation in the hearts of yogis",
+              "confidence": "high",
+              "note": "hṛd is the heart; final m is printed ṃ because the next line begins with v"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "lakṣmīkāntaṃ kamalanayanaṃ yogibhirdhyānagamyaṃ",
+              "note": "Two words, yogibhiḥ dhyānagamyam, \"reached by yogis through meditation\". The PDF has \"reached by meditation in the hearts of yogis\"."
+            }
+          ]
+        },
+        {
+          "printed": "vande viṣṇuṃ bhavabhayaharaṃ sarvalokaikanātham",
+          "easy": "vande viṣṇuṃ bhava-bhaya-haraṃ sarva-lokaika-nātham",
+          "words": [
+            {
+              "form": "vande",
+              "parts": ["vande"],
+              "at": [0],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇum",
+              "parts": ["viṣṇum"],
+              "at": [1],
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavabhayaharam",
+              "parts": ["bhava", "bhaya", "haram"],
+              "at": [2],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who removes the fear of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvalokaikanātham",
+              "parts": ["sarva", "loka", "eka", "nātham"],
+              "at": [3],
+              "inside": ["a + e becomes ai"],
+              "join": "m before s becomes ṃ",
+              "meaning": "the one Lord of all worlds",
+              "confidence": "high",
+              "note": "inside, a + e becomes ai"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-4",
+      "section": "dhyana",
+      "metre": "shalini",
+      "lines": [
+        {
+          "printed": "meghaśyāmaṃ pītakauśeyavāsaṃ",
+          "easy": "meghaśyāmaṃ pīta-kauśeya-vāsaṃ",
+          "words": [
+            {
+              "form": "meghaśyāmam",
+              "parts": ["megha", "śyāmam"],
+              "at": [0],
+              "meaning": "dark as a cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "pītakauśeyavāsam",
+              "parts": ["pīta", "kauśeya", "vāsam"],
+              "at": [1],
+              "join": "m before p becomes ṃ",
+              "meaning": "clothed in yellow silk",
+              "confidence": "high",
+              "note": "uses vāsa for garment; the commoner stem vāsas would give vāsasam. Final m is printed ṃ before the next line"
+            }
+          ]
+        },
+        {
+          "printed": "śrīvatsāṅkaṃ kaustubhodbhāsitāṅgam",
+          "easy": "śrīvatsāṅkaṃ kaustubhod-bhāsitāṅgam",
+          "words": [
+            {
+              "form": "śrīvatsāṅkam",
+              "parts": ["śrīvatsa", "aṅkam"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "marked with the Śrīvatsa",
+              "confidence": "high"
+            },
+            {
+              "form": "kaustubhodbhāsitāṅgam",
+              "parts": ["kaustubha", "udbhāsita", "aṅgam"],
+              "at": [1],
+              "inside": ["a + u becomes o", "a + a becomes ā"],
+              "join": "m before k becomes ṃ",
+              "meaning": "whose body shines with the Kaustubha gem",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "puṇyopetaṃ puṇḍarīkāyatākṣaṃ",
+          "easy": "puṇyopetaṃ puṇḍarīkā-yatākṣaṃ",
+          "words": [
+            {
+              "form": "puṇyopetam",
+              "parts": ["puṇya", "upetam"],
+              "at": [0],
+              "inside": ["a + u becomes o"],
+              "meaning": "full of holiness",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇḍarīkāyatākṣam",
+              "parts": ["puṇḍarīka", "āyata", "akṣam"],
+              "at": [1],
+              "inside": ["a + ā becomes ā", "a + a becomes ā"],
+              "join": "m before p becomes ṃ",
+              "meaning": "with long eyes like lotuses",
+              "confidence": "high",
+              "note": "akṣi, eye, becomes akṣa at the end of this compound; final m is printed ṃ before the next line"
+            }
+          ]
+        },
+        {
+          "printed": "viṣṇuṃ vande sarvalokaikanātham",
+          "easy": "viṣṇuṃ vande sarva-lokaika-nātham",
+          "words": [
+            {
+              "form": "viṣṇum",
+              "parts": ["viṣṇum"],
+              "at": [0],
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": ["vande"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvalokaikanātham",
+              "parts": ["sarva", "loka", "eka", "nātham"],
+              "at": [2],
+              "inside": ["a + e becomes ai"],
+              "meaning": "the one Lord of all worlds",
+              "confidence": "high",
+              "note": "inside, a + e becomes ai"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-5",
+      "section": "dhyana",
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "namaḥ samastabhūtānāmādibhūtāya bhūbhṛte",
+          "easy": "namaḥ samasta-bhūtānā-mādi-bhūtāya bhūbhṛte",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [0],
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "samastabhūtānām",
+              "parts": ["samasta", "bhūtānām"],
+              "at": [1],
+              "meaning": "of all beings",
+              "confidence": "high"
+            },
+            {
+              "form": "ādibhūtāya",
+              "parts": ["ādi", "bhūtāya"],
+              "at": [1],
+              "meaning": "to the first of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūbhṛte",
+              "parts": ["bhū", "bhṛte"],
+              "at": [2],
+              "meaning": "to the bearer of the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anekarūparūpāya viṣṇave prabhaviṣṇave",
+          "easy": "aneka-rūpa-rūpāya viṣṇave prabha-viṣṇave",
+          "words": [
+            {
+              "form": "anekarūparūpāya",
+              "parts": ["aneka", "rūpa", "rūpāya"],
+              "at": [0],
+              "meaning": "whose nature takes many forms",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇave",
+              "parts": ["viṣṇave"],
+              "at": [1],
+              "meaning": "to Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhaviṣṇave",
+              "parts": ["prabhaviṣṇave"],
+              "at": [2],
+              "meaning": "to the mighty one",
+              "confidence": "high",
+              "note": "one word, prabhaviṣṇu, mighty; it does not contain the name viṣṇu"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-6",
+      "section": "dhyana",
+      "metre": "vamshastha",
+      "lines": [
+        {
+          "printed": "saśaṅkhacakraṃ sakirīṭakuṇḍalaṃ",
+          "easy": "saśaṅkha-cakraṃ sakirīṭa-kuṇḍalaṃ",
+          "words": [
+            {
+              "form": "saśaṅkhacakram",
+              "parts": ["sa", "śaṅkha", "cakram"],
+              "at": [0],
+              "meaning": "with conch and discus",
+              "confidence": "high"
+            },
+            {
+              "form": "sakirīṭakuṇḍalam",
+              "parts": ["sa", "kirīṭa", "kuṇḍalam"],
+              "at": [1],
+              "join": "m before s becomes ṃ",
+              "meaning": "with crown and earrings",
+              "confidence": "high",
+              "note": "final m is printed ṃ because the next line begins with s"
+            }
+          ]
+        },
+        {
+          "printed": "sapītavastraṃ sarasīruhekṣaṇam",
+          "easy": "sapīta-vastraṃ sarasī-ruhekṣaṇam",
+          "words": [
+            {
+              "form": "sapītavastram",
+              "parts": ["sa", "pīta", "vastram"],
+              "at": [0],
+              "meaning": "with yellow clothes",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasīruhekṣaṇam",
+              "parts": ["sarasī", "ruha", "īkṣaṇam"],
+              "at": [1],
+              "inside": ["a + ī becomes e"],
+              "join": "m before s becomes ṃ",
+              "meaning": "lotus-eyed",
+              "confidence": "high",
+              "note": "sarasīruha, lake-grown, is the lotus"
+            }
+          ]
+        },
+        {
+          "printed": "sahāravakṣaḥsthalaśobhikaustubhaṃ",
+          "easy": "sahāra-vakṣaḥ-sthala-śobhi-kaustubhaṃ",
+          "words": [
+            {
+              "form": "sahāravakṣaḥsthalaśobhikaustubham",
+              "parts": ["sa", "hāra", "vakṣas", "sthala", "śobhi", "kaustubham"],
+              "at": [0],
+              "inside": ["s before s becomes ḥ"],
+              "meaning": "with the Kaustubha shining on his garlanded chest",
+              "confidence": "high",
+              "note": "sa goes with hāra: the chest with its necklace, on which the kaustubha shines. Final m is printed ṃ before the next line"
+            }
+          ],
+          "variants": [
+            {
+              "source": "pbommidi/vishnu-sahasra-namam (Sanskrit Wikisource)",
+              "reading": "sahāravakṣaḥsthalakaustubhaśriyaṃ",
+              "note": "\"Whose chest with its necklace has the beauty of the kaustubha\", for the PDF's \"on whose chest with its necklace the kaustubha shines\"."
+            }
+          ]
+        },
+        {
+          "printed": "namāmi viṣṇuṃ śirasā caturbhujam",
+          "easy": "namāmi viṣṇuṃ śirasā caturbhujam",
+          "words": [
+            {
+              "form": "namāmi",
+              "parts": ["namāmi"],
+              "at": [0],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇum",
+              "parts": ["viṣṇum"],
+              "at": [1],
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "śirasā",
+              "parts": ["śirasā"],
+              "at": [2],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with my head",
+              "confidence": "high"
+            },
+            {
+              "form": "caturbhujam",
+              "parts": ["catur", "bhujam"],
+              "at": [3],
+              "meaning": "four-armed",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-7",
+      "section": "dhyana",
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "chāyāyāṃ pārijātasya hemasiṃhāsanopari",
+          "easy": "chāyāyāṃ pāri-jātasya hema-siṃhā-sanopari",
+          "words": [
+            {
+              "form": "chāyāyām",
+              "parts": ["chāyāyām"],
+              "at": [0],
+              "meaning": "in the shade",
+              "confidence": "high"
+            },
+            {
+              "form": "pārijātasya",
+              "parts": ["pārijātasya"],
+              "at": [1],
+              "join": "m before p becomes ṃ",
+              "meaning": "of the Pārijāta tree",
+              "confidence": "high"
+            },
+            {
+              "form": "hemasiṃhāsanopari",
+              "parts": ["hema", "siṃha", "āsana", "upari"],
+              "at": [2],
+              "inside": ["a + ā becomes ā", "a + u becomes o"],
+              "meaning": "upon a golden throne",
+              "confidence": "high",
+              "note": "upari, upon, is joined into the compound; its i stays unjoined before the next line"
+            }
+          ]
+        },
+        {
+          "printed": "āsīnamambudaśyāmamāyatākṣamalaṅkṛtam",
+          "easy": "āsīna-mambuda-śyāma-māyatākṣa-malaṅkṛtam",
+          "words": [
+            {
+              "form": "āsīnam",
+              "parts": ["āsīnam"],
+              "at": [0],
+              "meaning": "seated",
+              "confidence": "high"
+            },
+            {
+              "form": "ambudaśyāmam",
+              "parts": ["ambuda", "śyāmam"],
+              "at": [0],
+              "meaning": "dark as a rain cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "āyatākṣam",
+              "parts": ["āyata", "akṣam"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "with long eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "alaṅkṛtam",
+              "parts": ["alaṅkṛtam"],
+              "at": [0],
+              "meaning": "adorned",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-dhyana-8",
+      "section": "dhyana",
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "candrānanaṃ caturbāhuṃ śrīvatsāṅkitavakṣasam",
+          "easy": "candrānanaṃ caturbāhuṃ śrīvat-sāṅkita-vakṣasam",
+          "words": [
+            {
+              "form": "candrānanam",
+              "parts": ["candra", "ānanam"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "with a face like the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "caturbāhum",
+              "parts": ["catur", "bāhum"],
+              "at": [1],
+              "join": "m before c becomes ṃ",
+              "meaning": "four-armed",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīvatsāṅkitavakṣasam",
+              "parts": ["śrīvatsa", "aṅkita", "vakṣasam"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "join": "m before ś becomes ṃ",
+              "meaning": "whose chest bears the Śrīvatsa mark",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rukmiṇīsatyabhāmābhyāṃ sahitaṃ kṛṣṇamāśraye",
+          "easy": "rukmiṇī-satya-bhāmābhyāṃ sahitaṃ kṛṣṇa-māśraye",
+          "words": [
+            {
+              "form": "rukmiṇīsatyabhāmābhyām",
+              "parts": ["rukmiṇī", "satyabhāmābhyām"],
+              "at": [0],
+              "meaning": "by Rukmiṇī and Satyabhāmā",
+              "confidence": "high"
+            },
+            {
+              "form": "sahitam",
+              "parts": ["sahitam"],
+              "at": [1],
+              "join": "m before s becomes ṃ",
+              "meaning": "accompanied",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": ["kṛṣṇam"],
+              "at": [2],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": ["āśraye"],
+              "at": [2],
+              "meaning": "I take refuge in",
+              "confidence": "high",
+              "note": "verb: I take refuge in"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
