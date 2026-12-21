@@ -9,6 +9,7 @@ content/audio/hold.json lists lines not to make yet, because their wording is no
 """
 import argparse
 import glob
+import hashlib
 import json
 import os
 import re
@@ -103,6 +104,9 @@ def merge(a):
     fresh = []
     for path in sorted(glob.glob(f"{a.clips}/**/*.json", recursive=True)):
         new = read(path, None)
+        with open(path[:-5] + ".mp3", "rb") as f:  # a clip can pass through folders that add metadata
+            data = f.read()
+        new |= {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
         old = index.get(new["id"])
         rank = lambda c: (c["screen"]["result"] == "pass", c["screen"]["score"])  # noqa: E731
         if old and old["text"] == new["text"] and rank(old) >= rank(new):
