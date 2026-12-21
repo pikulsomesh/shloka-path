@@ -1,0 +1,87 @@
+import { expect, test, type Page } from '@playwright/test'
+
+/** Plays the real sound many times faster, so that a whole playlist fits in a test. */
+const hurry = (page: Page) =>
+  page.addInitScript(() => {
+    const rate = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate')!
+    Object.defineProperty(HTMLMediaElement.prototype, 'playbackRate', {
+      ...rate,
+      set(value: number) { rate.set!.call(this, value * 12) },
+    })
+  })
+
+const place = (page: Page) => page.getByTestId('place')
+
+test('driving mode plays ten shlokas to the end after one tap', async ({ page }) => {
+  test.setTimeout(90_000)
+  await hurry(page)
+  await page.goto('./#/drive')
+  await page.getByRole('button', { name: 'Start' }).click()
+  await expect(place(page)).toHaveText('1 of 10')
+  await expect(place(page)).toHaveText('10 of 10', { timeout: 60_000 })
+  await expect(page.getByText('Finished.')).toBeVisible({ timeout: 20_000 })
+})
+
+test('the lock screen shows the shloka and controls it', async ({ page }) => {
+  await page.addInitScript(() => {
+    const handlers: Record<string, () => void> = {}
+    Object.assign(window, { lockScreen: handlers })
+    const original = navigator.mediaSession.setActionHandler.bind(navigator.mediaSession)
+    navigator.mediaSession.setActionHandler = (action, handler) => {
+      handlers[action] = handler as () => void
+      original(action, handler)
+    }
+  })
+  const press = (action: string) =>
+    page.evaluate((name) => (window as unknown as { lockScreen: Record<string, () => void> }).lockScreen[name]!(), action)
+  const title = () => page.evaluate(() => navigator.mediaSession.metadata?.title)
+
+  await page.goto('./#/listen')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
+  const first = await title()
+  expect(first).toBeTruthy()
+  await press('nexttrack')
+  await expect(place(page)).toHaveText('2 of 10')
+  expect(await title()).not.toBe(first)
+  await press('pause')
+  await expect(page.getByRole('button', { name: 'Resume' })).toBeVisible()
+  expect(await page.evaluate(() => navigator.mediaSession.playbackState)).toBe('paused')
+  await press('play')
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
+  await press('previoustrack')
+  await expect(place(page)).toHaveText('1 of 10')
+})
+
+test('choices are remembered, and a pause gives the learner a turn', async ({ page }) => {
+  await hurry(page)
+  await page.goto('./#/listen')
+  await page.getByRole('radio', { name: 'One shloka' }).check()
+  await page.getByRole('radio', { name: '0.75×' }).check()
+  await page.getByRole('radio', { name: 'After each line' }).check()
+  await page.getByRole('radio', { name: '2', exact: true }).check()
+  await page.reload()
+  await expect(page.getByRole('radio', { name: '0.75×' })).toBeChecked()
+  await expect(page.getByRole('radio', { name: 'After each line' })).toBeChecked()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.getByText('Your turn. Say it aloud.')).toBeVisible()
+  await expect(place(page)).toHaveText('1 of 1, time 2 of 2')
+  await expect(page.getByText('Finished.')).toBeVisible()
+})
+
+test('sound continues on other pages', async ({ page }) => {
+  await page.goto('./#/listen')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await page.getByRole('link', { name: 'Credits' }).click()
+  await page.getByRole('link', { name: 'Listen' }).click()
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
+})
+
+test('player screens fit the width', async ({ page }) => {
+  for (const name of ['listen', 'drive']) {
+    await page.goto(`./#/${name}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    if (name === 'listen') await page.getByRole('radio', { name: 'Any range' }).check()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
+  }
+})
