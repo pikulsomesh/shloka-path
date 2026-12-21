@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
-import { readReviewFile } from '../../app/review/model'
+import { listItems, readReviewFile, reviewFile } from '../../app/review/model'
+import { loadContent } from '../../tools/review/content'
 
 const card = (page: Page) => page.locator('[data-item]')
 const idOf = async (page: Page) => (await card(page).getAttribute('data-item'))!
@@ -12,6 +13,16 @@ test.beforeEach(async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible()
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')
 })
+
+/** Answers every single word, because hundreds of them come before the first whole line. */
+async function openFirstLine(page: Page) {
+  const { content } = loadContent('.')
+  const words = listItems(content).filter(({ kind }) => kind === 'meaning' || kind === 'pieces')
+  const answers = words.map(({ id, seen }) => ({ id, seen, verdict: 'approve' as const, at: new Date().toISOString() }))
+  await page.evaluate((saved) => localStorage.setItem('shloka-path-review', saved), JSON.stringify(reviewFile(answers)))
+  await page.reload()
+  await expect(card(page)).toHaveAttribute('data-item', /\/line$/)
+}
 
 async function exported(page: Page) {
   const download = page.waitForEvent('download')
@@ -49,7 +60,7 @@ test('answers are kept, can be undone and come out in the file', async ({ page }
 })
 
 test('breaks are corrected by tapping, and wrong ones are refused', async ({ page }) => {
-  while (!(await idOf(page)).includes('/line')) await button(page, 'Skip').click()
+  await openFirstLine(page)
   const id = await idOf(page)
   await button(page, 'Correct').click()
   await page.getByRole('group', { name: 'Breaks' }).getByRole('button', { pressed: false }).first().click()
@@ -76,7 +87,7 @@ test('answers from another device can be added', async ({ page }) => {
 })
 
 test('fits the screen while correcting a line', async ({ page }) => {
-  while (!(await idOf(page)).includes('/line')) await button(page, 'Skip').click()
+  await openFirstLine(page)
   await button(page, 'Correct').click()
   await page.getByRole('textbox').first().focus()
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
