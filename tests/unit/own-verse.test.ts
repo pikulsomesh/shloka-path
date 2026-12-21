@@ -81,7 +81,7 @@ test('text that cannot be used is refused in plain words', () => {
 })
 
 test('odd text never breaks the page', () => {
-  for (const odd of ['Hello, this is my shopping list', '# title', 'metre: nonsense', 'k', 'ktp', '॥', '1.2.3', 'a|b|c||', 'राम ✿ 🙂 राम', 'क्', '-a-', 'ñ', 'uvāca', 'arjuna uvāca', '<b>rāma</b>']) {
+  for (const odd of ['Hello, this is my shopping list', '# title', 'metre: nonsense', 'k', 'ktp', '॥', '1.2.3', 'a|b|c||', 'राम ✿ 🙂 राम', 'क्', '-a-', 'ñ', 'uvāca', 'arjuna uvāca', '<b>rāma</b>', '<img src=x onerror=alert(1)>']) {
     let reading
     try {
       reading = read(odd)
@@ -92,4 +92,9 @@ test('odd text never breaks the page', () => {
     for (const { verse } of reading.verses)
       for (const line of verse.lines) for (const view of ['easy', 'printed'] as const) markLine(line, view, verse.metre, true)
   }
+})
+
+test('no part of a pasted tag is left in what is drawn', () => {
+  for (const text of [`<img src=x onerror="run()"> ${GITA}`, 'rāma <img src=x onerror="run()"> rāma', 'rāma&lt;img&gt;', '<svg/onload=run()>'])
+    for (const { verse } of read(text).verses) expect(JSON.stringify([verse.speaker, verse.lines.map(({ printed, easy, words }) => [printed, easy, words.map(({ form, parts }) => [form, parts])])])).not.toMatch(/[<>&=]/)
 })

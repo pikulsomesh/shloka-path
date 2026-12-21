@@ -79,3 +79,33 @@ test('Delete my data removes pasted verses too', async ({ page }) => {
   await expect(page.getByLabel('Paste a verse')).toBeVisible()
   await expect(page.getByText('Saved on this device')).toBeHidden()
 })
+
+test('pasted web code shows as plain letters and never runs', async ({ page }) => {
+  const ran: string[] = []
+  page.on('dialog', (dialog) => { ran.push(dialog.message()); void dialog.dismiss() })
+  const attacks = [
+    'rāma <img src="x" onerror="window.ran = true"> rāma',
+    '<svg onload="window.ran = true"></svg> rāma',
+    `${VERSE}\n<img src=x onerror=window.ran=true>`,
+    'rāma\u003Ciframe srcdoc="<script>parent.ran = true</script>">',
+    '&lt;img src=x onerror=window.ran=true&gt; rāma',
+  ]
+  for (const attack of attacks) {
+    await page.goto('./#/my-verses')
+    await page.getByLabel('Paste a verse').fill(attack)
+    await page.getByRole('button', { name: 'Show the verse' }).click()
+    const verse = page.getByRole('region', { name: 'Your verse' })
+    await expect(verse).toContainText(/rāma|kāraste/)
+    for (const view of ['As printed', 'Easy to say']) {
+      await page.getByRole('radio', { name: view }).check()
+      await expect(verse.locator('img, svg, iframe, script, [onerror], [onload]')).toHaveCount(0)
+    }
+    await page.goto('./#/my-verses')
+    await expect(page.getByText('Saved on this device')).toBeVisible()
+    await expect(page.locator('main').locator('img, svg, iframe, script, [onerror], [onload]')).toHaveCount(0)
+  }
+  // A failed picture reports its error a moment later.
+  await page.waitForTimeout(300)
+  expect(await page.evaluate(() => 'ran' in window)).toBe(false)
+  expect(ran).toEqual([])
+})
