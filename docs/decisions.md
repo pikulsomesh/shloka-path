@@ -19,3 +19,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
 | 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
 | 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | A new learner sees one card on Today, not a tour, and a Help page that Settings and the reader link to | Reading starts in one tap, and the explanations are there when they are wanted |
+| 2026-12-21 | The pronunciation key gives near matches in English and says where customs differ (ṛ, jñ, ḥ) | No English word matches exactly, and a learner's teacher has the last word |

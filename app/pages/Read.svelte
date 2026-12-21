@@ -32,7 +32,7 @@
 </script>
 
 <h1>{text.title}</h1>
-<p>Tap a word for its parts and meaning.</p>
+<p>Tap a word for its parts and meaning. <a href="#/help/marks">How to read the marks</a></p>
 <p class="review">The word breaks marked “Unreviewed” have not been checked by a person yet.</p>
 
 {#if texts.length > 1}
