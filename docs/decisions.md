@@ -40,3 +40,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The opening and closing sections use the PDF's wording, and each line that reads differently in the open data records that reading | Default in the plan. Differences that are only spelling or spacing are not recorded |
 | 2026-12-21 | The short refrains and the salutations "oṃ namo viṣṇave" and "oṃ namo bhagavate" are included, as entries of their own | They are printed in the PDF and recited. The open data has the refrains but not the two salutations |
 | 2026-12-21 | Three irregular joins are listed by name in `tools/sandhi.ts`: vartatedaṃ, śiroru and the pause before oṃ | A general rule for them would let real mistakes through |
+| 2026-12-21 | An answer in review mode counts only while the content says exactly what the reviewer saw | A later edit then puts the item back in the list, and a check fails if a verse says "approved" without a matching answer in `content/review/decisions.json` |
+| 2026-12-21 | A verse's breaks are approved when every line has been approved as a whole. Uncertain and long words are asked about first, on their own | Approving a line takes one tap, and nothing in it is skipped |
+| 2026-12-21 | Approving a split leaves its confidence level alone | Confidence describes the evidence, and approval says who checked it |
