@@ -1,5 +1,6 @@
 <script lang="ts">
   import './buttons.css'
+  import { readingLeads } from '../ekadashi/calendar'
   import { welcome } from '../help/welcome.svelte'
   import type { Step } from './format'
   import { nextLesson } from './path'
@@ -31,7 +32,7 @@
 {#if progress.state !== 'loading' && !(progress.state === 'ready' && welcome.open && progress.saved.events.length === 0)}
   <section aria-label="Practice">
     {#if next}
-      <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(next.verse)}</a></p>
+      <p><a class={['progress-button', !readingLeads() && 'main']} href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(next.verse)}</a></p>
       <p class="muted">Next step: {doing[next.step]}.</p>
     {:else}
       <p>You have finished every lesson. <a href="#/practise">Practise any verse again</a>.</p>

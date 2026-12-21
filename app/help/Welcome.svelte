@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { readingLeads } from '../ekadashi/calendar'
   import { texts } from '../lib/text'
   import { install } from './install.svelte'
   import { welcome } from './welcome.svelte'
@@ -11,7 +12,7 @@
   <section aria-labelledby="welcome-title">
     <h2 id="welcome-title">New here?</h2>
     <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line. Tap any word to see what it means.</p>
-    <p><a class="filled" href="#/read/{first.id}" onclick={close}>Start with verse 1</a></p>
+    <p><a class={{ filled: !readingLeads() }} href="#/read/{first.id}" onclick={close}>Start with verse 1</a></p>
     <ul>
       <li><a href="#/help/marks" onclick={close}>How to read the marks</a></li>
       {#if !install.installed && install.device !== 'computer'}
