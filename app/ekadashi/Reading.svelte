@@ -1,7 +1,8 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
-    import { texts, verseTitle } from '../lib/text'
+    import { dandaAfter } from '../lib/metre'
+  import { texts, verseTitle } from '../lib/text'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
@@ -104,7 +105,7 @@
         {/if}
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
-          <SanskritLine {line} {view} metre={verse.metre} end={i === verse.lines.length - 1 ? '॥' : '।'} />
+          <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
         {/each}
       </article>
     {/each}

@@ -47,5 +47,5 @@
   .count { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
   a:not(p a) { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
-  .next span:first-child { font-weight: 600; color: var(--mark); }
+  .next span:first-child { font-weight: 600; color: var(--accent); }
 </style>

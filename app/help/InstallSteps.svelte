@@ -69,5 +69,5 @@
   h3 { margin-top: 1.25rem; font-size: 1.15rem; }
   ol, ul { max-width: 40rem; padding-left: 1.4rem; }
   li { margin: 0.35rem 0; }
-  summary { line-height: 2.75rem; color: var(--mark); cursor: pointer; }
+  summary { line-height: 2.75rem; color: var(--accent); cursor: pointer; }
 </style>

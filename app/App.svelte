@@ -119,7 +119,7 @@
   header a[aria-current] { color: var(--ink); }
   nav { display: flex; gap: 0 1.5rem; }
   nav a { display: flex; align-items: center; gap: 0.4rem; border-bottom: 2px solid transparent; }
-  nav a[aria-current] { border-color: var(--mark); }
+  nav a[aria-current] { border-color: var(--accent); }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
   main {

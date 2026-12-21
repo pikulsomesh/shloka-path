@@ -3,6 +3,7 @@
   import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
+  import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
 
   interface Props {
@@ -35,10 +36,13 @@
     </ul>
   {:else}
     {#each verse.lines as line, i (i)}
-      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i) || undefined} onpick={(words) => onpick(i, words)} />
+      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
     {/each}
   {/if}
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
+  {#if verse.commentary}
+    <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
+  {/if}
 </article>
 
 <style>
@@ -49,7 +53,7 @@
   [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
   @media (hover: hover) {
-    .names button:hover { background: var(--mark-wash); }
+    .names button:hover { background: var(--accent-wash); }
   }
   .speaker { color: var(--muted); }
   .names { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }

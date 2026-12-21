@@ -72,7 +72,7 @@
   }
   /* Dark whatever the theme, so that the phone does not light up the car at night. The colours are fixed because the
      build settles the theme's variables for the whole page, so they cannot be dark in one place. */
-  .road { position: fixed; inset: 0; z-index: 10; background: #05060f; color: #a9afd0; color-scheme: dark; }
+  .road { position: fixed; inset: 0; z-index: 10; background: #0d0906; color: #cbae9d; color-scheme: dark; }
   .whole {
     display: grid;
     place-content: center;
@@ -94,9 +94,9 @@
     right: 1rem;
     min-width: 5rem;
     height: 3.25rem;
-    border: 1px solid #2d3466;
+    border: 1px solid #463127;
     border-radius: 0.5rem;
-    background: #05060f;
+    background: #0d0906;
     cursor: pointer;
   }
 </style>

@@ -114,6 +114,6 @@
   [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
   .place { font-size: 0.9rem; }
   @media (hover: hover) {
-    a:hover { background: var(--mark-wash); }
+    a:hover { background: var(--accent-wash); }
   }
 </style>
