@@ -12,10 +12,22 @@
 </script>
 
 <h1>Learn to recite the Viṣṇu Sahasranāma</h1>
-<p>The reader is being built. The first ten verses come next, each shown as printed, split into pieces that are easy to say, and by meaning.</p>
-<p><a href="#/status">See what is live and what is next</a></p>
+<p>The first ten verses of the names are ready. See each one as printed, split into pieces that are easy to say, or by meaning.</p>
+<p><a class="start" href="#/read">Read verses 1 to 10</a></p>
+<p>The rest of the text, audio and lessons are on the way. <a href="#/status">See what is next</a>.</p>
 <p class="offline" data-offline={offline} role="status">{messages[offline]}</p>
 
 <style>
+  .start {
+    display: inline-block;
+    margin: 0.75rem 0;
+    padding: 0 1.4rem;
+    line-height: 3rem;
+    border-radius: 0.6rem;
+    background: var(--ink);
+    color: var(--paper);
+    text-decoration: none;
+    font-weight: 600;
+  }
   .offline { color: var(--muted); margin-top: 2rem; }
 </style>

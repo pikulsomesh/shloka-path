@@ -1,5 +1,5 @@
 /** Pages live behind the # so that every address works from a subfolder and offline. */
-export const pages = ['today', 'status', 'credits'] as const
+export const pages = ['today', 'read', 'settings', 'status', 'credits'] as const
 export type Page = (typeof pages)[number]
 
 export interface Route {
