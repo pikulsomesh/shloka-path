@@ -19,3 +19,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
 | 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
 | 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | Saved progress is a history of tries that is only ever added to. Levels, reviews and streaks are worked out from it | Two devices can then be combined in any order, and nothing is counted twice |
+| 2026-12-21 | The name verses come first on the learning path, and the opening and closing sections follow | They are what most learners come for. Any verse can still be opened at any time |
+| 2026-12-21 | A shaky try finishes a step and a missed one does not | Learners keep moving, and difficult words come back in review anyway |
+| 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
+| 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
+| 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |

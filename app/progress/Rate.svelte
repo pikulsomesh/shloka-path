@@ -1,7 +1,7 @@
 <script lang="ts">
+  import { settings, show } from '../lib/settings.svelte'
   import type { Rating, WordKey } from './format'
   import type { PathWord } from './path'
-  import { show } from './show.svelte'
 
   let { words = [], save }: {
     /** The words to choose from when a try was not easy. With none, a rating is saved at once. */
@@ -48,7 +48,7 @@
   <p id="rate-question" class="question">How did it go?</p>
   <div class="row">
     {#each choices as choice (choice.rating)}
-      <button type="button" class="button" aria-pressed={rating === choice.rating} disabled={busy} onclick={() => choose(choice.rating)}>
+      <button type="button" class="progress-button" aria-pressed={rating === choice.rating} disabled={busy} onclick={() => choose(choice.rating)}>
         {choice.label}
       </button>
     {/each}
@@ -60,11 +60,11 @@
     <p id="hard-question" class="question">Which words were difficult? They will come back for review.</p>
     <div class="row">
       {#each words as word (word.key)}
-        <button type="button" class={['button', 'word', show.script === 'devanagari' && 'deva']} lang={show.lang}
-          aria-pressed={hard.includes(word.key)} disabled={busy} onclick={() => toggle(word.key)}>{show.text(word.printed)}</button>
+        <button type="button" class={['progress-button', 'word', settings.script === 'devanagari' && 'deva']} lang="sa"
+          aria-pressed={hard.includes(word.key)} disabled={busy} onclick={() => toggle(word.key)}>{show(word.printed)}</button>
       {/each}
     </div>
-    <button type="button" class="button main" disabled={busy} onclick={() => rating && finish(rating)}>
+    <button type="button" class="progress-button main" disabled={busy} onclick={() => rating && finish(rating)}>
       {hard.length > 0 ? 'Save and go on' : 'Go on without choosing'}
     </button>
   </div>

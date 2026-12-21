@@ -1,15 +1,19 @@
 <script lang="ts">
+  import './buttons.css'
   import { dayOf } from './days'
   import { FormatError, parseProgress } from './format'
-  import { noteExport } from './progress.svelte'
-  import type { ProgressStore } from './store'
-
-  let { store }: { store: ProgressStore } = $props()
+  import { noteExport, progress } from './progress.svelte'
+  import { resetSettings } from './settings-link.svelte'
 
   let message = $state('')
   let asking = $state(false)
   let busy = $state(false)
   let picker: HTMLInputElement
+
+  function saving() {
+    if (!progress.store) throw new FormatError('This browser is not letting the app save, so there is nothing to export, import or delete.')
+    return progress.store
+  }
 
   async function attempt(work: () => Promise<string>, failed: string) {
     busy = true
@@ -27,7 +31,7 @@
     attempt(async () => {
       const now = Date.now()
       const name = `shloka-path-progress-${dayOf(now)}.json`
-      const url = URL.createObjectURL(new Blob([JSON.stringify(await store.read())], { type: 'application/json' }))
+      const url = URL.createObjectURL(new Blob([JSON.stringify(await saving().read())], { type: 'application/json' }))
       const link = document.createElement('a')
       link.href = url
       link.download = name
@@ -48,7 +52,7 @@
       } catch {
         throw new FormatError('This is not a Shloka Path progress file.')
       }
-      const added = await store.importFile(parseProgress(data))
+      const added = await saving().importFile(parseProgress(data))
       if (added === 0) return 'Imported. Everything in your practice history was already here.'
       return `Imported. ${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
     }, 'The file could not be imported. Nothing was changed.')
@@ -58,7 +62,8 @@
 
   const remove = () =>
     attempt(async () => {
-      await store.clear()
+      await saving().clear()
+      resetSettings()
       asking = false
       return 'Your progress was deleted.'
     }, 'Your progress could not be deleted. Try again.')
@@ -71,8 +76,8 @@
     import on another device. Importing adds to what is there and never removes anything.
   </p>
   <div class="actions">
-    <button type="button" onclick={exportFile} disabled={busy}>Export my progress</button>
-    <button type="button" onclick={() => picker.click()} disabled={busy}>Import a file</button>
+    <button type="button" class="progress-button" onclick={exportFile} disabled={busy}>Export my progress</button>
+    <button type="button" class="progress-button" onclick={() => picker.click()} disabled={busy}>Import a file</button>
     <input bind:this={picker} type="file" accept=".json,application/json" onchange={importFile} aria-label="Progress file" hidden />
   </div>
 
@@ -83,13 +88,13 @@
         export one first if you might want them back.
       </p>
       <div class="actions">
-        <button type="button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>
-        <button type="button" class="delete" onclick={remove} disabled={busy}>Delete it all</button>
+        <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>
+        <button type="button" class="progress-button delete" onclick={remove} disabled={busy}>Delete it all</button>
       </div>
     </div>
   {:else}
     <div class="actions">
-      <button type="button" onclick={() => { message = ''; asking = true }} disabled={busy}>Delete my data</button>
+      <button type="button" class="progress-button" onclick={() => { message = ''; asking = true }} disabled={busy}>Delete my data</button>
     </div>
   {/if}
 
@@ -98,15 +103,6 @@
 
 <style>
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
-  button {
-    min-height: 2.75rem;
-    padding: 0.4rem 1rem;
-    background: var(--raised);
-    border: 1px solid var(--line);
-    border-radius: 0.5rem;
-    cursor: pointer;
-  }
-  button:disabled { color: var(--muted); cursor: default; }
   .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--mark); background: var(--mark-wash); }
   .delete { border-color: var(--mark); font-weight: 600; }
   .message { color: var(--muted); min-height: 1.55em; }

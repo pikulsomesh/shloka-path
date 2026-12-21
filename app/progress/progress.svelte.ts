@@ -1,9 +1,11 @@
 import { dayOf } from './days'
 import { emptyProgress, type Day, type SavedEvent, type SavedProgress } from './format'
 import { dueWords } from './schedule'
+import { linkSettings } from './settings-link.svelte'
 import { openStore, requestPersistence, stamp, type NewEvent, type ProgressStore } from './store'
 import { stepsDone } from './path'
 import { streak } from './streak'
+import { findWord } from './verses'
 
 const BACKUP_KEY = 'shloka-path-exported'
 
@@ -16,7 +18,8 @@ class Progress {
   store = $state.raw<ProgressStore>()
 
   done = $derived(stepsDone(this.saved.events))
-  due = $derived(dueWords(this.saved.events, this.today))
+  /** Words the text no longer has are left out. */
+  due = $derived(dueWords(this.saved.events, this.today).filter(findWord))
   streak = $derived(streak(this.saved.events, this.today))
   readings = $derived(this.saved.events.filter((event) => event.kind === 'reading').length)
 
@@ -38,6 +41,7 @@ class Progress {
       store.subscribe(() => void store.read().then((saved) => (this.saved = saved)))
       this.store = store
       this.state = 'ready'
+      linkSettings(store, () => this.saved.settings)
     } catch {
       this.state = 'unsaved'
     }
