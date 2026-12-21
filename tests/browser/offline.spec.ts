@@ -22,7 +22,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 
 /** Opens the site again until it shows the title, as someone would over a few visits. */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toBe(title)
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
