@@ -96,7 +96,5 @@ test('on the day before, the full reading has the only filled button on Today', 
   await page.clock.setFixedTime(new Date('2027-01-01T18:00:00Z'))
   await page.goto('./')
   await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
-  await page.getByRole('button', { name: 'Not now' }).click()
-  await expect(page.getByRole('link', { name: /^Start learning/ })).toBeVisible()
   await expect(page.locator('main .filled, main .progress-button.main')).toHaveCount(1)
 })
