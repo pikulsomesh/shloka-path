@@ -7,6 +7,7 @@
   import { modelFiles } from './model-files.ts'
   import { Recorder } from './recorder.ts'
   import { scoreLine, SETTINGS } from './score.ts'
+  import { forgetSpeed, isolate, knownSpeed, measureSpeed, type Speed } from './speed.ts'
   import { deleteAllTakes, readTake, saveTake } from './takes.ts'
   import { buildTasks, LIMITS, summarise, type TakeResult, type TrialSet } from './trial.ts'
 
@@ -36,7 +37,9 @@
   let keep = $state(saved.keep)
   let set = $state<TrialSet>('good')
   let index = $state(firstOpen('good', saved.takes))
-  let model = $state<'none' | 'saved' | 'loading' | 'ready'>('none')
+  let model = $state<'none' | 'saved' | 'loading' | 'measuring' | 'ready'>('none')
+  let speed = $state<Speed | undefined>(knownSpeed())
+  let step = $state('')
   let progress = $state(0)
   let phase = $state<'idle' | 'starting' | 'recording' | 'scoring'>('idle')
   let loudness = $state(0)
@@ -83,7 +86,8 @@
   })
 
   onMount(async () => {
-    if (await Listener.isSaved()) model = 'saved'
+    if ((await Listener.isSaved()) && model === 'none') model = 'saved'
+    await isolate(() => model === 'loading' || model === 'measuring' || model === 'ready')
   })
   onDestroy(() => {
     recorder.cancel()
@@ -97,13 +101,34 @@
     message = ''
     model = 'loading'
     try {
-      await listener.load((fraction) => (progress = fraction))
+      if (!speed && (await Listener.isSaved())) await measure()
+      model = 'loading'
+      await listener.load((fraction) => (progress = fraction), speed?.threads)
+      if (!speed && listener.saved) {
+        // Just downloaded. Now that it is on the device, find out how it runs best.
+        listener.close()
+        await measure()
+        model = 'loading'
+        await listener.load((fraction) => (progress = fraction), speed!.threads)
+      }
       model = 'ready'
       if (!listener.saved) message = 'The listening model works, but this device could not keep it. It will download again next time.'
     } catch (error) {
       model = (await Listener.isSaved()) ? 'saved' : 'none'
       explain(error)
     }
+  }
+
+  async function measure() {
+    model = 'measuring'
+    speed = await measureSpeed((done, total) => (step = `Test ${done + 1} of ${total}`))
+  }
+
+  async function measureAgain() {
+    listener.close()
+    forgetSpeed()
+    speed = undefined
+    await loadModel()
   }
 
   function clearPlayback() {
@@ -203,7 +228,7 @@
           if (pcm) sounds[id] = await asText(toWav(pcm))
         }
       }
-      const file = { made: new Date().toISOString(), app: __COMMIT__, model: modelFiles.revision, browser: navigator.userAgent, settings: SETTINGS, summary, takes, sounds }
+      const file = { made: new Date().toISOString(), app: __COMMIT__, model: modelFiles.revision, browser: navigator.userAgent, cores: navigator.hardwareConcurrency, isolated: crossOriginIsolated, speed, settings: SETTINGS, summary, takes, sounds }
       const link = document.createElement('a')
       link.href = URL.createObjectURL(new Blob([JSON.stringify(file)], { type: 'application/json' }))
       link.download = `speech-trial-${file.made.slice(0, 10)}.json`
@@ -229,6 +254,7 @@
     try {
       await deleteAllTakes()
       await Listener.forget()
+      forgetSpeed()
       if (model === 'saved') model = 'none'
       message = 'Results, recordings and the saved listening model are deleted from this device.'
     } catch (error) {
@@ -250,6 +276,8 @@
     {#if model === 'loading'}
       <progress max="1" value={progress} aria-label="Getting the model ready"></progress>
       <p>{Math.round(progress * 100)}%. Keep this page open.</p>
+    {:else if model === 'measuring'}
+      <p>Finding the fastest way to run it on this device. This is needed once and can take a minute. {step}.</p>
     {:else if model === 'saved'}
       <p>The model is already on this device.</p>
       <button class="main" onclick={loadModel}>Start the model</button>
@@ -340,6 +368,23 @@
   </details>
 </section>
 
+{#if speed}
+  <section>
+    <h2>Speed on this device</h2>
+    <p>Time to work through 8 seconds of chanting, which is about one line. The fastest setting is in use.</p>
+    <table class="speed">
+      <thead><tr><th>Processor threads</th><th>Time</th></tr></thead>
+      <tbody>
+        {#each speed.tried as { threads, ms } (threads)}
+          <tr><th scope="row">{threads}</th><td>{(ms / 1000).toFixed(2)} s{threads === speed.threads ? ', in use' : ''}</td></tr>
+        {/each}
+      </tbody>
+    </table>
+    {#if speed.tried.length === 1}<p class="quiet">This browser only allows one thread here. Chrome allows more.</p>{/if}
+    <button disabled={model !== 'ready' || phase !== 'idle'} onclick={measureAgain}>Measure again</button>
+  </section>
+{/if}
+
 <section>
   <h2>Results so far</h2>
   <p>{summary.takes} of {tasks.length} lines recorded.</p>
@@ -406,5 +451,6 @@
   thead th { color: var(--muted); }
   td[data-ok='true']::after { content: ' ✓'; }
   td[data-ok='false']::after { content: ' ✗'; }
+  .speed { margin-bottom: 1rem; }
   .keep { display: flex; gap: 0.6rem; align-items: baseline; margin-top: 1rem; }
 </style>

@@ -1,4 +1,5 @@
 // Adapted from Vākya, copyright (c) 2026 CharanNampally, MIT licence. Full text in LICENSE-vakya.txt.
+import threadPath from 'onnxruntime-web/ort-wasm-simd-threaded.mjs?url'
 import runtimePath from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url'
 import type { FromWorker, ToWorker } from './listen.worker.ts'
 import { cacheName, modelFiles, type ModelFiles } from './model-files.ts'
@@ -18,7 +19,7 @@ interface Call {
 }
 
 const currentFiles = () => globalThis.speechTestModel ?? modelFiles
-const runtimeUrl = () => new URL(runtimePath, location.href).href
+export const runtimeUrl = () => new URL(runtimePath, location.href).href
 
 /** Runs the listening model on this device. No sound ever leaves it. */
 export class Listener {
@@ -49,9 +50,9 @@ export class Listener {
     if ('caches' in globalThis) await caches.delete(cacheName(files))
   }
 
-  /** After a failure this can simply be called again. */
-  load(onProgress: (fraction: number) => void): Promise<void> {
-    this.#loading ??= this.#load(onProgress).catch((error) => {
+  /** After a failure this can simply be called again. More than one thread needs an isolated page (see speed.ts). */
+  load(onProgress: (fraction: number) => void, threads = 1): Promise<void> {
+    this.#loading ??= this.#load(onProgress, threads).catch((error) => {
       // A fresh worker next time, because the runtime cannot restart after a failed start.
       this.#stop(error)
       throw error
@@ -70,7 +71,7 @@ export class Listener {
     this.#stop(new Error('The listening model was closed.'))
   }
 
-  async #load(onProgress: (fraction: number) => void) {
+  async #load(onProgress: (fraction: number) => void, threads: number) {
     const worker = new Worker(new URL('./listen.worker.ts', import.meta.url), { type: 'module' })
     this.#worker = worker
     worker.onmessage = ({ data }: MessageEvent<FromWorker>) => this.#receive(data)
@@ -78,7 +79,7 @@ export class Listener {
       event.preventDefault()
       this.#stop(new Error('The listening model could not run on this device. Please try again.', { cause: event.message }))
     }
-    const answer = await this.#call({ type: 'load', files: { ...currentFiles() }, runtimeUrl: runtimeUrl() }, onProgress)
+    const answer = await this.#call({ type: 'load', files: { ...currentFiles() }, runtimeUrl: runtimeUrl(), threadUrl: new URL(threadPath, location.href).href, threads }, onProgress)
     if (answer.type !== 'ready') throw new Error('The listening model gave an unexpected answer.')
     this.vocab = answer.vocab
     this.saved = answer.saved

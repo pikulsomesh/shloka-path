@@ -22,11 +22,13 @@ test.beforeAll(async () => {
 test.afterAll(() => host.close())
 test.beforeEach(() => void (asked = []))
 
-async function open(page: Page) {
+/** Chrome opens the page a second time, at an address where it may use several processor cores. */
+async function open(page: Page, browserName: string) {
   await page.addInitScript((model) => {
     globalThis.speechTestModel = model
   }, testModel(`http://localhost:${(host.address() as AddressInfo).port}/`))
   await page.goto('./#/speech-test')
+  if (browserName === 'chromium') await page.waitForURL(/isolated/)
   await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
 }
 
@@ -38,22 +40,22 @@ async function say(page: Page, roman: string) {
 }
 const verdicts = (page: Page) => page.locator('.syllables button').evaluateAll((all) => all.map((b) => b.getAttribute('data-verdict')))
 
-test('is not linked from the app, and downloads nothing until asked', async ({ page }) => {
+test('is not linked from the app, and downloads nothing until asked', async ({ page, browserName }) => {
   for (const name of ['today', 'read', 'settings', 'status', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     await expect(page.locator('a[href*="speech-test"]')).toHaveCount(0)
   }
-  await open(page)
+  await open(page, browserName)
   await expect(page.getByRole('button', { name: 'Record', exact: true })).toBeDisabled()
   expect(asked).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
 
-test('scores a line, counts the results and keeps no sound', async ({ page }) => {
+test('scores a line, counts the results and keeps no sound', async ({ page, browserName }) => {
   const sent: string[] = []
   page.on('request', (request) => request.method() !== 'GET' && sent.push(request.url()))
-  await open(page)
+  await open(page, browserName)
   await page.getByRole('button', { name: 'Download the model' }).click()
   await expect(page.getByRole('button', { name: 'Record', exact: true })).toBeEnabled()
   await page.getByText('Use a sound file instead').click()
@@ -82,8 +84,8 @@ test('scores a line, counts the results and keeps no sound', async ({ page }) =>
   await expect(page.getByRole('button', { name: 'Start the model' })).toBeVisible()
 })
 
-test('keeps recordings only when asked, and deletes everything', async ({ page }) => {
-  await open(page)
+test('keeps recordings only when asked, and deletes everything', async ({ page, browserName }) => {
+  await open(page, browserName)
   await page.getByLabel(/Keep my recordings/).check()
   await page.getByRole('button', { name: 'Download the model' }).click()
   await page.getByText('Use a sound file instead').click()
@@ -118,7 +120,7 @@ test('records from the microphone', async ({ page, browserName, context }) => {
       return out.stream
     }
   })
-  await open(page)
+  await open(page, browserName)
   await page.getByRole('button', { name: 'Download the model' }).click()
   await page.getByRole('button', { name: 'Record', exact: true }).click()
   const stop = page.getByRole('button', { name: 'Stop and score' })
@@ -131,4 +133,35 @@ test('records from the microphone', async ({ page, browserName, context }) => {
   expect(await page.evaluate(() => (globalThis as Record<string, unknown>).asked)).toMatchObject({
     audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
   })
+})
+
+test('times the model on several cores, and pop-ups still work', async ({ page, browserName, context }) => {
+  test.skip(browserName !== 'chromium', 'Other browsers do not support the header yet.')
+  await open(page, browserName)
+  expect(await page.evaluate(() => crossOriginIsolated)).toBe(true)
+  await page.getByRole('button', { name: 'Download the model' }).click()
+  const rows = page.locator('.speed tbody tr')
+  await expect(rows.first()).toBeVisible()
+  expect(await rows.count()).toBeGreaterThan(1)
+  await expect(page.locator('.speed')).toContainText('in use')
+
+  // Sign-in works like this: a window from another site opens, answers, and is closed.
+  await context.route('https://sign-in.test/', (route) =>
+    route.fulfill({ contentType: 'text/html', body: '<script>opener.postMessage("signed in", "*")</script>' }),
+  )
+  const answer = await page.evaluate(
+    () =>
+      new Promise((resolve) => {
+        addEventListener('message', ({ data, origin }) => data === 'signed in' && resolve([origin, popup!.closed]))
+        const popup = window.open('https://sign-in.test/')
+      }),
+  )
+  expect(answer).toEqual(['https://sign-in.test', false])
+
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
+  expect(await page.evaluate(() => crossOriginIsolated)).toBe(true)
+  await page.goto('./#/today')
+  expect(await page.evaluate(() => crossOriginIsolated)).toBe(false)
 })
