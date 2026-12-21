@@ -26,6 +26,7 @@ const noSideways = (page: Page) =>
 
 test('a verse is learned in four steps, and Today carries on from there', async ({ page }) => {
   await page.goto('./')
+  await page.getByRole('button', { name: 'Not now' }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
   await expect(page.getByText('These word breaks have not been checked by a person yet.')).toBeVisible()
@@ -115,6 +116,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await expect(page.getByLabel('Same as device')).toBeChecked()
   expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
   await page.getByRole('link', { name: 'Today' }).click()
+  await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('link', { name: 'Start learning: Verse 1' })).toBeVisible()
 
   await page.getByRole('link', { name: 'Settings' }).click()
@@ -145,6 +147,7 @@ test('says so when the browser will not save, and still works', async ({ page })
   })
   await page.goto('./')
   await expect(page.getByText('your progress will be lost when you close it')).toBeVisible()
+  await page.getByRole('button', { name: 'Not now' }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await finishVerse(page)
 })

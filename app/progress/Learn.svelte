@@ -1,5 +1,6 @@
 <script lang="ts">
   import './buttons.css'
+  import { welcome } from '../help/welcome.svelte'
   import type { Step } from './format'
   import { nextLesson } from './path'
   import { lastExport, needsBackup, progress } from './progress.svelte'
@@ -19,9 +20,15 @@
     if (left === 0) return practisedToday ? 'Practise tomorrow to keep it going.' : 'Practise today to keep it going.'
     return `You can rest for ${days(left)} and keep it.`
   })
+
+  // Someone who has practised, here or on a synced device, needs no welcome.
+  $effect(() => {
+    if (progress.saved.events.length > 0 && welcome.open) welcome.close()
+  })
 </script>
 
-{#if progress.state !== 'loading'}
+<!-- A first-time visitor sees only the welcome card, which has its own button, unless nothing can be saved here. -->
+{#if progress.state !== 'loading' && !(progress.state === 'ready' && welcome.open && progress.saved.events.length === 0)}
   <section aria-label="Practice">
     {#if next}
       <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(next.verse)}</a></p>
