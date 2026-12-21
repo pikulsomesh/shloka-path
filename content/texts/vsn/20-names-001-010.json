@@ -215,7 +215,7 @@
         },
         {
           "printed": "avyayaḥ puruṣaḥ sākṣī kṣetrajño’kṣara eva ca",
-          "easy": "avyayaḥ puruṣaḥ sākṣī kṣetra-jño’kṣara eva ca",
+          "easy": "avyayaḥ puruṣaḥ sākṣī kṣetrajño-’kṣara eva ca",
           "words": [
             {
               "name": 13,
@@ -516,8 +516,11 @@
                 3
               ],
               "join": "ḥ before n becomes r",
-              "confidence": "high",
-              "note": "Some teachers count names 30 and 31 as one name, \"the unchanging resting place\"."
+              "confidence": "medium",
+              "note": "Some teachers count names 30 and 31 as one name, as the commentary mentions.",
+              "alternatives": [
+                "nidhiravyayaḥ as one name: the unchanging resting place"
+              ]
             },
             {
               "name": 31,
@@ -530,8 +533,11 @@
                 3
               ],
               "join": "ḥ before a becomes r",
-              "confidence": "high",
-              "note": "Some teachers count names 30 and 31 as one name, \"the unchanging resting place\"."
+              "confidence": "medium",
+              "note": "Some teachers count names 30 and 31 as one name, as the commentary mentions.",
+              "alternatives": [
+                "nidhiravyayaḥ as one name: the unchanging resting place"
+              ]
             }
           ]
         },
