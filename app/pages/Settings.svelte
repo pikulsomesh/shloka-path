@@ -36,7 +36,7 @@
     ]}
   />
 </div>
-<p>These choices are kept on this device.</p>
+<p>These choices are kept on this device, and on your other devices if you turn on sync.</p>
 {#each settingsPanels as { component: Panel }, i (i)}
   <Panel />
 {/each}

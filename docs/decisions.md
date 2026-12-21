@@ -25,3 +25,8 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | A word reviewed as easy moves to the next wait of 1, 3, 7, 14 or 30 days, a shaky one repeats its wait, and a missed one starts again | The plan gives the waits but not what each rating does |
 | 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
 | 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
+| 2026-12-21 | Sync keeps one Firestore record per practice day, and two devices combine by taking every event from both | A device only fetches and sends the days that changed, which stays far inside the free plan |
+| 2026-12-21 | Sync uses the small "lite" Firestore library and syncs when the app opens, returns to view or reconnects, two seconds after a change, and every five minutes | Live updates would need a much larger library, and progress is already saved on the device |
+| 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
+| 2026-12-21 | Google is contacted only after "Set up sync" is tapped | The app promises no tracking |
+| 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
