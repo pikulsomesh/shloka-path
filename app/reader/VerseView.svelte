@@ -1,7 +1,9 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
+  import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
+  import Commentary from './Commentary.svelte'
 
   interface Props {
     verse: Verse
@@ -12,7 +14,11 @@
 
   const printedWords = (line: Verse['lines'][number]) => {
     const text = settings.view === 'easy' ? line.easy : line.printed
-    return text.split(' ').map((word, i) => ({ pieces: word.split('-'), words: line.words.filter((item) => item.at.includes(i)) }))
+    return text.split(' ').map((word, i, all) => ({
+      pieces: word.split('-'),
+      words: line.words.filter((item) => item.at.includes(i)),
+      last: i === all.length - 1,
+    }))
   }
 </script>
 
@@ -41,18 +47,20 @@
       <p class="line sanskrit" lang="sa">
         {#each printedWords(line) as word, k (k)}
           {k > 0 ? ' ' : ''}<button type="button" onclick={() => onpick(i, word.words)}
-            >{#each word.pieces as piece, p (p)}{#if p > 0}<span class="break">-</span><wbr />{/if}{show(piece)}{/each}</button
+            >{#each word.pieces as piece, p (p)}{#if p > 0}<span class="break">-</span><wbr />{/if}{show(piece)}{/each}{#if word.last && dandaAfter(verse, i)}<span class="danda" aria-hidden="true">&nbsp;{dandaAfter(verse, i)}</span>{/if}</button
           >
         {/each}
-        <span class="danda" aria-hidden="true">{i === verse.lines.length - 1 ? '॥' : '।'}</span>
       </p>
     {/each}
   {/if}
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
+  {#if verse.commentary}
+    <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
+  {/if}
 </article>
 
 <style>
-  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4.5rem; }
+  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   h2 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
   .label { font-size: 0.8rem; color: var(--mark); background: var(--mark-wash); padding: 0.1rem 0.5rem; border-radius: 1rem; }
