@@ -65,16 +65,21 @@ test('a new release replaces the old copy and keeps saved data', async ({ page, 
       })
     })
 
+    const saved = () => page.evaluate(() => caches.keys())
+    const [before] = await saved()
+
     const index = join(site.root, 'index.html')
     writeFileSync(index, readFileSync(index, 'utf8').replace('<title>Shloka Path', '<title>Shloka Path, new release'))
     execFileSync('node', ['tools/build-sw.mjs', site.root])
 
     await page.reload()
     await expect(page).toHaveTitle('Shloka Path, new release')
-    await expect.poll(() => page.evaluate(() => caches.keys().then((names) => names.length))).toBe(1)
+    // Going offline before the new copy is saved would cut its download short.
+    await expect.poll(async () => { const names = await saved(); return names.length === 1 && names[0] !== before }).toBe(true)
 
     await context.setOffline(true)
-    await expect.poll(async () => { await page.reload(); return page.title() }).toBe('Shloka Path, new release')
+    await page.reload()
+    await expect(page).toHaveTitle('Shloka Path, new release')
     const kept = await page.evaluate(async () => [
       localStorage.getItem('upgrade-test'),
       await new Promise((done, fail) => {
