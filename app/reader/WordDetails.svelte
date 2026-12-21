@@ -11,12 +11,16 @@
   }
   let { verse, line, words, onclose }: Props = $props()
 
-  const open = (dialog: HTMLDialogElement) => dialog.showModal()
+  function open(dialog: HTMLDialogElement) {
+    dialog.showModal()
+    dialog.focus() // Otherwise the first link or button inside is highlighted.
+  }
 </script>
 
 <dialog
   {@attach open}
   {onclose}
+  tabindex="-1"
   onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}
   aria-label="About {words.map((word) => word.form).join(', ')}"
 >
@@ -41,6 +45,7 @@
     background: var(--raised);
     color: var(--ink);
     overflow: auto;
+    outline: none;
     overscroll-behavior: contain;
   }
   dialog::backdrop { background: rgb(8 10 30 / 0.55); }

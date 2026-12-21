@@ -44,7 +44,7 @@
     <details>
       <summary>Śaṅkara’s commentary</summary>
       <p>{name.commentary}</p>
-      <p class="source">Translated by R. A. Sastry, 1927. The text comes from a scan and has not been proofread, so expect stray marks.</p>
+      <p class="source">Translated by R. A. Sastry, 1927. The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
     </details>
   {/if}
 </section>
