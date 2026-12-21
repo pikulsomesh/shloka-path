@@ -1,11 +1,13 @@
 import { expect, test } from 'vitest'
 import { parseRoute } from '../../app/lib/route'
 
+const pages = ['today', 'read']
+
 test('reads pages and what follows them', () => {
-  expect(parseRoute('#/credits')).toEqual({ page: 'credits', rest: [] })
-  expect(parseRoute('#/status/a/b')).toEqual({ page: 'status', rest: ['a', 'b'] })
+  expect(parseRoute('#/read', pages)).toEqual({ page: 'read', rest: [] })
+  expect(parseRoute('#/read/vsn-names-7/58', pages)).toEqual({ page: 'read', rest: ['vsn-names-7', '58'] })
 })
 
 test('falls back to Today', () => {
-  for (const hash of ['', '#', '#/', '#/nowhere']) expect(parseRoute(hash).page).toBe('today')
+  for (const hash of ['', '#', '#/', '#/nowhere']) expect(parseRoute(hash, pages).page).toBe('today')
 })
