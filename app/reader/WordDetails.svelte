@@ -4,12 +4,13 @@
   import { reportLink } from '../lib/text'
 
   interface Props {
-    verse: Verse
-    line: number
+    /** Leave out for the learner's own text, which must not end up in a public report. */
+    verse?: Verse
+    line?: number
     words: Word[]
     onclose: () => void
   }
-  let { verse, line, words, onclose }: Props = $props()
+  let { verse, line = 0, words, onclose }: Props = $props()
 
   function open(dialog: HTMLDialogElement) {
     dialog.showModal()
@@ -27,7 +28,7 @@
   <div class="body">
     {#each words as word, i (i)}<WordEntry {word} />{/each}
     <footer>
-      <a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>
+      {#if verse}<a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}
       <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
     </footer>
   </div>
@@ -65,5 +66,5 @@
     border-top: 1px solid var(--line);
   }
   footer a { line-height: 2.75rem; }
-  button { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); cursor: pointer; }
+  button { min-height: 2.75rem; margin-left: auto; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); cursor: pointer; }
 </style>

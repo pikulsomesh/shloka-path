@@ -19,6 +19,13 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Only Roman text is stored, and Devanagari is made from it | One copy cannot disagree with the other. A test checks that every line survives the change of script and back |
 | 2026-12-21 | Word splits are checked by joining the parts back together with the rules in `tools/sandhi.ts` | It catches most slips in a split. It cannot tell which of two possible splits is meant, so uncertain ones are marked |
 | 2026-12-21 | Pieces that are easy to say follow syllables of two to four beats, and may start with a consonant group that can start a Sanskrit word | Chanting the pieces in a row then gives the printed line |
+| 2026-12-21 | A new text is one plain file in `texts/`, which a job turns into content files inside the same pull request | It can be done from GitHub's website, needs no code change, and a person sees the draft before it goes live |
+| 2026-12-21 | The job never divides compounds by meaning. It marks them low confidence, or medium when the division is copied from another text | A guess would look like an analysis |
+| 2026-12-21 | A line with the wrong number of syllables stops a new text until a person corrects it or gives a reason | The job could write a reason by itself, but that would only hide the problem |
+| 2026-12-21 | Each shloka plays as one track, joined on the device from its line clips with the pauses built in | A phone may stop a page that goes quiet between clips. Chrome on Android also gives no lock-screen controls to sounds under five seconds |
+| 2026-12-21 | The pause for repeating aloud lasts as long as the line took to hear, plus a tenth and a breath | It then suits every line and follows the chosen speed |
+| 2026-12-21 | Clips that failed their check, or no longer match the text, are passed over | Hearing a wrong line would teach a mistake |
+| 2026-12-21 | Until any chanting exists, Listen and Drive play soft test tones, one for each syllable, and say so | The player can be tried on a phone now, and nobody can mistake the tones for chanting |
 | 2026-12-21 | A new learner sees one card on Today, not a tour, and a Help page that Settings and the reader link to | Reading starts in one tap, and the explanations are there when they are wanted |
 | 2026-12-21 | The pronunciation key gives near matches in English and says where customs differ (ṛ, jñ, ḥ) | No English word matches exactly, and a learner's teacher has the last word |
 | 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
@@ -51,6 +58,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
 | 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
 | 2026-12-21 | The colours are built on orange and its shades, with green-blue only for the reading marks | Somesh asked for a calm, tropical palette based on orange, like their own site. A second colour keeps the marks from looking like links. All colours sit in `app/app.css` |
+| 2026-12-21 | A learner's own verse is read on the device by the same program that drafts new texts, and is saved only in that browser | Nothing has to be sent anywhere, and better drafting improves both. The page offers no "Report a mistake" link, because that would put the learner's text in a public issue |
+| 2026-12-21 | A pasted verse has no "By meaning" view | The program does not divide compounds, and a guess would look like an analysis |
+| 2026-12-21 | A verse pasted on one line is put back into its lines only when a known metre fits exactly by length | Otherwise the app would be inventing line ends |
 | 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
 | 2026-12-21 | An answer in review mode counts only while the content says exactly what the reviewer saw | A later edit then puts the item back in the list, and a check fails if a verse says "approved" without a matching answer in `content/review/decisions.json` |
 | 2026-12-21 | A verse's breaks are approved when every line has been approved as a whole. Uncertain and long words are asked about first, on their own | Approving a line takes one tap, and nothing in it is skipped |
