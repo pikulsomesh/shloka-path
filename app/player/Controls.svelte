@@ -5,7 +5,7 @@
 </script>
 
 <div class="controls">
-  <button onclick={() => player.previous()} disabled={!player.active} aria-label="Previous shloka">
+  <button onclick={() => player.previous()} disabled={!player.active} aria-label="Previous verse">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.5v14H6zM19 5v14L9.5 12z" /></svg>
   </button>
   <button class="main" onclick={() => (player.active ? player.toggle() : onstart())} {disabled}>
@@ -14,7 +14,7 @@
     </svg>
     {player.state === 'playing' ? 'Pause' : player.state === 'paused' ? 'Resume' : 'Play'}
   </button>
-  <button onclick={() => player.next()} disabled={!player.active} aria-label="Next shloka">
+  <button onclick={() => player.next()} disabled={!player.active} aria-label="Next verse">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 5H18v14h-2.5zM5 5v14l9.5-7z" /></svg>
   </button>
 </div>

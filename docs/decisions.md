@@ -36,3 +36,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | A streak counts days with practice and allows 2 rest days in any 7 days | The plan allows rest days without giving a number |
 | 2026-12-21 | Deleting data also removes it from any synced device, but importing a file brings it back | The learner chose both |
 | 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
+| 2026-12-21 | The menu has five entries: Today, Read, Listen, Practise, Ekadashi. It sits at the bottom on phones. Settings is at the top right, and other pages are linked from Settings | Six or more entries wrapped onto two lines on a phone |
+| 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
+| 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |

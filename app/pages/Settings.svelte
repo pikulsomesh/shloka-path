@@ -1,6 +1,6 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
-  import { settingsPanels } from '../lib/plugins'
+  import { inOrder, settingsPanels } from '../lib/plugins'
   import { settings } from '../lib/settings.svelte'
 </script>
 
@@ -42,10 +42,19 @@
   />
 </div>
 <p>These choices are kept on this device.</p>
-{#each settingsPanels as { component: Panel }, i (i)}
+{#each inOrder(settingsPanels) as { component: Panel }, i (i)}
   <Panel />
 {/each}
 
+<h2>About</h2>
+<ul>
+  <li><a href="#/help">Help</a></li>
+  <li><a href="#/credits">Credits</a></li>
+  <li><a href="#/status">What is new and next</a></li>
+</ul>
+
 <style>
   .list { display: grid; gap: 1.5rem; margin: 1.5rem 0; justify-items: start; }
+  ul { list-style: none; margin: 0.5rem 0; padding: 0; }
+  li a { line-height: 2.75rem; }
 </style>

@@ -5,6 +5,8 @@ export interface PlayerVerse {
   id: string
   /** Short, because menus show it under the section, such as "Verse 12". */
   label: string
+  /** The printed verse number, if it has one. */
+  number?: number
   /** Title of the section it belongs to. */
   section: string
   lines: { printed: string; easy: string }[]
@@ -72,11 +74,15 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[]): Catalog {
   }
 }
 
-/** Such as "The thousand names, Verse 1 to Verse 10". */
+const place = (verse: PlayerVerse) => (verse.number ? `verse ${verse.number}` : verse.label)
+
+/** Such as "The thousand names, verses 1 to 10". */
 export function describeRange(first: PlayerVerse, last: PlayerVerse): string {
-  const start = `${first.section}, ${first.label}`
+  const start = `${first.section}, ${place(first)}`
   if (first.id === last.id) return start
-  return first.section === last.section ? `${start} to ${last.label}` : `${start} to ${last.section}, ${last.label}`
+  if (first.section !== last.section) return `${start} to ${last.section}, ${place(last)}`
+  if (first.number && last.number) return `${first.section}, verses ${first.number} to ${last.number}`
+  return `${start} to ${place(last)}`
 }
 
 export interface VerseSet {

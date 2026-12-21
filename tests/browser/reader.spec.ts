@@ -87,3 +87,16 @@ test('a verse opened by its address is not hidden behind the bar on a small phon
   expect((await bar.boundingBox())!.height).toBeLessThan(75)
   expect(await topOf(page, 'vsn-names-6')).toBeGreaterThanOrEqual(Math.round((await bar.boundingBox())!.height))
 })
+
+test('a word opens from the keyboard', async ({ page }) => {
+  await page.goto('./#/read')
+  await page.locator('#vsn-names-1').getByRole('button', { name: /viśvaṃ/ }).press('Enter')
+  await expect(page.getByRole('dialog')).toBeVisible()
+})
+
+test('contents lead to a section and to every tenth verse', async ({ page }) => {
+  await page.goto('./#/read')
+  await page.getByText('Contents', { exact: true }).click()
+  await page.getByRole('link', { name: 'Verse 41', exact: true }).click()
+  await expect(page.locator('#vsn-names-41')).toBeInViewport()
+})

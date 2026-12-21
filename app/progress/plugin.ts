@@ -8,7 +8,7 @@ import { progress } from './progress.svelte'
 void progress.open()
 
 export default {
-  pages: [{ route: 'practise', component: Practise, nav: { label: 'Practise', order: 40 } }],
+  pages: [{ route: 'practise', component: Practise, nav: { label: 'Practise', order: 40, icon: 'M12 3a9 9 0 1 0 9 9M8 11.5l3.5 3.5L21 5.5' } }],
   today: [{ component: Learn, order: 10 }],
   settings: [{ component: Backup, order: 80 }],
 } satisfies Plugin
