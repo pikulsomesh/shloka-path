@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
+  import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
 
@@ -12,7 +13,11 @@
 
   const printedWords = (line: Verse['lines'][number]) => {
     const text = settings.view === 'easy' ? line.easy : line.printed
-    return text.split(' ').map((word, i) => ({ pieces: word.split('-'), words: line.words.filter((item) => item.at.includes(i)) }))
+    return text.split(' ').map((word, i, all) => ({
+      pieces: word.split('-'),
+      words: line.words.filter((item) => item.at.includes(i)),
+      last: i === all.length - 1,
+    }))
   }
 </script>
 
@@ -41,10 +46,9 @@
       <p class="line sanskrit" lang="sa">
         {#each printedWords(line) as word, k (k)}
           {k > 0 ? ' ' : ''}<button type="button" onclick={() => onpick(i, word.words)}
-            >{#each word.pieces as piece, p (p)}{#if p > 0}<span class="break">-</span><wbr />{/if}{show(piece)}{/each}</button
+            >{#each word.pieces as piece, p (p)}{#if p > 0}<span class="break">-</span><wbr />{/if}{show(piece)}{/each}{#if word.last && dandaAfter(verse, i)}<span class="danda" aria-hidden="true">&nbsp;{dandaAfter(verse, i)}</span>{/if}</button
           >
         {/each}
-        <span class="danda" aria-hidden="true">{i === verse.lines.length - 1 ? '॥' : '।'}</span>
       </p>
     {/each}
   {/if}
