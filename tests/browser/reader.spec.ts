@@ -46,7 +46,7 @@ test('an address opens a verse and a name', async ({ page }) => {
 
 test('settings change the text and are remembered', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('radio', { name: 'Devanagari' }).check()
+  await page.getByLabel('Script').selectOption('devanagari')
   await page.getByRole('radio', { name: 'Night' }).check()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
@@ -88,9 +88,13 @@ test('the display choices open over the text and keep the verse where it is', as
   const display = page.getByRole('button', { name: 'Display' })
   await display.click()
   expect(await topOf(page, 'vsn-names-6')).toBe(before)
-  for (const name of ['Huge', 'Devanagari']) {
-    await page.getByRole('radio', { name }).check()
-    await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), name).toBeLessThanOrEqual(1)
+  const kept = (what: string) => expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), what).toBeLessThanOrEqual(1)
+  await page.getByRole('radio', { name: 'Huge' }).check()
+  await kept('Huge')
+  for (const script of ['devanagari', 'tamil']) {
+    await page.getByLabel('Script').selectOption(script)
+    await page.evaluate(() => document.fonts.ready)
+    await kept(script)
   }
   await page.keyboard.press('Escape')
   await expect(page.getByRole('radio', { name: 'Huge' })).toBeHidden()
@@ -119,4 +123,26 @@ test('contents lead to a section and to every tenth verse', async ({ page }) => 
   await page.getByText('Contents', { exact: true }).click()
   await page.getByRole('link', { name: 'Verse 41', exact: true }).click()
   await expect(page.locator('#vsn-names-41')).toBeInViewport()
+})
+
+test('the verses can be read in other Indian scripts, with the same breaks', async ({ page }) => {
+  await page.goto('./#/settings')
+  const choice = page.getByLabel('Script')
+  await expect(choice.getByRole('option')).toHaveCount(9)
+  for (const [script, start] of [
+    ['bengali', 'বিশ্বং বিষ্ণুর্-বষট্-কারো'],
+    ['gujarati', 'વિશ્વં વિષ્ણુર્-વષટ્-કારો'],
+    ['kannada', 'ವಿಶ್ವಂ ವಿಷ್ಣುರ್-ವಷಟ್-ಕಾರೋ'],
+    ['malayalam', 'വിശ്വം വിഷ്ണുർ-വഷട്-കാരോ'],
+    ['odia', 'ବିଶ୍ୱଂ ବିଷ୍ଣୁର୍-ବଷଟ୍-କାରୋ'],
+    ['tamil', 'விஶ்வம்ʼ விஷ்ணுர்-வஷட்-காரோ'],
+    ['telugu', 'విశ్వం విష్ణుర్-వషట్-కారో'],
+  ] as const) {
+    await page.goto('./#/settings')
+    await choice.selectOption(script)
+    await page.goto('./#/read/vsn-names-1')
+    await expect(page.locator('#vsn-names-1')).toContainText(start)
+    await expect(page.locator('#vsn-names-1 .line').first()).toHaveAttribute('lang', /^sa-/)
+    await expect.poll(() => page.evaluate(() => [...document.fonts].at(-1)?.status)).toBe('loaded')
+  }
 })

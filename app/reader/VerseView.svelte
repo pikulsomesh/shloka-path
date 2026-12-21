@@ -27,7 +27,7 @@
         {#each line.words as word, k (k)}
           <li>
             <button type="button" onclick={() => onpick(i, [word])}>
-              <span class="sanskrit" lang="sa">{word.parts.map(show).join(' + ')}</span>
+              <span class="sanskrit" lang="sa">{word.parts.map((part) => show(part)).join(' + ')}</span>
               <span class="meaning">{nameOf(word)?.meaning ?? word.meaning ?? ''}</span>
             </button>
           </li>
@@ -60,8 +60,7 @@
   article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
-  .sanskrit { font-family: var(--verse); }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
+  .sanskrit { font-family: var(--script); }
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
   @media (hover: hover) {
     .names button:hover { background: var(--accent-wash); }

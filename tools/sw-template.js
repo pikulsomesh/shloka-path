@@ -1,15 +1,17 @@
-// Makes the app work without a connection. tools/build-sw.mjs fills in the two values below.
+// Makes the app work without a connection. tools/build-sw.mjs fills in the three values below.
 // The rules it keeps are explained in docs/offline.md.
 const VERSION = '__VERSION__'
 const FILES = __FILES__ // path: SHA-256
+const FONTS = __FONTS__ // the same, for fonts that are saved when they are first used
 const PREFIX = 'shloka-path-app-'
 const CACHE = PREFIX + VERSION
 const AUDIO = 'shloka-path-audio'
+const FONT_CACHE = 'shloka-path-fonts'
 const ROOT = self.registration.scope
 const INDEX = ROOT + 'index.html'
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(saveRelease().then(() => self.skipWaiting()))
+  event.waitUntil(saveRelease().then(renewFonts).then(() => self.skipWaiting()))
 })
 
 self.addEventListener('activate', (event) => {
@@ -22,6 +24,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || !address.startsWith(ROOT)) return
   if (address.startsWith(ROOT + 'audio/')) event.respondWith(openAudio(request))
   else if (request.mode === 'navigate' && (address === ROOT || address === INDEX)) event.respondWith(openApp(request))
+  else if (FONTS[address.slice(ROOT.length)]) event.respondWith(openFont(request, address.slice(ROOT.length)))
   else event.respondWith(openFile(request))
 })
 
@@ -117,6 +120,37 @@ async function openFile(request) {
   const file = own ?? (await caches.match(request, { ignoreVary: true })) ?? (await fetch(request))
   // A strict page refuses to start a worker without this. Other pages ignore it.
   return request.destination === 'worker' ? withHeaders(file, EMBEDDER) : file
+}
+
+/** The name of a font without the part that changes with its contents. */
+const fontName = (path) => path.replace(/-.{8}\.woff2$/, '')
+
+async function openFont(request, path) {
+  try {
+    const cache = await caches.open(FONT_CACHE)
+    await saveFont(cache, path)
+    return await cache.match(ROOT + path)
+  } catch {
+    return fetch(request)
+  }
+}
+
+/** Saves a font whole, then removes older files of the same font. */
+async function saveFont(cache, path) {
+  if (await cache.match(ROOT + path)) return
+  await saveFile(cache, [], path, FONTS[path])
+  for (const { url } of await cache.keys()) {
+    if (url !== ROOT + path && fontName(url) === fontName(ROOT + path)) await cache.delete(url)
+  }
+}
+
+/** A learner who chose a script gets its new font with the release. Failing here must not hold the release back. */
+async function renewFonts() {
+  if (!(await caches.has(FONT_CACHE))) return
+  const cache = await caches.open(FONT_CACHE)
+  const kept = new Set((await cache.keys()).map(({ url }) => fontName(url)))
+  const wanted = Object.keys(FONTS).filter((path) => kept.has(fontName(ROOT + path)))
+  await Promise.all(wanted.map((path) => saveFont(cache, path).catch(() => {})))
 }
 
 async function openAudio(request) {

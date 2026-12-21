@@ -1,6 +1,7 @@
 import type { Line } from '../../content/types'
 import { METRES } from '../lib/metre'
 import { isConsonant, isVowel, toSounds } from '../lib/sanskrit'
+import { respell, type Script } from '../lib/scripts'
 
 /** A run of sounds that carry the same marks, in Roman. */
 export interface Run {
@@ -85,9 +86,10 @@ function compare({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<numbe
 
 /**
  * Splits a line into the quarters it is chanted in, then into printed words, then into runs of sounds with their marks.
- * The line stays whole when its quarter ends inside a piece. In Devanagari a mark covers the whole written syllable.
+ * The line stays whole when its quarter ends inside a piece. In Indian scripts a mark covers the whole written syllable.
  */
-export function markLine(line: Line, view: 'easy' | 'printed', metre: string, bySyllable: boolean): Piece[][] {
+export function markLine(line: Line, view: 'easy' | 'printed', metre: string, script: Script): Piece[][] {
+  const bySyllable = script !== 'roman'
   const quarter = METRES[metre]
   const changed = changedSounds(line)
   const quarters: Piece[][] = [[]]
@@ -96,8 +98,10 @@ export function markLine(line: Line, view: 'easy' | 'printed', metre: string, by
 
   for (const [at, word] of line[view].split(' ').entries()) {
     let piece: Piece = { at, runs: [] }
-    const parts = word.split('-')
-    for (const [p, part] of parts.entries()) {
+    const written = respell(toSounds(word), script)
+    let w = 0
+    for (const [p, part] of word.split('-').entries()) {
+      if (p > 0) w++
       if (p > 0) piece.runs.push({ roman: '-', gap: true })
       if (syllables === quarter && quarters.length === 1) {
         if (piece.runs.length > 0) quarters[0]!.push(piece)
@@ -114,7 +118,8 @@ export function markLine(line: Line, view: 'easy' | 'printed', metre: string, by
         unit = { roman: '', long: false, changed: false }
       }
       let vowelSeen = false
-      for (const sound of toSounds(part)) {
+      for (const _ of toSounds(part)) {
+        const sound = written[w++]!
         if (!bySyllable || ((isConsonant(sound) || isVowel(sound)) && vowelSeen)) {
           flush()
           vowelSeen = false
@@ -141,12 +146,21 @@ const escape = (text: string): string => text.replace(/[&<>"']/g, (sign) => `&#$
  * The marks as plain HTML. A long page has thousands of them, and a component block for each is slow on a phone.
  * Everything from the text is escaped, so that a pasted verse cannot add tags of its own.
  */
-export const runsToHtml = (runs: Run[], show: (roman: string) => string): string =>
-  runs
-    .map(({ roman, gap, long, changed }) => {
+export const runsToHtml = (quarters: Piece[][], q: number, p: number, show: (roman: string, before: string) => string): string =>
+  quarters[q]![p]!.runs
+    .map(({ roman, gap, long, changed }, i) => {
       if (gap) return '<span class="break">-</span><wbr>'
-      const text = escape(show(roman))
+      const text = escape(show(roman, soundsBefore(quarters, q, p, i)))
       const marks = [long && 'long', changed && 'changed'].filter(Boolean).join(' ')
       return marks ? `<span class="${marks}">${text}</span>` : text
     })
     .join('')
+
+/** What is written in the same word just before a run, or nothing where the word starts. */
+export function soundsBefore(quarters: Piece[][], q: number, p: number, r: number): string {
+  const piece = quarters[q]![p]!
+  for (let i = r - 1; i >= 0; i--) if (!piece.runs[i]!.gap) return piece.runs[i]!.roman
+  // A quarter can end inside a word, which then goes on in the next one.
+  const earlier = p === 0 ? quarters[q - 1]?.at(-1) : undefined
+  return earlier?.at === piece.at ? (earlier.runs.findLast((run) => !run.gap)?.roman ?? '') : ''
+}
