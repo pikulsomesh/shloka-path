@@ -23,6 +23,7 @@ test('a number and Enter jump to the verse, also a second time', async ({ page }
     await expect(page).toHaveURL(/#\/read\/vsn-names-9$/)
     await expect(page.locator('#vsn-names-9')).toBeInViewport()
     await page.evaluate(() => scrollTo(0, 0))
+    await page.waitForTimeout(400) // long enough for the reader to save its place
   }
 })
 
