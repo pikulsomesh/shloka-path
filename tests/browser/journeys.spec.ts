@@ -62,6 +62,19 @@ test('a lesson waits while the learner looks up a word', async ({ page }) => {
   await expect(step).toContainText('In pieces')
 })
 
+test('searching for the same verse again goes back to it', async ({ page }) => {
+  await page.goto('./#/read')
+  for (let turn = 0; turn < 2; turn++) {
+    await page.getByRole('searchbox').fill('9')
+    await page.getByRole('searchbox').press('Enter')
+    await expect(page.locator('#vsn-names-9')).toBeInViewport()
+    await page.evaluate(() => scrollTo(0, 0))
+    // Wait until the reader has noted the new place, as it does for anyone who pauses.
+    await expect.poll(() => page.evaluate(() => history.state?.place?.id ?? null)).not.toBe('vsn-names-9')
+    await expect.poll(() => page.evaluate(() => history.state?.place ?? null)).not.toBeNull()
+  }
+})
+
 test('the script chosen in Settings is used on every screen', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByRole('radio', { name: 'Devanagari' }).check()
