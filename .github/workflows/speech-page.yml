@@ -1,0 +1,85 @@
+name: Speech page
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - app/coach/**
+      - tests/speech/**
+      - playwright.speech.config.ts
+      - .github/workflows/speech-page.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: speech-page-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Must match app/coach/model-files.ts.
+  MODEL_REVISION: d320b7aada7f844b2c78d4f6c935aba77d0327a0
+  MODEL_SHA256: 6a52c782ecbc3cfc389eac2832d069677c587b6693c2ca4e68ea7ad7d59f3e64
+  # Sample recording by Prathosh A P, CC-BY-4.0.
+  SAMPLE_URL: https://raw.githubusercontent.com/CharanNampally/VAKYA/55754b06c408d17155f86ae277cd823b6d007f5c/public/audio/sushrota-sample.wav
+  SAMPLE_SHA256: 455d62226e8448494977a6950d8af745ef9faeb5b8680d7f1b030e6efffed969
+
+jobs:
+  real-model:
+    name: real model on ${{ matrix.system }}
+    # Each system also prints how long the model takes with each number of threads.
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - uses: actions/cache@v6
+        with:
+          path: speech-model-cache/
+          enableCrossOsArchive: true
+          key: speech-model-${{ env.MODEL_REVISION }}
+      - name: Download the model and the sample recording
+        run: |
+          grep -q "$MODEL_REVISION" app/coach/model-files.ts
+          mkdir -p speech-model-cache
+          cd speech-model-cache
+          get() {
+            [ -f "$1" ] || curl --fail --location --silent --show-error --retry 4 --retry-all-errors --output "$1" "$2"
+          }
+          base="https://huggingface.co/gnumanth/sushrota-sanskrit-asr-onnx/resolve/$MODEL_REVISION"
+          for file in preprocessor.onnx sanskrit_vocab.json sushrota_sanskrit_ctc_int8.onnx; do
+            get "$file" "$base/$file"
+          done
+          get sushrota-sample.wav "$SAMPLE_URL"
+          # Node is on every system, and the usual checksum commands are not.
+          matches() {
+            node -e 'const [, file, sum] = process.argv
+              const hash = require("crypto").createHash("sha256").update(require("fs").readFileSync(file)).digest("hex")
+              if (hash !== sum) throw new Error(`${file} is damaged: ${hash}`)' "$1" "$2"
+          }
+          matches sushrota_sanskrit_ctc_int8.onnx "$MODEL_SHA256"
+          matches sushrota-sample.wav "$SAMPLE_SHA256"
+          test "$(wc -c < preprocessor.onnx)" -eq 152338
+          jq --exit-status 'length == 257' sanskrit_vocab.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --config playwright.speech.config.ts
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: speech-page-report-${{ matrix.system }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
