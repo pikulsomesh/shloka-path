@@ -45,8 +45,11 @@
                 2
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "high",
-              "note": "The PDF has virataḥ, \"withdrawn, at rest\". The other reading is virajaḥ, \"free from passion\", which the commentary explains."
+              "confidence": "medium",
+              "note": "The PDF has virataḥ, \"withdrawn, at rest\". The other reading is virajaḥ, \"free from passion\", which the commentary explains.",
+              "alternatives": [
+                "virajaḥ: free from passion, the reading of the open data"
+              ]
             },
             {
               "name": 397,
@@ -155,11 +158,14 @@
               "form": "dharmaviduttamaḥ",
               "parts": [
                 "dharma",
-                "vid",
+                "vit",
                 "uttamaḥ"
               ],
               "at": [
                 4
+              ],
+              "inside": [
+                "t before u becomes d"
               ],
               "join": "aḥ before dh becomes o",
               "confidence": "high"
@@ -237,8 +243,11 @@
               "at": [
                 4
               ],
-              "confidence": "high",
-              "note": "The PDF has praṇamaḥ, \"to whom one bows\". The commentary explains the other reading, praṇavaḥ, the syllable Om."
+              "confidence": "medium",
+              "note": "The PDF has praṇamaḥ, \"to whom one bows\". The commentary explains the other reading, praṇavaḥ, the syllable Om.",
+              "alternatives": [
+                "praṇavaḥ: the syllable Om, the reading of the open data. The PDF has this word itself in verse 102"
+              ]
             },
             {
               "name": 410,
@@ -902,8 +911,11 @@
               "inside": [
                 "a + ā becomes ā"
               ],
-              "confidence": "high",
-              "note": "The PDF has nivṛttātmā here, as in name 597. The commentary explains the other reading, vimuktātmā, \"the freed self\"."
+              "confidence": "medium",
+              "note": "The PDF has nivṛttātmā here, as in name 597. The commentary explains the other reading, vimuktātmā, \"the freed self\".",
+              "alternatives": [
+                "vimukta + ātmā: whose self is freed, the reading of the open data"
+              ]
             },
             {
               "name": 453,
@@ -2045,7 +2057,8 @@
               "confidence": "low",
               "note": "Left undivided, as a word built from svabhāva (own nature). The division still needs checking against the Sanskrit commentary.",
               "alternatives": [
-                "sva + ābhāvya: to be claimed by his devotees as their own, in another commentary"
+                "sva + ābhāvya: to be claimed by his devotees as their own, in another commentary",
+                "sva + abhāvya: by his own nature not something brought into being. This comes from general knowledge of the Sanskrit commentary and has not been checked against a source"
               ]
             },
             {
@@ -2725,7 +2738,8 @@
                 2
               ],
               "join": "ḥ before g becomes r",
-              "confidence": "high"
+              "confidence": "medium",
+              "note": "The meaning given reads two qualities, \"the refuge and the best\". As an ordinary compound it would mean \"best of refuges\"."
             }
           ]
         }
@@ -2814,8 +2828,11 @@
               "at": [
                 0
               ],
-              "confidence": "high",
-              "note": "The PDF has divispṛk. The other reading is divaḥspṛk. Both mean \"touching the sky\"."
+              "confidence": "medium",
+              "note": "The PDF has divispṛk. The other reading is divaḥspṛk. Both mean \"touching the sky\".",
+              "alternatives": [
+                "divaḥ + spṛk: touching the sky, the reading of the open data"
+              ]
             },
             {
               "name": 572,
@@ -3764,8 +3781,11 @@
                 2
               ],
               "join": "ḥ before a becomes r",
-              "confidence": "high",
-              "note": "The PDF has aśokaḥ. The commentary explains the other reading, viśokaḥ. Both mean \"free from sorrow\"."
+              "confidence": "medium",
+              "note": "The PDF has aśokaḥ. The commentary explains the other reading, viśokaḥ. Both mean \"free from sorrow\".",
+              "alternatives": [
+                "vi + śokaḥ: free from sorrow, the reading of the open data"
+              ]
             },
             {
               "name": 632,
@@ -4309,10 +4329,10 @@
           "words": [
             {
               "name": 666,
-              "form": "brahmavid",
+              "form": "brahmavit",
               "parts": [
                 "brahma",
-                "vid"
+                "vit"
               ],
               "at": [
                 0
@@ -4328,6 +4348,7 @@
               "at": [
                 1
               ],
+              "join": "t before b becomes d",
               "confidence": "high"
             },
             {
@@ -4556,8 +4577,11 @@
                 3
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "high",
-              "note": "The PDF has stutaḥ, \"the praised one\". Sastry has the other reading, stutiḥ, \"the act of praise\"."
+              "confidence": "medium",
+              "note": "The PDF has stutaḥ, \"the praised one\". Sastry has the other reading, stutiḥ, \"the act of praise\".",
+              "alternatives": [
+                "stutiḥ: the act of praise, the reading of the open data"
+              ]
             },
             {
               "name": 683,
