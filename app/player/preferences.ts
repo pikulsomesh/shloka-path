@@ -15,7 +15,7 @@ export const repeatCounts = [1, 2, 3, 5, 11]
 export const pauses: { value: PauseMode; label: string }[] = [
   { value: 'none', label: 'No pause' },
   { value: 'half', label: 'After each line' },
-  { value: 'shloka', label: 'After each shloka' },
+  { value: 'shloka', label: 'After each verse' },
 ]
 
 const KEY = 'shloka-path.player'
@@ -25,10 +25,10 @@ const oneOf = <T>(allowed: readonly T[], value: unknown, fallback: T): T =>
   allowed.includes(value as T) ? (value as T) : fallback
 
 /** Reads what was saved, replacing anything an older or newer version wrote that this one does not know. */
-export function loadPreferences(storage: Pick<Storage, 'getItem'> = localStorage): Preferences {
+export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences {
   let saved: Partial<Record<keyof Preferences, unknown>> = {}
   try {
-    saved = JSON.parse(storage.getItem(KEY) ?? '{}') ?? {}
+    saved = JSON.parse((storage ?? localStorage).getItem(KEY) ?? '{}') ?? {}
   } catch {
     // Private windows may refuse storage, and a damaged entry is not worth an error.
   }

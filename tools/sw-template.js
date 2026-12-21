@@ -58,9 +58,10 @@ async function saveFile(cache, older, path, hash) {
     if (place !== cache) await cache.put(url, copy(body, saved))
     return
   }
-  // Just after a release the server can still hand out the previous file. The second address avoids its cache.
-  for (const address of [url, `${url}?v=${hash.slice(0, 8)}`]) {
-    const response = await fetch(address, { cache: 'reload' })
+  // The page has often just downloaded this file, so the browser's own copy is tried first. It can be out of date,
+  // and so can the server's just after a release. The second address avoids both.
+  for (const [address, mode] of [[url, 'default'], [`${url}?v=${hash.slice(0, 8)}`, 'reload']]) {
+    const response = await fetch(address, { cache: mode })
     if (!response.ok) continue
     const body = await response.arrayBuffer()
     if ((await sha256(body)) === hash) return cache.put(url, copy(body, response))

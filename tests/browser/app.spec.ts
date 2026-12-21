@@ -8,13 +8,15 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   })
   await page.goto('./')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await page.getByRole('link', { name: 'Settings' }).click()
   await page.getByRole('link', { name: 'Credits' }).click()
   await expect(page.getByRole('heading', { name: 'Credits' })).toBeVisible()
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
-  await page.getByRole('link', { name: 'Progress' }).click()
+  await page.goBack()
+  await page.getByRole('link', { name: 'What is new and next' }).click()
   await expect(page.getByText('Live empty site')).toBeVisible()
   await page.goBack()
-  await expect(page.getByRole('heading', { name: 'Credits' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
 })
 
@@ -38,4 +40,32 @@ test('can be installed from its subfolder', async ({ page, request }) => {
     const response = await request.get(new URL(icon.src, address).href)
     expect(response.headers()['content-type'], icon.src).toContain('image/')
   }
+})
+
+test('the menu has five entries that stay on one row, and names each page', async ({ page }) => {
+  await page.goto('./')
+  const entries = page.getByRole('navigation', { name: 'Main' }).getByRole('link')
+  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise', 'Ekadashi'])
+  const { width, height } = page.viewportSize()!
+  for (const size of [320, 360, 412, width]) {
+    await page.setViewportSize({ width: size, height })
+    const tops = await entries.evaluateAll((all) => new Set(all.map((each) => each.getBoundingClientRect().top)).size)
+    expect(tops, `${size} px`).toBe(1)
+  }
+  await entries.nth(1).click()
+  await expect(page).toHaveTitle('Viṣṇu Sahasranāma · Shloka Path')
+  await expect(entries.nth(1)).toHaveAttribute('aria-current', 'page')
+  await page.goto('./#/ekadashi/read')
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await expect(entries).toHaveCount(0)
+})
+
+test('the first key press offers to skip the menu', async ({ page }) => {
+  await page.goto('./#/credits')
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await page.keyboard.press('Tab')
+  await expect(page.getByRole('button', { name: 'Skip to the page' })).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('main')).toBeFocused()
+  await expect(page).toHaveURL(/#\/credits$/)
 })

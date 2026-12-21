@@ -22,7 +22,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 
 /** Opens the site again until it shows the title, as someone would over a few visits. */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toBe(title)
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
@@ -89,6 +89,14 @@ test('every file of the build is saved, apart from those left out on purpose', a
   expect(kept.sort()).toEqual(built.sort())
 })
 
+test('a first visit downloads each file once', async ({ page, site }) => {
+  await page.goto(site.url)
+  await saved(page)
+  const assets = site.requests.filter((path) => path.startsWith('assets/'))
+  expect(assets.length).toBeGreaterThan(0)
+  expect(assets.sort()).toEqual([...new Set(assets)].sort())
+})
+
 test('a new release replaces the old copy and keeps progress and audio', async ({ page, context, site }) => {
   await page.goto(site.url)
   await saved(page)
@@ -111,15 +119,15 @@ test('a new release replaces the old copy and keeps progress and audio', async (
   // The page in use is left alone until the reader chooses to reload.
   const notice = page.getByText('A new version is ready')
   await expect(notice).toBeVisible()
-  await expect(page).toHaveTitle('Shloka Path')
+  await expect(page).toHaveTitle(/Shloka Path$/)
   expect(site.requests.filter((path) => path.startsWith('assets/')), 'unchanged files are not downloaded again').toEqual([])
   await page.getByRole('button', { name: 'Reload' }).click()
-  await expect(page).toHaveTitle('Second release')
+  await expect(page).toHaveTitle(/Second release$/)
   await expect(notice).toBeHidden()
 
   await context.setOffline(true)
   await page.reload()
-  await expect(page).toHaveTitle('Second release')
+  await expect(page).toHaveTitle(/Second release$/)
   await saved(page)
   const kept = await page.evaluate(async () => [
     localStorage.getItem('upgrade-test'),
@@ -174,7 +182,7 @@ test('a half-published release is never used, and the finished one is', async ({
   await expect.poll(() => site.requests.filter((path) => path === 'index.html').length).toBeGreaterThan(2)
   await context.setOffline(true)
   await page.reload()
-  await expect(page).toHaveTitle('Shloka Path')
+  await expect(page).toHaveTitle(/Shloka Path$/)
   await saved(page)
 
   await context.setOffline(false)

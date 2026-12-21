@@ -178,7 +178,7 @@
     border-radius: 6px;
     cursor: pointer;
   }
-  progress { display: block; width: 100%; max-width: 40rem; accent-color: var(--mark); }
+  progress { display: block; width: 100%; max-width: 40rem; accent-color: var(--accent); }
   [role='status']:empty { margin: 0; }
   .note { color: var(--muted); }
 </style>
