@@ -55,3 +55,7 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The opening and closing sections use the PDF's wording, and each line that reads differently in the open data records that reading | Default in the plan. Differences that are only spelling or spacing are not recorded |
 | 2026-12-21 | The short refrains and the salutations "oṃ namo viṣṇave" and "oṃ namo bhagavate" are included, as entries of their own | They are printed in the PDF and recited. The open data has the refrains but not the two salutations |
 | 2026-12-21 | Three irregular joins are listed by name in `tools/sandhi.ts`: vartatedaṃ, śiroru and the pause before oṃ | A general rule for them would let real mistakes through |
+| 2026-12-21 | The saved copy opens first, and a new version is offered with a Reload button instead of reloading by itself | It opens at once on a poor connection, the page and its scripts always match, and a recitation is never interrupted. See `docs/offline.md` |
+| 2026-12-21 | Audio is saved only when the learner asks | It is by far the largest download, and may be on mobile data |
+| 2026-12-21 | Ekadashi dates are calculated ahead of time, up to 2040, and saved in `content/ekadashi/dallas.json` | The app stays small and works offline, and every date can be checked. The rules and their limits are in `docs/ekadashi.md` |
+| 2026-12-21 | Ekadashi mode has its own view setting and always starts as "easy to say" | The plan asks for that default, and the main reader may be set to another view |
