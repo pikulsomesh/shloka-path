@@ -15,12 +15,12 @@
 //   ! reading: ...                           for a line where the source has a different word, and not only a slip in typing
 // + joins parts and _ joins the separate words of one name. ? marks medium confidence and ?? low.
 // = marks a small word that is not a name. Names are numbered in order from 1.
-// Every line that differs from the source is listed in docs/variants-<id>.md.
+// Every line that differs from the source, apart from its spaces, is listed in docs/variants-<id>.md.
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { toDevanagari } from '../app/lib/sanskrit.ts'
 import type { Name, Part, Verse, Word } from '../content/types.ts'
 import { buildLine, readDivision } from './draft-line.ts'
-import { join, joinAll } from './sandhi.ts'
+import { comparable, join, joinAll } from './sandhi.ts'
 
 interface SourceVerse {
   n: number
@@ -74,7 +74,8 @@ function draftVerse(block: string): Verse {
       return { name: n, ...word, form }
     })
     words.push(...line.words)
-    if (line.printed === from.roman) return line
+    // The source runs some names together, and writes ṃ or a nasal as it likes.
+    if (comparable(line.printed) === comparable(from.roman)) return line
     differences.push(`| ${number} | ${line.printed} | ${from.roman} | ${reading ?? ''} |`)
     return reading ? { ...line, variants: [{ source: 'Sanskrit Wikisource', reading: from.roman, note: reading }] } : line
   })
