@@ -11,10 +11,18 @@
     end?: '' | '।' | '॥'
     /** Makes each word a button. */
     onpick?: (words: Word[]) => void
+    /** Shows just this printed word, counted from 0, with the marks it has in the line. */
+    only?: number
+    /** Points out this printed word, and quietens the rest. */
+    point?: number
   }
-  let { line, view, metre, end, onpick }: Props = $props()
+  let { line, view, metre, end, onpick, only, point }: Props = $props()
 
-  const quarters = $derived(markLine(line, view, metre, settings.script === 'devanagari'))
+  const quarters = $derived.by(() => {
+    const all = markLine(line, view, metre, settings.script === 'devanagari')
+    if (only === undefined) return all
+    return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
+  })
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
 
   /** A word of a letter or two, which would be too narrow to tap. */
@@ -36,7 +44,7 @@
 
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
-<p class={{ line: true, marked: settings.marks === 'on' }} data-script={settings.script} lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}>
+<p class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }} data-script={settings.script} lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}>
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
       >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
@@ -45,7 +53,7 @@
             tabindex="0"
             onclick={() => pick(piece.at)}
             onkeydown={(event) => onkeydown(event, piece.at)}>{@render runs(piece)}</span
-          >{:else}{@render runs(piece)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+          >{:else if piece.at === point}<strong>{@render runs(piece)}</strong>{:else}{@render runs(piece)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
     >
   {/each}
 </p>
@@ -69,6 +77,8 @@
     .quarter { display: block; margin-right: 0; }
   }
   .break { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
+  .pointing { color: var(--muted); }
+  .pointing strong { color: var(--ink); }
   .danda { color: var(--muted); font-family: var(--deva); }
   .marked .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked[data-script='devanagari'] .long { text-underline-offset: 0.42em; }
