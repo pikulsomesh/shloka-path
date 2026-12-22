@@ -38,6 +38,15 @@
     waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
   }
 
+  /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
+  let width = window.innerWidth
+  function noteResize() {
+    if (window.innerWidth === width) return
+    width = window.innerWidth
+    const place = window.scrollY > 0 && placeInHistory()
+    if (place) returnTo({ ...place, top: Math.min(place.top, window.innerHeight / 2) })
+  }
+
   async function changeView(view: typeof settings.view) {
     const place = currentPlace(bar)
     settings.view = view
@@ -80,7 +89,7 @@
   })
 </script>
 
-<svelte:window onscroll={noteScroll} onkeydown={closeOnEscape} />
+<svelte:window onscroll={noteScroll} onresize={noteResize} onkeydown={closeOnEscape} />
 
 <h1>{text.title}</h1>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>

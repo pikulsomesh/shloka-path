@@ -1,0 +1,120 @@
+import { expect, test, type Page } from '@playwright/test'
+
+// The layout follows the window, not the name of the device, so a few sizes stand for all tablets. docs/tablets.md lists them.
+test.use({ viewport: { width: 820, height: 1180 }, hasTouch: true })
+test.beforeEach(({ browserName }, { project }) => {
+  test.skip(browserName === 'firefox' || !project.use.isMobile, 'Only the browsers that can play the part of a touch screen')
+})
+
+const upright = [[744, 1133], [800, 1280], [820, 1180], [1032, 1376]] as const
+const sideways = [[1133, 744], [1180, 700], [1280, 670], [1480, 800]] as const
+const pages = ['today', 'read', 'listen', 'practise', 'practise/vsn-names-7', 'ekadashi', 'ekadashi/read', 'settings']
+
+async function open(page: Page, name: string, [width, height]: readonly [number, number]) {
+  await page.setViewportSize({ width, height })
+  await page.goto(`./#/${name}`)
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+}
+
+const boxOf = async (page: Page, selector: string) => (await page.locator(selector).first().boundingBox())!
+const menu = 'nav[aria-label="Main"]'
+
+test('the menu is at the bottom when a tablet is upright and at the left when it is sideways', async ({ page }) => {
+  for (const size of upright) {
+    await open(page, 'today', size)
+    const box = await boxOf(page, menu)
+    expect(Math.round(box.y + box.height), `${size}`).toBe(size[1])
+    expect(box.width).toBe(size[0])
+  }
+  for (const size of sideways) {
+    await open(page, 'today', size)
+    const box = await boxOf(page, menu)
+    expect(box.x, `${size}`).toBe(0)
+    expect(box.height).toBe(size[1])
+    expect((await boxOf(page, 'main h1')).x).toBeGreaterThan(box.width)
+  }
+})
+
+test('half of a split screen looks like a phone', async ({ page }) => {
+  for (const size of [[375, 1180], [590, 820], [688, 1032]] as const) {
+    await open(page, 'read', size)
+    expect((await boxOf(page, menu)).y).toBeGreaterThan(size[1] - 100)
+    const verse = await boxOf(page, 'article .line')
+    expect((await boxOf(page, 'article > .meaning')).y, `${size}`).toBeGreaterThan(verse.y + verse.height)
+  }
+})
+
+test('the meaning is beside the verse on an upright tablet', async ({ page }) => {
+  for (const size of upright) {
+    await open(page, 'read', size)
+    const verse = await boxOf(page, 'article .line')
+    const meaning = await boxOf(page, 'article > .meaning')
+    expect(meaning.x, `${size}`).toBeGreaterThanOrEqual(verse.x + verse.width)
+    expect(Math.abs(meaning.y - verse.y)).toBeLessThan(30)
+  }
+})
+
+for (const size of ['small', 'huge']) {
+  test(`no page is wider than a tablet, with ${size} letters`, async ({ page }) => {
+    await page.addInitScript((size) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size })), size)
+    for (const name of pages) {
+      for (const window of [...upright, ...sideways]) {
+        await open(page, name, window)
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${name} at ${window}`).toBeLessThanOrEqual(0)
+      }
+    }
+  })
+}
+
+test('Play stays near the thumbs and covers nothing at the end of the page', async ({ page }) => {
+  for (const size of [upright[2], sideways[1]]) {
+    await open(page, 'listen', size)
+    const play = page.getByRole('button', { name: 'Play', exact: true })
+    expect((await play.boundingBox())!.y).toBeGreaterThan(size[1] * 0.75)
+    await expect(page.getByRole('checkbox', { name: 'Show meanings' })).toBeChecked()
+    await page.locator('.choices details').evaluate((details: HTMLDetailsElement) => (details.open = true))
+    await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))
+    const timer = (await page.getByLabel('Sleep timer').boundingBox())!
+    expect(timer.y + timer.height, `${size}`).toBeLessThan((await boxOf(page, '.play')).y)
+  }
+})
+
+test('turning the tablet keeps the verse', async ({ page }) => {
+  await open(page, 'ekadashi/read', upright[2])
+  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+  await expect(page.locator('.place')).toContainText('Verse 40')
+  for (const [width, height] of [[1180, 820], [820, 1180]] as const) {
+    await page.setViewportSize({ width, height })
+    await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))))
+    await expect(page.locator('.place')).toContainText('Verse 40')
+  }
+
+  await open(page, 'read/vsn-names-40', upright[2])
+  await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-40')
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await page.waitForTimeout(400) // The place is noted a moment after the page stops moving.
+  expect(await page.evaluate(() => history.state.place.id)).toBe('vsn-names-40')
+  await expect(page.locator('#vsn-names-40')).toBeInViewport()
+})
+
+test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {
+  await open(page, 'read/vsn-names-1', upright[2])
+  await page.locator('#vsn-names-1 .word').first().focus()
+  for (let i = 0; i < 60; i++) {
+    await page.keyboard.press('Tab')
+    const hidden = await page.evaluate((menu) => {
+      const focused = document.activeElement!.getBoundingClientRect()
+      return focused.bottom > document.querySelector(menu)!.getBoundingClientRect().top
+    }, menu)
+    expect(hidden, `after ${i + 1} presses`).toBe(false)
+  }
+})
+
+test('rating a try has large buttons, beside the verse when there is room', async ({ page }) => {
+  await open(page, 'practise/vsn-names-7', sideways[1])
+  await page.getByRole('button', { name: 'Whole lines' }).click()
+  const easy = (await page.getByRole('button', { name: 'Easy', exact: true }).boundingBox())!
+  const verse = await boxOf(page, '[data-testid=verse]')
+  expect(easy.x).toBeGreaterThan(verse.x + verse.width)
+  expect(easy.height).toBeGreaterThanOrEqual(56)
+})

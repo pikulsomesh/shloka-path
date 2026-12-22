@@ -25,6 +25,7 @@
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 
+  <div>
   {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
   {#if settings.view === 'meaning'}
     <ul class="names">
@@ -44,6 +45,7 @@
       <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
     {/each}
   {/if}
+  </div>
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
   {#if verse.commentary}
     <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
@@ -66,4 +68,11 @@
   .names button { display: block; width: 100%; padding: 0.5rem 0; }
   .names .sanskrit { display: block; font-size: calc(1.25rem * var(--scale)); line-height: 1.45; }
   .meaning { display: block; color: var(--muted); }
+  /* A tablet held upright shows the meaning beside the verse, whose quarters then each have a row of their own. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) and (max-width: 67.99rem) {
+    article:has(> .meaning):has(> div > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
+    article > :global(*) { grid-column: 1 / -1; }
+    article > div:not(:last-child) { grid-column: 1; }
+    article > .meaning { grid-column: 2; margin: 0.6rem 0 0; }
+  }
 </style>

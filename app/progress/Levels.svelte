@@ -51,4 +51,9 @@
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
   a:not(p a) { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
   .next span:first-child { font-weight: 600; color: var(--accent); }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    details { max-width: none; }
+    ul { columns: 2; column-gap: 2.5rem; }
+    li { break-inside: avoid; }
+  }
 </style>

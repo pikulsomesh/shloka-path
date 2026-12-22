@@ -53,6 +53,9 @@
   @media (min-width: 48rem) {
     dialog { margin: auto; border-radius: 1rem; }
   }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
+    dialog { max-width: 44rem; margin: auto auto 0; border-radius: 1rem 1rem 0 0; }
+  }
   .body { padding: 1.25rem 1.25rem 0; }
   footer {
     position: sticky;
