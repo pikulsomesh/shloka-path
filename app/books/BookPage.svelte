@@ -13,28 +13,31 @@
   let saving = $state(false)
   let message = $state('')
 
-  const place = $derived(placeIn(book.id)?.split('/'))
+  /** One part of the book when this page is for that part alone. */
+  const divisions = $derived(index?.divisions.filter(({ id }) => !book.division || id === book.division) ?? [])
+  const place = $derived(placeIn(book.id, book.division)?.split('/'))
   const last = $derived.by(() => {
-    const division = index?.divisions.find(({ id }) => id === place?.[0])
+    const division = divisions.find(({ id }) => id === place?.[0])
     const chapter = division?.chapters.find(({ id }) => id === place?.[1])
     return division && chapter && { division, chapter }
   })
-  const first = $derived(index?.divisions[0])
-  const verses = $derived(index?.divisions.flatMap(({ chapters }) => chapters).reduce((sum, chapter) => sum + chapter.verses, 0) ?? 0)
-  const missing = $derived(index?.divisions.flatMap(({ chapters }) => chapters).filter(({ note }) => note).length ?? 0)
+  const first = $derived(divisions[0])
+  const verses = $derived(divisions.flatMap(({ chapters }) => chapters).reduce((sum, chapter) => sum + chapter.verses, 0))
+  const missing = $derived(divisions.flatMap(({ chapters }) => chapters).filter(({ note }) => note).length)
+  const whole = $derived(book.division ? 'This part' : 'The whole book')
   const megabytes = $derived(Math.max(1, Math.round(book.bytes / 1e6)))
 
   async function open() {
     failed = false
     try {
       index = await loadIndex(book.id)
-      saved = await savedPart(book.id)
+      saved = await savedPart(book.id, book.division)
     } catch {
       failed = true
     }
   }
   /** On the first visit the app itself is still being saved, and nothing can be kept until that is done. */
-  const look = () => void savedPart(book.id).then((part) => (saved = part))
+  const look = () => void savedPart(book.id, book.division).then((part) => (saved = part))
   onMount(() => {
     void open()
     navigator.serviceWorker?.addEventListener('controllerchange', look)
@@ -45,19 +48,19 @@
     saving = true
     message = ''
     try {
-      await saveBook(book.id, (part) => (message = `Saving: ${Math.round(part * 100)}%`))
-      saved = await savedPart(book.id)
-      message = saved === 1 ? 'The whole book is saved on this device.' : 'Some of it could not be saved. The device may be short of space.'
+      await saveBook(book.id, (part) => (message = `Saving: ${Math.round(part * 100)}%`), book.division)
+      saved = await savedPart(book.id, book.division)
+      message = saved === 1 ? `${whole} is saved on this device.` : 'Some of it could not be saved. The device may be short of space.'
     } catch {
-      saved = await savedPart(book.id)
+      saved = await savedPart(book.id, book.division)
       message = 'Saving stopped. Check your connection and try again. What was saved is kept.'
     }
     saving = false
   }
 
   async function remove() {
-    await removeBook(book.id)
-    saved = await savedPart(book.id)
+    await removeBook(book.id, book.division)
+    saved = await savedPart(book.id, book.division)
     message = 'Removed from this device.'
   }
 
@@ -65,6 +68,7 @@
   const count = (n: number) => (n === 1 ? '1 chapter' : `${n} chapters`)
 </script>
 
+{#if book.division}<p class="whole"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
 <h1>{book.title}</h1>
 <p>{book.about}.</p>
 
@@ -82,8 +86,8 @@
   </p>
   <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The Sanskrit text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
 
-  {#each index.divisions as division (division.id)}
-    <details open={division.id === (opened ?? last?.division.id) || index.divisions.length === 1}>
+  {#each divisions as division (division.id)}
+    <details open={division.id === (opened ?? last?.division.id) || divisions.length === 1}>
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
       <ol>
@@ -104,10 +108,10 @@
   {#if saved === undefined}
     <p>Chapters can be kept here once the app itself is saved on this device. That happens by itself on most devices, and takes a moment on the first visit.</p>
   {:else if saved === 1}
-    <p>The whole book is saved on this device. <button type="button" onclick={remove}>Remove it</button></p>
+    <p>{whole} is saved on this device. <button type="button" onclick={remove}>Remove it</button></p>
   {:else}
-    <p>Every chapter you open is kept, with the ones around it. You can also save the whole book, which is about {megabytes} MB on the device.</p>
-    <p><button type="button" onclick={save} disabled={saving}>Save the whole book</button></p>
+    <p>Every chapter you open is kept, with the ones around it. You can also save {whole.toLowerCase()}, which is about {megabytes} MB on the device.</p>
+    <p><button type="button" onclick={save} disabled={saving}>Save {whole.toLowerCase()}</button></p>
   {/if}
   <p role="status">{message}</p>
 
@@ -121,6 +125,8 @@
 {/if}
 
 <style>
+  .whole { margin: 0; }
+  .whole a { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
   .start { margin: 1rem 0; }
   details { border-top: 1px solid var(--line); }

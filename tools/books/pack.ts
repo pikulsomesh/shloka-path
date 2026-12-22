@@ -45,7 +45,7 @@ export function packBooks(): void {
   const ids = existsSync(root) ? readdirSync(root, { withFileTypes: true }).filter((entry) => entry.isDirectory()).map((entry) => entry.name) : []
   mkdirSync(out, { recursive: true })
   for (const old of readdirSync(out)) if (old !== 'list.json' && !ids.includes(old)) rmSync(join(out, old), { recursive: true })
-  const list = ids.map((id) => {
+  const list = ids.flatMap((id) => {
     const info: BookInfo = JSON.parse(readFileSync(join(root, id, 'book.json'), 'utf8'))
     if (info.id !== id) throw new Error(`content/books/${id}/book.json has the id "${info.id}"`)
     const { index, files } = packBook(info, (division, chapter) => {
@@ -61,8 +61,9 @@ export function packBooks(): void {
     for (const old of readdirSync(folder)) if (!wanted.has(old)) rmSync(join(folder, old))
     save(join(folder, 'index.json'), index)
     for (const [name, chapters] of Object.entries(files)) save(join(folder, `${name}.json`), chapters)
-    const bytes = Object.values(files).reduce((sum, chapters) => sum + Buffer.byteLength(JSON.stringify(chapters)), 0)
-    return { id, title: info.title, about: info.about, order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes }
+    const bytes = (start = '') => Object.entries(files).reduce((sum, [name, chapters]) => sum + (name.startsWith(start) ? Buffer.byteLength(JSON.stringify(chapters)) : 0), 0)
+    const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))
+    return [{ id, title: info.title, about: info.about, order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes: bytes() }, ...alone]
   })
   save(join(out, 'list.json'), list.sort((a, b) => a.order - b.order))
 }
