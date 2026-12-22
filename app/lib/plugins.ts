@@ -13,6 +13,7 @@ export const settingsPanels = plugins.flatMap((plugin) => plugin.settings ?? [])
 export const bars = plugins.flatMap((plugin) => plugin.bar ?? [])
 export const displayPanels = inOrder(plugins.flatMap((plugin) => plugin.display ?? []))
 export const versePanels = inOrder(plugins.flatMap((plugin) => plugin.verse ?? []))
+export const textPanels = inOrder(plugins.flatMap((plugin) => plugin.text ?? []))
 export const namePanels = inOrder(plugins.flatMap((plugin) => plugin.name ?? []))
 
 const links = inOrder(plugins.flatMap((plugin) => plugin.links ?? []))
