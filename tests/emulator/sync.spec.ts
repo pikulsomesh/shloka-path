@@ -90,13 +90,13 @@ async function openAt(page: Page, address: string) {
 
 test('favourites, playlists, places and Ekadashi choices follow the learner, and notes do not', async ({ browser }) => {
   test.slow()
-  test.use
   const phone = await open(browser, 'keeper', phoneSize)
   const laptop = await open(browser, 'keeper')
   // What each device had before sync is combined.
   await phone.goto('./#/read/vsn-names-7')
   await phone.locator('#vsn-names-7').getByRole('button', { name: 'Favourite' }).click()
-  await phone.locator('#vsn-names-7').getByRole('button', { name: 'Note', exact: true }).click()
+  await phone.goto('./#/verse/vsn-names-7')
+  await phone.getByRole('main').getByRole('button', { name: 'Note', exact: true }).click()
   await phone.keyboard.type('private words')
   await laptop.goto('./#/read/vsn-names-9')
   await laptop.locator('#vsn-names-9').getByRole('button', { name: 'Favourite' }).click()
