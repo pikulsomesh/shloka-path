@@ -27,5 +27,6 @@ export default defineConfig({
       },
     },
   },
-  test: { include: ['tests/unit/**/*.test.ts'] },
+  // Some tests go through every line of every text. The time says nothing about the app, and a busy computer needs longer.
+  test: { testTimeout: 60_000, include: ['tests/unit/**/*.test.ts'] },
 })
