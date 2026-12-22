@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { texts } from '../../app/lib/text'
 import { countSyllables, toDevanagari, toSounds } from '../../app/lib/sanskrit'
-import { changedSounds, markLine } from '../../app/reader/marks'
+import { changedSounds, firstSyllable, markLine } from '../../app/reader/marks'
 
 const lines = texts.flatMap(({ verses }) => verses.flatMap((verse) => verse.lines.map((line) => ({ verse, line }))))
 const lineOf = (id: string, line: number) => lines.find(({ verse, line: l }) => verse.id === id && verse.lines[line] === l)!.line
@@ -40,4 +40,10 @@ describe.each(['easy', 'printed'] as const)('%s', (view) => {
       }
     }
   })
+})
+
+test('finds the first syllable of a word', () => {
+  const starts = markLine(lineOf('vsn-names-1', 0), 'easy', 'anushtubh', 'roman').flat().map(firstSyllable)
+  expect(starts.slice(0, 2)).toEqual(['vi', 'vi'])
+  expect(firstSyllable({ at: 0, runs: [{ roman: 's' }, { roman: 'aṃ' }, { roman: '-', gap: true }, { roman: 'bhavo' }] })).toBe('saṃ')
 })

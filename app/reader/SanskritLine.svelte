@@ -2,7 +2,7 @@
   import type { Line, Word } from '../../content/types'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
-  import { markLine, soundsBefore, type Piece } from './marks'
+  import { firstSyllable, markLine, soundsBefore, type Piece } from './marks'
 
   interface Props {
     line: Line
@@ -16,8 +16,12 @@
     only?: number
     /** Points out this printed word, and quietens the rest. */
     point?: number
+    /** Leaves these printed words blank, or shows just their first syllable. */
+    hidden?: ReadonlyMap<number, 'word' | 'start'>
+    /** Called with the printed word whose blank was tapped. */
+    onreveal?: (at: number) => void
   }
-  let { line, view, metre, end, onpick, only, point }: Props = $props()
+  let { line, view, metre, end, onpick, only, point, hidden, onreveal }: Props = $props()
 
   const quarters = $derived.by(() => {
     const all = markLine(line, view, metre, settings.script)
@@ -25,6 +29,12 @@
     return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
   })
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
+
+  /** The first syllable of a hidden word, or nothing where a quarter starts inside the word. */
+  const hint = (piece: Piece, q: number, p: number) =>
+    hidden?.get(piece.at) === 'start' && !soundsBefore(quarters, q, p, 0) ? show(firstSyllable(piece)) : ''
+  /** About as wide as the word, so that its length is a hint too. */
+  const width = (piece: Piece) => `${piece.runs.reduce((length, run) => length + run.roman.length, 0) * 0.5}em`
 
   /** A word of a letter or two, which would be too narrow to tap. */
   const isShort = (piece: Piece) => piece.runs.reduce((length, run) => length + run.roman.length, 0) <= 3
@@ -48,7 +58,13 @@
 <p class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }} data-script={settings.script} lang={scripts[settings.script].lang}>
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
-      >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
+      >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if hidden?.has(piece.at)}{const start = $derived(hint(piece, q, i))}<button
+            type="button"
+            class="blank"
+            style:width={width(piece)}
+            aria-label={`Hidden word ${piece.at + 1}${start && `, starts with ${start}`}, show it`}
+            onclick={() => onreveal?.(piece.at)}>{start}</button
+          >{:else if onpick}<span
             class={{ word: true, short: isShort(piece) }}
             role="button"
             tabindex="0"
@@ -66,8 +82,11 @@
   .word { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
   .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
   .short:first-child { text-align: start; }
+  .blank { max-width: 100%; min-width: 1.75rem; height: 1.6em; padding: 0 0.2em; border: 0; border-bottom: 2px dashed var(--muted); border-radius: 0; background: none; color: inherit; font: inherit; line-height: 1.6; text-align: start; text-indent: 0; white-space: nowrap; vertical-align: baseline; cursor: pointer; }
+  /* An empty button would sit on its lower edge, below the words beside it. */
+  .blank::after { content: '\200b'; }
   @media (hover: hover) {
-    .word:hover { background: var(--accent-wash); }
+    .word:hover, .blank:hover { background: var(--accent-wash); }
   }
   @media (min-width: 60rem) {
     .line { font-size: calc(var(--line-size, 1.45rem) * 1.12 * var(--scale)); }
