@@ -51,6 +51,12 @@
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
 </p>
 <p>
+  The 30 hymns to Viṣṇu, Kṛṣṇa and Rāma, such as the Rāma Rakṣā and the Gopī Gītā, are from Sanskrit Wikisource, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word breaks and
+  meanings.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-vishnu-hymns.md">Every page and every difference is listed</a>.
+</p>
+<p>
   The Lalitā Sahasranāma is from
   <a href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
   there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared
