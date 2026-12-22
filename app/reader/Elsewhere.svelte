@@ -11,8 +11,10 @@
     there: () => string | null | undefined
     /** The verse on the screen now. */
     here: () => string | null | undefined
+    /** Shows a verse. Without it, the page is scrolled there. */
+    show?: (id: string) => void
   }
-  let { key, there, here }: Props = $props()
+  let { key, there, here, show }: Props = $props()
 
   // Kept apart from the saved place, which moves on as soon as the learner scrolls here.
   let reached = $state('')
@@ -45,8 +47,9 @@
   })
 
   function go() {
-    const article = document.getElementById(reached)
-    if (article) void holdInView(article)
+    const article = !show && document.getElementById(reached)
+    if (show) show(reached)
+    else if (article) void holdInView(article)
     else location.hash = `#/read/${reached}`
     offer('')
   }

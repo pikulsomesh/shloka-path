@@ -43,7 +43,7 @@ for (const language of ['hi', 'or']) {
       expect(await page.evaluate(() => document.documentElement.scrollWidth), route).toBeLessThanOrEqual(320)
     }
     const entries = page.locator('nav a[href]').filter({ has: page.locator('svg') })
-    await expect(entries).toHaveCount(5)
+    await expect(entries).toHaveCount(4)
     const boxes = await entries.evaluateAll((links) => links.map((link) => {
       const { top, height, left, right } = link.getBoundingClientRect()
       return { top, height, left, right, spill: link.scrollWidth - link.clientWidth }
@@ -104,7 +104,7 @@ test.describe('with a browser that asks for Hindi', () => {
 
 test('search finds a verse by a Hindi word, and says so in Hindi', async ({ page }) => {
   await start(page, { meanings: 'hi', menus: 'on' })
-  await page.goto('./#/read/text/vsn')
+  await page.goto('./#/list/text/vsn')
   await page.getByLabel('ग्रंथ, श्लोक, कथा या पन्ना खोजें').fill('जगत')
   await expect(page.getByRole('status').filter({ hasText: /मिले|मिला/ })).toBeVisible()
 })
