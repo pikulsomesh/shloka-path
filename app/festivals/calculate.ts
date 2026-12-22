@@ -1,5 +1,6 @@
 // Works out festival days for one place, with the sun, moon and places of the Ekadashi dates. The rules are explained in docs/festivals.md.
 import type { Festival, FestivalId, Observed } from './festivals.ts'
+import { whenStarBegins } from '../almanac/moon.ts'
 import { ekadashis, localDate, lunarMonth, sunriseAfter, sunsetAfter, sunSign, whenElongation, type Place } from '../almanac/calculate.ts'
 
 const MINUTE = 60_000
@@ -7,6 +8,8 @@ const DAY = 86_400_000
 /** Two careful calendars can put sunrise and lunar days this far apart. */
 const MARGIN = 5 * MINUTE
 const DHANU = 8
+/** The moon comes back to a star after this long. */
+const MOON_ROUND = 27.32 * DAY
 
 /** The part of a day that must hold the lunar day, from the sunrise that begins the day. */
 type Moment = (sunrise: number, place: Place) => [from: number, to: number]
@@ -69,7 +72,56 @@ function daysWith(begins: number, ends: number, moment: Moment, place: Place, th
   return days.slice(after - 1, after + 1).map(({ date }) => date)
 }
 
-/** Every festival whose lunar day begins in the given years. Those on an Ekadashi come last, so sort them by date. */
+interface StarRule {
+  id: FestivalId
+  /** From 0 for Aśvinī to 26 for Revatī. */
+  star: number
+  /** Solar month, from 0 for Mesha (Chithirai) to 11 for Mina (Panguni). */
+  month: number
+}
+
+const STAR_RULES: StarRule[] = [
+  { id: 'ramanuja-jayanti', star: 5, month: 0 },
+  { id: 'nammalvar', star: 15, month: 1 },
+  { id: 'andal-jayanti', star: 10, month: 3 },
+]
+
+/** The sunrises that begin the days of a star: those at which the moon is in it, or else the last one before it. */
+function starSunrises(begins: number, ends: number, place: Place): number[] {
+  let sunrise = sunriseAfter(begins - 2 * DAY, place)
+  let before = sunrise
+  const holding: number[] = []
+  for (; sunrise < ends; sunrise = sunriseAfter(sunrise + DAY / 2, place)) {
+    if (sunrise >= begins) holding.push(sunrise)
+    else before = sunrise
+  }
+  return holding.length > 0 ? holding : [before]
+}
+
+/** Every festival that goes by the moon's star in a month of the sun. */
+function* starFestivals(firstYear: number, lastYear: number, place: Place): Generator<Festival> {
+  for (let year = firstYear; year <= lastYear; year++) {
+    for (const { id, star, month } of STAR_RULES) {
+      // The sun enters Mesha in the middle of April, and each next sign about a month later.
+      const from = Date.UTC(year, month + 3, 10)
+      const comes: number[] = []
+      for (let i = 0; i < 3; i++) {
+        const begins = whenStarBegins(star, from + i * MOON_ROUND)
+        const ends = whenStarBegins((star + 1) % 27, begins + DAY)
+        // A day that a few minutes decide is given together with the other possible one.
+        const days = new Set([-MARGIN, 0, MARGIN].flatMap((shift) => starSunrises(begins + shift, ends + shift, place)))
+        const inMonth = sunSign(Math.min(...days)) === month
+        if (inMonth) comes.splice(0, comes.length, ...[...days].sort((a, b) => a - b))
+      }
+      // The star can come twice in one month, and published calendars then keep the later day. If that is the day on
+      // which the sun leaves the month, they may differ, so the year is left out.
+      if (comes.length === 0 || sunSign(comes.at(-1)! + DAY + MARGIN) !== month) continue
+      yield { id, days: [{ by: 'all', on: comes.map((sunrise) => localDate(sunrise, place)) }] }
+    }
+  }
+}
+
+/** Every festival whose lunar day or star comes in the given years. They are not in order, so sort them by date. */
 export function* festivals(firstYear: number, lastYear: number, place: Place): Generator<Festival> {
   const stop = Date.UTC(lastYear + 1, 0, 1)
   let newMoon = whenElongation(0, Date.UTC(firstYear, 0, 1), -31)
@@ -86,6 +138,8 @@ export function* festivals(firstYear: number, lastYear: number, place: Place): G
     }
     newMoon = whenElongation(0, newMoon + 25 * DAY, 10)
   }
+
+  yield* starFestivals(firstYear, lastYear, place)
 
   // These are Ekadashis, so their days are the fasting days that the Ekadashi page gives.
   for (const day of ekadashis(firstYear, lastYear, place)) {

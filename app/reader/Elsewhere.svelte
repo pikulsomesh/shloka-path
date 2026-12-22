@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onArrival, takeArrival } from '../lib/local'
+  import { keepOffer, keptOffer, onArrival, takeArrival } from '../lib/local'
   import { holdInView } from '../lib/scroll'
   import { findVerse, verseTitle } from '../lib/text'
   import { inText } from '../lib/titles'
@@ -22,7 +22,11 @@
     return found && section ? inText(found.text, verseTitle(found.verse, section)) : ''
   })
 
-  const offer = (id: string | null | undefined) => (reached = id && id !== here() ? id : '')
+  /** The offer is kept until it is answered, because the page may be reloaded before that. */
+  function offer(id: string | null | undefined) {
+    reached = id && id !== here() ? id : ''
+    keepOffer(key, reached)
+  }
 
   $effect(() => {
     const stop = onArrival([key], () => {
@@ -31,7 +35,8 @@
     })
     // Sync can be quicker than the page. The place is read now, before the page saves its own, and compared once the
     // page has settled on its verse.
-    const early = takeArrival(key) ? there() : null
+    const early = takeArrival(key) ? there() : keptOffer(key)
+    if (early) keepOffer(key, early)
     const settled = early ? setTimeout(() => offer(early), 1_000) : undefined
     return () => {
       stop()
@@ -43,7 +48,7 @@
     const article = document.getElementById(reached)
     if (article) void holdInView(article)
     else location.hash = `#/read/${reached}`
-    reached = ''
+    offer('')
   }
 </script>
 
@@ -53,7 +58,7 @@
     <p>
       <span>On another device: {title}</span>
       <button type="button" onclick={go}>Go there</button>
-      <button type="button" onclick={() => (reached = '')}>Stay here</button>
+      <button type="button" onclick={() => offer('')}>Stay here</button>
     </p>
   {/if}
 </div>

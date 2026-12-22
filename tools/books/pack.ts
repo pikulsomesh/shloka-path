@@ -23,6 +23,7 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
     let file = ''
     let size = Infinity
     let count = 0
+    let total = 0
     const chapters = division.chapters.map((chapter) => {
       const verses = readChapter(chapterSource(division.id, chapter.id))
       const bytes = Buffer.byteLength(JSON.stringify(verses))
@@ -33,10 +34,11 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
         size = 0
       }
       size += bytes
+      total += bytes
       files[file]![`${division.id}/${chapter.id}`] = verses
       return { ...chapter, file, verses: verses.filter((verse) => !verse.prose && verse.lines.length).length }
     })
-    return { ...division, chapters }
+    return { ...division, chapters, bytes: total }
   })
   return { index: { ...info, divisions }, files }
 }
@@ -61,9 +63,10 @@ export function packBooks(): void {
     for (const old of readdirSync(folder)) if (!wanted.has(old)) rmSync(join(folder, old))
     save(join(folder, 'index.json'), index)
     for (const [name, chapters] of Object.entries(files)) save(join(folder, `${name}.json`), chapters)
+    const language = info.language ?? 'sa'
     const bytes = (start = '') => Object.entries(files).reduce((sum, [name, chapters]) => sum + (name.startsWith(start) ? Buffer.byteLength(JSON.stringify(chapters)) : 0), 0)
-    const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))
-    return [{ id, title: info.title, about: info.about, order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes: bytes() }, ...alone]
+    const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, language, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))
+    return [{ id, title: info.title, about: info.about, order: info.order, language, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes: bytes() }, ...alone]
   })
   save(join(out, 'list.json'), list.sort((a, b) => a.order - b.order))
 }

@@ -1,4 +1,5 @@
 // Turns text that a learner pasted into verses the reader can show. It uses the same program that drafts new texts.
+import { t } from '../lib/labels'
 import type { Line, Verse } from '../../content/types'
 import { buildLexicon, draftLine, type Lexicon } from '../../tools/newtext/breaks'
 import { isSpeaker, readBody } from '../../tools/newtext/draft'
@@ -124,13 +125,13 @@ function breakLine(row: string, lexicon: Lexicon): Line {
 }
 
 export function readPasted(pasted: string, lexicon: Lexicon, spelling?: Scheme): Reading {
-  if (pasted.length > MOST_LETTERS) throw new PasteError('That is too long. Paste up to about 50 verses at a time.')
+  if (pasted.length > MOST_LETTERS) throw new PasteError(t('That is too long. Paste up to about 50 verses at a time.'))
   if (!DEVANAGARI.test(pasted) && !LATIN.test(pasted)) {
-    throw new PasteError(/\p{L}/u.test(pasted) ? 'This page reads Devanagari and Roman letters only.' : 'Paste a verse first.')
+    throw new PasteError(/\p{L}/u.test(pasted) ? t('This page reads Devanagari and Roman letters only.') : t('Paste a verse first.'))
   }
   const notes: string[] = []
   const text = clean(pasted, notes)
-  if (text.split(/[\s|।॥-]+/).some((word) => word.length > LONGEST_WORD)) throw new PasteError('One word is too long to read. Check that the spaces were copied too.')
+  if (text.split(/[\s|।॥-]+/).some((word) => word.length > LONGEST_WORD)) throw new PasteError(t('One word is too long to read. Check that the spaces were copied too.'))
 
   const scheme = spelling && !DEVANAGARI.test(text) ? spelling : detectScheme(text)
   const warnings: string[] = []
@@ -158,7 +159,7 @@ export function readPasted(pasted: string, lexicon: Lexicon, spelling?: Scheme):
     })
     speaker = undefined
   }
-  if (!verses.length) throw new PasteError('No verse was found in that text.')
+  if (!verses.length) throw new PasteError(t('No verse was found in that text.'))
 
   const said = verses.flatMap(({ verse }) => verse.lines.map((line) => line.printed)).join(' ')
   if (scheme !== 'devanagari' && countSyllables(said) >= 16 && !/[āīū]/.test(said)) {

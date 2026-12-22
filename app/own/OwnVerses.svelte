@@ -10,6 +10,7 @@
   import OwnVerse from './OwnVerse.svelte'
   import { PasteError, publishedWords, readPasted, type Reading } from './read-verse'
   import { savedVerses, saveVerses, type Saved } from './saved'
+  import { t } from '../lib/labels'
 
   /** The saved text that the address names. The text itself never goes in the address. */
   let { open }: { open?: string } = $props()
@@ -36,7 +37,7 @@
     try {
       return readPasted(text, words, spelling)
     } catch (error) {
-      return error instanceof PasteError ? error.message : 'This text could not be read.'
+      return error instanceof PasteError ? error.message : t('This text could not be read.')
     }
   }
 

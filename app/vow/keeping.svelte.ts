@@ -1,6 +1,7 @@
 import { texts } from '../lib/text'
 import { progress } from '../progress/progress.svelte'
 import { currentVow, describe, standing } from './vow'
+import { t } from '../lib/labels'
 
 /** The vow being kept, for the page and for Today. */
 class Keeping {
@@ -17,4 +18,4 @@ export const keeping = new Keeping()
 
 /** "Part 5 of 14", or "Reading 5 of 41". */
 export const step = (way: 'parts' | 'readings', number: number, total: number): string =>
-  `${way === 'parts' ? 'Part' : 'Reading'} ${number} of ${total}`
+  way === 'parts' ? t`Part ${number} of ${total}` : t`Reading ${number} of ${total}`

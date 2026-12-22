@@ -17,7 +17,7 @@
   }
 </script>
 
-<p class="back"><a href="#/practise">All levels</a></p>
+<p class="back"><a href="#/practise">Practise</a></p>
 <div class="head"><h1>Review</h1><ScriptButton /></div>
 
 {#if now}

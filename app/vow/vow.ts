@@ -1,5 +1,6 @@
 import { addDays } from '../progress/days'
 import type { Day, SavedEvent, VowEvent } from '../progress/format'
+import { t } from '../lib/labels'
 
 /** The parts of a verse and a text that a vow needs. */
 export interface VowVerse {
@@ -87,12 +88,12 @@ export function describe<V extends VowVerse>(verses: readonly V[], text: VowText
   const last = verses.at(-1)!
   const sectionOf = (verse: V) => text.sections.find((section) => section.verses.includes(verse))!
   const [from, to] = [sectionOf(first), sectionOf(last)]
-  const place = (verse: V, { title }: { title: string }) => (verse.number ? `${title}, verse ${verse.number}` : title)
-  if (from !== to) return `${place(first, from)}, to ${place(last, to)}`
+  const place = (verse: V, { title }: { title: string }) => (verse.number ? t`${title}, verse ${verse.number}` : title)
+  if (from !== to) return t`${place(first, from)}, to ${place(last, to)}`
   // Headings and refrains have no number, so the numbers are those of the verses beside them.
   const numbers = verses.flatMap(({ number }) => number ?? [])
   const [low, high] = [numbers[0], numbers.at(-1)]
-  const range = low === undefined ? '' : low === high ? `verse ${low}` : `verses ${low} to ${high}`
-  if (!range) return from.title
-  return text.sections.length > 1 ? `${from.title}, ${range}` : range.replace('v', 'V')
+  if (low === undefined) return from.title
+  if (text.sections.length > 1) return `${from.title}, ${low === high ? t`verse ${low}` : t`verses ${low} to ${high}`}`
+  return low === high ? t`Verse ${low}` : t`Verses ${low} to ${high}`
 }
