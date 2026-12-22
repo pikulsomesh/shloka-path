@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('the Gīta Govinda opens canto by canto, and a song opens by its number', async ({ page }) => {
   await page.goto('#/read/text/gita-govinda')
