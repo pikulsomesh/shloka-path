@@ -79,6 +79,14 @@ describe('identifyMetre', () => {
     expect(identifyMetre(padas)).toMatchObject({ id: 'arya', issues: [], confidence: 'high' })
   })
 
+  test('mātrāsamaka only when each quarter has exactly 16 mātrās', () => {
+    const first = 'veṇur madhuro reṇur madhuraḥ pāṇir madhuraḥ pādau madhurau'
+    const second = 'nṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurādhipater akhilaṃ madhuram'
+    expect(identifyMetre([first, second])).toMatchObject({ id: 'matrasamaka', issues: [], confidence: 'medium' })
+    expect(identifyMetre([first.replace('reṇur', 'reṇu'), second])?.id).not.toBe('matrasamaka')
+    expect(identifyMetre([first])).toBeNull()
+  })
+
   test('anuṣṭubh in half verses and in single pādas', () => {
     expect(identifyMetre(SHUKLAM)).toMatchObject({ id: 'anushtubh', perLine: 16, issues: [], confidence: 'high' })
     const padas = ['śuklāmbaradharaṃ viṣṇuṃ', 'śaśivarṇaṃ caturbhujam', 'prasannavadanaṃ dhyāyet', 'sarvavighnopaśāntaye']

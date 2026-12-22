@@ -1,0 +1,82 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "jagannathashtakam-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the Jagannāthāṣṭakam composed by the holy Śaṅkarācārya.",
+      "lines": [
+        {
+          "printed": "iti śrīśaṅkarācāryaviracitaṃ jagannāthāṣṭakaṃ sampūrṇam",
+          "easy": "iti śrīśaṅkarā-cārya-viracitaṃ jagannā-thāṣṭakaṃ sampūrṇam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśaṅkarācāryaviracitam",
+              "parts": [
+                "śrī",
+                "śaṅkara",
+                "ācārya",
+                "viracitam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "composed by the holy Śaṅkarācārya",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthāṣṭakam",
+              "parts": [
+                "jagat",
+                "nātha",
+                "aṣṭakam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n",
+                "a + a becomes ā"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the eight verses to Jagannātha",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūrṇam",
+              "parts": [
+                "sampūrṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
