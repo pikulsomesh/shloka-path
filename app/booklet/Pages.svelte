@@ -24,10 +24,20 @@
     letters: string
     extra: Extra
     meanings: Meanings
+    /** How many verses to draw. */
+    limit: number
   }
-  let { text, sections, title, reading, letters, extra, meanings }: Props = $props()
+  let { text, sections, title, reading, letters, extra, meanings, limit }: Props = $props()
 
   const verses = $derived(sections.flatMap(({ verses }) => verses))
+  const drawn = $derived.by(() => {
+    let left = limit
+    return sections.flatMap((section) => {
+      const some = section.verses.slice(0, Math.max(left, 0))
+      left -= some.length
+      return some.length > 0 ? { ...section, verses: some } : []
+    })
+  })
   const isUnreviewed = ({ review }: Verse) => review.breaks === 'unreviewed'
   const every = $derived(verses.every(isUnreviewed))
   const some = $derived(verses.some(isUnreviewed))
@@ -38,7 +48,7 @@
   <h2 class="title">{title}</h2>
   {#each notesOn(verses, { reading, extra }) as note (note)}<p class="note">{note}</p>{/each}
 
-  {#each sections as section (section.id)}
+  {#each drawn as section (section.id)}
     {#if text.sections.length > 1 && sections.length > 1}<h3>{section.title}</h3>{/if}
     {#each section.verses as verse (verse.id)}
       <article>

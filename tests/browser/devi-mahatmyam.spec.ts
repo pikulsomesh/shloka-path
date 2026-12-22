@@ -7,5 +7,5 @@ test('the Devi Mahatmyam opens at a verse and says what is missing', async ({ pa
   await expect(page.locator('.block', { hasText: 'Verse 9' }).first()).toContainText('You who are the good in all that is good')
   await page.goto('#/book/devi-mahatmyam/1/9')
   await expect(page.getByText('Verse 10 is missing.', { exact: false })).toBeVisible()
-  await expect(page.getByText('76 of the 76 lines here have word breaks.', { exact: false })).toBeVisible()
+  await expect(page.getByText('Every line here has word breaks.', { exact: false })).toBeVisible()
 })
