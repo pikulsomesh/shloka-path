@@ -44,3 +44,39 @@ test('the commentary opens without a connection', async ({ page }) => {
   await page.getByRole('dialog').getByText('Śaṅkara’s commentary').click()
   await expect(page.getByRole('dialog')).toContainText('the cause of origin, preservation')
 })
+
+test('a first visitor is welcomed while the app is still loading, in the same words and places', async ({ page }) => {
+  let release = () => {}
+  const held = new Promise<void>((done) => (release = done))
+  await page.route('**/assets/index-*.js', async (route) => {
+    await held
+    await route.continue()
+  })
+  await page.goto('./', { waitUntil: 'commit' })
+  const heading = page.getByRole('heading', { name: 'Learn to recite the Viṣṇu Sahasranāma' })
+  await expect(page.getByText('Opening…')).toBeVisible()
+  await expect(heading).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  const look = async () => ({
+    top: Math.round((await heading.boundingBox())!.y),
+    text: await page.locator('section').first().locator('p').allInnerTexts(),
+  })
+  const before = await look()
+  release()
+  await expect(page.getByText('Opening…')).toHaveCount(0)
+  await expect(heading).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  const after = await look()
+  expect(after.text).toEqual(before.text)
+  expect(Math.abs(after.top - before.top)).toBeLessThanOrEqual(2)
+})
+
+test('somebody who comes back, or follows a link to a verse, does not see the welcome first', async ({ page }) => {
+  await page.route('**/assets/index-*.js', (route) => route.abort())
+  await page.goto('./#/read/vsn-names-43')
+  await expect(page.getByText('Opening…')).toBeVisible()
+  await expect(page.locator('.welcome')).toBeHidden()
+  await page.evaluate(() => localStorage.setItem('shloka-path-reading-place', 'null'))
+  await page.reload()
+  await expect(page.getByText('Opening…')).toBeHidden()
+})

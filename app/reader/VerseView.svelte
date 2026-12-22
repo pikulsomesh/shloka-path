@@ -60,7 +60,7 @@
   @media (min-width: 60rem) {
     article { --rows: 1.15; } /* The letters are larger there. */
   }
-  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
+  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + var(--above) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   .beside { display: inline-flex; align-self: center; margin-left: auto; }
   h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
