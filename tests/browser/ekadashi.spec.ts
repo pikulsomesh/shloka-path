@@ -24,6 +24,16 @@ test('both days are shown when they differ', async ({ page }) => {
   await expect(page.getByText('Smarta: Saturday, December 19')).toBeVisible()
 })
 
+test('the day after a fast, the time to break it comes first', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 0, 19, 6))
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: 'Break the Ekadashi fast today' })).toBeVisible()
+  await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'When to break the fast' })).toBeVisible()
+})
+
 test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.goto('./#/ekadashi')
   await page.getByRole('link', { name: 'Start the full reading' }).click()
@@ -55,9 +65,15 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.getByRole('link', { name: 'Continue the full reading from verse 5' }).click()
   await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
 
-  await page.getByRole('link', { name: 'Finish the reading' }).click()
+  await page.getByRole('button', { name: 'Finish the reading' }).click()
   await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Reading finished. That makes 1 full reading.' })).toBeVisible()
   expect(await place()).toBeNull()
+  await page.goto('./#/today')
+  await expect(page.getByText('Full readings: 1')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByText('Reading finished.')).toHaveCount(0)
 })
 
 test('the screen is kept on only while reading', async ({ page }) => {
@@ -84,4 +100,11 @@ test('the Ekadashi pages fit the screen', async ({ page }) => {
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), address).toBeLessThanOrEqual(0)
   }
+})
+
+test('on the day before, the full reading has the only filled button on Today', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-01T18:00:00Z'))
+  await page.goto('./')
+  await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
+  await expect(page.locator('main .filled, main .progress-button.main')).toHaveCount(1)
 })

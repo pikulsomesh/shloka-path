@@ -1,0 +1,46 @@
+name: Devices
+
+# Runs the browser tests on Windows, Linux and macOS, over a range of phones and browsers.
+# It is slow, so it runs once a week and by hand, and never holds up a change.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 9 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: devices
+  cancel-in-progress: true
+
+jobs:
+  devices:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.machine }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
+          - { name: Linux, machine: ubuntu-latest, browsers: 'chromium,firefox', install: '--with-deps chromium firefox' }
+          - { name: macOS, machine: macos-latest, browsers: 'chromium,webkit', install: 'chromium webkit' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install ${{ matrix.install }}
+      - run: npx playwright test --config playwright.devices.config.ts
+        env:
+          PW_BROWSERS: ${{ matrix.browsers }}
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: report-${{ matrix.name }}
+          path: playwright-report/
+          retention-days: 7

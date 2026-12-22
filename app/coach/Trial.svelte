@@ -449,18 +449,18 @@
   .plain { border: 0; margin: 0; padding: 0; min-width: 0; }
   .quiet { color: var(--muted); }
   .line { font: 1.6rem/1.5 var(--verse); margin: 1rem 0 0.5rem; }
-  mark { background: var(--mark-wash); color: var(--mark); border-radius: 0.2rem; }
+  mark { background: var(--accent-wash); color: var(--accent); border-radius: 0.2rem; }
   .row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1rem 0; }
   button { min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   button:disabled { opacity: 0.55; cursor: default; }
-  .main { background: var(--mark); border-color: var(--mark); color: var(--paper); font-weight: 600; }
+  .main { background: var(--accent); border-color: var(--accent); color: var(--paper); font-weight: 600; }
   .message:empty { display: none; }
   meter, progress { width: min(100%, 16rem); }
   .syllables { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 1rem 0; padding: 0; }
   .syllables button { min-width: 2.75rem; padding: 0.3rem 0.6rem; font: 1.2rem/1.2 var(--verse); border-width: 2px; }
   .syllables small { display: block; font: 0.85rem/1.2 var(--ui); color: var(--muted); }
-  .syllables [data-verdict='practise'] { background: var(--mark-wash); }
-  .syllables [data-verdict='practise'] small { color: var(--mark); font-weight: 700; }
+  .syllables [data-verdict='practise'] { background: var(--accent-wash); }
+  .syllables [data-verdict='practise'] small { color: var(--accent); font-weight: 700; }
   .syllables [data-verdict='unclear'] { border-style: dashed; }
   .syllables [aria-pressed='true'] { outline: 2px solid var(--ink); outline-offset: 1px; }
   audio { width: min(100%, 24rem); }

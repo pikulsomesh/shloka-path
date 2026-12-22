@@ -24,6 +24,8 @@ export interface ProgressStore {
   setSetting(key: string, value: SettingValue): Promise<void>
   /** Combines progress from another device with what is here. */
   merge(other: SavedProgress): Promise<void>
+  /** Replaces what is saved, for sync when a learner signs in. Everything else should use the methods above. */
+  update(change: (saved: SavedProgress) => SavedProgress): Promise<void>
   /** Adds a file the learner chose, and says how many new entries it held. */
   importFile(file: SavedProgress): Promise<number>
   /** Deletes everything saved so far, on this device and on any that sync with it. */
@@ -184,6 +186,10 @@ export async function openStore(name = 'shloka-path'): Promise<ProgressStore> {
 
     merge: async (other) => {
       await change((before) => mergeProgress(before, other))
+    },
+
+    update: async (replace) => {
+      await change(replace)
     },
 
     importFile: async (file) => {
