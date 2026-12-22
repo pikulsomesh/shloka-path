@@ -338,3 +338,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Each new batch of chanting goes in a zip of its own in the `audio-v1` release, beside the first | Nobody has to download and upload the older clips again |
 | 2026-12-22 | The list of clips is split when the app is built. The times of the words and the file sizes are fetched when they are needed | The first visit stays small however much is chanted |
 | 2026-12-22 | Chanting can be saved for offline use one book at a time | All of it may soon be 160 MB |
+| 2026-12-22 | No chanting is recorded for texts recited with Vedic tones, and each of these books says so | In a trial of three lines of the Puruṣa Sūkta the voice passed the listening check without the marks, but with them it changed the words in two |
