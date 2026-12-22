@@ -31,10 +31,10 @@
     {#if name.other}
       <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: <Meaning source={{ kind: 'names', text: 'vsn', key: `${name.n}-other`, field: 'meaning' }} english={name.other.meaning} /></p>
     {/if}
-    {#await meaningOfName(name) then more}
-      {#if more?.explanation}<p><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'explanation' }} english={more.explanation} /></p>{/if}
-      {#if more?.uncertain}<p class="doubt"><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'uncertain' }} english={more.uncertain} /></p>{/if}
-      {#if more?.explanation}<p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>{/if}
+    {#await settings.depth !== 'short' && meaningOfName(name) then more}
+      {#if more && more.explanation}<p><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'explanation' }} english={more.explanation} /></p>{/if}
+      {#if more && more.uncertain}<p class="doubt"><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'uncertain' }} english={more.uncertain} /></p>{/if}
+      {#if more && more.explanation}<p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then open the name again.</p>
     {/await}
