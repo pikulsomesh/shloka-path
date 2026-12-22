@@ -71,6 +71,7 @@ test('every page changes language, script and colours, and opens Settings', asyn
   const top = page.getByRole('banner')
   await pick(page, top, { letters: 'తెలుగు' })
   await expect(page.locator('html')).toHaveAttribute('data-script', 'telugu')
+  expect((await top.getByRole('button', { name: 'Dark colours' }).boundingBox())!.height).toBeGreaterThanOrEqual(44) // As tall as a finger needs.
   await top.getByRole('button', { name: 'Dark colours' }).click()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await top.getByRole('button', { name: 'Light colours' }).click()

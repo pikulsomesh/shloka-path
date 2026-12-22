@@ -29,7 +29,7 @@
     border: 0;
     background: none;
     color: var(--muted);
-    line-height: 2.75rem;
+    height: 2.75rem;
     cursor: pointer;
   }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
