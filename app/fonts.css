@@ -11,7 +11,7 @@
   font-weight: 400;
   font-display: swap;
   src: url('@fontsource/gentium-plus/files/gentium-plus-latin-ext-400-normal.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+A789;
+  unicode-range: U+0100-02BA, U+0303-0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+A789;
 }
 @font-face {
   font-family: 'Gentium Plus';
@@ -25,7 +25,7 @@
   font-weight: 700;
   font-display: swap;
   src: url('@fontsource/gentium-plus/files/gentium-plus-latin-ext-700-normal.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+A789;
+  unicode-range: U+0100-02BA, U+0303-0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+A789;
 }
 @font-face {
   font-family: 'Tiro Devanagari Sanskrit';
