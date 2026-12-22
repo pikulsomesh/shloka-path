@@ -40,6 +40,13 @@ const IRREGULAR = [
   // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
   ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
+  // In the Nārāyaṇa Kavaca the metre needs a single ch here.
+  ['mama', 'chindhi', 'mamachindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chindhi', 'chindhi', 'chindhichindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chatacandra', 'chādaya', 'chatacandrachādaya', 'ch stays single after a short vowel here, to keep the metre'],
+  ['carman', 'śatacandra', 'carmañchatacandra', 'n + ś becomes ñch'],
+  ['prahāpayan', 'lokabhayam', 'prahāpayaṃllokabhayam', 'n before l becomes a nasal l, written ṃl'],
+  ['asatā', 'chāyayā', 'asatācchāyayā', 'ch may become cch after a long vowel too'],
   ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
   // The edition writes n before st as it is written before t.
   ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
@@ -49,6 +56,7 @@ const IRREGULAR = [
  * is what a final aḥ turns into there.
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
+  'hāṭakanibhapītāmbara abhayam': '',
   // Each name of the Nāma Rāmāyaṇam ends with a pause.
   'rāma avanītanayākāmita': '',
   'rāma agastyānugrahavardhita': '',

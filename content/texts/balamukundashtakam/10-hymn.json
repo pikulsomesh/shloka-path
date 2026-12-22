@@ -661,9 +661,20 @@
               "confidence": "high"
             },
             {
-              "form": "ādyapayodadhīni",
+              "form": "adya",
               "parts": [
-                "ādya",
+                "adya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "today",
+              "confidence": "high"
+            },
+            {
+              "form": "payodadhīni",
+              "parts": [
                 "payas",
                 "dadhīni"
               ],
@@ -673,10 +684,8 @@
               "inside": [
                 "as before d becomes o"
               ],
-              "join": "a + ā becomes ā",
-              "meaning": "the fine milk and curds",
-              "confidence": "medium",
-              "note": "\"ādya\" can mean \"first\" or \"fit to eat\"."
+              "meaning": "milk and curds",
+              "confidence": "high"
             },
             {
               "form": "bahirgatāyām",
@@ -812,7 +821,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "The lady of Vraja has put the milk and curds in the hanging net and gone out. He has eaten all he wished and pretends to be asleep. I remember in my mind the child Mukunda.",
+      "meaning": "Today the lady of Vraja has put the milk and curds in the hanging net and gone out. He has eaten all he wished and pretends to be asleep. I remember in my mind the child Mukunda.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {

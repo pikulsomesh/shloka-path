@@ -39,6 +39,7 @@ const VERSES: [string, string, string][] = [
   ['shalini', 'śālinī', 'mātā rāmo matpitā rāmacandraḥ'],
   ['rathoddhata', 'rathoddhatā', 'kauśalendrapadakañjamañjulau'],
   ['dodhaka', 'dodhaka', 'nirmalabhāsitaśobhitaliṅgam'],
+  ['shuddhakamada', 'śuddhakāmadā', 'jayati te’dhikaṃ janmanā vrajaḥ'],
   ['svagata', 'svāgatā', 'svāgateti ranabhād guruyugmam'],
   ['vamshastha', 'vaṃśastha', 'śriyaḥ kurūṇām adhipasya pālanīṃ'],
   ['indravamsha', 'indravaṃśā', 'syād indravaṃśā tatajai rasaṃyutaiḥ'],
