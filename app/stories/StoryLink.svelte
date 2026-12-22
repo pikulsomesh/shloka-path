@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Name } from '../../content/types'
   import { loadStories, type Story } from './stories'
+  import { titleOf } from './title'
 
   /** In the word panel and on a name's page: the stories told about this name. */
   let { name }: { name: Name } = $props()
@@ -10,8 +11,8 @@
   loadStories().then((file) => (stories = file.stories), () => {}) // An extra, so a name without it is still complete.
 </script>
 
-{#each own as { id, title } (id)}
-  <p>Story: <a href="#/stories/{id}">{title}</a></p>
+{#each own as story (story.id)}
+  <p>Story: <a href="#/stories/{story.id}">{titleOf(story)}</a></p>
 {/each}
 
 <style>

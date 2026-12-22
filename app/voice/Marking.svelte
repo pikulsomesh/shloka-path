@@ -10,6 +10,7 @@
   import { VoiceError } from './store'
   import { voices } from './voices.svelte'
   import WhoseVoice from './WhoseVoice.svelte'
+  import { t } from '../lib/labels'
 
   /** The recording begins with this verse. The rest of the text follows in order. */
   let { verse, text }: { verse: Verse; text: Text } = $props()
@@ -53,7 +54,7 @@
   function checkLength() {
     if (audio && audio.duration > LONGEST_MINUTES * 60) {
       file = undefined
-      message = `This recording is longer than ${LONGEST_MINUTES} minutes. Cut it into shorter parts first, for example in your phone’s recorder app.`
+      message = t`This recording is longer than ${LONGEST_MINUTES} minutes. Cut it into shorter parts first, for example in your phone’s recorder app.`
     }
   }
 
@@ -74,14 +75,14 @@
   async function save() {
     audio!.pause()
     busy = true
-    message = 'Cutting the recording into verses…'
+    message = t('Cutting the recording into verses…')
     try {
       const end = audio!.currentTime
       const times = end > marks.at(-1)! + 0.3 ? [...marks, end] : marks
       const sound = await new OfflineAudioContext(1, 1, SAMPLE_RATE).decodeAudioData(await file!.arrayBuffer())
       const cut = cutVerses(sound.getChannelData(0), times, verses.map(({ lines }) => lines.length))
       if (cut.length === 0) {
-        message = 'No verse is complete yet. Mark the start of each line, and let the last line end before you save.'
+        message = t('No verse is complete yet. Mark the start of each line, and let the last line end before you save.')
         return
       }
       if (!id) id = (await voices.add(name)).id
@@ -89,10 +90,10 @@
       const count = cut.length - unclear.length
       if (count) voices.choose(id)
       saved = count > 0
-      message = `${count} ${count === 1 ? 'verse was' : 'verses were'} saved on this device.`
-      if (unclear.length) message += ` These had a line with no sound in it: ${unclear.map((id) => titleOf(verses.find((verse) => verse.id === id)!)).join(', ')}.`
+      message = count === 1 ? t('1 verse was saved on this device.') : t`${count} verses were saved on this device.`
+      if (unclear.length) message += ' ' + t`These had a line with no sound in it: ${unclear.map((id) => titleOf(verses.find((verse) => verse.id === id)!)).join(', ')}.`
     } catch (error) {
-      message = error instanceof VoiceError ? error.message : 'This recording could not be opened. Try a shorter one, or an MP3, M4A or WAV file.'
+      message = error instanceof VoiceError ? error.message : t('This recording could not be opened. Try a shorter one, or an MP3, M4A or WAV file.')
     } finally {
       busy = false
     }
@@ -115,7 +116,7 @@
 
 {#if file}
   <!-- svelte-ignore a11y_media_has_caption -->
-  <audio bind:this={audio} src={url} controls onloadedmetadata={checkLength} onerror={() => (message = 'This recording cannot be played here. Try an MP3, M4A or WAV file.')}></audio>
+  <audio bind:this={audio} src={url} controls onloadedmetadata={checkLength} onerror={() => (message = t('This recording cannot be played here. Try an MP3, M4A or WAV file.'))}></audio>
   <h2>{titleOf(shown)}</h2>
   <div class="verse">
     {#each shown.lines as each, i (i)}

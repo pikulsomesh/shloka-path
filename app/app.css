@@ -35,6 +35,12 @@
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
 
+/* The app's own words in Hindi and Odia. app/lib/language.svelte.ts sets the language of the page. */
+:root:lang(hi) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Sans Devanagari', var(--deva); --verse: 'Gentium Plus', var(--deva); }
+:root:lang(or) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', 'Noto Serif Oriya', sans-serif; --verse: 'Gentium Plus', 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+/* Their vowel signs stand above and below the letters. */
+:root:is(:lang(hi), :lang(or)) :is(h1, h2, h3) { line-height: 1.35; }
+
 [data-script='roman'] { --script: var(--verse); }
 [data-script='devanagari'] { --script: var(--deva); }
 [data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Nirmala UI', 'Noto Serif Bengali', serif; }

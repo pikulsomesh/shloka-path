@@ -12,7 +12,7 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
-  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu. No reader
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons into Hindi and Odia. No reader
   of those languages has checked them yet.
 </p>
 <p>
@@ -69,7 +69,29 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
   we also joined words that the source prints apart, with help from the
   <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
-  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The word breaks of the Rāmāyaṇa come from the same
+  corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
+</p>
+<p>
+  The complete Padma Purāṇa was typed by the volunteers of
+  <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
+  the volunteers of <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
+</p>
+<p>
+  The Lakṣmī Purāṇa and the Odia Bhāgabata, both in Odia, were typed by the volunteers of
+  <a href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
+  (<a href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings.
 </p>
 <p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page

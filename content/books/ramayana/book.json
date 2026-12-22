@@ -7,9 +7,11 @@
   "source": "Sanskrit Wikisource, with 42 chapters compared with the Digital Corpus of Sanskrit by Oliver Hellwig (CC BY 4.0)",
   "licence": "CC BY-SA 4.0",
   "edition": "This is the longer, traditional text, with 68 chapters in the Sundara Kāṇḍa. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.",
+  "breaks": "The breaks are from the Digital Corpus of Sanskrit. It words the other lines differently, so they are shown without breaks.",
   "gaps": [
-    "Every chapter is here. The source has typing mistakes, and most of them have not been corrected.",
-    "The source prints 42 chapters word by word: Ayodhyā Kāṇḍa 48 to 54 and 56 to 88, and Araṇya Kāṇḍa 14 and 15. A program joined the words again, so some joins and spellings there may be wrong."
+    "Every chapter is here. The source has typing mistakes. In the Sundara Kāṇḍa we corrected 24 of them, and nine verses there are still in doubt. In the other books most mistakes remain.",
+    "The source prints 42 chapters word by word: Ayodhyā Kāṇḍa 48 to 54 and 56 to 88, and Araṇya Kāṇḍa 14 and 15. A program joined the words again, so some joins and spellings there may be wrong.",
+    "English meanings are ready for the Sundara Kāṇḍa only. About half of all lines have word breaks."
   ],
   "divisionName": "Book",
   "divisions": [

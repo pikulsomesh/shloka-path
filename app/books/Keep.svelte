@@ -1,9 +1,10 @@
 <script lang="ts">
+  import '../progress/buttons.css'
   import { onMount } from 'svelte'
   import { removeBook, savedPart, saveBook } from './load'
 
   /** Keeps a whole book, or one division of it, for reading without a connection. */
-  let { book, division, name, bytes, changes = $bindable() }: { book: string; division?: string; name: string; bytes: number; changes: number } = $props()
+  let { book, division, bytes, changes = $bindable() }: { book: string; division?: string; bytes: number; changes: number } = $props()
 
   let saved = $state<number>()
   let saving = $state(false)
@@ -48,9 +49,9 @@
 {#if saved === undefined}
   {#if !division}<p>Chapters can be kept here once the app itself is saved on this device. That happens by itself on most devices, and takes a moment on the first visit.</p>{/if}
 {:else if saved === 1}
-  <p>{name} is saved on this device. <button type="button" onclick={remove}>Remove it</button></p>
+  <p>{division ? 'This part is saved on this device.' : 'The whole book is saved on this device.'} <button type="button" class="progress-button" onclick={remove}>Remove it</button></p>
 {:else}
-  <p><button type="button" onclick={save} disabled={saving}>Save {name.toLowerCase()}</button> <span>About {megabytes} MB</span></p>
+  <p><button type="button" class="progress-button" onclick={save} disabled={saving}>{division ? 'Save this part' : 'Save the whole book'}</button> <span>About {megabytes} MB</span></p>
 {/if}
 <p role="status">{message}</p>
 

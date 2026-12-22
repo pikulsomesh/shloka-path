@@ -8,7 +8,7 @@ import { draftText } from '../../tools/newtext/draft'
 import { identifyMetre } from '../../tools/newtext/metre'
 
 const lexicon = buildLexicon([])
-const HEAD = 'title: Test\nsource: Traditional\nlicence: Public domain\n\n'
+const HEAD = 'title: Test\nsource: Traditional\nlicence: Public domain\nlanguage: sa\n\n'
 const draft = (body: string, head = HEAD) => draftText('test', head + body, lexicon, 5)
 const versesOf = (body: string) => draft(body).parts.flatMap(({ part }) => part.verses)
 
@@ -17,7 +17,7 @@ const SECOND = 'यस्य द्विरदवक्त्राद्या
 
 test('a verse becomes Roman lines with breaks, a metre and an unreviewed label', () => {
   const { info, parts } = draft(`${FIRST}meaning: A prayer.\n`)
-  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, source: 'Traditional', licence: 'Public domain' })
+  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, kind: 'hymns', language: 'sa', source: 'Traditional', licence: 'Public domain' })
   expect(parts).toHaveLength(1)
   const verse = parts[0]!.part.verses[0]!
   expect(verse).toMatchObject({
@@ -49,7 +49,7 @@ test('a line of the wrong length is not excused by the job itself', () => {
   const { parts, report } = draft(wrong)
   expect(parts[0]!.part.verses[0]!.metreNote).toBeUndefined()
   expect(report).toContain('Must be fixed')
-  expect(report).toContain('line 5 has 17 syllables')
+  expect(report).toContain('line 6 has 17 syllables')
   const excused = draft(`${wrong}metre note: The source has it.\n`)
   expect(excused.parts[0]!.part.verses[0]!.metreNote).toBe('The source has it.')
   expect(excused.report).not.toContain('Must be fixed')
@@ -57,6 +57,8 @@ test('a line of the wrong length is not excused by the job itself', () => {
 
 test('files that cannot be used are refused, with the reason', () => {
   expect(() => draft(FIRST, 'title: Test\nlicence: x\n\n')).toThrow('"source:" is missing')
+  expect(() => draft(FIRST, 'title: Test\nsource: x\nlicence: x\n\n')).toThrow('"language:" is missing')
+  expect(() => draft(FIRST, 'title: Test\nsource: x\nlicence: x\nlanguage: Klingon\n\n')).toThrow('"language:" must be one of')
   expect(() => draft(FIRST, HEAD.replace('Traditional', 'https://sanskritdocuments.org/doc_x.html'))).toThrow('may not be used')
   expect(() => draft(FIRST + FIRST)).toThrow('appears twice')
   expect(() => draft('')).toThrow('no verses')
@@ -87,10 +89,10 @@ test('a division known from another text is copied as likely, not sure', () => {
   expect(draftWords('padmanābho hariḥ', divided).words[0]).toMatchObject({ parts: ['padma', 'nābhaḥ'], confidence: 'medium', note: expect.stringContaining('vsn-names-6') })
 })
 
-// The published texts double as a test: pasted in Devanagari, each must come back as it was printed.
+// The published texts double as a test (a song has no metre to find, so its file has to say that it is one): pasted in Devanagari, each must come back as it was printed.
 test.for(texts)('$id: drafting it again gives the same lines and metres', ({ verses }) => {
   const source = verses
-    .map(({ metre, lines }, i) => (metre === 'prose' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥`))
+    .map(({ metre, lines }, i) => (metre === 'prose' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥${metre === 'song' ? '\nmetre: song' : ''}`))
     .join('\n\n')
   const again = versesOf(source)
   expect(again.flatMap((verse) => verse.lines.map((line) => line.printed))).toEqual(verses.flatMap((verse) => verse.lines.map((line) => line.printed)))
@@ -99,7 +101,7 @@ test.for(texts)('$id: drafting it again gives the same lines and metres', ({ ver
 })
 
 test('verses in a timed metre have the right length', () => {
-  for (const verse of texts.flatMap((text) => text.verses).filter((verse) => TIMED_METRES.has(verse.metre) && !verse.metreNote))
+  for (const verse of texts.flatMap((text) => text.verses).filter((verse) => TIMED_METRES.has(verse.metre) && verse.metre !== 'song' && !verse.metreNote))
     expect(identifyMetre(verse.lines.map((line) => line.printed)), verse.id).toMatchObject({ id: verse.metre, issues: [] })
 })
 

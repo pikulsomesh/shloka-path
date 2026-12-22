@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from './labels'
   import { scripts, toScript, type Script } from './scripts'
   import { settings } from './settings.svelte'
 
@@ -11,7 +12,7 @@
   <span class="letter" aria-hidden="true">{letter(settings.script)}</span>
   <select aria-label="Change script" title="Change script" bind:value={settings.script}>
     {#each names as [script, { name, own }] (script)}
-      <option value={script}>{own ? `${name} · ${own}` : name}</option>
+      <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
     {/each}
   </select>
 </span>

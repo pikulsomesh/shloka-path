@@ -856,7 +856,7 @@
               ],
               "join": "ā + a becomes ā",
               "confidence": "medium",
-              "note": "The sound allows either anityatṛptā or nityatṛptā. Bhāskararāya's commentary takes anityatṛptā, because nityatṛptā has already come as an earlier name.",
+              "note": "The sound allows either anityatṛptā or nityatṛptā. Bhāskararāya's commentary takes anityatṛptā. This also avoids a repeat, since nityatṛptā has already come as an earlier name.",
               "alternatives": [
                 "nitya + tṛptā: always satisfied"
               ]
@@ -1581,11 +1581,14 @@
               "name": 860,
               "form": "akāntā",
               "parts": [
-                "a",
-                "kāntā"
+                "aka",
+                "antā"
               ],
               "at": [
                 1
+              ],
+              "inside": [
+                "a + a becomes ā"
               ],
               "join": "ā + a becomes ā",
               "confidence": "medium",
