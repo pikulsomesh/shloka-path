@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Player } from './player.svelte'
 
-  let { player, onstart, disabled = false }: { player: Player; onstart: () => void; disabled?: boolean } = $props()
+  let { player, onstart, label = 'Play', disabled = false }: { player: Player; onstart: () => void; label?: string; disabled?: boolean } = $props()
 </script>
 
 <div class="controls">
@@ -12,7 +12,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true">
       {#if player.state === 'playing'}<path d="M6 5h4v14H6zM14 5h4v14h-4z" />{:else}<path d="M7 4.5v15L20 12z" />{/if}
     </svg>
-    {player.state === 'playing' ? 'Pause' : player.state === 'paused' ? 'Resume' : 'Play'}
+    {player.state === 'playing' ? 'Pause' : player.state === 'paused' ? 'Resume' : label}
   </button>
   <button onclick={() => player.next()} disabled={!player.active} aria-label="Next verse">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 5H18v14h-2.5zM5 5v14l9.5-7z" /></svg>

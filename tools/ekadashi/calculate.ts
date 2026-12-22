@@ -32,12 +32,12 @@ const NAMES: [string, string][] = [
 const EXTRA_MONTH_NAMES: [string, string] = ['Padminī', 'Paramā']
 
 /** Moon minus sun, in degrees from 0 to 360. Each tithi is 12 degrees. */
-const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
+export const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
 
 /** Tithi at an instant, counted within its half of the month, from 1 to 15. */
 export const tithiAt = (time: number) => (Math.floor(elongation(time) / 12) % 15) + 1
 
-function whenElongation(degrees: number, from: number, days: number): number {
+export function whenElongation(degrees: number, from: number, days: number): number {
   const found = Astronomy.SearchMoonPhase(degrees, new Date(from), days)
   if (!found) throw new Error(`The moon does not reach ${degrees} degrees within ${days} days of ${new Date(from).toISOString()}`)
   return found.date.getTime()
@@ -50,7 +50,7 @@ function ayanamsa(time: number): number {
 }
 
 /** Sidereal sign of the sun, 0 for Mesha to 11 for Mina. */
-function sunSign(time: number): number {
+export function sunSign(time: number): number {
   const longitude = Astronomy.SunPosition(new Date(time)).elon - ayanamsa(time)
   return Math.floor((((longitude % 360) + 360) % 360) / 30)
 }
@@ -71,7 +71,7 @@ export const localDate = (time: number, place: Place): string =>
 const localTime = (time: number, place: Place): string =>
   `${localDate(time, place)}T${new Intl.DateTimeFormat('en-GB', { timeZone: place.timeZone, timeStyle: 'short' }).format(new Date(time))}`
 
-function sunsetAfter(time: number, place: Place): number {
+export function sunsetAfter(time: number, place: Place): number {
   const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
   const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, -1, new Date(time), 2)
   if (!found) throw new Error('No sunset')
@@ -79,7 +79,7 @@ function sunsetAfter(time: number, place: Place): number {
 }
 
 /** First sunrise after an instant: upper edge of the sun, with refraction, level horizon. */
-function sunriseAfter(time: number, place: Place): number {
+export function sunriseAfter(time: number, place: Place): number {
   const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
   const shift = place.sunriseShift ?? 0
   const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, +1, new Date(time - shift), 2)

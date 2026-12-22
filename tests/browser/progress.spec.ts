@@ -61,7 +61,9 @@ test('a level can be finished', async ({ page }) => {
     if (verse < 10) await page.getByRole('link', { name: /^Next: / }).click()
   }
   await page.getByRole('link', { name: 'All levels' }).click()
-  await expect(page.locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
+  await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
+  // Another list of names has a Level 1 of its own, under its own heading, and it is untouched.
+  await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)
 })
 

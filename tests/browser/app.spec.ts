@@ -91,7 +91,7 @@ test('someone who only reads is taken back to their verse, not to a lesson', asy
 test('the script changes in one step wherever a verse is shown', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
   for (const [name, script, letters] of [
-    ['read', 'devanagari', /[\u0900-\u097f]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
+    ['read', 'devanagari', /[\u0900-\u097f]/], ['listen', 'kannada', /[\u0c80-\u0cff]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
   ] as const) {
     await page.goto(`./#/${name}`)
     await page.getByLabel('Change script').selectOption(script)
