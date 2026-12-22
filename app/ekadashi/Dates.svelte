@@ -11,6 +11,7 @@
   import { PLACE, savedPlace, savePlace } from './saved'
   import StartReading from './StartReading.svelte'
   import { currentDay, currentTime } from './today.svelte'
+  import { t } from '../lib/labels'
 
   const day = currentDay()
   let shown = $state(6)
@@ -26,7 +27,7 @@
 </script>
 
 <h1>Ekadashi</h1>
-<p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="city">Dates for {city.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
   <p class="quiet">The clock on this device is not on {city.name} time. If you are in another city, choose it to get the right days and times.</p>
 {/if}
@@ -44,11 +45,11 @@
 {/if}
 
 {#if next}
-  <h2>{next.name} Ekadashi is {whenIs(next, day.value)}</h2>
+  <h2>{t(next.name)} Ekadashi is {whenIs(next, day.value)}</h2>
   <Days date={next} />
-  {#if next.reason}<p class="quiet">{reasons[next.reason]}</p>{/if}
+  {#if next.reason}<p class="quiet">{t(reasons[next.reason])}</p>{/if}
   {#if next.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
-  {#if next.iskcon}<p class="quiet">ISKCON temples may fast a day later, on {writeDate(next.iskcon)}. {iskconReason}</p>{/if}
+  {#if next.iskcon}<p class="quiet">ISKCON temples may fast a day later, on {writeDate(next.iskcon)}. {t(iskconReason)}</p>{/if}
   <h3>When to break the fast</h3>
   <BreakFast endings={endingsOf(next)} dated />
 {/if}
@@ -56,7 +57,7 @@
 <p class="actions">
   <StartReading />
   {#if place}
-    <a class="again" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
+    <a class="again go" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>
@@ -64,7 +65,7 @@
 
 {#if dates.length > 0}
 <h2>Dates for {city.name}</h2>
-<p><a class="add" href="#/ekadashi/calendar">Add to my calendar</a></p>
+<p><a class="add go" href="#/ekadashi/calendar">Add to my calendar</a></p>
 <p>
   These are calculated from the positions of the sun and moon, not copied from a calendar. If your temple gives another
   day or time, follow your temple.
@@ -72,11 +73,11 @@
 <ul>
   {#each dates.slice(1, shown + 1) as date (date.smarta)}
     <li>
-      <strong>{date.name}</strong>
+      <strong>{t(date.name)}</strong>
       <div>
         <Days {date} style="short" />
-        {#if date.reason}<p class="quiet">{reasons[date.reason]}</p>{/if}
-        {#if date.iskcon}<p class="quiet">ISKCON temples may fast on {writeDate(date.iskcon, 'short')}. {iskconReason}</p>{/if}
+        {#if date.reason}<p class="quiet">{t(reasons[date.reason])}</p>{/if}
+        {#if date.iskcon}<p class="quiet">ISKCON temples may fast on {writeDate(date.iskcon, 'short')}. {t(iskconReason)}</p>{/if}
         {#if date.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
       </div>
     </li>
@@ -97,7 +98,7 @@
   minutes before sunrise, and otherwise fast a day later.
 </p>
 <p>
-  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/ekadashi.md">How the dates are worked out and checked</a>
+  <a class="go" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/ekadashi.md">How the dates are worked out and checked</a>
 </p>
 </details>
 
@@ -109,7 +110,6 @@
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   li { display: grid; grid-template-columns: minmax(8.5rem, 1fr) 3fr; gap: 0 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   strong { padding-top: 0.25rem; font: 700 1.1rem/1.4 var(--verse); }
-  .city a, .add { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   details { margin-top: 1.5rem; }
   summary { line-height: 2.75rem; cursor: pointer; color: var(--accent); }

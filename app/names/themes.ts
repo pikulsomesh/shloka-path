@@ -9,7 +9,7 @@ export interface ThemeFile {
 }
 
 export interface Theme {
-  /** The address of the theme, #/names/<id>. */
+  /** The last part of its address, as themesPage gives it. */
   id: string
   title: string
   about: string
@@ -22,15 +22,25 @@ export interface Place {
   note?: string
 }
 
-let file: Promise<ThemeFile> | undefined
+const files = import.meta.glob<ThemeFile>('../../content/themes/*.json', { import: 'default' })
+const loaded = new Map<string, Promise<ThemeFile>>()
+const pathOf = (textId: string) => `../../content/themes/${textId}.json`
 
-/** The groupings, which are loaded the first time that somebody needs them. */
-export async function loadThemes(): Promise<ThemeFile> {
-  file ??= import('../../content/themes/vsn.json').then((loaded) => loaded.default as ThemeFile)
+export const hasThemes = (textId: string): boolean => pathOf(textId) in files
+
+/** The address of the themes of a text, or of one theme: #/names/avatars, or #/names/lsn/form for another text. */
+export const themesPage = (textId: string, theme?: string): string =>
+  ['#/names', ...(textId === 'vsn' ? [] : [textId]), ...(theme ? [theme] : [])].join('/')
+
+/** The groupings of a text, which are loaded the first time that somebody needs them. */
+export async function loadThemes(textId = 'vsn'): Promise<ThemeFile> {
+  const load = files[pathOf(textId)]
+  if (!load) throw new Error(`No themes for ${textId}`)
+  if (!loaded.has(textId)) loaded.set(textId, load())
   try {
-    return await file
+    return await loaded.get(textId)!
   } catch (error) {
-    file = undefined // So that the next visit tries again.
+    loaded.delete(textId) // So that the next visit tries again.
     throw error
   }
 }

@@ -1,13 +1,14 @@
 <script lang="ts">
   import { MediaQuery } from 'svelte/reactivity'
   import { settings } from './settings.svelte'
+  import { t } from './labels'
 
   const deviceIsDark = new MediaQuery('(prefers-color-scheme: dark)')
   const dark = $derived(settings.theme === 'auto' ? deviceIsDark.current : settings.theme === 'dark')
-  const word = $derived(dark ? 'Light' : 'Dark')
+  const word = $derived(dark ? t('Light') : t('Dark'))
 </script>
 
-<button type="button" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
+<button type="button" class="theme" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
   <svg viewBox="0 0 24 24" aria-hidden="true">
     {#if dark}
       <circle cx="12" cy="12" r="4" />

@@ -1,6 +1,7 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
+  import { t } from '../lib/labels'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import '../progress/buttons.css'
@@ -39,7 +40,7 @@
 
 <Choice
   label="Move on by itself"
-  options={paces.map((pace) => ({ value: String(pace), label: pace === 0 ? 'Off' : `${pace} seconds` }))}
+  options={paces.map((pace) => ({ value: String(pace), label: pace === 0 ? t('Off') : t`${pace} seconds` }))}
   bind:value={() => String(offering.pace), (value) => offering.setPace(readPace(Number(value)))}
 />
 
@@ -61,7 +62,7 @@
     <summary>{uncertain.length} forms with a doubt or another choice</summary>
     <ul>
       {#each uncertain as { n, roman, note } (n)}
-        <li><a href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br />{note}</li>
+        <li><a class="go" href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br /><span lang="en">{note}</span></li>
       {/each}
     </ul>
   </details>
@@ -71,7 +72,6 @@
 <style>
   .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
-  .back a { display: inline-block; line-height: 2.75rem; }
   .line { margin: 0 0 0.35em; font: calc(1.6rem * var(--scale)) / 1.6 var(--script); overflow-wrap: anywhere; }
   form { margin: 1.25rem 0; }
   form div { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.4rem; }

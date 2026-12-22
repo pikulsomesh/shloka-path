@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import type { Source } from './customs'
 
   let { from }: { from: Source[] } = $props()
@@ -6,7 +7,7 @@
 
 <!-- A custom with no source is only a tip, and must not look like more. -->
 <p>
-  {#if from.length === 0}A tip from this app{:else}From {#each from as { label, href }, i (href)}{i > 0 ? '; ' : ''}<a {href}>{label}</a>{/each}{/if}
+  {#if from.length === 0}A tip from this app{:else}From {#each from as { label, href }, i (href)}{i > 0 ? '; ' : ''}<a class="within" {href} lang={t(label) === label ? 'en' : undefined}>{t(label)}</a>{/each}{/if}
 </p>
 
 <style>

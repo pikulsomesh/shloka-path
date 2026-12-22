@@ -4,6 +4,7 @@
   import { settings } from '../lib/settings.svelte'
   import { drawPicture, toFile } from './picture'
   import { asText, findSubject, toShare } from './subject'
+  import { t } from '../lib/labels'
 
   let { id, onclose }: { id: string; onclose: () => void } = $props()
 
@@ -31,7 +32,7 @@
         address = URL.createObjectURL(file)
         picture = file
       })
-      .catch(() => { if (!old) message = 'The picture could not be made. You can still share the text.' })
+      .catch(() => { if (!old) message = t('The picture could not be made. You can still share the text.') })
     return () => { old = true }
   })
   $effect(() => () => { if (address) URL.revokeObjectURL(address) })
@@ -46,7 +47,7 @@
       await navigator.share(data)
     } catch (error) {
       // Closing the share sheet is not a failure.
-      if (!(error instanceof DOMException && error.name === 'AbortError')) message = 'It could not be shared. Try again.'
+      if (!(error instanceof DOMException && error.name === 'AbortError')) message = t('It could not be shared. Try again.')
     }
   }
 
@@ -55,15 +56,15 @@
     link.href = address
     link.download = picture!.name
     link.click()
-    message = `Saved to your downloads as ${picture!.name}.`
+    message = t`Saved to your downloads as ${picture!.name}.`
   }
 
   async function copy() {
     try {
       await navigator.clipboard.writeText(asText(share))
-      message = 'Copied.'
+      message = t('Copied.')
     } catch {
-      message = 'This browser did not let the app copy.'
+      message = t('This browser did not let the app copy.')
     }
   }
 
@@ -97,9 +98,9 @@
       <button type="button" class="filled" disabled={!picture} onclick={() => (canShareFiles ? hand({ files: [picture!] }) : savePicture())}>
         {canShareFiles ? 'Share picture' : 'Save picture'}
       </button>
-      {#if canShare}<button type="button" onclick={() => hand({ text: asText(share) })}>Share text</button>{/if}
-      <button type="button" onclick={copy}>Copy text</button>
-      <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
+      {#if canShare}<button type="button" class="chip" onclick={() => hand({ text: asText(share) })}>Share text</button>{/if}
+      <button type="button" class="chip" onclick={copy}>Copy text</button>
+      <button type="button" class="chip" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
       <p role="status">{message}</p>
     </footer>
   </div>
@@ -139,7 +140,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem 1rem;
+    gap: 0.5rem;
     margin: 1rem -1.25rem 0;
     padding: 0.6rem 1.25rem max(0.6rem, env(safe-area-inset-bottom));
     background: var(--raised);
@@ -148,5 +149,4 @@
   footer p { flex-basis: 100%; margin: 0; color: var(--muted); }
   footer p:empty { display: none; }
   .filled:disabled { opacity: 0.6; cursor: default; }
-  button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>

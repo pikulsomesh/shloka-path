@@ -32,6 +32,6 @@
   }
   button:not(.filled) { border: 1px solid var(--line); border-radius: 1.65rem; background: none; }
   button:disabled { opacity: 0.4; cursor: default; }
-  .main { min-width: 9rem; }
+  .main { flex: 0 1 auto; min-width: min(9rem, 100% - 8rem); }
   svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
 </style>

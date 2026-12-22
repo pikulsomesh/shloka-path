@@ -2,6 +2,7 @@
   import { isVowel, toDevanagari, withLongMarks } from '../lib/sanskrit'
   import { settings, show } from '../lib/settings.svelte'
   import { letterGroups, plainLetters } from './letters'
+  import { t } from '../lib/labels'
 
   const roman = (text: string) => (settings.longMarks === 'marked' ? withLongMarks(text) : text)
   /** A letter alone in Devanagari. A consonant needs an a after it, and ṃ and ḥ need one before. */
@@ -18,7 +19,7 @@
     <li>Say ḥ at the end of a word as a light breath, not a strong h.</li>
   </ul>
   <p>The English words are only near matches, and customs differ between regions. Follow your teacher or family where they differ from this page.</p>
-  <p>To learn the sounds step by step, take the short course on <a href="#/sounds">sounds and rhythm</a>.</p>
+  <p>To learn the sounds step by step, take the short course on <a class="within" href="#/sounds">sounds and rhythm</a>.</p>
 
   {#each letterGroups as { title, about, letters } (title)}
     <h3>{title}</h3>
@@ -31,7 +32,7 @@
         {#each letters as { letter, say, example } (letter)}
           <tr>
             <th scope="row"><span class="roman" lang="sa-Latn">{roman(letter)}</span> <span class="deva" lang="sa">{alone(letter)}</span></th>
-            <td>{say}{#if example}<span class="example" lang="sa">{show(example)}</span>{/if}</td>
+            <td>{t(say)}{#if example}<span class="example" lang="sa">{show(example)}</span>{/if}</td>
           </tr>
         {/each}
       </tbody>

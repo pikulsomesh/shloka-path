@@ -98,7 +98,7 @@
   {#each verse.lines as line, i (i)}
     <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} hidden={hidden[i]} onreveal={(at) => reveal(i, at)} />
     {#if hidden[i]!.size > 0}
-      <button type="button" class="show" onclick={() => showLine(i)}>Show line {i + 1}</button>
+      <button type="button" class="show chip" onclick={() => showLine(i)}>Show line {i + 1}</button>
     {/if}
   {/each}
 </div>
@@ -128,7 +128,7 @@
   .verse { --line-size: 1.6rem; margin: 0.75rem 0 1.25rem; }
   .verse:focus { outline: none; }
   .speaker { --line-size: 1.25rem; color: var(--muted); }
-  .show { min-height: 2.75rem; margin: -0.35rem 0 0.35rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+  .show { margin: 0 0 0.5rem; }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.75rem; }
   .note { margin: 0; color: var(--muted); }
 </style>

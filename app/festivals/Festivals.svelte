@@ -11,9 +11,11 @@
   import { firstDay, upcomingFestivals, whenFestival } from './festivals'
   import Observed from './Observed.svelte'
   import ToRead from './ToRead.svelte'
+  import { t } from '../lib/labels'
+  import { holdInView } from '../lib/scroll'
 
-  /** Nothing follows this page's address. */
-  let {}: { rest: string[] } = $props()
+  /** Nothing, or a festival to open at. */
+  let { rest }: { rest: string[] } = $props()
 
   const day = currentDay()
   const city = $derived(chosen.place)
@@ -24,17 +26,26 @@
   )
   let message = $state('')
 
+  // Once, because the dates can arrive after the page has opened.
+  let opened = ''
+  $effect(() => {
+    const [id = ''] = rest
+    if (id === opened || !next.some((festival) => festival.id === id)) return
+    opened = id
+    void holdInView(document.getElementById(id)!)
+  })
+
   function add() {
     const file = `festivals-${plain(city.name).replaceAll(' ', '-')}.ics`
     const year = upcoming.filter((festival) => daysBetween(day.value, firstDay(festival)) <= 365)
-    saveCalendar(calendarFile(festivalEvents(year, city.name), `Festival days in ${city.name}`), file)
-    message = `Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
+    saveCalendar(calendarFile(festivalEvents(year, city.name), t`Festival days in ${city.name}`), file)
+    message = t`Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
   }
 </script>
 
 <p><a class="back" href="#/ekadashi">Ekadashi days</a></p>
 <h1>Festival days</h1>
-<p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="city">Dates for {city.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
   <p class="quiet">The clock on this device is not on {city.name} time. If you are in another city, choose it to get the right days.</p>
 {/if}
@@ -52,8 +63,8 @@
     <h2 id={festival.id}>{about[festival.id].title}</h2>
     <p class="when">This {whenFestival(festival, day.value)}.</p>
     <Observed {festival} style="short" />
-    <p>{about[festival.id].marks}</p>
-    {#if about[festival.id].differs}<p class="quiet">{about[festival.id].differs}</p>{/if}
+    <p>{t(about[festival.id].marks)}</p>
+    {#if about[festival.id].differs}<p class="quiet">{t(about[festival.id].differs!)}</p>{/if}
     <h3>To read</h3>
     <ToRead id={festival.id} />
   </section>
@@ -75,14 +86,17 @@
     two possible days. Smarta days go by the lunar day at midday, sunset or midnight, depending
     on the festival. Vaishnava days go by the lunar day at sunrise.
   </p>
+  <p>
+    The birth days of Rāmānuja, Nammāḻvār and Āṇḍāl go by the moon’s star at sunrise, in a month of the sun. If the star
+    comes twice in that month, the later day is given. They agree with published calendars for twelve places, for some years
+    from 2020 to 2030. We do not give Śrī Jayantī by the star Rohiṇī, because temples follow different rules for it.
+  </p>
   <p>The descriptions and the choice of readings were written by Claude and are not checked by a person yet.</p>
-  <p><a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
+  <p><a class="go" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
 </details>
 
 <style>
-  .back { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
-  .city a { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   .when { margin: 0.25rem 0; font-weight: 600; }
   h3 { margin: 0.75rem 0 0; font-size: 1.1rem; }

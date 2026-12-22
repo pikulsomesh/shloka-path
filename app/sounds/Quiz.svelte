@@ -12,20 +12,20 @@
 
 {#each questions as { ask, options, sanskrit, answer, why }, q (q)}
   <div class="question" role="group" aria-labelledby="question-{q}">
-    <p id="question-{q}">{ask}</p>
+    <p id="question-{q}" lang="en">{ask}</p>
     <div class="options">
       {#each options as option, o (o)}
         <button
           type="button"
           class={{ 'progress-button': true, sanskrit }}
-          lang={sanskrit ? scripts[settings.script].lang : undefined}
+          lang={sanskrit ? scripts[settings.script].lang : 'en'}
           aria-pressed={tapped[q] === o}
           onclick={() => (tapped[q] = o)}
         >{sanskrit ? show(option) : option}</button>
       {/each}
     </div>
     <p class="answer" role="status">
-      {#if tapped[q] !== undefined}<strong>{tapped[q] === answer ? 'Yes.' : 'Not this one.'}</strong> {tapped[q] === answer ? why : 'Look again, and try another.'}{/if}
+      {#if tapped[q] !== undefined}<strong>{tapped[q] === answer ? 'Yes.' : 'Not this one.'}</strong> {#if tapped[q] === answer}<span lang="en">{why}</span>{:else}Look again, and try another.{/if}{/if}
     </p>
   </div>
 {/each}

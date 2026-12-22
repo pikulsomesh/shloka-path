@@ -23,7 +23,7 @@
     <ol>
       {#each same as name (name.n)}
         <li>
-          <h3>Name {name.n} <a href="#/read/vsn-names-{name.verse}/{name.n}">Verse {name.verse}</a></h3>
+          <h3>Name {name.n} <a class="go" href="#/read/vsn-names-{name.verse}/{name.n}">Verse {name.verse}</a></h3>
           <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
           {#await commentaryOn(name) then { commentary }}
             {#if commentary}
@@ -33,10 +33,10 @@
               {#if commentary.length > LONG}
                 <details class="long">
                   <summary>Śaṅkara’s commentary</summary>
-                  <blockquote>{commentary}</blockquote>
+                  <blockquote lang="en">{commentary}</blockquote>
                 </details>
               {:else}
-                <blockquote>{commentary}</blockquote>
+                <blockquote lang="en">{commentary}</blockquote>
               {/if}
             {:else}
               <p class="quiet">The source gives no commentary for this one.</p>

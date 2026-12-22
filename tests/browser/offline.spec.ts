@@ -1,4 +1,5 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test as base } from './scroll'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Part, Verse } from '../../content/types'
@@ -23,7 +24,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 /** The fonts that are saved only when their script is chosen. */
 const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
-const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
+const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
 
 /**
  * Opens the site again until it shows the title, as someone would over a few visits. Chrome looks for a new release only
@@ -66,7 +67,7 @@ test('the whole text can be read without a connection', async ({ page, context }
   await saved(page)
   await context.setOffline(true)
   await page.reload()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const unread = await page.evaluate(async (verses) => {
     const letters = (text: string) => text.replace(/[^\p{L}\p{M}]/gu, '')
     const unread: string[] = []

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from './labels'
   import { scripts, type Script } from './scripts'
   import { settings } from './settings.svelte'
 
@@ -11,7 +12,7 @@
   <select {id} bind:value={settings.second}>
     <option value="none">None</option>
     {#each names as [script, { name, own }] (script)}
-      <option value={script} disabled={script === settings.script}>{own ? `${name} · ${own}` : name}</option>
+      <option value={script} disabled={script === settings.script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
     {/each}
   </select>
 </div>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LanguageChoice from '../meanings/LanguageChoice.svelte'
   import Choice from './Choice.svelte'
   import ScriptChoice from './ScriptChoice.svelte'
   import { displayPanels } from './plugins'
@@ -6,6 +7,8 @@
 </script>
 
 <div class="list">
+  <!-- First, so that somebody who does not read English finds it. -->
+  <LanguageChoice />
   <Choice
     label="Verse size"
     bind:value={settings.size}

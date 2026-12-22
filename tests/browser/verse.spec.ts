@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 const extra = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
 

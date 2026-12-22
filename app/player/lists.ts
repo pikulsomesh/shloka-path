@@ -1,5 +1,6 @@
 import { between, describeRange, type PlayerItem } from './catalog'
 import type { PlayerOptions } from './player.svelte'
+import { t } from '../lib/labels'
 
 /** Verses played one after another. Both ends are verse ids. */
 export interface ListPart {
@@ -21,7 +22,7 @@ export const listItems = (items: PlayerItem[], list: PlayList): PlayerItem[] =>
 
 export function describePart(items: PlayerItem[], { from, to }: ListPart): string {
   const verses = between(items, from, to)
-  return verses.length ? describeRange(verses[0]!.verse, verses.at(-1)!.verse) : 'Verses that are no longer in the app'
+  return verses.length ? describeRange(verses[0]!.verse, verses.at(-1)!.verse) : t('Verses that are no longer in the app')
 }
 
 const READY: { id: string; name: string; text: string; sections: string[] }[] = [

@@ -7,6 +7,8 @@
   import { kept } from './saved.svelte'
   import { fullName, quarterName, starName, starOf, stars } from './stars'
   import StarVerse from './StarVerse.svelte'
+  import { writeTime } from '../lib/dates'
+  import { t } from '../lib/labels'
 
   const MINUTE = 60_000
   const now = new Date()
@@ -33,10 +35,10 @@
   async function find(event: SubmitEvent) {
     event.preventDefault()
     result = null
-    problem = !date ? 'Enter your date of birth.'
-      : date < FIRST_DATE || date > today ? 'Enter a date from 1910 to today.'
-      : !time && !unknown ? 'Enter your time of birth, or tick the box if you don’t know it.'
-      : !city ? 'Choose your place of birth from the list.'
+    problem = !date ? t('Enter your date of birth.')
+      : date < FIRST_DATE || date > today ? t('Enter a date from 1910 to today.')
+      : !time && !unknown ? t('Enter your time of birth, or tick the box if you don’t know it.')
+      : !city ? t('Choose your place of birth from the list.')
       : ''
     if (problem || !city) return
     result = { answer: birthStar(date, unknown ? undefined : time, city.timeZone), city, date }
@@ -44,17 +46,18 @@
     heading?.focus()
   }
 
-  const clock = (at: number, zone: string) => new Intl.DateTimeFormat('en-US', { timeZone: zone, hour: 'numeric', minute: '2-digit' }).format(at)
+  const clock = (at: number, zone: string) => writeTime(at, { timeZone: zone, hour: 'numeric', minute: '2-digit' })
   const when = (at: number, zone: string) =>
-    new Intl.DateTimeFormat('en-US', { timeZone: zone, month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(at)
+    writeTime(at, { timeZone: zone, month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })
   const isOn = (at: number, day: string, zone: string) => new Intl.DateTimeFormat('en-CA', { timeZone: zone }).format(at) === day
 
   function offset(minutes: number): string {
     const size = Math.abs(minutes)
-    const parts = [size >= 60 && `${Math.floor(size / 60)} h`, size % 60 && `${size % 60} min`].filter(Boolean).join(' ')
-    return minutes === 0 ? 'the same as UTC' : `${parts} ${minutes > 0 ? 'ahead of' : 'behind'} UTC`
+    const parts = [size >= 60 && `${Math.floor(size / 60)} h`, size % 60 && t`${size % 60} min`].filter(Boolean).join(' ')
+    return minutes === 0 ? t('the same as UTC') : minutes > 0 ? t`${parts} ahead of UTC` : t`${parts} behind UTC`
   }
 
+  // labels
   const doubts: Record<ClockDoubt, string> = {
     kolkata: 'Kolkata kept its own clock until 1948. If your time was read from it',
     mumbai: 'Mumbai kept its own clock until 1955. If your time was read from it',
@@ -101,7 +104,7 @@
     <li>This quarter lasted from {when(reading.from, zone)} to {when(reading.to, zone)}. Any time of birth between those gives the same verse.</li>
     <li>{starName(reading.quarter)} lasted from {when(reading.star.from, zone)} to {when(reading.star.to, zone)}.</li>
     <li>We took the clocks there to be {offset(reading.ahead)} on that date, with any summer time.</li>
-    {#each reading.clocks.filter(({ why }) => region.startsWith(clockOf[why] ?? '')) as { why, quarter } (why)}<li>{doubts[why]}, it would be {fullName(quarter)}.</li>{/each}
+    {#each reading.clocks.filter(({ why }) => region.startsWith(clockOf[why] ?? '')) as { why, quarter } (why)}<li>{t(doubts[why])}, it would be {fullName(quarter)}.</li>{/each}
     {#each reading.others as { name, quarter } (name)}<li>A calendar that uses the {name} ayanamsa gives {fullName(quarter)}.</li>{/each}
   </ul>
 {/snippet}
@@ -159,7 +162,7 @@
       <p>The clocks in {city.name} were moved forward past this time, so it never showed there on that date.</p>
     {:else}
       {const names = $derived([...new Set(answer.stays.map(({ quarter }) => starName(quarter)))])}
-      <h2 id="star-result" tabindex="-1" bind:this={heading}>{names.join(' or ')}</h2>
+      <h2 id="star-result" tabindex="-1" bind:this={heading}>{names.join(t(' or '))}</h2>
       <p>
         {names.length === 1
           ? 'The star was the same all day. The quarter depends on the time of birth.'
@@ -192,7 +195,7 @@
   <label for="known-star">Star</label>
   <select id="known-star" bind:value={knownStar}>
     <option value="">Choose a star</option>
-    {#each stars as { name, also }, i (name)}<option value={String(i)}>{name} ({also})</option>{/each}
+    {#each stars as { name, also }, i (name)}<option value={String(i)}>{t(name)} ({also})</option>{/each}
   </select>
   <label for="known-quarter">Quarter (pada)</label>
   <select id="known-quarter" bind:value={knownQuarter}>
@@ -221,7 +224,7 @@
   <p>
     27 stars with four quarters make 108, one for each of the 107 verses of names and the vanamālī verse after them. This is a popular
     custom. It is not in the Mahābhārata, and nothing about your life is predicted here.
-    <a href="https://hindutone.com/pooja-slokas-and-mantras/vishnu-sahasranama-the-sacred-thousand-names-of-lord-vishnu-and-nakshatra-based-chanting/">Where we found it</a>.
+    <a class="within" href="https://hindutone.com/pooja-slokas-and-mantras/vishnu-sahasranama-the-sacred-thousand-names-of-lord-vishnu-and-nakshatra-based-chanting/">Where we found it</a>.
     Some books number the verses differently.
   </p>
 </details>

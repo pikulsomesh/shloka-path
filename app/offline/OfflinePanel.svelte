@@ -3,12 +3,13 @@
   import { everythingSaved } from '../lib/offline'
   import { removeClips, removeStaleClips, savedClips, saveClips, type Clip, type SaveResult } from './audio'
   import { dataKept, keepData, type Kept } from './storage'
+  import { t } from '../lib/labels'
 
   // A glob, unlike an import, allows for the file not being there yet.
   const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
   const clips = Object.values(lists)[0]?.clips ?? []
 
-  const NOT_SAVED = 'The app and its text are not saved yet. Stay connected for a moment, or reload the page.'
+  const notSaved = $derived(t('The app and its text are not saved yet. Stay connected for a moment, or reload the page.'))
   let app = $state<'checking' | 'saved' | 'not-saved' | 'unsupported'>('checking')
   let kept = $state<Kept>()
   let refused = $state(false)
@@ -23,7 +24,7 @@
   const missing = $derived(clips.filter((clip) => !saved?.has(clip.id)))
   const size = $derived(
     missing.every((clip) => clip.bytes !== undefined)
-      ? ` (${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`
+      ? ` ${t`(${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`}`
       : '',
   )
 
@@ -40,7 +41,7 @@
   }
 
   function clipCount(count: number): string {
-    return count === 1 ? '1 clip' : `${count} clips`
+    return count === 1 ? t('1 clip') : t`${count} clips`
   }
 
   async function checkApp() {
@@ -61,13 +62,13 @@
 
   function explain({ saved, failed, stopped }: SaveResult): string {
     if (stopped === 'full')
-      return `Storage is full. ${clipCount(saved)} saved this time. Free some space on this device, then save the rest.`
+      return t`Storage is full. ${clipCount(saved)} saved this time. Free some space on this device, then save the rest.`
     if (stopped === 'unsupported')
-      return 'This browser did not allow saving. If this is a private window, open the app in a normal one.'
-    if (stopped === 'aborted') return 'Stopped. The clips saved so far are kept.'
+      return t('This browser did not allow saving. If this is a private window, open the app in a normal one.')
+    if (stopped === 'aborted') return t('Stopped. The clips saved so far are kept.')
     if (failed.length)
-      return `${clipCount(failed.length)} could not be saved. Check your connection and save again. Only the missing clips are downloaded.`
-    return 'Done. All audio is saved.'
+      return t`${clipCount(failed.length)} could not be saved. Check your connection and save again. Only the missing clips are downloaded.`
+    return t('Done. All audio is saved.')
   }
 
   // The button that was pressed goes away, so keyboard focus is moved to what replaces it.
@@ -88,7 +89,7 @@
       message = explain(await saveClips(clips, (now) => (done = now), controller.signal))
       await removeStaleClips(clips)
     } catch {
-      message ||= 'Audio could not be saved. Try again.'
+      message ||= t('Audio could not be saved. Try again.')
     }
     await count()
     saving = undefined
@@ -96,10 +97,10 @@
   }
 
   async function remove() {
-    if (!confirm('Remove all saved audio from this device? You need a connection to save it again.')) return
+    if (!confirm(t('Remove all saved audio from this device? You need a connection to save it again.'))) return
     await removeClips()
     await count()
-    message = saved?.size ? 'The audio could not be removed. Try again.' : 'Saved audio removed.'
+    message = saved?.size ? t('The audio could not be removed. Try again.') : t('Saved audio removed.')
     moveFocus(() => status)
   }
 
@@ -111,12 +112,12 @@
 
 <section aria-labelledby="offline-title">
   <h2 id="offline-title">Offline use</h2>
-  <p class="app" data-longest={NOT_SAVED}>
+  <p class="app" data-longest={notSaved}>
     <span>
       {#if app === 'saved'}
         The app and its text are saved on this device. They open without a connection.
       {:else if app === 'not-saved'}
-        {NOT_SAVED}
+        {notSaved}
       {:else if app === 'unsupported'}
         This browser cannot save the app. You need a connection to use it here.
       {:else}
@@ -144,7 +145,7 @@
     {:else}
       <div class="actions">
         {#if missing.length}
-          <button type="button" disabled={!saved} onclick={save}>{saved?.size ? 'Save the rest' : 'Save all audio'}{size}</button>
+          <button type="button" disabled={!saved} onclick={save}>{saved?.size ? 'Save the rest' : 'Save all audio'}{size && ` ${size}`}</button>
         {/if}
         {#if saved?.size}
           <button type="button" onclick={remove}>Remove saved audio</button>

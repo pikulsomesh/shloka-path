@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import { settings } from '../lib/settings.svelte'
   import { languages } from './languages'
   import type { Piece } from './sources'
@@ -10,9 +11,9 @@
 </script>
 
 {#if translated}
-  <p><a href="#/help/unreviewed">Unreviewed translation</a></p>
+  <p><a class="unreviewed" href="#/help/unreviewed">Unreviewed translation</a></p>
 {:else if isLoaded() && of.length > 0}
-  <p class="none">Not translated into {languages[settings.meanings].name} yet, so this is in English.</p>
+  <p class="none">Not translated into {t(languages[settings.meanings].name)} yet, so this is in English.</p>
 {/if}
 
 <style>

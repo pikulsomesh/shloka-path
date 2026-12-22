@@ -38,13 +38,13 @@
   </p>
 
   {#each new Set(lessons.map(({ group }) => group)) as group (group)}
-    <h2>{group}</h2>
+    <h2 lang="en">{group}</h2>
     <ul>
       {#each lessons.filter((one) => one.group === group) as { id, title, about } (id)}
         <li>
-          <a href="#/sounds/{id}">
-            <span class="title">{title}</span>
-            <span class="quiet">{about}{#if finished.has(id)} · <span class="done">Done</span>{/if}</span>
+          <a class="opens" href="#/sounds/{id}">
+            <span class="title" lang="en">{title}</span>
+            <span class="quiet"><span lang="en">{about}</span>{#if finished.has(id)} · <span class="done">Done</span>{/if}</span>
           </a>
         </li>
       {/each}
@@ -60,7 +60,7 @@
 <style>
   ul { max-width: 40rem; margin: 0.5rem 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
+  li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }
   .title { font-weight: 600; }
   .quiet { color: var(--muted); }
   li .quiet { font-size: 0.9rem; }

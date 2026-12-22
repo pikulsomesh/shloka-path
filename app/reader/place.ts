@@ -71,3 +71,31 @@ export function lastPlace(): Place | null {
     return null
   }
 }
+
+const IN_TEXTS = 'shloka-path-text-places'
+
+function placesInTexts(): Record<string, unknown> {
+  try {
+    return (JSON.parse(localStorage.getItem(IN_TEXTS) ?? '{}') as Record<string, unknown> | null) ?? {}
+  } catch {
+    return {} // Storage is blocked or damaged.
+  }
+}
+
+/** The verse where each text was left on this device, so that every book opens at its own page. */
+export function placeIn(text: string): string | undefined {
+  const id = placesInTexts()[text]
+  return typeof id === 'string' ? id : undefined
+}
+
+export function keepPlaceIn(text: string, verse: string): void {
+  if (placeIn(text) === verse) return
+  try {
+    localStorage.setItem(IN_TEXTS, JSON.stringify({ ...placesInTexts(), [text]: verse }))
+  } catch {
+    // Storage is blocked. The book then opens at its start next time.
+  }
+}
+
+/** A place for a page that shows whole verses, which starts at the top of the screen. */
+export const placeAt = (id: string): Place => ({ id, top: BELOW_BAR })

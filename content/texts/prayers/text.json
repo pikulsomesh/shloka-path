@@ -2,6 +2,8 @@
   "id": "prayers",
   "title": "Prayers for the day",
   "order": 7,
+  "kind": "prayers",
+  "language": "sa",
   "source": "Traditional prayers. Prayer 7 is Bhagavad Gītā 4.24. Where each one comes from, and how far that could be traced, is in docs/variants-prayers.md",
   "licence": "The Sanskrit is traditional. Breaks and meanings: CC BY-SA 4.0"
 }
