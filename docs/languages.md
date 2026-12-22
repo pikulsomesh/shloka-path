@@ -4,7 +4,8 @@ English is the language of the app. A reader can put the menus, buttons, help an
 
 ## What the reader sees
 
-- One choice, **Language**, in Settings and under "Aa". It sets the language of the meanings, in nine languages.
+- One choice, **Language**, in Settings, behind the gear of a reading page, and under the globe at the top. It sets the language of the meanings, in nine languages.
+- A script that belongs to one language brings the meanings in that language, and leaves the menus as they are. Roman and Devanagari are used for all Sanskrit, so with them the meanings go back to English. This stops once the reader chooses another language, or chooses English beside such a script. The rule is in `app/lib/settings.svelte.ts`.
 - For Hindi and Odia there is a tick below it, **Menus and buttons too**, on at first.
 - Somebody who chose Hindi or Odia when the choice was only for meanings keeps English menus until they tick it.
 - Somebody whose browser asks for Hindi or Odia is offered it once on Today, in that language. The app never changes its language by itself.

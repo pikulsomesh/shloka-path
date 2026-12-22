@@ -18,7 +18,7 @@ export interface Plugin {
   settings?: Panel[]
   /** A small bar above the menu, such as what is playing. It takes no props and shows nothing when it has nothing to say. */
   bar?: Bar
-  /** Choices in the "Aa" panel and in Settings. They take no props. */
+  /** Choices behind the gear of a reading page and in Settings. They take no props. */
   display?: Panel[]
   /** Something in every verse on Read. The page holds more than a hundred verses, so draw little until it is tapped. */
   verse?: VersePanel[]

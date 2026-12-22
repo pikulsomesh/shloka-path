@@ -1,0 +1,55 @@
+import { expect, test, type Page } from '@playwright/test'
+
+test.describe('the bar of a reading page', () => {
+  const bar = (page: Page) => page.locator('.tools')
+  const MEANING = 'Let one meditate on Viṣṇu'
+
+  test('choosing Odia letters brings the Odia meaning, explanation and words, and Roman brings the English back', async ({ page }) => {
+    await page.goto('./#/read/vsn-prayers-1')
+    await expect(page.getByText(MEANING)).toBeVisible()
+    await bar(page).getByLabel('Change script').selectOption('odia')
+    const means = page.locator('article .means')
+    await expect(means.locator('.meaning').first()).toHaveText(/^[\u0b00-\u0b7f]/)
+    await expect(page.getByText(MEANING)).toHaveCount(0)
+    for (const text of await means.locator('.meaning, .meaning + p').allInnerTexts()) if (text.trim()) expect(text).toMatch(/[\u0b00-\u0b7f]/)
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    await page.reload()
+    await expect(means.locator('.meaning').first()).toHaveText(/^[\u0b00-\u0b7f]/)
+    await bar(page).getByLabel('Change script').selectOption('roman')
+    await expect(page.getByText(MEANING)).toBeVisible()
+  })
+
+  test('the language is changed from the bar, and then stays when the script changes', async ({ page }) => {
+    await page.goto('./#/read/vsn-prayers-1')
+    await bar(page).getByLabel('Change language').selectOption('hi')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'hi')
+    await expect(page.locator('article .meaning').first()).toHaveText(/^[\u0900-\u097f]/)
+    await bar(page).locator('.script select').selectOption('odia')
+    await expect(page.locator('article .meaning').first()).toHaveText(/^[\u0900-\u097f]/)
+  })
+
+  test('the gear opens the settings without scrolling on a laptop, and a tap elsewhere closes them', async ({ page, isMobile }) => {
+    await page.goto('./#/read/vsn-prayers-1')
+    const gear = page.getByRole('button', { name: 'Reading settings' })
+    await gear.click()
+    const panel = page.locator('.panel')
+    await expect(panel.getByRole('heading', { name: 'Language and script' })).toBeVisible()
+    if (!isMobile) expect(await panel.evaluate((box) => box.scrollHeight - box.clientHeight)).toBeLessThanOrEqual(0)
+    await page.getByRole('heading', { level: 1 }).click()
+    await expect(panel).toBeHidden()
+    await expect(gear).toHaveAttribute('aria-expanded', 'false')
+  })
+})
+
+test('nothing in the bar of a reading page lies over its neighbour', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-43')
+  for (const width of [320, 360, 412, 820, 1280]) {
+    await page.setViewportSize({ width, height: 800 })
+    const under = await page.evaluate(() => [...document.querySelectorAll('.tools > :not(.panel)')].map((each) => {
+      const { left, top, width, height } = each.getBoundingClientRect()
+      return [2, width / 2, width - 2].every((x) => each.contains(document.elementFromPoint(left + x, top + height / 2)))
+    }))
+    expect(under, String(width)).toEqual([true, true, true])
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
+  }
+})

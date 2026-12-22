@@ -167,7 +167,7 @@
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
       <ScriptButton />
-      <DisplayButton><PageChoice /></DisplayButton>
+      <DisplayButton>{#snippet page()}<PageChoice />{/snippet}</DisplayButton>
     </span>
   </div>
   <Elsewhere key={PLACE} there={() => lastPlace()?.id} here={() => currentPlace(bar)?.id} />

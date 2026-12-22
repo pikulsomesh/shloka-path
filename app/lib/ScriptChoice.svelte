@@ -22,7 +22,7 @@
   <label for={id}>Script</label>
   <select {id} bind:value={() => settings.script, chooseScript} aria-describedby={note ? `${id}-note` : undefined}>
     {#each names as [script, { name, own }] (script)}
-      <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
+      <option value={script}>{own ? `${own} · ${t(name)}` : t(name)}</option>
     {/each}
   </select>
   {#if note}<p id="{id}-note">{t(note)} <a class="go" href="#/help/scripts">More about scripts</a></p>{/if}

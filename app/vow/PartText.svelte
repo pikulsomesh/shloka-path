@@ -4,6 +4,7 @@
   import { keepScreenOn } from '../ekadashi/wake-lock'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { dandaAfter } from '../lib/metre'
+  import LanguageButton from '../lib/LanguageButton.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { verseTitle, type Text } from '../lib/text'
@@ -34,7 +35,7 @@
 </script>
 
 <div class="page">
-  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><ScriptButton /><DisplayButton /></span></div>
+  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><LanguageButton /><ScriptButton /><DisplayButton /></span></div>
   <h1>{text.title}</h1>
   {#if unreviewed}<p class="quiet"><a class="unreviewed" href="#/help/unreviewed">Unreviewed</a> The word breaks are not checked by a person yet.</p>{/if}
   {#each sections as { section, verses: these } (section.id)}

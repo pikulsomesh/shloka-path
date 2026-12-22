@@ -88,7 +88,7 @@ test('the display choices open over the text and keep the verse where it is', as
   await page.goto('./#/read/vsn-names-6')
   await expect(page.locator('#vsn-names-6')).toBeInViewport()
   const before = await topOf(page, 'vsn-names-6')
-  const display = page.getByRole('button', { name: 'Display' })
+  const display = page.getByRole('button', { name: 'Reading settings' })
   await display.click()
   expect(await topOf(page, 'vsn-names-6')).toBe(before)
   const kept = (what: string) => expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), what).toBeLessThanOrEqual(1)
@@ -115,7 +115,7 @@ test('the verse does not creep when the display is changed many times and the br
   await expect(page.locator('#vsn-names-6')).toBeInViewport()
   await page.waitForTimeout(500)
   const before = await topOf(page, 'vsn-names-6')
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   for (const size of ['Huge', 'Large', 'Huge', 'Large', 'Huge', 'Large']) {
     await page.getByRole('radio', { name: size, exact: true }).check()
     await page.waitForTimeout(300)

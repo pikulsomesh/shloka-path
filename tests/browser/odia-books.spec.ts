@@ -20,7 +20,7 @@ test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit
   await expect(first).toContainText('नमस्ते कमळा मागो')
 
   // The choices about Sanskrit spelling would change nothing here.
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect(page.getByText('Verse size')).toBeVisible()
   await expect(page.getByText(/Reading marks/)).toHaveCount(0)
 })
