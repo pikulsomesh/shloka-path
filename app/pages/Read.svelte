@@ -48,6 +48,15 @@
     waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
   }
 
+  /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
+  let width = window.innerWidth
+  function noteResize() {
+    if (window.innerWidth === width) return
+    width = window.innerWidth
+    const place = window.scrollY > 0 && placeInHistory()
+    if (place) returnTo({ ...place, top: Math.min(place.top, window.innerHeight / 2) })
+  }
+
   async function changeView(view: typeof settings.view) {
     const place = currentPlace(bar)
     settings.view = view
@@ -87,7 +96,7 @@
   })
 </script>
 
-<svelte:window onscroll={noteScroll} onkeydown={stepVerse} />
+<svelte:window onscroll={noteScroll} onresize={noteResize} onkeydown={stepVerse} />
 
 <div class="columns">
 <div>

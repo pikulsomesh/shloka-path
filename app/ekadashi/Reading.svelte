@@ -64,6 +64,15 @@
     })
   }
 
+  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted before. */
+  let width = window.innerWidth
+  function onresize() {
+    if (!ready || window.innerWidth === width) return
+    width = window.innerWidth
+    const verse = window.scrollY > 0 && savedPlace()
+    if (verse) document.getElementById(verse)?.scrollIntoView()
+  }
+
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
     void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
@@ -113,7 +122,7 @@
   })
 </script>
 
-<svelte:window {onscroll} onkeydown={stepVerse} />
+<svelte:window {onscroll} {onresize} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
@@ -207,6 +216,12 @@
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
+  /* A tablet often stands an arm's length away, so the lines fill its width. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .page { max-width: 58rem; --line-size: clamp(1.5rem, 3.3vw, 1.8rem); }
+    .note { font-size: 1rem; }
+    .row button, .row a { min-width: 3.25rem; }
+  }
   @media print {
     .bar, .quiet { display: none; }
     .page { max-width: none; }

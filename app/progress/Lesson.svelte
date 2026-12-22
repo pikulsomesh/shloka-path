@@ -101,20 +101,24 @@
   <p>You have finished this verse. Open any step above to practise it again.</p>
   {#if next}<p><a class="progress-button main" href="#/practise/{next.id}">Next: {titleOf(next)}</a></p>{/if}
 {:else}
-  <p class="advice">{step === 'hear' ? hearing : advice[step]}</p>
-  {#if step === 'memory' && !shown}
-    <button type="button" class="progress-button main" onclick={() => (shown = true)}>Show the verse</button>
-  {:else}
-    <VerseText {verse} view={step === 'hear' || step === 'pieces' ? 'pieces' : 'whole'} />
-    {#if step === 'hear' || step === 'pieces'}<Unreviewed {verse} />{/if}
-    {#if step === 'hear'}
-      {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
-      <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
-      {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+  <div class="work">
+    <p class="advice">{step === 'hear' ? hearing : advice[step]}</p>
+    {#if step === 'memory' && !shown}
+      <button type="button" class="progress-button main" onclick={() => (shown = true)}>Show the verse</button>
     {:else}
-      {#key step}<Rate {words} save={rate} />{/key}
+      <VerseText {verse} view={step === 'hear' || step === 'pieces' ? 'pieces' : 'whole'} />
+      {#if step === 'hear' || step === 'pieces'}<Unreviewed {verse} />{/if}
+      <div class="act">
+        {#if step === 'hear'}
+          {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+          <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
+          {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+        {:else}
+          {#key step}<Rate {words} save={rate} />{/key}
+        {/if}
+      </div>
     {/if}
-  {/if}
+  </div>
 {/if}
 
 <style>
@@ -132,4 +136,15 @@
   .player { margin: 1.25rem 0; }
   .advice { color: var(--muted); }
   .level { margin: 0; color: var(--muted); }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .steps { max-width: none; }
+    .steps button { min-height: 3.5rem; font-size: 1rem; }
+    .work > :global(.main), .act > :global(.main) { min-width: 14rem; min-height: 3.75rem; border-radius: 1.9rem; }
+  }
+  /* Sideways, the verse is on the left and what to do about it on the right, by the thumb. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) and (min-width: 64rem) {
+    .work:has(.act) { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; column-gap: 2.5rem; align-items: start; }
+    .work > :global(*) { grid-column: 1; }
+    .work > .act { grid-column: 2; grid-row: 1 / span 4; }
+  }
 </style>
