@@ -29,6 +29,9 @@ export function fitOf({ system }: Pick<Device, 'system'>, memory: number | undef
       advice: 'iPhones and iPads give each page little memory, so the model may not start. If the page closes or reloads by itself, this device cannot run it.',
     }
   }
+  if (system === 'unknown') {
+    return { level: 'risky', threads: 'one', advice: 'The app does not recognise this device, so the model may not start. Settings lets you say what it is.' }
+  }
   if (memory === undefined && system === 'android') {
     return { level: 'risky', threads: 'one', advice: 'This browser does not say how much memory the device has. Chrome does, and runs the model faster.' }
   }

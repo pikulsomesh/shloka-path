@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
-  import { deviceOf } from '../lib/device.ts'
+  import { thisDevice } from '../lib/this-device.svelte.ts'
   import { findVerse } from '../lib/text'
   import Choice from '../lib/Choice.svelte'
   import { checkTake, padSilence, SAMPLE_RATE, toWav, type TakeProblem } from './audio.ts'
@@ -51,7 +51,7 @@
 
   // Chrome says roughly how much memory a device has. Others say nothing.
   const memory = (navigator as { deviceMemory?: number }).deviceMemory
-  const here = deviceOf(navigator.userAgent, navigator.maxTouchPoints)
+  const here = $derived(thisDevice.now)
   let died = $state(diedWhileStarting())
   const fit = $derived(fitOf(here, memory, died))
 

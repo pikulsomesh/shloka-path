@@ -18,6 +18,7 @@ test('gives each kind of device its own setup', () => {
     expect(on(system, 16)).toBe('good measure')
     expect(on(system, 4)).toBe('risky one')
   }
+  expect(on('unknown', 8)).toBe('risky one')
   expect(on('mac')).toBe('good measure') // Safari
 })
 
@@ -35,6 +36,6 @@ test('always says why when it is not a plain yes', () => {
 
 test('an iPad that calls itself a Mac is still treated as an iPad', () => {
   const agent = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15'
-  expect(fitOf(deviceOf(agent, 5), undefined, false).threads).toBe('one')
-  expect(fitOf(deviceOf(agent, 0), undefined, false).threads).toBe('measure')
+  expect(fitOf(deviceOf(agent, { touchPoints: 5 }), undefined, false).threads).toBe('one')
+  expect(fitOf(deviceOf(agent, { touchPoints: 0 }), undefined, false).threads).toBe('measure')
 })
