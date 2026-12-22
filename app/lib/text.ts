@@ -4,11 +4,15 @@ import { t } from './labels'
 export interface Section {
   id: string
   title: string
+  /** The title as the file has it, whatever language the menus are in. */
+  name: string
   verses: Verse[]
 }
 
 export interface Text extends TextInfo {
   sections: Section[]
+  /** The title as the file has it, whatever language the menus are in. */
+  name: string
   /** Every verse in reading order. */
   verses: Verse[]
 }
@@ -28,9 +32,9 @@ export const texts: Text[] = Object.entries(infos)
       const part = parts[file]!
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
-      else sections.push({ id: part.section, get title() { return t(part.title) }, verses: [...part.verses] })
+      else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })
     }
-    return { ...info, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
+    return { ...info, name: info.title, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
   })
   .sort((a, b) => a.order - b.order)
 
