@@ -47,3 +47,12 @@ Nothing waits for this. No person has checked the guide yet.
 1. Open <https://pikulsomesh.github.io/shloka-path/#/ekadashi-day> after it is live.
 2. Read the five parts and the story of Saphalā.
 3. In the project chat, say what your family does differently, and whether you follow the Smarta or the Vaishnava day.
+
+## Photograph a few pages of a printed Lalitā Sahasranāma, if you have one
+
+Nothing waits for this. The open copy lacks one closing verse and two half verses, and some words in it are damaged.
+
+1. Find a printed book with the closing verses (phalaśruti), the part after the thousand names.
+2. Photograph those pages and drop the photos in the project chat, with the name of the book and its publisher.
+
+The photos are only for comparison. They never go into the repository.

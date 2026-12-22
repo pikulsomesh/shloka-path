@@ -44,6 +44,13 @@
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
 </p>
 <p>
+  The Lalitā Sahasranāma is from
+  <a href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
+  there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared
+  under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling, restored
+  damaged words, and added the word breaks and meanings.
+</p>
+<p>
   The Padma Purāṇa chapter is from
   <a href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the

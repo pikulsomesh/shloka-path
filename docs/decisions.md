@@ -134,3 +134,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The three hymns after the Suprabhatam have the orders 5.1, 5.2 and 5.3 | They are sung straight after it, and no other text has to be renumbered |
 | 2026-12-22 | Mātrāsamaka is a metre of its own in the checks, and is recognised only when every quarter has exactly 16 mātrās and nothing else fits | Five verses of the Madhurāṣṭakam vary in syllables but not in time |
 | 2026-12-22 | The Lalitā Sahasranāma gets its opening story and meditation verse. The nyāsa lines are left out | They come from the same openly licensed page as the names. Nyāsa is a rite learnt from a teacher |
+| 2026-12-22 | The Lalitā Sahasranāma gets its closing verses. One verse and two half verses are missing, and the app says so where they belong | The only openly licensed copy is a rough scan without them. Every guess at a damaged word is marked |

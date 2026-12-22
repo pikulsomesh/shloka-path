@@ -116,6 +116,7 @@ export function join(first: string, second: string, word = first): Join {
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
     if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
   }
+  if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
   // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
   if (first.endsWith('śrīman') && isVowel(next)) return make('nn', next, `n after a short vowel doubles before ${next}`)

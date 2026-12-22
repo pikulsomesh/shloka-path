@@ -85,3 +85,14 @@ Three places rest on a repair that neither source prints as it stands:
 - Verse 45 to 46. The typed page runs two lines into one. The three lines of verse 46 follow the 1985 edition.
 
 In verse 18 we print devo varaḥ with the 1985 edition. The typed page has devo paraḥ, which breaks the joining rule. Where the edition differs elsewhere (verses 13, 22, 23, 26, 32, 38, 40 and 44), our text follows the typed page and the other reading is listed with the verse. The first lines of verses 4, 30 and 36 and the second lines of 9 and 14 are missing from the verse text of the scan, so they rest mainly on the typed page.
+
+## Lalitā Sahasranāma, closing verses
+
+Our open source for these is the scan of the 1985 Tirupati edition on Sanskrit Wikisource (pages 336 to 388). Its machine-read text is rough and has not been proofread there. Each verse was settled from the verse line, the commentary printed under it, grammar and metre. A word that rests only on sense and metre is marked "medium" with a note. Our verse 1 is verse 234 of the edition, so add 233 to compare.
+
+Left out, because the open scan does not have them and we did not fill them from a copy we may not publish:
+
+- Verse 32 (265 in the edition), which ends the sentence begun in verse 31.
+- The first half of verse 76 (309) and of verse 77 (310).
+
+Words that this scan cannot settle: āharet (11), drutam (15), mataṅgajam (31), nakulīśvarī (38), bhaktyā (50), campakaiḥ and bilvapatraiḥ (53), svacakrārcanajam (55), most of verse 56, tadrūpā (57), cakrarāje (59), kāmān avāpya (60), bhaktyā (62), mukhyam (69 and 71), prīṇayet (78), rahasyanāmasāhasraṃ tyaktvā (79) and vimūḍhātmā (83). A printed copy would settle them.
