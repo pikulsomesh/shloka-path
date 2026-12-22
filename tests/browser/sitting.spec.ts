@@ -43,13 +43,13 @@ test('a sitting goes from the verse through the silence to the last bell', async
   expect(await page.evaluate(() => window.heard!.paused)).toBe(false)
 })
 
-test('a sitting goes on when the browser refuses the sound the first time', async ({ page }) => {
+test('a sitting goes on when the browser refuses the sound three times', async ({ page }) => {
   await page.addInitScript(() => {
     const play = HTMLMediaElement.prototype.play
-    let refused = false
+    let refused = 0
     HTMLMediaElement.prototype.play = function () {
-      if (refused) return play.call(this)
-      refused = true
+      if (refused === 3) return play.call(this)
+      refused++
       queueMicrotask(() => this.dispatchEvent(new Event('error')))
       return Promise.reject(new DOMException('Refused', 'NotSupportedError'))
     }
