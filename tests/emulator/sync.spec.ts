@@ -16,8 +16,7 @@ async function open(browser: Browser, account: string, options = {}): Promise<Pa
 
 async function signIn(page: Page) {
   await page.goto('./#/settings')
-  await page.getByRole('button', { name: 'Set up sync' }).click()
-  await page.getByRole('button', { name: 'Sign in with Google' }).click()
+  await page.getByRole('main').getByRole('button', { name: 'Sign in with Google' }).click()
 }
 
 const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
@@ -25,7 +24,7 @@ const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
 /** Finishes the first step of a verse. */
 async function practise(page: Page, verse: number) {
   await page.goto(`./#/practise/vsn-names-${verse}`)
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: 'I have heard it' }).click()
   await expect(page.getByRole('button', { name: /In pieces/ })).toHaveAttribute('aria-current', 'step')
 }
 
@@ -71,6 +70,22 @@ test('practice on the phone appears on the laptop, and offline work on both is c
   await laptop.goto('./#/settings')
   await synced(laptop)
   expect(await laptop.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
+})
+
+test('one tap at the top of any page signs in, and sign out is one tap away', async ({ browser }) => {
+  const page = await open(browser, 'header', phoneSize)
+  await page.goto('./#/read')
+  await page.getByRole('banner').getByRole('button', { name: 'Sign in' }).click()
+  const panel = page.getByRole('dialog', { name: 'Your account' })
+  await expect(panel).toContainText('Signed in as header@example.com.')
+  await expect(panel).toContainText('Last synced')
+  await panel.getByRole('button', { name: 'Close' }).click()
+  await page.reload()
+  await page.getByRole('banner').getByRole('button', { name: 'Signed in' }).click()
+  await expect(panel).toContainText('Last synced')
+  await panel.getByRole('button', { name: 'Sign out' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
+  await expect(page.getByRole('banner').getByRole('button', { name: 'Sign in' })).toBeVisible()
 })
 
 test('a new step is sent without being asked', async ({ browser }) => {
@@ -208,7 +223,7 @@ test('a different account is not given this device’s progress without asking',
   await signIn(other)
   await synced(other)
   await other.goto('./#/practise/vsn-names-1')
-  await expect(other.getByRole('button', { name: 'I have read it' })).toBeVisible()
+  await expect(other.getByRole('button', { name: 'I have heard it' })).toBeVisible()
 })
 
 test('the place in the thousand names travels from the phone to the laptop', async ({ browser }) => {

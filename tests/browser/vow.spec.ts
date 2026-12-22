@@ -5,7 +5,7 @@ const noSideways = async (page: import('@playwright/test').Page) =>
 
 test('a vow of daily parts survives a missed day and ends on the last verse', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-12-28T09:00:00') })
-  await page.goto('./#/ekadashi')
+  await page.goto('./#/read')
   await page.getByRole('link', { name: 'A reading vow' }).click()
   await page.getByRole('combobox', { name: 'Text' }).selectOption({ label: 'Śrī Pañcāyudha Stotram' })
   await page.getByLabel('Number of days').fill('99')

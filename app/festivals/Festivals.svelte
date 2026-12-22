@@ -33,6 +33,7 @@
   }
 </script>
 
+<p><a class="back" href="#/ekadashi">Ekadashi days</a></p>
 <h1>Festival days</h1>
 <p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
@@ -80,6 +81,7 @@
 </details>
 
 <style>
+  .back { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
   .city a { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }

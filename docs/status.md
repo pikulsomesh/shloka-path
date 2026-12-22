@@ -12,7 +12,7 @@ Updated 2026-12-22, from the live site (version 76eface).
 
 ## Not finished
 
-- **Audio (M3):** the player and drive mode are live, but the chanting has not been made. They play test tones.
+- **Audio (M3):** the player and drive mode play a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over, and the other texts have no chanting yet.
 - **More texts (M7) and more scripts:** in pull request 31.
 - **Speech checking (M5):** a hidden trial page only. It goes no further until the accuracy is measured and Prof. Prathosh agrees.
 

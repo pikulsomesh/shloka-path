@@ -9,6 +9,7 @@
   import Days from './Days.svelte'
   import { ekadashiDays } from './city-days.svelte'
   import { PLACE, savedPlace, savePlace } from './saved'
+  import StartReading from './StartReading.svelte'
   import { currentDay } from './today.svelte'
   import { t } from '../lib/labels'
 
@@ -52,11 +53,9 @@
 {/if}
 
 <p class="actions">
+  <StartReading />
   {#if place}
-    <a class="filled" href="#/ekadashi/read">Continue the full reading{place.section === 'names' ? ` from verse ${place.number}` : ''}</a>
     <a class="again" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
-  {:else}
-    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>
