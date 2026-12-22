@@ -33,3 +33,7 @@ Tiro Bangla, Kannada, Tamil and Telugu, Noto Serif Gujarati and Oriya, and Gayat
 ## Learning to read
 
 `app/learn-script/` teaches Devanagari and Odia in twenty lessons at `#/learn-script`. The letters come in the order the thousand names need them, and the shapes come from the same rules as above. The short notes on shapes and the pairs that are easy to mix up are in `scripts.ts` there. No reader of either script has checked them. Another script needs its own notes and pairs in that file.
+
+## Open question
+
+Odia: l is always written ଲ. Ordinary Odia often has ଳ between vowels, as in କାଳ. Whether Sanskrit printed in Odia should do the same is for a reader of Odia to say. Until then the app keeps one letter for one sound.
