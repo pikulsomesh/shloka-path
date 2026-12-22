@@ -170,3 +170,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The learner taps at the start of each line, both while recording and in a long recording. The plan asked for a tap at each verse | The player needs every line for pauses, learning by ear and the line on the screen. A tap is moved to the nearest breath |
 | 2026-12-22 | Recorded voices stay on the device, out of sync and out of the progress file. Each can be saved to a file of its own | They are other people's voices, and too large for the progress file |
 | 2026-12-22 | A long recording can be at most 30 minutes | It has to be opened whole to be cut, and phones have little memory for that |
+| 2026-12-22 | A printed copy or PDF is made by the browser's own print window | Nothing is sent anywhere, the Indian scripts are shaped correctly, and no large PDF library has to be downloaded |
+| 2026-12-22 | Every printed copy says on its first page what is unreviewed, and in newer Chrome and Edge at the foot of each page. This cannot be turned off | Paper cannot be corrected later |
+| 2026-12-22 | An e-book file is left out for now | It needs a try on a real e-reader for the Indian scripts |

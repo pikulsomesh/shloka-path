@@ -42,6 +42,7 @@ const pages = [
   'voice',
   'voice/vsn-names-43',
   'voice/vsn-names-43/file',
+  'print/gita',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
