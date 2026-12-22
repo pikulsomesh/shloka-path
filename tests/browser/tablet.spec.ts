@@ -63,15 +63,15 @@ test('one verse has its words and meanings beside it', async ({ page }) => {
 })
 
 for (const size of ['small', 'huge']) {
-  test(`no page is wider than a tablet, with ${size} letters`, async ({ page }) => {
-    await page.addInitScript((size) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size })), size)
-    for (const name of pages) {
+  for (const name of pages) {
+    test(`${name} is never wider than a tablet, with ${size} letters`, async ({ page }) => {
+      await page.addInitScript((size) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size })), size)
       for (const window of [...upright, ...sideways]) {
         await open(page, name, window)
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${name} at ${window}`).toBeLessThanOrEqual(0)
       }
-    }
-  })
+    })
+  }
 }
 
 test('Play stays near the thumbs and covers nothing at the end of the page', async ({ page }) => {

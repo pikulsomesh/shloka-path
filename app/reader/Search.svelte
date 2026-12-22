@@ -12,7 +12,7 @@
           section.verses.map((verse) => ({
             id: verse.id,
             text: text.id,
-            title: [text.title, section.id !== 'names' && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
+            title: [text.title, section.id !== 'names' && section.title !== text.title && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
             number: verse.number,
             meaning: verse.meaning,
             lines: verse.lines.map((line) => ({

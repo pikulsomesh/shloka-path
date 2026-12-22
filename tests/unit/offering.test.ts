@@ -54,7 +54,7 @@ test('the lines can be written in every script, and the plural joins with namaá¸
 
 test('the forms stay marked as unreviewed until Somesh approves them, and doubts are said', () => {
   expect(file.review).toBe('unreviewed')
-  for (const n of [728, 896, 903, 942]) expect(forms[n - 1]!.note, String(n)).toBeTruthy()
+  for (const n of [1, 25, 46, 64, 188, 512, 725, 728, 896, 903, 942]) expect(forms[n - 1]!.note, String(n)).toBeTruthy()
 })
 
 test('a damaged place starts at the first name', () => {

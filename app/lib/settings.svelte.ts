@@ -35,9 +35,14 @@ export function readSettings(saved: string | null): Settings {
   return result as Settings
 }
 
+/** Whether this device had choices of its own when the page opened. */
+export let remembered = false
+
 function load(): Settings {
   try {
-    return readSettings(localStorage.getItem(KEY))
+    const saved = localStorage.getItem(KEY)
+    remembered = saved !== null
+    return readSettings(saved)
   } catch {
     return { ...defaults } // Storage is blocked.
   }

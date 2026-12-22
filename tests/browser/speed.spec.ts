@@ -57,7 +57,8 @@ test('a first visitor is welcomed while the app is still loading, in the same wo
   const heading = page.getByRole('heading', { name: 'Learn to recite the Viṣṇu Sahasranāma' })
   await expect(page.getByText('Opening…')).toBeVisible()
   await expect(heading).toBeVisible()
-  await page.evaluate(() => document.fonts.ready)
+  // Safari does not call its typefaces ready before the whole page has loaded, which is held back here.
+  await expect.poll(() => page.evaluate(() => [...document.fonts].some(({ status }) => status === 'loading'))).toBe(false)
   const look = async () => ({
     top: Math.round((await heading.boundingBox())!.y),
     text: await page.locator('section').first().locator('p').allInnerTexts(),

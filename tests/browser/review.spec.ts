@@ -9,9 +9,8 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 
 test.beforeEach(async ({ page }) => {
   await page.goto('./#/settings')
-  // With the keyboard, because Settings can still be growing, and a tap could then land beside the link.
-  await page.getByRole('link', { name: 'Check breaks and audio' }).press('Enter')
-  await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible({ timeout: 15_000 })
+  await page.getByRole('link', { name: 'Check breaks and audio' }).click()
+  await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible()
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')
 })
 

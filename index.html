@@ -29,6 +29,11 @@
       </div>
     </div>
     <script>
+      // The chosen colours from the first moment, so that a dark app does not open with a white flash.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('shloka-path-settings')) ?? {}
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+      } catch {}
       // Somebody who has been here before has the app on the device, where it opens at once.
       try {
         if (localStorage.length === 0) {

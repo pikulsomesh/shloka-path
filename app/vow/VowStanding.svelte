@@ -24,7 +24,7 @@
 {#if again && !now?.next}
   <MakeVow />
 {:else}
-  <p class="back"><a href="#/practise">Practise</a></p>
+  <p class="back"><a href="#/ekadashi">Ekadashi</a></p>
   <h1>Your reading vow</h1>
   {#if keeping.text}<h2>{keeping.text.title}</h2>{/if}
   {#if vow.intention}<blockquote>{vow.intention}</blockquote>{/if}

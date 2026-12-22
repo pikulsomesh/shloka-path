@@ -1,12 +1,18 @@
 <script lang="ts">
   import DisplayOptions from '../lib/DisplayOptions.svelte'
-  import { inOrder, settingsPanels } from '../lib/plugins'
+  import { inOrder, orderOf, settingsPanels } from '../lib/plugins'
+
+  /** Panels from here on grow after the page has opened, so nothing that can be tapped stands below them. */
+  const GROWS = 90
+  const panels = inOrder(settingsPanels)
+  const steady = panels.filter((panel) => orderOf(panel) < GROWS)
+  const growing = panels.filter((panel) => orderOf(panel) >= GROWS)
 </script>
 
 <h1>Settings</h1>
 <DisplayOptions />
 <p>These choices are kept on this device, and on your other devices if you turn on sync.</p>
-{#each inOrder(settingsPanels) as { component: Panel }, i (i)}
+{#each steady as { component: Panel }, i (i)}
   <Panel />
 {/each}
 
@@ -16,6 +22,10 @@
   <li><a href="#/credits">Credits</a></li>
   <li><a href="#/status">What is new and next</a></li>
 </ul>
+
+{#each growing as { component: Panel }, i (i)}
+  <Panel />
+{/each}
 
 <style>
   ul { list-style: none; margin: 0.5rem 0; padding: 0; }
