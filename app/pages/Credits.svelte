@@ -10,6 +10,10 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
 </p>
 <p>
+  Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
+  that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+</p>
+<p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in
   the United States. Its status in India is unconfirmed, because the year the translator died is not known.
 </p>
@@ -21,6 +25,27 @@
   The three closing stotrams are traditional. They were typed from the
   <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
+</p>
+<p>
+  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is
+  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
+  yet.
+</p>
+<p>
+  The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
+  five public copies, among them the Tirumala temple's worship book, V. Sadagopan's copy and
+  <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>. The English meanings were written for this app.
+</p>
+<p>
+  The Padma Purāṇa chapter is from
+  <a href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the
+  word breaks and meanings.
+</p>
+
+<p>
+  The customs and stories in the <a href="#/ekadashi-day">Ekadashi guide</a> are retold from the books and pages that it
+  names, above all P. V. Kane’s <cite>History of Dharmaśāstra</cite> and N. A. Deshpande’s translation of the Padma Purāṇa.
 </p>
 
 <h2>This app</h2>

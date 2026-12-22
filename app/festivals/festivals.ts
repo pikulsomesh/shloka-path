@@ -1,0 +1,53 @@
+import dates from '../../content/festivals/dallas.json'
+import { daysBetween, writeDate } from '../ekadashi/calendar'
+
+export type FestivalId =
+  | 'bhishma-ashtami' | 'bhishma-ekadashi' | 'rama-navami' | 'narasimha-jayanti'
+  | 'janmashtami' | 'vamana-jayanti' | 'gita-jayanti' | 'vaikuntha-ekadashi'
+
+/** The day kept by one tradition, or by both. */
+export interface Observed {
+  by: 'all' | 'smarta' | 'vaishnava'
+  /** YYYY-MM-DD. Two days when the rule does not settle which. */
+  on: string[]
+}
+
+export interface Festival {
+  id: FestivalId
+  days: Observed[]
+}
+
+/** Festivals in Dallas from 2026 to 2040, made by tools/festivals/write.ts. */
+export const allFestivals = dates as Festival[]
+
+const every = (festival: Festival): string[] => festival.days.flatMap(({ on }) => on).sort()
+export const firstDay = (festival: Festival): string => every(festival)[0]!
+export const lastDay = (festival: Festival): string => every(festival).at(-1)!
+
+/** Festivals that are not over yet, soonest first. */
+export const upcomingFestivals = (day: string, list = allFestivals): Festival[] =>
+  list.filter((festival) => lastDay(festival) >= day).sort((a, b) => firstDay(a).localeCompare(firstDay(b)))
+
+/** Festivals to speak of on Today: from the day before the first day to the last day. */
+export const festivalsNear = (day: string, list = allFestivals): Festival[] =>
+  upcomingFestivals(day, list).filter((festival) => daysBetween(day, firstDay(festival)) <= 1)
+
+const traditions = { all: '', smarta: 'Smarta: ', vaishnava: 'Vaishnava: ' }
+
+/** "Smarta: Tue, Sep 22, 2026 or Wed, Sep 23, 2026". */
+export const writeObserved = ({ by, on }: Observed, style: 'long' | 'short' = 'long'): string =>
+  traditions[by] + on.map((day) => writeDate(day, style)).join(' or ')
+
+export const isUnsettled = (festival: Festival): boolean => festival.days.some(({ on }) => on.length > 1)
+
+/** "is today", "is tomorrow", "is in 12 days", or "is today for Vaishnavas" when the traditions keep different days. */
+export function whenFestival(festival: Festival, day: string): string {
+  const away = daysBetween(day, firstDay(festival))
+  if (away > 1) return `is in ${away} days`
+  if (away === 1) return isUnsettled(festival) ? 'may be tomorrow' : 'is tomorrow'
+  const today = festival.days.filter(({ on }) => on.includes(day))
+  if (today.length === 0) return 'was yesterday for some, and is still to come for others'
+  if (today.some(({ on }) => on.length > 1)) return 'may be today'
+  const [only] = today
+  return today.length === festival.days.length || only!.by === 'all' ? 'is today' : `is today for ${only!.by === 'smarta' ? 'Smartas' : 'Vaishnavas'}`
+}

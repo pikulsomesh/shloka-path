@@ -1,7 +1,13 @@
 import type { Plugin } from '../lib/plugin'
 import MeaningChoice from './MeaningChoice.svelte'
+import NamePage from './NamePage.svelte'
 import { followChoice } from './translations.svelte'
+import VerseMeaning from './VerseMeaning.svelte'
 
 followChoice()
 
-export default { display: [{ component: MeaningChoice, order: 10 }] } satisfies Plugin
+export default {
+  pages: [{ route: 'name', component: NamePage, parent: 'read' }],
+  verse: [{ component: VerseMeaning, place: 'below', order: 10 }],
+  display: [{ component: MeaningChoice, order: 10 }],
+} satisfies Plugin

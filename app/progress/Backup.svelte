@@ -13,7 +13,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. They read it again when they open. */
-  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses']
+  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa']
 
   function clearDevice() {
     try {
@@ -106,8 +106,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak, settings, reading places, favourites, notes and the verses you pasted. Export a file
-        first if you might want your history, settings, favourites and notes back. The file does not hold your pasted verses. Saved audio and any answers from review mode stay on this device.
+        This deletes your practice history, streak, settings, reading places, favourites, notes, unfinished japa rounds and the verses you pasted.
+        Export a file first if you might want your history, settings, favourites and notes back. The file does not hold your pasted verses or unfinished rounds. Saved audio and any answers from review mode stay on this device.
       </p>
       <div class="actions">
         <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>

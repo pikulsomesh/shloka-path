@@ -1,0 +1,36 @@
+import { expect, test, type Page } from '@playwright/test'
+
+const extra = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
+
+test('a verse opens on a page of its own, and leads to the next', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-2')
+  await page.locator('#vsn-names-2').getByRole('link', { name: 'Verse 2' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 2')
+  await expect(page.getByRole('main')).toContainText('pūtātmā')
+  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
+  await page.getByRole('link', { name: 'Next', exact: true }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 3')
+  await page.getByRole('link', { name: 'Previous' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 2')
+  await page.getByRole('main').locator('.word').first().click()
+  await expect(page.getByRole('dialog')).toContainText('Name 10')
+})
+
+test('two scripts stand together on a narrow phone', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('./#/verse/vsn-names-1')
+  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByLabel('Script', { exact: true }).selectOption('odia')
+  await page.getByLabel('Second script').selectOption('roman')
+  await page.keyboard.press('Escape')
+  for (const name of ['verse/vsn-names-1', 'read/vsn-names-1', 'ekadashi/read']) {
+    await page.goto(`./#/${name}`)
+    const main = page.getByRole('main')
+    await expect(main.locator('[lang=sa-Orya]').filter({ hasText: 'ବିଶ୍ୱଂ' }).first(), name).toBeVisible()
+    const second = main.locator('p[lang=sa-Latn]').filter({ hasText: 'viśvaṃ viṣṇur' }).first()
+    await expect(second, name).toBeVisible()
+    expect(await second.evaluate((line) => getComputedStyle(line).fontFamily), name).toContain('Gentium')
+    expect(await extra(page), name).toBeLessThanOrEqual(0)
+  }
+})

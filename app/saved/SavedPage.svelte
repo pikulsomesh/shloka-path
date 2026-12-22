@@ -1,4 +1,6 @@
 <script lang="ts">
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource } from '../meanings/sources'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings, show } from '../lib/settings.svelte'
   import WordMeaning from '../meanings/WordMeaning.svelte'
@@ -41,10 +43,7 @@
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
-          {#if subject.name}
-            <p class="quiet"><WordMeaning word={subject.name.word} /></p>
-            {#if settings.meanings !== 'en'}<p class="translation"><a href="#/help/unreviewed">Unreviewed translation</a></p>{/if}
-          {/if}
+          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p>{/if}
           <KeepButtons {id} what={subject.name ? 'name' : 'verse'} />
         {:else}
           <p>This verse is no longer in the app.</p>

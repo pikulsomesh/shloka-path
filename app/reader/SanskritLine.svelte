@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Line, Word } from '../../content/types'
+  import { chanting } from '../lib/chanting.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { markLine, runsToHtml, type Piece } from './marks'
@@ -24,6 +25,11 @@
     if (only === undefined) return all
     return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
   })
+  const whole = $derived(only === undefined && point === undefined)
+  /** While its verse is in the player, a tap on a word plays from there, unless the page has its own use for a tap. */
+  const playable = $derived(whole && !onpick && chanting.lines.includes(line))
+  const heard = $derived(whole && chanting.line === line)
+  const isHeard = (at: number) => heard && (chanting.word === undefined || chanting.word === at)
   const pick = (at: number) => onpick?.(line.words.filter((word) => word.at.includes(at)))
 
   const html = (q: number, p: number) => runsToHtml(quarters, q, p, show)
@@ -33,8 +39,20 @@
 
   // The words are spans because a real button cannot wrap onto a second row like text.
   function word(piece: Piece, q: number, p: number): string {
-    if (onpick) return `<span class="word${isShort(piece) ? ' short' : ''}" role="button" tabindex="0" data-at="${piece.at}">${html(q, p)}</span>`
+    if (onpick || playable) {
+      return `<span class="word${isShort(piece) ? ' short' : ''}" role="button" tabindex="0"${onpick ? '' : ' title="Play from here"'} data-at="${piece.at}">${html(q, p)}</span>`
+    }
     return piece.at === point ? `<strong>${html(q, p)}</strong>` : html(q, p)
+  }
+
+  const rows = $derived(quarters.map((pieces, q) => pieces.map((piece, p) => word(piece, q, p)).join(' ')))
+
+  /** Lights up the word being chanted. The words themselves stay in place, so that a focused word keeps its focus. */
+  function light(element: HTMLElement) {
+    if (!heard || rows.length === 0) return
+    const lit = [...element.querySelectorAll<HTMLElement>('[data-at]')].filter((each) => isHeard(Number(each.dataset.at)))
+    for (const each of lit) each.classList.add('heard')
+    return () => lit.forEach((each) => each.classList.remove('heard'))
   }
 
   /** One pair of listeners serves every word of the line. */
@@ -43,7 +61,7 @@
       const at = (event.target as Element).closest<HTMLElement>('[data-at]')?.dataset.at
       if (at === undefined) return
       event.preventDefault()
-      pick(Number(at))
+      tap(Number(at))
     }
     const onkeydown = (event: KeyboardEvent) => {
       if (event.key === 'Enter' || event.key === ' ') open(event)
@@ -51,19 +69,21 @@
     element.addEventListener('click', open)
     element.addEventListener('keydown', onkeydown)
   }
+  const tap = (at: number) => (onpick ? pick(at) : chanting.playFrom(line, at))
 </script>
 
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
 <p
-  {@attach onpick && listen}
+  {@attach (onpick || playable) && listen}
+  {@attach light}
   class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }}
   data-script={settings.script}
   lang={scripts[settings.script].lang}
 >
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
-      >{@html pieces.map((piece, p) => word(piece, q, p)).join(' ')}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+      >{@html rows[q]}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
     >
   {/each}
 </p>
@@ -73,10 +93,13 @@
   .line:not([data-script='roman']) { line-height: 1.95; }
   .quarter { display: inline-block; max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
   .line :global(.word) { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
+  /* Neither the green-blue of the reading marks nor the bar that shows which line is playing. The thick edge below it is
+     for people who do not see the colour. */
+  .line :global(.heard) { background: var(--heard); box-shadow: 0 0 0 0.12em var(--heard), 0 0.25em 0 0.06em var(--accent); }
   .line :global(.short) { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
   .line :global(.short:first-child) { text-align: start; }
   @media (hover: hover) {
-    .line :global(.word:hover) { background: var(--accent-wash); }
+    .line :global(.word:not(.heard):hover) { background: var(--accent-wash); }
   }
   @media (min-width: 60rem) {
     .line { font-size: calc(var(--line-size, 1.45rem) * 1.12 * var(--scale)); }
@@ -95,5 +118,6 @@
   .marked :global(.changed) { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   @media (forced-colors: active) {
     .marked :global(.changed) { outline: 1px solid; }
+    .line :global(.heard) { outline: 2px solid Highlight; }
   }
 </style>

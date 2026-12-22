@@ -1,11 +1,13 @@
 // Works out Ekadashi fasting days for one place. The rules are explained in docs/ekadashi.md.
 import * as Astronomy from 'astronomy-engine'
-import type { Ekadashi, Reason } from '../../app/ekadashi/calendar.ts'
+import type { Ekadashi, Reason, Window } from '../../app/ekadashi/calendar.ts'
 
 const MINUTE = 60_000
 const DAY = 86_400_000
 /** Arunodaya, the last part of the night: 4 ghatikas of 24 minutes. */
 const ARUNODAYA = 96 * MINUTE
+/** A shorter time than this for breaking a fast is passed over for the next one. */
+const SHORTEST = 10 * MINUTE
 
 const EKADASHI = 11
 const DVADASHI = 12
@@ -30,12 +32,12 @@ const NAMES: [string, string][] = [
 const EXTRA_MONTH_NAMES: [string, string] = ['Padminī', 'Paramā']
 
 /** Moon minus sun, in degrees from 0 to 360. Each tithi is 12 degrees. */
-const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
+export const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
 
 /** Tithi at an instant, counted within its half of the month, from 1 to 15. */
 export const tithiAt = (time: number) => (Math.floor(elongation(time) / 12) % 15) + 1
 
-function whenElongation(degrees: number, from: number, days: number): number {
+export function whenElongation(degrees: number, from: number, days: number): number {
   const found = Astronomy.SearchMoonPhase(degrees, new Date(from), days)
   if (!found) throw new Error(`The moon does not reach ${degrees} degrees within ${days} days of ${new Date(from).toISOString()}`)
   return found.date.getTime()
@@ -48,7 +50,7 @@ function ayanamsa(time: number): number {
 }
 
 /** Sidereal sign of the sun, 0 for Mesha to 11 for Mina. */
-function sunSign(time: number): number {
+export function sunSign(time: number): number {
   const longitude = Astronomy.SunPosition(new Date(time)).elon - ayanamsa(time)
   return Math.floor((((longitude % 360) + 360) % 360) / 30)
 }
@@ -65,8 +67,19 @@ export function lunarMonth(time: number): { index: number; extra: boolean } {
 export const localDate = (time: number, place: Place): string =>
   new Intl.DateTimeFormat('en-CA', { timeZone: place.timeZone, dateStyle: 'short' }).format(new Date(time))
 
+/** Local date and time to the minute, as YYYY-MM-DDTHH:MM. */
+const localTime = (time: number, place: Place): string =>
+  `${localDate(time, place)}T${new Intl.DateTimeFormat('en-GB', { timeZone: place.timeZone, timeStyle: 'short' }).format(new Date(time))}`
+
+export function sunsetAfter(time: number, place: Place): number {
+  const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
+  const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, -1, new Date(time), 2)
+  if (!found) throw new Error('No sunset')
+  return found.date.getTime()
+}
+
 /** First sunrise after an instant: upper edge of the sun, with refraction, level horizon. */
-function sunriseAfter(time: number, place: Place): number {
+export function sunriseAfter(time: number, place: Place): number {
   const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
   const shift = place.sunriseShift ?? 0
   const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, +1, new Date(time - shift), 2)
@@ -74,9 +87,10 @@ function sunriseAfter(time: number, place: Place): number {
   return found.date.getTime() + shift
 }
 
+/** Fasting days, each given by the instant of its sunrise. */
 interface Observance {
-  smarta: string
-  vaishnava: string
+  smarta: number
+  vaishnava: number
   reason?: Reason
 }
 
@@ -116,7 +130,35 @@ export function observe(begins: number, ends: number, place: Place): Observance 
     smarta = vaishnava = next
   }
 
-  return { smarta: localDate(smarta, place), vaishnava: localDate(vaishnava, place), reason }
+  return { smarta, vaishnava, reason }
+}
+
+/**
+ * When to break a fast: on the next day, after sunrise and after the first quarter of Dvadashi (Hari Vasara), and before
+ * Dvadashi ends if it lasts past sunrise. Vaishnavas have the first third of the daylight. Smartas have the first fifth,
+ * or the fourth fifth if the quarter ends too late for that, because midday is avoided. If neither fits, any time from
+ * the end of the quarter to sunset or the end of Dvadashi is given.
+ */
+function breakFast(fastSunrise: number, dvadashi: number, place: Place, tradition: 'smarta' | 'vaishnava'): Window {
+  const sunrise = sunriseAfter(fastSunrise + DAY / 2, place)
+  const sunset = sunsetAfter(sunrise, place)
+  const dvadashiEnds = whenElongation((Math.round(elongation(dvadashi) / 12) * 12 + 12) % 360, dvadashi + DAY / 2, 2)
+  const earliest = Math.max(sunrise, dvadashi + (dvadashiEnds - dvadashi) / 4)
+  const latest = dvadashiEnds > sunrise ? Math.min(dvadashiEnds, sunset) : sunset
+  const part = (share: number) => sunrise + (sunset - sunrise) * share
+
+  const windows = tradition === 'vaishnava' ? [[0, 1 / 3]] : [[0, 1 / 5], [3 / 5, 4 / 5]]
+  let chosen: [number, number] = [earliest, latest]
+  for (const [from, to] of windows) {
+    const start = Math.max(earliest, part(from!))
+    const end = Math.min(latest, part(to!))
+    if (end - start >= SHORTEST) {
+      chosen = [start, end]
+      break
+    }
+  }
+  // Rounded inwards, so that both times are inside the window.
+  return [localTime(Math.ceil(chosen[0] / MINUTE) * MINUTE, place), localTime(Math.floor(chosen[1] / MINUTE) * MINUTE, place)]
 }
 
 /**
@@ -126,7 +168,8 @@ export function observe(begins: number, ends: number, place: Place): Observance 
 function isClose(begins: number, ends: number, place: Place, chosen: Observance): boolean {
   return [-5, 5].some((minutes) => {
     const other = observe(begins, ends, { ...place, sunriseShift: minutes * MINUTE })
-    return other.smarta !== chosen.smarta || other.vaishnava !== chosen.vaishnava
+    const moved = (day: 'smarta' | 'vaishnava') => localDate(other[day], place) !== localDate(chosen[day], place)
+    return moved('smarta') || moved('vaishnava')
   })
 }
 
@@ -146,8 +189,12 @@ export function* ekadashis(firstYear: number, lastYear: number, place: Place): G
     const chosen = observe(begins, ends, place)
     yield {
       name: month.extra ? EXTRA_MONTH_NAMES[dark] : NAMES[month.index]![dark],
-      smarta: chosen.smarta,
-      vaishnava: chosen.vaishnava,
+      smarta: localDate(chosen.smarta, place),
+      vaishnava: localDate(chosen.vaishnava, place),
+      breakFast: {
+        smarta: breakFast(chosen.smarta, ends, place, 'smarta'),
+        vaishnava: breakFast(chosen.vaishnava, ends, place, 'vaishnava'),
+      },
       ...(chosen.reason && { reason: chosen.reason }),
       ...(isClose(begins, ends, place, chosen) && { close: true }),
     }
