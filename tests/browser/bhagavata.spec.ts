@@ -12,3 +12,9 @@ test('the Bhagavatam opens, turns from one book to the next and remembers the pl
   await page.goto('#/book/bhagavata')
   await expect(page.getByRole('link', { name: 'Continue: Book 2, chapter 1' })).toBeVisible()
 })
+
+test('reading page by page keeps the number of the book and of the chapter apart', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'one' })))
+  await page.goto('#/book/bhagavata/10/29')
+  await expect(page.getByText('Book 10, chapter 29 · Verse 1 of 48')).toBeVisible()
+})
