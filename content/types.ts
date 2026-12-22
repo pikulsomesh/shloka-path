@@ -92,3 +92,21 @@ export interface Commentary {
   /** The Vyākhyā that Sastry prints after it, mostly from Parāśara Bhaṭṭar. */
   vyakhya?: string
 }
+
+/**
+ * content/meanings/<language>/<text id>.json. In English it adds to the meanings above: whatever is already in a verse
+ * or a name stays there. It is loaded when somebody asks for it, so it does not slow the first visit.
+ */
+export interface Meanings {
+  /** By verse id. */
+  verses: Record<string, Meaning>
+  /** By the number of the name. */
+  names?: Record<string, Meaning>
+}
+
+export interface Meaning {
+  meaning?: string
+  explanation?: string
+  /** What is uncertain or disputed about this reading. */
+  uncertain?: string
+}
