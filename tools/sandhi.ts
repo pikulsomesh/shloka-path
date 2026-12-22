@@ -37,6 +37,7 @@ const IRREGULAR = [
   ['mārtāṇḍaḥ', 'aṃśumān', 'mārtāṇḍaaṃśumān', 'ḥ drops, and the two vowels stay apart to keep the metre (irregular)'],
   ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
+  ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
 ] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
