@@ -7658,89 +7658,222 @@
       "metre": "shikharini",
       "lines": [
         {
-          "printed": "kaṇāstvaddīptīnāṃ raviśaśikṛśānuprabhṛtayaḥ",
-          "easy": "kaṇāstvad-dīptīnāṃ ravi-śaśi-kṛśānu-prabhṛtayaḥ",
+          "printed": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ",
+          "easy": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabha-bhidaḥ",
           "words": [
             {
-              "form": "kaṇāḥ",
+              "form": "kirīṭam",
               "parts": [
-                "kaṇāḥ"
+                "kirīṭam"
               ],
               "at": [
                 0
               ],
-              "meaning": "sparks",
+              "meaning": "the crown",
               "confidence": "high"
             },
             {
-              "form": "tvaddīptīnām",
+              "form": "vairiñcam",
               "parts": [
-                "tvat",
-                "dīptīnām"
-              ],
-              "at": [
-                0
-              ],
-              "inside": [
-                "t before d becomes d"
-              ],
-              "join": "ḥ before t becomes s",
-              "meaning": "of your lights",
-              "confidence": "high"
-            },
-            {
-              "form": "raviśaśikṛśānuprabhṛtayaḥ",
-              "parts": [
-                "ravi",
-                "śaśi",
-                "kṛśānu",
-                "prabhṛtayaḥ"
+                "vairiñcam"
               ],
               "at": [
                 1
               ],
-              "join": "m before r becomes ṃ",
-              "meaning": "the sun, the moon, fire and the rest",
+              "join": "m before v becomes ṃ",
+              "meaning": "of Brahmā",
+              "confidence": "high"
+            },
+            {
+              "form": "parihara",
+              "parts": [
+                "parihara"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "avoid",
+              "confidence": "high"
+            },
+            {
+              "form": "puraḥ",
+              "parts": [
+                "puraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "kaiṭabhabhidaḥ",
+              "parts": [
+                "kaiṭabha",
+                "bhidaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of the slayer of Kaiṭabha, Viṣṇu",
               "confidence": "high"
             }
           ]
         },
         {
-          "printed": "paraṃ brahma kṣudraṃ tava niyatamānandakaṇikā",
-          "easy": "paraṃ brahma kṣudraṃ tava niyata-mānanda-kaṇikā",
+          "printed": "kaṭhore koṭīre skhalasi jahi jambhārimakuṭam",
+          "easy": "kaṭhore koṭīre skhalasi jahi jambhāri-makuṭam",
           "words": [
             {
-              "form": "param",
+              "form": "kaṭhore",
               "parts": [
-                "param"
+                "kaṭhore"
               ],
               "at": [
                 0
               ],
-              "meaning": "the highest",
+              "meaning": "on the hard",
               "confidence": "high"
             },
             {
-              "form": "brahma",
+              "form": "koṭīre",
               "parts": [
-                "brahma"
+                "koṭīre"
               ],
               "at": [
                 1
               ],
-              "join": "m before b becomes ṃ",
-              "meaning": "Brahman",
+              "meaning": "crown",
               "confidence": "high"
             },
             {
-              "form": "kṣudram",
+              "form": "skhalasi",
               "parts": [
-                "kṣudram"
+                "skhalasi"
               ],
               "at": [
                 2
               ],
-              "meaning": "small",
+              "meaning": "you stumble",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "leave aside",
+              "confidence": "high"
+            },
+            {
+              "form": "jambhārimakuṭam",
+              "parts": [
+                "jambha",
+                "ari",
+                "makuṭam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the crown of Indra, the enemy of Jambha",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "praṇamreṣveteṣu prasabhamupayātasya bhavanam",
+          "easy": "praṇamreṣve-teṣu prasabhamu-payātasya bhavanam",
+          "words": [
+            {
+              "form": "praṇamreṣu",
+              "parts": [
+                "praṇamreṣu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bowed low",
+              "confidence": "high"
+            },
+            {
+              "form": "eteṣu",
+              "parts": [
+                "eteṣu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "u + e becomes ve",
+              "meaning": "while these are",
+              "confidence": "high"
+            },
+            {
+              "form": "prasabham",
+              "parts": [
+                "prasabham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in haste",
+              "confidence": "high"
+            },
+            {
+              "form": "upayātasya",
+              "parts": [
+                "upayātasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of him who has come",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavanam",
+              "parts": [
+                "bhavanam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the house",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavasyābhyutthāne tava parijanoktirvijayate",
+          "easy": "bhavasyā-bhyutthāne tava parija-noktir-vijayate",
+          "words": [
+            {
+              "form": "bhavasya",
+              "parts": [
+                "bhavasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of Bhava, Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "abhyutthāne",
+              "parts": [
+                "abhyutthāne"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "at your rising to meet",
               "confidence": "high"
             },
             {
@@ -7749,189 +7882,36 @@
                 "tava"
               ],
               "at": [
-                3
-              ],
-              "join": "m before t becomes ṃ",
-              "meaning": "your",
-              "confidence": "high"
-            },
-            {
-              "form": "niyatam",
-              "parts": [
-                "niyatam"
-              ],
-              "at": [
-                4
-              ],
-              "meaning": "surely",
-              "confidence": "high"
-            },
-            {
-              "form": "ānandakaṇikā",
-              "parts": [
-                "ānanda",
-                "kaṇikā"
-              ],
-              "at": [
-                4
-              ],
-              "meaning": "a drop of joy",
-              "confidence": "high"
-            }
-          ]
-        },
-        {
-          "printed": "śivādi kṣityantaṃ trivalayatanoḥ sarvamudare",
-          "easy": "śivādi kṣityantaṃ trivalaya-tanoḥ sarva-mudare",
-          "words": [
-            {
-              "form": "śivādi",
-              "parts": [
-                "śiva",
-                "ādi"
-              ],
-              "at": [
-                0
-              ],
-              "inside": [
-                "a + ā becomes ā"
-              ],
-              "meaning": "beginning with Śiva",
-              "confidence": "high"
-            },
-            {
-              "form": "kṣityantam",
-              "parts": [
-                "kṣiti",
-                "antam"
-              ],
-              "at": [
                 1
-              ],
-              "inside": [
-                "i + a becomes ya"
-              ],
-              "meaning": "ending with earth",
-              "confidence": "high"
-            },
-            {
-              "form": "trivalayatanoḥ",
-              "parts": [
-                "trivalaya",
-                "tanoḥ"
-              ],
-              "at": [
-                2
-              ],
-              "join": "m before t becomes ṃ",
-              "meaning": "of you whose body has three folds",
-              "confidence": "high"
-            },
-            {
-              "form": "sarvam",
-              "parts": [
-                "sarvam"
-              ],
-              "at": [
-                3
-              ],
-              "meaning": "everything",
-              "confidence": "high"
-            },
-            {
-              "form": "udare",
-              "parts": [
-                "udare"
-              ],
-              "at": [
-                3
-              ],
-              "meaning": "in the belly",
-              "confidence": "high"
-            }
-          ]
-        },
-        {
-          "printed": "tavāste bhaktasya sphurasi hṛdi citraṃ bhagavati",
-          "easy": "tavāste bhaktasya sphurasi hṛdi citraṃ bhagavati",
-          "words": [
-            {
-              "form": "tava",
-              "parts": [
-                "tava"
-              ],
-              "at": [
-                0
               ],
               "meaning": "your",
               "confidence": "high"
             },
             {
-              "form": "āste",
+              "form": "parijanoktiḥ",
               "parts": [
-                "āste"
-              ],
-              "at": [
-                0
-              ],
-              "join": "a + ā becomes ā",
-              "meaning": "sits",
-              "confidence": "high"
-            },
-            {
-              "form": "bhaktasya",
-              "parts": [
-                "bhaktasya"
-              ],
-              "at": [
-                1
-              ],
-              "meaning": "of the one who loves you",
-              "confidence": "high"
-            },
-            {
-              "form": "sphurasi",
-              "parts": [
-                "sphurasi"
+                "parijana",
+                "uktiḥ"
               ],
               "at": [
                 2
               ],
-              "meaning": "you shine",
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the words of the attendants",
               "confidence": "high"
             },
             {
-              "form": "hṛdi",
+              "form": "vijayate",
               "parts": [
-                "hṛdi"
+                "vijayate"
               ],
               "at": [
-                3
+                2
               ],
-              "meaning": "in the heart",
-              "confidence": "high"
-            },
-            {
-              "form": "citram",
-              "parts": [
-                "citram"
-              ],
-              "at": [
-                4
-              ],
-              "meaning": "wonderful",
-              "confidence": "high"
-            },
-            {
-              "form": "bhagavati",
-              "parts": [
-                "bhagavati"
-              ],
-              "at": [
-                5
-              ],
-              "join": "m before bh becomes ṃ",
-              "meaning": "O Bhagavatī",
+              "join": "ḥ before v becomes r",
+              "meaning": "are victorious",
               "confidence": "high"
             }
           ]
@@ -7941,7 +7921,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "The moon, the sun, fire and the rest are sparks of your light. The highest Brahman is small, a drop of your joy. Everything from Śiva down to earth lies in your belly with its three folds. And yet, Bhagavatī, you shine in the heart of someone who loves you. How wonderful!",
+      "meaning": "“Keep clear of Brahmā’s crown in front of you! You are stumbling on the hard crown of Viṣṇu, the slayer of Kaiṭabha! Mind the crown of Indra!” While these gods lie bowed before you, Śiva has come home and you rise in haste to meet him, and these words of your attendants are victorious.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {

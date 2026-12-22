@@ -10768,12 +10768,64 @@
               "meaning": "who owns nothing",
               "confidence": "high"
             }
+          ]
+        },
+        {
+          "printed": "amareśo mahādevo viśvadevaḥ surārihā",
+          "easy": "amareśo mahādevo viśvadevaḥ surārihā",
+          "words": [
+            {
+              "form": "amareśaḥ",
+              "parts": [
+                "amareśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lord of the immortals",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādevaḥ",
+              "parts": [
+                "mahādevaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "the great god",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvadevaḥ",
+              "parts": [
+                "viśvadevaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "the god of all",
+              "confidence": "high"
+            },
+            {
+              "form": "surārihā",
+              "parts": [
+                "surārihā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the slayer of the enemies of the gods",
+              "confidence": "high"
+            }
           ],
           "variants": [
             {
               "reading": "amareśo mahāghoro viśvadevaḥ surārihā",
               "source": "Liṅga Purāṇa 1.65, Wikisource, revision 45878",
-              "note": "The second half of this verse is missing in the saved copy. The Liṅga Purāṇa’s version has this line in that place."
+              "note": "This line is missing in the saved copy of the Mahābhārata. It is printed here from the Bṛhatstotraratnākara, page 179 of the scan, revision 318800."
             }
           ]
         }
@@ -10782,7 +10834,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "In many ways; blamed; Śarva, the archer; who makes peace; who ends doubt; who owns nothing.",
+      "meaning": "In many ways; blamed; Śarva, the archer; who makes peace; who ends doubt; who owns nothing; the lord of the immortals; the great god; the god of all; the slayer of the enemies of the gods.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
