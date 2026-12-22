@@ -1,10 +1,12 @@
 <script lang="ts">
   import { tick } from 'svelte'
   import { progress } from '../progress/progress.svelte'
+  import AddToCalendar from './AddToCalendar.svelte'
+  import ChooseCity from './ChooseCity.svelte'
   import Dates from './Dates.svelte'
   import Reading from './Reading.svelte'
 
-  /** Nothing for the dates, or "read" for the reading. */
+  /** Nothing for the dates, "read" for the reading, "city" to choose a city, or "calendar" to add the dates to one. */
   let { rest }: { rest: string[] } = $props()
 
   const reading = $derived(rest[0] === 'read')
@@ -17,8 +19,8 @@
   })
 
   $effect(() => {
-    // The reading finds its own place.
-    if (!reading) tick().then(() => window.scrollTo(0, 0))
+    // Every other page opens at its top. The reading finds its own place.
+    if (rest[0] !== 'read') tick().then(() => window.scrollTo(0, 0))
   })
 </script>
 
@@ -28,7 +30,15 @@
     Reading finished. That makes {progress.readings} full {progress.readings === 1 ? 'reading' : 'readings'}.
   {/if}
 </p>
-{#if reading}<Reading onfinish={() => (finished = true)} />{:else}<Dates />{/if}
+{#if reading}
+  <Reading onfinish={() => (finished = true)} />
+{:else if rest[0] === 'city'}
+  <ChooseCity />
+{:else if rest[0] === 'calendar'}
+  <AddToCalendar />
+{:else}
+  <Dates />
+{/if}
 
 <style>
   p { margin: 0; color: var(--muted); }

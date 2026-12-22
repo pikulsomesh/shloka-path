@@ -33,6 +33,11 @@
   Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
 </p>
 <p>
+  The list of cities is shortened from <a href="https://www.geonames.org/">GeoNames</a>, under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Positions of the sun and moon come from
+  <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> by Don Cross (MIT).
+</p>
+<p>
   Typefaces: Gentium Plus by SIL International; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro
   Typeworks; Noto Serif Gujarati and Oriya by the Noto Project; and Gayathri by Swathanthra Malayalam Computing. All are under
   the SIL Open Font License.
