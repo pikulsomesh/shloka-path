@@ -104,12 +104,10 @@ test('Smarta days agree with a published calendar for cities in three other part
   }
 })
 
-test('days that go by a star agree with published calendars', () => {
-  for (const { source, place, days } of byStar) {
-    const years = days.map(([, day]) => Number(day.slice(0, 4)))
-    const list = [...festivals(Math.min(...years), Math.max(...years), place)]
-    for (const [id, day] of days) expect(daysOf(list, id, day.slice(0, 4), 'smarta'), `${id} in ${source}`).toEqual([day])
-  }
+test.each(byStar)('days that go by a star agree with $source ($place.timeZone, $place.latitude)', ({ place, days }) => {
+  const years = days.map(([, day]) => Number(day.slice(0, 4)))
+  const list = [...festivals(Math.min(...years), Math.max(...years), place)]
+  for (const [id, day] of days) expect(daysOf(list, id, day.slice(0, 4), 'smarta'), id).toEqual([day])
 })
 
 test('every festival is found from the far north to the far south', () => {
