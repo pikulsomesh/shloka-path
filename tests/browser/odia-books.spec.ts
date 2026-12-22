@@ -1,0 +1,43 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
+
+test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit, and can be changed', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'tamil', pages: 'scroll' })))
+  await page.goto('#/book/lakshmi-purana/1/1')
+  const first = page.locator('#block-0')
+  await expect(first).toContainText('ନମସ୍ତେ କମଳା ମାଗୋ ସାଗର ଦୁଲ୍ଲଣୀ ।')
+  await expect(first.locator('.plain').first()).toHaveAttribute('lang', 'or')
+  await expect(page.getByText('Odia', { exact: true })).toBeVisible()
+  await expect(page.getByLabel('Change script')).toHaveCount(0)
+
+  await page.getByLabel('Letters').selectOption('roman')
+  await expect(first).toContainText('namaste kamaḷā māgo sāgara dullaṇī ।')
+  await expect(first.locator('.plain').first()).toHaveAttribute('lang', 'or-Latn')
+  await page.reload()
+  await expect(first).toContainText('namaste kamaḷā')
+  await page.getByLabel('Letters').selectOption('devanagari')
+  await expect(first).toContainText('नमस्ते कमळा मागो')
+
+  // The choices about Sanskrit spelling would change nothing here.
+  await page.getByRole('button', { name: 'Display' }).click()
+  await expect(page.getByText('Verse size')).toBeVisible()
+  await expect(page.getByText(/Reading marks/)).toHaveCount(0)
+})
+
+test('the pages of the Odia books have no accessibility faults and fit the screen', async ({ page }) => {
+  for (const path of ['lakshmi-purana', 'lakshmi-purana/1/1', 'odia-bhagabata', 'odia-bhagabata/1/1', 'salabega', 'salabega/1/9']) {
+    await page.goto(`#/book/${path}`)
+    await expect(page.getByText('Odia', { exact: true })).toBeVisible()
+    await expect(page.getByText(/^Loading/)).toHaveCount(0)
+    expect((await new AxeBuilder({ page }).analyze()).violations.map(({ id, nodes }) => [id, nodes[0]?.html])).toEqual([])
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  }
+})
+
+test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) => {
+  await page.goto('#/book/odia-bhagabata/10/1')
+  await expect(page.locator('#block-0')).toBeVisible()
+  await page.getByRole('link', { name: /Chapter 2/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
+})

@@ -1,4 +1,5 @@
 import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
+import { versesOf, type Outline } from './chapters'
 import { t } from './labels'
 
 export interface Section {
@@ -19,17 +20,21 @@ export interface Text extends TextInfo {
 
 const infos = import.meta.glob<TextInfo>('../../content/texts/*/text.json', { eager: true, import: 'default' })
 const parts = import.meta.glob<Part>(
-  ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json'],
+  ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json', '!../../content/texts/*/*-chapter.json'],
   { eager: true, import: 'default' },
 )
+
+const outlines = import.meta.glob<Outline>('../../content/texts/*/*-chapter.json', { eager: true, import: 'default', query: '?outline' })
+const chapters = import.meta.glob<Part>('../../content/texts/*/*-chapter.json', { import: 'default' })
 
 /** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
 export const texts: Text[] = Object.entries(infos)
   .map(([path, info]) => {
     const folder = path.slice(0, path.lastIndexOf('/') + 1)
     const sections: Section[] = []
-    for (const file of Object.keys(parts).filter((name) => name.startsWith(folder)).sort()) {
-      const part = parts[file]!
+    for (const file of [...Object.keys(parts), ...Object.keys(outlines)].filter((name) => name.startsWith(folder)).sort()) {
+      const outline = outlines[file]
+      const part = outline ? { ...outline, verses: versesOf(outline, chapters[file]!) } : parts[file]!
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
       else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })
@@ -62,6 +67,7 @@ const nameOfWord = new Map<Word, Name>()
 const textOfName = new Map<Name, string>()
 for (const text of texts) {
   const list = namesOf(text.id)
+  if (list.length === 0) continue
   for (const name of list) textOfName.set(name, text.id)
   for (const verse of text.verses)
     for (const line of verse.lines)
@@ -93,8 +99,14 @@ export async function commentaryOn(name: Name): Promise<Commentary> {
   }
 }
 
+/** The number of a verse. In a book of chapters it is "2.47", because each chapter counts from 1. */
+const numberIn = (verse: Verse, section: Section): string => {
+  const chapter = /^chapter-(\d+)$/.exec(section.id)?.[1]
+  return chapter ? `${chapter}.${verse.number}` : `${verse.number}`
+}
+
 /** "Verse 7", or the section title for a verse with no number. */
-export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${verse.number}` : section.title)
+export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${numberIn(verse, section)}` : section.title)
 
 const ISSUES = 'https://github.com/pikulsomesh/shloka-path/issues/new'
 

@@ -61,7 +61,7 @@
 <p class="end"><a class="back" href="#/read">All books</a> <a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
 
 <style>
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
   h2 { margin-bottom: 0.25rem; }
   ol { list-style: none; margin: 0; padding: 0; }
   li { border-bottom: 1px solid var(--line); }

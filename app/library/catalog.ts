@@ -5,7 +5,7 @@ import { t } from '../lib/labels'
 import { texts, type Text } from '../lib/text'
 import { soundOf } from '../player/catalog'
 import { catalog } from '../player/source'
-import { textWords } from '../reader/pages'
+import { bookWords, textWords } from '../reader/pages'
 import { kindOf, type Filing } from './filing'
 
 /** The ways to use a book. The key is also the page it opens. */
@@ -73,7 +73,7 @@ function fromLongBook({ id: own, division, title, about, language, chapters, byt
     get title() { return t(title) },
     name: title,
     about,
-    words: own,
+    words: `${own}, ${bookWords[division ? `${own}/${division}` : own] ?? ''}`,
     language: language as TextLanguage,
     size: Math.round(bytes / BYTES_IN_VERSE),
     chapters,

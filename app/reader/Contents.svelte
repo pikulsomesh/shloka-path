@@ -31,7 +31,7 @@
       </li>
     {/each}
   </ul>
-  <p><a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
+  <p><a class="go" href="#/download/{text.id}">Download or print</a></p>
 {/snippet}
 
 {#if beside}

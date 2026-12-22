@@ -16,8 +16,9 @@ Updated 2026-12-22 (UTC), from the live site at version 5d9cfb4, which is pull r
 ## Next
 
 - **Audio (M3), in pull request 34:** a computer voice for the Viṣṇu Sahasranāma and its closing stotrams, a sign-in button on every page, and the birth star. All of the voice is unreviewed. Lines whose clip failed its check are passed over, and the other texts have no chanting yet.
-- **The release after that:** the app in Hindi and Odia, a shelf of books, page-by-page reading and a wider search.
-- **Speech checking (M5):** a hidden trial page only. It goes no further until the accuracy is measured and Prof. Prathosh agrees.
+- **This release:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
+- **The release after that:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
+- **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
 
 ## Unreviewed
 

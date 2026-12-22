@@ -16,6 +16,9 @@ const SECTIONS_APART = new Set(['gita', 'prayers'])
 /** Verses whose first half is missing from the open copy, so how they begin cannot be shown. */
 export const BEGINNING_MISSING = ['lsn-closing-76', 'lsn-closing-77']
 
+/** Verses that end in the same line as another verse of their text. What comes next is only clear with the line before it. */
+export const SAME_ENDING = ['gita-2-58', 'gita-2-68', 'gita-3-23', 'gita-4-11']
+
 function areJoined(text: Text, from: Verse, to: Verse): boolean {
   if (from.metre === 'prose' || to.metre === 'prose' || BEGINNING_MISSING.includes(to.id)) return false
   if (from.section !== to.section) return !SECTIONS_APART.has(text.id)

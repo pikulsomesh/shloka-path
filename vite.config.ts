@@ -2,6 +2,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vitest/config'
 import { lookUpLabels } from './tools/labels/plugin.ts'
 import { packBooks } from './tools/books/pack.ts'
+import { outlines } from './tools/outlines.ts'
 import { splitNames } from './tools/split-names.ts'
 
 packBooks()
@@ -11,10 +12,11 @@ const base = '/shloka-path/'
 
 export default defineConfig({
   base,
-  plugins: [splitNames(), lookUpLabels(), svelte()],
+  plugins: [splitNames(), outlines(), lookUpLabels(), svelte()],
   define: {
     __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
   },
+  optimizeDeps: { exclude: ['harfbuzzjs'] }, // It finds its .wasm file beside itself.
   build: {
     target: 'es2022',
     assetsInlineLimit: 0,
@@ -32,5 +34,5 @@ export default defineConfig({
       },
     },
   },
-  test: { include: ['tests/unit/**/*.test.ts'] },
+  test: { include: ['tests/unit/**/*.test.ts'], setupFiles: ['tests/unit/setup.ts'] },
 })

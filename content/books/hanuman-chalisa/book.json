@@ -1,0 +1,29 @@
+{
+  "id": "hanuman-chalisa",
+  "title": "Hanumān Chālīsā",
+  "about": "Forty verses to Hanumān by Tulsīdās, with a dohā before and after, in Awadhi",
+  "order": 30,
+  "language": "awa",
+  "script": "devanagari",
+  "source": "The open package hindu-devotional-texts 0.8.0 by Ishank Gupta and contributors, compared with public copies",
+  "licence": "The hymn is old and free to use. The typed copy: MIT. Meanings: CC BY-SA 4.0",
+  "edition": "The wording commonly recited today, traditionally ascribed to Tulsīdās. No old printed edition was used, and spellings differ from book to book.",
+  "gaps": [
+    "A few spellings were corrected where the typed copy had slips, such as रुप for रूप.",
+    "Verse 6 is also read “शंकर स्वयं केसरीनंदन”, Śiva himself, where this copy has “शंकर सुवन”, son of Śiva.",
+    "Verse 27 is also read “सब पर राम राज फिर ताजा”, and verse 32 “सादर रहो रघुपति के दासा”. Rāmabhadrācārya prefers these and “स्वयं” in verse 6."
+  ],
+  "state": "Every verse has a meaning in English, written by Claude and not yet reviewed. The language is Awadhi, so the marks for Sanskrit sound changes are not shown.",
+  "divisions": [
+    {
+      "id": "1",
+      "title": "Hanumān Chālīsā",
+      "chapters": [
+        {
+          "id": "1",
+          "name": "Hanumān Chālīsā"
+        }
+      ]
+    }
+  ]
+}

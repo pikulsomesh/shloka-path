@@ -34,9 +34,10 @@
   compared with copies by V. Sadagopan and <a class="within" href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
 <p>
-  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a class="within" href="https://github.com/gita/gita">gita/gita</a>, which is
-  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
-  yet.
+  The Sanskrit of the Bhagavad Gītā comes from <a class="within" href="https://github.com/gita/gita">gita/gita</a>, which is in the public
+  domain. The word breaks of sixteen chapters were worked out with the help of the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app by Claude and have not been checked by a person yet.
 </p>
 <p>
   The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
@@ -64,6 +65,73 @@
   word breaks and meanings.
 </p>
 <p>
+  The <a class="within" href="#/book/ramayana">Rāmāyaṇa</a> is from
+  <a class="within" href="https://sa.wikisource.org/wiki/वाल्मीकिरामायणम्">Sanskrit Wikisource</a>, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
+  we also joined words that the source prints apart, with help from the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The word breaks of the Rāmāyaṇa come from the same
+  corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
+</p>
+<p>
+  The complete Padma Purāṇa was typed by the volunteers of
+  <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings of 25 chapters.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The complete Śrīmad Bhāgavatam was typed by the volunteers of
+  <a class="within" href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The Mahābhārata is the Kumbakonam edition of T. R. Krishnacharya and T. R. Vyasacharya (Bombay, 1906 to 1910). Shrinivasa
+  Varakhedi and his team made the e-text, and Dominik Wujastyk and Patrick Mc Allister prepared it for
+  <a class="within" href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
+  signs and verse numbers regular, and left out the footnotes. Our version is shared under the same licence.
+</p>
+<p>
+  The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
+  the volunteers of <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
+</p>
+<p>
+  The Lakṣmī Purāṇa and the Odia Bhāgabata, both in Odia, were typed by the volunteers of
+  <a class="within" href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
+  (<a class="within" href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings, and those of the Bhāgabata, book by book.
+</p>
+<p>
+  The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
+  Rāmcharitmānas and most of its English meanings are from the package
+  <a class="within" href="https://www.npmjs.com/package/hindu-devotional-texts">hindu-devotional-texts</a> (MIT). The rest of the
+  Rāmcharitmānas is from <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. The closing
+  verses of three sections are from <a class="within" href="https://hi.wikisource.org/wiki/विषयसूची:रामचरितमानस.pdf">Hindi Wikisource</a>
+  (<a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Our copy of the poem is shared under the
+  same licence, the <a class="within" href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Claude wrote the
+  meanings of the Chālīsā and the missing ones of the Rāmcharitmānas. No person has checked them yet.
+</p>
+<p>
+  The songs of Sālabega, also in Odia, were typed by the volunteers of
+  <a class="within" href="https://or.wikisource.org/wiki/ଲେଖକ:ସାଲବେଗ">Odia Wikisource</a> and are shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular and wrote
+  the English meanings.
+</p>
+<p>
+  The Vedic hymns, the peace chants and the Īśa, Kena, Kaṭha and Gaṇapati Upaniṣads are from <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a>,
+  shared under <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and wrote the
+  meanings. To check them we compared them with the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and with
+  <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
@@ -75,7 +143,7 @@
 
 <h2>This app</h2>
 <p>
-  The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0.
+  The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0, except where this page names another licence.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
 <p>
