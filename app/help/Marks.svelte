@@ -10,7 +10,7 @@
 </script>
 
 <div data-script={settings.script}>
-  <p>Every verse can be shown in three ways. While you read, “Aa” switches between the first two, and “Word by word” below the verse is the third.</p>
+  <p>Every verse can be shown in three ways. While you read, the gear switches between the first two, and “Word by word” below the verse is the third.</p>
   <dl class="views">
     {#each views as { title, text, about } (title)}
       <div>
@@ -47,7 +47,7 @@
       <dd>The end of a line, and the end of a verse. Breathe here.</dd>
     </div>
   </dl>
-  <p><a class="go" href="#/settings">Turn the underlines and shading on or off</a></p>
+  <p><a class="go" href="#/settings/marks">Turn the underlines and shading on or off</a></p>
 </div>
 
 <style>

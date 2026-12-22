@@ -1,16 +1,14 @@
 import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
-import { settings, show } from '../lib/settings.svelte'
+import { APP, linkTo } from '../lib/preset'
+import { showIn } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
 import { findVerse, nameOf, namesOf, pageOfName, texts, verseTitle } from '../lib/text'
-import { languages } from '../meanings/languages'
+import { languages, type Language } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
 import { markLine, soundsBefore } from '../reader/marks'
 import { t } from '../lib/labels'
-
-/** The public address of the app. A shared verse links to it, wherever it was shared from. */
-const APP = 'https://pikulsomesh.github.io/shloka-path/'
 
 export interface Subject {
   /** What the entry is kept under: see AllKept. */
@@ -59,14 +57,16 @@ function findName(id: string): Subject | undefined {
 export interface Options {
   breaks: boolean
   meaning: boolean
+  /** What the person who gets it reads. The link opens the app in the same way. */
   script: Script
+  language: Language
 }
 
 /** What goes on the picture and into the text. The learner's own note is never part of it. */
 export interface Share {
   title: string
   speaker?: string
-  /** The verse in the learner's script, one entry for each printed line, split into quarters. */
+  /** The verse in the chosen script, one entry for each printed line, split into quarters. */
   lines: string[][]
   /** The parts of a name, joined by plus signs. */
   parts?: string
@@ -91,7 +91,8 @@ function nameBy({ meaningSource }: Name): string {
 }
 const verseBy = ({ meaningSource }: Verse) => (meaningSource === 'open data' ? OPEN_DATA : OURS)
 
-export function toShare({ title, href, verse, licence, name }: Subject, { breaks, meaning, script }: Options): Share {
+export function toShare({ title, href, verse, licence, name }: Subject, { breaks, meaning, script, language }: Options): Share {
+  const show = (roman: string, before?: string) => showIn(script, roman, before)
   const view = breaks ? 'easy' : 'printed'
   const words = name ? [name.word] : verse.lines.flatMap((line) => line.words)
   const listed = !name && !verse.meaning
@@ -99,9 +100,9 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
   const parts = name && breaks && name.word.parts.length > 1 ? name.word.parts.map((part) => show(part)).join(' + ') : undefined
 
   let translated = false
-  /** In the language the learner chose, or in English where there is no translation. */
+  /** In the chosen language, or in English where there is no translation. */
   const inLanguage = (source: Source, english: string) => {
-    const text = translate(source, english)
+    const text = translate(source, english, language)
     if (text) translated = true
     return text ?? english
   }
@@ -112,7 +113,7 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     const english = nameOf(word)?.meaning ?? word.meaning
     return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []
   }) : []
-  const translator = translated ? t`. ${t(languages[settings.meanings].name)} translation by ${OURS}` : ''
+  const translator = translated ? t`. ${t(languages[language].name)} translation by ${OURS}` : ''
 
   const by = [...new Set(sources)].join('; ')
 
@@ -134,7 +135,7 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     words: meaning ? list : [],
     ...(sources.length && { by: (words.length > 1 && listed ? t`Meanings by ${by}` : t`Meaning by ${by}`) + translator }),
     licence,
-    link: APP + href,
+    link: linkTo(href, { language, script }),
   }
 }
 

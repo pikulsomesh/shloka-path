@@ -58,7 +58,7 @@
   .back { margin: 0 0 0.25rem; }
   h2 { margin-bottom: 0.75rem; }
   label { display: block; margin-bottom: 0.4rem; }
-  select { width: 100%; max-width: 40rem; min-height: 2.75rem; margin-bottom: 1.25rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; max-width: 40rem; margin-bottom: 1.25rem; }
   details { border-top: 1px solid var(--line); max-width: 40rem; }
   details:last-of-type { border-bottom: 1px solid var(--line); }
   summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.25rem; cursor: pointer; }

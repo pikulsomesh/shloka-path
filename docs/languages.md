@@ -4,11 +4,21 @@ English is the language of the app. A reader can put the menus, buttons, help an
 
 ## What the reader sees
 
-- One choice, **Language**, in Settings and under "Aa". It sets the language of the meanings, in nine languages.
+- One choice, **Language**, in Settings, behind the gear of a reading page, and under the globe at the top. It sets the language of the meanings, in nine languages.
+- A script that belongs to one language brings the meanings in that language, and leaves the menus as they are. Roman and Devanagari are used for all Sanskrit, so with them the meanings go back to English. This stops once the reader chooses another language, or chooses English beside such a script. The rule is in `app/lib/settings.svelte.ts`.
 - For Hindi and Odia there is a tick below it, **Menus and buttons too**, on at first.
 - Somebody who chose Hindi or Odia when the choice was only for meanings keeps English menus until they tick it.
-- Somebody whose browser asks for Hindi or Odia is offered it once on Today, in that language. The app never changes its language by itself.
+- "Aa" at the top of every page, and in the bar of every reading page, opens one panel for both choices (`app/lib/LanguageLetters.svelte`). Choosing a language also puts the verses in its letters, unless the reader has chosen other letters by hand (`scriptFrom` in the settings). If the browser asks for one of the other languages, its name stands beside "Aa" until a language is chosen.
 - A label with no translation is shown in English.
+
+## Links that set the language
+
+A link such as `https://pikulsomesh.github.io/shloka-path/?language=or&script=odia#/today` opens the app in a language and script. Both are optional, and an unknown value is ignored. The values are the codes in `app/meanings/languages.ts` and `app/lib/scripts.ts`. A link's script does not bring its language along.
+
+- `app/lib/preset.ts` reads and writes these links. Use `linkTo` for any new thing to share, with `app/share/ShareLink.svelte` as its button.
+- `followLink` in `app/lib/settings.svelte.ts` applies one. For a new reader the choices are saved on the device, and stay out of what syncs until the reader makes a choice. If they sign in and the account has a language or script, the account's are used.
+- Somebody who has been here before gets a bar (`app/share/FromLink.svelte`) to keep the link's choice or go back. Until then `link.own` holds their own choices, and these are what is saved and synced.
+- Always change the language, script or menus through `chooseLanguage`, `chooseScript` and `chooseMenus`. A value set directly on `settings` is lost while a link's choice is shown.
 
 ## How it works
 
@@ -33,7 +43,7 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 
 1. Translate the list from `node tools/labels.ts todo bn`, and put it in with `add bn`. The app finds the new file by itself.
 2. Look at every screen at 320 pixels wide. The menu entries must stay on one row.
-3. Add the language to the offer in `app/meanings/LanguageOffer.svelte`, to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
+3. Add the language to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
 
 ## What stays in English
 

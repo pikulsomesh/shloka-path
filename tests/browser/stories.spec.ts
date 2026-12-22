@@ -41,7 +41,7 @@ test('a verse can be explained in short, in full or simply, and the choice is re
 
 test('a story follows the chosen language', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Language').selectOption('ta')
+  await page.getByLabel('Language', { exact: true }).selectOption('ta')
   await page.goto('./#/stories')
   await expect(page.locator('main li strong [lang=ta]')).toHaveCount(45)
   await page.goto('./#/stories/fish')

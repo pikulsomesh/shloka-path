@@ -2,7 +2,6 @@
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { holdInView } from '../lib/scroll'
   import { settings, show } from '../lib/settings.svelte'
   import { texts, verseTitle } from '../lib/text'
@@ -41,7 +40,7 @@
 
 <div class="row">
   <Choice label="View" hideLabel options={views} bind:value={settings.view} />
-  <span class="tools"><ScriptButton /><DisplayButton /></span>
+  <span class="tools"><DisplayButton /></span>
 </div>
 
 {#each sections as section (section.id)}
@@ -75,7 +74,6 @@
   .row { display: flex; align-items: center; justify-content: space-between; }
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   .tools { display: flex; flex: none; }
-  .tools :global(.script) { min-width: 2.25rem; }
   h2 { margin-bottom: 0.75rem; scroll-margin-top: 1rem; }
   details { max-width: 40rem; margin-bottom: 1rem; }
   summary { min-height: 2.75rem; padding: 0.6rem 0; color: var(--accent); cursor: pointer; }

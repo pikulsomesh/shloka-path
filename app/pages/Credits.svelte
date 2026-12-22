@@ -205,12 +205,11 @@
 
 <h2>Privacy</h2>
 <p>
-  The app has no analytics and no tracking. What you do in it stays on your device, unless you turn on sync in
-  <a class="within" href="#/settings">Settings</a>.
+  The app has no analytics and no tracking. What you do in it stays on your device, unless you sign in.
 </p>
 <p>
-  With sync on, you sign in with Google, and your practice history, favourites, playlists, reading places and settings are also kept in this app’s Google Firebase
+  You sign in with Google, and then your practice history, favourites, playlists, reading places and settings are also kept in this app’s Google Firebase
   project. Other learners can’t open them. The person who runs the app could, because they manage that project. Your email
-  address is kept by the sign-in service and is not copied into your progress. Deleting your account in Settings removes
+  address is kept by the sign-in service and is not copied into your progress. Deleting your account, in the panel that opens from the top of the page, removes
   all of it.
 </p>

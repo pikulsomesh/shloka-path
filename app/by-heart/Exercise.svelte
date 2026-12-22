@@ -1,7 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import type { Verse } from '../../content/types'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { sharedPlayer } from '../player/player.svelte'
   import { recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
@@ -39,7 +38,7 @@
 </script>
 
 <p class="back"><a href="#/by-heart">Learn by heart</a></p>
-<div class="head"><h1>{titleOf(verse)}</h1><ScriptButton /></div>
+<h1>{titleOf(verse)}</h1>
 {#if !verse.number || levelOf(verse)?.number}<p class="level">{levelOf(verse)?.title}</p>{/if}
 
 {#if saved}
@@ -60,7 +59,6 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .level { margin: 0; color: var(--muted); }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .player { margin: 1.25rem 0; }

@@ -3,7 +3,6 @@
   import Choice from '../lib/Choice.svelte'
   import { t } from '../lib/labels'
   import { dandaAfter } from '../lib/metre'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import Meaning from '../meanings/Meaning.svelte'
@@ -46,7 +45,7 @@
 </script>
 
 <p class="back"><a href="#/japa">Japa</a></p>
-<div class="top"><h1>Quiet sitting</h1><ScriptButton /></div>
+<h1>Quiet sitting</h1>
 <p>Read or say the verse, then sit in silence. A soft bell rings at the start and at the end.</p>
 
 <section class="card" bind:this={card} tabindex="-1" aria-label="Meditation verse">
@@ -86,7 +85,6 @@
 </details>
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
   section { outline: none; --line-size: 1.45rem; }
   .quiet { color: var(--muted); }

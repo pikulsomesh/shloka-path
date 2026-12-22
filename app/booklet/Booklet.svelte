@@ -145,7 +145,7 @@
 <style>
   .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem 2rem; align-items: start; margin: 1.25rem 0; }
   label { display: grid; gap: 0.4rem; }
-  select { width: 100%; min-height: 2.75rem; padding: 0 0.9rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); }
+  select { width: 100%; }
   .quiet { color: var(--muted); }
   @media print {
     .choose { display: none; }

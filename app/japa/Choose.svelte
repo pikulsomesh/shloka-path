@@ -4,7 +4,6 @@
   import { onMount, tick, untrack } from 'svelte'
   import { nameOfDay } from '../daily/name'
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
@@ -82,7 +81,7 @@
 
 <svelte:window onstorage={() => japa.refresh()} />
 
-<div class="top"><h1>Japa</h1><ScriptButton /></div>
+<h1>Japa</h1>
 <p>Repeat a name or a line {BEADS} times. Tap anywhere on the counting screen each time you say it.</p>
 
 <section class="card" bind:this={chosen} tabindex="-1" aria-label="What you repeat">
@@ -130,7 +129,6 @@
 <p class="quiet">Finished rounds are part of your progress and count as a day of practice. A round you have not finished stays on this device.</p>
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; }
   section { outline: none; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }

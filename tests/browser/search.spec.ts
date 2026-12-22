@@ -30,7 +30,7 @@ test('a number and Enter jump to the verse, also a second time', async ({ page }
 
 test('results follow the chosen script', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
+  await page.getByLabel('Letters of the verses').selectOption('devanagari')
   await page.goto('./#/read/text/vsn')
   await page.getByRole('searchbox').fill('विष्णु')
   await expect(page.getByRole('search').getByRole('listitem').first()).toContainText('विष्णुः')

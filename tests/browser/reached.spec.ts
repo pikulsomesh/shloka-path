@@ -1,10 +1,11 @@
 import { expect, test, type Page } from '@playwright/test'
+import { pick } from './letters'
 
 type Event = { day: string; kind: string; [field: string]: unknown }
 
 /** Brings in a practice history the way a learner would, from a file. */
 async function withHistory(page: Page, events: Event[]) {
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   const file = {
     format: 'shloka-path-progress', version: 1, clearedAt: 0, settings: {},
     events: events.map((event, i) => ({ id: `e${i}`, at: Date.parse(`${event.day}T08:00:00`) + i, ...event })),
@@ -61,7 +62,7 @@ test('the page fits a narrow phone in Odia', async ({ page }) => {
     { day: '2026-12-01', kind: 'japa', item: 'vsn-dhyana-2-refrain/line-1', beads: 108 },
   ])
   await page.setViewportSize({ width: 320, height: 640 })
-  await page.getByRole('combobox', { name: 'Language', exact: true }).selectOption('or')
+  await pick(page, page.getByRole('banner'), { language: 'ଓଡ଼ିଆ' })
   await page.goto('./#/progress')
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
   await expect(page.getByRole('heading', { level: 1 })).not.toHaveText('How far you have come')

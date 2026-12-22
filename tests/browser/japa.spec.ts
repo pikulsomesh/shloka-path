@@ -79,7 +79,7 @@ test('another name can be found and chosen, and each keeps its own count', async
 
 test('Delete my data removes japa counts too', async ({ page }) => {
   await withCounts(page, { 'vsn-names-7/58': 40 })
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

@@ -3,7 +3,8 @@
   import { canChant } from '../device-voice/can-chant'
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { frame } from '../lib/frame.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { holdInView } from '../lib/scroll'
@@ -53,6 +54,10 @@
   const bookLanguage = $derived(index?.language ?? 'sa')
   const inOdia = $derived(bookLanguage === 'or')
   const letters = $derived(odiaLetters[odia.letters])
+  $effect.pre(() => {
+    frame.script = !inOdia
+    return () => (frame.script = true)
+  })
   $effect.pre(() => {
     if (inOdia && odia.letters === 'odia') useScriptFont('odia')
   })
@@ -168,9 +173,8 @@
   </nav>
 {/snippet}
 
-{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}{/snippet}
+{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<AaButton />{/if}{/snippet}
 
-{#snippet nothing()}{/snippet}
 
 {#snippet intro(entry: IndexedChapter)}
   {#if bookLanguage !== 'sa'}
@@ -227,8 +231,8 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
-    {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
+    {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
       <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
@@ -288,6 +292,5 @@
   }
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .letters { margin: 1.25rem 0; }
   @media print { .tools, nav { display: none; } }
 </style>

@@ -38,7 +38,7 @@ async function deleteAll(page: Page) {
 }
 
 test('deleting everything also deletes a voice that was recorded in another tab', async ({ page }) => {
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await expect(page.getByRole('button', { name: 'Delete my data' })).toBeVisible()
   await put(page, 'shloka-path-voices', { voices: { keyPath: 'id' }, takes: { keyPath: 'key' }, sounds: {} }, 'voices', { id: 'v', name: 'Grandmother' })
   await deleteAll(page)
@@ -46,7 +46,7 @@ test('deleting everything also deletes a voice that was recorded in another tab'
 })
 
 test('deleting everything also deletes the recordings and results of the speech trial', async ({ page }) => {
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await put(page, 'shloka-path-speech', { takes: { keyPath: 'id' } }, 'takes', { id: 'line-1', savedAt: 1, seconds: 1 })
   await page.evaluate(() => localStorage.setItem('shloka-path-speech-trial', '{"keep":true,"takes":{}}'))
   await deleteAll(page)
@@ -59,9 +59,12 @@ test('the chosen city is forgotten at once', async ({ page }) => {
   await page.getByLabel('City').fill('new del')
   await page.getByRole('button', { name: 'New Delhi' }).click()
   await expect(page.getByRole('heading', { name: 'Dates for New Delhi' })).toBeVisible({ timeout: 20_000 })
-  await page.getByRole('link', { name: 'Settings' }).click()
+  await page.goto('./#/settings/device')
   await expect(page.getByRole('main')).toContainText('New Delhi')
+  await page.goto('./#/settings/data')
   await deleteAll(page)
+  await page.goto('./#/settings/device')
+  await expect(page.getByRole('main')).toContainText('Dallas')
   await expect(page.getByRole('main')).not.toContainText('New Delhi')
   await page.goto('./#/ekadashi')
   await expect(page.getByRole('heading', { name: 'Dates for Dallas' })).toBeVisible()

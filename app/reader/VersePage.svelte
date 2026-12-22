@@ -4,7 +4,6 @@
   import { arrow } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
@@ -63,7 +62,7 @@
   <h1>{title}</h1>
   <span class="tools"><a class="record" href="#/voice/{verse.id}" aria-label="Record this verse in a voice you know">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" /></svg>
-    </a><ScriptButton /><DisplayButton /></span>
+    </a><DisplayButton /></span>
 </div>
 <div class="about">
   {#if verse.song}<span class="song">Song {verse.song}</span>{/if}

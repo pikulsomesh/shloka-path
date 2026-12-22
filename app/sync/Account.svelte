@@ -3,9 +3,6 @@
   import '../progress/buttons.css'
   import { syncing } from './sync.svelte'
 
-  /** Deleting is offered only in Settings, where there is room to explain it. */
-  let { canDelete = false }: { canDelete?: boolean } = $props()
-
   let asking = $state(false)
 
   const time = (at: Date | number) => writeTime(at, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }, [])
@@ -34,7 +31,7 @@
     <div class="actions">
       <button type="button" class="progress-button" onclick={syncing.syncNow} disabled={syncing.busy}>Sync now</button>
       <button type="button" class="progress-button" onclick={() => syncing.signOut()} disabled={syncing.busy}>Sign out</button>
-      {#if canDelete}<button type="button" class="progress-button" onclick={() => (asking = true)} disabled={syncing.busy}>Delete my account</button>{/if}
+      <button type="button" class="progress-button" onclick={() => (asking = true)} disabled={syncing.busy}>Delete my account</button>
     </div>
   {/if}
 {:else if syncing.state === 'deleting'}

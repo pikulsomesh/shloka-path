@@ -1,6 +1,5 @@
 <script lang="ts">
   import { dandaAfter } from '../lib/metre'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse } from '../lib/text'
   import type { Rating } from '../progress/format'
@@ -69,7 +68,7 @@
 </script>
 
 <p class="back"><a href="#/what-next">What comes next?</a></p>
-<div class="head"><h1>After {titleOf(from)}</h1><ScriptButton /></div>
+<h1>After {titleOf(from)}</h1>
 {#if from.number}<p class="level">{levelOf(from)?.title}</p>{/if}
 
 <p class="message" role="status">
@@ -103,7 +102,6 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .level { margin: 0; color: var(--muted); }
   .message { min-height: 3.1em; margin: 0.75rem 0 0; }
   .lines { --line-size: 1.6rem; margin: 0.75rem 0 1.25rem; }

@@ -25,6 +25,7 @@ test('meanings in Odia stand beside Sanskrit in Roman and work offline', async (
   expect(translations()).toEqual([])
   await page.goto(`${site.url}#/settings`)
   await page.getByLabel('Language', { exact: true }).selectOption({ label: 'ଓଡ଼ିଆ · Odia' })
+  await page.getByLabel('Letters of the verses').selectOption('roman') // Odia had brought its own.
   await keepEnglishMenus(page)
   const files = site.list('assets').filter((path) => path.includes('/meanings-or-'))
   expect(files.length).toBeGreaterThan(3)

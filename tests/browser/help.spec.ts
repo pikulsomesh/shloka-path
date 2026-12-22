@@ -13,12 +13,11 @@ test('a new learner starts reading in one tap and is not asked again', async ({ 
   await expect(page.getByRole('button', { name: 'Not now' })).toBeHidden()
 })
 
-test('the welcome can be put away, and help is still in Settings', async ({ page }) => {
+test('the welcome can be put away, and help is at the foot of every page', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('button', { name: 'Not now' })).toBeHidden()
-  await page.goto('./#/settings')
-  await page.getByRole('link', { name: /^Help/ }).click()
+  await page.getByRole('navigation', { name: 'About this app' }).getByRole('link', { name: 'Help' }).click()
   await expect(page.getByRole('heading', { name: 'Help', level: 1 })).toBeVisible()
 })
 
@@ -37,7 +36,7 @@ test('links open the right part of the help page', async ({ page }) => {
 
 test('the help page fits the screen and follows the script setting', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
+  await page.getByLabel('Letters of the verses').selectOption('devanagari')
   await page.goto('./#/help')
   await expect(page.locator('#help-marks')).toContainText('विष्णुर्-वषट्-कारो')
   await expect(page.locator('#help-letters')).toContainText('केशवः')

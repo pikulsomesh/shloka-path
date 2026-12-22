@@ -16,14 +16,14 @@ test('somebody new is not told what is new, on the first visit or the second', a
   await expect(line(page)).toHaveCount(0)
 })
 
-test('after an update Today says so in one line, until the notes have been opened', async ({ page }) => {
+test('after an update Home says so in one line, until the notes have been opened', async ({ page }) => {
   await usedBefore(page)
   await page.goto('./')
   await expect(page.getByText(`New: ${news.releases[0]!.notes[0]!.title}.`)).toBeVisible()
   await line(page).click()
   await expect(page.getByRole('heading', { level: 1, name: 'What is new and next' })).toBeVisible()
   await page.goBack()
-  await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
   await expect(line(page)).toHaveCount(0)
   await page.reload()
   await expect(page.locator('[data-offline]')).toBeVisible()
@@ -54,8 +54,8 @@ for (const from of ['status', 'help/features']) {
       await page.goto(`./${href}`)
       const heading = page.getByRole('heading', { level: 1 }).or(page.locator('main'))
       await expect(heading.first(), href).toBeVisible()
-      // An address the app does not know opens Today.
-      await expect(page.getByRole('heading', { level: 1, name: 'Today' }), href).toHaveCount(0)
+      // An address the app does not know opens Home.
+      await expect(page.getByRole('heading', { level: 1, name: 'Home' }), href).toHaveCount(0)
     }
   })
 }
