@@ -9,7 +9,7 @@ permissions:
 jobs:
   save:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
       - run: |
@@ -18,7 +18,7 @@ jobs:
           API = 'https://sa.wikisource.org/w/api.php'
           def ask(**q):
               q.update(format='json', formatversion=2, action='query', maxlag=5)
-              for wait in (0, 5, 15, 30):
+              for wait in (1, 15, 30, 45, 60, 60):
                   time.sleep(wait)
                   try:
                       with urllib.request.urlopen(urllib.request.Request(API, data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
@@ -27,7 +27,7 @@ jobs:
                       answer = json.loads(data)
                       if 'error' not in answer: return answer
                       print(answer['error'])
-                  except Exception as e: print('retry', e)
+                  except Exception as e: print('retry', e, getattr(e, 'headers', {}).get('Retry-After'), flush=True)
               raise SystemExit('The site did not answer')
           log = {'rights': ask(meta='siteinfo', siprop='rightsinfo')['query']['rightsinfo'], 'found': {}}
           names = set()
