@@ -38,6 +38,10 @@ const IRREGULAR = [
   ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
+  // In the Devī hymns.
+  ['devi', 'ādyaśakti', 'deviādyaśakti', 'i stays before ā, because of the pause'],
+  ['mahāduḥkhabhīruḥ', 'papāta', 'mahāduḥkhabhīrupapāta', 'ḥ is missing before p, as the copies print it (irregular)'],
+  ['nakhān', 'śūleśvarī', 'nakhāñchūleśvarī', 'n + ś becomes ñch'],
 ] as const
 /**
  * Pairs around the pause in the middle of a line, mostly of the Śiva Sahasranāma, where the metre needs both vowels. The value
@@ -53,6 +57,12 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'bījakartā adhyātmānugataḥ': '',
   'mahājvālaḥ atidhūmraḥ': 'o',
   'ca indriyam': '',
+  // In the Devī Kavacam.
+  'devī īśvarī': '',
+  'aindrī āgneyyām': '',
+  'kaumārī aiśānyām': '',
+  'ca uttaroṣṭhe': '',
+  'devī udare': '',
   'eva ajitaḥ': '',
   'ca abhigamyaḥ': '',
   'devaḥ anukārī': 'a',
@@ -62,7 +72,7 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'apekṣante indram': '',
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
-const HIDDEN_R = /punaḥ$/
+const HIDDEN_R = /(punaḥ|mātaḥ|prātaḥ)$/
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 
@@ -146,9 +156,11 @@ export function join(first: string, second: string, word = first): Join {
   if (last === 't') {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
     if (next === 'c' || next === 'j' || next === 'l' || next === 'ṭ' || next === 'ḍ') return make(next, next, `t before ${next} becomes ${next}`)
+    if (next === 'ch') return make('c', 'ch', 't before ch becomes c')
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
     if (next === 'h') return make('d', 'dh', 't + h becomes ddh')
   }
+  if (last === 'k' && next === 'h') return make('g', 'gh', 'k + h becomes ggh')
   if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
   // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
@@ -172,6 +184,7 @@ const SPECIAL: Record<string, Join> = {
   'mahā oṣṭhaḥ': { text: 'mahoṣṭhaḥ', change: 'ā + o becomes o before oṣṭha, lip, which is allowed' },
   'lambita oṣṭhaḥ': { text: 'lambitoṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
   'tāmra oṣṭhaḥ': { text: 'tāmroṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'uttara oṣṭhe': { text: 'uttaroṣṭhe', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
   'vācaḥ patiḥ': { text: 'vācaspatiḥ', change: 'ḥ before p becomes s in this title' },
 }
 

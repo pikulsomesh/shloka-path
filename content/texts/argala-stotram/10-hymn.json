@@ -7,19 +7,210 @@
       "section": "hymn",
       "number": 1,
       "metre": "anushtubh",
-      "speaker": "mārkaṇḍeya uvāca",
       "lines": [
         {
           "printed": "jayantī maṅgalā kālī bhadrakālī kapālinī",
           "easy": "jayantī maṅgalā kālī bhadra-kālī kapā-linī",
-          "words": []
+          "words": [
+            {
+              "form": "jayantī",
+              "parts": [
+                "jayantī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "maṅgalā",
+              "parts": [
+                "maṅgalā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "kālī",
+              "parts": [
+                "kālī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the dark one, Time",
+              "confidence": "high"
+            },
+            {
+              "form": "bhadrakālī",
+              "parts": [
+                "bhadrakālī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the kind Kālī",
+              "confidence": "high"
+            },
+            {
+              "form": "kapālinī",
+              "parts": [
+                "kapālinī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "who holds a skull",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "durgā kṣamā śivā dhātrī svāhā svadhā namo’stu te",
           "easy": "durgā kṣamā śivā dhātrī svāhā svadhā namo-’stu te",
-          "words": []
+          "words": [
+            {
+              "form": "durgā",
+              "parts": [
+                "durgā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Durgā, hard to reach",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamā",
+              "parts": [
+                "kṣamā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "patience",
+              "confidence": "high"
+            },
+            {
+              "form": "śivā",
+              "parts": [
+                "śivā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "dhātrī",
+              "parts": [
+                "dhātrī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who holds up all",
+              "confidence": "high"
+            },
+            {
+              "form": "svāhā",
+              "parts": [
+                "svāhā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the call that offers to the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "svadhā",
+              "parts": [
+                "svadhā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the call that offers to the ancestors",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Mārkaṇḍeya said: Jayantī, Maṅgalā, Kālī, Bhadrakālī, Kapālinī, Durgā, Kṣamā, Śivā, Dhātrī, Svāhā, Svadhā, I bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "speaker": {
+        "printed": "mārkaṇḍeya uvāca",
+        "easy": "mārkaṇḍeya uvāca",
+        "words": [
+          {
+            "form": "mārkaṇḍeyaḥ",
+            "parts": [
+              "mārkaṇḍeyaḥ"
+            ],
+            "at": [
+              0
+            ],
+            "meaning": "Mārkaṇḍeya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": [
+              "uvāca"
+            ],
+            "at": [
+              1
+            ],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      }
     },
     {
       "id": "argala-stotram-2",
@@ -30,14 +221,174 @@
         {
           "printed": "jaya tvaṃ devi cāmuṇḍe jaya bhūtārtihāriṇi",
           "easy": "jaya tvaṃ devi cāmuṇḍe jaya bhūtārti-hāriṇi",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "cāmuṇḍe",
+              "parts": [
+                "cāmuṇḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Cāmuṇḍā",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtārtihāriṇi",
+              "parts": [
+                "bhūta",
+                "ārti",
+                "hāriṇi"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you who take away the pain of beings",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya sarvagate devi kālarātri namo’stu te",
           "easy": "jaya sarva-gate devi kāla-rātri namo-’stu te",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvagate",
+              "parts": [
+                "sarva",
+                "gate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who are everywhere",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "kālarātri",
+              "parts": [
+                "kāla",
+                "rātri"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O night of Time",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Victory to you, goddess Cāmuṇḍā. Victory to you who take away the pain of beings. Victory to you, goddess who are everywhere. Kālarātri, I bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-3",
@@ -48,14 +399,140 @@
         {
           "printed": "madhukaiṭabhavidrāvividhātṛvarade namaḥ",
           "easy": "madhu-kaiṭabha-vidrā-vividhātṛ-varade namaḥ",
-          "words": []
+          "words": [
+            {
+              "form": "madhukaiṭabhavidrāvividhātṛvarade",
+              "parts": [
+                "madhu",
+                "kaiṭabha",
+                "vidrāvi",
+                "vidhātṛ",
+                "varade"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who drove away Madhu and Kaiṭabha and gave the creator his wish",
+              "confidence": "medium"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You drove away Madhu and Kaiṭabha and gave the creator his wish. I bow to you. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-4",
@@ -66,14 +543,160 @@
         {
           "printed": "mahiṣāsuranirṇāśi bhaktānāṃ sukhade namaḥ",
           "easy": "mahiṣā-sura-nirṇāśi bhaktā-nāṃ sukhade namaḥ",
-          "words": []
+          "words": [
+            {
+              "form": "mahiṣāsuranirṇāśi",
+              "parts": [
+                "mahiṣāsura",
+                "nirṇāśi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who destroyed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktānām",
+              "parts": [
+                "bhaktānām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhade",
+              "parts": [
+                "sukhade"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "O giver of happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You destroyed Mahiṣāsura and give happiness to your devotees. I bow to you. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-5",
@@ -84,14 +707,150 @@
         {
           "printed": "raktabījavadhe devi caṇḍamuṇḍavināśini",
           "easy": "rakta-bīja-vadhe devi caṇḍa-muṇḍa-vinā-śini",
-          "words": []
+          "words": [
+            {
+              "form": "raktabījavadhe",
+              "parts": [
+                "raktabīja",
+                "vadhe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who killed Raktabīja",
+              "confidence": "medium"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍamuṇḍavināśini",
+              "parts": [
+                "caṇḍa",
+                "muṇḍa",
+                "vināśini"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who destroyed Caṇḍa and Muṇḍa",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess who killed Raktabīja and destroyed Caṇḍa and Muṇḍa. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-6",
@@ -102,14 +861,181 @@
         {
           "printed": "śumbhasyaiva niśumbhasya dhūmrākṣasya ca mardini",
           "easy": "śumbha-syaiva niśum-bhasya dhūmrā-kṣasya ca mardini",
-          "words": []
+          "words": [
+            {
+              "form": "śumbhasya",
+              "parts": [
+                "śumbhasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of Śumbha",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "niśumbhasya",
+              "parts": [
+                "niśumbhasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of Niśumbha",
+              "confidence": "high"
+            },
+            {
+              "form": "dhūmrākṣasya",
+              "parts": [
+                "dhūmrākṣasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Dhūmrākṣa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mardini",
+              "parts": [
+                "mardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you who crushed",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You crushed Śumbha, Niśumbha and Dhūmrākṣa. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-7",
@@ -120,14 +1046,154 @@
         {
           "printed": "vanditāṅghriyuge devi sarvasaubhāgyadāyini",
           "easy": "vanditā-ṅghri-yuge devi sarva-saubhāgya-dāyini",
-          "words": []
+          "words": [
+            {
+              "form": "vanditāṅghriyuge",
+              "parts": [
+                "vandita",
+                "aṅghri",
+                "yuge"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you whose two feet are praised",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasaubhāgyadāyini",
+              "parts": [
+                "sarva",
+                "saubhāgya",
+                "dāyini"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who give every good fortune",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess whose two feet are praised, who give every good fortune. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-8",
@@ -138,14 +1204,140 @@
         {
           "printed": "acintyarūpacarite sarvaśatruvināśini",
           "easy": "acintya-rūpa-carite sarva-śatru-vinā-śini",
-          "words": []
+          "words": [
+            {
+              "form": "acintyarūpacarite",
+              "parts": [
+                "acintya",
+                "rūpa",
+                "carite"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose form and deeds are beyond thought",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaśatruvināśini",
+              "parts": [
+                "sarva",
+                "śatru",
+                "vināśini"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who destroy every enemy",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your form and your deeds are beyond thought, and you destroy every enemy. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-9",
@@ -156,14 +1348,173 @@
         {
           "printed": "natebhyaḥ sarvadā bhaktyā caṇḍike duritāpahe",
           "easy": "natebhyaḥ sarvadā bhaktyā caṇḍike duri-tāpahe",
-          "words": []
+          "words": [
+            {
+              "form": "natebhyaḥ",
+              "parts": [
+                "natebhyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to those who bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadā",
+              "parts": [
+                "sarvadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktyā",
+              "parts": [
+                "bhaktyā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍike",
+              "parts": [
+                "caṇḍike"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Caṇḍikā",
+              "confidence": "high"
+            },
+            {
+              "form": "duritāpahe",
+              "parts": [
+                "durita",
+                "apahe"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who take away wrong",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Caṇḍikā, who take away wrong, to those who always bow to you with devotion, give form, give victory, give fame, and strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-10",
@@ -174,14 +1525,174 @@
         {
           "printed": "stuvadbhyo bhaktipūrvaṃ tvāṃ caṇḍike vyādhināśini",
           "easy": "stuvadbhyo bhakti-pūrvaṃ tvāṃ caṇḍike vyādhi-nāśini",
-          "words": []
+          "words": [
+            {
+              "form": "stuvadbhyaḥ",
+              "parts": [
+                "stuvadbhyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to those who praise",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktipūrvam",
+              "parts": [
+                "bhakti",
+                "pūrvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍike",
+              "parts": [
+                "caṇḍike"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "O Caṇḍikā",
+              "confidence": "high"
+            },
+            {
+              "form": "vyādhināśini",
+              "parts": [
+                "vyādhi",
+                "nāśini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you who destroy illness",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Caṇḍikā, who destroy illness, to those who praise you with devotion, give form, give victory, give fame, and strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-11",
@@ -192,14 +1703,193 @@
         {
           "printed": "caṇḍike satataṃ ye tvāmarcayantīha bhaktitaḥ",
           "easy": "caṇḍike satataṃ ye tvāmar-cayantīha bhaktitaḥ",
-          "words": []
+          "words": [
+            {
+              "form": "caṇḍike",
+              "parts": [
+                "caṇḍike"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Caṇḍikā",
+              "confidence": "high"
+            },
+            {
+              "form": "satatam",
+              "parts": [
+                "satatam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "arcayanti",
+              "parts": [
+                "arcayanti"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": [
+                "iha"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktitaḥ",
+              "parts": [
+                "bhaktitaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with devotion",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Caṇḍikā, to those here who always worship you with devotion, give form, give victory, give fame, and strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-12",
@@ -210,14 +1900,193 @@
         {
           "printed": "dehi saubhāgyamārogyaṃ dehi me paramaṃ sukham",
           "easy": "dehi saubhāgya-mārogyaṃ dehi me paramaṃ sukham",
-          "words": []
+          "words": [
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "saubhāgyam",
+              "parts": [
+                "saubhāgyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "good fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "ārogyam",
+              "parts": [
+                "ārogyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "health",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "paramam",
+              "parts": [
+                "paramam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "sukham",
+              "parts": [
+                "sukham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "happiness",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Give good fortune and health. Give me the highest happiness. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-13",
@@ -228,14 +2097,182 @@
         {
           "printed": "vidhehi dviṣatāṃ nāśaṃ vidhehi balamuccakaiḥ",
           "easy": "vidhehi dviṣatāṃ nāśaṃ vidhehi bala-muccakaiḥ",
-          "words": []
+          "words": [
+            {
+              "form": "vidhehi",
+              "parts": [
+                "vidhehi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bring about",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣatām",
+              "parts": [
+                "dviṣatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "nāśam",
+              "parts": [
+                "nāśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the end",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhehi",
+              "parts": [
+                "vidhehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "bring about",
+              "confidence": "high"
+            },
+            {
+              "form": "balam",
+              "parts": [
+                "balam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "strength",
+              "confidence": "high"
+            },
+            {
+              "form": "uccakaiḥ",
+              "parts": [
+                "uccakaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "great",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Bring about the end of those who hate. Bring great strength. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-14",
@@ -246,14 +2283,182 @@
         {
           "printed": "vidhehi devi kalyāṇaṃ vidhehi paramāṃ śriyam",
           "easy": "vidhehi devi kalyāṇaṃ vidhehi paramāṃ śriyam",
-          "words": []
+          "words": [
+            {
+              "form": "vidhehi",
+              "parts": [
+                "vidhehi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bring about",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "kalyāṇam",
+              "parts": [
+                "kalyāṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "good",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhehi",
+              "parts": [
+                "vidhehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "bring about",
+              "confidence": "high"
+            },
+            {
+              "form": "paramām",
+              "parts": [
+                "paramām"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "śriyam",
+              "parts": [
+                "śriyam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "prosperity",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess, bring good. Bring the highest prosperity. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-15",
@@ -264,14 +2469,146 @@
         {
           "printed": "surāsuraśiroratnanighṛṣṭacaraṇe’mbike",
           "easy": "surā-sura-śiro-ratna-nighṛṣṭa-caraṇe-’mbike",
-          "words": []
+          "words": [
+            {
+              "form": "surāsuraśiroratnanighṛṣṭacaraṇe",
+              "parts": [
+                "sura",
+                "asura",
+                "śiraḥ",
+                "ratna",
+                "nighṛṣṭa",
+                "caraṇe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "aḥ before r becomes o"
+              ],
+              "meaning": "O you whose feet are rubbed by the head jewels of gods and asuras",
+              "confidence": "high"
+            },
+            {
+              "form": "ambike",
+              "parts": [
+                "ambike"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "O Mother",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Ambikā, whose feet are rubbed by the head jewels of gods and asuras. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-16",
@@ -282,14 +2619,173 @@
         {
           "printed": "vidyāvantaṃ yaśasvantaṃ lakṣmīvantaṃ janaṃ kuru",
           "easy": "vidyā-vantaṃ yaśa-svantaṃ lakṣmī-vantaṃ janaṃ kuru",
-          "words": []
+          "words": [
+            {
+              "form": "vidyāvantam",
+              "parts": [
+                "vidyāvantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "learned",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśasvantam",
+              "parts": [
+                "yaśasvantam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "famous",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmīvantam",
+              "parts": [
+                "lakṣmīvantam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "prosperous",
+              "confidence": "high"
+            },
+            {
+              "form": "janam",
+              "parts": [
+                "janam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the person",
+              "confidence": "high"
+            },
+            {
+              "form": "kuru",
+              "parts": [
+                "kuru"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "make",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Make this person learned, famous and prosperous. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-17",
@@ -300,14 +2796,160 @@
         {
           "printed": "pracaṇḍadaityadarpaghne caṇḍike praṇatāya me",
           "easy": "pracaṇḍa-daitya-darpa-ghne caṇḍike praṇa-tāya me",
-          "words": []
+          "words": [
+            {
+              "form": "pracaṇḍadaityadarpaghne",
+              "parts": [
+                "pracaṇḍa",
+                "daitya",
+                "darpaghne"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who destroy the pride of fierce demons",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍike",
+              "parts": [
+                "caṇḍike"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Caṇḍikā",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇatāya",
+              "parts": [
+                "praṇatāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "bowing",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Caṇḍikā, who destroy the pride of fierce demons, to me who bow to you, give form, give victory, give fame, and strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-18",
@@ -318,14 +2960,154 @@
         {
           "printed": "caturbhuje caturvaktrasaṃstute parameśvari",
           "easy": "catur-bhuje catur-vaktra-saṃstute para-meśvari",
-          "words": []
+          "words": [
+            {
+              "form": "caturbhuje",
+              "parts": [
+                "catur",
+                "bhuje"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O four armed one",
+              "confidence": "high"
+            },
+            {
+              "form": "caturvaktrasaṃstute",
+              "parts": [
+                "catur",
+                "vaktra",
+                "saṃstute"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you praised by the four faced one",
+              "confidence": "high"
+            },
+            {
+              "form": "parameśvari",
+              "parts": [
+                "parama",
+                "īśvari"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O highest ruler",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Four armed one, praised by the four faced Brahmā, highest ruler. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-19",
@@ -336,14 +3118,193 @@
         {
           "printed": "kṛṣṇena saṃstute devi śaśvadbhaktyā sadāmbike",
           "easy": "kṛṣṇena saṃstute devi śaśvad-bhaktyā sadām-bike",
-          "words": []
+          "words": [
+            {
+              "form": "kṛṣṇena",
+              "parts": [
+                "kṛṣṇena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃstute",
+              "parts": [
+                "saṃstute"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O praised one",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśvat",
+              "parts": [
+                "śaśvat"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktyā",
+              "parts": [
+                "bhaktyā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before bh becomes d",
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "ambike",
+              "parts": [
+                "ambike"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "O Mother",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess praised by Kṛṣṇa always with devotion, Ambikā. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-20",
@@ -354,14 +3315,143 @@
         {
           "printed": "himācalasutānāthasaṃstute parameśvari",
           "easy": "himā-cala-sutā-nātha-saṃstute para-meśvari",
-          "words": []
+          "words": [
+            {
+              "form": "himācalasutānāthasaṃstute",
+              "parts": [
+                "himācala",
+                "sutā",
+                "nātha",
+                "saṃstute"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you praised by the lord of the Himālaya’s daughter",
+              "confidence": "high"
+            },
+            {
+              "form": "parameśvari",
+              "parts": [
+                "parama",
+                "īśvari"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O highest ruler",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Praised by the lord of the Himālaya’s daughter, highest ruler. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-21",
@@ -372,14 +3462,143 @@
         {
           "printed": "indrāṇīpatisadbhāvapūjite parameśvari",
           "easy": "indrā-ṇīpati-sadbhāva-pūjite para-meśvari",
-          "words": []
+          "words": [
+            {
+              "form": "indrāṇīpatisadbhāvapūjite",
+              "parts": [
+                "indrāṇī",
+                "pati",
+                "sadbhāva",
+                "pūjite"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you worshipped with true feeling by the husband of Indrāṇī",
+              "confidence": "high"
+            },
+            {
+              "form": "parameśvari",
+              "parts": [
+                "parama",
+                "īśvari"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O highest ruler",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Worshipped with true feeling by the husband of Indrāṇī, highest ruler. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-22",
@@ -390,14 +3609,140 @@
         {
           "printed": "devi pracaṇḍadordaṇḍadaityadarpavināśini",
           "easy": "devi pracaṇḍa-dordaṇḍa-daitya-darpa-vinā-śini",
-          "words": []
+          "words": [
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "pracaṇḍadordaṇḍadaityadarpavināśini",
+              "parts": [
+                "pracaṇḍa",
+                "dordaṇḍa",
+                "daitya",
+                "darpa",
+                "vināśini"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who destroy the pride of demons with fierce and mighty arms",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess who destroy the pride of demons with fierce and mighty arms. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-23",
@@ -408,14 +3753,158 @@
         {
           "printed": "devi bhaktajanoddāmadattānandodaye’mbike",
           "easy": "devi bhakta-janod-dāma-dattā-nando-daye-’mbike",
-          "words": []
+          "words": [
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktajanoddāmadattānandodaye",
+              "parts": [
+                "bhakta",
+                "jana",
+                "uddāma",
+                "datta",
+                "ānanda",
+                "udaye"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + ā becomes ā",
+                "a + u becomes o"
+              ],
+              "meaning": "O you who give rising joy to your devoted people without measure",
+              "confidence": "high"
+            },
+            {
+              "form": "ambike",
+              "parts": [
+                "ambike"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "O Mother",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
           "easy": "rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi",
-          "words": []
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "jayam",
+              "parts": [
+                "jayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dviṣaḥ",
+              "parts": [
+                "dviṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "those who hate",
+              "confidence": "high"
+            },
+            {
+              "form": "jahi",
+              "parts": [
+                "jahi"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "strike down",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess Ambikā, who give rising joy to your devoted people without measure. Give form, give victory, give fame, strike down those who hate.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-24",
@@ -426,14 +3915,118 @@
         {
           "printed": "patnīṃ manoramāṃ dehi manovṛttānusāriṇīm",
           "easy": "patnīṃ mano-ramāṃ dehi mano-vṛttānu-sāriṇīm",
-          "words": []
+          "words": [
+            {
+              "form": "patnīm",
+              "parts": [
+                "patnīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a wife",
+              "confidence": "high"
+            },
+            {
+              "form": "manoramām",
+              "parts": [
+                "manaḥ",
+                "ramām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "aḥ before r becomes o"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who pleases the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "manovṛttānusāriṇīm",
+              "parts": [
+                "manaḥ",
+                "vṛtta",
+                "anusāriṇīm"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "aḥ before v becomes o",
+                "a + a becomes ā"
+              ],
+              "meaning": "who follows the ways of the mind",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "tāriṇīṃ durgasaṃsārasāgarasya kulodbhavām",
           "easy": "tāriṇīṃ durga-saṃsāra-sāgara-sya kulo-dbhavām",
-          "words": []
+          "words": [
+            {
+              "form": "tāriṇīm",
+              "parts": [
+                "tāriṇīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who carries across",
+              "confidence": "high"
+            },
+            {
+              "form": "durgasaṃsārasāgarasya",
+              "parts": [
+                "durga",
+                "saṃsāra",
+                "sāgarasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the hard ocean of life",
+              "confidence": "high"
+            },
+            {
+              "form": "kulodbhavām",
+              "parts": [
+                "kula",
+                "udbhavām"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "from a good family",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Give me a wife who pleases the heart and follows the ways of my mind, who carries us across the hard ocean of life and comes from a good family.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "argala-stotram-25",
@@ -444,14 +4037,162 @@
         {
           "printed": "idaṃ stotraṃ paṭhitvā tu mahāstotraṃ paṭhennaraḥ",
           "easy": "idaṃ stotraṃ paṭhitvā tu mahā-stotraṃ paṭhen-naraḥ",
-          "words": []
+          "words": [
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhitvā",
+              "parts": [
+                "paṭhitvā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having recited",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāstotram",
+              "parts": [
+                "mahā",
+                "stotram"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the great hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "should recite",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "t before n becomes n",
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "sa tu saptaśatīsaṃkhyāvaramāpnoti sampadām",
           "easy": "sa tu sapta-śatī-saṃkhyā-varamā-pnoti sampadām",
-          "words": []
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "saptaśatīsaṅkhyāvaram",
+              "parts": [
+                "saptaśatī",
+                "saṅkhyā",
+                "varam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the best, by the count of the Saptaśatī",
+              "confidence": "low"
+            },
+            {
+              "form": "āpnoti",
+              "parts": [
+                "āpnoti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "sampadām",
+              "parts": [
+                "sampadām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of riches",
+              "confidence": "medium"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "After reciting this hymn, a person should recite the great hymn. That person gains the riches of the best, counted by the Saptaśatī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

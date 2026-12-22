@@ -11,14 +11,198 @@
         {
           "printed": "aṅgaṃ hareḥ pulakabhūṣaṇamāśrayantī bhṛṅgāṅganeva mukulābharaṇaṃ tamālam",
           "easy": "aṅgaṃ hareḥ pulaka-bhūṣaṇa-māśra-yantī bhṛṅgāṅ-ganeva mukulā-bharaṇaṃ tamālam",
-          "words": []
+          "words": [
+            {
+              "form": "aṅgam",
+              "parts": [
+                "aṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the body",
+              "confidence": "high"
+            },
+            {
+              "form": "hareḥ",
+              "parts": [
+                "hareḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "pulakabhūṣaṇam",
+              "parts": [
+                "pulaka",
+                "bhūṣaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "adorned with thrilled hair",
+              "confidence": "high"
+            },
+            {
+              "form": "āśrayantī",
+              "parts": [
+                "āśrayantī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "clinging to",
+              "confidence": "high"
+            },
+            {
+              "form": "bhṛṅgāṅganā",
+              "parts": [
+                "bhṛṅga",
+                "aṅganā"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a female bee",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + i becomes e",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "mukulābharaṇam",
+              "parts": [
+                "mukula",
+                "ābharaṇam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "decked with buds",
+              "confidence": "high"
+            },
+            {
+              "form": "tamālam",
+              "parts": [
+                "tamālam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "a tamāla tree",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "aṅgīkṛtākhilavibhūtirapāṅgalīlā māṅgalyadāstu mama maṅgaladevatāyāḥ",
           "easy": "aṅgī-kṛtā-khila-vibhūti-rapāṅga-līlā māṅgalya-dāstu mama maṅgala-deva-tāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "aṅgīkṛtākhilavibhūtiḥ",
+              "parts": [
+                "aṅgīkṛta",
+                "akhila",
+                "vibhūtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "in which all wealth has made its home",
+              "confidence": "high"
+            },
+            {
+              "form": "apāṅgalīlā",
+              "parts": [
+                "apāṅga",
+                "līlā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "the play of her sidelong glance",
+              "confidence": "high"
+            },
+            {
+              "form": "māṅgalyadā",
+              "parts": [
+                "māṅgalya",
+                "dā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "giving blessing",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "may it be",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "for me",
+              "confidence": "high"
+            },
+            {
+              "form": "maṅgaladevatāyāḥ",
+              "parts": [
+                "maṅgala",
+                "devatāyāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of the goddess of blessing",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "As a bee clings to a tamāla tree decked with buds, the sidelong glance of the goddess of blessing rests on Hari’s body, which thrills with joy. All wealth lives in that playful glance. May it bring me blessing.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-2",
@@ -29,14 +213,235 @@
         {
           "printed": "mugdhā muhurvidadhatī vadane murāreḥ prematrapāpraṇihitāni gatāgatāni",
           "easy": "mugdhā muhur-vida-dhatī vadane murāreḥ prema-trapā-praṇi-hitāni gatā-gatāni",
-          "words": []
+          "words": [
+            {
+              "form": "mugdhā",
+              "parts": [
+                "mugdhā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "charmed",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": [
+                "muhuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "vidadhatī",
+              "parts": [
+                "vidadhatī"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "making",
+              "confidence": "high"
+            },
+            {
+              "form": "vadane",
+              "parts": [
+                "vadane"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the face",
+              "confidence": "high"
+            },
+            {
+              "form": "murāreḥ",
+              "parts": [
+                "murāreḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of Murāri",
+              "confidence": "high"
+            },
+            {
+              "form": "prematrapāpraṇihitāni",
+              "parts": [
+                "prema",
+                "trapā",
+                "praṇihitāni"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "sent by love and shyness",
+              "confidence": "high"
+            },
+            {
+              "form": "gatāgatāni",
+              "parts": [
+                "gata",
+                "āgatāni"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "goings and comings",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "mālā dṛśormadhukarīva mahotpale yā sā me śriyaṃ diśatu sāgarasambhavāyāḥ",
           "easy": "mālā dṛśor-madhu-karīva maho-tpale yā sā me śriyaṃ diśatu sāgara-sambha-vāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "mālā",
+              "parts": [
+                "mālā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a garland",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛśoḥ",
+              "parts": [
+                "dṛśoḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of her eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "madhukarī",
+              "parts": [
+                "madhukarī"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "a bee",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "mahotpale",
+              "parts": [
+                "mahā",
+                "utpale"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "meaning": "at a great lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "śriyam",
+              "parts": [
+                "śriyam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "diśatu",
+              "parts": [
+                "diśatu"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "may give",
+              "confidence": "high"
+            },
+            {
+              "form": "sāgarasambhavāyāḥ",
+              "parts": [
+                "sāgara",
+                "sambhavāyāḥ"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "of her who was born from the ocean",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Charmed, her glances go to Murāri’s face again and again, sent by love and called back by shyness, like bees at a great blue lotus. May that garland of glances of the daughter of the ocean give me wealth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-3",
@@ -47,14 +452,178 @@
         {
           "printed": "āmīlitākṣamadhigamya mudā mukundamānandakandamanimeṣamanaṅgatantram",
           "easy": "āmī-litā-kṣamadhi-gamya mudā mukunda-mānanda-kanda-mani-meṣa-manaṅga-tantram",
-          "words": []
+          "words": [
+            {
+              "form": "āmīlitākṣam",
+              "parts": [
+                "āmīlita",
+                "akṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with half closed eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "adhigamya",
+              "parts": [
+                "adhigamya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having found",
+              "confidence": "high"
+            },
+            {
+              "form": "mudā",
+              "parts": [
+                "mudā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with joy",
+              "confidence": "high"
+            },
+            {
+              "form": "mukundam",
+              "parts": [
+                "mukundam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Mukunda",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandakandam",
+              "parts": [
+                "ānanda",
+                "kandam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the root of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "animeṣam",
+              "parts": [
+                "animeṣam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "unwinking",
+              "confidence": "high"
+            },
+            {
+              "form": "anaṅgatantram",
+              "parts": [
+                "anaṅga",
+                "tantram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "ruled by love",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "ākekarasthitakanīnikapakṣmanetraṃ bhūtyai bhavenmama bhujaṅgaśayāṅganāyāḥ",
           "easy": "ākekara-sthita-kanī-nika-pakṣma-netraṃ bhūtyai bhaven-mama bhujaṅga-śayāṅga-nāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "ākekarasthitakanīnikapakṣmanetram",
+              "parts": [
+                "ākekara",
+                "sthita",
+                "kanīnika",
+                "pakṣma",
+                "netram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the eye with pupils and lashes turned aside",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtyai",
+              "parts": [
+                "bhūtyai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "for prosperity",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may it be",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before m becomes n",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujaṅgaśayāṅganāyāḥ",
+              "parts": [
+                "bhujaṅga",
+                "śaya",
+                "aṅganāyāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "of the wife of him who lies on the serpent",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "āmīlitārdhamadhigamya mudā mukundamānandamandamanimeṣamanaṅgatantram",
+              "source": "Bṛhat Stotra Ratnākara, 1912",
+              "note": "\"half closed\", \"slow with joy\""
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "She has found Mukunda, the root of joy, with his eyes half closed in delight. Her unwinking gaze, ruled by love, with its pupils and lashes turned aside, rests on him. May that eye of the wife of the one who lies on the serpent bring me prosperity.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-4",
@@ -65,14 +634,213 @@
         {
           "printed": "bāhvantare madhujitaḥ śritakaustubhe yā hārāvalīva harinīlamayī vibhāti",
           "easy": "bāhvan-tare madhu-jitaḥ śrita-kaustubhe yā hārā-valīva hari-nīla-mayī vibhāti",
-          "words": []
+          "words": [
+            {
+              "form": "bāhvantare",
+              "parts": [
+                "bāhvantare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the chest",
+              "confidence": "high"
+            },
+            {
+              "form": "madhujitaḥ",
+              "parts": [
+                "madhu",
+                "jitaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of Madhu’s conqueror",
+              "confidence": "high"
+            },
+            {
+              "form": "śritakaustubhe",
+              "parts": [
+                "śrita",
+                "kaustubhe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "where the Kaustubha jewel rests",
+              "confidence": "high"
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "hārāvalī",
+              "parts": [
+                "hāra",
+                "āvalī"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "a string of pearls",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "harinīlamayī",
+              "parts": [
+                "hari",
+                "nīlamayī"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "made of sapphire",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhāti",
+              "parts": [
+                "vibhāti"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "shines",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "kāmapradā bhagavato’pi kaṭākṣamālā kalyāṇamāvahatu me kamalālayāyāḥ",
           "easy": "kāma-pradā bhaga-vato’pi kaṭākṣa-mālā kalyāṇa-māva-hatu me kamalā-layāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "kāmapradā",
+              "parts": [
+                "kāma",
+                "pradā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "giving desires",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavataḥ",
+              "parts": [
+                "bhagavataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭākṣamālā",
+              "parts": [
+                "kaṭākṣa",
+                "mālā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the garland of glances",
+              "confidence": "high"
+            },
+            {
+              "form": "kalyāṇam",
+              "parts": [
+                "kalyāṇam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "good",
+              "confidence": "high"
+            },
+            {
+              "form": "āvahatu",
+              "parts": [
+                "āvahatu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may bring",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalālayāyāḥ",
+              "parts": [
+                "kamala",
+                "ālayāyāḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "of her who lives in the lotus",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "On the chest of Madhu’s conqueror, where the Kaustubha jewel rests, her row of glances shines like a string of sapphires. It gives even the Lord what he desires. May that garland of glances of the one who lives in the lotus bring me good.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-5",
@@ -83,14 +851,201 @@
         {
           "printed": "kālāmbudālilalitorasi kaiṭabhārerdhārādhare sphurati yā taḍidaṅganeva",
           "easy": "kālām-budāli-lali-torasi kaiṭa-bhārer-dhārā-dhare sphurati yā taḍi-daṅga-neva",
-          "words": []
+          "words": [
+            {
+              "form": "kālāmbudālilalitorasi",
+              "parts": [
+                "kāla",
+                "ambuda",
+                "āli",
+                "lalita",
+                "urasi"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā",
+                "a + u becomes o"
+              ],
+              "meaning": "on the chest lovely as a row of dark clouds",
+              "confidence": "high"
+            },
+            {
+              "form": "kaiṭabhāreḥ",
+              "parts": [
+                "kaiṭabha",
+                "areḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "of Kaiṭabha’s enemy",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārādhare",
+              "parts": [
+                "dhārā",
+                "dhare"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before dh becomes r",
+              "meaning": "on a rain cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "sphurati",
+              "parts": [
+                "sphurati"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "flashes",
+              "confidence": "high"
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "taḍidaṅganā",
+              "parts": [
+                "taḍit",
+                "aṅganā"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "a lady of lightning",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + i becomes e",
+              "meaning": "like",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "mātuḥ samastajagatāṃ mahanīyamūrtirbhadrāṇi me diśatu bhārgavanandanāyāḥ",
           "easy": "mātuḥ samasta-jagatāṃ maha-nīya-mūrtir-bhadrāṇi me diśatu bhārgava-nanda-nāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "mātuḥ",
+              "parts": [
+                "mātuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the mother",
+              "confidence": "high"
+            },
+            {
+              "form": "samastajagatām",
+              "parts": [
+                "samasta",
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of all worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "mahanīyamūrtiḥ",
+              "parts": [
+                "mahanīya",
+                "mūrtiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the great form",
+              "confidence": "high"
+            },
+            {
+              "form": "bhadrāṇi",
+              "parts": [
+                "bhadrāṇi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "good things",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "diśatu",
+              "parts": [
+                "diśatu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "may give",
+              "confidence": "high"
+            },
+            {
+              "form": "bhārgavanandanāyāḥ",
+              "parts": [
+                "bhārgava",
+                "nandanāyāḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "of the daughter of Bhṛgu’s line",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "She flashes on the chest of Kaiṭabha’s enemy, lovely as a row of dark clouds, like lightning on a rain cloud. May the great form of the mother of all worlds, the daughter of Bhṛgu’s line, give me good things.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-6",
@@ -101,14 +1056,232 @@
         {
           "printed": "prāptaṃ padaṃ prathamataḥ khalu yatprabhāvānmāṅgalyabhāji madhumāthini manmathena",
           "easy": "prāptaṃ padaṃ prathamataḥ khalu yat-prabhāvān-māṅgalya-bhāji madhu-māthini manma-thena",
-          "words": []
+          "words": [
+            {
+              "form": "prāptam",
+              "parts": [
+                "prāptam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "gained",
+              "confidence": "high"
+            },
+            {
+              "form": "padam",
+              "parts": [
+                "padam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "a place",
+              "confidence": "high"
+            },
+            {
+              "form": "prathamataḥ",
+              "parts": [
+                "prathamataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "first",
+              "confidence": "high"
+            },
+            {
+              "form": "khalu",
+              "parts": [
+                "khalu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yatprabhāvāt",
+              "parts": [
+                "yat",
+                "prabhāvāt"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "by the power of which",
+              "confidence": "high"
+            },
+            {
+              "form": "māṅgalyabhāji",
+              "parts": [
+                "māṅgalya",
+                "bhāji"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before m becomes n",
+              "meaning": "in the one who holds all blessing",
+              "confidence": "high"
+            },
+            {
+              "form": "madhumāthini",
+              "parts": [
+                "madhu",
+                "māthini"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "in Madhu’s destroyer",
+              "confidence": "high"
+            },
+            {
+              "form": "manmathena",
+              "parts": [
+                "manmathena"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "by love",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "mayyāpatettadiha mantharamīkṣaṇārdhaṃ mandālasaṃ ca makarālayakanyakāyāḥ",
           "easy": "mayyā-patet-tadiha manthara-mīkṣa-ṇārdhaṃ mandā-lasaṃ ca makarā-laya-kanya-kāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "mayi",
+              "parts": [
+                "mayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on me",
+              "confidence": "high"
+            },
+            {
+              "form": "āpatet",
+              "parts": [
+                "āpatet"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + ā becomes yā",
+              "meaning": "may it fall",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": [
+                "iha"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before i becomes d",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "mantharam",
+              "parts": [
+                "mantharam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "slow",
+              "confidence": "high"
+            },
+            {
+              "form": "īkṣaṇārdham",
+              "parts": [
+                "īkṣaṇa",
+                "ardham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "half a glance",
+              "confidence": "high"
+            },
+            {
+              "form": "mandālasam",
+              "parts": [
+                "manda",
+                "alasam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "soft and languid",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "makarālayakanyakāyāḥ",
+              "parts": [
+                "makara",
+                "ālaya",
+                "kanyakāyāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "of the ocean’s daughter",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Through its power, love first gained a place in Madhu’s destroyer, the home of all blessing. May that slow half glance of the ocean’s daughter, soft and languid, fall on me here.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-7",
@@ -119,14 +1292,179 @@
         {
           "printed": "viśvāmarendrapadavibhramadānadakṣamānandaheturadhikaṃ muravidviṣo’pi",
           "easy": "viśvā-marendra-pada-vibhrama-dāna-dakṣa-mānanda-hetu-radhikaṃ mura-vidviṣo’pi",
-          "words": []
+          "words": [
+            {
+              "form": "viśvāmarendrapadavibhramadānadakṣam",
+              "parts": [
+                "viśva",
+                "amara",
+                "indra",
+                "pada",
+                "vibhrama",
+                "dāna",
+                "dakṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + i becomes e"
+              ],
+              "meaning": "able to give the splendour of the ruler of all gods",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandahetuḥ",
+              "parts": [
+                "ānanda",
+                "hetuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a cause of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "adhikam",
+              "parts": [
+                "adhikam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "still more",
+              "confidence": "high"
+            },
+            {
+              "form": "muravidviṣaḥ",
+              "parts": [
+                "mura",
+                "vidviṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of Mura’s enemy",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "īṣanniṣīdatu mayi kṣaṇamīkṣaṇārdhamindīvarodarasahodaramindirāyāḥ",
           "easy": "īṣan-niṣī-datu mayi kṣaṇa-mīkṣa-ṇārdha-mindī-varo-dara-saho-dara-mindi-rāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "īṣat",
+              "parts": [
+                "īṣat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a little",
+              "confidence": "high"
+            },
+            {
+              "form": "niṣīdatu",
+              "parts": [
+                "niṣīdatu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "may it rest",
+              "confidence": "high"
+            },
+            {
+              "form": "mayi",
+              "parts": [
+                "mayi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on me",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣaṇam",
+              "parts": [
+                "kṣaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "for a moment",
+              "confidence": "high"
+            },
+            {
+              "form": "īkṣaṇārdham",
+              "parts": [
+                "īkṣaṇa",
+                "ardham"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "half a glance",
+              "confidence": "high"
+            },
+            {
+              "form": "indīvarodarasahodaram",
+              "parts": [
+                "indīvara",
+                "udara",
+                "sahodaram"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "a brother of the heart of the blue lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "indirāyāḥ",
+              "parts": [
+                "indirāyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Indirā",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It can give the splendour of the ruler of all gods, and it gives still more joy even to Mura’s enemy. May half a glance of Indirā, sister of the blue lotus, rest on me for a moment.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-8",
@@ -137,14 +1475,209 @@
         {
           "printed": "iṣṭā viśiṣṭamatayo’pi yayā dayārdradṛṣṭyā triviṣṭapapadaṃ sulabhaṃ labhante",
           "easy": "iṣṭā viśiṣṭa-matayo’pi yayā dayārdra-dṛṣṭyā tri-viṣṭapa-padaṃ sulabhaṃ labhante",
-          "words": []
+          "words": [
+            {
+              "form": "iṣṭā",
+              "parts": [
+                "iṣṭā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "wished for",
+              "confidence": "high",
+              "note": "The word goes with the glance. The scanned books join it, iṣṭāviśiṣṭamatayaḥ, \"even those without right thoughts about the rites\"."
+            },
+            {
+              "form": "viśiṣṭamatayaḥ",
+              "parts": [
+                "viśiṣṭa",
+                "matayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "those of special thoughts",
+              "confidence": "medium"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "yayā",
+              "parts": [
+                "yayā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by which",
+              "confidence": "high"
+            },
+            {
+              "form": "dayārdradṛṣṭyā",
+              "parts": [
+                "dayā",
+                "ārdra",
+                "dṛṣṭyā"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "by the look moist with compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "triviṣṭapapadam",
+              "parts": [
+                "tri",
+                "viṣṭapa",
+                "padam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a place in heaven",
+              "confidence": "high"
+            },
+            {
+              "form": "sulabham",
+              "parts": [
+                "sulabham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "easily",
+              "confidence": "high"
+            },
+            {
+              "form": "labhante",
+              "parts": [
+                "labhante"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "gain",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "dṛṣṭiḥ prahṛṣṭakamalodaradīptiriṣṭāṃ puṣṭiṃ kṛṣīṣṭa mama puṣkaraviṣṭarāyāḥ",
           "easy": "dṛṣṭiḥ prahṛṣṭa-kamalo-dara-dīpti-riṣṭāṃ puṣṭiṃ kṛṣīṣṭa mama puṣkara-viṣṭa-rāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "dṛṣṭiḥ",
+              "parts": [
+                "dṛṣṭiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the look",
+              "confidence": "high"
+            },
+            {
+              "form": "prahṛṣṭakamalodaradīptiḥ",
+              "parts": [
+                "prahṛṣṭa",
+                "kamala",
+                "udara",
+                "dīptiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "bright as the heart of an open lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "iṣṭām",
+              "parts": [
+                "iṣṭām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "wished for",
+              "confidence": "high"
+            },
+            {
+              "form": "puṣṭim",
+              "parts": [
+                "puṣṭim"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "plenty",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣīṣṭa",
+              "parts": [
+                "kṛṣīṣṭa"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "may it make",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "for me",
+              "confidence": "high"
+            },
+            {
+              "form": "puṣkaraviṣṭarāyāḥ",
+              "parts": [
+                "puṣkara",
+                "viṣṭarāyāḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "of her on the lotus seat",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "By her glance, moist with compassion, even those with other aims easily reach a place in heaven. May that look of the one on the lotus seat, bright as the heart of an open lotus, give me the plenty that I wish for.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-9",
@@ -155,14 +1688,168 @@
         {
           "printed": "dadyāddayānupavano draviṇāmbudhārāmasminnakiñcanavihaṅgaśiśau viṣaṇṇe",
           "easy": "dadyād-dayā-nupavano draviṇām-budhārā-masminna-kiñcana-vihaṅga-śiśau viṣaṇṇe",
-          "words": []
+          "words": [
+            {
+              "form": "dadyāt",
+              "parts": [
+                "dadyāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "may it give",
+              "confidence": "high"
+            },
+            {
+              "form": "dayānupavanaḥ",
+              "parts": [
+                "dayā",
+                "anupavanaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "t before d becomes d",
+              "meaning": "with kindness as its following wind",
+              "confidence": "high"
+            },
+            {
+              "form": "draviṇāmbudhārām",
+              "parts": [
+                "draviṇa",
+                "ambu",
+                "dhārām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "a stream of wealth, like water",
+              "confidence": "high"
+            },
+            {
+              "form": "asmin",
+              "parts": [
+                "asmin"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on this",
+              "confidence": "high"
+            },
+            {
+              "form": "akiñcanavihaṅgaśiśau",
+              "parts": [
+                "akiñcana",
+                "vihaṅga",
+                "śiśau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "n doubles between a short vowel and a",
+              "meaning": "poor young bird",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣaṇṇe",
+              "parts": [
+                "viṣaṇṇe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "sad",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "duṣkarmadharmamapanīya cirāya dūraṃ nārāyaṇapraṇayinīnayanāmbuvāhaḥ",
           "easy": "duṣkarma-dharma-mapa-nīya cirāya dūraṃ nārā-yaṇa-praṇa-yinī-nayanām-buvāhaḥ",
-          "words": []
+          "words": [
+            {
+              "form": "duṣkarmadharmam",
+              "parts": [
+                "duṣkarma",
+                "dharmam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the nature given by bad deeds",
+              "confidence": "low",
+              "alternatives": [
+                "Probably gharmam was meant: \"the heat of bad deeds\". The two letters gha and dha look alike"
+              ]
+            },
+            {
+              "form": "apanīya",
+              "parts": [
+                "apanīya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having taken away",
+              "confidence": "high"
+            },
+            {
+              "form": "cirāya",
+              "parts": [
+                "cirāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "for long",
+              "confidence": "high"
+            },
+            {
+              "form": "dūram",
+              "parts": [
+                "dūram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "far",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇapraṇayinīnayanāmbuvāhaḥ",
+              "parts": [
+                "nārāyaṇa",
+                "praṇayinī",
+                "nayana",
+                "ambuvāhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the cloud of the eyes of Nārāyaṇa’s beloved",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the cloud of the eyes of Nārāyaṇa’s beloved, driven by the wind of kindness, rain a stream of wealth on this poor, sad young bird. May it long keep far away the nature that my bad deeds have given me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-10",
@@ -173,14 +1860,199 @@
         {
           "printed": "gīrdevateti garuḍadhvajasundarīti śākambharīti śaśiśekharavallabheti",
           "easy": "gīr-devateti garuḍa-dhvaja-sunda-rīti śākam-bharīti śaśi-śekhara-valla-bheti",
-          "words": []
+          "words": [
+            {
+              "form": "gīrdevatā",
+              "parts": [
+                "gīḥ",
+                "devatā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before d becomes r"
+              ],
+              "meaning": "goddess of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + i becomes e",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "garuḍadhvajasundarī",
+              "parts": [
+                "garuḍa",
+                "dhvaja",
+                "sundarī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the beautiful wife of the one with Garuḍa on his flag",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "śākambharī",
+              "parts": [
+                "śākambharī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Śākambharī, who feeds with plants",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśiśekharavallabhā",
+              "parts": [
+                "śaśi",
+                "śekhara",
+                "vallabhā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the beloved of the one crowned with the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + i becomes e",
+              "meaning": "so",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "sṛṣṭisthitipralayakeliṣu saṃsthitāyai tasyai namastribhuvanaikagurostaruṇyai",
           "easy": "sṛṣṭi-sthiti-pralaya-keliṣu saṃsthi-tāyai tasyai namas-tri-bhuvanaika-guros-taruṇyai",
-          "words": []
+          "words": [
+            {
+              "form": "sṛṣṭisthitipralayakeliṣu",
+              "parts": [
+                "sṛṣṭi",
+                "sthiti",
+                "pralaya",
+                "keliṣu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the play of making, keeping and dissolving",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsthitāyai",
+              "parts": [
+                "saṃsthitāyai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to her who stands",
+              "confidence": "high"
+            },
+            {
+              "form": "tasyai",
+              "parts": [
+                "tasyai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to her",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanaikaguroḥ",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "eka",
+                "guroḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "of the one teacher of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "taruṇyai",
+              "parts": [
+                "taruṇyai"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to the young wife",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "She is called the goddess of speech, the beautiful wife of the one with Garuḍa on his flag, Śākambharī, and the beloved of the one crowned with the moon. She stands in the play of making, keeping and dissolving. I bow to the young wife of the one teacher of the three worlds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-11",
@@ -191,14 +2063,216 @@
         {
           "printed": "śrutyai namo’stu śubhakarmaphalaprasūtyai ratyai namo’stu ramaṇīyaguṇārṇavāyai",
           "easy": "śrutyai namo-’stu śubha-karma-phala-prasūtyai ratyai namo-’stu rama-ṇīya-guṇārṇa-vāyai",
-          "words": []
+          "words": [
+            {
+              "form": "śrutyai",
+              "parts": [
+                "śrutyai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the Veda",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhakarmaphalaprasūtyai",
+              "parts": [
+                "śubha",
+                "karma",
+                "phala",
+                "prasūtyai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who brings forth the fruit of good deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "ratyai",
+              "parts": [
+                "ratyai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to delight",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "ramaṇīyaguṇārṇavāyai",
+              "parts": [
+                "ramaṇīya",
+                "guṇa",
+                "arṇavāyai"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "an ocean of lovely qualities",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "śaktyai namo’stu śatapatraniketanāyai puṣṭyai namo’stu puruṣottamavallabhāyai",
           "easy": "śaktyai namo-’stu śata-patra-nike-tanāyai puṣṭyai namo-’stu puruṣo-ttama-valla-bhāyai",
-          "words": []
+          "words": [
+            {
+              "form": "śaktyai",
+              "parts": [
+                "śaktyai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to power",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "śatapatraniketanāyai",
+              "parts": [
+                "śatapatra",
+                "niketanāyai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who lives in the lotus of a hundred petals",
+              "confidence": "high"
+            },
+            {
+              "form": "puṣṭyai",
+              "parts": [
+                "puṣṭyai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to plenty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣottamavallabhāyai",
+              "parts": [
+                "puruṣa",
+                "uttama",
+                "vallabhāyai"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the beloved of the highest person",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to her as the Veda, who brings forth the fruit of good deeds. I bow to her as delight, an ocean of lovely qualities. I bow to her as power, who lives in the lotus of a hundred petals. I bow to her as plenty, the beloved of the highest person.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-12",
@@ -209,14 +2283,182 @@
         {
           "printed": "namo’stu nālīkanibhānanāyai namo’stu dugdhodadhijanmabhūmyai",
           "easy": "namo-’stu nālīka-nibhā-nanāyai namo-’stu dugdho-dadhi-janma-bhūmyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "nālīkanibhānanāyai",
+              "parts": [
+                "nālīka",
+                "nibha",
+                "ānanāyai"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "to her whose face is like a lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "dugdhodadhijanmabhūmyai",
+              "parts": [
+                "dugdha",
+                "udadhi",
+                "janma",
+                "bhūmyai"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "to her whose birthplace is the ocean of milk",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "namo’stu nālīkanibhānanāyai namo’stu dugdhodadhijanmabhūtyai",
+              "source": "The Kanakadhārā page on Wikisource, and Bṛhat Stotra Ratnākara, 1912",
+              "note": "\"whose wealth of birth is the ocean of milk\""
+            }
+          ]
         },
         {
           "printed": "namo’stu somāmṛtasodarāyai namo’stu nārāyaṇavallabhāyai",
           "easy": "namo-’stu somā-mṛta-soda-rāyai namo-’stu nārā-yaṇa-valla-bhāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "somāmṛtasodarāyai",
+              "parts": [
+                "soma",
+                "amṛta",
+                "sodarāyai"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to the sister of the moon and the nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇavallabhāyai",
+              "parts": [
+                "nārāyaṇa",
+                "vallabhāyai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to Nārāyaṇa’s beloved",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to her whose face is like a lotus. I bow to her whose birthplace is the ocean of milk. I bow to the sister of the moon and of the nectar. I bow to Nārāyaṇa’s beloved.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-13",
@@ -227,14 +2469,176 @@
         {
           "printed": "namo’stu hemāmbujapīṭhikāyai namo’stu bhūmaṇḍalanāyikāyai",
           "easy": "namo-’stu hemām-buja-pīṭhi-kāyai namo-’stu bhū-maṇḍala-nāyi-kāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "hemāmbujapīṭhikāyai",
+              "parts": [
+                "hema",
+                "ambuja",
+                "pīṭhikāyai"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to her whose seat is a golden lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūmaṇḍalanāyikāyai",
+              "parts": [
+                "bhū",
+                "maṇḍala",
+                "nāyikāyai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the lady of the round earth",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "namo’stu devādidayāparāyai namo’stu śārṅgāyudhavallabhāyai",
           "easy": "namo-’stu devādi-dayā-parāyai namo-’stu śārṅgā-yudha-valla-bhāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "devādidayāparāyai",
+              "parts": [
+                "deva",
+                "ādi",
+                "dayā",
+                "parāyai"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "to her full of kindness to the gods and others",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "śārṅgāyudhavallabhāyai",
+              "parts": [
+                "śārṅga",
+                "āyudha",
+                "vallabhāyai"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "to the beloved of him who holds the Śārṅga bow",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to her who sits on a golden lotus. I bow to the lady of the round earth. I bow to her who is full of kindness to the gods and all others. I bow to the beloved of the one who holds the Śārṅga bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-14",
@@ -245,14 +2649,209 @@
         {
           "printed": "namo’stu devyai bhṛgunandanāyai namo’stu viṣṇorurasi sthitāyai",
           "easy": "namo-’stu devyai bhṛgu-nanda-nāyai namo-’stu viṣṇo-rurasi sthitāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "devyai",
+              "parts": [
+                "devyai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "bhṛgunandanāyai",
+              "parts": [
+                "bhṛgu",
+                "nandanāyai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the daughter of Bhṛgu",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇoḥ",
+              "parts": [
+                "viṣṇoḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "urasi",
+              "parts": [
+                "urasi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "on the chest",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitāyai",
+              "parts": [
+                "sthitāyai"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to her who stays",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "namo’stu lakṣmyai kamalālayāyai namo’stu dāmodaravallabhāyai",
           "easy": "namo-’stu lakṣmyai kamalā-layāyai namo-’stu dāmo-dara-valla-bhāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmyai",
+              "parts": [
+                "lakṣmyai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalālayāyai",
+              "parts": [
+                "kamala",
+                "ālayāyai"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who lives in the lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "dāmodaravallabhāyai",
+              "parts": [
+                "dāmodara",
+                "vallabhāyai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to Dāmodara’s beloved",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the goddess, the daughter of Bhṛgu. I bow to her who stays on Viṣṇu’s chest. I bow to Lakṣmī, who lives in the lotus. I bow to Dāmodara’s beloved.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-15",
@@ -263,14 +2862,206 @@
         {
           "printed": "namo’stu kāntyai kamalekṣaṇāyai namo’stu bhūtyai bhuvanaprasūtyai",
           "easy": "namo-’stu kāntyai kamale-kṣaṇāyai namo-’stu bhūtyai bhuvana-prasūtyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "kāntyai",
+              "parts": [
+                "kāntyai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalekṣaṇāyai",
+              "parts": [
+                "kamala",
+                "īkṣaṇāyai"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "with lotus eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtyai",
+              "parts": [
+                "bhūtyai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to prosperity",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvanaprasūtyai",
+              "parts": [
+                "bhuvana",
+                "prasūtyai"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the mother of the world",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "namo’stu devādibhirarcitāyai namo’stu nandātmajavallabhāyai",
           "easy": "namo-’stu devādi-bhirar-citāyai namo-’stu nandā-tmaja-valla-bhāyai",
-          "words": []
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "devādibhiḥ",
+              "parts": [
+                "deva",
+                "ādibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "by the gods and others",
+              "confidence": "high"
+            },
+            {
+              "form": "arcitāyai",
+              "parts": [
+                "arcitāyai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to her who is worshipped",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "nandātmajavallabhāyai",
+              "parts": [
+                "nanda",
+                "ātmaja",
+                "vallabhāyai"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "to the beloved of Nanda’s son",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the shining one with lotus eyes. I bow to prosperity, the mother of the world. I bow to her whom the gods and others worship. I bow to the beloved of Nanda’s son.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-16",
@@ -281,14 +3072,185 @@
         {
           "printed": "sampatkarāṇi sakalendriyanandanāni sāmrājyadānavibhavāni saroruhākṣi",
           "easy": "sampat-karāṇi sakalen-driya-nanda-nāni sāmrājya-dāna-vibha-vāni saro-ruhākṣi",
-          "words": []
+          "words": [
+            {
+              "form": "sampatkarāṇi",
+              "parts": [
+                "sampat",
+                "karāṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bringing wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalendriyanandanāni",
+              "parts": [
+                "sakala",
+                "indriya",
+                "nandanāni"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "delighting all the senses",
+              "confidence": "high"
+            },
+            {
+              "form": "sāmrājyadānavibhavāni",
+              "parts": [
+                "sāmrājya",
+                "dāna",
+                "vibhavāni"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "able to give a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "saroruhākṣi",
+              "parts": [
+                "saroruha",
+                "akṣi"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O lotus eyed one",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "tvadvandanāni duritoddharaṇodyatāni māmeva mātaraniśaṃ kalayantu mānye",
           "easy": "tvad-vanda-nāni duri-toddha-raṇo-dyatāni māmeva māta-raniśaṃ kala-yantu mānye",
-          "words": []
+          "words": [
+            {
+              "form": "tvadvandanāni",
+              "parts": [
+                "tvat",
+                "vandanāni"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "meaning": "bows to you",
+              "confidence": "high"
+            },
+            {
+              "form": "duritoddharaṇodyatāni",
+              "parts": [
+                "durita",
+                "uddharaṇa",
+                "udyatāni"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + u becomes o"
+              ],
+              "meaning": "ready to lift out of wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "only",
+              "confidence": "high"
+            },
+            {
+              "form": "mātaḥ",
+              "parts": [
+                "mātaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O mother",
+              "confidence": "high"
+            },
+            {
+              "form": "aniśam",
+              "parts": [
+                "aniśam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "kalayantu",
+              "parts": [
+                "kalayantu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "may they come to",
+              "confidence": "high"
+            },
+            {
+              "form": "mānye",
+              "parts": [
+                "mānye"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O honoured one",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "tvadvandanāni duritāharaṇodyatāni māmeva mātaraniśaṃ kalayantu mānye",
+              "source": "The scanned Śaṅkara volume on Wikisource",
+              "note": "\"ready to take away wrong\""
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Bows to you bring wealth, delight all the senses, can give a kingdom and are ready to lift us out of wrong. Lotus eyed one, honoured mother, may they always come to me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-17",
@@ -299,14 +3261,131 @@
         {
           "printed": "yatkaṭākṣasamupāsanāvidhiḥ sevakasya sakalārthasampadaḥ",
           "easy": "yat-kaṭākṣa-samu-pāsanā-vidhiḥ sevakasya sakalā-rtha-sampadaḥ",
-          "words": []
+          "words": [
+            {
+              "form": "yatkaṭākṣasamupāsanāvidhiḥ",
+              "parts": [
+                "yat",
+                "kaṭākṣa",
+                "samupāsanā",
+                "vidhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the worship of whose sidelong glance",
+              "confidence": "high"
+            },
+            {
+              "form": "sevakasya",
+              "parts": [
+                "sevakasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "for one who serves",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalārthasampadaḥ",
+              "parts": [
+                "sakala",
+                "artha",
+                "sampadaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the riches of every aim",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "santanoti vacanāṅgamānasaistvāṃ murārihṛdayeśvarīṃ bhaje",
           "easy": "santanoti vacanāṅga-māna-saistvāṃ murāri-hṛdaye-śvarīṃ bhaje",
-          "words": []
+          "words": [
+            {
+              "form": "santanoti",
+              "parts": [
+                "santanoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "spreads",
+              "confidence": "high"
+            },
+            {
+              "form": "vacanāṅgamānasaiḥ",
+              "parts": [
+                "vacana",
+                "aṅga",
+                "mānasaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with words, body and mind",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "murārihṛdayeśvarīm",
+              "parts": [
+                "murāri",
+                "hṛdaya",
+                "īśvarīm"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the ruler of Murāri’s heart",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "I worship",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Worship of her sidelong glance spreads the riches of every aim before the one who serves her. With words, body and mind I worship you, ruler of Murāri’s heart.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-18",
@@ -317,14 +3396,134 @@
         {
           "printed": "sarasijanilaye sarojahaste dhavalatamāṃśukagandhamālyaśobhe",
           "easy": "sarasija-nilaye saroja-haste dhavala-tamāṃ-śuka-gandha-mālya-śobhe",
-          "words": []
+          "words": [
+            {
+              "form": "sarasijanilaye",
+              "parts": [
+                "sarasija",
+                "nilaye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who live in the lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "sarojahaste",
+              "parts": [
+                "saroja",
+                "haste"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you with a lotus in your hand",
+              "confidence": "high"
+            },
+            {
+              "form": "dhavalatamāṃśukagandhamālyaśobhe",
+              "parts": [
+                "dhavalatama",
+                "aṃśuka",
+                "gandha",
+                "mālya",
+                "śobhe"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you bright in the whitest robe, with sandal paste and garlands",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "bhagavati harivallabhe manojñe tribhuvanabhūtikari prasīda mahyam",
           "easy": "bhaga-vati hari-vallabhe manojñe tri-bhuvana-bhūti-kari prasīda mahyam",
-          "words": []
+          "words": [
+            {
+              "form": "bhagavati",
+              "parts": [
+                "bhagavati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O blessed one",
+              "confidence": "high"
+            },
+            {
+              "form": "harivallabhe",
+              "parts": [
+                "hari",
+                "vallabhe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O beloved of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "manojñe",
+              "parts": [
+                "manojñe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who know the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanabhūtikari",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "bhūti",
+                "kari"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who bring prosperity to the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "be kind",
+              "confidence": "high"
+            },
+            {
+              "form": "mahyam",
+              "parts": [
+                "mahyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You live in the lotus and hold a lotus, bright in the whitest robe, with sandal paste and garlands. Blessed one, beloved of Hari, who know the heart and bring prosperity to the three worlds, be kind to me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-19",
@@ -335,14 +3534,147 @@
         {
           "printed": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalaplutāṅgīm",
           "easy": "dig-ghasti-bhiḥ kanaka-kumbha-mukhā-vasṛṣṭa-svarvā-hinī-vimala-cāru-jala-plutāṅ-gīm",
-          "words": []
+          "words": [
+            {
+              "form": "digghastibhiḥ",
+              "parts": [
+                "dik",
+                "hastibhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "k + h becomes ggh"
+              ],
+              "meaning": "by the elephants of the directions",
+              "confidence": "high"
+            },
+            {
+              "form": "kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalaplutāṅgīm",
+              "parts": [
+                "kanaka",
+                "kumbha",
+                "mukha",
+                "avasṛṣṭa",
+                "svarvāhinī",
+                "vimala",
+                "cāru",
+                "jala",
+                "pluta",
+                "aṅgīm"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "her whose limbs are bathed in the clear, lovely water of the heavenly river, poured from the mouths of golden jars",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalāplutāṅgīm",
+              "source": "The scanned Śaṅkara volume on Wikisource",
+              "note": "The same meaning"
+            }
+          ]
         },
         {
           "printed": "prātarnamāmi jagatāṃ jananīmaśeṣalokādhināthagṛhiṇīmamṛtābdhiputrīm",
           "easy": "prātar-namāmi jagatāṃ jananī-maśeṣa-lokā-dhinātha-gṛhiṇī-mamṛtā-bdhi-putrīm",
-          "words": []
+          "words": [
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "jananīm",
+              "parts": [
+                "jananīm"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the mother",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣalokādhināthagṛhiṇīm",
+              "parts": [
+                "aśeṣa",
+                "loka",
+                "adhinātha",
+                "gṛhiṇīm"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the wife of the lord of all worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "amṛtābdhiputrīm",
+              "parts": [
+                "amṛta",
+                "abdhi",
+                "putrīm"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the daughter of the ocean of nectar",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The elephants of the directions pour the clear, lovely water of the heavenly river from golden jars and bathe your limbs. In the morning I bow to the mother of the worlds, the wife of the lord of all worlds, the daughter of the ocean of nectar.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-20",
@@ -353,14 +3685,166 @@
         {
           "printed": "kamale kamalākṣavallabhe tvaṃ karuṇāpūrataraṅgitairapāṅgaiḥ",
           "easy": "kamale kamalā-kṣavalla-bhe tvaṃ karuṇā-pūra-taraṅgi-tairapāṅ-gaiḥ",
-          "words": []
+          "words": [
+            {
+              "form": "kamale",
+              "parts": [
+                "kamale"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Kamalā",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalākṣavallabhe",
+              "parts": [
+                "kamala",
+                "akṣa",
+                "vallabhe"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O beloved of the lotus eyed one",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāpūrataraṅgitaiḥ",
+              "parts": [
+                "karuṇā",
+                "pūra",
+                "taraṅgitaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "in which floods of compassion rise in waves",
+              "confidence": "high"
+            },
+            {
+              "form": "apāṅgaiḥ",
+              "parts": [
+                "apāṅgaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "with glances",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "avalokaya māmakiñcanānāṃ prathamaṃ pātramakṛtrimaṃ dayāyāḥ",
           "easy": "ava-lokaya māma-kiñca-nānāṃ prathamaṃ pātra-makṛtri-maṃ dayāyāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "avalokaya",
+              "parts": [
+                "avalokaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "look at",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "akiñcanānām",
+              "parts": [
+                "akiñcanānām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of those who have nothing",
+              "confidence": "high"
+            },
+            {
+              "form": "prathamam",
+              "parts": [
+                "prathamam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the first",
+              "confidence": "high"
+            },
+            {
+              "form": "pātram",
+              "parts": [
+                "pātram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "a vessel",
+              "confidence": "high"
+            },
+            {
+              "form": "akṛtrimam",
+              "parts": [
+                "akṛtrimam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "true",
+              "confidence": "high"
+            },
+            {
+              "form": "dayāyāḥ",
+              "parts": [
+                "dayāyāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "for kindness",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Kamalā, beloved of the lotus eyed one, look at me with your glances, in which floods of compassion rise in waves. I am the first among those who have nothing, and so a true vessel for your kindness.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-21",
@@ -371,14 +3855,191 @@
         {
           "printed": "devi prasīda jagadīśvari lokamātaḥ kalyāṇagātri kamalekṣaṇajīvanāthe",
           "easy": "devi prasīda jagadī-śvari loka-mātaḥ kalyāṇa-gātri kamale-kṣaṇa-jīva-nāthe",
-          "words": []
+          "words": [
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "be kind",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśvari",
+              "parts": [
+                "jagat",
+                "īśvari"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "meaning": "O ruler of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "lokamātaḥ",
+              "parts": [
+                "loka",
+                "mātaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O mother of the people",
+              "confidence": "high"
+            },
+            {
+              "form": "kalyāṇagātri",
+              "parts": [
+                "kalyāṇa",
+                "gātri"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you whose body is blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalekṣaṇajīvanāthe",
+              "parts": [
+                "kamala",
+                "īkṣaṇa",
+                "jīva",
+                "nāthe"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O lotus eyed ruler of life",
+              "confidence": "medium",
+              "alternatives": [
+                "\"ruler of the life of the lotus eyed one\", that is, of Viṣṇu"
+              ]
+            }
+          ]
         },
         {
           "printed": "dāridryabhītihṛdayaṃ śaraṇāgataṃ māmālokaya pratidinaṃ sadayairapāṅgaiḥ",
           "easy": "dāridrya-bhīti-hṛdayaṃ śaraṇā-gataṃ mā-māloka-ya prati-dinaṃ sadayai-rapāṅ-gaiḥ",
-          "words": []
+          "words": [
+            {
+              "form": "dāridryabhītihṛdayam",
+              "parts": [
+                "dāridrya",
+                "bhīti",
+                "hṛdayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose heart fears poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇāgatam",
+              "parts": [
+                "śaraṇa",
+                "āgatam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "come for shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "ālokaya",
+              "parts": [
+                "ālokaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "look at",
+              "confidence": "high"
+            },
+            {
+              "form": "pratidinam",
+              "parts": [
+                "prati",
+                "dinam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "sadayaiḥ",
+              "parts": [
+                "sadayaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with kind",
+              "confidence": "high"
+            },
+            {
+              "form": "apāṅgaiḥ",
+              "parts": [
+                "apāṅgaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "glances",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess, be kind, ruler of the world, mother of the people, whose body is blessed, lotus eyed one, ruler of life. My heart fears poverty, and I have come for shelter. Look at me every day with your kind glances.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "kanakadhara-22",
@@ -389,14 +4050,203 @@
         {
           "printed": "stuvanti ye stutibhiramūbhiranvahaṃ trayīmayīṃ tribhuvanamātaraṃ ramām",
           "easy": "stuvanti ye stuti-bhira-mūbhi-ranvahaṃ trayī-mayīṃ tri-bhuvana-mātaraṃ ramām",
-          "words": []
+          "words": [
+            {
+              "form": "stuvanti",
+              "parts": [
+                "stuvanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "praise",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "stutibhiḥ",
+              "parts": [
+                "stutibhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with hymns",
+              "confidence": "high"
+            },
+            {
+              "form": "amūbhiḥ",
+              "parts": [
+                "amūbhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "with these",
+              "confidence": "high"
+            },
+            {
+              "form": "anvaham",
+              "parts": [
+                "anvaham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "trayīmayīm",
+              "parts": [
+                "trayīmayīm"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "made of the three Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanamātaram",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "mātaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the mother of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "ramām",
+              "parts": [
+                "ramām"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Ramā",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "guṇādhikā gurutarabhāgyabhāgino bhavanti te bhuvi budhabhāvitāśayāḥ",
           "easy": "guṇā-dhikā guru-tara-bhāgya-bhāgino bhavanti te bhuvi budha-bhāvi-tāśayāḥ",
-          "words": []
+          "words": [
+            {
+              "form": "guṇādhikāḥ",
+              "parts": [
+                "guṇa",
+                "adhikāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "rich in good qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "gurutarabhāgyabhāginaḥ",
+              "parts": [
+                "gurutara",
+                "bhāgya",
+                "bhāginaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before g",
+              "meaning": "sharing in great fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavanti",
+              "parts": [
+                "bhavanti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "become",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvi",
+              "parts": [
+                "bhuvi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "on earth",
+              "confidence": "high"
+            },
+            {
+              "form": "budhabhāvitāśayāḥ",
+              "parts": [
+                "budha",
+                "bhāvita",
+                "āśayāḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose thoughts the wise honour",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "guṇādhikā gurutarabhāgyabhājino bhavanti te bhuvi budhabhāvitāśayāḥ",
+              "source": "The scanned Śaṅkara volume on Wikisource",
+              "note": "The same meaning"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Those who praise Ramā every day with these hymns, her who is made of the three Vedas and is the mother of the three worlds, become rich in good qualities. They share in great fortune, and the wise on earth look up to their thoughts.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

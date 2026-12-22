@@ -11,14 +11,152 @@
         {
           "printed": "sarasvati namastubhyaṃ varade kāmarūpiṇi",
           "easy": "sarasvati namas-tubhyaṃ varade kāma-rūpiṇi",
-          "words": []
+          "words": [
+            {
+              "form": "sarasvati",
+              "parts": [
+                "sarasvati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Sarasvatī",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "varade",
+              "parts": [
+                "varade"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "O giver of wishes",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmarūpiṇi",
+              "parts": [
+                "kāma",
+                "rūpiṇi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who take any form",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "vidyārambhaṃ kariṣyāmi siddhirbhavatu me sadā",
           "easy": "vidyā-rambhaṃ kari-ṣyāmi siddhir-bhavatu me sadā",
-          "words": []
+          "words": [
+            {
+              "form": "vidyārambham",
+              "parts": [
+                "vidyā",
+                "ārambham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "the beginning of study",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyāmi",
+              "parts": [
+                "kariṣyāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I will make",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhiḥ",
+              "parts": [
+                "siddhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "success",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "may there be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "for me",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Sarasvatī, I bow to you, giver of wishes, who can take any form. I am about to begin my study. May I always succeed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-vandana-2",
@@ -29,14 +167,271 @@
         {
           "printed": "yā kundendutuṣārahāradhavalā yā śubhravastrāvṛtā yā vīṇāvaradaṇḍamaṇḍitakarā yā śvetapadmāsanā",
           "easy": "yā kunde-ndutuṣāra-hāra-dhavalā yā śubhra-vastrā-vṛtā yā vīṇā-vara-daṇḍa-maṇḍita-karā yā śveta-padmā-sanā",
-          "words": []
+          "words": [
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "kundendutuṣārahāradhavalā",
+              "parts": [
+                "kunda",
+                "indu",
+                "tuṣāra",
+                "hāra",
+                "dhavalā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "white like jasmine, the moon and a string of snow",
+              "confidence": "high",
+              "alternatives": [
+                "\"white like jasmine, the moon, snow and a pearl necklace\", with tuṣāra and hāra as two things"
+              ]
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhravastrāvṛtā",
+              "parts": [
+                "śubhra",
+                "vastra",
+                "āvṛtā"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "dressed in shining white",
+              "confidence": "high"
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "vīṇāvaradaṇḍamaṇḍitakarā",
+              "parts": [
+                "vīṇā",
+                "vara",
+                "daṇḍa",
+                "maṇḍita",
+                "karā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "hands are graced by the fine neck of the vīṇā",
+              "confidence": "high"
+            },
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "śvetapadmāsanā",
+              "parts": [
+                "śveta",
+                "padma",
+                "āsanā"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "seated on a white lotus",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "yā brahmācyutaśaṅkaraprabhṛtibhirdevaiḥ sadā vanditā sā māṃ pātu sarasvatī bhagavatī niḥśeṣajāḍyāpahā",
           "easy": "yā brahmā-cyuta-śaṅkara-prabhṛti-bhir-devaiḥ sadā vanditā sā māṃ pātu sara-svatī bhaga-vatī niḥśeṣa-jāḍyā-pahā",
-          "words": []
+          "words": [
+            {
+              "form": "yā",
+              "parts": [
+                "yā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmācyutaśaṅkaraprabhṛtibhiḥ",
+              "parts": [
+                "brahma",
+                "acyuta",
+                "śaṅkara",
+                "prabhṛtibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "beginning with Brahmā, Viṣṇu and Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "devaiḥ",
+              "parts": [
+                "devaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "by the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vanditā",
+              "parts": [
+                "vanditā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "praised",
+              "confidence": "high",
+              "alternatives": [
+                "pūjitā, \"worshipped\", is heard here too. No copy with it was checked"
+              ]
+            },
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "she",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may protect",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasvatī",
+              "parts": [
+                "sarasvatī"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "Sarasvatī",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavatī",
+              "parts": [
+                "bhagavatī"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "the blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "niḥśeṣajāḍyāpahā",
+              "parts": [
+                "niḥśeṣa",
+                "jāḍya",
+                "apahā"
+              ],
+              "at": [
+                9
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who takes away all dullness",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "She is white like jasmine, the moon and a string of snow, and is dressed in shining white. Her hands are graced by the fine neck of the vīṇā, and she sits on a white lotus. Brahmā, Viṣṇu, Śiva and the other gods always bow to her. May that blessed Sarasvatī, who takes away all dullness, protect me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-vandana-3",
@@ -47,14 +442,257 @@
         {
           "printed": "śuklāṃ brahmavicārasāraparamāmādyāṃ jagadvyāpinīṃ vīṇāpustakadhāriṇīmabhayadāṃ jāḍyāndhakārāpahām",
           "easy": "śuklāṃ brahma-vicāra-sāra-paramā-mādyāṃ jagad-vyāpinīṃ vīṇā-pustaka-dhāriṇī-mabhaya-dāṃ jāḍyān-dhakārā-pahām",
-          "words": []
+          "words": [
+            {
+              "form": "śuklām",
+              "parts": [
+                "śuklām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the white one",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmavicārasāraparamām",
+              "parts": [
+                "brahma",
+                "vicāra",
+                "sāra",
+                "paramām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest essence of thinking on Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "ādyām",
+              "parts": [
+                "ādyām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the first",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadvyāpinīm",
+              "parts": [
+                "jagat",
+                "vyāpinīm"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "who fills the world",
+              "confidence": "high"
+            },
+            {
+              "form": "vīṇāpustakadhāriṇīm",
+              "parts": [
+                "vīṇā",
+                "pustaka",
+                "dhāriṇīm"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who holds a vīṇā and a book",
+              "confidence": "high"
+            },
+            {
+              "form": "abhayadām",
+              "parts": [
+                "abhaya",
+                "dām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who gives freedom from fear",
+              "confidence": "high"
+            },
+            {
+              "form": "jāḍyāndhakārāpahām",
+              "parts": [
+                "jāḍya",
+                "andhakāra",
+                "apahām"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "who drives away the darkness of dullness",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "haste sphāṭikamālikāṃ vidadhatīṃ padmāsane saṃsthitāṃ vande tāṃ parameśvarīṃ bhagavatīṃ buddhipradāṃ śāradām",
           "easy": "haste sphāṭika-mālikāṃ vida-dhatīṃ padmā-sane saṃsthitāṃ vande tāṃ para-meśvarīṃ bhaga-vatīṃ buddhi-pradāṃ śāra-dām",
-          "words": []
+          "words": [
+            {
+              "form": "haste",
+              "parts": [
+                "haste"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in her hand",
+              "confidence": "high"
+            },
+            {
+              "form": "sphāṭikamālikām",
+              "parts": [
+                "sphāṭika",
+                "mālikām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a crystal rosary",
+              "confidence": "high"
+            },
+            {
+              "form": "vidadhatīm",
+              "parts": [
+                "vidadhatīm"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "holding",
+              "confidence": "high"
+            },
+            {
+              "form": "padmāsane",
+              "parts": [
+                "padma",
+                "āsane"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "on a lotus seat",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsthitām",
+              "parts": [
+                "saṃsthitām"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "seated",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "tām",
+              "parts": [
+                "tām"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "her",
+              "confidence": "high"
+            },
+            {
+              "form": "parameśvarīm",
+              "parts": [
+                "parama",
+                "īśvarīm"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavatīm",
+              "parts": [
+                "bhagavatīm"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "buddhipradām",
+              "parts": [
+                "buddhi",
+                "pradām"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "who gives understanding",
+              "confidence": "high"
+            },
+            {
+              "form": "śāradām",
+              "parts": [
+                "śāradām"
+              ],
+              "at": [
+                10
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śāradā",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the white one, the highest essence of thinking on Brahman, the first, who fills the world. She holds the vīṇā and a book, gives freedom from fear and drives away the darkness of dullness. She carries a crystal rosary in her hand and sits on a lotus. I bow to that highest ruler, the blessed Śāradā, who gives understanding.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

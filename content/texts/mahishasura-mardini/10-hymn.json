@@ -11,24 +11,269 @@
         {
           "printed": "ayi girinandini nanditamedini viśvavinodini nandinute",
           "easy": "ayi giri-nandini nandita-medini viśva-vino-dini nandi-nute",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "girinandini",
+              "parts": [
+                "giri",
+                "nandini"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "nanditamedini",
+              "parts": [
+                "nandita",
+                "medini"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who gladden the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvavinodini",
+              "parts": [
+                "viśva",
+                "vinodini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who delight everyone",
+              "confidence": "high"
+            },
+            {
+              "form": "nandinute",
+              "parts": [
+                "nandi",
+                "nute"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you praised by Nandin",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi girinandini nanditamedini viśvavinodini nandanute",
+              "source": "An older version of the Wikisource page, revision 418763",
+              "note": "Probably a slip for the same words"
+            }
+          ]
         },
         {
-          "printed": "girivaravindhyaśirodhinivāsini viṣṇuvilāsini jiṣṇunute",
-          "easy": "giri-vara-vindhya-śiro-dhini-vāsini viṣṇu-vilā-sini jiṣṇu-nute",
-          "words": []
+          "printed": "girivaravindhyaśiro’dhinivāsini viṣṇuvilāsini jiṣṇunute",
+          "easy": "giri-vara-vindhya-śiro-’dhini-vāsini viṣṇu-vilā-sini jiṣṇu-nute",
+          "words": [
+            {
+              "form": "girivaravindhyaśiro’dhinivāsini",
+              "parts": [
+                "giri",
+                "vara",
+                "vindhya",
+                "śiraḥ",
+                "adhinivāsini"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ + a becomes o, and the a falls silent"
+              ],
+              "meaning": "O you who live on the peak of the great Vindhya hills",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuvilāsini",
+              "parts": [
+                "viṣṇu",
+                "vilāsini"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who play with Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "jiṣṇunute",
+              "parts": [
+                "jiṣṇu",
+                "nute"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you praised by Jiṣṇu",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "bhagavati he śitikaṇṭhakuṭumbini bhūrikuṭumbini bhūrikṛte",
           "easy": "bhaga-vati he śiti-kaṇṭha-kuṭum-bini bhūri-kuṭum-bini bhūri-kṛte",
-          "words": []
+          "words": [
+            {
+              "form": "bhagavati",
+              "parts": [
+                "bhagavati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O blessed one",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "śitikaṇṭhakuṭumbini",
+              "parts": [
+                "śitikaṇṭha",
+                "kuṭumbini"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O wife of the dark necked one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūrikuṭumbini",
+              "parts": [
+                "bhūri",
+                "kuṭumbini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you with a great family",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūrikṛte",
+              "parts": [
+                "bhūri",
+                "kṛte"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you who do so much",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Daughter of the mountain, who gladden the earth and delight everyone, praised by Nandin, who live on the peak of the great Vindhya hills, play with Viṣṇu and are praised by Jiṣṇu, blessed one, wife of the dark necked Śiva, with a great family, who do so much: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-2",
@@ -39,24 +284,249 @@
         {
           "printed": "suravaravarṣiṇi durdharadharṣiṇi durmukhamarṣiṇi harṣarate",
           "easy": "sura-vara-varṣiṇi durdhara-dharṣiṇi durmukha-marṣiṇi harṣa-rate",
-          "words": []
+          "words": [
+            {
+              "form": "suravaravarṣiṇi",
+              "parts": [
+                "sura",
+                "vara",
+                "varṣiṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who shower gifts on the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "durdharadharṣiṇi",
+              "parts": [
+                "durdhara",
+                "dharṣiṇi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who attack the unstoppable",
+              "confidence": "high"
+            },
+            {
+              "form": "durmukhamarṣiṇi",
+              "parts": [
+                "durmukha",
+                "marṣiṇi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who bear with the harsh",
+              "confidence": "high"
+            },
+            {
+              "form": "harṣarate",
+              "parts": [
+                "harṣa",
+                "rate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who delight in joy",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "tribhuvanapoṣiṇi śaṅkaratoṣiṇi kilbiṣamoṣiṇi ghoṣarate",
           "easy": "tri-bhuvana-poṣiṇi śaṅkara-toṣiṇi kilbiṣa-moṣiṇi ghoṣa-rate",
-          "words": []
+          "words": [
+            {
+              "form": "tribhuvanapoṣiṇi",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "poṣiṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who feed the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaratoṣiṇi",
+              "parts": [
+                "śaṅkara",
+                "toṣiṇi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who please Śaṅkara",
+              "confidence": "high"
+            },
+            {
+              "form": "kilbiṣamoṣiṇi",
+              "parts": [
+                "kilbiṣa",
+                "moṣiṇi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who take away wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "ghoṣarate",
+              "parts": [
+                "ghoṣa",
+                "rate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who delight in sound",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "danujaniroṣiṇi ditisutaroṣiṇi durmadaśoṣiṇi sindhusute",
           "easy": "danuja-niro-ṣiṇi diti-suta-roṣiṇi durmada-śoṣiṇi sindhu-sute",
-          "words": []
+          "words": [
+            {
+              "form": "danujaniroṣiṇi",
+              "parts": [
+                "danuja",
+                "niroṣiṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who are angry with the sons of Danu",
+              "confidence": "high"
+            },
+            {
+              "form": "ditisutaroṣiṇi",
+              "parts": [
+                "ditisuta",
+                "roṣiṇi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who are angry with the sons of Diti",
+              "confidence": "high"
+            },
+            {
+              "form": "durmadaśoṣiṇi",
+              "parts": [
+                "durmada",
+                "śoṣiṇi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who dry up false pride",
+              "confidence": "high"
+            },
+            {
+              "form": "sindhusute",
+              "parts": [
+                "sindhu",
+                "sute"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O daughter of the ocean",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You shower gifts on the gods, attack the unstoppable, bear with the harsh and delight in joy. You feed the three worlds, please Śaṅkara, take away wrong and delight in the sound of battle. You are angry with the sons of Danu and with the sons of Diti, dry up false pride, and are the daughter of the ocean: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-3",
@@ -67,24 +537,241 @@
         {
           "printed": "ayi jagadamba madamba kadambavanapriyavāsini hāsarate",
           "easy": "ayi jagadamba madamba kadamba-vana-priya-vāsini hāsa-rate",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadamba",
+              "parts": [
+                "jagat",
+                "amba"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "O mother of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "madamba",
+              "parts": [
+                "mat",
+                "amba"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "O my mother",
+              "confidence": "high"
+            },
+            {
+              "form": "kadambavanapriyavāsini",
+              "parts": [
+                "kadamba",
+                "vana",
+                "priya",
+                "vāsini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who love to live in the kadamba forest",
+              "confidence": "high"
+            },
+            {
+              "form": "hāsarate",
+              "parts": [
+                "hāsa",
+                "rate"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you who delight in laughter",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "śikhariśiromaṇituṅgahimālayaśṛṅganijālayamadhyagate",
           "easy": "śikhari-śiro-maṇi-tuṅga-himā-laya-śṛṅga-nijā-laya-madhya-gate",
-          "words": []
+          "words": [
+            {
+              "form": "śikhariśiromaṇituṅgahimālayaśṛṅganijālayamadhyagate",
+              "parts": [
+                "śikhari",
+                "śiromaṇi",
+                "tuṅga",
+                "himālaya",
+                "śṛṅga",
+                "nija",
+                "ālaya",
+                "madhya",
+                "gate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you whose home is in the middle of the high peaks of the Himālaya, crest jewel of mountains",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "madhumadhure madhukaiṭabhagañjini kaiṭabhabhañjini rāsarate",
           "easy": "madhu-madhure madhu-kaiṭabha-gañjini kaiṭabha-bhañjini rāsa-rate",
-          "words": []
+          "words": [
+            {
+              "form": "madhumadhure",
+              "parts": [
+                "madhu",
+                "madhure"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you sweet as honey",
+              "confidence": "high"
+            },
+            {
+              "form": "madhukaiṭabhagañjini",
+              "parts": [
+                "madhu",
+                "kaiṭabha",
+                "gañjini"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who humbled Madhu and Kaiṭabha",
+              "confidence": "high"
+            },
+            {
+              "form": "kaiṭabhabhañjini",
+              "parts": [
+                "kaiṭabha",
+                "bhañjini"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who broke Kaiṭabha",
+              "confidence": "high"
+            },
+            {
+              "form": "rāsarate",
+              "parts": [
+                "rāsa",
+                "rate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who delight in the dance",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Mother of the world, my mother, who love to live in the kadamba forest and delight in laughter, whose home is in the middle of the high peaks of the Himālaya, crest jewel of mountains, sweeter than honey, who destroyed Madhu and Kaiṭabha and delight in the dance: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-4",
@@ -95,24 +782,193 @@
         {
           "printed": "ayi śatakhaṇḍavikhaṇḍitaruṇḍavituṇḍitaśuṇḍagajādhipate",
           "easy": "ayi śata-khaṇḍa-vikhaṇ-ḍita-ruṇḍa-vituṇ-ḍita-śuṇḍa-gajā-dhipate",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "śatakhaṇḍavikhaṇḍitaruṇḍavituṇḍitaśuṇḍagajādhipate",
+              "parts": [
+                "śata",
+                "khaṇḍa",
+                "vikhaṇḍita",
+                "ruṇḍa",
+                "vituṇḍita",
+                "śuṇḍa",
+                "gaja",
+                "adhipate"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who cut the lords of elephants into a hundred pieces, headless and with trunks struck off",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "ripugajagaṇḍavidāraṇacaṇḍaparākramaśauṇḍamṛgādhipate",
           "easy": "ripu-gaja-gaṇḍa-vidā-raṇa-caṇḍa-parā-krama-śauṇḍa-mṛgā-dhipate",
-          "words": []
+          "words": [
+            {
+              "form": "ripugajagaṇḍavidāraṇacaṇḍaparākramaśauṇḍamṛgādhipate",
+              "parts": [
+                "ripu",
+                "gaja",
+                "gaṇḍa",
+                "vidāraṇa",
+                "caṇḍa",
+                "parākrama",
+                "śauṇḍa",
+                "mṛga",
+                "adhipate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you whose lion is mighty and fierce in tearing the cheeks of the enemy’s elephants",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ripugajagaṇḍavidāraṇacaṇḍaparākramaśuṇḍamṛgādhipate",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "Probably a slip for the same words"
+            }
+          ]
         },
         {
           "printed": "nijabhujadaṇḍavipāṭitacaṇḍanipāṭitamuṇḍabhaṭādhipate",
           "easy": "nija-bhuja-daṇḍa-vipā-ṭita-caṇḍa-nipā-ṭita-muṇḍa-bhaṭā-dhipate",
-          "words": []
+          "words": [
+            {
+              "form": "nijabhujadaṇḍavipāṭitacaṇḍanipāṭitamuṇḍabhaṭādhipate",
+              "parts": [
+                "nija",
+                "bhuja",
+                "daṇḍa",
+                "vipāṭita",
+                "caṇḍa",
+                "nipāṭita",
+                "muṇḍa",
+                "bhaṭa",
+                "adhipate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who with the staff of your own arm split Caṇḍa and struck down Muṇḍa, lord of soldiers",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "nijabhujadaṇḍanipātitakhaṇḍavipātitamuṇḍabhaṭādhipate",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"broken to pieces\" for Caṇḍa"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You cut the lords of elephants into a hundred pieces, headless and with their trunks struck off. Your lion is mighty and fierce in tearing the cheeks of the enemy’s elephants. With the staff of your own arm you brought down the fierce Caṇḍa and the captain Muṇḍa: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-5",
@@ -123,24 +979,197 @@
         {
           "printed": "ayi raṇadurmadaśatruvadhodyatadurdharanirjaraśaktibhṛte",
           "easy": "ayi raṇa-durmada-śatru-vadho-dyata-durdhara-nirjara-śakti-bhṛte",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇadurmadaśatruvadhodyatadurdharanirjaraśaktibhṛte",
+              "parts": [
+                "raṇa",
+                "durmada",
+                "śatru",
+                "vadha",
+                "udyata",
+                "durdhara",
+                "nirjara",
+                "śakti",
+                "bhṛte"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "O you who hold unstoppable and undying power, ready to kill enemies drunk with battle",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi raṇadurmadaśatruvadhoddharadurdharanirjaraśaktibhṛte",
+              "source": "An older version of the Wikisource page, revision 409938",
+              "note": "Much the same meaning"
+            }
+          ]
         },
         {
           "printed": "caturavicāradhurīṇamahāśivadūtakṛtapramathādhipate",
           "easy": "catura-vicāra-dhurīṇa-mahā-śiva-dūta-kṛta-pramathā-dhipate",
-          "words": []
+          "words": [
+            {
+              "form": "caturavicāradhurīṇamahāśivadūtakṛtapramathādhipate",
+              "parts": [
+                "catura",
+                "vicāra",
+                "dhurīṇa",
+                "mahā",
+                "śiva",
+                "dūta",
+                "kṛta",
+                "pramatha",
+                "adhipate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who made the great Śiva your messenger, first in wise thought, the lord of the Pramathas",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "caturavicāradhurīṇamahāśayadūtakṛtapramathādhipate",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "\"the noble one\" for \"the great Śiva\""
+            }
+          ]
         },
         {
           "printed": "duritadurīhadurāśayadurmatidānavadūtakṛtāntamate",
           "easy": "durita-durīha-durāśaya-durmati-dānava-dūta-kṛtānta-mate",
-          "words": []
+          "words": [
+            {
+              "form": "duritadurīhadurāśayadurmatidānavadūtakṛtāntamate",
+              "parts": [
+                "durita",
+                "durīha",
+                "durāśaya",
+                "durmati",
+                "dānava",
+                "dūta",
+                "kṛtānta",
+                "mate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose thought brought an end to the messenger of the demons, bad in deed, wish, aim and mind",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "duritadurīhadurāśayadurmatidānavadūtadurantagate",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "\"hard to reach for the messenger of the demons\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You hold unstoppable and undying power, ready to kill enemies drunk with battle. You made the great Śiva, first in wise thought, your messenger, the lord of the Pramathas. You brought to an end the messenger of the demons, whose thoughts and wishes were bad: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-6",
@@ -151,24 +1180,197 @@
         {
           "printed": "ayi śaraṇāgatavairivadhūvaravīravarābhayadānakare",
           "easy": "ayi śaraṇā-gata-vairi-vadhū-vara-vīra-varā-bhaya-dāna-kare",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇāgatavairivadhūvaravīravarābhayadānakare",
+              "parts": [
+                "śaraṇa",
+                "āgata",
+                "vairi",
+                "vadhū",
+                "vara",
+                "vīra",
+                "vara",
+                "abhaya",
+                "dāna",
+                "kare"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "O you whose hand gives safety to the brave husbands of enemy wives who come for shelter",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi śaraṇāgatavairivadhūgaṇavīravarābhayadāyikare",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "\"the many wives of enemies\""
+            }
+          ]
         },
         {
           "printed": "tribhuvanamastakaśūlavirodhiśirodhikṛtāmalaśūlakare",
           "easy": "tri-bhuvana-mastaka-śūla-virodhi-śirodhi-kṛtā-mala-śūla-kare",
-          "words": []
+          "words": [
+            {
+              "form": "tribhuvanamastakaśūlavirodhiśirodhikṛtāmalaśūlakare",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "mastaka",
+                "śūla",
+                "virodhi",
+                "śirodhi",
+                "kṛta",
+                "amala",
+                "śūla",
+                "kare"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you with the spotless trident in your hand, set against the necks of those who are a spear in the head of the three worlds",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "dhimidhimitāmaradundubhinādamuhurmukharīkṛtadiṅnikare",
           "easy": "dhimi-dhimi-tāmara-dundubhi-nāda-muhur-mukharī-kṛta-diṅni-kare",
-          "words": []
+          "words": [
+            {
+              "form": "dhimidhimitāmaradundubhinādamuhurmukharīkṛtadiṅnikare",
+              "parts": [
+                "dhimidhimi",
+                "tāmara",
+                "dundubhi",
+                "nāda",
+                "muhuḥ",
+                "mukharīkṛta",
+                "dik",
+                "nikare"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before m becomes r",
+                "k before n becomes ṅ"
+              ],
+              "meaning": "O you who fill all the directions again and again with the sound of the drum, dhimi dhimi",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dumidumitāmaradundubhinādamahomukharīkṛtatigmakare",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "Unclear"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your hand gives safety to the brave husbands of the enemy wives who come to you for shelter. In your hand is the spotless trident, set against the heads of those who are a spear in the head of the three worlds. The sound of your drum, dhimi dhimi, fills every direction again and again: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-7",
@@ -179,24 +1381,197 @@
         {
           "printed": "ayi nijahuṅkṛtimātranirākṛtadhūmravilocanadhūmraśate",
           "easy": "ayi nija-huṅkṛti-mātra-nirā-kṛta-dhūmra-vilocana-dhūmra-śate",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "nijahuṅkṛtimātranirākṛtadhūmravilocanadhūmraśate",
+              "parts": [
+                "nija",
+                "huṅkṛti",
+                "mātra",
+                "nirākṛta",
+                "dhūmravilocana",
+                "dhūmra",
+                "śate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who by your mere sound \"hum\" scattered Dhūmravilocana and hundreds dark as smoke",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "samaraviśoṣitaśoṇitabījasamudbhavaśoṇitabījalate",
           "easy": "samara-viśo-ṣita-śoṇita-bīja-samu-dbhava-śoṇita-bīja-late",
-          "words": []
+          "words": [
+            {
+              "form": "samaraviśoṣitaśoṇitabījasamudbhavaśoṇitabījalate",
+              "parts": [
+                "samara",
+                "viśoṣita",
+                "śoṇitabīja",
+                "samudbhava",
+                "śoṇita",
+                "bīja",
+                "late"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O creeper grown from the blood seeds that came from Raktabīja, dried up in battle",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "śiva śiva śumbhaniśumbhamahāhavatarpitabhūtapiśācarate",
           "easy": "śiva śiva śumbha-niśumbha-mahā-hava-tarpita-bhūta-piśāca-rate",
-          "words": []
+          "words": [
+            {
+              "form": "śiva",
+              "parts": [
+                "śiva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kind",
+              "confidence": "high",
+              "alternatives": [
+                "śivaśiva, an exclamation, \"oh, oh!\""
+              ]
+            },
+            {
+              "form": "śiva",
+              "parts": [
+                "śiva"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "kind",
+              "confidence": "high",
+              "alternatives": [
+                "śivaśiva, an exclamation, \"oh, oh!\""
+              ]
+            },
+            {
+              "form": "śumbhaniśumbhamahāhavatarpitabhūtapiśācarate",
+              "parts": [
+                "śumbha",
+                "niśumbha",
+                "mahā",
+                "āhava",
+                "tarpita",
+                "bhūta",
+                "piśāca",
+                "rate"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "O you who delight in the ghosts and goblins fed in the great battle with Śumbha and Niśumbha",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "By the mere sound \"hum\" you scattered hundreds of demons like Dhūmravilocana, dark as smoke. You are the creeper that grew from the seeds of Raktabīja’s blood, dried up in battle. Kind one, you delight in the ghosts who were fed in the great battle with Śumbha and Niśumbha: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-8",
@@ -207,24 +1582,185 @@
         {
           "printed": "dhanuranuṣaṅgaraṇakṣaṇasaṅgaparisphuradaṅganaṭatkaṭake",
           "easy": "dhanu-ranu-ṣaṅga-raṇa-kṣaṇa-saṅga-pari-sphura-daṅga-naṭat-kaṭake",
-          "words": []
+          "words": [
+            {
+              "form": "dhanuranuṣaṅgaraṇakṣaṇasaṅgaparisphuradaṅganaṭatkaṭake",
+              "parts": [
+                "dhanuḥ",
+                "anuṣaṅga",
+                "raṇa",
+                "kṣaṇa",
+                "saṅga",
+                "parisphurat",
+                "aṅga",
+                "naṭat",
+                "kaṭake"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before a becomes r",
+                "t before a becomes d"
+              ],
+              "meaning": "O you whose bracelets dance on flashing limbs as you meet the moment of battle with your bow",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dhanuranusaṅgaraṇakṣaṇasaṅgaparisphuradaṅganaṭatkaṭake",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "The same meaning"
+            }
+          ]
         },
         {
           "printed": "kanakapiśaṅgapṛṣatkaniṣaṅgarasadbhaṭaśṛṅgahatābaṭuke",
           "easy": "kanaka-piśaṅga-pṛṣatka-niṣaṅga-rasad-bhaṭa-śṛṅga-hatā-baṭuke",
-          "words": []
+          "words": [
+            {
+              "form": "kanakapiśaṅgapṛṣatkaniṣaṅgarasadbhaṭaśṛṅgahatābaṭuke",
+              "parts": [
+                "kanaka",
+                "piśaṅga",
+                "pṛṣatka",
+                "niṣaṅga",
+                "rasat",
+                "bhaṭa",
+                "śṛṅga",
+                "hata",
+                "abaṭuke"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before bh becomes d",
+                "a + a becomes ā"
+              ],
+              "meaning": "O you with golden brown arrows and quiver, who struck down the loudest of the soldiers",
+              "confidence": "low",
+              "alternatives": [
+                "The end may be hatā + baṭuke, \"who struck down Baṭuka\""
+              ]
+            }
+          ]
         },
         {
           "printed": "kṛtacaturaṅgabalakṣitiraṅgaghaṭadbahuraṅgaraṭadbaṭuke",
           "easy": "kṛta-catu-raṅga-bala-kṣiti-raṅga-ghaṭad-bahu-raṅga-raṭad-baṭuke",
-          "words": []
+          "words": [
+            {
+              "form": "kṛtacaturaṅgabalakṣitiraṅgaghaṭadbahuraṅgaraṭadbaṭuke",
+              "parts": [
+                "kṛta",
+                "catuḥ",
+                "aṅga",
+                "bala",
+                "kṣiti",
+                "raṅga",
+                "ghaṭat",
+                "bahu",
+                "raṅga",
+                "raṭat",
+                "baṭuke"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before a becomes r",
+                "t before b becomes d",
+                "t before b becomes d"
+              ],
+              "meaning": "O you who made the field of the army of four parts ring with many colours and shouting boys",
+              "confidence": "low"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your bracelets dance on your flashing limbs as you meet the moment of battle with your bow. Your arrows are brown with gold, and with your quiver you struck down the loud soldiers and Baṭuka. You made the field of battle, with its army of four parts, ring with many colours and shouting boys: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-9",
@@ -235,24 +1771,183 @@
         {
           "printed": "suralalanātatatheyitatheyikṛtābhinayodaranṛtyarate",
           "easy": "sura-lalanā-tata-theyi-tatheyi-kṛtā-bhinayo-dara-nṛtya-rate",
-          "words": []
+          "words": [
+            {
+              "form": "suralalanātatatheyitatheyikṛtābhinayodaranṛtyarate",
+              "parts": [
+                "sura",
+                "lalanā",
+                "tatatheyi",
+                "tatheyi",
+                "kṛta",
+                "abhinaya",
+                "udara",
+                "nṛtya",
+                "rate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + u becomes o"
+              ],
+              "meaning": "O you who delight in the dance, rich in feeling, made by the women of the gods to tatatheyi tatheyi",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "kṛtakukuthaḥ kukutho gaḍadādikatālakutūhalagānarate",
           "easy": "kṛta-kukuthaḥ kukutho gaḍadā-dika-tāla-kutūhala-gāna-rate",
-          "words": []
+          "words": [
+            {
+              "form": "kṛtakukuthaḥ",
+              "parts": [
+                "kṛta",
+                "kukuthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "made with kukutha",
+              "confidence": "low"
+            },
+            {
+              "form": "kukuthaḥ",
+              "parts": [
+                "kukuthaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "kukutha",
+              "confidence": "low"
+            },
+            {
+              "form": "gaḍadādikatālakutūhalagānarate",
+              "parts": [
+                "gaḍadādika",
+                "tāla",
+                "kutūhala",
+                "gāna",
+                "rate"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "O you who delight in song with lively beats such as gaḍada",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "dhudhukuṭadhukkuṭadhindhimitadhvanidhīramṛdaṅganinādarate",
           "easy": "dhudhu-kuṭa-dhukkuṭa-dhindhi-mita-dhvani-dhīra-mṛdaṅga-nināda-rate",
-          "words": []
+          "words": [
+            {
+              "form": "dhudhukuṭadhukkuṭadhindhimitadhvanidhīramṛdaṅganinādarate",
+              "parts": [
+                "dhudhukuṭa",
+                "dhukkuṭa",
+                "dhindhimita",
+                "dhvani",
+                "dhīra",
+                "mṛdaṅga",
+                "nināda",
+                "rate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who delight in the sound of the drum, deep with dhudhukuṭa dhukkuṭa dhindhimita",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You delight in the dance, rich in feeling, that the women of the gods perform to the syllables tatatheyi tatheyi. You delight in song with the lively beats kukutha and gaḍada. You delight in the deep sound of the drum, dhudhukuṭa dhukkuṭa dhindhimita: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-10",
@@ -263,24 +1958,202 @@
         {
           "printed": "jaya jaya japyajaye jayaśabdaparastutitatparaviśvanute",
           "easy": "jaya jaya japya-jaye jaya-śabda-para-stuti-tatpara-viśva-nute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "japyajaye",
+              "parts": [
+                "japya",
+                "jaye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you whose victory is sung",
+              "confidence": "high"
+            },
+            {
+              "form": "jayaśabdaparastutitatparaviśvanute",
+              "parts": [
+                "jaya",
+                "śabda",
+                "para",
+                "stuti",
+                "tatpara",
+                "viśva",
+                "nute"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you praised by everyone eager to praise with the word \"victory\"",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jhaṇajhaṇajhiñjhimajhaṅkṛtanūpuraśiñjitamohitabhūtapate",
           "easy": "jhaṇa-jhaṇa-jhiñjhima-jhaṅkṛta-nūpura-śiñjita-mohita-bhūta-pate",
-          "words": []
+          "words": [
+            {
+              "form": "jhaṇajhaṇajhiñjhimajhaṅkṛtanūpuraśiñjitamohitabhūtapate",
+              "parts": [
+                "jhaṇajhaṇa",
+                "jhiñjhima",
+                "jhaṅkṛta",
+                "nūpura",
+                "śiñjita",
+                "mohita",
+                "bhūta",
+                "pate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who charm the lord of beings with the tinkling of your anklets, jhaṇa jhaṇa jhiñjhima",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "jhaṇajhaṇajhiñjhimijhiṅkṛtanūpurasiñjitamohitabhūtapate",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "The same meaning"
+            }
+          ]
         },
         {
           "printed": "naṭitanaṭārdhanaṭīnaṭanāyakanāṭitanāṭyasugānarate",
           "easy": "naṭita-naṭārdha-naṭī-naṭa-nāyaka-nāṭita-nāṭya-sugāna-rate",
-          "words": []
+          "words": [
+            {
+              "form": "naṭitanaṭārdhanaṭīnaṭanāyakanāṭitanāṭyasugānarate",
+              "parts": [
+                "naṭita",
+                "naṭa",
+                "ardha",
+                "naṭī",
+                "naṭa",
+                "nāyaka",
+                "nāṭita",
+                "nāṭya",
+                "sugāna",
+                "rate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who delight in the fine song of the play danced by the lord of dancers, half dancer and half dancing girl",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Victory, victory to you, whose victory is sung, praised by everyone who is eager to praise with the word \"victory\". You charm the lord of beings with the tinkling of your anklets, jhaṇa jhaṇa jhiñjhima. You delight in the fine song of the play danced by the lord of dancers, half dancer and half dancing girl: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-11",
@@ -291,24 +2164,176 @@
         {
           "printed": "ayi sumanaḥsumanaḥsumanaḥsumanaḥsumanoharakāntiyute",
           "easy": "ayi sumanaḥ-sumanaḥ-sumanaḥ-sumanaḥ-sumano-hara-kānti-yute",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "sumanaḥsumanaḥsumanaḥsumanaḥsumanoharakāntiyute",
+              "parts": [
+                "sumanaḥ",
+                "sumanaḥ",
+                "sumanaḥ",
+                "sumanaḥ",
+                "sumanohara",
+                "kānti",
+                "yute"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O kind hearted one, with the charming brightness of flowers",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi sumanaḥsumanaḥsumanaḥsumanaḥsumanoramakāntiyute",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "\"lovely\" for \"charming\""
+            }
+          ]
         },
         {
           "printed": "śritarajanīrajanīrajanīrajanīrajanīkaravaktravṛte",
           "easy": "śrita-rajanī-rajanī-rajanī-rajanī-rajanī-kara-vaktra-vṛte",
-          "words": []
+          "words": [
+            {
+              "form": "śritarajanīrajanīrajanīrajanīrajanīkaravaktravṛte",
+              "parts": [
+                "śrita",
+                "rajanī",
+                "rajanī",
+                "rajanī",
+                "rajanī",
+                "rajanīkara",
+                "vaktra",
+                "vṛte"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose face is like the moon, joined with the night",
+              "confidence": "low"
+            }
+          ]
         },
         {
           "printed": "sunayanavibhramarabhramarabhramarabhramarabhramarādhipate",
           "easy": "suna-yana-vibhra-mara-bhramara-bhramara-bhramara-bhrama-rādhi-pate",
-          "words": []
+          "words": [
+            {
+              "form": "sunayanavibhramarabhramarabhramarabhramarabhramarādhipate",
+              "parts": [
+                "sunayana",
+                "vibhramara",
+                "bhramara",
+                "bhramara",
+                "bhramara",
+                "bhramara",
+                "adhipate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you whose lovely eyes wander like bees, ruler of the bees",
+              "confidence": "low"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You are kind hearted, and have the charming brightness of flowers, flowers, flowers. Your face, like the moon, is surrounded by the light of the night. Your lovely eyes surpass the wandering bees, ruler of the bees: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-12",
@@ -319,24 +2344,192 @@
         {
           "printed": "mahitamahāhavamallamatallikavallitarallakabhallarate",
           "easy": "mahita-mahā-hava-malla-mata-llika-vallita-rallaka-bhalla-rate",
-          "words": []
+          "words": [
+            {
+              "form": "mahitamahāhavamallamatallikavallitarallakabhallarate",
+              "parts": [
+                "mahita",
+                "mahā",
+                "āhava",
+                "malla",
+                "matallika",
+                "vallita",
+                "rallaka",
+                "bhalla",
+                "rate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "O you who delight in the finest wrestlers and spearmen, who leap about in the great honoured battle",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "sahitamahāhavamallamatallikamallitarallakamallarate",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "Unclear"
+            }
+          ]
         },
         {
           "printed": "viracitavallikapallikamallikabhillikabhillikavargavṛte",
           "easy": "vira-cita-vallika-pallika-mallika-bhillika-bhillika-varga-vṛte",
-          "words": []
+          "words": [
+            {
+              "form": "viracitavallikapallikamallikabhillikabhillikavargavṛte",
+              "parts": [
+                "viracita",
+                "vallika",
+                "pallika",
+                "mallika",
+                "bhillika",
+                "bhillika",
+                "varga",
+                "vṛte"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you surrounded by bands of Bhilla women in huts woven of jasmine creepers",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "viracitavallicapallitamallikasallikabhillikavargavṛte",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "Unclear"
+            }
+          ]
         },
         {
           "printed": "śritakṛtaphullasamullasitāruṇatallajapallavasallalite",
           "easy": "śrita-kṛta-phulla-samu-llasi-tāruṇa-tallaja-pallava-salla-lite",
-          "words": []
+          "words": [
+            {
+              "form": "śritakṛtaphullasamullasitāruṇatallajapallavasallalite",
+              "parts": [
+                "śrita",
+                "kṛta",
+                "phulla",
+                "samullasita",
+                "aruṇa",
+                "tallaja",
+                "pallava",
+                "sat",
+                "lalite"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "t before l becomes l"
+              ],
+              "meaning": "O you lovely like the finest red shoots that open in full flower",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śritakṛtaphullasamullasitāruṇatallajapallavavallalite",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "The end is unclear"
+            },
+            {
+              "reading": "sitkṛtpullasamullasitāruṇatallajapallavasallalite",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "The beginning is unclear"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You delight in the wrestlers and spearmen who leap about in the great honoured battle. You are surrounded by bands of Bhilla women, in huts woven of jasmine creepers. You are lovely like the finest red shoots that open in full flower: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-13",
@@ -347,24 +2540,187 @@
         {
           "printed": "aviralagaṇḍagalanmadameduramattamataṅgajarājagate",
           "easy": "avirala-gaṇḍa-galan-mada-medura-matta-mataṅgaja-rāja-gate",
-          "words": []
+          "words": [
+            {
+              "form": "aviralagaṇḍagalanmadameduramattamataṅgajarājagate",
+              "parts": [
+                "avirala",
+                "gaṇḍa",
+                "galat",
+                "mada",
+                "medura",
+                "matta",
+                "mataṅgaja",
+                "rāja",
+                "gate"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "O you who walk like a king of elephants in rut, heavy with the flow that never stops from his cheeks",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "aviralagaṇḍagalanmadameduramattamataṅgajarājapate",
+              "source": "Revision 418763 of the Wikisource page, where a slip prints mattaṃgaja",
+              "note": "\"ruler of the king of elephants\""
+            }
+          ]
         },
         {
           "printed": "tribhuvanabhūṣaṇabhūtakalānidhirūpapayonidhirājasute",
           "easy": "tri-bhuvana-bhūṣaṇa-bhūta-kalā-nidhi-rūpa-payo-nidhi-rāja-sute",
-          "words": []
+          "words": [
+            {
+              "form": "tribhuvanabhūṣaṇabhūtakalānidhirūpapayonidhirājasute",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "bhūṣaṇa",
+                "bhūta",
+                "kalānidhi",
+                "rūpa",
+                "payonidhi",
+                "rāja",
+                "sute"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O jewel of the three worlds, with the moon’s beauty, daughter of the king of oceans",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "ayi sudatījanalālasamānasamohanamanmatharājamate",
           "easy": "ayi suda-tījana-lālasa-mānasa-mohana-manmatha-rāja-mate",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "sudatījanalālasamānasamohanamanmatharājamate",
+              "parts": [
+                "sudatī",
+                "jana",
+                "lālasa",
+                "mānasa",
+                "mohana",
+                "manmatha",
+                "rāja",
+                "mate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you honoured by the king of love, who charms the longing hearts of women",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi sudatījanalālasamānasamohanamanmatharājasute",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"whose son is the king of love\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You walk like a king of elephants in rut, heavy with the flow that never stops from his cheeks. Daughter of the king of the ocean of milk, you are the jewel of the three worlds, with the beauty of the moon. You have the love god’s charm, which stirs longing in the hearts of women: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-14",
@@ -375,24 +2731,185 @@
         {
           "printed": "kamaladalāmalakomalakāntikalākalitāmalabhālatale",
           "easy": "kamala-dalā-mala-komala-kānti-kalā-kalitā-mala-bhāla-tale",
-          "words": []
+          "words": [
+            {
+              "form": "kamaladalāmalakomalakāntikalākalitāmalabhālatale",
+              "parts": [
+                "kamala",
+                "dala",
+                "amala",
+                "komala",
+                "kānti",
+                "kalā",
+                "kalita",
+                "amala",
+                "bhāla",
+                "tale"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "O you whose spotless forehead has the soft light of a clear lotus petal",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kamaladalāmalakomalakāntikalākulitātulabhālatale",
+              "source": "Revision 409938 of the Wikisource page",
+              "note": "\"whose forehead has no equal\""
+            }
+          ]
         },
         {
           "printed": "sakalavilāsakalānilayakramakelicalatkalahaṃsakule",
           "easy": "sakala-vilāsa-kalā-nilaya-krama-keli-calat-kala-haṃsa-kule",
-          "words": []
+          "words": [
+            {
+              "form": "sakalavilāsakalānilayakramakelicalatkalahaṃsakule",
+              "parts": [
+                "sakala",
+                "vilāsa",
+                "kalā",
+                "nilaya",
+                "krama",
+                "keli",
+                "calat",
+                "kala",
+                "haṃsa",
+                "kule"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose family of sweet voiced swans steps in play, the home of all graceful arts",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "alikulasaṅkulakuntalamaṇḍalamaulimiladbakulālikule",
           "easy": "ali-kula-saṅkula-kuntala-maṇḍala-mauli-milad-baku-lāli-kule",
-          "words": []
+          "words": [
+            {
+              "form": "alikulasaṅkulakuntalamaṇḍalamaulimiladbakulālikule",
+              "parts": [
+                "ali",
+                "kula",
+                "saṅkula",
+                "kuntala",
+                "maṇḍala",
+                "mauli",
+                "milat",
+                "bakula",
+                "āli",
+                "kule"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before b becomes d",
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you whose curls swarm with bees that gather round the bakula flowers in your hair",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "alikulasaṅkulakuvalayamaṇḍalamaulimiladbakulālikule",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"blue lotuses\" for \"curls\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your forehead is spotless, with the soft and lovely light of a clear lotus petal. Your family of swans steps in play, the home of all graceful arts. Bees swarm in your curls and round the bakula flowers in your hair: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-15",
@@ -403,24 +2920,167 @@
         {
           "printed": "karamuralīravavījitakūjitalajjitakokilamañjumate",
           "easy": "kara-muralī-rava-vījita-kūjita-lajjita-kokila-mañju-mate",
-          "words": []
+          "words": [
+            {
+              "form": "karamuralīravavījitakūjitalajjitakokilamañjumate",
+              "parts": [
+                "kara",
+                "muralī",
+                "rava",
+                "vījita",
+                "kūjita",
+                "lajjita",
+                "kokila",
+                "mañju",
+                "mate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you of sweet thought, before whose flute the cuckoo is ashamed of its song",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "militapulindamanoharaguñjitarañjitaśailanikuñjagate",
           "easy": "milita-pulinda-mano-hara-guñjita-rañjita-śaila-nikuñja-gate",
-          "words": []
+          "words": [
+            {
+              "form": "militapulindamanoharaguñjitarañjitaśailanikuñjagate",
+              "parts": [
+                "milita",
+                "pulinda",
+                "manohara",
+                "guñjita",
+                "rañjita",
+                "śaila",
+                "nikuñja",
+                "gate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who go to the mountain bowers made bright by the lovely humming of the gathered Pulindas",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "nijagaṇabhūtamahāśabarīgaṇasadguṇasambhṛtakelitate",
           "easy": "nija-gaṇa-bhūta-mahā-śabarī-gaṇa-sadguṇa-sambhṛta-keli-tate",
-          "words": []
+          "words": [
+            {
+              "form": "nijagaṇabhūtamahāśabarīgaṇasadguṇasambhṛtakelitate",
+              "parts": [
+                "nija",
+                "gaṇa",
+                "bhūta",
+                "mahā",
+                "śabarī",
+                "gaṇa",
+                "sadguṇa",
+                "sambhṛta",
+                "keli",
+                "tate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose play is full of the good qualities of the great Śabarī women, your own band",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "nijaguṇabhūtamahāśabarīgaṇasadguṇasambhṛtakelitale",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"your own quality\" for \"your own band\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The cuckoo, its song put to shame by the sound of the flute in your hand, falls silent before your sweet thought. You go to the mountain bowers made bright by the lovely humming of the gathered Pulindas. You live in play, full of the good qualities of your own band of great Śabarī women: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-16",
@@ -431,24 +3091,186 @@
         {
           "printed": "kaṭitaṭapītadukūlavicitramayūkhatiraskṛtacaṇḍaruce",
           "easy": "kaṭi-taṭa-pīta-dukūla-vicitra-mayūkha-tira-skṛta-caṇḍa-ruce",
-          "words": []
+          "words": [
+            {
+              "form": "kaṭitaṭapītadukūlavicitramayūkhatiraskṛtacaṇḍaruce",
+              "parts": [
+                "kaṭi",
+                "taṭa",
+                "pīta",
+                "dukūla",
+                "vicitra",
+                "mayūkha",
+                "tiraskṛta",
+                "caṇḍa",
+                "ruce"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose yellow silk has many coloured rays that put the sun to shame",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kaṭitaṭapītadukūlavicitramayūkhatiraskṛtacandraruce",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"the moon\" for \"the sun\""
+            }
+          ]
         },
         {
           "printed": "praṇatasurāsuramaulimaṇisphuradaṃśulasannakhacandraruce",
           "easy": "praṇata-surā-sura-mauli-maṇi-sphura-daṃśula-sannakha-candra-ruce",
-          "words": []
+          "words": [
+            {
+              "form": "praṇatasurāsuramaulimaṇisphuradaṃśulasannakhacandraruce",
+              "parts": [
+                "praṇata",
+                "sura",
+                "asura",
+                "mauli",
+                "maṇi",
+                "sphurat",
+                "aṃśula",
+                "sat",
+                "nakha",
+                "candra",
+                "ruce"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "t before a becomes d",
+                "t before n becomes n"
+              ],
+              "meaning": "O you whose fine toenails shine like moons in the flash of the crown jewels of gods and asuras who bow",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jitakanakācalamaulimadorjitanirjarakuñjarakumbhakuce",
           "easy": "jita-kanakā-cala-mauli-mado-rjita-nirjara-kuñjara-kumbha-kuce",
-          "words": []
+          "words": [
+            {
+              "form": "jitakanakācalamaulimadorjitanirjarakuñjarakumbhakuce",
+              "parts": [
+                "jita",
+                "kanaka",
+                "acala",
+                "mauli",
+                "mada",
+                "ūrjita",
+                "nirjara",
+                "kuñjara",
+                "kumbha",
+                "kuce"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ū becomes o"
+              ],
+              "meaning": "O you whose breasts, like the brows of the elephant of the gods, surpass the proud peaks of the golden mountain",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "jitakanakācalamaulipadorjitanirbharakuñjarakumbhakuce",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"a mighty elephant\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The many coloured rays of the yellow silk on your hips put the sun to shame. Your toenails shine like moons in the flash of the crown jewels of gods and asuras who bow. Your breasts are like the round brows of a great elephant, prouder than the peaks of the golden mountain: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-17",
@@ -459,24 +3281,172 @@
         {
           "printed": "vijitasahasrakaraikasahasrakaraikasahasrakaraikanute",
           "easy": "vijita-sahasra-karaika-sahasra-karaika-sahasra-karaika-nute",
-          "words": []
+          "words": [
+            {
+              "form": "vijitasahasrakaraikasahasrakaraikasahasrakaraikanute",
+              "parts": [
+                "vijita",
+                "sahasra",
+                "kara",
+                "eka",
+                "sahasra",
+                "kara",
+                "eka",
+                "sahasra",
+                "kara",
+                "eka",
+                "nute"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + e becomes ai",
+                "a + e becomes ai",
+                "a + e becomes ai"
+              ],
+              "meaning": "O you who have defeated a thousand hands with a thousand hands and are praised by a thousand hands",
+              "confidence": "medium"
+            }
+          ]
         },
         {
           "printed": "kṛtasuratārakasaṅgaratārakaśaṅkaratārakasūnusute",
           "easy": "kṛta-sura-tāraka-saṅgara-tāraka-śaṅkara-tāraka-sūnu-sute",
-          "words": []
+          "words": [
+            {
+              "form": "kṛtasuratārakasaṅgaratārakaśaṅkaratārakasūnusute",
+              "parts": [
+                "kṛta",
+                "suratāraka",
+                "saṅgara",
+                "tāraka",
+                "śaṅkara",
+                "tāraka",
+                "sūnu",
+                "sute"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you whose son fought Tāraka and carried the gods across",
+              "confidence": "low"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kṛtasuratārakasaṅgaratārakasaṅgaratārakasūnusute",
+              "source": "Revision 418763 of the Wikisource page, where a slip prints sunūsute",
+              "note": "\"battle\" twice"
+            }
+          ]
         },
         {
           "printed": "surathasamādhisamānasamādhisamādhisamādhisujātarate",
           "easy": "suratha-samādhi-samāna-samādhi-samādhi-samādhi-sujāta-rate",
-          "words": []
+          "words": [
+            {
+              "form": "surathasamādhisamānasamādhisamādhisamādhisujātarate",
+              "parts": [
+                "suratha",
+                "samādhi",
+                "samāna",
+                "samādhi",
+                "samādhi",
+                "samādhi",
+                "sujāta",
+                "rate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who delight in the deep meditation, one like the other, of Suratha and Samādhi",
+              "confidence": "low"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You have defeated thousands of hands with thousands of hands, and thousands of hands praise you. You are praised by the son who carried the gods across in the battle with Tāraka. You delight in the deep meditation, one like the other, of Suratha and Samādhi: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-18",
@@ -487,24 +3457,390 @@
         {
           "printed": "padakamalaṃ karuṇānilaye varivasyati yo’nudinaṃ suśive",
           "easy": "pada-kamalaṃ karuṇā-nilaye vari-vasyati yo’nudinaṃ suśive",
-          "words": []
+          "words": [
+            {
+              "form": "padakamalam",
+              "parts": [
+                "pada",
+                "kamalam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇānilaye",
+              "parts": [
+                "karuṇā",
+                "nilaye"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "O home of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "varivasyati",
+              "parts": [
+                "varivasyati"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "serves",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "anudinam",
+              "parts": [
+                "anudinam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "suśive",
+              "parts": [
+                "suśive"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "O kind one",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "padakamalaṃ karuṇānilaye varivasyati yo’nudinaṃ sa śive",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"that one, O Śivā\""
+            }
+          ]
         },
         {
           "printed": "ayi kamale kamalānilaye kamalānilayaḥ sa kathaṃ na bhavet",
           "easy": "ayi kamale kamalā-nilaye kamalā-nilayaḥ sa kathaṃ na bhavet",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "kamale",
+              "parts": [
+                "kamale"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Kamalā",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalānilaye",
+              "parts": [
+                "kamalā",
+                "nilaye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O home of Kamalā",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalānilayaḥ",
+              "parts": [
+                "kamalā",
+                "nilayaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a home of Kamalā",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "katham",
+              "parts": [
+                "katham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "how",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "would be",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "tava padameva parampadamityanuśīlayato mama kiṃ na śive",
           "easy": "tava pada-meva param-pada-mitya-nuśī-layato mama kiṃ na śive",
-          "words": []
+          "words": [
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "padam",
+              "parts": [
+                "padam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "feet",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "paraṃpadam",
+              "parts": [
+                "param",
+                "padam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "m before p becomes ṃ"
+              ],
+              "meaning": "the highest place",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "anuśīlayataḥ",
+              "parts": [
+                "anuśīlayataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "holding",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "śive",
+              "parts": [
+                "śive"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O Śivā",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Home of compassion, kind one, if someone serves your lotus feet every day, how could the one who lives in the lotus not live with them, Kamalā? When I hold that your feet are the highest place, what is there that I do not have, Śivā? Victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-19",
@@ -515,24 +3851,319 @@
         {
           "printed": "kanakalasatkalasindhujalairanuṣiñcati te’ṅgaṇaraṅgabhuvaṃ",
           "easy": "kanaka-lasat-kala-sindhu-jalai-ranu-ṣiñcati te’ṅgaṇa-raṅga-bhuvaṃ",
-          "words": []
+          "words": [
+            {
+              "form": "kanakalasatkalasindhujalaiḥ",
+              "parts": [
+                "kanaka",
+                "lasat",
+                "kala",
+                "sindhu",
+                "jalaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with river water shining like gold",
+              "confidence": "high"
+            },
+            {
+              "form": "anuṣiñcati",
+              "parts": [
+                "anuṣiñcati"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "sprinkles",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "aṅgaṇaraṅgabhuvam",
+              "parts": [
+                "aṅgaṇa",
+                "raṅga",
+                "bhuvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "the floor of the courtyard",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kanakalasatkalasindhujalairanusiñcinuteguṇaraṅgabhuvam",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "Unclear"
+            }
+          ]
         },
         {
           "printed": "bhajati sa kiṃ na śacīkucakumbhataṭīparirambhasukhānubhavam",
           "easy": "bhajati sa kiṃ na śacī-kuca-kumbha-taṭī-pari-rambha-sukhā-nubhavam",
-          "words": []
+          "words": [
+            {
+              "form": "bhajati",
+              "parts": [
+                "bhajati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "enjoys",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "śacīkucakumbhataṭīparirambhasukhānubhavam",
+              "parts": [
+                "śacī",
+                "kuca",
+                "kumbha",
+                "taṭī",
+                "parirambha",
+                "sukha",
+                "anubhavam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the happiness of embracing Śacī",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "tava caraṇaṃ śaraṇaṃ karavāṇi natāmaravāṇi bhavāni śivaṃ",
           "easy": "tava caraṇaṃ śaraṇaṃ kara-vāṇi natā-mara-vāṇi bhavāni śivaṃ",
-          "words": []
+          "words": [
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "caraṇam",
+              "parts": [
+                "caraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "feet",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "karavāṇi",
+              "parts": [
+                "karavāṇi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "let me make",
+              "confidence": "high"
+            },
+            {
+              "form": "natāmaravāṇi",
+              "parts": [
+                "nata",
+                "amara",
+                "vāṇi"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O speech of the gods who bow",
+              "confidence": "medium"
+            },
+            {
+              "form": "bhavāni",
+              "parts": [
+                "bhavāni"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O Bhavānī",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "what is good",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "tava caraṇaṃ śaraṇaṃ karavāṇi natāmaravāṇinivāsiśivam",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"the good that lives in the speech of the gods who bow\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who sprinkles the floor of your courtyard with river water shining like gold, does he not enjoy the happiness of Indra, embracing Śacī? I go to your feet for shelter. You are the speech of the gods who bow, Bhavānī, and what is good: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-20",
@@ -543,24 +4174,331 @@
         {
           "printed": "tava vimalendukulaṃ vadanendumalaṃ kalayannanukūlayate",
           "easy": "tava vimale-ndukulaṃ vada-nendu-malaṃ kala-yannanu-kūlayate",
-          "words": []
+          "words": [
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "vimalendukulam",
+              "parts": [
+                "vimala",
+                "indu",
+                "kulam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "a home of the spotless moon",
+              "confidence": "medium"
+            },
+            {
+              "form": "vadanendum",
+              "parts": [
+                "vadana",
+                "indum"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the moon of the face",
+              "confidence": "high"
+            },
+            {
+              "form": "alam",
+              "parts": [
+                "alam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "enough",
+              "confidence": "high"
+            },
+            {
+              "form": "kalayan",
+              "parts": [
+                "kalayan"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "holding in mind",
+              "confidence": "high"
+            },
+            {
+              "form": "anukūlayate",
+              "parts": [
+                "anukūlayate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "n doubles between a short vowel and a",
+              "meaning": "makes kind",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "tava vimalendukulaṃ vadanendumalaṃ sakalaṃ nanukūlayate",
+              "source": "Revision 418763 of the Wikisource page, with a slip in the last word",
+              "note": "\"all of it\""
+            }
+          ]
         },
         {
           "printed": "kimu puruhūtapurīndumukhīsumukhībhirasau vimukhīkriyate",
           "easy": "kimu puru-hūta-purī-ndumukhī-sumukhī-bhira-sau vimukhī-kriyate",
-          "words": []
+          "words": [
+            {
+              "form": "kimu",
+              "parts": [
+                "kimu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "surely not",
+              "confidence": "high"
+            },
+            {
+              "form": "puruhūtapurīndumukhīsumukhībhiḥ",
+              "parts": [
+                "puruhūta",
+                "purī",
+                "indumukhī",
+                "sumukhībhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ī + i becomes ī"
+              ],
+              "meaning": "by the lovely moon faced women of Indra’s city",
+              "confidence": "high"
+            },
+            {
+              "form": "asau",
+              "parts": [
+                "asau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "vimukhīkriyate",
+              "parts": [
+                "vimukhīkriyate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "is turned away",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "mama tu mataṃ śivanāmadhane bhavatīkṛpayā kimu na kriyate",
           "easy": "mama tu mataṃ śiva-nāma-dhane bhavatī-kṛpayā kimu na kriyate",
-          "words": []
+          "words": [
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "matam",
+              "parts": [
+                "matam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "thought",
+              "confidence": "high"
+            },
+            {
+              "form": "śivanāmadhane",
+              "parts": [
+                "śiva",
+                "nāma",
+                "dhane"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "O you whose wealth is the name of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatīkṛpayā",
+              "parts": [
+                "bhavatī",
+                "kṛpayā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "by your grace",
+              "confidence": "high"
+            },
+            {
+              "form": "kimu",
+              "parts": [
+                "kimu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kriyate",
+              "parts": [
+                "kriyate"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "is done",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who turns their mind to your spotless moon face, is that one turned away by the moon faced women of Indra’s city? I think that by your grace, whose wealth is the name of Śiva, everything can be done: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-21",
@@ -571,24 +4509,409 @@
         {
           "printed": "ayi mayi dīnadayālutayā karuṇāparayā bhavitavyamume",
           "easy": "ayi mayi dīna-dayālu-tayā karuṇā-parayā bhavi-tavya-mume",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mayi",
+              "parts": [
+                "mayi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dīnadayālutayā",
+              "parts": [
+                "dīna",
+                "dayālutayā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "since you are kind to the poor",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāparayā",
+              "parts": [
+                "karuṇā",
+                "parayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "full of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavitavyam",
+              "parts": [
+                "bhavitavyam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "it should be",
+              "confidence": "high"
+            },
+            {
+              "form": "ume",
+              "parts": [
+                "ume"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Umā",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi mayi dīnadayālutayā kṛpayaiva tvayā bhavitavyamume",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"you should be kind\""
+            }
+          ]
         },
         {
           "printed": "ayi jagato jananī kṛpayāsi yathāsi tathānumitāsi rame",
           "easy": "ayi jagato jananī kṛpayāsi yathāsi tathānu-mitāsi rame",
-          "words": []
+          "words": [
+            {
+              "form": "ayi",
+              "parts": [
+                "ayi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "jagataḥ",
+              "parts": [
+                "jagataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "jananī",
+              "parts": [
+                "jananī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "mother",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpayā",
+              "parts": [
+                "kṛpayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": [
+                "asi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "you are",
+              "confidence": "high"
+            },
+            {
+              "form": "yathā",
+              "parts": [
+                "yathā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "as",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": [
+                "asi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "you are",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "anumitā",
+              "parts": [
+                "anumitā"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "thought of",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": [
+                "asi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "you are",
+              "confidence": "high"
+            },
+            {
+              "form": "rame",
+              "parts": [
+                "rame"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O Ramā",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ayi jagato jananī kṛpayāsi yathāsi tathānumitāsirate",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "The last word is unclear"
+            }
+          ]
         },
         {
           "printed": "yaducitamatra bhavatyurarīkurutādurutāpamapākuru me",
           "easy": "yaducita-matra bhava-tyurarī-kurutā-duru-tāpa-mapā-kuru me",
-          "words": []
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "ucitam",
+              "parts": [
+                "ucitam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before u becomes d",
+              "meaning": "right",
+              "confidence": "high"
+            },
+            {
+              "form": "atra",
+              "parts": [
+                "atra"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatī",
+              "parts": [
+                "bhavatī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "urarīkurutāt",
+              "parts": [
+                "urarīkurutāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ī + u becomes yu",
+              "meaning": "may accept",
+              "confidence": "high"
+            },
+            {
+              "form": "urutāpam",
+              "parts": [
+                "urutāpam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before u becomes d",
+              "meaning": "the great pain",
+              "confidence": "high"
+            },
+            {
+              "form": "apākuru",
+              "parts": [
+                "apākuru"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "yaducitamatra bhavatyurarīkurutādurutāpamapākurute",
+              "source": "Revision 418763 of the Wikisource page",
+              "note": "\"takes away\""
+            }
+          ]
         },
         {
           "printed": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
           "easy": "jaya jaya he mahiṣā-sura-mardini ramya-kapar-dini śaila-sute",
-          "words": []
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "oh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahiṣāsuramardini",
+              "parts": [
+                "mahiṣāsura",
+                "mardini"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O you who crushed Mahiṣāsura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyakapardini",
+              "parts": [
+                "ramya",
+                "kapardini"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O you with lovely braided hair",
+              "confidence": "high"
+            },
+            {
+              "form": "śailasute",
+              "parts": [
+                "śaila",
+                "sute"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O daughter of the mountain",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Umā, be full of compassion for me, since you are kind to the poor. You are the mother of the world in your compassion, and so you are thought of too, Ramā. Do for me what is right here, and take away my great pain: victory, victory to you, who crushed Mahiṣāsura, with lovely braided hair, daughter of the mountain.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "mahishasura-mardini-22",
@@ -599,14 +4922,228 @@
         {
           "printed": "stutimimāṃ stimitaḥ susamādhinā niyamato yamato’nudinaṃ paṭhet",
           "easy": "stuti-mimāṃ stimitaḥ susamā-dhinā niyamato yamato-’nudinaṃ paṭhet",
-          "words": []
+          "words": [
+            {
+              "form": "stutim",
+              "parts": [
+                "stutim"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "imām",
+              "parts": [
+                "imām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "stimitaḥ",
+              "parts": [
+                "stimitaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "still",
+              "confidence": "high"
+            },
+            {
+              "form": "susamādhinā",
+              "parts": [
+                "susamādhinā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "well gathered",
+              "confidence": "high"
+            },
+            {
+              "form": "niyamataḥ",
+              "parts": [
+                "niyamataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by rule",
+              "confidence": "high"
+            },
+            {
+              "form": "yamataḥ",
+              "parts": [
+                "yamataḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "with self control",
+              "confidence": "high"
+            },
+            {
+              "form": "anudinam",
+              "parts": [
+                "anudinam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "one should recite",
+              "confidence": "high"
+            }
+          ]
         },
         {
           "printed": "paramayā ramayā sa niṣevyate parijano’rijano’pi ca taṃ bhajet",
           "easy": "paramayā ramayā sa niṣe-vyate pari-jano-’rijano-’pi ca taṃ bhajet",
-          "words": []
+          "words": [
+            {
+              "form": "paramayā",
+              "parts": [
+                "paramayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "ramayā",
+              "parts": [
+                "ramayā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by Ramā",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "niṣevyate",
+              "parts": [
+                "niṣevyate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "is served",
+              "confidence": "high"
+            },
+            {
+              "form": "parijanaḥ",
+              "parts": [
+                "parijanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the people around",
+              "confidence": "high"
+            },
+            {
+              "form": "arijanaḥ",
+              "parts": [
+                "arijanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajet",
+              "parts": [
+                "bhajet"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "would serve",
+              "confidence": "high"
+            }
+          ]
         }
-      ]
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who recites this hymn every day, still, well gathered, and self controlled, is served by the highest Ramā, and the people around them, even enemies, serve them too.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }
