@@ -37,11 +37,16 @@ const IRREGULAR = [
   ['mārtāṇḍaḥ', 'aṃśumān', 'mārtāṇḍaaṃśumān', 'ḥ drops, and the two vowels stay apart to keep the metre (irregular)'],
   ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
+  // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
+  ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
   // In the Devī hymns.
   ['devi', 'ādyaśakti', 'deviādyaśakti', 'i stays before ā, because of the pause'],
   ['mahāduḥkhabhīruḥ', 'papāta', 'mahāduḥkhabhīrupapāta', 'ḥ is missing before p, as the copies print it (irregular)'],
   ['nakhān', 'śūleśvarī', 'nakhāñchūleśvarī', 'n + ś becomes ñch'],
+  ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
+  // The edition writes n before st as it is written before t.
+  ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
 ] as const
 /**
  * Pairs around the pause in the middle of a line, mostly of the Śiva Sahasranāma, where the metre needs both vowels. The value
@@ -69,6 +74,17 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'vṛddhaḥ ativṛddhaḥ': 'o',
   'karasthālī ūrdhvasaṃhananaḥ': '',
   'sūkṣmātmā amṛtaḥ': '',
+  // The same pause in the hymns to Śiva.
+  'ca acchidraiḥ': '',
+  'kariṣyāmi ekabilvam': '',
+  'dṛṣṭvā ekabilvam': '',
+  'koṭidānāni aśvamedhaśatāni': '',
+  'dantyaśvakoṭidānāni aśvamedhaśatāni': '',
+  'yajñakoṭisahasrāṇi ekabilvam': '',
+  'āyātu ekabilvam': '',
+  'eva oṅkārāya': '',
+  'namanti ṛṣayaḥ': '',
+  'pāhi āpanna': '',
   'apekṣante indram': '',
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */

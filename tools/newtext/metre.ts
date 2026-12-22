@@ -104,6 +104,7 @@ const FAMILIES: Family[] = [
     variant('shalini', 'śālinī', 'm t t g g'),
     variant('rathoddhata', 'rathoddhatā', 'r n r l g'),
     variant('svagata', 'svāgatā', 'r n bh g g'),
+    variant('dodhaka', 'dodhaka', 'bh bh bh g g'),
     variant('bhujangaprayata', 'bhujaṅgaprayāta', 'y y y y'),
     variant('totaka', 'toṭaka', 's s s s'),
     variant('drutavilambita', 'drutavilambita', 'n bh bh r'),
@@ -111,14 +112,18 @@ const FAMILIES: Family[] = [
     variant('praharshini', 'praharṣiṇī', 'm n j r g'),
     variant('manjubhashini', 'mañjubhāṣiṇī', 's j s j g'),
     variant('vasantatilaka', 'vasantatilakā', 't bh j j g g'),
+    variant('rucira', 'rucirā', 'j bh s j g'),
     variant('malini', 'mālinī', 'n n m y y'),
+    variant('tunaka', 'tūṇaka', 'r j r j r'),
     variant('panchachamara', 'pañcacāmara', 'j r j r j g'),
     variant('shikharini', 'śikhariṇī', 'y m n s bh l g'),
     variant('mandakranta', 'mandākrāntā', 'm bh n t t g g'),
     variant('prithvi', 'pṛthvī', 'j s j s y l g'),
     variant('harini', 'hariṇī', 'n s m r s l g'),
+    variant('charchari', 'carcarī', 'r s j j bh r'),
     variant('shardulavikridita', 'śārdūlavikrīḍita', 'm s j s t t g'),
     variant('sragdhara', 'sragdharā', 'm r bh n y y y'),
+    variant('ayigiri', 'ayi giri (the beat of the Mahiṣāsura Mardinī)', 'n l bh bh bh bh bh bh g'),
   ].map((v) => ({ variants: [v] })),
 ]
 
@@ -341,11 +346,20 @@ function fitMatrasamaka(lines: Line[]): Metre | null {
   return { id: 'matrasamaka', name: 'mātrāsamaka (16 mātrās a quarter)', perLine: lines[0]!.syllables.length, issues: [], confidence: 'medium' }
 }
 
-/** Puṣpitāgrā: each half verse has a quarter of 12 syllables and then one of 13. Only an exact fit counts. */
-function fitPushpitagra(lines: Line[]): Metre | null {
-  const half = variant('', '', 'n n r y').pattern + variant('', '', 'n j j r g').pattern
-  const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
-  return fits ? { id: 'pushpitagra', name: 'puṣpitāgrā', perLine: half.length, issues: [], confidence: 'high' } : null
+/** Metres whose half verse has a shorter quarter and then a longer one. Only an exact fit counts. */
+const UNEVEN = [
+  { id: 'pushpitagra', name: 'puṣpitāgrā', quarters: ['n n r y', 'n j j r g'] },
+  { id: 'malabharini', name: 'mālabhāriṇī', quarters: ['s s j g g', 's bh r y'] },
+  { id: 'viyogini', name: 'viyoginī', quarters: ['s s j g', 's bh r l g'] },
+]
+
+function fitUneven(lines: Line[]): Metre | null {
+  for (const { id, name, quarters } of UNEVEN) {
+    const half = quarters.map((ganas) => pattern(ganas)).join('')
+    const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
+    if (fits) return { id, name, perLine: half.length, issues: [], confidence: 'high' }
+  }
+  return null
 }
 
 /** Halves a line that holds twice as many syllables as the shortest one, because some verses print two quarters together where a word runs on. */
@@ -360,7 +374,7 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   const printed = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
   const lines = evenLines(printed)
   if (!lines.length) return null
-  const exact = fitPushpitagra(lines)
+  const exact = fitUneven(lines)
   if (exact) return exact
   const arya = printed.length === padasOrLines.length ? fitArya(padasOrLines) : null
   const fits = [1, 2, 4].flatMap((padas) => [fitShloka(lines, padas), ...FAMILIES.map((f) => fitFamily(lines, f, padas))])
@@ -369,7 +383,9 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   let best = usable.length ? usable.reduce((a, b) => (b.cost < a.cost ? b : a)) : null
   // Āryā has no fixed syllable count, so it only counts when nothing else fits cleanly.
   if (arya && (!best || (best.cost > 0 && arya.cost === 0))) best = arya
-  if (!best) return printed.length === padasOrLines.length ? fitMatrasamaka(printed) : null
+  // Mātrāsamaka allows so much that a regular metre comes first, but not one that needs exceptions.
+  const timed = (!best || best.cost > 0) && printed.length === padasOrLines.length ? fitMatrasamaka(printed) : null
+  if (timed || !best) return timed
   const { id, name, perLine, issues, cost, checks } = best
   const share = cost / checks
   const confidence = best === arya ? arya.confidence : share <= 0.07 ? 'high' : share <= 0.15 ? 'medium' : 'low'

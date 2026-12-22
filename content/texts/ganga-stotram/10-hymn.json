@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "devi sureśvari bhagavati gaṅge tribhuvanatāriṇi taralataraṅge",
-          "easy": "devi sure-śvari bhaga-vati gaṅge tri-bhuvana-tāriṇi tarala-taraṅge",
+          "easy": "devi sureśvari bhagavati gaṅge tribhuvana-tāriṇi tarala-taraṅge",
           "words": [
             {
               "form": "devi",
@@ -89,7 +89,7 @@
         },
         {
           "printed": "śaṅkaramaulivihāriṇi vimale mama matirāstāṃ tava padakamale",
-          "easy": "śaṅkara-mauli-vihā-riṇi vimale mama mati-rāstāṃ tava pada-kamale",
+          "easy": "śaṅkara-mauli-vihāriṇi vimale mama matirāstāṃ tava pada-kamale",
           "words": [
             {
               "form": "śaṅkaramaulivihāriṇi",
@@ -191,7 +191,7 @@
       "lines": [
         {
           "printed": "bhāgīrathi sukhadāyini mātastava jalamahimā nigame khyātaḥ",
-          "easy": "bhāgī-rathi sukha-dāyini mātas-tava jala-mahimā nigame khyātaḥ",
+          "easy": "bhāgīrathi sukha-dāyini mātastava jala-mahimā nigame khyātaḥ",
           "words": [
             {
               "form": "bhāgīrathi",
@@ -277,7 +277,7 @@
         },
         {
           "printed": "nāhaṃ jāne tava mahimānaṃ pāhi kṛpāmayi māmajñānam",
-          "easy": "nāhaṃ jāne tava mahi-mānaṃ pāhi kṛpā-mayi māma-jñānam",
+          "easy": "nāhaṃ jāne tava mahimānaṃ pāhi kṛpāmayi māmajñānam",
           "words": [
             {
               "form": "na",
@@ -399,7 +399,7 @@
       "lines": [
         {
           "printed": "haripadapādyataraṅgiṇi gaṅge himavidhumuktādhavalataraṅge",
-          "easy": "hari-pada-pādya-taraṅ-giṇi gaṅge hima-vidhu-muktā-dhavala-taraṅge",
+          "easy": "hari-pada-pādya-taraṅgiṇi gaṅge hima-vidhu-muktā-dhavala-taraṅge",
           "words": [
             {
               "form": "haripadapādyataraṅgiṇi",
@@ -445,7 +445,7 @@
         },
         {
           "printed": "dūrīkuru mama duṣkṛtibhāraṃ kuru kṛpayā bhavasāgarapāram",
-          "easy": "dūrī-kuru mama duṣkṛti-bhāraṃ kuru kṛpayā bhava-sāgara-pāram",
+          "easy": "dūrīkuru mama duṣkṛti-bhāraṃ kuru kṛpayā bhava-sāgara-pāram",
           "words": [
             {
               "form": "dūrīkuru",
@@ -644,7 +644,7 @@
         },
         {
           "printed": "mātargaṅge tvayi yo bhaktaḥ kila taṃ draṣṭuṃ na yamaḥ śaktaḥ",
-          "easy": "mātar-gaṅge tvayi yo bhaktaḥ kila taṃ draṣṭuṃ na yamaḥ śaktaḥ",
+          "easy": "mātargaṅge tvayi yo bhaktaḥ kila taṃ draṣṭuṃ na yamaḥ śaktaḥ",
           "words": [
             {
               "form": "mātaḥ",
@@ -789,7 +789,7 @@
       "lines": [
         {
           "printed": "patitoddhāriṇi jāhnavi gaṅge khaṇḍitagirivaramaṇḍitabhaṅge",
-          "easy": "patito-ddhāriṇi jāhnavi gaṅge khaṇḍita-giri-vara-maṇḍita-bhaṅge",
+          "easy": "pati-toddhāriṇi jāhnavi gaṅge khaṇḍita-giri-vara-maṇḍita-bhaṅge",
           "words": [
             {
               "form": "patitoddhāriṇi",
@@ -847,7 +847,7 @@
         },
         {
           "printed": "bhīṣmajanani he munivarakanye patitanivāriṇi tribhuvanadhanye",
-          "easy": "bhīṣma-janani he muni-vara-kanye patita-nivā-riṇi tri-bhuvana-dhanye",
+          "easy": "bhīṣma-janani he muni-vara-kanye patita-nivāriṇi tribhuvana-dhanye",
           "words": [
             {
               "form": "bhīṣmajanani",
@@ -930,7 +930,7 @@
       "lines": [
         {
           "printed": "kalpalatāmiva phaladāṃ loke praṇamati yastvāṃ na patati śoke",
-          "easy": "kalpa-latā-miva phala-dāṃ loke praṇa-mati yas-tvāṃ na patati śoke",
+          "easy": "kalpa-latāmiva phaladāṃ loke praṇamati yastvāṃ na patati śoke",
           "words": [
             {
               "form": "kalpalatām",
@@ -1051,7 +1051,7 @@
         },
         {
           "printed": "pārāvāravihāriṇi gaṅge vimukhayuvatikṛtataralāpāṅge",
-          "easy": "pārā-vāra-vihā-riṇi gaṅge vimukha-yuvati-kṛta-taralā-pāṅge",
+          "easy": "pārāvāra-vihāriṇi gaṅge vimukha-yuvati-kṛtata-ralāpāṅge",
           "words": [
             {
               "form": "pārāvāravihāriṇi",
@@ -1092,7 +1092,8 @@
                 "a + a becomes ā"
               ],
               "meaning": "O you with quick glances like those of a young woman who looks away",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "The compound can be read in more than one way: glances made by, or like those of, the young woman."
             }
           ]
         }
@@ -1112,7 +1113,7 @@
       "lines": [
         {
           "printed": "tava cenmātaḥ srotaḥsnātaḥ punarapi jaṭhare so’pi na jātaḥ",
-          "easy": "tava cen-mātaḥ srotaḥ-snātaḥ punarapi jaṭhare so’pi na jātaḥ",
+          "easy": "tava cenmātaḥ srotaḥsnātaḥ punarapi jaṭhare so’pi na jātaḥ",
           "words": [
             {
               "form": "tava",
@@ -1243,7 +1244,7 @@
         },
         {
           "printed": "narakanivāriṇi jāhnavi gaṅge kaluṣavināśini mahimottuṅge",
-          "easy": "naraka-nivā-riṇi jāhnavi gaṅge kaluṣa-vinā-śini mahimo-ttuṅge",
+          "easy": "naraka-nivāriṇi jāhnavi gaṅge kaluṣa-vināśini mahi-mottuṅge",
           "words": [
             {
               "form": "narakanivāriṇi",
@@ -1324,7 +1325,7 @@
       "lines": [
         {
           "printed": "punarasadaṅge puṇyataraṅge jaya jaya jāhnavi karuṇāpāṅge",
-          "easy": "puna-rasa-daṅge puṇya-taraṅge jaya jaya jāhnavi karuṇā-pāṅge",
+          "easy": "puna-rasadaṅge puṇya-taraṅge jaya jaya jāhnavi karuṇā-pāṅge",
           "words": [
             {
               "form": "punarasadaṅge",
@@ -1479,7 +1480,7 @@
       "lines": [
         {
           "printed": "rogaṃ śokaṃ tāpaṃ pāpaṃ hara me bhagavati kumatikalāpam",
-          "easy": "rogaṃ śokaṃ tāpaṃ pāpaṃ hara me bhaga-vati kumati-kalāpam",
+          "easy": "rogaṃ śokaṃ tāpaṃ pāpaṃ hara me bhagavati kumati-kalāpam",
           "words": [
             {
               "form": "rogam",
@@ -1578,7 +1579,7 @@
         },
         {
           "printed": "tribhuvanasāre vasudhāhāre tvamasi gatirmama khalu saṃsāre",
-          "easy": "tri-bhuvana-sāre vasudhā-hāre tvamasi gatir-mama khalu saṃsāre",
+          "easy": "tribhuvana-sāre vasudhā-hāre tvamasi gatirmama khalu saṃsāre",
           "words": [
             {
               "form": "tribhuvanasāre",
@@ -1690,7 +1691,7 @@
       "lines": [
         {
           "printed": "alakānande paramānande kuru karuṇāmayi kātaravandye",
-          "easy": "alakā-nande paramā-nande kuru karuṇā-mayi kātara-vandye",
+          "easy": "ala-kānande para-mānande kuru karuṇā-mayi kātara-vandye",
           "words": [
             {
               "form": "alakānande",
@@ -1879,7 +1880,7 @@
       "lines": [
         {
           "printed": "varamiha nīre kamaṭho mīnaḥ kiṃ vā tīre śaraṭaḥ kṣīṇaḥ",
-          "easy": "vara-miha nīre kamaṭho mīnaḥ kiṃ vā tīre śaraṭaḥ kṣīṇaḥ",
+          "easy": "varamiha nīre kamaṭho mīnaḥ kiṃ vā tīre śaraṭaḥ kṣīṇaḥ",
           "words": [
             {
               "form": "varam",
@@ -1997,7 +1998,7 @@
         },
         {
           "printed": "athavā śvapaco malino dīnastava na hi dūre nṛpatikulīnaḥ",
-          "easy": "athavā śvapaco malino dīnas-tava na hi dūre nṛpati-kulīnaḥ",
+          "easy": "athavā śvapaco malino dīnastava na hi dūre nṛpati-kulīnaḥ",
           "words": [
             {
               "form": "athavā",
@@ -2120,7 +2121,7 @@
       "lines": [
         {
           "printed": "bho bhuvaneśvari puṇye dhanye devi dravamayi munivarakanye",
-          "easy": "bho bhuva-neśvari puṇye dhanye devi drava-mayi muni-vara-kanye",
+          "easy": "bho bhuva-neśvari puṇye dhanye devi dravamayi muni-vara-kanye",
           "words": [
             {
               "form": "bho",
@@ -2209,7 +2210,7 @@
         },
         {
           "printed": "gaṅgāstavamimamamalaṃ nityaṃ paṭhati naro yaḥ sa jayati satyam",
-          "easy": "gaṅgā-stava-mima-mamalaṃ nityaṃ paṭhati naro yaḥ sa jayati satyam",
+          "easy": "gaṅgā-stavamima-mamalaṃ nityaṃ paṭhati naro yaḥ sa jayati satyam",
           "words": [
             {
               "form": "gaṅgāstavam",
@@ -2344,7 +2345,7 @@
       "lines": [
         {
           "printed": "yeṣāṃ hṛdaye gaṅgābhaktisteṣāṃ bhavati sadā sukhamuktiḥ",
-          "easy": "yeṣāṃ hṛdaye gaṅgā-bhaktis-teṣāṃ bhavati sadā sukha-muktiḥ",
+          "easy": "yeṣāṃ hṛdaye gaṅgā-bhaktis-teṣāṃ bhavati sadā sukhamuktiḥ",
           "words": [
             {
               "form": "yeṣām",
@@ -2432,7 +2433,7 @@
         },
         {
           "printed": "madhurākāntāpajjhaṭikābhiḥ paramānandakalitalalitābhiḥ",
-          "easy": "madhurā-kāntā-pajjhaṭi-kābhiḥ paramā-nanda-kalita-lali-tābhiḥ",
+          "easy": "madhurā-kāntā-pajjhaṭi-kābhiḥ para-mānanda-kalita-lalitābhiḥ",
           "words": [
             {
               "form": "madhurākāntāpajjhaṭikābhiḥ",
@@ -2483,7 +2484,7 @@
       "lines": [
         {
           "printed": "gaṅgāstotramidaṃ bhavasāraṃ vāñchitaphaladaṃ vimalaṃ sāram",
-          "easy": "gaṅgā-stotra-midaṃ bhava-sāraṃ vāñchita-phala-daṃ vimalaṃ sāram",
+          "easy": "gaṅgā-stotramidaṃ bhavasāraṃ vāñchita-phaladaṃ vimalaṃ sāram",
           "words": [
             {
               "form": "gaṅgāstotram",
