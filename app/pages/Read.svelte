@@ -3,6 +3,7 @@
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { holdInView } from '../lib/scroll'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
@@ -72,7 +73,10 @@
     if (!target || placeInHistory()) return
     const { verse } = target
     const name = Number(rest[1])
-    tick().then(() => document.getElementById(verse.id)?.scrollIntoView())
+    tick().then(() => {
+      const article = document.getElementById(verse.id)
+      if (article) void holdInView(article)
+    })
     const line = verse.lines.findIndex(({ words }) => words.some((word) => word.name === name))
     if (line >= 0) picked = { verse, line, words: verse.lines[line]!.words.filter((word) => word.name === name) }
   })

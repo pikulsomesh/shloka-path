@@ -19,6 +19,9 @@ for (const { theme, script, pages } of cases) {
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       const keys = page.locator('summary')
       if ((await keys.count()) > 0) await keys.first().click()
+      // Verses far from the screen only have a guessed height, so their words can seem to overlap the next verse. Lay out
+      // all of them, as each one is by the time it can be seen.
+      await page.addStyleTag({ content: 'article { content-visibility: visible !important }' })
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
       expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
     })

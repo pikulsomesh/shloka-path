@@ -66,7 +66,8 @@ test('Back returns to the place the learner had reached', async ({ page }) => {
     await page.getByRole('link', { name: 'Settings' }).click()
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
     await page.goBack()
-    await expect.poll(() => topOf(page, 'vsn-names-6'), address).toBe(before)
+    // Verses above are measured again, and their fractions of a pixel can round the other way.
+    await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), address).toBeLessThanOrEqual(1)
   }
 })
 
