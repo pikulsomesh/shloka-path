@@ -24,6 +24,9 @@ interface Upcoming {
 
 /** Stop when this many verses in a row cannot be loaded. */
 const GIVE_UP_AFTER = 3
+/** How often the browser is asked to play a sound that is already on the device. Safari at times refuses the first time. */
+const TRIES = 3
+const TRY_AGAIN_MS = 300
 
 /** About how much one track holds on an iPhone or iPad, in seconds. Five minutes take about 14 MB and load in a few seconds. */
 const LONG = 300
@@ -70,6 +73,8 @@ export class Player {
   /** Where the sound was when it was last looked at. */
   private before = 0
   private failures = 0
+  /** How often the browser has refused the current track. */
+  private refusals = 0
   private onplace: ((item: PlayerItem | undefined) => void) | undefined
   /** Changes whenever something else should play, so that a late download is ignored. */
   private request = 0
@@ -87,7 +92,7 @@ export class Player {
     audio.preload = 'auto'
     audio.addEventListener('ended', () => this.ended())
     audio.addEventListener('timeupdate', () => this.follow())
-    audio.addEventListener('error', () => this.current && audio.src === this.current.url && this.passOver())
+    audio.addEventListener('error', () => this.refused())
     // A phone call, unplugged headphones or a car's own buttons can start and stop the element directly.
     audio.addEventListener('pause', () => {
       if (audio.paused && !audio.ended && this.state === 'playing') this.setState('paused')
@@ -215,6 +220,7 @@ export class Player {
     this.onplace?.(this.items[index])
     const span = this.stale ? undefined : this.spanOf(index)
     if (span) {
+      this.refusals = 0
       this.loading = false
       this.moveTo(span.start)
       return this.playElement()
@@ -234,6 +240,7 @@ export class Player {
 
   private begin(track: Track, { last, pause }: Upcoming): void {
     this.failures = 0
+    this.refusals = 0
     this.loading = false
     this.stale = track.spans !== undefined && pause !== this.options.pause
     this.last = last
@@ -273,6 +280,7 @@ export class Player {
   private enter(index: number): void {
     this.index = index
     this.round = 1
+    this.refusals = 0
     const { verse, lines } = this.items[index]!
     chanting.lines = lines.map(({ line }) => verse.lines[line]!)
     this.describe()
@@ -338,6 +346,24 @@ export class Player {
     }
   }
 
+  /** The browser could not play the element's sound. */
+  private refused(): void {
+    const { current: track, request } = this
+    if (!track || this.audio.src !== track.url) return
+    if (++this.refusals >= TRIES) return this.passOver()
+    const heard = this.audio.currentTime
+    setTimeout(() => {
+      if (track !== this.current) return
+      // In a long track the listener may have gone to another verse meanwhile, and it is that one which should play.
+      if (track.spans ? !this.active : request !== this.request) return
+      const time = track.spans ? this.before : heard
+      this.audio.src = track.url
+      if (time > 0) this.audio.currentTime = time
+      this.setSpeed()
+      if (this.state === 'playing') this.playElement()
+    }, TRY_AGAIN_MS)
+  }
+
   private passOver(): void {
     this.stale = true
     const label = this.item?.verse.label
@@ -360,6 +386,8 @@ export class Player {
 
   private follow(): void {
     if (!this.current || this.loading || !this.active) return
+    // Without a playable sound its time says nothing about the verse.
+    if (this.current.spans && (this.audio.error || this.audio.readyState === 0)) return
     const time = this.audio.currentTime
     if (this.keepPlace(time)) return
     this.show(cueAt(this.current.cues, time), time)

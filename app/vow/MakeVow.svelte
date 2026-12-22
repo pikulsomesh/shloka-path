@@ -92,7 +92,7 @@
   <label>
     Your intention, if you like
     <textarea rows="2" maxlength="300" bind:value={intention}></textarea>
-    <span class="quiet">Only you see this. It is saved with your progress, so it is also in any file you export.</span>
+    <span class="quiet">Only you see this. It is saved with your progress, so it is also in any file you export, and it goes to your other devices if you use sync.</span>
   </label>
 
   <button class="progress-button main" disabled={busy || !valid}>Begin</button>

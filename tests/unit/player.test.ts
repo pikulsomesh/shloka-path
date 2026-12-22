@@ -290,6 +290,31 @@ describe('player', () => {
 
   const playing = () => audio.src.replace(/^blob:/, '').split('/')[0]
 
+  test('tries a sound again that the browser refuses, and passes over it only after three refusals', async () => {
+    vi.useFakeTimers()
+    try {
+      player.configure(options)
+      player.start(items)
+      await vi.advanceTimersByTimeAsync(0)
+      const first = audio.src
+      const refuse = async () => {
+        audio.paused = true
+        audio.dispatchEvent(new Event('error'))
+        await vi.advanceTimersByTimeAsync(400)
+      }
+      audio.currentTime = 4
+      await refuse()
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([0, first, false, 4])
+      await refuse()
+      expect([player.index, audio.src, audio.paused]).toEqual([0, first, false])
+      await refuse()
+      expect(player.index).toBe(1)
+      expect(player.skipped).toHaveLength(1)
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
   test('starts sound inside the tap, then plays to the end with no further tap', async () => {
     player.start(items)
     expect(audio.paused).toBe(false)
@@ -667,6 +692,38 @@ describe('player with long tracks', () => {
     expect(audio.src).toBe(before)
     runTo(LENGTH)
     expect([audio.src, player.index]).toEqual(['blob:bcde/half/1', 1])
+  })
+
+  test('a refused sound is tried again where it was, and only the verse being heard is passed over', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    vi.useFakeTimers()
+    try {
+      const refuse = async (meanwhile = () => {}) => {
+        audio.paused = true
+        audio.currentTime = 0 // A sound that failed has forgotten its place.
+        audio.dispatchEvent(new Event('error'))
+        meanwhile()
+        await vi.advanceTimersByTimeAsync(400)
+      }
+      player.next()
+      audio.currentTime = 13
+      audio.dispatchEvent(new Event('timeupdate'))
+      await refuse()
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([1, src, false, 13])
+      await refuse(() => player.next())
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([2, src, false, 20])
+      await refuse()
+      await refuse()
+      expect(player.index).toBe(2)
+      await refuse()
+      expect([player.index, audio.currentTime]).toEqual([3, 0])
+      expect(player.skipped).toEqual(['c'])
+      expect([track(), player.state]).toEqual(['de', 'playing'])
+    } finally {
+      vi.useRealTimers()
+    }
   })
 
   test('uses a pause setting chosen while the sound was loading', async () => {
