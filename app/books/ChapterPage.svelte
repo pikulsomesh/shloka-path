@@ -4,12 +4,13 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
-  import { settings, show } from '../lib/settings.svelte'
+  import { settings } from '../lib/settings.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
   import { keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
+  import { writeLine } from './write'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
 
@@ -89,12 +90,12 @@
       {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
         {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
-        {#if block.speaker}<p class="speaker" lang={language}>{sanskrit ? show(block.speaker) : block.speaker}</p>{/if}
+        {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
             <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {:else}
-            <p class="plain" lang={language}>{line}</p>
+            <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
           {/if}
         {/each}
         {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
