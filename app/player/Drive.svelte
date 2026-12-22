@@ -3,6 +3,7 @@
   import { pauses } from './preferences'
   import { playerSession } from './session.svelte'
   import { catalog } from './source'
+  import { t } from '../lib/labels'
 
   // Every page is given what follows its address. This one has no use for it.
   let _: { rest: string[] } = $props()
@@ -14,12 +15,12 @@
   const from = $derived(session.place > 0 ? session.playable[session.place]?.verse : undefined)
   const how = $derived(
     [
-      `${choices.speed}× speed`,
-      choices.repeats === 1 ? 'each once' : `each ${choices.repeats} times`,
+      t`${choices.speed}× speed`,
+      choices.repeats === 1 ? t('each once') : t`each ${choices.repeats} times`,
       choices.pause === 'ear'
-        ? 'learning by ear'
+        ? t('learning by ear')
         : pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
-      choices.loop ? 'starting again at the end' : '',
+      choices.loop ? t('starting again at the end') : '',
     ].filter(Boolean).join(', '),
   )
 </script>

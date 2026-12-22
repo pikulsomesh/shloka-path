@@ -1,4 +1,5 @@
 import { ekadashiDays } from './city-days.svelte'
+import { locales, t } from '../lib/labels'
 
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
@@ -59,7 +60,7 @@ export const daysBetween = (from: string, to: string): number => Math.round((Dat
 
 /** "Saturday, January 2", or "Sat, Jan 2, 2027" for lists that run into the next year. */
 export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string =>
-  new Date(day).toLocaleDateString('en-US', {
+  new Date(day).toLocaleDateString(locales(), {
     timeZone: 'UTC',
     weekday: style,
     month: style,
@@ -70,8 +71,8 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
 /** "7:29 AM to 10:54 AM", with "Tue, Jan 19, " in front when asked. */
 export function writeWindow([from, to]: Window, dated = false): string {
   const time = (at: string) =>
-    new Date(`${at}Z`).toLocaleTimeString('en-US', { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
-  return `${dated ? `${writeDate(from.slice(0, 10), 'short').replace(/, \d+$/, '')}, ` : ''}${time(from)} to ${time(to)}`
+    new Date(`${at}Z`).toLocaleTimeString(locales(), { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
+  return t`${dated ? `${new Date(from.slice(0, 10)).toLocaleDateString(locales(), { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' })}, ` : ''}${time(from)} to ${time(to)}`
 }
 
 /** True from the day before the first day to the end of the last. */
@@ -80,9 +81,9 @@ export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day,
 /** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
 export function whenIs(date: Ekadashi, day: string): string {
   const away = daysBetween(day, date.smarta)
-  if (away < 0) return 'today for Vaishnavas'
-  if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
-  return away === 1 ? 'tomorrow' : `in ${away} days`
+  if (away < 0) return t('today for Vaishnavas')
+  if (away === 0) return date.smarta === date.vaishnava ? t('today') : t('today for Smartas')
+  return away === 1 ? t('tomorrow') : t`in ${away} days`
 }
 
 /** True on an Ekadashi and the day before, when the full reading is the main thing on Today. */

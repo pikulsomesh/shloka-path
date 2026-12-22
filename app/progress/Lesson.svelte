@@ -13,15 +13,16 @@
   import Unreviewed from './Unreviewed.svelte'
   import VerseText from './VerseText.svelte'
   import { levelOf, titleOf, verseAfter } from './verses'
+  import { t } from '../lib/labels'
 
   let { verse }: { verse: Verse } = $props()
 
   const names: Record<Step, string> = { hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory' }
   const recorded = $derived(recordedVerse(verse.id)?.lines.length ?? 0)
   const hearing = $derived.by(() => {
-    if (recorded === 0) return 'There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.'
-    if (recorded < verse.lines.length) return 'Only part of this verse has a recording. Listen to that part, and read the rest slowly.'
-    return 'Listen and follow the pieces with your eyes. Hear it as often as you like.'
+    if (recorded === 0) return t('There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.')
+    if (recorded < verse.lines.length) return t('Only part of this verse has a recording. Listen to that part, and read the rest slowly.')
+    return t('Listen and follow the pieces with your eyes. Hear it as often as you like.')
   })
   const advice: Record<'pieces' | 'line', string> = {
     pieces: 'Say it aloud, pausing at each hyphen. Then join the pieces.',
@@ -65,12 +66,12 @@
     await progress.record({ kind: 'step', verse: verse.id, step, rating, ...(hard.length > 0 && { words: hard }) })
     if (rating === 'missed') {
       // The exercise for the last step says what to do next by itself.
-      if (step !== 'memory') message = 'Try this step once more, as slowly as you like.'
+      if (step !== 'memory') message = t('Try this step once more, as slowly as you like.')
       return
     }
     // Only the last step leads back to one that was skipped, so only there does the learner need to be told.
     const skipped = step === 'memory' && nextStep(progress.done, verse.id)
-    message = skipped ? `Saved. “${names[skipped]}” is still to do.` : ''
+    message = skipped ? t`Saved. “${names[skipped]}” is still to do.` : ''
     step = steps[steps.indexOf(step) + 1] ?? nextStep(progress.done, verse.id) ?? 'done'
   }
 </script>

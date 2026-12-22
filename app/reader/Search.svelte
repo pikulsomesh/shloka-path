@@ -31,6 +31,7 @@
 <script lang="ts">
   import { settings, show } from '../lib/settings.svelte'
   import { search, type Hit } from './search'
+  import { t } from '../lib/labels'
 
   interface Props {
     label?: string
@@ -45,9 +46,9 @@
 
   const message = $derived.by(() => {
     if (!typed) return ''
-    if (found.total > found.hits.length) return `${found.total} found. These are the closest ${found.hits.length}.`
-    if (found.total > 0) return `${found.total} found`
-    return typed.length < 2 ? 'Type at least two letters, or a number.' : 'Nothing found. Try the start of the word, or an English word from its meaning.'
+    if (found.total > found.hits.length) return t`${found.total} found. These are the closest ${found.hits.length}.`
+    if (found.total > 0) return t`${found.total} found`
+    return typed.length < 2 ? t('Type at least two letters, or a number.') : t('Nothing found. Try the start of the word, or an English word from its meaning.')
   })
 
   function inRead(hit: Hit): string {

@@ -7,6 +7,7 @@
   import { kept } from './saved.svelte'
   import { fullName, quarterName, starName, starOf, stars } from './stars'
   import StarVerse from './StarVerse.svelte'
+  import { t } from '../lib/labels'
 
   const MINUTE = 60_000
   const now = new Date()
@@ -33,10 +34,10 @@
   async function find(event: SubmitEvent) {
     event.preventDefault()
     result = null
-    problem = !date ? 'Enter your date of birth.'
-      : date < FIRST_DATE || date > today ? 'Enter a date from 1910 to today.'
-      : !time && !unknown ? 'Enter your time of birth, or tick the box if you don’t know it.'
-      : !city ? 'Choose your place of birth from the list.'
+    problem = !date ? t('Enter your date of birth.')
+      : date < FIRST_DATE || date > today ? t('Enter a date from 1910 to today.')
+      : !time && !unknown ? t('Enter your time of birth, or tick the box if you don’t know it.')
+      : !city ? t('Choose your place of birth from the list.')
       : ''
     if (problem || !city) return
     result = { answer: birthStar(date, unknown ? undefined : time, city.timeZone), city, date }
@@ -51,8 +52,8 @@
 
   function offset(minutes: number): string {
     const size = Math.abs(minutes)
-    const parts = [size >= 60 && `${Math.floor(size / 60)} h`, size % 60 && `${size % 60} min`].filter(Boolean).join(' ')
-    return minutes === 0 ? 'the same as UTC' : `${parts} ${minutes > 0 ? 'ahead of' : 'behind'} UTC`
+    const parts = [size >= 60 && `${Math.floor(size / 60)} h`, size % 60 && t`${size % 60} min`].filter(Boolean).join(' ')
+    return minutes === 0 ? t('the same as UTC') : minutes > 0 ? t`${parts} ahead of UTC` : t`${parts} behind UTC`
   }
 
   const doubts: Record<ClockDoubt, string> = {

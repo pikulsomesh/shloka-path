@@ -8,6 +8,7 @@
   import NameRow from './NameRow.svelte'
   import Repeat from './Repeat.svelte'
   import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
+  import { t } from '../lib/labels'
 
   /** Nothing, a theme, "repeats" (with the number of a name to open at), "others" or "commentaries". */
   let { rest }: { rest: string[] } = $props()
@@ -20,7 +21,7 @@
   let failed = $state(false)
   const theme = $derived(file?.themes.find(({ id }) => id === page))
   const others = $derived(file ? withoutTheme(names, file.themes) : [])
-  const title = $derived(theme?.title ?? titles[page] ?? 'Names by theme')
+  const title = $derived(theme?.title ?? titles[page] ?? t('Names by theme'))
 
   loadThemes().then((loaded) => (file = loaded), () => (failed = true))
 

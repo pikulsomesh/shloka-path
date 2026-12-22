@@ -3,6 +3,7 @@ import { texts, verseTitle } from '../lib/text'
 import { inText } from '../lib/titles'
 import type { WordKey } from './format'
 import { levels, verseOf, wordsOf, type Level } from './path'
+import { t } from '../lib/labels'
 
 export interface TitledLevel extends Level<Verse> {
   title: string
@@ -15,7 +16,7 @@ export interface TitledLevel extends Level<Verse> {
 const range = (level: Level<Verse>): string => {
   const first = level.verses[0]?.number
   const last = level.verses.at(-1)?.number
-  return first === last ? `Verse ${first}` : `Verses ${first} to ${last}`
+  return first === last ? t`Verse ${first}` : t`Verses ${first} to ${last}`
 }
 
 const titles = new Map<string, string>()
@@ -25,13 +26,13 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
   for (const section of text.sections) {
     const verses = section.verses.filter((verse) => verse.metre !== 'prose')
     verses.forEach((verse, index) => {
-      const place = verses.length > 1 ? `, ${index + 1} of ${verses.length}` : ''
+      const place = verses.length > 1 ? t`, ${index + 1} of ${verses.length}` : ''
       titles.set(verse.id, inText(text, verseTitle(verse, section) + (verse.number ? '' : place)))
     })
   }
   return levels(text.verses.filter((verse) => verse.metre !== 'prose')).map((level) => {
     const section = text.sections.find((each) => each.id === level.section)!
-    const short = level.number ? `Level ${level.number}: ${range(level)}` : section.title
+    const short = level.number ? t`Level ${level.number}: ${range(level)}` : section.title
     return { ...level, text: text.title, id: `${text.id}-${level.id}`, short, title: level.number ? inText(text, short) : short }
   })
 })

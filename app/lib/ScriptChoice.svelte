@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from './labels'
   import { scripts, type Script } from './scripts'
   import { settings } from './settings.svelte'
 
@@ -20,11 +21,11 @@
   <label for={id}>Script</label>
   <select {id} bind:value={settings.script} aria-describedby={note ? `${id}-note` : undefined}>
     {#each names as [script, { name, own }] (script)}
-      <option value={script}>{own ? `${name} · ${own}` : name}</option>
+      <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
     {/each}
   </select>
-  {#if note}<p id="{id}-note">{note} <a href="#/help/scripts">More about scripts</a></p>{/if}
-  {#if lessons}<p><a href="#/learn-script/{settings.script}">Learn to read {scripts[settings.script].name}</a></p>{/if}
+  {#if note}<p id="{id}-note">{t(note)} <a href="#/help/scripts">More about scripts</a></p>{/if}
+  {#if lessons}<p><a href="#/learn-script/{settings.script}">Learn to read {t(scripts[settings.script].name)}</a></p>{/if}
 </div>
 
 <style>

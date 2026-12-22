@@ -4,6 +4,7 @@
   import { currentDay } from '../ekadashi/today.svelte'
   import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
+  import { t } from '../lib/labels'
   import Lotus from '../lib/Lotus.svelte'
   import { onArrival } from '../lib/local'
   import { linksOn } from '../lib/plugins'
@@ -55,10 +56,10 @@
     <!-- Lessons are offered below, but nobody is pushed towards them. -->
     <h2>{reading.text.title}</h2>
     <p>Every verse in easy pieces. Tap a word for its meaning.</p>
-    <a class="filled" href="#/read/{reading.verse.id}">{reading.verse === first ? 'Start reading' : 'Continue reading'}{reading.verse.number ? `: Verse ${reading.verse.number}` : ''}</a>
+    <a class="filled" href="#/read/{reading.verse.id}">{reading.verse.number ? (reading.verse === first ? `Start reading: Verse ${reading.verse.number}` : `Continue reading: Verse ${reading.verse.number}`) : reading.verse === first ? 'Start reading' : 'Continue reading'}</a>
   {:else if lesson}
     <h2>Your next lesson</h2>
-    <p>Next step: {doing[lesson.step]}.</p>
+    <p>Next step: {t(doing[lesson.step])}.</p>
     <a class="filled" href="#/practise/{lesson.verse.id}">Continue: {titleOf(lesson.verse)}</a>
   {:else}
     <h2>You have finished every lesson</h2>

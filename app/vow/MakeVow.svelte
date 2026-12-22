@@ -5,6 +5,7 @@
   import { addDays } from '../progress/days'
   import { progress } from '../progress/progress.svelte'
   import { divide } from './vow'
+  import { t } from '../lib/labels'
 
   const MOST = 1000
 
@@ -23,15 +24,16 @@
   const ekadashi = $derived(upcoming(progress.today).find(({ smarta }) => daysBetween(progress.today, smarta) >= 5))
   const untilEkadashi = $derived(ekadashi ? daysBetween(progress.today, ekadashi.smarta) : 0)
   const offered = $derived([
-    ...(way === 'parts' && ekadashi && untilEkadashi <= most ? [{ count: untilEkadashi, label: `Until Ekadashi on ${writeDate(ekadashi.smarta)}` }] : []),
-    ...(way === 'parts' ? [7, 21, 41] : [11, 41, 108]).filter((each) => each <= most).map((each) => ({ count: each, label: way === 'parts' ? `${each} days` : `${each} times` })),
+    ...(way === 'parts' && ekadashi && untilEkadashi <= most ? [{ count: untilEkadashi, label: t`Until Ekadashi on ${writeDate(ekadashi.smarta)}` }] : []),
+    ...(way === 'parts' ? [7, 21, 41] : [11, 41, 108]).filter((each) => each <= most).map((each) => ({ count: each, label: way === 'parts' ? t`${each} days` : t`${each} times` })),
   ])
 
   const perDay = $derived.by(() => {
     if (!valid || way !== 'parts') return ''
     const sizes = divide(text.verses, count!).map((end, index, ends) => end - (ends[index - 1] ?? -1))
     const [least, largest] = [Math.min(...sizes), Math.max(...sizes)]
-    return `${least === largest ? least : `${least} to ${largest}`} ${largest === 1 ? 'verse' : 'verses'} a day. `
+    if (largest === 1) return t('1 verse a day.') + ' '
+    return (least === largest ? t`${least} verses a day.` : t`${least} to ${largest} verses a day.`) + ' '
   })
 
   async function start(event: SubmitEvent) {

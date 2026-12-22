@@ -1,5 +1,6 @@
 <script lang="ts">
   import roadmap from '../../content/roadmap.json'
+  import { t } from '../lib/labels'
 
   const words: Record<string, string> = { live: 'Live', next: 'Next', later: 'Later' }
 </script>
@@ -8,7 +9,7 @@
 <ol>
   {#each roadmap.milestones as item (item.id)}
     <li data-state={item.state}>
-      <span class="state">{words[item.state]}</span>
+      <span class="state">{t(words[item.state]!)}</span>
       <span>{item.title}</span>
     </li>
   {/each}

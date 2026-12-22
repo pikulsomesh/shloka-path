@@ -16,6 +16,7 @@
   import { fastDays, fastToGuide, partNow, shiftDay, type Part } from './day'
   import Sources from './Sources.svelte'
   import Verse from './Verse.svelte'
+  import { t } from '../lib/labels'
 
   /** The part to open, such as "after". Without one, the part for this moment opens. */
   let { rest }: { rest: string[] } = $props()
@@ -59,8 +60,8 @@
   /** "is in 12 days", or that it was yesterday, on the day the fast is broken. */
   const heading = $derived.by(() => {
     if (!date) return ''
-    if (daysBetween(days.at(-1)!, day.value) > 0) return 'was yesterday'
-    return `is ${whenIs(keeps === 'both' ? date : { ...date, smarta: days[0]!, vaishnava: days[0]! }, day.value)}`
+    if (daysBetween(days.at(-1)!, day.value) > 0) return t('was yesterday')
+    return t`is ${whenIs(keeps === 'both' ? date : { ...date, smarta: days[0]!, vaishnava: days[0]! }, day.value)}`
   })
 
   // Chosen once, when the dates are there, so that a part never closes while someone is reading it.
@@ -69,7 +70,7 @@
     if (!now && date) now = parts.find(({ id }) => id === rest[0])?.id ?? partNow(date, keeps, day.value, new Date().getHours())
   })
 
-  const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(' or ')
+  const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(t(' or '))
 </script>
 
 <h1>Guide for the day</h1>

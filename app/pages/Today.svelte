@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { OfflineState } from '../lib/offline'
   import { inOrder, todayPanels } from '../lib/plugins'
+  import { t } from '../lib/labels'
   import Opening from './Opening.svelte'
   import Ways from './Ways.svelte'
 
@@ -20,7 +21,7 @@
 {#each inOrder(todayPanels) as { component: Panel }, i (i)}
   <Panel />
 {/each}
-<p class="offline" data-offline={offline} role="status">{messages[offline]}</p>
+<p class="offline" data-offline={offline} role="status">{t(messages[offline])}</p>
 
 <style>
   .offline { color: var(--muted); margin-top: 2rem; }

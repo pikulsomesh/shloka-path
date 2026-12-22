@@ -1,3 +1,5 @@
+import { t } from '../lib/labels'
+
 /**
  * What is saved about a learner. It is an append-only history: nothing in it is ever edited, and
  * lessons done, reviews due and streaks are all worked out from it. Two devices can therefore be
@@ -202,16 +204,16 @@ export class FormatError extends Error {}
 
 /** Checks data from a file or another device. It refuses the whole of it rather than dropping parts silently. */
 export function parseProgress(data: unknown): SavedProgress {
-  if (!isObject(data) || data.format !== FORMAT) throw new FormatError('This is not a Shloka Path progress file.')
-  if (typeof data.version !== 'number' || data.version < 1) throw new FormatError('This progress file is damaged.')
+  if (!isObject(data) || data.format !== FORMAT) throw new FormatError(t('This is not a Shloka Path progress file.'))
+  if (typeof data.version !== 'number' || data.version < 1) throw new FormatError(t('This progress file is damaged.'))
   if (data.version > VERSION) {
-    throw new FormatError('This progress file was made by a newer version of the app. Reload the app, then try again.')
+    throw new FormatError(t('This progress file was made by a newer version of the app. Reload the app, then try again.'))
   }
   if (!isTime(data.clearedAt) || !Array.isArray(data.events) || !data.events.every(isSavedEvent) || !isObject(data.settings)) {
-    throw new FormatError('This progress file is damaged.')
+    throw new FormatError(t('This progress file is damaged.'))
   }
   const settings: [string, Setting][] = Object.entries(data.settings).map(([key, setting]) => {
-    if (!isSetting(setting)) throw new FormatError('This progress file is damaged.')
+    if (!isSetting(setting)) throw new FormatError(t('This progress file is damaged.'))
     return [key, { value: setting.value, at: setting.at }]
   })
   return { ...emptyProgress(), clearedAt: data.clearedAt, events: data.events, settings: Object.fromEntries(settings) }

@@ -1,4 +1,5 @@
 import { countSyllables } from '../lib/sanskrit'
+import { t } from '../lib/labels'
 
 /** Length of one test tone, in seconds. */
 export const TONE = 0.28
@@ -131,15 +132,15 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timi
   }
 }
 
-const place = (verse: PlayerVerse) => (verse.number ? `verse ${verse.number}` : verse.label)
+const place = (verse: PlayerVerse) => (verse.number ? t`verse ${verse.number}` : verse.label)
 
 /** Such as "The thousand names, verses 1 to 10". */
 export function describeRange(first: PlayerVerse, last: PlayerVerse): string {
   const start = `${first.section}, ${place(first)}`
   if (first.id === last.id) return start
-  if (first.section !== last.section) return `${start} to ${last.section}, ${place(last)}`
-  if (first.number && last.number) return `${first.section}, verses ${first.number} to ${last.number}`
-  return `${start} to ${place(last)}`
+  if (first.section !== last.section) return t`${start} to ${last.section}, ${place(last)}`
+  if (first.number && last.number) return t`${first.section}, verses ${first.number} to ${last.number}`
+  return t`${start} to ${place(last)}`
 }
 
 export interface VerseSet {
@@ -156,7 +157,7 @@ export function setsOfTen(verses: PlayerVerse[]): VerseSet[] {
     let end = start
     while (end + 1 < verses.length && end + 1 < start + 10 && verses[end + 1]!.section === first.section) end++
     const last = verses[end]!
-    sets.push({ label: describeRange(first, last), from: first.id, to: last.id })
+    sets.push({ get label() { return describeRange(first, last) }, from: first.id, to: last.id })
     start = end + 1
   }
   return sets

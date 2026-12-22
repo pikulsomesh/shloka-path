@@ -116,8 +116,8 @@ export function wordAt(cue: Cue | undefined, time: number): number | undefined {
 
 /** What the learner should do now. */
 export function turnText({ part, times }: Cue): string {
-  if (part) return `Your turn. Say the ${part === 1 ? 'first' : 'second'} half twice.`
-  return `Your turn. ${times === 2 ? 'Say it twice.' : 'Say it aloud.'}`
+  if (part) return part === 1 ? t('Your turn. Say the first half twice.') : t('Your turn. Say the second half twice.')
+  return times === 2 ? t('Your turn. Say it twice.') : t('Your turn. Say it aloud.')
 }
 
 /** The quietest moment just before a word, so that a cut there takes nothing off either side. Word times can be late. */

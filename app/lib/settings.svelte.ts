@@ -6,6 +6,8 @@ export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
   meanings: Object.keys(languages) as Language[],
+  /** Whether menus and buttons are in that language too, where they have been translated. */
+  menus: ['on', 'off'],
   /** How much is said about a meaning. */
   depth: ['short', 'full', 'simple'],
   second: ['none', ...(Object.keys(scripts) as Script[])],
@@ -18,7 +20,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', menus: 'on', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -29,6 +31,9 @@ export function readSettings(saved: string | null): Settings {
       const value = (values as Record<string, unknown> | null)?.[key]
       if ((allowed as readonly unknown[]).includes(value)) result[key] = value as string
     }
+    // Whoever chose a language when it was only for the meanings keeps English menus until they say otherwise.
+    const old = values as Partial<Settings> | null
+    if (old?.meanings && old.meanings !== 'en' && !old.menus) result.menus = 'off'
   } catch {
     // Damaged settings fall back to the defaults.
   }

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { playerSession, texts } from './session.svelte'
   import { catalog } from './source'
+  import { t } from '../lib/labels'
 
   /** For people who only want to hear the chanting: one button that plays the first text, from where they stopped. */
   const session = playerSession()
@@ -9,7 +10,7 @@
   const items = catalog.items.filter((item) => item.verse.text.id === text?.id && item.lines.length > 0)
   const place = $derived(items.findIndex((item) => item.verse.id === session.preferences.places[text?.id ?? '']))
   const at = $derived(player.active ? player.item : place > 0 ? items[place] : undefined)
-  const label = $derived(player.state === 'playing' ? 'Pause' : player.state === 'paused' ? 'Resume' : place > 0 ? 'Continue' : 'Play')
+  const label = $derived(player.state === 'playing' ? t('Pause') : player.state === 'paused' ? t('Resume') : place > 0 ? t('Continue') : t('Play'))
 </script>
 
 {#if text && items.length}
