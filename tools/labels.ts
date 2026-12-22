@@ -56,6 +56,7 @@ export function englishLabels(): Map<string, string> {
     add(`${folder}/text.json`, [json<{ title: string }>(`${folder}/text.json`).title])
     for (const file of readdirSync(folder).filter((name) => name !== 'text.json' && !name.endsWith('.data.json'))) add(folder, [json<{ title: string }>(`${folder}/${file}`).title])
   }
+  add('content/library.json', Object.values(json<Record<string, { about?: string }>>('content/library.json')).map(({ about }) => about))
   // Other Sanskrit names are written in the reader's letters, so nobody has to translate them: app/books/words.ts.
   for (const book of readdirSync('content/books', { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(({ name }) => name).sort()) {
     const place = `content/books/${book}/book.json`

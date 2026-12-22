@@ -5,6 +5,7 @@ import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
 import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
 import { playingSeconds } from './sound'
+import { deviceVoice } from '../device-voice/device-voice.svelte'
 import { voices } from '../voice/voices.svelte'
 import { catalog, firstVerse, inChosenVoice } from './source'
 import { t } from '../lib/labels'
@@ -13,7 +14,7 @@ const { items } = catalog
 /** The texts that can be played whole, in reading order. */
 export const texts = [...new Map(items.map(({ verse }) => [verse.text.id, verse.text])).values()]
 /** The texts that have something to hear, for making a list. */
-export const heardTexts = texts.filter(({ id }) => items.some((item) => item.verse.text.id === id && item.lines.length > 0))
+export const heardTexts = () => texts.filter(({ id, sanskrit }) => (deviceVoice.on && sanskrit) || items.some((item) => item.verse.text.id === id && item.lines.length > 0))
 export const ready = readyLists(items)
 export const sets = setsOfTen(items.map((item) => item.verse))
 
@@ -26,7 +27,7 @@ class Session {
   sleep = $state(0)
 
   /** Whose playlist is in the player. A lesson has its own way of playing. */
-  private owner: 'listen' | 'lesson' | 'book' = 'listen'
+  private owner: 'listen' | 'lesson' = 'listen'
   private drone: Drone | undefined
   private voice: Teller | undefined
 
@@ -43,7 +44,7 @@ class Session {
   // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.
   get chosen(): PlayerItem[] {
     const verses = this.chosenVerses
-    return voices.chosen ? verses.map(inChosenVoice) : verses
+    return voices.chosen || deviceVoice.on ? verses.map(inChosenVoice) : verses
   }
 
   private get chosenVerses(): PlayerItem[] {
@@ -115,14 +116,13 @@ class Session {
     this.player.start([item])
   }
 
-  /** Plays part of a long book, at the speed and with the pauses chosen in Listen. It leaves what was chosen there alone. */
-  startChapter(chapter: PlayerItem[], from: number): void {
-    const { speed, repeats, pause } = this.preferences
-    this.owner = 'book'
-    this.player.configure({ speed, repeats, pause, loop: false })
+  /** Plays verses that are in none of the texts here, such as a chapter of a long book, from one of them to the last. */
+  playHere(verses: PlayerItem[], from: number): void {
+    this.owner = 'lesson'
+    this.player.configure({ ...plain, speed: this.preferences.speed })
     this.player.accompany(undefined)
     this.player.readMeanings(undefined)
-    this.player.start(chapter, from)
+    this.player.start(verses, from)
   }
 
   /** Plays a whole text, whatever was chosen before. Without an id it is the first text. */

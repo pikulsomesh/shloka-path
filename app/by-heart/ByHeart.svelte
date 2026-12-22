@@ -1,7 +1,7 @@
 <script lang="ts">
   import '../progress/buttons.css'
   import { findText } from '../lib/text'
-  import { noteVerse } from '../lib/shelves.svelte'
+  import { noteVerse } from '../library/opened.svelte'
   import { progress } from '../progress/progress.svelte'
   import { lessonFor } from '../progress/verses'
   import Exercise from './Exercise.svelte'

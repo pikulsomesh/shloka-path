@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { noteBook } from '../library/opened.svelte'
   import { books } from './list'
   import { sayName } from './words'
 
@@ -7,6 +8,10 @@
   /** A part that is offered by itself, when its own page is asked for. */
   const alone = $derived(books.find(({ id, division }) => id === rest[0] && division !== undefined && division === rest[1]))
   const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
+  $effect(() => {
+    const open = alone ?? book
+    if (open) noteBook(`book/${open.id}${open.division ? `/${open.division}` : ''}`)
+  })
 </script>
 
 {#if !book}

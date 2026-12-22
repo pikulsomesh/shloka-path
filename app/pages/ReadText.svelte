@@ -10,8 +10,7 @@
   import StartReading from '../ekadashi/StartReading.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import LanguageTag from '../lib/LanguageTag.svelte'
-  import Shelf from '../lib/Shelf.svelte'
-  import { noteText } from '../lib/shelves.svelte'
+  import { noteText } from '../library/opened.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findText, findVerse, texts, verseTitle } from '../lib/text'
   import { currentPlace, keepPlaceIn, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
@@ -144,7 +143,7 @@
 <!-- Above the text on a narrow screen. Beside it on a wide one, where it stays in view. -->
 <div class="side" bind:this={side}>
   <Search />
-  <Shelf folded open={text} href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
+  <p><a class="go" href="#/library/for=read">Choose another book</a></p>
   {#if picked}
     {#key [picked, wide.current]}<WordDetails {...picked} beside={wide.current} onclose={() => (picked = null)} />{/key}
   {/if}

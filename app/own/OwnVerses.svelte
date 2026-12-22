@@ -2,6 +2,8 @@
   import { tick } from 'svelte'
   import type { Word } from '../../content/types'
   import type { Scheme } from '../../tools/newtext/script'
+  import ChantFrom from '../device-voice/ChantFrom.svelte'
+  import type { PlayerVerse } from '../player/catalog'
   import Choice from '../lib/Choice.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
@@ -30,6 +32,19 @@
 
   const current = $derived(saved.find((one) => one.id === open))
   const reading = $derived(current && read(current))
+
+  /** For the computer voice on this device. */
+  const verses = $derived<PlayerVerse[]>(!reading || typeof reading === 'string' ? [] : reading.verses.map(({ verse, metre }, i) => ({
+    id: `own/${open}/${i}`,
+    label: verse.number ? t`Verse ${verse.number}` : t('Your verse'),
+    text: { id: 'own', title: t('Your own verses'), sanskrit: true },
+    sectionId: 'own',
+    section: t('Your own verses'),
+    metre: metre.name ? verse.metre : undefined,
+    lines: verse.lines,
+    audioReview: 'unreviewed',
+    page: `#/my-verses/${open}`,
+  })))
 
   const spellings: { value: Scheme; label: string }[] = [
     { value: 'itrans', label: 'ITRANS' },
@@ -105,8 +120,8 @@
         <ScriptButton />
       </div>
       {#if view === 'easy'}<MarksKey />{/if}
-      {#each reading.verses as own (own.verse.id)}
-        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)} />
+      {#each reading.verses as own, i (own.verse.id)}
+        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {verses} at={i} /></OwnVerse>
       {/each}
     {/if}
   </section>

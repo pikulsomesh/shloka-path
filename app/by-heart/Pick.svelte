@@ -1,13 +1,13 @@
 <script lang="ts">
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
-  import Shelf from '../lib/Shelf.svelte'
+  import MyBooks from '../library/MyBooks.svelte'
   import { findText, type Text } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
   import { levelsOf, shortTitleOf, titleOf, versesIn } from '../progress/verses'
   import { isKnown, nextToLearn, toSayAgain } from './next'
 
-  /** The text whose verses are listed. Without one, the shelf. */
+  /** The text whose verses are listed. Without one, the reader's own books. */
   let { text }: { text?: Text } = $props()
 
   const last = $derived(text ?? findText(progress.text)!)
@@ -41,7 +41,7 @@
 {/if}
 
 {#if text}
-<Shelf folded open={text} href={({ id }) => `#/by-heart/text/${id}`} />
+<p><a class="go" href="#/library/for=by-heart">Choose another book</a></p>
 {#key text}
 <section aria-label={text.title}>
 {#each levels as level (level.id)}
@@ -66,7 +66,7 @@
 </section>
 {/key}
 {:else}
-<Shelf href={({ id }) => `#/by-heart/text/${id}`} note={({ id }) => (knownIn(id) ? t`${knownIn(id)} by heart` : '')} />
+<MyBooks mode="by-heart" note={({ text }) => (text && knownIn(text.id) ? t`${knownIn(text.id)} by heart` : '')} />
 {/if}
 
 <style>

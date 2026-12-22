@@ -7,7 +7,7 @@ test.describe('on an iPhone', () => {
   test.use({ userAgent: iphone })
   test('Settings knows the phone, warns about Safari and opens its guide', async ({ page }) => {
     await page.goto('./#/settings')
-    const panel = page.getByRole('region', { name: 'This device' })
+    const panel = page.getByRole('region', { name: 'This device', exact: true })
     await expect(panel.getByRole('combobox')).toHaveValue('auto')
     await expect(panel).toContainText('Automatic: iPhone')
     await expect(panel).toContainText('Safari may delete your progress')
@@ -23,7 +23,7 @@ test.describe('on a tablet that asks for the desktop view', () => {
   test('is not taken for a Linux computer', async ({ page, browserName }) => {
     test.skip(browserName === 'firefox', 'Firefox cannot imitate a touch device')
     await page.goto('./#/settings')
-    await expect(page.getByRole('region', { name: 'This device' })).toContainText('Automatic: Android tablet')
+    await expect(page.getByRole('region', { name: 'This device', exact: true })).toContainText('Automatic: Android tablet')
   })
 })
 

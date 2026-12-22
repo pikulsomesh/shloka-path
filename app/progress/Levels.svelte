@@ -1,6 +1,5 @@
 <script lang="ts">
   import LanguageTag from '../lib/LanguageTag.svelte'
-  import Shelf from '../lib/Shelf.svelte'
   import type { Text } from '../lib/text'
   import { nextLesson, nextStep, versesDone } from './path'
   import { progress } from './progress.svelte'
@@ -19,7 +18,7 @@
 {#if next}
   <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {shortTitleOf(next.verse)}</a></p>
 {/if}
-<Shelf folded open={text} href={({ id }) => `#/practise/text/${id}`} />
+<p><a class="go" href="#/library/for=practise">Choose another book</a></p>
 
 {#key text}
   <section aria-label={text.title}>

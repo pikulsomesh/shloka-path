@@ -4,8 +4,7 @@
   import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
   import LanguageTag from '../lib/LanguageTag.svelte'
-  import Shelf from '../lib/Shelf.svelte'
-  import { noteText } from '../lib/shelves.svelte'
+  import { noteText } from '../library/opened.svelte'
   import TextOptions from '../lib/TextOptions.svelte'
   import { findText, findVerse } from '../lib/text'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -21,6 +20,11 @@
   import { catalog } from './source'
   import { turnText } from './sound'
   import { voices } from '../voice/voices.svelte'
+  import { deviceVoice } from '../device-voice/device-voice.svelte'
+  import { isMade } from '../device-voice/lines'
+  import { offerVoice } from '../device-voice/offer'
+  import SoundNote from '../device-voice/SoundNote.svelte'
+  import { troubleText } from '../device-voice/words'
   import { t } from '../lib/labels'
 
   /** #/listen/vsn-names-5 opens with that verse chosen, #/listen/text/gita with that text, and #/listen/now as it was left. */
@@ -106,18 +110,18 @@
             </div>
           {/each}
         </div>
-      {:else if shown?.verse.href}
-        <p class="where"><strong>{describeRange(shown.verse, shown.verse)}</strong> <a href={shown.verse.href}>Show the words</a></p>
+      {:else if shown?.verse.page}
+        <p class="where"><strong>{describeRange(shown.verse, shown.verse)}</strong> <a href={shown.verse.page}>Show the words</a></p>
       {/if}
       <p class="turn" role="status">
         {#if player.state === 'failed'}
-          The sound could not be loaded. Check your connection, then press Play.
+          {deviceVoice.trouble ? troubleText(deviceVoice.trouble) : t('The sound could not be loaded. Check your connection, then press Play.')}
         {:else if player.state === 'finished'}
           Finished.
         {:else if player.state === 'asleep'}
           Stopped by the sleep timer.
         {:else if player.state === 'playing' && player.loading}
-          Loading the sound…
+          {isMade(player.item) ? t('This device is making the chanting…') : t('Loading the sound…')}
         {:else if player.active && player.cue?.kind === 'turn'}
           {turnText(player.cue)}
         {/if}
@@ -130,17 +134,21 @@
       {/if}
       <a class="drive" href="#/drive">Drive mode</a>
       <div class="notes">
-        {#if shown?.voice}
-          <p>In the voice “{shown.voice}”, recorded on this device.</p>
-        {:else if catalog.placeholder}
+        {#if catalog.placeholder && shown && !shown.voice && !isMade(shown)}
           <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
-        {:else if session.playable.length > 0 && shown && shown.verse.audioReview !== 'approved'}
-          <p><span class="label">Unreviewed</span> A computer voice made this chanting, and no person has checked it yet.</p>
+        {:else if session.playable.length > 0 && shown}
+          <SoundNote item={shown} />
         {/if}
         {#if session.playable.length === 0}
           <p>There is no chanting for this yet.</p>
         {:else if session.missing > 0}
           <p>{session.missing} {session.missing === 1 ? 'line has' : 'lines have'} no sound yet and will be passed over.</p>
+        {/if}
+        {#if session.missing > 0 && !player.active && deviceVoice.possible && !deviceVoice.on && session.chosen.some(({ verse }) => verse.text.sanskrit)}
+          <button type="button" class="quiet" onclick={() => offerVoice()}>Chant them on this device</button>
+        {/if}
+        {#if deviceVoice.trouble && player.skipped.length > 0}
+          <p>{troubleText(deviceVoice.trouble)}</p>
         {/if}
         {#if player.skipped.length > 0}
           <p>Could not be loaded: {player.skipped.join(', ')}.</p>
@@ -149,7 +157,7 @@
     </section>
 
     <section class="choices" aria-label="Choices">
-      <Shelf folded open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
+      <p><a class="go" href="#/library/for=listen/sound=ready">Choose another book</a></p>
       <div>
         <label class="tick">
           <input type="checkbox" checked={choices.meanings} onchange={(event) => session.showMeanings(event.currentTarget.checked)} />
@@ -304,7 +312,6 @@
   .more { display: grid; gap: 1.25rem; padding-top: 0.75rem; }
   h2 { margin-top: 0.5rem; }
   .notes { margin-top: 1rem; color: var(--muted); }
-  .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   /* The column may be narrower than the longest word beside a meaning. Safari would widen the page instead. */
   .choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; min-width: 0; }
   .voices { justify-self: start; }

@@ -151,6 +151,11 @@
   <a class="within" href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
 <p>
+  Where there is no recorded chanting, a smaller version of Vāgdhenu can run on your own device. It was made by Hemanth HM
+  (<a href="https://github.com/hemanth/sanskrit-tts-web">sanskrit-tts-web</a>, MIT) and downloads from Hugging Face when you ask for it. It builds
+  on AI4Bharat IndicF5 and Vocos, both MIT, and runs with ONNX Runtime Web by Microsoft, also MIT.
+</p>
+<p>
   Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
   Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
 </p>

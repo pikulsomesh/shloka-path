@@ -28,7 +28,7 @@ export type Timings = Record<string, { sha256: string; words: number[] }>
 export type Spoken = Map<string, { work: string; metre?: string; lines: string[] }>
 
 /** A clip that failed its check, or was made from a line that has since been corrected, would teach a mistake. */
-export const isPlayable = (clip: MadeClip, printed: string | undefined): boolean => clip.screen.result !== 'mismatch' && clip.text === printed
+export const isPlayable = (clip: MadeClip, printed: string | undefined): boolean => clip.screen.result === 'pass' && clip.text === printed
 
 /** Sorts the clips by text, and leaves out those that must not be played. */
 export function sortClips(clips: MadeClip[], timings: Timings, spoken: Spoken): { list: Record<string, ClipList>; times: Record<string, ClipTimes>; files: ClipFiles } {

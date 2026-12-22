@@ -10,5 +10,5 @@ export default {
     { component: VerseButtons, place: 'below', order: 10 },
   ],
   name: [{ component: NameButtons, order: 10 }],
-  links: [{ on: 'read', label: 'Favourites and notes', about: 'The verses and names you kept', href: '#/saved', order: 30 }],
+  links: [{ on: 'read', label: 'Saved verses and notes', about: 'The verses and names you kept', href: '#/saved', order: 30 }],
 } satisfies Plugin

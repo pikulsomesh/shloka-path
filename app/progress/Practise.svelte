@@ -3,7 +3,7 @@
   import Books from './Books.svelte'
   import Lesson from './Lesson.svelte'
   import Levels from './Levels.svelte'
-  import { noteVerse } from '../lib/shelves.svelte'
+  import { noteVerse } from '../library/opened.svelte'
   import { findText } from '../lib/text'
   import { progress } from './progress.svelte'
   import Review from './Review.svelte'
