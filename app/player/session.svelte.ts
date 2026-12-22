@@ -1,4 +1,5 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
+import { Drone } from './drone'
 import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
 import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
@@ -25,6 +26,7 @@ class Session {
 
   /** Whose playlist is in the player. A lesson has its own way of playing. */
   private owner: 'listen' | 'lesson' = 'listen'
+  private drone: Drone | undefined
 
   constructor() {
     this.player.configure(this.how)
@@ -91,6 +93,7 @@ class Session {
     const asleepAt = this.player.active ? this.player.sleepAt : undefined
     this.owner = 'listen'
     this.player.configure(this.how)
+    this.player.accompany(this.company)
     this.player.start(this.playable, from, kind === 'whole' ? (item) => this.remember(text, item) : undefined)
     this.player.sleepAfter(this.sleep)
     // Starting a verse again must not give the timer a new full length.
@@ -101,6 +104,7 @@ class Session {
   startLesson(item: PlayerItem): void {
     this.owner = 'lesson'
     this.player.configure(this.preferences.lesson)
+    this.player.accompany(undefined)
     this.player.start([item])
   }
 
@@ -124,6 +128,16 @@ class Session {
 
   showMeanings(meanings: boolean): void {
     this.save({ ...this.preferences, meanings })
+  }
+
+  private get company(): Drone | undefined {
+    return this.preferences.drone ? (this.drone ??= new Drone()) : undefined
+  }
+
+  /** The drone starts and stops at once. Must be called from a tap. */
+  useDrone(drone: boolean): void {
+    this.save({ ...this.preferences, drone })
+    if (this.owner === 'listen') this.player.accompany(this.company)
   }
 
   chooseText(text: string): void {

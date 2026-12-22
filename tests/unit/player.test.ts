@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
 import { between, buildCatalog, describeRange, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { Drone, SA, droneRound } from '../../app/player/drone'
 import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
@@ -455,6 +456,51 @@ describe('player', () => {
     audio.src = ''
     await settle()
     expect(new Set(revoked).size).toBeGreaterThanOrEqual(made.length - 1)
+  })
+})
+
+describe('drone', () => {
+  test('repeats without a jump, is soft, and is tuned to the voice', () => {
+    const rate = 24000
+    const round = droneRound(rate)
+    const steps = round.map((sample, i) => Math.abs(sample - round[(i + 1) % round.length]!))
+    expect(steps.at(-1)!).toBeLessThanOrEqual(steps.slice(0, -1).reduce((most, step) => Math.max(most, step)))
+    expect(round.reduce((most, sample) => Math.max(most, Math.abs(sample)), 0)).toBeLessThan(0.15)
+    /** How strong one pitch is in the sound. */
+    const strength = (pitch: number) => {
+      let [a, b] = [0, 0]
+      round.forEach((sample, i) => {
+        a += sample * Math.cos((2 * Math.PI * pitch * i) / rate)
+        b += sample * Math.sin((2 * Math.PI * pitch * i) / rate)
+      })
+      return Math.hypot(a, b)
+    }
+    for (const pitch of [SA, SA * 0.75, SA / 2]) {
+      expect(strength(pitch)).toBeGreaterThan(8 * strength(pitch * 1.06))
+      expect(strength(pitch)).toBeGreaterThan(8 * strength(pitch / 1.06))
+    }
+  })
+
+  test('sounds only while the chanting does', () => {
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:x')
+    const sound = new FakeAudio()
+    const drone = new Drone(sound as unknown as HTMLAudioElement)
+    const player = new Player(new FakeAudio() as unknown as HTMLAudioElement, () => new Promise(() => {}))
+    const { items } = buildCatalog([verse('a')], [])
+    player.accompany(drone)
+    expect(sound.paused).toBe(true)
+    player.start(items)
+    expect([sound.paused, sound.loop]).toEqual([false, true])
+    player.pause()
+    expect(sound.paused).toBe(true)
+    player.play()
+    expect(sound.paused).toBe(false)
+    player.accompany(undefined)
+    expect(sound.paused).toBe(true)
+    player.accompany(drone)
+    expect(sound.paused).toBe(false)
+    player.stop()
+    expect(sound.paused).toBe(true)
   })
 })
 

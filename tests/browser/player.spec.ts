@@ -273,3 +273,35 @@ test('on an iPhone ten verses share one sound that never ends, and the words sti
   expect(seen.sources).toHaveLength(2)
   expect(seen.ends).toBe(0)
 })
+
+test('a drone sounds under the chanting only when it is asked for, and stops with it', async ({ page }) => {
+  await page.addInitScript(() => {
+    const sounds = new Set<HTMLMediaElement>()
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      sounds.add(this)
+      return play.call(this)
+    }
+    Object.assign(window, { sounding: () => [...sounds].filter((sound) => !sound.paused && sound.currentTime > 0).length })
+  })
+  const sounding = () => page.evaluate(() => (window as unknown as { sounding: () => number }).sounding())
+  await page.goto('./#/listen/vsn-names-1')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(1)
+  await openChoices(page)
+  const drone = page.getByRole('checkbox', { name: 'Soft drone under the chanting' })
+  await expect(drone).not.toBeChecked()
+  await drone.check()
+  await expect.poll(sounding).toBe(2)
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await expect.poll(sounding).toBe(0)
+  await page.getByRole('button', { name: 'Resume' }).click()
+  await expect.poll(sounding).toBe(2)
+  await page.reload()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(2)
+  await openDrive(page)
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText(/with a soft drone/)).toBeVisible()
+  expect(await sounding()).toBe(0)
+})

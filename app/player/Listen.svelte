@@ -235,6 +235,13 @@
             <input type="checkbox" checked={how.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
             Start again after the last verse
           </label>
+          <div>
+            <label class="tick">
+              <input type="checkbox" checked={choices.drone} aria-describedby="drone-about" onchange={(event) => session.useDrone(event.currentTarget.checked)} />
+              Soft drone under the chanting
+            </label>
+            <p class="about" id="drone-about">A steady sound like a tanpura, made on this device and tuned to the computer voice.</p>
+          </div>
           <label class="field">
             <span>Sleep timer</span>
             <select value={session.sleep} onchange={(event) => session.setSleep(Number(event.currentTarget.value))}>
@@ -300,6 +307,7 @@
     border-radius: 0.5rem;
     background: var(--raised);
   }
+  .about { margin: 0; color: var(--muted); }
   .tick { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
   .tick input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
   @media (min-width: 52rem) {

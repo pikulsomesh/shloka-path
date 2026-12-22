@@ -57,6 +57,8 @@ export class Player {
   sleepAt = $state<number | undefined>()
   options = $state.raw<PlayerOptions>({ speed: 1, repeats: 1, pause: 'none', loop: false })
 
+  /** Something that sounds along with the chanting. */
+  private company: { sound: (on: boolean) => void } | undefined
   private audio: HTMLAudioElement
   private silence: string | undefined
   private tracks = new Map<number, Upcoming>()
@@ -162,6 +164,13 @@ export class Player {
     this.startAt = { line, word }
     if (this.current && !this.loading) this.seek(this.current)
     if (this.state === 'paused') this.play()
+  }
+
+  /** Lets something sound whenever the chanting does. Without it the chanting is alone again. */
+  accompany(company: { sound: (on: boolean) => void } | undefined): void {
+    if (company !== this.company) this.company?.sound(false)
+    this.company = company
+    if (this.state === 'playing') company?.sound(true)
   }
 
   /** Stops after the verse that is playing when the time is up. Zero turns the timer off. */
@@ -472,6 +481,7 @@ export class Player {
   }
 
   private setState(state: PlayerState): void {
+    if ((state === 'playing') !== (this.state === 'playing')) this.company?.sound(state === 'playing')
     this.state = state
     this.watch()
     if (!('mediaSession' in navigator)) return
