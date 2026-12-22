@@ -78,6 +78,35 @@ test('Read, Listen and Practise can each be opened from Today, without the other
   }
 })
 
+test('Read, Listen and Practise look like one set, and Listen plays with one tap', async ({ page }) => {
+  // On this width the three stand side by side, and their lines wrap differently.
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await page.goto('./')
+  const cards = page.getByRole('navigation', { name: 'Ways to begin' }).locator('.card')
+  await expect(cards).toHaveCount(3)
+  await page.evaluate(() => document.fonts.ready)
+  // Where the drawing or button, the title and the line below it stand inside each card.
+  const [read, listen, practise] = await cards.evaluateAll((all) => all.map((card) => {
+    const box = card.getBoundingClientRect()
+    const [sign, title, about] = [card.firstElementChild!, card.querySelector('strong')!, card.querySelector(':scope > span')!]
+    const [signBox, titleBox, aboutBox] = [sign, title, about].map((part) => part.getBoundingClientRect())
+    return {
+      signCentre: Math.round(signBox!.left + signBox!.width / 2 - box.left),
+      signOffCentre: Math.round(Math.abs(signBox!.top + signBox!.height / 2 - box.top - box.height / 2)),
+      title: Math.round(titleBox!.left - box.left),
+      about: Math.round(aboutBox!.left - box.left),
+      titleTop: Math.round(titleBox!.top - box.top),
+      colour: getComputedStyle(about).color,
+    }
+  }))
+  expect(listen).toEqual(read)
+  expect(practise).toEqual(read)
+  const play = cards.getByRole('button', { name: 'Play', exact: true })
+  await play.click()
+  await expect(cards.getByRole('button', { name: 'Pause', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Today')
+})
+
 test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
   await page.goto('./#/read/vsn-names-43')
   await expect(page.locator('#vsn-names-43')).toBeInViewport()

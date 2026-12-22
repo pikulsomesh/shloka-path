@@ -15,28 +15,37 @@
 
 {#if text && items.length}
   <section class="card opens" aria-labelledby="listen-card">
-    <h2 id="listen-card"><a href="#/listen">Listen</a></h2>
-    <p>
+    <button type="button" aria-label={label} title={label} onclick={() => (player.active ? player.toggle() : session.playWhole(text.id))}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d={player.state === 'playing' ? 'M9 7.5v9M15 7.5v9' : 'M9.5 7v10l7.5-5z'} /></svg>
+    </button>
+    <a id="listen-card" href="#/listen"><strong>Listen</strong></a>
+    <span>
       {#if at}{at.verse.section}, {at.verse.label}{:else}{text.title}, from beginning to end{/if}
-    </p>
-    <button type="button" onclick={() => (player.active ? player.toggle() : session.playWhole(text.id))}>{label}</button>
+    </span>
   </section>
 {/if}
 
 <style>
-  h2 { margin: 0; }
-  a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; color: inherit; }
-  /* The card opens Listen. This button lies on top of it. */
+  /* app/pages/Ways.svelte lays the card out like its neighbours. The button stands where they have a drawing. */
+  a { color: inherit; }
+  /* The card opens Listen. This button lies on top of it, a little wider than a drawing but centred in the same place. */
   button {
     position: relative;
-    min-width: 7rem;
-    min-height: 2.75rem;
-    padding: 0 1.25rem;
-    border: 1px solid var(--accent);
-    border-radius: 1.4rem;
-    background: none;
-    color: var(--accent);
-    font-weight: 600;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin: 0 -0.375rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--action);
+    color: var(--on-action);
     cursor: pointer;
   }
+  /* The area around it can be tapped too. */
+  button::before { content: ''; position: absolute; inset: -0.5rem; }
+  svg { width: 1.5rem; fill: currentColor; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  @media (forced-colors: active) { button { outline: 1px solid; } }
 </style>
