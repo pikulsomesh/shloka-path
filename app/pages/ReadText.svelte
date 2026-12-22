@@ -126,7 +126,7 @@
 <!-- Above the text on a narrow screen. Beside it on a wide one, where it stays in view. -->
 <div class="side" bind:this={side}>
   <Search />
-  <Shelf folded open={text} href={({ id }) => `#/read/text/${id}`}><a href="#/my-verses">Read your own verse</a></Shelf>
+  <Shelf folded open={text} href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
   {#if picked}
     {#key [picked, wide.current]}<WordDetails {...picked} beside={wide.current} onclose={() => (picked = null)} />{/key}
   {/if}
