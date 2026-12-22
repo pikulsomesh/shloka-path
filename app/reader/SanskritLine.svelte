@@ -72,8 +72,9 @@
   .line:not([data-script='roman']) { line-height: 1.95; }
   .quarter { display: inline-block; max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
   .word { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
-  /* Neither the green-blue of the reading marks nor the bar that shows which line is playing. */
-  .heard { background: var(--heard); box-shadow: 0 0 0 0.12em var(--heard); }
+  /* Neither the green-blue of the reading marks nor the bar that shows which line is playing. The thick edge below it is
+     for people who do not see the colour. */
+  .heard { background: var(--heard); box-shadow: 0 0 0 0.12em var(--heard), 0 0.25em 0 0.06em var(--accent); }
   .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
   .short:first-child { text-align: start; }
   @media (hover: hover) {

@@ -13,6 +13,7 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       label: verse.number ? `Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title),
       number: verse.number,
       text: { id: text.id, title: text.title },
+      sectionId: section.id,
       section: section.title,
       lines: verse.lines,
       audioReview: verse.review.audio,

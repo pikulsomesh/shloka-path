@@ -7,7 +7,8 @@
   let { verse }: { verse: Verse } = $props()
 
   const { player } = playerSession()
-  const item = $derived(recordedVerse(verse.id))
+  /** The page of a single verse has the full player already. */
+  const item = $derived(location.hash.startsWith('#/verse') ? undefined : recordedVerse(verse.id))
   const mine = $derived(player.active && player.item?.verse.id === verse.id)
   const playing = $derived(mine && player.state === 'playing')
 

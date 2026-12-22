@@ -80,6 +80,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
 | 2026-12-22 | While a verse plays, the word being chanted lights up in every script. Word times come from our own clips, by two separate methods in `tools/timings/align.py`, and a line gets them only where both agree to 0.15 seconds on each word after the first. Other lines light up whole | A light on the wrong word would teach a mistake. The times are estimates that no person has checked |
 | 2026-12-22 | In Listen and lessons a tapped word plays from there while its verse is on. In Read a tap still explains the word, and each recorded verse has a play button | One tap should not mean two things on the same page |
+| 2026-12-22 | A list remembers its own speed, repeats and pauses, and lessons keep theirs apart too | Practising slowly should not slow down the next listening |
+| 2026-12-22 | Learning by ear works with whole lines: a line is heard once and said twice, then the lines so far are said together | It follows the traditional way. Halves of a line can come once the timing of each word is known |
+| 2026-12-22 | A new way of pausing starts the current verse again | A verse is one track, and the pauses are part of it |
 | 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
 | 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
 | 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
