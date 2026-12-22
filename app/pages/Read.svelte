@@ -1,10 +1,14 @@
 <script lang="ts">
-  import { tick } from 'svelte'
+  import { onMount, tick } from 'svelte'
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
+  import DisplayOptions from '../lib/DisplayOptions.svelte'
   import { holdInView } from '../lib/scroll'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
+  import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
+  import Contents from '../reader/Contents.svelte'
+  import Search from '../reader/Search.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -18,13 +22,55 @@
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
   const views = [
-    { value: 'printed' as const, label: 'As printed' },
     { value: 'easy' as const, label: 'Easy to say' },
+    { value: 'printed' as const, label: 'As printed' },
     { value: 'meaning' as const, label: 'By meaning' },
   ]
 
+  let bar = $state(0)
+  let displayOpen = $state(false)
+  let displayButton: HTMLButtonElement
+  let waiting: ReturnType<typeof setTimeout> | undefined
+
+  function noteScroll() {
+    clearTimeout(waiting)
+    waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
+  }
+
+  async function changeView(view: typeof settings.view) {
+    const place = currentPlace(bar)
+    settings.view = view
+    await tick()
+    returnTo(place)
+  }
+
+  /** Keeps the same verse in place when a display choice changes the length of the lines. */
+  let drawn = false
+  $effect.pre(() => {
+    void [settings.size, settings.script, settings.longMarks, settings.marks]
+    if (!drawn) {
+      drawn = true
+      return
+    }
+    const place = currentPlace(bar)
+    tick().then(() => requestAnimationFrame(() => returnTo(place)))
+  })
+
+  function closeOnEscape(event: KeyboardEvent) {
+    if (event.key !== 'Escape' || !displayOpen) return
+    displayOpen = false
+    displayButton.focus()
+  }
+
+  onMount(() => {
+    // An address with a verse opens there, unless the learner had already moved on from it.
+    const place = placeInHistory() ?? (target ? null : lastPlace())
+    if (place) tick().then(() => returnTo(place))
+    return () => clearTimeout(waiting)
+  })
+
   $effect(() => {
-    if (!target) return
+    if (!target || placeInHistory()) return
     const { verse } = target
     const name = Number(rest[1])
     tick().then(() => {
@@ -36,22 +82,28 @@
   })
 </script>
 
+<svelte:window onscroll={noteScroll} onkeydown={closeOnEscape} />
+
 <h1>{text.title}</h1>
-<p>Tap a word for its parts and meaning.</p>
-<p class="review">The word breaks marked “Unreviewed” have not been checked by a person yet.</p>
+<p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
+{#if text.id === 'vsn'}<p><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
+
+<Search />
+<Contents {text} />
 {#if settings.view === 'easy'}<MarksKey />{/if}
 
-{#if texts.length > 1}
-  <nav aria-label="Texts">
-    {#each texts as other (other.id)}
-      <a href="#/read/{other.verses[0]?.id}" aria-current={other === text ? 'true' : undefined}>{other.title}</a>
-    {/each}
-  </nav>
-{/if}
-
-<div class="views">
-  <Choice label="View" hideLabel options={views} bind:value={settings.view} />
+<div class="views" bind:offsetHeight={bar}>
+  <div class="row">
+    <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
+    <button bind:this={displayButton} type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
+      <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
+    </button>
+  </div>
+  <!-- Over the text, so that the verse stays where it is when the choices open. -->
+  <div id="display" class="card" hidden={!displayOpen}><DisplayOptions /></div>
 </div>
+
+<div style:--bar="{bar}px">
 
 {#each text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
@@ -59,6 +111,7 @@
     <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => (picked = { verse, line, words })} />
   {/each}
 {/each}
+</div>
 
 {#if picked}
   {#key picked}<WordDetails {...picked} onclose={() => (picked = null)} />{/key}
@@ -66,8 +119,12 @@
 
 <style>
   .review { color: var(--muted); }
-  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-  nav a { line-height: 2.75rem; }
-  nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
+  h2 { margin-bottom: 0.75rem; }
   .views { position: sticky; top: 0; z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  /* The three choices and the button share one row, down to a small phone with wide letters. */
+  .row :global(.options span) { padding: 0 clamp(0.3rem, 1.5vw, 0.9rem); font-size: clamp(0.8rem, 3.6vw, 1rem); }
+  .row button { flex: none; min-width: 2.25rem; padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); text-align: end; cursor: pointer; }
+  .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #display { position: absolute; inset: 100% 0 auto; max-height: 65vh; margin: 0; padding: 0.25rem 1.25rem; overflow: auto; box-shadow: 0 0.75rem 2rem rgb(24 14 8 / 0.25); }
 </style>

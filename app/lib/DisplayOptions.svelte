@@ -1,5 +1,6 @@
 <script lang="ts">
   import Choice from './Choice.svelte'
+  import ScriptChoice from './ScriptChoice.svelte'
   import { settings } from './settings.svelte'
 </script>
 
@@ -14,11 +15,7 @@
       { value: 'huge', label: 'Huge' },
     ]}
   />
-  <Choice
-    label="Script"
-    bind:value={settings.script}
-    options={[{ value: 'roman', label: 'Roman' }, { value: 'devanagari', label: 'Devanagari' }]}
-  />
+  <ScriptChoice />
   {#if settings.script === 'roman'}
     <Choice
       label="Long e and o in Roman"

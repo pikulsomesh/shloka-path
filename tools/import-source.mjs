@@ -92,6 +92,10 @@ const write = (file, items) => writeFileSync(file, `[\n${items.map((item) => JSO
 write('content/texts/vsn/names.data.json', names)
 write('content/sources/vsn-name-verses.json', verses)
 
+/** Puts lists of plain texts or numbers on one line, as the part files have them. */
+const withShortLists = (json) =>
+  json.replace(/\[\n\s+((?:"(?:[^"\\]|\\.)*"|\d+)(?:,\n\s+(?:"(?:[^"\\]|\\.)*"|\d+))*)\n\s+\]/g, (_, items) => `[${items.replace(/,\n\s+/g, ', ')}]`)
+
 // The part files belong to whoever writes the breaks. This only fills in the three fields that come from here.
 const missing = new Set(Object.keys(about))
 const folder = 'content/texts/vsn'
@@ -103,7 +107,7 @@ for (const file of readdirSync(folder).filter((name) => /^[13]0-.*\.json$/.test(
     const { lines, review, ...rest } = { ...verse, ...about[verse.id] }
     return { ...rest, lines, review }
   })
-  writeFileSync(join(folder, file), JSON.stringify(part, null, 2) + '\n')
+  writeFileSync(join(folder, file), withShortLists(JSON.stringify(part, null, 2)) + '\n')
 }
 console.log(`${names.length} names, ${verses.length} verses`)
 if (missing.size) console.log(`Not in the text yet, so their meanings are left out: ${[...missing].join(', ')}`)

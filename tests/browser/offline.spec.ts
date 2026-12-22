@@ -20,9 +20,12 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
   site.write('index.html', site.read('index.html').replace(/<title>.*<\/title>/, `<title>${title}</title>`))
 }
 
+/** The fonts that are saved only when their script is chosen. */
+const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
+
 /** Opens the site again until it shows the title, as someone would over a few visits. */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toBe(title)
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
@@ -80,7 +83,7 @@ test('every file of the build is saved, apart from those left out on purpose', a
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !/\.(map|wasm|onnx)$/.test(file))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
@@ -119,15 +122,15 @@ test('a new release replaces the old copy and keeps progress and audio', async (
   // The page in use is left alone until the reader chooses to reload.
   const notice = page.getByText('A new version is ready')
   await expect(notice).toBeVisible()
-  await expect(page).toHaveTitle('Shloka Path')
+  await expect(page).toHaveTitle(/Shloka Path$/)
   expect(site.requests.filter((path) => path.startsWith('assets/')), 'unchanged files are not downloaded again').toEqual([])
   await page.getByRole('button', { name: 'Reload' }).click()
-  await expect(page).toHaveTitle('Second release')
+  await expect(page).toHaveTitle(/Second release$/)
   await expect(notice).toBeHidden()
 
   await context.setOffline(true)
   await page.reload()
-  await expect(page).toHaveTitle('Second release')
+  await expect(page).toHaveTitle(/Second release$/)
   await saved(page)
   const kept = await page.evaluate(async () => [
     localStorage.getItem('upgrade-test'),
@@ -182,7 +185,7 @@ test('a half-published release is never used, and the finished one is', async ({
   await expect.poll(() => site.requests.filter((path) => path === 'index.html').length).toBeGreaterThan(2)
   await context.setOffline(true)
   await page.reload()
-  await expect(page).toHaveTitle('Shloka Path')
+  await expect(page).toHaveTitle(/Shloka Path$/)
   await saved(page)
 
   await context.setOffline(false)
@@ -261,4 +264,41 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
     ended: true,
     two: 'refused',
   })
+})
+
+test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
+  const kept = () =>
+    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
+  const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
+  const shown = async () => {
+    await page.goto(`${site.url}#/read/vsn-names-1`)
+    await page.reload()
+    await expect(page.locator('#vsn-names-1')).toContainText('విష్ణు')
+    await expect.poll(() => page.evaluate(() => [...document.fonts].find(({ family }) => family.includes('Tiro Telugu'))?.status)).toBe('loaded')
+  }
+  await page.goto(site.url)
+  await saved(page)
+  expect(fetched()).toEqual([])
+  await page.goto(`${site.url}#/settings`)
+  await page.getByLabel('Script').selectOption({ label: 'Telugu · తెలుగు' })
+  await expect.poll(kept).toEqual([expect.stringContaining('tiro-telugu')])
+  expect(fetched()).toHaveLength(1)
+
+  await context.setOffline(true)
+  await shown()
+  await context.setOffline(false)
+
+  // A release with a changed font: the new file replaces the old one, although nobody has opened a verse since.
+  const [before] = await kept()
+  const after = before!.replace(/.{8}\.woff2$/, 'NEWfont1.woff2')
+  site.copy(`assets/${before}`, `assets/${after}`)
+  const script = site.list('assets').find((file) => file.endsWith('.js') && site.read(file).includes(before!))!
+  site.write(script, site.read(script).replaceAll(before!, after))
+  site.remove(`assets/${before}`)
+  retitle(site, 'New font')
+  site.release()
+  await eventually(page, 'New font')
+  await expect.poll(kept).toEqual([after])
+  await context.setOffline(true)
+  await shown()
 })

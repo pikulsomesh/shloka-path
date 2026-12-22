@@ -47,5 +47,5 @@
 <style>
   .one { display: grid; gap: 1rem; justify-items: start; }
   p { margin: 0; color: var(--muted); }
-  button { min-height: 3.25rem; padding: 0 1.25rem; border: 1px solid var(--mark); border-radius: 0.5rem; background: none; cursor: pointer; }
+  button { min-height: 3.25rem; padding: 0 1.25rem; border: 1px solid var(--accent); border-radius: 1.65rem; background: none; cursor: pointer; }
 </style>

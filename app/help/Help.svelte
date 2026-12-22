@@ -1,0 +1,64 @@
+<script lang="ts">
+  import { onMount } from 'svelte'
+  import InstallSteps from './InstallSteps.svelte'
+  import Letters from './Letters.svelte'
+  import Marks from './Marks.svelte'
+  import Scripts from './Scripts.svelte'
+
+  /** Nothing, or the section to open at. */
+  let { rest }: { rest: string[] } = $props()
+
+  const sections = [
+    { id: 'marks', title: 'Reading the marks' },
+    { id: 'letters', title: 'Saying the letters' },
+    { id: 'scripts', title: 'Reading in other scripts' },
+    { id: 'install', title: 'Putting it on your phone' },
+    { id: 'unreviewed', title: 'What “unreviewed” means' },
+  ]
+
+  const show = (id: string | undefined) => document.getElementById(`help-${id}`)?.scrollIntoView()
+
+  // After the app has moved to the top of the new page.
+  onMount(() => {
+    const wait = setTimeout(() => show(rest[0]))
+    return () => clearTimeout(wait)
+  })
+</script>
+
+<svelte:window onhashchange={() => show(rest[0])} />
+
+<h1>Help</h1>
+<nav aria-label="On this page">
+  <ul>
+    {#each sections as { id, title } (id)}
+      <li><a href="#/help/{id}" onclick={() => show(id)}>{title}</a></li>
+    {/each}
+  </ul>
+</nav>
+
+{#each sections as { id, title } (id)}
+  <section id="help-{id}" aria-labelledby="help-{id}-title">
+    <h2 id="help-{id}-title">{title}</h2>
+    {#if id === 'marks'}
+      <Marks />
+    {:else if id === 'letters'}
+      <Letters />
+    {:else if id === 'scripts'}
+      <Scripts />
+    {:else if id === 'install'}
+      <InstallSteps />
+    {:else}
+      <p>The word breaks, and the way each word is divided by meaning, were prepared by a computer using published sources. “Unreviewed” means they have not been checked by a person yet.</p>
+      <p>Automatic checks make sure that the pieces add up to the printed line and that each piece can be said by itself. They cannot tell whether a word was divided the way a scholar would divide it. Where the sources disagree or a split is uncertain, the word’s details say so.</p>
+      <p>Recordings made with a computer voice stay unreviewed until a person has listened to them.</p>
+      <p>If something looks wrong, tap the word and choose “Report a mistake”. That opens a form on GitHub, which needs a free account.</p>
+    {/if}
+  </section>
+{/each}
+
+<style>
+  nav ul { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+  nav a { display: inline-block; line-height: 2.75rem; }
+  section { margin-top: 2rem; padding-top: 0.25rem; border-top: 1px solid var(--line); scroll-margin-top: 0.5rem; }
+  h2 { margin-top: 1.25rem; }
+</style>
