@@ -26,7 +26,8 @@ def to_slp1(text):
         scheme = sanscript.KANNADA
     else:
         scheme, text = sanscript.IAST, text.lower()
-    return sanscript.transliterate(text, scheme, sanscript.SLP1)
+    # The converter writes the sign ॐ as "AUM".
+    return sanscript.transliterate(text, scheme, sanscript.SLP1).replace("AUM", "oM")
 
 
 def normalise(text):
