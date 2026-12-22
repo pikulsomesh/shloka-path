@@ -1,7 +1,8 @@
+import type { PlayList } from './lists'
 import type { PlayerOptions } from './player.svelte'
 import type { PauseMode } from './sound'
 
-export type ChoiceKind = 'whole' | 'one' | 'ten' | 'range'
+export type ChoiceKind = 'whole' | 'one' | 'ten' | 'range' | 'list'
 
 export interface Preferences extends PlayerOptions {
   kind: ChoiceKind
@@ -12,6 +13,12 @@ export interface Preferences extends PlayerOptions {
   to: string
   /** Where the listener stopped in each text, as text id and verse id. */
   places: Record<string, string>
+  /** Id of the list to play when kind is "list". */
+  list: string
+  /** The listener's own lists. */
+  lists: PlayList[]
+  /** How "Hear it" plays in lessons, so that practice does not change how a whole text plays. */
+  lesson: PlayerOptions
   /** Whether to list the meanings of the verse being heard. */
   meanings: boolean
 }
@@ -25,7 +32,11 @@ export const pauses: { value: PauseMode; label: string }[] = [
 ]
 
 const KEY = 'shloka-path.player'
-const defaults: Preferences = { kind: 'whole', text: '', from: '', to: '', places: {}, meanings: false, speed: 1, repeats: 1, pause: 'none', loop: false }
+export const plain: PlayerOptions = { speed: 1, repeats: 1, pause: 'none', loop: false }
+const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, ...plain }
+
+/** On a tablet or laptop the meanings have a place of their own, so they are shown until someone turns them off. */
+const hasRoom = () => typeof matchMedia === 'function' && matchMedia('(min-width: 46rem) and (min-height: 30rem)').matches
 
 /** Minutes. Zero is off. */
 export const sleepTimes = [0, 15, 30, 45, 60]
@@ -38,6 +49,27 @@ const placesIn = (value: unknown): Record<string, string> =>
     ? Object.fromEntries(Object.entries(value).filter((entry): entry is [string, string] => typeof entry[1] === 'string'))
     : {}
 
+const isObject = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null
+
+function optionsIn(value: unknown): PlayerOptions {
+  const saved = isObject(value) ? value : {}
+  return {
+    speed: oneOf(speeds, saved.speed, plain.speed),
+    repeats: oneOf(repeatCounts, saved.repeats, plain.repeats),
+    pause: oneOf([...pauses.map(({ value }) => value), 'ear' as const], saved.pause, plain.pause),
+    loop: saved.loop === true,
+  }
+}
+
+const listsIn = (value: unknown): PlayList[] =>
+  (Array.isArray(value) ? value : []).flatMap((list) => {
+    if (!isObject(list) || typeof list.id !== 'string' || typeof list.name !== 'string' || !Array.isArray(list.parts)) return []
+    const parts = list.parts.flatMap((part) =>
+      isObject(part) && typeof part.from === 'string' && typeof part.to === 'string' ? [{ from: part.from, to: part.to }] : [],
+    )
+    return [{ id: list.id, name: list.name, parts, how: optionsIn(list.how) }]
+  })
+
 /** Reads what was saved, replacing anything an older or newer version wrote that this one does not know. */
 export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences {
   let saved: Partial<Record<keyof Preferences, unknown>> = {}
@@ -47,16 +79,16 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
     // Private windows may refuse storage, and a damaged entry is not worth an error.
   }
   return {
-    kind: oneOf(['whole', 'one', 'ten', 'range'], saved.kind, defaults.kind),
+    kind: oneOf(['whole', 'one', 'ten', 'range', 'list'], saved.kind, defaults.kind),
     text: typeof saved.text === 'string' ? saved.text : '',
     from: typeof saved.from === 'string' ? saved.from : '',
     to: typeof saved.to === 'string' ? saved.to : '',
     places: placesIn(saved.places),
-    meanings: saved.meanings === true,
-    speed: oneOf(speeds, saved.speed, defaults.speed),
-    repeats: oneOf(repeatCounts, saved.repeats, defaults.repeats),
-    pause: oneOf(pauses.map(({ value }) => value), saved.pause, defaults.pause),
-    loop: saved.loop === true,
+    meanings: typeof saved.meanings === 'boolean' ? saved.meanings : hasRoom(),
+    list: typeof saved.list === 'string' ? saved.list : '',
+    lists: listsIn(saved.lists),
+    lesson: optionsIn(saved.lesson),
+    ...optionsIn(saved),
   }
 }
 

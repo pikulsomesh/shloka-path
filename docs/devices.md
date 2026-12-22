@@ -5,7 +5,7 @@ There is one app at one address. It recognises the kind of device it runs on and
 | Device | Details |
 |---|---|
 | Android phone, iPhone | [devices/phones.md](devices/phones.md) |
-| iPad, Android tablet such as Galaxy Tab | devices/tablets.md, being written |
+| iPad, Android tablet such as Galaxy Tab | [devices/tablets.md](devices/tablets.md) |
 | Windows, Mac, Linux, Chromebook | [devices/computers.md](devices/computers.md) |
 | Installing, on every device and browser | [installing.md](installing.md) |
 | Speech checking, a trial on a hidden page | [devices/speech.md](devices/speech.md) |
@@ -39,10 +39,10 @@ These figures describe the world, not the readers of this app. The app does not 
 |---|---|---|---|---|---|---|
 | Install | From the browser's menu, or the app's own button in Chrome | As the phone | Share, Add to Home Screen | As the iPhone | From the address bar, or the app's own button in Chrome and Edge | As Windows. In Safari, Add to Dock |
 | Progress in the installed app | Shared with the browser | Shared | Separate | Separate | Shared | Shared. Separate for Safari |
-| Browser may delete saved progress | When storage runs out | As the phone | In Safari after 7 days without a visit, unless installed | As the iPhone | When storage runs out | In Safari as on the iPhone |
+| Browser may delete saved progress | When storage runs out | As the phone | In Safari after 7 days without a visit, unless installed | As the iPhone | When storage runs out | In Safari after 7 days without a visit. Whether the app in the Dock is exempt is not known |
 | Help on the keyboard | No | Yes | No | Yes | Yes | Yes, with Command |
 
-The seven days are days on which the browser is used, and tracking prevention has to be on, which is the default ([MDN](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)). Settings warns about this only where it applies.
+The seven days are days on which the browser is used, and tracking prevention has to be on, which is the default ([MDN](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)). WebKit [exempts apps on the Home Screen](https://webkit.org/tracking-prevention/) and says nothing about the Dock. Settings warns about this only where it applies.
 
 ## Layout follows the window
 
@@ -64,7 +64,7 @@ No layout depends on the name of the device. An iPad in Split View and a narrow 
 4. An Android device is a phone if the browser says "Mobile". In desktop view, it is a phone if the shorter side of its screen is under 600 px, which is where Android draws the line.
 5. Anything else is `unknown`: general install steps, the list of all guides, and no promises.
 
-**Known gaps.** A Galaxy Tab in desktop view with a mouse or a keyboard cover may look like a Linux computer. Browsers can be told to pretend. In both cases Settings, "This device" corrects it.
+**Known gaps.** A Galaxy Tab in Samsung's or Android's desktop mode may look like a Linux computer. A mouse or keyboard cover alone should not cause this: Chrome still calls touch the main pointer ([source](https://github.com/chromium/chromium/blob/main/ui/base/pointer/pointer_device_android.cc), read by us but not tried). Browsers can be told to pretend. In both cases Settings, "This device" corrects it.
 
 **Privacy.** All of this happens on the device. Nothing about it is sent, counted or synced. The correction is kept in `localStorage` as `shloka-path-device`, and "Delete my data" removes it.
 
@@ -75,7 +75,7 @@ Everything so far was tried with browsers that imitate a device. Nothing has bee
 | Device | In simulation | On a real device |
 |---|---|---|
 | Android phone | Yes | No |
-| Android tablet | Recognition only, here | No |
+| iPad and Android tablet layout | Yes, see the tablet guide | No |
 | iPhone, iPad | Recognition and help in Chromium. Safari's engine runs in `check` and `devices.yml` | No |
 | Windows, Mac, Linux | See the computer guide | No |
 
@@ -83,5 +83,5 @@ Everything so far was tried with browsers that imitate a device. Nothing has bee
 
 1. Open Settings and read "This device". Is it right? On a Galaxy Tab, try with and without the keyboard cover.
 2. Follow the install steps shown under Help. Does each menu have the name given there?
-3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen.
+3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen. On an iPhone or iPad do this in the installed app: if verse 2 does not start, tell "Build the audio player and driving mode", which has a remedy ready.
 4. Turn on flight mode and open the installed app.

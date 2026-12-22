@@ -1,39 +1,86 @@
-import type { Clip, PlayerItem, PlayerLine } from './catalog'
+import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000
 
 /** Where the learner gets time to repeat aloud. */
-export type PauseMode = 'none' | 'half' | 'shloka'
+export type PauseMode = 'none' | 'half' | 'shloka' | 'ear'
 
 export interface Cue {
   kind: 'line' | 'turn' | 'gap'
-  /** Index in the verse's lines. A turn after the whole shloka has none. */
+  /** Index in the verse's lines. A turn after several lines has none. One line can have several cues. */
   line?: number
+  /** Which half of the line this is, when only half is sung or said. */
+  part?: 1 | 2
+  /** Where the sound begins in the line's clip, in seconds, when it is not the beginning. */
+  from?: number
+  /** How many times a turn has room for, when it is more than once. */
+  times?: number
   start: number
   end: number
+  /** When each printed word of the line starts, on the same clock as start and end. In half a line, the words of the
+      other half fall outside start and end. */
+  words?: number[]
 }
 
-/** Length of one test tone. */
-const TONE = 0.28
 const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
 const SHORTEST_TRACK = 6
 
+/** One line to lay out. The cut is where its second half begins, and that half's first word. */
+export interface SungLine {
+  line: number
+  seconds: number
+  words?: number[]
+  cut?: { word: number; at: number }
+}
+
 /** Time to repeat something aloud: as long as it took to hear, plus a breath. */
 export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
 
-/** Lays out one verse as a single track, so that the phone never has a silent moment in which to stop the app. */
-export function layOut(lines: { line: number; seconds: number }[], pause: PauseMode): Cue[] {
+/**
+ * Lays out one verse. "ear" is the traditional way of learning: each half of a line is heard once and said twice,
+ * then the whole line is said, and then all the lines so far together. A line that cannot be halved is itself said twice.
+ * The verse is a single track, so that the phone never has a silent moment in which to stop the app.
+ */
+export function layOut(lines: SungLine[], pause: PauseMode): Cue[] {
   const cues: Cue[] = []
   let at = 0
-  const add = (kind: Cue['kind'], seconds: number, line?: number) => {
-    cues.push({ kind, line, start: at, end: at + seconds })
+  const add = (kind: Cue['kind'], seconds: number, line?: number, more: Partial<Cue> = {}) => {
+    cues.push({ kind, line, start: at, end: at + seconds, ...more })
     at += seconds
   }
-  lines.forEach(({ line, seconds }, index) => {
+  const sing = ({ line, seconds, words }: SungLine) => {
+    const start = at
+    add('line', seconds, line, words && { words: words.map((time) => start + time) })
+  }
+  const singHalves = ({ line, seconds, words, cut }: SungLine) => {
+    const { word, at: middle } = cut!
+    for (const [part, from, to] of [[1, 0, middle], [2, middle, seconds]] as const) {
+      const start = at - from
+      // The second half is cut a little before its first word, which lights up at once all the same.
+      const times = words?.map((time, index) => start + (part === 2 && index === word ? from : time))
+      add('line', to - from, line, { part, ...(from && { from }), ...(times && { words: times }) })
+      add('turn', 2 * turnSeconds(to - from), line, { part, times: 2 })
+      add('gap', LINE_GAP)
+    }
+  }
+  lines.forEach((sung, index) => {
+    const { line, seconds } = sung
     if (index > 0) add('gap', LINE_GAP)
-    add('line', seconds, line)
+    if (pause === 'ear' && sung.cut) singHalves(sung)
+    sing(sung)
+    if (pause === 'ear') {
+      if (sung.cut) add('turn', turnSeconds(seconds), line)
+      else add('turn', 2 * turnSeconds(seconds), line, { times: 2 })
+      if (index === 0) return
+      const began = at
+      for (const earlier of lines.slice(0, index + 1)) {
+        add('gap', LINE_GAP)
+        sing(earlier)
+      }
+      add('turn', turnSeconds(at - began))
+    }
     if (pause === 'half') add('turn', turnSeconds(seconds), line)
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
@@ -48,17 +95,54 @@ export function playingSeconds(
 ): number | undefined {
   let total = 0
   for (const { lines } of items) {
-    const lengths = lines.map(({ line, source }) => ({
+    const lengths = lines.map(({ line, source, words, half }) => ({
       line,
+      cut: half && words ? { word: half, at: words[half]! } : undefined,
       seconds: source.kind === 'clip' ? source.clip.seconds : source.syllables * TONE,
     }))
     if (lengths.some(({ seconds }) => seconds === undefined)) return undefined
-    total += layOut(lengths as { line: number; seconds: number }[], pause).at(-1)!.end
+    total += layOut(lengths as SungLine[], pause).at(-1)!.end
   }
   return (total * repeats) / speed
 }
 
 export const cueAt = (cues: Cue[], time: number) => cues.find((cue) => time < cue.end) ?? cues.at(-1)
+
+/** The printed word heard at this moment, counted from 0. The first one lights up with its line. */
+export function wordAt(cue: Cue | undefined, time: number): number | undefined {
+  if (cue?.kind !== 'line' || !cue.words) return undefined
+  return Math.max(0, cue.words.findLastIndex((start) => start <= time))
+}
+
+/** What the learner should do now. */
+export function turnText({ part, times }: Cue): string {
+  if (part) return `Your turn. Say the ${part === 1 ? 'first' : 'second'} half twice.`
+  return `Your turn. ${times === 2 ? 'Say it twice.' : 'Say it aloud.'}`
+}
+
+/** The quietest moment just before a word, so that a cut there takes nothing off either side. Word times can be late. */
+export function quietBefore(samples: Float32Array, time: number, rate = SAMPLE_RATE): number {
+  const step = Math.round(rate / 100)
+  const last = Math.round(time * rate)
+  let best = last
+  let least = Infinity
+  for (let at = Math.max(step, last - 15 * step); at <= last; at += step) {
+    let loudness = 0
+    for (let i = at - step; i < at + step; i++) loudness += (samples[i] ?? 0) ** 2
+    if (loudness <= least) [best, least] = [at, loudness]
+  }
+  return best / rate
+}
+
+/** Eases a piece in and out where it was cut, because a sudden edge clicks. */
+function soften(piece: Float32Array, rate = SAMPLE_RATE): Float32Array {
+  const length = Math.min(Math.round(rate * 0.015), piece.length >> 1)
+  for (let i = 0; i < length; i++) {
+    piece[i]! *= i / length
+    piece[piece.length - 1 - i]! *= i / length
+  }
+  return piece
+}
 
 export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
   const buffer = new ArrayBuffer(44 + samples.length * 2)
@@ -135,13 +219,23 @@ export interface Track {
 export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
-    item.lines.map(({ line }, index) => ({ line, seconds: sounds[index]!.length / SAMPLE_RATE })),
+    item.lines.map(({ line, words, half }, index) => {
+      const sound = sounds[index]!
+      const cut = half && words ? { word: half, at: quietBefore(sound, words[half]!) } : undefined
+      return { line, words, cut, seconds: sound.length / SAMPLE_RATE }
+    }),
     pause,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
-  cues.filter((cue) => cue.kind === 'line').forEach((cue, index) => {
-    samples.set(sounds[index]!, Math.round(cue.start * SAMPLE_RATE))
-  })
+  // By line and not by position, because learning by ear plays a line more than once.
+  const soundOf = new Map(item.lines.map(({ line }, index) => [line, sounds[index]!]))
+  for (const cue of cues) {
+    if (cue.kind !== 'line') continue
+    const sound = soundOf.get(cue.line!)!
+    const from = Math.round((cue.from ?? 0) * SAMPLE_RATE)
+    const piece = cue.part ? soften(sound.slice(from, from + Math.round((cue.end - cue.start) * SAMPLE_RATE))) : sound
+    samples.set(piece, Math.round(cue.start * SAMPLE_RATE))
+  }
   return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
 }
 

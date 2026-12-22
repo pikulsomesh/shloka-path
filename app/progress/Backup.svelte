@@ -14,7 +14,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. They read it again when they open. */
-  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds']
 
   function clearDevice() {
     thisDevice.choose('auto')

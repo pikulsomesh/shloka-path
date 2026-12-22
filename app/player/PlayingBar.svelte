@@ -19,7 +19,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: 0.4rem 1.25rem;
+    padding: 0.4rem 1.25rem calc(0.4rem + var(--under, 0px));
     background: var(--raised);
     border-top: 1px solid var(--line);
   }

@@ -41,15 +41,27 @@
   }
 
   let bar = $state(0)
+  let row: HTMLElement
+  /** Where the row of buttons ends while it is held at the top, below the phone's clock. */
+  const barEnd = () => bar + (parseFloat(getComputedStyle(row).top) || 0)
   let waiting: ReturnType<typeof setTimeout> | undefined
 
   function noteScroll() {
     clearTimeout(waiting)
-    waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
+    waiting = setTimeout(() => savePlace(currentPlace(barEnd())), 150)
+  }
+
+  /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
+  let width = window.innerWidth
+  function noteResize() {
+    if (window.innerWidth === width) return
+    width = window.innerWidth
+    const place = window.scrollY > 0 && placeInHistory()
+    if (place) returnTo({ ...place, top: Math.min(place.top, window.innerHeight / 2) })
   }
 
   async function changeView(view: typeof settings.view) {
-    const place = currentPlace(bar)
+    const place = currentPlace(barEnd())
     settings.view = view
     await tick()
     returnTo(place)
@@ -63,7 +75,7 @@
       drawn = true
       return
     }
-    const place = currentPlace(bar)
+    const place = currentPlace(barEnd())
     tick().then(() => requestAnimationFrame(() => returnTo(place)))
   })
 
@@ -87,7 +99,7 @@
   })
 </script>
 
-<svelte:window onscroll={noteScroll} onkeydown={stepVerse} />
+<svelte:window onscroll={noteScroll} onresize={noteResize} onkeydown={stepVerse} />
 
 <div class="columns">
 <div>
@@ -110,7 +122,7 @@
 <div class="text">
 {#if settings.view === 'easy'}<MarksKey />{/if}
 
-<div class="views" bind:offsetHeight={bar}>
+<div class="views" bind:this={row} bind:offsetHeight={bar}>
   <div class="row">
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
@@ -135,17 +147,23 @@
 <style>
   .review { color: var(--muted); }
   h2 { margin-bottom: 0.75rem; }
-  .views { position: sticky; top: 0; z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
+  .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
   .row { display: flex; align-items: center; justify-content: space-between; }
   /* The three choices and the button share one row, down to a small phone with wide letters. */
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
+  /* The outer screen of a folding phone. */
+  @media (max-width: 21.5rem) {
+    .row { margin: 0 -0.5rem; }
+    .row :global(.options span) { padding: 0 0.2rem; font-size: 0.7rem; }
+    .tools :global(button) { min-width: 2rem; }
+  }
   .tools { display: flex; flex: none; }
   .tools :global(.script) { min-width: 2.25rem; }
   @media (min-width: 68rem) {
     .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }
     .text { grid-area: 2 / 1; min-width: 0; }
     /* Room at the edges for the rings around what has the focus, and below for the bar that shows what is playing. */
-    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: 0; align-self: start; max-height: 100dvh; margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
+    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: var(--above); align-self: start; max-height: calc(100dvh - var(--above)); margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
     .side :global(search) { margin-top: 0.5rem; }
   }
   @media print {

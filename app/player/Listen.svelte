@@ -8,10 +8,13 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
   import Controls from './Controls.svelte'
+  import EarTick from './EarTick.svelte'
+  import ListEditor from './ListEditor.svelte'
   import Meanings from './Meanings.svelte'
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
-  import { playerSession, sets, texts } from './session.svelte'
+  import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
+  import { turnText } from './sound'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
   let { rest }: { rest: string[] } = $props()
@@ -31,6 +34,7 @@
   })
 
   const choices = $derived(session.preferences)
+  const how = $derived(session.how)
   const shown = $derived(player.active ? player.item : (session.playable[session.place] ?? session.chosen[0]))
   const verseShown = $derived(shown && findVerse(shown.verse.id)?.verse)
 
@@ -42,6 +46,7 @@
     { value: 'one', label: 'One verse' },
     { value: 'ten', label: 'A set of ten' },
     { value: 'range', label: 'Any range' },
+    { value: 'list', label: 'A list' },
   ]
 </script>
 
@@ -69,7 +74,7 @@
           <strong>{describeRange(shown.verse, shown.verse)}</strong>
           {#if player.active}
             <span data-testid="place">
-              {player.index + 1} of {player.items.length}{choices.repeats > 1 ? `, time ${player.round} of ${choices.repeats}` : ''}
+              {player.index + 1} of {player.items.length}{player.options.repeats > 1 ? `, time ${player.round} of ${player.options.repeats}` : ''}
             </span>
           {:else if minutes}
             <span>About {minutes} {minutes === 1 ? 'minute' : 'minutes'}{session.place > 0 ? ' left' : ''}</span>
@@ -94,10 +99,10 @@
         {:else if player.state === 'playing' && player.loading}
           Loading the sound…
         {:else if player.active && player.cue?.kind === 'turn'}
-          Your turn. Say it aloud.
+          {turnText(player.cue)}
         {/if}
       </p>
-      <Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} />
+      <div class="play"><Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} /></div>
       {#if !player.active && session.place > 0}
         <button type="button" class="quiet" onclick={() => session.start(0)}>Start from the beginning</button>
       {:else if !player.active && choices.kind !== 'whole'}
@@ -130,11 +135,12 @@
       <details>
         <summary>Choose what and how it plays</summary>
         <div class="more">
-          <Choice
-            label="What to hear"
-            options={kinds}
-            bind:value={() => choices.kind, (kind) => session.choose(choices.from, choices.to, kind)}
-          />
+          <label class="field">
+            <span>What to hear</span>
+            <select value={choices.kind} onchange={(event) => session.choose(choices.from, choices.to, event.currentTarget.value as ChoiceKind)}>
+              {#each kinds as kind (kind.value)}<option value={kind.value}>{kind.label}</option>{/each}
+            </select>
+          </label>
           {#if choices.kind === 'whole'}
             <label class="field">
               <span>Text</span>
@@ -156,6 +162,26 @@
                 {#each sets as set (set.from)}<option value={set.from}>{set.label}</option>{/each}
               </select>
             </label>
+          {:else if choices.kind === 'list'}
+            {#if session.list}
+              <label class="field">
+                <span>List</span>
+                <select value={choices.list} onchange={(event) => session.chooseList(event.currentTarget.value)}>
+                  {#if choices.lists.length}
+                    <optgroup label="Your lists">
+                      {#each choices.lists as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                    </optgroup>
+                  {/if}
+                  {#if ready.length}
+                    <optgroup label="Ready-made">
+                      {#each ready as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                    </optgroup>
+                  {/if}
+                </select>
+              </label>
+            {/if}
+            {#if session.list?.how}{#key session.list.id}<ListEditor list={session.list} />{/key}{/if}
+            <button type="button" class="outline" onclick={() => session.newList()}>Make a new list</button>
           {:else}
             <div class="pair">
               <label class="field">
@@ -176,20 +202,23 @@
           <Choice
             label="Speed"
             options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
-            bind:value={() => String(choices.speed), (value) => session.adjust({ speed: Number(value) })}
+            bind:value={() => String(how.speed), (value) => session.adjust({ speed: Number(value) })}
           />
           <Choice
             label="Times to hear each verse"
             options={repeatCounts.map((value) => ({ value: String(value), label: String(value) }))}
-            bind:value={() => String(choices.repeats), (value) => session.adjust({ repeats: Number(value) })}
+            bind:value={() => String(how.repeats), (value) => session.adjust({ repeats: Number(value) })}
           />
-          <Choice
-            label="Pause to repeat aloud"
-            options={pauses}
-            bind:value={() => choices.pause, (pause) => session.adjust({ pause })}
-          />
+          <EarTick pause={how.pause} onchange={(pause) => session.adjust({ pause })} />
+          {#if how.pause !== 'ear'}
+            <Choice
+              label="Pause to repeat aloud"
+              options={pauses}
+              bind:value={() => how.pause, (pause) => session.adjust({ pause })}
+            />
+          {/if}
           <label class="tick">
-            <input type="checkbox" checked={choices.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
+            <input type="checkbox" checked={how.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
             Start again after the last verse
           </label>
           <label class="field">
@@ -209,7 +238,7 @@
 <style>
   .page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; margin-top: 1.25rem; }
   .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: var(--edge); }
-  .where { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
+  .where { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
   .where > span { color: var(--muted); }
   .where .script { margin-left: auto; }
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
@@ -227,6 +256,7 @@
     font-weight: 600;
     text-decoration: none;
   }
+  .outline { min-height: 2.75rem; border: 1px solid var(--accent); border-radius: 1.4rem; background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
   .quiet {
     display: block;
     width: 100%;
@@ -242,7 +272,8 @@
   h2 { margin-top: 0.5rem; }
   .notes { margin-top: 1rem; color: var(--muted); }
   .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
-  .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+  /* The column may be narrower than the longest word beside a meaning. Safari would widen the page instead. */
+  .choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; min-width: 0; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
@@ -259,6 +290,15 @@
   @media (min-width: 52rem) {
     .page { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
     .stage { align-self: start; position: sticky; top: 1rem; }
+  }
+  /* On a tablet the buttons stay at the bottom edge, where the thumbs are, and the verse is larger. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .page { padding-bottom: 5.5rem; }
+    .verse { --line-size: 1.6rem; }
+    .choices :global(p) { font-size: 1.05rem; }
+    .play { position: fixed; inset: auto 0 var(--menu-foot, 0px) var(--menu-side, 0px); z-index: 4; display: flex; justify-content: center; padding: 0.6rem 1rem; background: var(--raised); border-top: 1px solid var(--line); }
+    .play :global(button) { min-width: 4.5rem; height: 3.75rem; border-radius: 1.9rem; }
+    .play :global(.main) { min-width: 14rem; }
   }
   /* Nobody drives with a mouse. The page still opens by its address. */
   @media (min-width: 68rem) and (hover: hover) and (pointer: fine) {

@@ -1,5 +1,6 @@
 import type { PlayerItem } from './catalog'
-import { cueAt, makeSilence, makeTrack, type Cue, type PauseMode, type Track } from './sound'
+import { chanting } from '../lib/chanting.svelte'
+import { cueAt, makeSilence, makeTrack, wordAt, type Cue, type PauseMode, type Track } from './sound'
 
 export type PlayerState = 'idle' | 'playing' | 'paused' | 'finished' | 'failed' | 'asleep'
 
@@ -19,6 +20,9 @@ interface Upcoming {
 
 /** Stop when this many verses in a row cannot be loaded. */
 const GIVE_UP_AFTER = 3
+/** How often the browser is asked to play a sound that is already on the device. Safari at times refuses the first time. */
+const TRIES = 3
+const TRY_AGAIN_MS = 300
 
 /**
  * Plays a list of verses through one ordinary audio element, which phones allow to continue with the screen locked.
@@ -31,6 +35,8 @@ export class Player {
   /** Which hearing of the current verse this is, from 1. */
   round = $state(1)
   cue = $state.raw<Cue | undefined>()
+  /** The printed word being heard, counted from 0. Missing when only the line is known. */
+  word = $state<number | undefined>()
   loading = $state(false)
   /** Labels of verses that could not be loaded and were passed over. */
   skipped = $state.raw<string[]>([])
@@ -44,9 +50,14 @@ export class Player {
   /** The track in the audio element. Its address must stay valid until another takes its place. */
   private current: Track | undefined
   private failures = 0
+  /** How often the browser has refused the current track. */
+  private refusals = 0
   private onplace: ((item: PlayerItem | undefined) => void) | undefined
   /** Changes whenever something else should play, so that a late download is ignored. */
   private request = 0
+  /** Where to begin in a verse that is still loading. */
+  private startAt: { line: number; word: number } | undefined
+  private frame = 0
 
   constructor(
     audio: HTMLAudioElement = new Audio(),
@@ -56,7 +67,7 @@ export class Player {
     audio.preload = 'auto'
     audio.addEventListener('ended', () => this.ended())
     audio.addEventListener('timeupdate', () => this.follow())
-    audio.addEventListener('error', () => this.current && audio.src === this.current.url && this.passOver())
+    audio.addEventListener('error', () => this.refused())
     // A phone call, unplugged headphones or a car's own buttons can start and stop the element directly.
     audio.addEventListener('pause', () => {
       if (audio.paused && !audio.ended && this.state === 'playing') this.setState('paused')
@@ -65,6 +76,10 @@ export class Player {
       if (!audio.paused && this.state === 'paused') this.setState('playing')
     })
     this.connectLockScreen()
+    chanting.playFrom = (line, word) => {
+      const index = this.item?.verse.lines.findIndex((own) => own === line) ?? -1
+      if (index >= 0) this.playFrom(index, word)
+    }
   }
 
   get item(): PlayerItem | undefined {
@@ -120,6 +135,14 @@ export class Player {
     this.open(justBegun ? Math.max(0, this.index - 1) : this.index)
   }
 
+  /** Goes to a word of this verse, or to the start of its line when the words are not timed, and plays from there. */
+  playFrom(line: number, word: number): void {
+    if (!this.active) return
+    this.startAt = { line, word }
+    if (this.current && !this.loading) this.seek(this.current)
+    if (this.state === 'paused') this.play()
+  }
+
   /** Stops after the verse that is playing when the time is up. Zero turns the timer off. */
   sleepAfter(minutes: number): void {
     this.sleepAt = minutes ? Date.now() + minutes * 60_000 : undefined
@@ -131,9 +154,10 @@ export class Player {
     this.audio.pause()
     this.setState('idle')
     this.loading = false
-    this.cue = undefined
+    this.show(undefined)
     this.items = []
     this.clearTracks()
+    chanting.lines = []
   }
 
   /** Speed, repeats and looping change at once. A new pause setting begins with the next verse. */
@@ -151,7 +175,10 @@ export class Player {
     const request = ++this.request
     this.index = index
     this.round = 1
-    this.cue = undefined
+    this.startAt = undefined
+    this.show(undefined)
+    const { verse, lines } = this.items[index]!
+    chanting.lines = lines.map(({ line }) => verse.lines[line]!)
     this.setState('playing')
     this.describe()
     this.onplace?.(this.items[index])
@@ -170,11 +197,13 @@ export class Player {
 
   private begin(track: Track): void {
     this.failures = 0
+    this.refusals = 0
     this.loading = false
-    this.cue = track.cues[0]
     this.audio.loop = false
     this.audio.src = track.url
     this.replaceCurrent(track)
+    this.show(track.cues[0], 0)
+    this.seek(track)
     this.setSpeed()
     if (this.state === 'playing') this.playElement()
     this.prepareAhead()
@@ -201,6 +230,21 @@ export class Player {
     }
   }
 
+  /** The browser could not play the element's sound. */
+  private refused(): void {
+    const { current: track, request } = this
+    if (!track || this.audio.src !== track.url) return
+    if (++this.refusals >= TRIES) return this.passOver()
+    const time = this.audio.currentTime
+    setTimeout(() => {
+      if (request !== this.request || track !== this.current) return
+      this.audio.src = track.url
+      if (time > 0) this.audio.currentTime = time
+      this.setSpeed()
+      if (this.state === 'playing') this.playElement()
+    }, TRY_AGAIN_MS)
+  }
+
   private passOver(): void {
     const label = this.item?.verse.label
     if (label && !this.skipped.includes(label)) this.skipped = [...this.skipped, label]
@@ -215,12 +259,51 @@ export class Player {
     this.sleepAt = undefined
     this.audio.pause()
     this.loading = false
-    this.cue = undefined
+    this.show(undefined)
+    chanting.lines = []
     this.setState(state)
   }
 
   private follow(): void {
-    if (this.current && !this.loading) this.cue = cueAt(this.current.cues, this.audio.currentTime)
+    if (!this.current || this.loading || !this.active) return
+    const time = this.audio.currentTime
+    this.show(cueAt(this.current.cues, time), time)
+  }
+
+  private show(cue: Cue | undefined, time = 0): void {
+    this.cue = cue
+    this.word = wordAt(cue, time)
+    chanting.line = cue?.kind === 'line' ? this.item?.verse.lines[cue.line!] : undefined
+    chanting.word = this.word
+  }
+
+  private seek(track: Track): void {
+    const { startAt } = this
+    this.startAt = undefined
+    if (!startAt) return
+    const sung = track.cues.filter(({ kind, line }) => kind === 'line' && line === startAt.line)
+    // Learning by ear also sings half a line, which may not hold this word.
+    const cue = sung.find(({ start, end, words }) => {
+      const time = words?.[startAt.word] ?? start
+      return startAt.word === 0 || (time >= start && time < end)
+    })
+    if (!cue) return
+    // The first word starts with its line, so that its opening sound is never cut.
+    const time = (startAt.word > 0 && cue.words?.[startAt.word]) || cue.start
+    this.audio.currentTime = time
+    this.show(cue, time)
+  }
+
+  /** Time updates come only about four times a second, too few for single words. Frames stop when the screen is off,
+      so they are used for the display alone. */
+  private watch(): void {
+    if (typeof requestAnimationFrame === 'undefined') return
+    cancelAnimationFrame(this.frame)
+    if (this.state !== 'playing') return
+    this.frame = requestAnimationFrame(() => {
+      this.follow()
+      this.watch()
+    })
   }
 
   private upcoming(index: number): Upcoming {
@@ -277,6 +360,7 @@ export class Player {
 
   private setState(state: PlayerState): void {
     this.state = state
+    this.watch()
     if (!('mediaSession' in navigator)) return
     navigator.mediaSession.playbackState = state === 'playing' ? 'playing' : state === 'paused' ? 'paused' : 'none'
   }

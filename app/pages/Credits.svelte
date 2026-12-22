@@ -10,6 +10,10 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
 </p>
 <p>
+  Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
+  that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+</p>
+<p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in
   the United States. Its status in India is unconfirmed, because the year the translator died is not known.
 </p>
@@ -38,6 +42,10 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the
   word breaks and meanings.
 </p>
+<p>
+  The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
+  says where each one comes from, or that we could not find out. The English meanings were written for this app.
+</p>
 
 <p>
   The customs and stories in the <a href="#/ekadashi-day">Ekadashi guide</a> are retold from the books and pages that it
@@ -52,6 +60,11 @@
 <p>
   Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
   Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
+</p>
+<p>
+  The list of cities is shortened from <a href="https://www.geonames.org/">GeoNames</a>, under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Positions of the sun and moon come from
+  <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> by Don Cross (MIT).
 </p>
 <p>
   Typefaces: Gentium Plus by SIL International; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro

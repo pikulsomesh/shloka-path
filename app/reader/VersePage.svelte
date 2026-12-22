@@ -7,6 +7,9 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { verseSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import { recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
   import Commentary from './Commentary.svelte'
@@ -62,34 +65,40 @@
 </div>
 <div class="about">
   {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
-  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
 
-<div class="verse">
-  {#if verse.speaker}<SanskritLine line={verse.speaker} {view} metre="prose" /><SecondLine line={verse.speaker} {view} />{/if}
-  {#each verse.lines as line, i (i)}
-    <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => (picked = { line: i, words })} />
-    <SecondLine {line} {view} />
-  {/each}
+<div class="sides">
+  <div class="say">
+    <div class="verse">
+      {#if verse.speaker}<SanskritLine line={verse.speaker} {view} metre="prose" /><SecondLine line={verse.speaker} {view} />{/if}
+      {#each verse.lines as line, i (i)}
+        <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => (picked = { line: i, words })} />
+        <SecondLine {line} {view} />
+      {/each}
+    </div>
+
+    <nav aria-label="Other verses">
+      {#if before}<a href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
+      {#if after}<a class="next" href="#/verse/{after.id}" rel="next">Next</a>{/if}
+    </nav>
+
+    {#if recordedVerse(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+  </div>
+  <div>
+    {#if verse.meaning}
+      <h2>Meaning</h2>
+      <p><Meaning source={verseSource(verse)} english={verse.meaning} /></p>
+    {/if}
+    <h2>Word by word</h2>
+    <WordList {verse} onpick={(line, words) => (picked = { line, words })} />
+    <TranslationNote />
+    {#if verse.commentary}
+      <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
+    {/if}
+    {#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
+  </div>
 </div>
-
-<nav aria-label="Other verses">
-  {#if before}<a href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
-  {#if after}<a class="next" href="#/verse/{after.id}" rel="next">Next</a>{/if}
-</nav>
-
-{#if recordedVerse(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
-
-{#if verse.meaning}
-  <h2>Meaning</h2>
-  <p>{verse.meaning}</p>
-{/if}
-<h2>Word by word</h2>
-<WordList {verse} onpick={(line, words) => (picked = { line, words })} />
-{#if verse.commentary}
-  <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
-{/if}
-{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
 
 {#if picked}
   {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}
@@ -105,4 +114,11 @@
   nav { display: flex; justify-content: space-between; border-block: 1px solid var(--line); }
   nav a { min-width: 5rem; line-height: 3.25rem; }
   .next { margin-left: auto; text-align: right; }
+  /* On a tablet the verse and its meanings stand side by side, and the verse stays in view while the meanings scroll. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .sides { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2.5rem; align-items: start; }
+    .say { --quarter: block; position: sticky; top: 1rem; }
+    nav a { line-height: 3.75rem; }
+    .sides h2:first-child { margin-top: 1.25rem; }
+  }
 </style>

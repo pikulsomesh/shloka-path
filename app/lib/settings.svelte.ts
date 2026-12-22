@@ -1,9 +1,11 @@
+import { languages, type Language } from '../meanings/languages'
 import { withLongMarks } from './sanskrit'
 import { scripts, toScript, type Script } from './scripts'
 
 export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
+  meanings: Object.keys(languages) as Language[],
   second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
@@ -14,7 +16,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {

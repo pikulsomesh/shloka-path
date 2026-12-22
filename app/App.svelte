@@ -148,7 +148,7 @@
     gap: 0 1.5rem;
     max-width: var(--page);
     margin: 0 auto;
-    padding: max(0.5rem, env(safe-area-inset-top)) 1.25rem 0;
+    padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
   header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
   header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
@@ -165,8 +165,8 @@
     padding: 1.25rem 1.25rem 2.5rem;
     outline: none;
   }
-  main.quiet { padding-top: max(0.75rem, env(safe-area-inset-top)); }
-  .bar { position: sticky; bottom: 0; z-index: 5; }
+  main.quiet { padding-top: max(0.75rem, var(--above)); }
+  .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
   @media print {
     header, .bar { display: none; }
@@ -175,11 +175,12 @@
     /* Within reach of the thumb. It wraps onto two rows when the letters are very large. */
     nav {
       position: fixed;
-      inset: auto 0 0;
+      /* Its height never changes. It slides down by the room that is not needed at the moment. */
+      inset: auto 0 calc(env(safe-area-inset-bottom, 0px) - var(--below));
       z-index: 5;
       flex-wrap: wrap;
       gap: 0;
-      padding: 0 0.25rem env(safe-area-inset-bottom);
+      padding: 0 0.25rem var(--below);
       background: var(--raised);
       border-top: 1px solid var(--line);
     }
@@ -197,13 +198,39 @@
     nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
     nav a[aria-current] { font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
-    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
-    .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
+    main:not(.quiet) { padding-bottom: calc(6rem + var(--below)); }
+    .bar {
+      --under: 0px;
+      position: fixed;
+      inset: auto env(safe-area-inset-right, 0px) calc(3.5rem + 1px + env(safe-area-inset-bottom, 0px)) env(safe-area-inset-left, 0px);
+    }
   }
   /* On a short screen, such as a phone on its side, the menu scrolls away and leaves the room to the text. */
   @media (max-width: 47.99rem) and (max-height: 24rem) {
-    nav { position: static; width: 100%; }
+    nav { position: static; width: 100%; padding-bottom: 0; }
     main:not(.quiet) { padding-bottom: 2.5rem; }
-    .bar { inset: auto 0 0; }
+    .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
+  }
+  /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
+     docs/devices/tablets.md says why these widths. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
+    nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
+    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }
+    nav svg { padding: 0; }
+    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: none; }
+    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
+    :global(:root) { --menu-foot: calc(3.5rem + 1px + env(safe-area-inset-bottom)); scroll-padding-bottom: calc(var(--menu-foot) + 1rem); }
+  }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
+    nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
+    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; border-bottom: 0; font-size: 0.85rem; line-height: 1.2; }
+    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
+    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: var(--accent-wash); }
+    :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
+    /* The full reading and Drive have no menu, so they keep the whole width. */
+    :global(body:has(nav[aria-label='Main'])) { padding-left: var(--menu-side); }
   }
 </style>

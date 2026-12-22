@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
   import { show } from '../lib/settings.svelte'
-  import { nameOf } from '../lib/text'
+  import WordMeaning from '../meanings/WordMeaning.svelte'
 
   /** Every word of a verse with its meaning. */
   let { verse, onpick }: { verse: Verse; onpick: (line: number, words: Word[]) => void } = $props()
@@ -13,7 +13,7 @@
       <li>
         <button type="button" onclick={() => onpick(i, [word])}>
           <span class="sanskrit" lang="sa">{word.parts.map((part) => show(part)).join(' + ')}</span>
-          <span class="meaning">{nameOf(word)?.meaning ?? word.meaning ?? ''}</span>
+          <span class="meaning"><WordMeaning {word} /></span>
         </button>
       </li>
     {/each}

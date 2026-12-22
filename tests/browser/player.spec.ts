@@ -24,7 +24,7 @@ async function openDrive(page: Page) {
 async function chooseTen(page: Page) {
   await page.goto('./#/listen')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'A set of ten' }).check()
+  await page.getByLabel('What to hear').selectOption('A set of ten')
 }
 
 test('driving mode plays ten shlokas to the end after one tap', async ({ page }) => {
@@ -73,7 +73,7 @@ test('choices are remembered, and a pause gives the learner a turn', async ({ pa
   await hurry(page)
   await page.goto('./#/listen')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'One verse' }).check()
+  await page.getByLabel('What to hear').selectOption('One verse')
   await page.getByRole('radio', { name: '0.75×' }).check()
   await page.getByRole('radio', { name: 'After each line' }).check()
   await page.getByRole('radio', { name: '2', exact: true }).check()
@@ -105,7 +105,7 @@ test('player screens fit the width', async ({ page }) => {
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     if (name === 'listen') {
       await openChoices(page)
-      await page.getByRole('radio', { name: 'Any range' }).check()
+      await page.getByLabel('What to hear').selectOption('Any range')
       await page.getByRole('checkbox', { name: 'Show meanings' }).check()
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
@@ -121,7 +121,7 @@ test('a new choice counts after leaving the screen and coming back', async ({ pa
   await page.goto('./#/listen/vsn-names-9')
   await expect(heading).toContainText('verse 9')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'A set of ten' }).check()
+  await page.getByLabel('What to hear').selectOption('A set of ten')
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(place(page)).toHaveText('1 of 10')
   await page.getByRole('button', { name: 'Pause' }).click()
@@ -166,4 +166,78 @@ test('meanings follow the verse being heard', async ({ page }) => {
   await expect(page.getByRole('term')).toHaveCount(9)
   await page.goto('./#/listen/vsn-names-2')
   await expect(page.getByRole('term').first()).toHaveText('pūtātmā')
+})
+
+test('a list of my own mixes texts, keeps its order and plays to the end', async ({ page }) => {
+  await hurry(page)
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await page.getByLabel('What to hear').selectOption('A list')
+  await page.getByRole('button', { name: 'Make a new list' }).click()
+  const list = page.getByRole('region', { name: 'Your list' })
+  await list.getByLabel('Name of the list').fill('Friday evening')
+  await list.getByLabel('First verse').selectOption({ value: 'vsn-names-4' })
+  await list.getByLabel('Last verse').selectOption({ value: 'vsn-names-5' })
+  await list.getByRole('button', { name: 'Add to the list' }).click()
+  await list.getByLabel('Add from').selectOption({ value: 'pancayudha' })
+  await list.getByLabel('Last verse').selectOption({ index: 0 })
+  await list.getByRole('button', { name: 'Add to the list' }).click()
+  await expect(list.getByRole('listitem')).toHaveCount(2)
+  await list.getByRole('button', { name: /^Move up: Śrī Pañcāyudha/ }).click()
+  await expect(list.getByRole('listitem').first()).toContainText('Pañcāyudha')
+  await page.getByRole('radio', { name: '1.2×' }).check()
+
+  await page.reload()
+  const stage = page.getByRole('region', { name: 'Now playing' })
+  await expect(stage.locator('strong')).toContainText('Pañcāyudha')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('3 of 3')
+  await expect(stage.locator('strong')).toContainText('verse 5')
+  await expect(page.getByText('Finished.')).toBeVisible()
+
+  // The speed belongs to the list, not to everything else.
+  await openChoices(page)
+  await expect(page.getByRole('radio', { name: '1.2×' })).toBeChecked()
+  await page.getByLabel('What to hear').selectOption('Whole text')
+  await expect(page.getByRole('radio', { name: '1×', exact: true })).toBeChecked()
+  await page.getByLabel('What to hear').selectOption('A list')
+  await page.getByRole('button', { name: 'Delete this list' }).click()
+  await page.getByRole('button', { name: 'Delete', exact: true }).click()
+  await expect(page.getByRole('combobox', { name: 'List', exact: true })).toHaveValue('ready-names')
+})
+
+test('learning by ear asks for each half line twice, then the lines together, also in Drive mode', async ({ page }) => {
+  await page.goto('./#/listen/vsn-names-1')
+  await openChoices(page)
+  await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
+  await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
+  // Notes when the chanting itself is heard, not the silence that plays while it is made ready.
+  await page.evaluate(() => {
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      Object.assign(window, { sound: this })
+      if (!this.loop) this.addEventListener('timeupdate', () => { if (this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
+      return play.call(this)
+    }
+  })
+  /** Says what the sound was doing when the test fails, because the pictures cannot be opened everywhere. */
+  const tell = async (error: unknown) => {
+    console.log('Learning by ear:', await page.evaluate(() => {
+      const { sound } = window as unknown as { sound?: HTMLAudioElement }
+      const text = document.querySelector('.stage')?.textContent?.replace(/\s+/g, ' ')
+      return JSON.stringify({ text, button: document.querySelector('.play button.main')?.getAttribute('aria-label'), time: sound?.currentTime, duration: sound?.duration, paused: sound?.paused, ended: sound?.ended, rate: sound?.playbackRate, ready: sound?.readyState, network: sound?.networkState, error: sound?.error?.message, buffered: sound?.buffered.length ? sound.buffered.end(0) : 0 })
+    }))
+    throw error
+  }
+  const tapped = await page.evaluate(() => performance.now())
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-heard', /\d/, { timeout: 10_000 }).catch(tell)
+  const waited = Number(await page.locator('html').getAttribute('data-heard')) - tapped
+  test.info().annotations.push({ type: 'time from the tap to the chanting', description: `${Math.round(waited)} ms` })
+  console.log(`Learning by ear: ${Math.round(waited)} ms from the tap to the chanting`)
+  // The half line is chanted at its real speed first.
+  await expect(page.getByText('Your turn. Say the first half twice.')).toBeVisible({ timeout: 20_000 }).catch(tell)
+  await page.goto('./#/drive')
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText(/learning by ear/i)).toBeVisible()
 })

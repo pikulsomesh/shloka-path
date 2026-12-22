@@ -1,6 +1,9 @@
 <script lang="ts">
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import { progress } from '../progress/progress.svelte'
   import { nameOfDay } from './name'
 
@@ -11,7 +14,8 @@
 <section class="card" aria-labelledby="name-of-day">
   <h2 id="name-of-day">Name of the day</h2>
   <p class="sanskrit" lang={scripts[settings.script].lang}>{show(name.roman)}</p>
-  <p class="meaning">{name.meaning}</p>
+  <p class="meaning"><Meaning source={nameSource(name)} english={name.meaning} /></p>
+  <TranslationNote />
   <p class="source">
     {#if !name.meaningSource?.startsWith('editorial')}
       Meaning by R. A. Sastry, 1927

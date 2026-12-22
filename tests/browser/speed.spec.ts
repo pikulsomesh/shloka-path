@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { serveCopy } from './site'
 
 /** Distance from the top of the window, in whole pixels. */
 const top = (id: string) => Math.round(document.getElementById(id)!.getBoundingClientRect().top)
@@ -32,12 +33,52 @@ test('the commentary is loaded when a name is opened, and not before', async ({ 
   await page.keyboard.press('Escape')
 })
 
-test('the commentary opens without a connection', async ({ page, context }) => {
-  await page.goto('./')
+test('the commentary opens without a connection', async ({ page }) => {
+  // The site goes away, so only what was saved can open. This works in the test version of Safari too.
+  const site = await serveCopy()
+  await page.goto(site.url)
   await expect(page.locator('[data-offline=ready]')).toBeVisible()
-  await context.setOffline(true)
-  await page.goto('./#/read/vsn-names-1/1')
-  await page.reload()
+  site.close()
+  // One visit, at a new address. Reloading would return to the saved place in the text, which does not open the word again.
+  await page.goto(`${site.url}?again#/read/vsn-names-1/1`)
+  await expect(page.getByRole('dialog')).toContainText('Śaṅkara’s commentary')
   await page.getByRole('dialog').getByText('Śaṅkara’s commentary').click()
   await expect(page.getByRole('dialog')).toContainText('the cause of origin, preservation')
+})
+
+test('a first visitor is welcomed while the app is still loading, in the same words and places', async ({ page }) => {
+  let release = () => {}
+  const held = new Promise<void>((done) => (release = done))
+  await page.route('**/assets/index-*.js', async (route) => {
+    await held
+    await route.continue()
+  })
+  await page.goto('./', { waitUntil: 'commit' })
+  const heading = page.getByRole('heading', { name: 'Learn to recite the Viṣṇu Sahasranāma' })
+  await expect(page.getByText('Opening…')).toBeVisible()
+  await expect(heading).toBeVisible()
+  // Safari does not call its typefaces ready before the whole page has loaded, which is held back here.
+  await expect.poll(() => page.evaluate(() => [...document.fonts].some(({ status }) => status === 'loading'))).toBe(false)
+  const look = async () => ({
+    top: Math.round((await heading.boundingBox())!.y),
+    text: await page.locator('section').first().locator('p').allInnerTexts(),
+  })
+  const before = await look()
+  release()
+  await expect(page.getByText('Opening…')).toHaveCount(0)
+  await expect(heading).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  const after = await look()
+  expect(after.text).toEqual(before.text)
+  expect(Math.abs(after.top - before.top)).toBeLessThanOrEqual(2)
+})
+
+test('somebody who comes back, or follows a link to a verse, does not see the welcome first', async ({ page }) => {
+  await page.route('**/assets/index-*.js', (route) => route.abort())
+  await page.goto('./#/read/vsn-names-43')
+  await expect(page.getByText('Opening…')).toBeVisible()
+  await expect(page.locator('.welcome')).toBeHidden()
+  await page.evaluate(() => localStorage.setItem('shloka-path-reading-place', 'null'))
+  await page.reload()
+  await expect(page.getByText('Opening…')).toBeHidden()
 })

@@ -56,14 +56,17 @@ for (const address of ['read/vsn-names-7', 'ekadashi/read']) {
     await page.goto(`./#/${address}`)
     await page.evaluate(() => document.fonts.ready)
     await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1)
-    await page.locator('#vsn-names-7').evaluate((verse) => verse.scrollIntoView())
-    const start = await topOf(page, 'vsn-names-7')
-    await page.keyboard.press('ArrowRight')
-    await expect.poll(async () => Math.abs((await topOf(page, 'vsn-names-8')) - start)).toBeLessThanOrEqual(1)
-    await page.keyboard.press('ArrowLeft')
-    await expect.poll(async () => Math.abs((await topOf(page, 'vsn-names-7')) - start)).toBeLessThanOrEqual(1)
-    await page.keyboard.press('ArrowLeft')
-    await expect.poll(async () => Math.abs((await topOf(page, 'vsn-names-6')) - start)).toBeLessThanOrEqual(1)
+    // How far a verse stands from its place at the top, just below the bar.
+    const off = (id: string) => page.locator(`#${id}`).evaluate((verse) => Math.abs(verse.getBoundingClientRect().top - parseFloat(getComputedStyle(verse).scrollMarginTop)))
+    // Verses are laid out as they come near the screen, so one jump may not land exactly.
+    await expect.poll(async () => {
+      await page.locator('#vsn-names-7').evaluate((verse) => verse.scrollIntoView())
+      return off('vsn-names-7')
+    }).toBeLessThanOrEqual(1)
+    for (const [key, verse] of [['ArrowRight', 8], ['ArrowLeft', 7], ['ArrowLeft', 6]] as const) {
+      await page.keyboard.press(key)
+      await expect.poll(() => off(`vsn-names-${verse}`), `${key} to verse ${verse}`).toBeLessThanOrEqual(1)
+    }
   })
 }
 

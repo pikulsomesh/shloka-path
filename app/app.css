@@ -11,6 +11,8 @@
   --line: light-dark(#f0dccb, #463127);
   --accent: light-dark(#b0430c, #ff9f5c);
   --accent-wash: light-dark(#ffe6d3, #472816);
+  /* The word being chanted. */
+  --heard: light-dark(#ffcb9f, #6b3a1a);
   --action: light-dark(#bd480b, #ff9f5c);
   --on-action: light-dark(#ffffff, #2a1206);
   --panel: light-dark(#ffe1c4, #3a2013);
@@ -23,6 +25,11 @@
   --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Serif Devanagari', serif;
   --script: var(--verse); /* the typeface of the chosen script */
   --scale: 1;
+  /* Room for the camera, the clock and the gesture bar of a phone. */
+  --above: env(safe-area-inset-top, 0px);
+  /* The most room the gesture bar ever needs. Chrome changes the present amount while the page scrolls, and a page whose
+     height follows that is laid out again each time. Other browsers only know the present amount. */
+  --below: max(env(safe-area-max-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
   --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 :root[data-theme='light'] { color-scheme: light; }
@@ -47,10 +54,13 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
+  padding: 0 env(safe-area-inset-right, 0px) 0 env(safe-area-inset-left, 0px);
   background: var(--paper);
   color: var(--ink);
   font: 1rem/1.55 var(--ui);
 }
+/* Keeps scrolled text from showing behind the clock where the app reaches the top edge of the screen. */
+body::before { content: ''; position: fixed; inset: 0 0 auto; z-index: 4; height: var(--above); background: var(--paper); }
 h1, h2, h3 { font-family: var(--verse); line-height: 1.2; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem); letter-spacing: -0.01em; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
@@ -103,10 +113,24 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 .card > :first-child { margin-top: 0; }
 .card > :last-child { margin-bottom: 0; }
 
+/*
+ * The first moments of a first visit, in index.html. Things stand where the app then puts them. It uses the letters
+ * that the device has: fetching the app's typefaces now would hold up the app itself, by 1.4 seconds on a slow phone.
+ */
+.arriving { --verse: Georgia, 'Noto Serif', serif; --deva: serif; max-width: var(--page); margin: 0 auto; padding: max(0.5rem, var(--above)) 1.25rem; }
+.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--verse); }
+.arriving .today { margin: 1.25rem 0 1rem; font: 700 clamp(2rem, 1.6rem + 1.8vw, 2.75rem)/1.2 var(--verse); letter-spacing: -0.01em; }
+.arriving section { min-height: 15rem; padding: 1.5rem; border-radius: 1.5rem; background: linear-gradient(150deg, var(--panel), var(--panel-end)); }
+.arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
+.arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
+.arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving [role='status'] { color: var(--muted); }
+
 /* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */
 @media print {
   :root, :root[data-theme='dark'] { color-scheme: light; }
   body { background: none; }
+  body::before { display: none; }
   article { break-inside: avoid; }
   h1, h2, h3 { break-after: avoid; }
   button, select, details:not([open]), .filled { display: none; }

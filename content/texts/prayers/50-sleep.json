@@ -1,0 +1,470 @@
+{
+  "section": "sleep",
+  "title": "Before sleep",
+  "verses": [
+    {
+      "id": "prayers-9",
+      "section": "sleep",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmaṃ skandaṃ hanūmantaṃ vainateyaṃ vṛkodaram",
+          "easy": "rāmaṃ skandaṃ hanūmantaṃ vaina-teyaṃ vṛko-daram",
+          "words": [
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "skandam",
+              "parts": [
+                "skandam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Skanda, the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "hanūmantam",
+              "parts": [
+                "hanūmantam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hanūmān",
+              "confidence": "high"
+            },
+            {
+              "form": "vainateyam",
+              "parts": [
+                "vainateyam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Garuḍa, the son of Vinatā",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛkodaram",
+              "parts": [
+                "vṛka",
+                "udaram"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Bhīma, \"wolf-belly\"",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "rāmaskandaṃ hanūmantaṃ vainateyaṃ vṛkodaram",
+              "source": "Several public copies",
+              "note": "The first two names joined in one word."
+            }
+          ]
+        },
+        {
+          "printed": "śayane yaḥ smarennityaṃ duḥsvapnaṃ tasya naśyati",
+          "easy": "śayane yaḥ smaren-nityaṃ duḥsvapnaṃ tasya naśyati",
+          "words": [
+            {
+              "form": "śayane",
+              "parts": [
+                "śayane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on lying down",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "smaret",
+              "parts": [
+                "smaret"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "would remember",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "duḥsvapnam",
+              "parts": [
+                "duḥ",
+                "svapnam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "a bad dream",
+              "confidence": "medium",
+              "note": "The usual form is duḥsvapnaḥ, which some copies print."
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "of that person",
+              "confidence": "high"
+            },
+            {
+              "form": "naśyati",
+              "parts": [
+                "naśyati"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "vanishes",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śayane yaḥ smarennityaṃ duḥsvapnastasya naśyati",
+              "source": "Hindu Janajagruti Samiti",
+              "note": "The usual form of the word for a bad dream. The sense is the same."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma, Skanda, Hanūmān, Garuḍa and Bhīma: whoever always remembers them on lying down, that person's bad dreams vanish.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "prayers-10",
+      "section": "sleep",
+      "number": 10,
+      "metre": "malini",
+      "lines": [
+        {
+          "printed": "karacaraṇakṛtaṃ vākkāyajaṃ karmajaṃ vā",
+          "easy": "kara-caraṇa-kṛtaṃ vāk-kāyajaṃ karmajaṃ vā",
+          "words": [
+            {
+              "form": "karacaraṇakṛtam",
+              "parts": [
+                "kara",
+                "caraṇa",
+                "kṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "done by hands and feet",
+              "confidence": "high"
+            },
+            {
+              "form": "vākkāyajam",
+              "parts": [
+                "vāk",
+                "kāya",
+                "jam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "born of speech and body",
+              "confidence": "high"
+            },
+            {
+              "form": "karmajam",
+              "parts": [
+                "karma",
+                "jam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "born of action",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śravaṇanayanajaṃ vā mānasaṃ vāparādham",
+          "easy": "śravaṇa-nayanajaṃ vā mānasaṃ vāpa-rādham",
+          "words": [
+            {
+              "form": "śravaṇanayanajam",
+              "parts": [
+                "śravaṇa",
+                "nayana",
+                "jam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born of ears and eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "mānasam",
+              "parts": [
+                "mānasam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "aparādham",
+              "parts": [
+                "aparādham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "wrong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vihitamavihitaṃ vā sarvametat kṣamasva",
+          "easy": "vihita-mavihitaṃ vā sarva-metat kṣamasva",
+          "words": [
+            {
+              "form": "vihitam",
+              "parts": [
+                "vihitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "laid down",
+              "confidence": "high"
+            },
+            {
+              "form": "avihitam",
+              "parts": [
+                "a",
+                "vihitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not laid down",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamasva",
+              "parts": [
+                "kṣamasva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "forgive",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "easy": "jaya jaya karuṇābdhe śrī-mahādeva śambho",
+          "words": [
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇābdhe",
+              "parts": [
+                "karuṇā",
+                "abdhe"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "O ocean of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmahādeva",
+              "parts": [
+                "śrī",
+                "mahā",
+                "deva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O great god",
+              "confidence": "high"
+            },
+            {
+              "form": "śambho",
+              "parts": [
+                "śambho"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Śambhu, a name of Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whatever wrong I have done with hands or feet, by speech or body, by my actions, by hearing or seeing, or in my mind, whether in things laid down or not laid down, forgive all of it. Victory, victory to you, ocean of compassion, great god Śambhu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
