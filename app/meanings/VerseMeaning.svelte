@@ -1,6 +1,8 @@
 <script lang="ts">
   import type { Verse } from '../../content/types'
   import { meaningOfVerse } from '../lib/meanings'
+  import { findVerse } from '../lib/text'
+  import MeaningLabel from '../review/MeaningLabel.svelte'
   import Meaning from './Meaning.svelte'
   import { verseSource } from './sources'
 
@@ -18,7 +20,7 @@
       {#if more?.explanation}<p><Meaning source={verseSource(verse, 'explanation')} english={more.explanation} /></p>{/if}
       {#if more?.uncertain}<p class="doubt"><Meaning source={verseSource(verse, 'uncertain')} english={more.uncertain} /></p>{/if}
       {#if more}
-        <p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>
+        <p class="source"><MeaningLabel id="sense/{findVerse(verse.id)?.text.id}/{verse.id}" meaning={more} {verse} /></p>
       {:else}
         <p>This verse has no explanation yet.</p>
       {/if}
