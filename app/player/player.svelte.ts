@@ -259,7 +259,13 @@ export class Player {
   private seek(track: Track): void {
     const { startAt } = this
     this.startAt = undefined
-    const cue = startAt && track.cues.find(({ kind, line }) => kind === 'line' && line === startAt.line)
+    if (!startAt) return
+    const sung = track.cues.filter(({ kind, line }) => kind === 'line' && line === startAt.line)
+    // Learning by ear also sings half a line, which may not hold this word.
+    const cue = sung.find(({ start, end, words }) => {
+      const time = words?.[startAt.word] ?? start
+      return startAt.word === 0 || (time >= start && time < end)
+    })
     if (!cue) return
     // The first word starts with its line, so that its opening sound is never cut.
     const time = (startAt.word > 0 && cue.words?.[startAt.word]) || cue.start
