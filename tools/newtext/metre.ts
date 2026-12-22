@@ -104,6 +104,7 @@ const FAMILIES: Family[] = [
     variant('shalini', 'śālinī', 'm t t g g'),
     variant('rathoddhata', 'rathoddhatā', 'r n r l g'),
     variant('svagata', 'svāgatā', 'r n bh g g'),
+    variant('dodhaka', 'dodhaka', 'bh bh bh g g'),
     variant('bhujangaprayata', 'bhujaṅgaprayāta', 'y y y y'),
     variant('totaka', 'toṭaka', 's s s s'),
     variant('drutavilambita', 'drutavilambita', 'n bh bh r'),
@@ -112,11 +113,13 @@ const FAMILIES: Family[] = [
     variant('manjubhashini', 'mañjubhāṣiṇī', 's j s j g'),
     variant('vasantatilaka', 'vasantatilakā', 't bh j j g g'),
     variant('malini', 'mālinī', 'n n m y y'),
+    variant('tunaka', 'tūṇaka', 'r j r j r'),
     variant('panchachamara', 'pañcacāmara', 'j r j r j g'),
     variant('shikharini', 'śikhariṇī', 'y m n s bh l g'),
     variant('mandakranta', 'mandākrāntā', 'm bh n t t g g'),
     variant('prithvi', 'pṛthvī', 'j s j s y l g'),
     variant('harini', 'hariṇī', 'n s m r s l g'),
+    variant('charchari', 'carcarī', 'r s j j bh r'),
     variant('shardulavikridita', 'śārdūlavikrīḍita', 'm s j s t t g'),
     variant('sragdhara', 'sragdharā', 'm r bh n y y y'),
   ].map((v) => ({ variants: [v] })),
@@ -369,7 +372,9 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   let best = usable.length ? usable.reduce((a, b) => (b.cost < a.cost ? b : a)) : null
   // Āryā has no fixed syllable count, so it only counts when nothing else fits cleanly.
   if (arya && (!best || (best.cost > 0 && arya.cost === 0))) best = arya
-  if (!best) return printed.length === padasOrLines.length ? fitMatrasamaka(printed) : null
+  // Mātrāsamaka allows so much that a regular metre comes first, but not one that needs exceptions.
+  const timed = (!best || best.cost > 0) && printed.length === padasOrLines.length ? fitMatrasamaka(printed) : null
+  if (timed || !best) return timed
   const { id, name, perLine, issues, cost, checks } = best
   const share = cost / checks
   const confidence = best === arya ? arya.confidence : share <= 0.07 ? 'high' : share <= 0.15 ? 'medium' : 'low'

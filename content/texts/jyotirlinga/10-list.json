@@ -1,0 +1,591 @@
+{
+  "section": "list",
+  "title": "The twelve places",
+  "verses": [
+    {
+      "id": "jyotirlinga-list-1",
+      "section": "list",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "saurāṣṭre somanāthaṃ ca śrīśaile mallikārjunam",
+          "easy": "saurāṣṭre somanāthaṃ ca śrīśaile malli-kārjunam",
+          "words": [
+            {
+              "form": "saurāṣṭre",
+              "parts": [
+                "saurāṣṭre"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Saurāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "somanātham",
+              "parts": [
+                "somanātham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Somanātha",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśaile",
+              "parts": [
+                "śrī",
+                "śaile"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "on Śrīśaila",
+              "confidence": "high"
+            },
+            {
+              "form": "mallikārjunam",
+              "parts": [
+                "mallikārjunam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Mallikārjuna",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ujjayinyāṃ mahākālamoṅkāramamaleśvaram",
+          "easy": "ujjayinyāṃ mahā-kāla-moṅkāra-mama-leśvaram",
+          "words": [
+            {
+              "form": "ujjayinyām",
+              "parts": [
+                "ujjayinyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Ujjayinī",
+              "confidence": "high"
+            },
+            {
+              "form": "mahākālam",
+              "parts": [
+                "mahā",
+                "kālam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "Mahākāla",
+              "confidence": "high"
+            },
+            {
+              "form": "oṅkāram",
+              "parts": [
+                "oṅkāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Oṅkāra",
+              "confidence": "high"
+            },
+            {
+              "form": "amaleśvaram",
+              "parts": [
+                "amala",
+                "īśvaram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "Amaleśvara, the spotless lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Somanātha in Saurāṣṭra, Mallikārjuna on Śrīśaila, Mahākāla in Ujjayinī, and Oṅkāra, called Amaleśvara.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-list-2",
+      "section": "list",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "paralyāṃ vaijanāthaṃ ca ḍākinyāṃ bhīmaśaṅkaram",
+          "easy": "paralyāṃ vaijanāthaṃ ca ḍākinyāṃ bhīma-śaṅkaram",
+          "words": [
+            {
+              "form": "paralyām",
+              "parts": [
+                "paralyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Paralī",
+              "confidence": "high"
+            },
+            {
+              "form": "vaijanātham",
+              "parts": [
+                "vaijanātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Vaijanātha",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ḍākinyām",
+              "parts": [
+                "ḍākinyām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in Ḍākinī",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīmaśaṅkaram",
+              "parts": [
+                "bhīma",
+                "śaṅkaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "Bhīmaśaṅkara",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "setubandhe tu rāmeśaṃ nāgeśaṃ dārukāvane",
+          "easy": "setu-bandhe tu rāmeśaṃ nāgeśaṃ dārukā-vane",
+          "words": [
+            {
+              "form": "setubandhe",
+              "parts": [
+                "setu",
+                "bandhe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the building of the bridge",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmeśam",
+              "parts": [
+                "rāma",
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "Rāmeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "nāgeśam",
+              "parts": [
+                "nāga",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "Nāgeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "dārukāvane",
+              "parts": [
+                "dārukā",
+                "vane"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "in the Dārukā forest",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Vaijanātha in Paralī, Bhīmaśaṅkara in Ḍākinī, Rāmeśa at the building of the bridge, and Nāgeśa in the Dārukā forest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-list-3",
+      "section": "list",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vārāṇasyāṃ tu viśveśaṃ tryambakaṃ gautamītaṭe",
+          "easy": "vārāṇasyāṃ tu viśveśaṃ tryambakaṃ gautamī-taṭe",
+          "words": [
+            {
+              "form": "vārāṇasyām",
+              "parts": [
+                "vārāṇasyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Vārāṇasī",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "viśveśam",
+              "parts": [
+                "viśva",
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "Viśveśa, the lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "tryambakam",
+              "parts": [
+                "tryambakam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "Tryambaka, the three-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "gautamītaṭe",
+              "parts": [
+                "gautamī",
+                "taṭe"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "on the bank of the Gautamī",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "himālaye tu kedāraṃ ghusṛṇeśaṃ śivālaye",
+          "easy": "himālaye tu kedāraṃ ghusṛṇeśaṃ śivālaye",
+          "words": [
+            {
+              "form": "himālaye",
+              "parts": [
+                "himālaye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the Himālaya",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kedāram",
+              "parts": [
+                "kedāram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Kedāra",
+              "confidence": "high"
+            },
+            {
+              "form": "ghusṛṇeśam",
+              "parts": [
+                "ghusṛṇa",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before gh becomes ṃ",
+              "meaning": "Ghusṛṇeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "śivālaye",
+              "parts": [
+                "śiva",
+                "ālaye"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "in Śivālaya",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Viśveśa in Vārāṇasī, Tryambaka on the bank of the Gautamī, Kedāra in the Himālaya, and Ghusṛṇeśa in Śivālaya.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-list-4",
+      "section": "list",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etāni jyotirliṅgāni sāyaṃ prātaḥ paṭhennaraḥ",
+          "easy": "etāni jyotir-liṅgāni sāyaṃ prātaḥ paṭhen-naraḥ",
+          "words": [
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "jyotirliṅgāni",
+              "parts": [
+                "jyotiḥ",
+                "liṅgāni"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before l becomes r"
+              ],
+              "meaning": "liṅgas of light",
+              "confidence": "high"
+            },
+            {
+              "form": "sāyam",
+              "parts": [
+                "sāyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the evening",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "may recite",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before n becomes n",
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saptajanmakṛtaṃ pāpaṃ smaraṇena vinaśyati",
+          "easy": "sapta-janma-kṛtaṃ pāpaṃ smaraṇena vinaśyati",
+          "words": [
+            {
+              "form": "saptajanmakṛtam",
+              "parts": [
+                "sapta",
+                "janma",
+                "kṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "done in seven births",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "smaraṇena",
+              "parts": [
+                "smaraṇena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "by remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "vinaśyati",
+              "parts": [
+                "vinaśyati"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is lost",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites these liṅgas of light, evening and morning, loses the wrongs of seven births by remembering them.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

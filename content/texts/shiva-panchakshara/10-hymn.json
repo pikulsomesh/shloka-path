@@ -1,0 +1,892 @@
+{
+  "section": "hymn",
+  "title": "Śiva Pañcākṣara Stotram",
+  "verses": [
+    {
+      "id": "shiva-panchakshara-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "indravajra",
+      "lines": [
+        {
+          "printed": "nāgendrahārāya trilocanāya bhasmāṅgarāgāya maheśvarāya",
+          "easy": "nāgendra-hārāya trilo-canāya bhasmāṅga-rāgāya mahe-śvarāya",
+          "words": [
+            {
+              "form": "nāgendrahārāya",
+              "parts": [
+                "nāga",
+                "indra",
+                "hārāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "to him whose garland is the king of snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "trilocanāya",
+              "parts": [
+                "trilocanāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "three-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "bhasmāṅgarāgāya",
+              "parts": [
+                "bhasma",
+                "aṅga",
+                "rāgāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose body paint is ash",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvarāya",
+              "parts": [
+                "mahā",
+                "īśvarāya"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "to the great lord",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "nāgendrahārāya vilocanāya bhasmāṅgarāgāya maheśvarāya",
+              "source": "Śaṅkara's Works, Vani Vilas edition (Wikisource, revision 397957)",
+              "note": "\"with wide eyes\" or \"with uncommon eyes\""
+            }
+          ]
+        },
+        {
+          "printed": "nityāya śuddhāya digambarāya tasmai nakārāya namaḥ śivāya",
+          "easy": "nityāya śuddhāya digam-barāya tasmai na-kārāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "nityāya",
+              "parts": [
+                "nityāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "eternal",
+              "confidence": "high"
+            },
+            {
+              "form": "śuddhāya",
+              "parts": [
+                "śuddhāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "pure",
+              "confidence": "high"
+            },
+            {
+              "form": "digambarāya",
+              "parts": [
+                "dik",
+                "ambarāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "k before a becomes g"
+              ],
+              "meaning": "whose clothing is the directions",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "nakārāya",
+              "parts": [
+                "na",
+                "kārāya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the syllable \"na\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His garland is the king of snakes, and he has three eyes. He is smeared with ash, the great lord, eternal, pure, clothed in the directions. To him, the syllable \"na\", to Śiva I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-panchakshara-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "mandākinīsalilacandanacarcitāya",
+          "easy": "mandākinī-salila-candana-carcitāya",
+          "words": [
+            {
+              "form": "mandākinīsalilacandanacarcitāya",
+              "parts": [
+                "mandākinī",
+                "salila",
+                "candana",
+                "carcitāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who is anointed with the Gaṅgā's water and sandal",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nandīśvarapramathanāthamaheśvarāya",
+          "easy": "nandīśvara-pramatha-nāthama-heśvarāya",
+          "words": [
+            {
+              "form": "nandīśvarapramathanāthamaheśvarāya",
+              "parts": [
+                "nandi",
+                "īśvara",
+                "pramatha",
+                "nātha",
+                "mahā",
+                "īśvarāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + ī becomes ī",
+                "ā + ī becomes e"
+              ],
+              "meaning": "to the great lord of Nandi and the leaders of the Pramathas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mandārapuṣpabahupuṣpasupūjitāya",
+          "easy": "mandāra-puṣpa-bahu-puṣpa-supū-jitāya",
+          "words": [
+            {
+              "form": "mandārapuṣpabahupuṣpasupūjitāya",
+              "parts": [
+                "mandāra",
+                "puṣpa",
+                "bahu",
+                "puṣpa",
+                "supūjitāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who is well worshipped with mandāra and many other flowers",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "mandāramukhyabahupuṣpasupūjitāya",
+              "source": "Śaṅkara's Works, Vani Vilas edition (Wikisource, revision 397957)",
+              "note": "\"with many flowers, first of all the mandāra\""
+            }
+          ]
+        },
+        {
+          "printed": "tasmai makārāya namaḥ śivāya",
+          "easy": "tasmai ma-kārāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "makārāya",
+              "parts": [
+                "ma",
+                "kārāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the syllable \"ma\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "tasmai makāramahitāya namaḥ śivāya",
+              "source": "Śaṅkara's Works, Vani Vilas edition (Wikisource, revision 397957)",
+              "note": "\"honoured by the syllable ma\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "The last quarter has 11 syllables in this wording. The Vani Vilas edition has 14 (makāramahitāya).",
+      "meaning": "He is anointed with the water of the Mandākinī and with sandal. He is the great lord of Nandi and of the Pramathas, and he is well worshipped with mandāra flowers and many others. To him, the syllable \"ma\", to Śiva I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-panchakshara-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "śivāya gaurīvadanābjavṛndasūryāya dakṣādhvaranāśakāya",
+          "easy": "śivāya gaurī-vadanābja-vṛnda-sūryāya dakṣādhvara-nāśakāya",
+          "words": [
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "gaurīvadanābjavṛndasūryāya",
+              "parts": [
+                "gaurī",
+                "vadana",
+                "abja",
+                "vṛnda",
+                "sūryāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the sun to the lotuses of Gaurī's face",
+              "confidence": "high"
+            },
+            {
+              "form": "dakṣādhvaranāśakāya",
+              "parts": [
+                "dakṣa",
+                "adhvara",
+                "nāśakāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who destroyed Dakṣa's sacrifice",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīnīlakaṇṭhāya vṛṣadhvajāya tasmai śikārāya namaḥ śivāya",
+          "easy": "śrīnīla-kaṇṭhāya vṛṣa-dhvajāya tasmai śi-kārāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "śrīnīlakaṇṭhāya",
+              "parts": [
+                "śrī",
+                "nīla",
+                "kaṇṭhāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose throat is blue",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣadhvajāya",
+              "parts": [
+                "vṛṣa",
+                "dhvajāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose banner bears the bull",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śikārāya",
+              "parts": [
+                "śi",
+                "kārāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the syllable \"śi\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the kind one, the sun that opens the lotus of Gaurī's face. He destroyed Dakṣa's sacrifice. His throat is blue, and the bull is on his banner. To him, the syllable \"śi\", to Śiva I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-panchakshara-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "vasiṣṭhakumbhodbhavagautamāryamunīndradevārcitaśekharāya",
+          "easy": "vasiṣṭha-kumbhodbhava-gautamārya-munīndra-devārcita-śekharāya",
+          "words": [
+            {
+              "form": "vasiṣṭhakumbhodbhavagautamāryamunīndradevārcitaśekharāya",
+              "parts": [
+                "vasiṣṭha",
+                "kumbha",
+                "udbhava",
+                "gautama",
+                "ārya",
+                "muni",
+                "indra",
+                "deva",
+                "arcita",
+                "śekharāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + ā becomes ā",
+                "i + i becomes ī",
+                "a + a becomes ā"
+              ],
+              "meaning": "to him whose crown is worshipped by Vasiṣṭha, Agastya, noble Gautama, great sages and gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candrārkavaiśvānaralocanāya tasmai vakārāya namaḥ śivāya",
+          "easy": "candrārka-vaiśvānara-locanāya tasmai va-kārāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "candrārkavaiśvānaralocanāya",
+              "parts": [
+                "candra",
+                "arka",
+                "vaiśvānara",
+                "locanāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose eyes are the moon, the sun and fire",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "vakārāya",
+              "parts": [
+                "va",
+                "kārāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the syllable \"va\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Vasiṣṭha, Agastya, noble Gautama, the great sages and the gods worship his crown. The moon, the sun and fire are his eyes. To him, the syllable \"va\", to Śiva I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-panchakshara-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "yakṣasvarūpāya jaṭādharāya pinākahastāya sanātanāya",
+          "easy": "yakṣa-svarūpāya jaṭā-dharāya pināka-hastāya sanā-tanāya",
+          "words": [
+            {
+              "form": "yakṣasvarūpāya",
+              "parts": [
+                "yakṣa",
+                "svarūpāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has the form of a Yakṣa",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭādharāya",
+              "parts": [
+                "jaṭā",
+                "dharāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who wears matted hair",
+              "confidence": "high"
+            },
+            {
+              "form": "pinākahastāya",
+              "parts": [
+                "pināka",
+                "hastāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who holds the Pināka bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sanātanāya",
+              "parts": [
+                "sanātanāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "everlasting",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "divyāya devāya digambarāya tasmai yakārāya namaḥ śivāya",
+          "easy": "divyāya devāya digam-barāya tasmai ya-kārāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "divyāya",
+              "parts": [
+                "divyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "divine",
+              "confidence": "high"
+            },
+            {
+              "form": "devāya",
+              "parts": [
+                "devāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "digambarāya",
+              "parts": [
+                "dik",
+                "ambarāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "k before a becomes g"
+              ],
+              "meaning": "whose clothing is the directions",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "yakārāya",
+              "parts": [
+                "ya",
+                "kārāya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the syllable \"ya\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He takes the form of a Yakṣa and wears matted hair. The Pināka bow is in his hand. He is everlasting, divine, the shining one, clothed in the directions. To him, the syllable \"ya\", to Śiva I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-panchakshara-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "pañcākṣaramidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau",
+          "easy": "pañcākṣara-midaṃ puṇyaṃ yaḥ paṭhecchiva-sannidhau",
+          "words": [
+            {
+              "form": "pañcākṣaram",
+              "parts": [
+                "pañca",
+                "akṣaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the five syllables",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "śivasannidhau",
+              "parts": [
+                "śiva",
+                "sannidhau"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + ś becomes cch",
+              "meaning": "near Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śivalokamavāpnoti śivena saha modate",
+          "easy": "śiva-lokama-vāpnoti śivena saha modate",
+          "words": [
+            {
+              "form": "śivalokam",
+              "parts": [
+                "śiva",
+                "lokam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śiva's world",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnoti",
+              "parts": [
+                "avāpnoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "śivena",
+              "parts": [
+                "śivena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "together with",
+              "confidence": "high"
+            },
+            {
+              "form": "modate",
+              "parts": [
+                "modate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "rejoices",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites these holy five syllables near Śiva reaches Śiva's world and rejoices together with him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

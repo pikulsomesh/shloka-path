@@ -13,11 +13,11 @@ const tried = (...after: string[]) => joinStates(said(...after))
 const nobody = () => false
 
 describe('the joins between verses', () => {
-  test('every text has some, and every last line belongs to one verse only', () => {
+  test('every text has some, and the lines shown end one verse only, also with a refrain', () => {
     for (const text of texts) {
       const joins = joinsOf(text.id)
       expect(joins.length, text.id).toBeGreaterThan(0)
-      const ends = joins.map(({ from }) => from.lines.at(-1)!.printed)
+      const ends = joins.map(({ from, start }) => from.lines.slice(start).map(({ printed }) => printed).join(' '))
       expect(new Set(ends).size, text.id).toBe(ends.length)
     }
   })
