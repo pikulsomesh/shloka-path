@@ -36,7 +36,6 @@ const pages = [
   'names/commentaries',
   'offering',
   'offering/say',
-  'name/1',
   'stories',
   'stories/fish',
 ]
