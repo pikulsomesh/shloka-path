@@ -121,7 +121,7 @@ test('Control and K goes to the search field from any page', async ({ page }) =>
 
 test('a printed page is dark on white and holds only the text', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('radio', { name: 'Night' }).check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
   await page.goto('./#/read')
   await page.emulateMedia({ media: 'print' })
   await expect(page.locator('#vsn-names-1')).toBeVisible()
@@ -130,8 +130,37 @@ test('a printed page is dark on white and holds only the text', async ({ page })
   await expect(page.locator('#vsn-names-1 .line').first()).toHaveCSS('color', 'rgb(51, 32, 26)')
 })
 
+test('one tap on any page switches between light and dark, and the choice is kept', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.goto('./#/read')
+  const paper = page.locator('body')
+  await expect(paper).toHaveCSS('background-color', 'rgb(255, 248, 241)')
+  // Until something is chosen, the app and the button follow the device.
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await expect(paper).toHaveCSS('background-color', 'rgb(26, 17, 13)')
+  await page.getByRole('button', { name: 'Light colours' }).click()
+  await expect(paper).toHaveCSS('background-color', 'rgb(255, 248, 241)')
+  await expect(page.locator('meta[name=theme-color]').last()).toHaveAttribute('content', '#fff8f1')
+  await page.getByRole('button', { name: 'Dark colours' }).click()
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.goto('./#/settings')
+  await page.reload()
+  await expect(paper).toHaveCSS('background-color', 'rgb(26, 17, 13)')
+  await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked()
+  await page.getByRole('radio', { name: 'Same as device' }).check()
+  await expect(paper).toHaveCSS('background-color', 'rgb(255, 248, 241)')
+})
+
+test('a dark app is dark before it has loaded', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', '{"theme":"dark"}'))
+  await page.route('**/*.js', (route) => route.abort())
+  await page.goto('./')
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(26, 17, 13)')
+})
+
 test('the title bar follows the chosen colours', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('radio', { name: 'Night' }).check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
   await expect(page.locator('meta[name=theme-color]').first()).toHaveAttribute('content', '#1a110d')
 })

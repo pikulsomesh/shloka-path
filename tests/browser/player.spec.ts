@@ -211,8 +211,32 @@ test('learning by ear asks for each half line twice, then the lines together, al
   await openChoices(page)
   await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
   await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
+  // Notes when the chanting itself is heard, not the silence that plays while it is made ready.
+  await page.evaluate(() => {
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      Object.assign(window, { sound: this })
+      if (!this.loop) this.addEventListener('timeupdate', () => { if (this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
+      return play.call(this)
+    }
+  })
+  /** Says what the sound was doing when the test fails, because the pictures cannot be opened everywhere. */
+  const tell = async (error: unknown) => {
+    console.log('Learning by ear:', await page.evaluate(() => {
+      const { sound } = window as unknown as { sound?: HTMLAudioElement }
+      const text = document.querySelector('.stage')?.textContent?.replace(/\s+/g, ' ')
+      return JSON.stringify({ text, button: document.querySelector('.play button.main')?.getAttribute('aria-label'), time: sound?.currentTime, duration: sound?.duration, paused: sound?.paused, ended: sound?.ended, rate: sound?.playbackRate, ready: sound?.readyState, network: sound?.networkState, error: sound?.error?.message, buffered: sound?.buffered.length ? sound.buffered.end(0) : 0 })
+    }))
+    throw error
+  }
+  const tapped = await page.evaluate(() => performance.now())
   await page.getByRole('button', { name: 'Play', exact: true }).click()
-  await expect(page.getByText('Your turn. Say the first half twice.')).toBeVisible({ timeout: 20_000 }) // The half line is chanted at its real speed first.
+  await expect(page.locator('html')).toHaveAttribute('data-heard', /\d/, { timeout: 10_000 }).catch(tell)
+  const waited = Number(await page.locator('html').getAttribute('data-heard')) - tapped
+  test.info().annotations.push({ type: 'time from the tap to the chanting', description: `${Math.round(waited)} ms` })
+  console.log(`Learning by ear: ${Math.round(waited)} ms from the tap to the chanting`)
+  // The half line is chanted at its real speed first.
+  await expect(page.getByText('Your turn. Say the first half twice.')).toBeVisible({ timeout: 20_000 }).catch(tell)
   await page.goto('./#/drive')
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText(/learning by ear/i)).toBeVisible()
