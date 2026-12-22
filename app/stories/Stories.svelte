@@ -1,7 +1,11 @@
 <script lang="ts">
+  import Meaning from '../meanings/Meaning.svelte'
+  import { storySource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import { show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
   import { loadStories, type StoryFile } from './stories'
+  import { titleOf } from './title'
 
   /** Nothing for the list, or the id of a story. */
   let { rest }: { rest: string[] } = $props()
@@ -35,10 +39,11 @@
   <p>The stories could not be loaded. Check your connection, then open this page again.</p>
 {:else if story}
   <article>
-    <h1 lang="en">{story.title}</h1>
+    <h1><Meaning source={storySource(story.id, 'title')} english={story.title} /></h1>
     {@render label()}
-    {#each story.text as paragraph, i (i)}<p lang="en">{paragraph}</p>{/each}
-    {#if story.note}<p class="note" lang="en">{story.note}</p>{/if}
+    {#each story.text as paragraph, i (i)}<p><Meaning source={storySource(story.id, i + 1)} english={paragraph} /></p>{/each}
+    <TranslationNote of={story.text.map((paragraph, i) => [storySource(story.id, i + 1), paragraph])} />
+    {#if story.note}<p class="note"><Meaning source={storySource(story.id, 'note')} english={story.note} /></p>{/if}
     <p class="quiet">
       Source: {story.source.work}. {story.source.place}.{#if story.source.translation}{' '}The English translation used: {story.source.translation}.{/if}
     </p>
@@ -49,7 +54,7 @@
       {/each}
     </ul>
   </article>
-  {#if next}<p class="next"><a href="#/stories/{next.id}">Next story: {next.title}</a></p>{/if}
+  {#if next}<p class="next"><a href="#/stories/{next.id}">Next story: {titleOf(next)}</a></p>{/if}
 {:else}
   <h1>Stories behind the names</h1>
   {#if file && rest[0]}
@@ -60,7 +65,7 @@
     <ul>
       {#each file.stories as { id, title, names: own } (id)}
         <li>
-          <a href="#/stories/{id}"><strong lang="en">{title}</strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
+          <a href="#/stories/{id}"><strong><Meaning source={storySource(id, 'title')} english={title} /></strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
         </li>
       {/each}
     </ul>

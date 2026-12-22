@@ -115,7 +115,7 @@
   />
 {/if}
 
-<p><a class="other" href="#/offering">Say the thousand names, one by one</a></p>
+<p><a class="other" href="#/offering">Say the thousand names, one by one</a><br /><a class="other" href="#/japa/sit">Sit in silence with a meditation verse</a></p>
 
 <h2>Repeat something else</h2>
 <Search label="Find a name or a line" address={(hit) => `#/japa/${keyOf(hit)}`} />

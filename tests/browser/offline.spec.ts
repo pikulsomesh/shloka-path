@@ -297,6 +297,20 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
   })
 })
 
+test('all the chanting can be saved, and then plays without a connection', async ({ page, context }) => {
+  test.setTimeout(90_000)
+  await page.goto('./')
+  await saved(page)
+  await page.goto('./#/settings')
+  await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
+  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
+  await context.setOffline(true)
+  await page.goto('./#/listen/vsn-names-50')
+  await page.reload()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.locator('.heard')).toHaveCount(1)
+})
+
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
   test.slow()
   const kept = () =>

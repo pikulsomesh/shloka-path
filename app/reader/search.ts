@@ -74,15 +74,15 @@ const skeleton = (key: string): string => key.replace(/ks/g, 'k').replace(/a/g, 
  * Tamil writes k, kh, g and gh with one letter, and often uses ச for ś, s and j. People also add vowels between
  * consonants, as in கிருஷ்ணன். So Tamil is compared in rows of sounds, first with the vowels and then without.
  */
-const tamilKey = (text: string, vocalicR = 'ri'): string =>
+export const tamilKey = (text: string, vocalicR = 'ri'): string =>
   looseKey(spell(text).replace(/[cjśṣ]h?/g, 's').replace(/g/g, 'k').replace(/ḍ/g, 'ṭ').replace(/d/g, 't').replace(/b/g, 'p'), vocalicR)
 const consonants = (key: string): string => key.replace(/[aeiou]/g, '')
-const TAMIL = /\p{Script=Tamil}/u
+export const TAMIL = /\p{Script=Tamil}/u
 
 const LEAST = 2
 
 /** Keys to try together. More typing, or the next word, can change how a word ends. */
-function typedKeys(text: string, key = looseKey(text)): string[] {
+export function typedKeys(text: string, key = looseKey(text)): string[] {
   const keys = [key]
   if (key.endsWith('m')) keys.push(key.slice(0, -1) + 'n')
   if (key.endsWith('h')) keys.push(key.slice(0, -1))
@@ -92,7 +92,7 @@ function typedKeys(text: string, key = looseKey(text)): string[] {
 }
 
 /** Without the endings that are added in speech or in other languages: keshavan, vaikuntham. */
-function trimmedKeys(keys: string[]): string[] {
+export function trimmedKeys(keys: string[]): string[] {
   return keys
     .map((key) => key.replace(/a[nm]?$/, ''))
     .filter((key, i) => key !== keys[i] && key.length >= 4)
@@ -143,13 +143,16 @@ export function buildIndex(verses: SearchableVerse[]): SearchIndex {
   return [...names, ...lines]
 }
 
-/** Reads "43", "verse 43", "shloka no. 43", "name 998", "#998", and the same in Devanagari. */
-function readNumber(query: string): { number: number; only?: Hit['kind'] } | null {
-  // The digits of each Indian script stand in the same place in its own block of 128 letters.
-  const text = query.trim().toLowerCase().replace(/[\u0900-\u0d7f]/g, (letter) => {
+/** Digits of any Indian script as 0 to 9. They stand in the same place in each script's own block of 128 letters. */
+export const plainDigits = (text: string): string =>
+  text.replace(/[\u0900-\u0d7f]/g, (letter) => {
     const digit = (letter.charCodeAt(0) % 0x80) - 0x66
     return digit >= 0 && digit <= 9 ? String(digit) : letter
   })
+
+/** Reads "43", "verse 43", "shloka no. 43", "name 998", "#998", and the same in Devanagari. */
+function readNumber(query: string): { number: number; only?: Hit['kind'] } | null {
+  const text = plainDigits(query.trim().toLowerCase())
   const match = /^(?:(#|[\p{L}\p{M}]+)\.?\s*)?(?:(?:no|number)\b\.?\s*)?(\d{1,4})\.?$/u.exec(text)
   if (!match) return null
   const [, label, digits] = match
@@ -207,30 +210,46 @@ function rankWords(meaning: string[], words: string[]): number {
   return words.every((word) => word.length > 2 && own.some((each) => each.startsWith(singular(word)))) ? 5 : Infinity
 }
 
+export interface Scored<T> {
+  hit: T
+  /** Lower is better. Below 2, the whole word is the same. */
+  score: number
+}
+
+export interface Ranked {
+  found: Scored<Hit>[]
+  /** Nothing matched as it was typed, so these only come near it. */
+  loosely?: boolean
+  /** A verse or a name was asked for by its number. */
+  byNumber?: boolean
+}
+
+export function search(index: SearchIndex, query: string, limit = 40, reading = ''): Result {
+  const { found } = rank(index, query, reading)
+  return { hits: found.slice(0, limit).map(({ hit }) => hit), total: found.length }
+}
+
 /**
  * The best matches first. Where two match equally well, the text being read comes before other texts, and a name before
  * a verse line.
  */
-export function search(index: SearchIndex, query: string, limit = 40, reading = ''): Result {
+export function rank(index: SearchIndex, query: string, reading = ''): Ranked {
   const number = readNumber(query)
-  if (number) {
-    const hits = jump(index, number, reading)
-    return { hits: hits.slice(0, limit), total: hits.length }
-  }
+  if (number) return { found: jump(index, number, reading).map((hit) => ({ hit, score: 0 })), byNumber: true }
 
   const keys = typedKeys(query)
-  if (keys.length === 0) return { hits: [], total: 0 }
+  if (keys.length === 0) return { found: [] }
   const near = nearKey(query)
   const exact = exactKey(query)
   const meant = meaningWords(query)
   const apart = query.trim().split(/[\s-]+/).map((word) => typedKeys(word))
 
-  const collect = (rank: (entry: Entry) => number): Result | null => {
+  const collect = (rank: (entry: Entry) => number, loosely = true): Ranked | null => {
     const found = index
       .map((entry) => ({ hit: entry.hit, score: rank(entry) + (entry.hit.kind === 'verse' ? 0.1 : 0) + (entry.hit.text === reading ? 0 : 0.01) }))
       .filter(({ score }) => score < Infinity)
       .sort((a, b) => a.score - b.score)
-    return found.length > 0 ? { hits: found.slice(0, limit).map(({ hit }) => hit), total: found.length } : null
+    return found.length > 0 ? { found, loosely } : null
   }
 
   const trimmed = trimmedKeys(keys)
@@ -243,18 +262,18 @@ export function search(index: SearchIndex, query: string, limit = 40, reading = 
     const best = (entry: Entry, parts: string[], change = (key: string) => key) =>
       Math.min(...rows(entry).map((row) => rankPlace(change(row), parts)))
     return (
-      collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), best(entry, inRows) + 0.5)) ??
-      collect((entry) => best(entry, bones, consonants)) ?? { hits: [], total: 0 }
+      collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), best(entry, inRows) + 0.5), false) ??
+      collect((entry) => best(entry, bones, consonants)) ?? { found: [] }
     )
   }
   const bare = keys.map(skeleton).filter((key) => key.length >= 4)
   return (
-    collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), rankMeaning(entry, meant))) ??
+    collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), rankMeaning(entry, meant)), false) ??
     // Words typed apart may be joined, with changed sounds, in the line.
     (apart.length > 1
       ? collect(({ loose }) => (apart.every((word) => word.some((key) => loose.some((own) => own.includes(key)))) ? 1 : Infinity))
       : null) ??
     collect((entry) => rankSanskrit(entry, trimmed, near, exact)) ??
-    collect(({ loose }) => Math.min(...loose.map((own) => rankPlace(skeleton(own), bare)))) ?? { hits: [], total: 0 }
+    collect(({ loose }) => Math.min(...loose.map((own) => rankPlace(skeleton(own), bare)))) ?? { found: [] }
   )
 }

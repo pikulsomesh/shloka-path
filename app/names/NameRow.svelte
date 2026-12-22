@@ -2,15 +2,16 @@
   import type { Name } from '../../content/types'
   import { pluginPages } from '../lib/plugins'
   import { show } from '../lib/settings.svelte'
+  import { pageOfName, textIdOf } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
   import { t } from '../lib/labels'
 
   let { name, note }: { name: Name; note?: string } = $props()
 
-  const verse = $derived(`#/read/vsn-names-${name.verse}/${name.n}`)
+  const verse = $derived(`#/read/${textIdOf(name)}-names-${name.verse}/${name.n}`)
   /** The name's own page, or its place in the verse in an app without that page. */
-  const page = $derived(pluginPages.some(({ route }) => route === 'name') ? `#/name/${name.n}` : verse)
+  const page = $derived(pluginPages.some(({ route }) => route === 'name') ? pageOfName(name) : verse)
 </script>
 
 <li>

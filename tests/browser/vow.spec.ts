@@ -5,7 +5,7 @@ const noSideways = async (page: import('@playwright/test').Page) =>
 
 test('a vow of daily parts survives a missed day and ends on the last verse', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-12-28T09:00:00') })
-  await page.goto('./#/ekadashi')
+  await page.goto('./#/read')
   await page.getByRole('link', { name: 'A reading vow' }).click()
   await page.getByRole('combobox', { name: 'Text' }).selectOption({ label: 'Śrī Pañcāyudha Stotram' })
   await page.getByLabel('Number of days').fill('99')
@@ -73,4 +73,56 @@ test('a vow can be stopped, and a second tab hears of it', async ({ page, contex
   await page.getByRole('button', { name: 'Stop the vow' }).click()
   await expect(page.getByRole('button', { name: 'Begin' })).toBeVisible()
   await expect(other.getByRole('button', { name: 'Begin' })).toBeVisible()
+})
+
+test('a reading is shared out, and each link opens its own verses', async ({ page, browser }) => {
+  // The phone's own share sheet and the clipboard are replaced, so that the test sees what is handed over.
+  await page.addInitScript(() => {
+    const handed: string[] = []
+    Object.assign(window, { handed })
+    navigator.share = async (data) => { handed.push(`${data!.text}\n${data!.url}`) }
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text: string) => { handed.push(text) } } })
+  })
+  await page.goto('./#/vow')
+  await page.getByRole('link', { name: 'Share out a reading in your family' }).click()
+  await page.getByRole('combobox', { name: 'Text' }).selectOption({ label: 'Śrī Pañcāyudha Stotram' })
+  await page.getByLabel('Number of people').fill('9')
+  await expect(page.getByText('Choose a whole number from 2 to 8.')).toBeVisible()
+  await page.getByLabel('Number of people').fill('3')
+  await expect(page.getByRole('listitem')).toHaveCount(3)
+  await noSideways(page)
+  await page.reload()
+  await expect(page.getByLabel('Number of people')).toHaveValue('3')
+
+  let verses = 0
+  for (const part of [1, 2, 3]) {
+    await page.getByRole('button', { name: `Share part ${part}`, exact: true }).click()
+    await expect.poll(() => page.evaluate(() => (window as unknown as { handed: string[] }).handed.length)).toBe(part)
+    const message = await page.evaluate(() => (window as unknown as { handed: string[] }).handed.at(-1)!)
+    expect(message).toMatch(/^Your part of our reading of Śrī Pañcāyudha Stotram: /)
+    const link = message.split('\n')[1]!
+    expect(link).toMatch(/#\/vow\/part\/[a-z0-9-]+\/[a-z0-9-]+$/)
+
+    // Somebody else, who has never opened the app.
+    const other = await browser.newContext()
+    const theirs = await other.newPage()
+    await theirs.goto(link)
+    await expect(theirs.getByRole('heading', { level: 1, name: 'Śrī Pañcāyudha Stotram' })).toBeVisible()
+    verses += await theirs.getByRole('article').count()
+    if (part === 1) {
+      await theirs.getByRole('button', { name: 'I have read this' }).click()
+      await expect(theirs.getByText('Your part is read.')).toBeVisible()
+      await theirs.getByRole('link', { name: 'Close' }).click()
+      await expect(theirs.getByTestId('streak')).toContainText('1 day of practice')
+    }
+    await other.close()
+  }
+  expect(verses).toBe(8)
+})
+
+test('a damaged link to a part says so', async ({ page }) => {
+  await page.goto('./#/vow/part/vsn-names-1')
+  await expect(page.getByText('This link does not lead to any verses.')).toBeVisible()
+  await page.getByRole('main').getByRole('link', { name: 'Read' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Viṣṇu Sahasranāma' })).toBeVisible()
 })

@@ -3,7 +3,7 @@
   import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import { meaningOfName } from '../lib/meanings'
-  import { commentaryOn, nameOf, names } from '../lib/text'
+  import { commentaryOn, nameOf, pageOfName, textIdOf } from '../lib/text'
   import { languages } from '../meanings/languages'
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource, otherSource, sourceOf } from '../meanings/sources'
@@ -38,11 +38,11 @@
     {#await settings.depth !== 'short' && meaningOfName(name) then more}
       {#if more && more.explanation}<p><Meaning source={nameSource(name, 'explanation')} english={more.explanation} /></p>{/if}
       {#if more && more.uncertain}<p class="doubt"><Meaning source={nameSource(name, 'uncertain')} english={more.uncertain} /></p>{/if}
-      {#if more && more.explanation}<p class="source"><MeaningLabel id="sense/vsn/{name.n}" meaning={more} /></p>{/if}
+      {#if more && more.explanation}<p class="source"><MeaningLabel id="sense/{textIdOf(name)}/{name.n}" meaning={more} /></p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then open the name again.</p>
     {/await}
-    {#if !page && names[name.n - 1] === name}<p><a class="open" href="#/name/{name.n}">Open this name</a></p>{/if}
+    {#if !page}<p><a class="open" href={pageOfName(name)}>Open this name</a></p>{/if}
   {:else if word.meaning}
     <p class="meaning"><WordMeaning {word} /></p>
   {/if}

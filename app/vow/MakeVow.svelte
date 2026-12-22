@@ -53,7 +53,7 @@
   }
 </script>
 
-<p class="back"><a href="#/ekadashi">Ekadashi</a></p>
+<p class="back"><a href="#/read">Read</a></p>
 <h1>A reading vow</h1>
 <p>Choose a text and how long to stay with it. If you miss a day, the rest simply moves along.</p>
 
@@ -99,8 +99,10 @@
   <button class="progress-button main" disabled={busy || !valid}>Begin</button>
   {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
 </form>
+<p><a class="family" href="#/vow/family">Share out a reading in your family</a></p>
 
 <style>
+  .family { line-height: 2.75rem; }
   .back { margin: 0 0 0.25rem; }
   form { display: grid; gap: 1.5rem; justify-items: start; max-width: 40rem; margin-top: 1.5rem; }
   label { display: grid; gap: 0.4rem; width: 100%; }

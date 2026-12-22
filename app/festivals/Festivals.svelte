@@ -12,9 +12,10 @@
   import Observed from './Observed.svelte'
   import ToRead from './ToRead.svelte'
   import { t } from '../lib/labels'
+  import { holdInView } from '../lib/scroll'
 
-  /** Nothing follows this page's address. */
-  let {}: { rest: string[] } = $props()
+  /** Nothing, or a festival to open at. */
+  let { rest }: { rest: string[] } = $props()
 
   const day = currentDay()
   const city = $derived(chosen.place)
@@ -25,6 +26,15 @@
   )
   let message = $state('')
 
+  // Once, because the dates can arrive after the page has opened.
+  let opened = ''
+  $effect(() => {
+    const [id = ''] = rest
+    if (id === opened || !next.some((festival) => festival.id === id)) return
+    opened = id
+    void holdInView(document.getElementById(id)!)
+  })
+
   function add() {
     const file = `festivals-${plain(city.name).replaceAll(' ', '-')}.ics`
     const year = upcoming.filter((festival) => daysBetween(day.value, firstDay(festival)) <= 365)
@@ -33,6 +43,7 @@
   }
 </script>
 
+<p><a class="back" href="#/ekadashi">Ekadashi days</a></p>
 <h1>Festival days</h1>
 <p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
@@ -75,11 +86,17 @@
     two possible days. Smarta days go by the lunar day at midday, sunset or midnight, depending
     on the festival. Vaishnava days go by the lunar day at sunrise.
   </p>
+  <p>
+    The birth days of Rāmānuja, Nammāḻvār and Āṇḍāl go by the moon’s star at sunrise, in a month of the sun. If the star
+    comes twice in that month, the later day is given. They agree with published calendars for twelve places, for some years
+    from 2020 to 2030. We do not give Śrī Jayantī by the star Rohiṇī, because temples follow different rules for it.
+  </p>
   <p>The descriptions and the choice of readings were written by Claude and are not checked by a person yet.</p>
   <p><a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
 </details>
 
 <style>
+  .back { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
   .city a { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }

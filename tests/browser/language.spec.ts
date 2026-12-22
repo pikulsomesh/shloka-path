@@ -105,6 +105,6 @@ test.describe('with a browser that asks for Hindi', () => {
 test('search finds a verse by a Hindi word, and says so in Hindi', async ({ page }) => {
   await start(page, { meanings: 'hi', menus: 'on' })
   await page.goto('./#/read/text/vsn')
-  await page.getByLabel('श्लोक, नाम या अर्थ खोजें').fill('जगत')
+  await page.getByLabel('ग्रंथ, श्लोक, कथा या पन्ना खोजें').fill('जगत')
   await expect(page.getByRole('status').filter({ hasText: /मिले|मिला/ })).toBeVisible()
 })

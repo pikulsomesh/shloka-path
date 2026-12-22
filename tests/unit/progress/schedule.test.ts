@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { addDays } from '../../../app/progress/days'
 import { emptyProgress, mergeProgress, type Rating, type SavedEvent } from '../../../app/progress/format'
-import { dueVerses, dueWords, intervals, reviewStates, verseStates } from '../../../app/progress/schedule'
+import { dueJoins, dueVerses, dueWords, intervals, joinStates, reviewStates, verseStates } from '../../../app/progress/schedule'
 
 const start = '2026-12-01'
 const word = 'vsn-names-1/0/1'
@@ -152,5 +152,33 @@ describe('when a verse comes back to be recited again', () => {
     const events = [recite(1, 'easy', 'v2'), recite(0, 'easy', 'v3'), recite(5, 'easy', 'v4'), mark(0, word)]
     expect(dueVerses(events, addDays(start, 4))).toEqual(['v3', 'v2'])
     expect(dueWords(events, addDays(start, 4))).toEqual([word])
+  })
+})
+
+describe('when a join between two verses comes back', () => {
+  const join = (offset: number, rating: Rating, after = 'v1'): SavedEvent => ({ ...base(offset), kind: 'join', after, rating })
+  const joinState = (...events: SavedEvent[]) => joinStates(events).get('v1')
+
+  test('a weak one the next day, and one that was easy at once after 3 days', () => {
+    expect(joinState(join(0, 'missed'))).toEqual(at(0, 1))
+    expect(joinState(join(0, 'shaky'))).toEqual(at(0, 1))
+    expect(joinState(join(0, 'easy'))).toEqual(at(1, 3))
+  })
+
+  test('getting it right on the same day does not take a missed one off the list', () => {
+    expect(joinState(join(0, 'missed'), join(0, 'easy'))).toEqual(at(0, 1))
+  })
+
+  test('it moves on when it is easy, starts again when it is missed, and ends after the last wait', () => {
+    expect(joinState(join(0, 'easy'), join(3, 'easy'))).toEqual(at(2, 10))
+    expect(joinState(join(0, 'easy'), join(3, 'missed'))).toEqual(at(0, 4))
+    expect(joinState(join(0, 'easy'), join(3, 'easy'), join(10, 'easy'), join(24, 'easy'), join(54, 'easy'))).toEqual({ stage: 5, due: null })
+  })
+
+  test('the longest overdue comes first, and verses and words are not touched', () => {
+    const events = [join(1, 'missed', 'v2'), join(0, 'missed', 'v3'), join(3, 'easy', 'v4')]
+    expect(dueJoins(events, addDays(start, 2))).toEqual(['v3', 'v2'])
+    expect(dueVerses(events, addDays(start, 9))).toEqual([])
+    expect(dueWords(events, addDays(start, 9))).toEqual([])
   })
 })

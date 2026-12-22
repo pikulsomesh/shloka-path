@@ -1,5 +1,5 @@
 import type { Meaning, Meanings, Name, Verse } from '../../content/types'
-import { findVerse, names } from './text'
+import { findVerse, textIdOf } from './text'
 
 // One file for each text, fetched the first time it is needed.
 const files = import.meta.glob<Meanings>('../../content/meanings/en/*.json', { import: 'default' })
@@ -19,9 +19,9 @@ export async function meaningsOf(textId: string): Promise<Meanings> {
   }
 }
 
-/** The longer meaning of one name. Only the Viṣṇu Sahasranāma explains its names one by one so far. */
+/** The longer meaning of one name, in whichever text it is numbered. */
 export const meaningOfName = async (name: Name): Promise<Meaning | undefined> =>
-  names[name.n - 1] === name ? (await meaningsOf('vsn')).names?.[name.n] : undefined
+  (await meaningsOf(textIdOf(name))).names?.[name.n]
 
 /** The longer meaning of a verse. */
 export async function meaningOfVerse(verse: Verse): Promise<Meaning | undefined> {

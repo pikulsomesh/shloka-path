@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import Features from './Features.svelte'
   import { install } from './install.svelte'
   import InstallSteps from './InstallSteps.svelte'
   import Keys from './Keys.svelte'
@@ -11,6 +12,7 @@
   let { rest }: { rest: string[] } = $props()
 
   const sections = [
+    { id: 'features', title: 'What you can do here' },
     { id: 'marks', title: 'Reading the marks' },
     { id: 'letters', title: 'Saying the letters' },
     { id: 'scripts', title: 'Reading in other scripts' },
@@ -42,7 +44,9 @@
 {#each sections as { id, title } (id)}
   <section id="help-{id}" aria-labelledby="help-{id}-title">
     <h2 id="help-{id}-title">{title}</h2>
-    {#if id === 'marks'}
+    {#if id === 'features'}
+      <Features />
+    {:else if id === 'marks'}
       <Marks />
     {:else if id === 'letters'}
       <Letters />

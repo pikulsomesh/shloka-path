@@ -38,8 +38,12 @@
       <a class="progress-button main" href="#/read/text/{texts[0]!.id}">Start reading: {texts[0]!.title}</a>
     {/if}
   </p>
-  <p><a href="#/ekadashi/read">Start the full reading</a></p>
+  <p class="ways"><a href="#/ekadashi/read">Start the full reading</a> <a href="#/ekadashi">Ekadashi days</a></p>
   <Search />
   <MoreLinks on="read" title="More to read" brief />
   <Shelf href={({ id }) => `#/read/text/${id}`}><a href="#/my-verses">Read your own verse</a></Shelf>
 {/if}
+
+<style>
+  .ways { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; line-height: 2.75rem; }
+</style>

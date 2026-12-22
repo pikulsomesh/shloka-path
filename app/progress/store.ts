@@ -4,6 +4,7 @@ import {
   importProgress,
   mergeProgress,
   type JapaEvent,
+  type JoinEvent,
   type KeepEvent,
   type LettersEvent,
   type PartEvent,
@@ -14,6 +15,7 @@ import {
   type SavedProgress,
   type Setting,
   type SettingValue,
+  type SharedPartEvent,
   type StepEvent,
   type VowEndEvent,
   type VowEvent,
@@ -25,12 +27,14 @@ type Filled = 'id' | 'at' | 'day' | 'restored'
 /** What the rest of the app records. The store fills in the id, the time and the day. */
 export type NewEvent =
   | Omit<StepEvent, Filled>
+  | Omit<JoinEvent, Filled>
   | Omit<ReviewEvent, Filled>
   | Omit<ReadingEvent, Filled>
   | Omit<JapaEvent, Filled>
   | Omit<LettersEvent, Filled>
   | Omit<VowEvent, Filled>
   | Omit<PartEvent, Filled>
+  | Omit<SharedPartEvent, Filled>
   | Omit<VowEndEvent, Filled>
 
 export interface ProgressStore {
