@@ -303,6 +303,7 @@ export class Player {
       ['pause', () => this.pause()],
       ['nexttrack', () => this.next()],
       ['previoustrack', () => this.previous()],
+      ['stop', () => this.stop()], // A key of its own on many Windows keyboards.
     ]
     for (const [action, handler] of actions) navigator.mediaSession.setActionHandler(action, handler)
   }

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import Choice from '../lib/Choice.svelte'
+  import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
   import { findVerse } from '../lib/text'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -43,6 +44,8 @@
     { value: 'range', label: 'Any range' },
   ]
 </script>
+
+<svelte:window onkeydown={(event) => playerKeys(event, player, () => session.start())} />
 
 {#snippet verses()}
   {#each sections as section (section)}
@@ -256,5 +259,9 @@
   @media (min-width: 52rem) {
     .page { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
     .stage { align-self: start; position: sticky; top: 1rem; }
+  }
+  /* Half a verse on each row, which keeps Play in view in a low window. */
+  @media (min-width: 68rem) {
+    .page { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
   }
 </style>

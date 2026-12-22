@@ -2,7 +2,8 @@
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { texts, type Section, type Text } from '../lib/text'
 
-  let { text }: { text: Text } = $props()
+  /** Beside the text the list is always open, under a heading. */
+  let { text, beside = false }: { text: Text; beside?: boolean } = $props()
 
   /** Long sections get a link at every tenth verse. */
   const jumps = ({ verses }: Section) => (verses.length > 20 ? verses.filter((_, i) => i % 10 === 0) : [])
@@ -15,8 +16,7 @@
   }
 </script>
 
-<details>
-  <summary>Contents</summary>
+{#snippet list()}
   <ul>
     {#each text.sections as section (section.id)}
       <li>
@@ -38,7 +38,17 @@
     {/each}
     <li><a href="#/my-verses">Read your own verse</a></li>
   </ul>
-</details>
+{/snippet}
+
+{#if beside}
+  <h2>Contents</h2>
+  {@render list()}
+{:else}
+  <details>
+    <summary>Contents</summary>
+    {@render list()}
+  </details>
+{/if}
 <MoreLinks on="read" title="More to read" />
 
 <style>
