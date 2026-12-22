@@ -19,6 +19,8 @@
   <p>Each verse has four steps: hear it, say it in pieces, say whole lines, then recite from memory. You rate each try yourself.</p>
 {/if}
 
+<MoreLinks on="practise" title="More to practise" brief />
+
 {#each new Set(path.map(({ text }) => text)) as text (text)}
   <section aria-label={text}>
     <h2>{text}</h2>
@@ -44,8 +46,6 @@
     {/each}
   </section>
 {/each}
-
-<MoreLinks on="practise" title="More to practise" />
 
 <style>
   details { border-top: 1px solid var(--line); max-width: 40rem; }

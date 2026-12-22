@@ -49,7 +49,7 @@
     {@render list()}
   </details>
 {/if}
-<MoreLinks on="read" title="More to read" />
+<MoreLinks on="read" title="More to read" brief />
 
 <style>
   details { max-width: 40rem; border-block: 1px solid var(--line); }
