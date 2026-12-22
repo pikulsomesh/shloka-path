@@ -42,10 +42,11 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
-  /** The verse at the top of the screen, below the bar, or none before the first verse. */
+  /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
+      row below the bar, because a typeface that arrives late moves the lines by a few pixels. */
   function verseOnScreen(): string | null {
     const all = articles()
-    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 8 : 0
+    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 24 : 0
     return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
   }
 
@@ -113,20 +114,29 @@
 
   onMount(() => {
     const saved = savedPlace()
-    // Lines move while the typefaces load, so the place is found after that.
+    // Lines move while the typefaces load, so the place is found after that, unless the reader has moved on by then.
+    let touched = false
+    const hands = new AbortController()
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
+      window.addEventListener(type, () => (touched = true), { signal: hands.signal, passive: true })
     document.fonts.ready.then(() =>
       requestAnimationFrame(async () => {
+        hands.abort()
         const verse = saved && page && document.getElementById(saved)
-        if (verse) await holdInView(verse)
+        const moved = touched && window.scrollY > 0
+        if (moved) await tick()
+        else if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
         if (!page) return
         ready = true
-        place = describe(verseOnScreen())
+        if (moved) remember()
+        else place = describe(verseOnScreen())
       }),
     )
     const letScreenSleep = keepScreenOn((state) => (screen = state))
     return () => {
       ready = false
+      hands.abort()
       letScreenSleep()
     }
   })

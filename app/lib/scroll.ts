@@ -11,15 +11,13 @@ export function holdInView(element: HTMLElement, top?: number): Promise<void> {
   for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
     window.addEventListener(type, () => hands.abort(), { signal: hands.signal, passive: true })
   const start = performance.now()
-  let fonts = false
-  document.fonts.ready.then(() => (fonts = true))
   let last = NaN
   let scrolled = NaN
   let steady = 0
   return new Promise((done) => {
     const look = () => {
       const waited = performance.now() - start
-      if (hands.signal.aborted || !element.isConnected || (fonts && steady >= STEADY_FRAMES) || waited > LONGEST_MS) {
+      if (hands.signal.aborted || !element.isConnected || (document.fonts.status === 'loaded' && steady >= STEADY_FRAMES) || waited > LONGEST_MS) {
         hands.abort()
         return done()
       }
