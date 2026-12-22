@@ -66,6 +66,7 @@
     </a><ScriptButton /><DisplayButton /></span>
 </div>
 <div class="about">
+  {#if verse.song}<span class="song">Song {verse.song}</span>{/if}
   {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
@@ -112,6 +113,7 @@
   .tools { display: flex; flex: none; }
   .record { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; }
   .record svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  .song { margin-right: 0.75rem; color: var(--muted); }
   .about { display: flex; align-items: center; min-height: 1.5rem; }
   .verse { --line-size: 1.75rem; margin: 1.25rem 0; }
   .player { margin: 1.25rem 0; }

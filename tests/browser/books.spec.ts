@@ -24,16 +24,6 @@ test('a chapter that is not there says so', async ({ page }) => {
   await expect(page.getByText('This chapter is not in the book.')).toBeVisible()
 })
 
-test('the Gīta Govinda opens by canto, with its songs named and the hymn on its own', async ({ page }) => {
-  await page.goto('#/book/gita-govinda')
-  await expect(page.getByText('Every verse has a meaning in English.')).toBeVisible()
-  await page.getByRole('link', { name: 'Start reading' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Canto 1')
-  await expect(page.getByRole('heading', { name: 'Song 1', exact: true })).toHaveCount(1)
-  await page.getByRole('link', { name: 'Read the Daśāvatāra hymn with word breaks and meanings' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Daśāvatāra')
-})
-
 test('the long books stand on the shelf, and a part can be kept for reading without a connection', async ({ page }) => {
   await page.goto('#/read')
   await page.getByRole('list', { name: 'Long books' }).getByRole('link', { name: 'Padma Purāṇa' }).click()
@@ -119,7 +109,7 @@ test('a chapter with English meanings shows them under its verses, marked as unr
 pages('a full screen of a long book fits the screen and then stays as it is', async ({ page }) => {
   await page.setViewportSize({ width: 900, height: 1000 })
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit' })))
-  for (const address of ['gita-govinda/canto/1', 'devi-mahatmyam/1/7']) {
+  for (const address of ['ramcharitmanas/bala/1-10', 'devi-mahatmyam/1/7']) {
     await page.goto(`#/book/${address}`)
     await expect(page.locator('.page .block').first()).toBeVisible()
     await page.evaluate(() => document.fonts.ready)

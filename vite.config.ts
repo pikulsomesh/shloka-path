@@ -1,9 +1,9 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vitest/config'
-import { lookUpLabels } from './tools/labels/plugin.ts'
 import { packBooks } from './tools/books/pack.ts'
-import { outlines } from './tools/outlines.ts'
 import { lateWords } from './tools/late-words.ts'
+import { lookUpLabels } from './tools/labels/plugin.ts'
+import { outlines } from './tools/outlines.ts'
 import { splitNames } from './tools/split-names.ts'
 
 packBooks()

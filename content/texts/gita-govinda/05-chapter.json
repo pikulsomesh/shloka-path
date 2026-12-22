@@ -1,0 +1,2776 @@
+{
+  "section": "chapter-5",
+  "title": "Canto 5: Sākāṅkṣa-Puṇḍarīkākṣa",
+  "verses": [
+    {
+      "id": "gita-govinda-5-1",
+      "section": "chapter-5",
+      "number": 1,
+      "metre": "pushpitagra",
+      "meaning": "\"I will stay here. Go to Rādhā, win her over with my words, and bring her.\" So Kṛṣṇa, the enemy of Madhu, sent the friend, and she went back herself and said this to Rādhā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "ahamiha nivasāmi yāhi rādhāmanunaya madvacanena cānayethāḥ",
+          "easy": "ahamiha nivasāmi yāhi rādhā-manunaya mad-vacanena cānayethāḥ",
+          "words": [
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [0],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": ["iha"],
+              "at": [0],
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "nivasāmi",
+              "parts": ["nivasāmi"],
+              "at": [1],
+              "meaning": "stay",
+              "confidence": "high"
+            },
+            {
+              "form": "yāhi",
+              "parts": ["yāhi"],
+              "at": [2],
+              "meaning": "go",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhām",
+              "parts": ["rādhām"],
+              "at": [3],
+              "meaning": "to Rādhā",
+              "confidence": "high"
+            },
+            {
+              "form": "anunaya",
+              "parts": ["anunaya"],
+              "at": [3],
+              "meaning": "win over",
+              "confidence": "high"
+            },
+            {
+              "form": "madvacanena",
+              "parts": ["mat", "vacanena"],
+              "at": [4],
+              "inside": ["t before v becomes d"],
+              "meaning": "with my words",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [5],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ānayethāḥ",
+              "parts": ["ānayethāḥ"],
+              "at": [5],
+              "join": "a + ā becomes ā",
+              "meaning": "bring her",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "iti madhuripuṇā sakhī niyuktā svayamidametya punarjagāda rādhām",
+          "easy": "iti madhu-ripuṇā sakhī niyuktā svaya-mida-metya punar-jagāda rādhām",
+          "words": [
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [0],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuripuṇā",
+              "parts": ["madhu", "ripuṇā"],
+              "at": [1],
+              "meaning": "by the foe of Madhu",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhī",
+              "parts": ["sakhī"],
+              "at": [2],
+              "meaning": "the friend",
+              "confidence": "high"
+            },
+            {
+              "form": "niyuktā",
+              "parts": ["niyuktā"],
+              "at": [3],
+              "meaning": "charged",
+              "confidence": "high"
+            },
+            {
+              "form": "svayam",
+              "parts": ["svayam"],
+              "at": [4],
+              "meaning": "herself",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [4],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "etya",
+              "parts": ["etya"],
+              "at": [4],
+              "meaning": "having come",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": ["punaḥ"],
+              "at": [5],
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "jagāda",
+              "parts": ["jagāda"],
+              "at": [5],
+              "join": "ḥ before j becomes r",
+              "meaning": "said",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhām",
+              "parts": ["rādhām"],
+              "at": [6],
+              "meaning": "to Rādhā",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-2",
+      "section": "chapter-5",
+      "number": 2,
+      "song": 10,
+      "metre": "song",
+      "meaning": "The wind from the Malaya hills blows and brings love with it. Masses of flowers burst open to break the hearts of those who are parted. Refrain: Parted from you, my friend, the one with the garland of wild flowers is sinking.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vahati malayasamīre madanamupanidhāya",
+          "easy": "vahati malaya-samīre madana-mupa-nidhāya",
+          "words": [
+            {
+              "form": "vahati",
+              "parts": ["vahati"],
+              "at": [0],
+              "meaning": "blows",
+              "confidence": "high"
+            },
+            {
+              "form": "malayasamīre",
+              "parts": ["malaya", "samīre"],
+              "at": [1],
+              "meaning": "when the Malaya wind",
+              "confidence": "high"
+            },
+            {
+              "form": "madanam",
+              "parts": ["madanam"],
+              "at": [2],
+              "meaning": "love",
+              "confidence": "high"
+            },
+            {
+              "form": "upanidhāya",
+              "parts": ["upanidhāya"],
+              "at": [2],
+              "meaning": "bringing with it",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sphuṭati kusumanikare virahihṛdayadalanāya",
+          "easy": "sphuṭati kusuma-nikare virahi-hṛdaya-dalanāya",
+          "words": [
+            {
+              "form": "sphuṭati",
+              "parts": ["sphuṭati"],
+              "at": [0],
+              "meaning": "opens",
+              "confidence": "high"
+            },
+            {
+              "form": "kusumanikare",
+              "parts": ["kusuma", "nikare"],
+              "at": [1],
+              "meaning": "when the mass of flowers",
+              "confidence": "high"
+            },
+            {
+              "form": "virahihṛdayadalanāya",
+              "parts": ["virahi", "hṛdaya", "dalanāya"],
+              "at": [2],
+              "meaning": "to split the hearts of the parted",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tava virahe vanamālī sakhi sīdati",
+          "easy": "tava virahe vana-mālī sakhi sīdati",
+          "words": [
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [0],
+              "meaning": "from you",
+              "confidence": "high"
+            },
+            {
+              "form": "virahe",
+              "parts": ["virahe"],
+              "at": [1],
+              "meaning": "in being parted",
+              "confidence": "high"
+            },
+            {
+              "form": "vanamālī",
+              "parts": ["vana", "mālī"],
+              "at": [2],
+              "meaning": "he with the garland of forest flowers",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhi",
+              "parts": ["sakhi"],
+              "at": [3],
+              "meaning": "friend",
+              "confidence": "high"
+            },
+            {
+              "form": "sīdati",
+              "parts": ["sīdati"],
+              "at": [4],
+              "meaning": "sinks in grief",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-3",
+      "section": "chapter-5",
+      "number": 3,
+      "song": 10,
+      "metre": "song",
+      "meaning": "The cool-rayed moon burns him, and he is like one dying. Love's arrow falls, and he laments in great distress.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "dahati śiśiramayūkhe maraṇamanukaroti",
+          "easy": "dahati śiśira-mayūkhe maraṇa-manu-karoti",
+          "words": [
+            {
+              "form": "dahati",
+              "parts": ["dahati"],
+              "at": [0],
+              "meaning": "burns",
+              "confidence": "high"
+            },
+            {
+              "form": "śiśiramayūkhe",
+              "parts": ["śiśira", "mayūkhe"],
+              "at": [1],
+              "meaning": "when the moon with its cool rays",
+              "confidence": "high"
+            },
+            {
+              "form": "maraṇam",
+              "parts": ["maraṇam"],
+              "at": [2],
+              "meaning": "death",
+              "confidence": "high"
+            },
+            {
+              "form": "anukaroti",
+              "parts": ["anukaroti"],
+              "at": [2],
+              "meaning": "he imitates",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "patati madanaviśikhe vilapati vikalataro’ti",
+          "easy": "patati madana-viśikhe vilapati vikala-taro’ti",
+          "words": [
+            {
+              "form": "patati",
+              "parts": ["patati"],
+              "at": [0],
+              "meaning": "falls",
+              "confidence": "high"
+            },
+            {
+              "form": "madanaviśikhe",
+              "parts": ["madana", "viśikhe"],
+              "at": [1],
+              "meaning": "when Love's arrow",
+              "confidence": "high"
+            },
+            {
+              "form": "vilapati",
+              "parts": ["vilapati"],
+              "at": [2],
+              "meaning": "he laments",
+              "confidence": "high"
+            },
+            {
+              "form": "vikalataraḥ",
+              "parts": ["vikalataraḥ"],
+              "at": [3],
+              "meaning": "more and more broken",
+              "confidence": "high"
+            },
+            {
+              "form": "ati",
+              "parts": ["ati"],
+              "at": [3],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "very",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-4",
+      "section": "chapter-5",
+      "number": 4,
+      "song": 10,
+      "metre": "song",
+      "meaning": "Swarms of bees hum, and he covers his ears. His mind is full of parting, and night after night his pain grows.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "dhvanati madhupasamūhe śravaṇamapidadhāti",
+          "easy": "dhvanati madhupa-samūhe śravaṇa-mapi-dadhāti",
+          "words": [
+            {
+              "form": "dhvanati",
+              "parts": ["dhvanati"],
+              "at": [0],
+              "meaning": "hums",
+              "confidence": "high"
+            },
+            {
+              "form": "madhupasamūhe",
+              "parts": ["madhupa", "samūhe"],
+              "at": [1],
+              "meaning": "when the swarm of bees",
+              "confidence": "high"
+            },
+            {
+              "form": "śravaṇam",
+              "parts": ["śravaṇam"],
+              "at": [2],
+              "meaning": "his ears",
+              "confidence": "high"
+            },
+            {
+              "form": "apidadhāti",
+              "parts": ["apidadhāti"],
+              "at": [2],
+              "meaning": "he covers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "manasi kalitavirahe niśi niśi rujamupayāti",
+          "easy": "manasi kalita-virahe niśi niśi ruja-mupayāti",
+          "words": [
+            {
+              "form": "manasi",
+              "parts": ["manasi"],
+              "at": [0],
+              "meaning": "in the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "kalitavirahe",
+              "parts": ["kalita", "virahe"],
+              "at": [1],
+              "meaning": "which feels the parting",
+              "confidence": "high"
+            },
+            {
+              "form": "niśi",
+              "parts": ["niśi"],
+              "at": [2],
+              "meaning": "at night",
+              "confidence": "high"
+            },
+            {
+              "form": "niśi",
+              "parts": ["niśi"],
+              "at": [3],
+              "meaning": "at night",
+              "confidence": "high"
+            },
+            {
+              "form": "rujam",
+              "parts": ["rujam"],
+              "at": [4],
+              "meaning": "pain",
+              "confidence": "high"
+            },
+            {
+              "form": "upayāti",
+              "parts": ["upayāti"],
+              "at": [4],
+              "meaning": "he goes to",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "manasi valitavirahe niśi niśi rujamupayāti"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-5",
+      "section": "chapter-5",
+      "number": 5,
+      "song": 10,
+      "metre": "song",
+      "meaning": "He lives in the wide forest and gives up his lovely house. He tosses on his bed on the ground, and calls your name again and again.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vasati vipinavitāne tyajati lalitadhāma",
+          "easy": "vasati vipina-vitāne tyajati lalita-dhāma",
+          "words": [
+            {
+              "form": "vasati",
+              "parts": ["vasati"],
+              "at": [0],
+              "meaning": "he lives",
+              "confidence": "high"
+            },
+            {
+              "form": "vipinavitāne",
+              "parts": ["vipina", "vitāne"],
+              "at": [1],
+              "meaning": "under the roof of the forest",
+              "confidence": "high"
+            },
+            {
+              "form": "tyajati",
+              "parts": ["tyajati"],
+              "at": [2],
+              "meaning": "he leaves",
+              "confidence": "high"
+            },
+            {
+              "form": "lalitadhāma",
+              "parts": ["lalita", "dhāma"],
+              "at": [3],
+              "meaning": "his lovely house",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "luṭhati dharaṇiśayane bahu vilapati tava nāma",
+          "easy": "luṭhati dharaṇi-śayane bahu vilapati tava nāma",
+          "words": [
+            {
+              "form": "luṭhati",
+              "parts": ["luṭhati"],
+              "at": [0],
+              "meaning": "he rolls",
+              "confidence": "high"
+            },
+            {
+              "form": "dharaṇiśayane",
+              "parts": ["dharaṇi", "śayane"],
+              "at": [1],
+              "meaning": "on the bed of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "bahu",
+              "parts": ["bahu"],
+              "at": [2],
+              "meaning": "much, often",
+              "confidence": "high"
+            },
+            {
+              "form": "vilapati",
+              "parts": ["vilapati"],
+              "at": [3],
+              "meaning": "he laments",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [4],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "nāma",
+              "parts": ["nāma"],
+              "at": [5],
+              "meaning": "name",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-6",
+      "section": "chapter-5",
+      "number": 6,
+      "song": 10,
+      "metre": "song",
+      "meaning": "The poet Jayadeva sings this play of lovers who are parted. By its merit may Hari rise in the mind that is rich in eager love.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "bhaṇati kavijayadeve virahavilasitena",
+          "easy": "bhaṇati kavi-jayadeve viraha-vila-sitena",
+          "words": [
+            {
+              "form": "bhaṇati",
+              "parts": ["bhaṇati"],
+              "at": [0],
+              "meaning": "says this",
+              "confidence": "high"
+            },
+            {
+              "form": "kavijayadeve",
+              "parts": ["kavi", "jayadeve"],
+              "at": [1],
+              "meaning": "while the poet Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "virahavilasitena",
+              "parts": ["viraha", "vilasitena"],
+              "at": [2],
+              "meaning": "through the play of parted love",
+              "confidence": "medium",
+              "note": "The other wording is \"virahivilasitena\", the play of one who is parted."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "bhaṇati kavijayadeve virahivilasitena"
+            }
+          ]
+        },
+        {
+          "printed": "manasi rabhasavibhave harirudayatu sukṛtena",
+          "easy": "manasi rabhasa-vibhave hari-rudayatu sukṛtena",
+          "words": [
+            {
+              "form": "manasi",
+              "parts": ["manasi"],
+              "at": [0],
+              "meaning": "in the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "rabhasavibhave",
+              "parts": ["rabhasa", "vibhave"],
+              "at": [1],
+              "meaning": "rich in eagerness",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [2],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "udayatu",
+              "parts": ["udayatu"],
+              "at": [2],
+              "join": "ḥ before u becomes r",
+              "meaning": "may he rise",
+              "confidence": "high"
+            },
+            {
+              "form": "sukṛtena",
+              "parts": ["su", "kṛtena"],
+              "at": [3],
+              "meaning": "through good deeds, by merit",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-7",
+      "section": "chapter-5",
+      "number": 7,
+      "metre": "shardulavikridita",
+      "meaning": "In that same grove, Love's great place of pilgrimage, where he once won with you all that the lord of Rati can give, Mādhava waits again. He thinks of you without pause and murmurs the words you spoke like a row of mantras. He longs once more for the nectar of your close embrace.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "pūrvaṃ yatra samaṃ tvayā ratipaterāsāditāḥ siddhayastasminneva nikuñjamanmathamahātīrthe punarmādhavaḥ",
+          "easy": "pūrvaṃ yatra samaṃ tvayā rati-pate-rāsāditāḥ siddhayas-tasmin-neva nikuñja-manmatha-mahā-tīrthe punar-mādhavaḥ",
+          "words": [
+            {
+              "form": "pūrvam",
+              "parts": ["pūrvam"],
+              "at": [0],
+              "meaning": "before",
+              "confidence": "high"
+            },
+            {
+              "form": "yatra",
+              "parts": ["yatra"],
+              "at": [1],
+              "join": "m before y becomes ṃ",
+              "meaning": "where",
+              "confidence": "high"
+            },
+            {
+              "form": "samam",
+              "parts": ["samam"],
+              "at": [2],
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "tvayā",
+              "parts": ["tvayā"],
+              "at": [3],
+              "join": "m before t becomes ṃ",
+              "meaning": "with you",
+              "confidence": "high"
+            },
+            {
+              "form": "ratipateḥ",
+              "parts": ["rati", "pateḥ"],
+              "at": [4],
+              "meaning": "of Rati's lord (Love)",
+              "confidence": "high"
+            },
+            {
+              "form": "āsāditāḥ",
+              "parts": ["āsāditāḥ"],
+              "at": [4],
+              "join": "ḥ before ā becomes r",
+              "meaning": "were reached",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhayaḥ",
+              "parts": ["siddhayaḥ"],
+              "at": [5],
+              "meaning": "the perfect gains",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmin",
+              "parts": ["tasmin"],
+              "at": [5],
+              "join": "ḥ before t becomes s",
+              "meaning": "in that",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [5],
+              "join": "n doubles between a short vowel and e",
+              "meaning": "same",
+              "confidence": "high"
+            },
+            {
+              "form": "nikuñjamanmathamahātīrthe",
+              "parts": ["nikuñja", "manmatha", "mahā", "tīrthe"],
+              "at": [6],
+              "meaning": "in the bower, Love's great place of pilgrimage",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": ["punaḥ"],
+              "at": [7],
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhavaḥ",
+              "parts": ["mādhavaḥ"],
+              "at": [7],
+              "join": "ḥ before m becomes r",
+              "meaning": "Mādhava",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhyāyaṃstvāmaniśaṃ japannapi tavaivālāpamantrāvalīṃ bhūyastvatkucakumbhanirbharaparīrambhāmṛtaṃ vāñchati",
+          "easy": "dhyāyaṃstvā-maniśaṃ japannapi tavaivā-lāpa-mantrā-valīṃ bhūyas-tvatkuca-kumbha-nirbhara-parīrambhā-mṛtaṃ vāñchati",
+          "words": [
+            {
+              "form": "dhyāyan",
+              "parts": ["dhyāyan"],
+              "at": [0],
+              "meaning": "thinking of",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": ["tvām"],
+              "at": [0],
+              "join": "n before t becomes ṃs",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "aniśam",
+              "parts": ["aniśam"],
+              "at": [0],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "japan",
+              "parts": ["japan"],
+              "at": [1],
+              "join": "m before j becomes ṃ",
+              "meaning": "murmuring",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [1],
+              "join": "n doubles between a short vowel and a",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [2],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [2],
+              "join": "a + e becomes ai",
+              "meaning": "same",
+              "confidence": "high"
+            },
+            {
+              "form": "ālāpamantrāvalīm",
+              "parts": ["ālāpa", "mantra", "āvalīm"],
+              "at": [2],
+              "inside": ["a + ā becomes ā"],
+              "join": "a + ā becomes ā",
+              "meaning": "the row of mantras that are your words",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūyaḥ",
+              "parts": ["bhūyaḥ"],
+              "at": [3],
+              "join": "m before bh becomes ṃ",
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "tvatkucakumbhanirbharaparīrambhāmṛtam",
+              "parts": ["tvat", "kuca", "kumbha", "nirbhara", "parīrambha", "amṛtam"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "join": "ḥ before t becomes s",
+              "meaning": "the nectar of the tight embrace of your round breasts",
+              "confidence": "high"
+            },
+            {
+              "form": "vāñchati",
+              "parts": ["vāñchati"],
+              "at": [4],
+              "join": "m before v becomes ṃ",
+              "meaning": "he longs for",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-8",
+      "section": "chapter-5",
+      "number": 8,
+      "song": 11,
+      "metre": "song",
+      "meaning": "He has gone to the meeting place, which holds the best of love's joy, and he is dressed to charm Love himself. You with the lovely hips, do not be slow to go. Follow him, the lord of your heart. Refrain: In the gentle breeze on the bank of the Yamunā, in the forest, waits the one with the garland of wild flowers, whose restless hands love to caress the cowherd women.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "ratisukhasāre gatamabhisāre madanamanoharaveśam",
+          "easy": "rati-sukha-sāre gata-mabhisāre madana-manohara-veśam",
+          "words": [
+            {
+              "form": "ratisukhasāre",
+              "parts": ["rati", "sukha", "sāre"],
+              "at": [0],
+              "meaning": "which is the heart of love's joy",
+              "confidence": "high"
+            },
+            {
+              "form": "gatam",
+              "parts": ["gatam"],
+              "at": [1],
+              "meaning": "who has gone",
+              "confidence": "high"
+            },
+            {
+              "form": "abhisāre",
+              "parts": ["abhisāre"],
+              "at": [1],
+              "meaning": "to the lovers' meeting",
+              "confidence": "high"
+            },
+            {
+              "form": "madanamanoharaveśam",
+              "parts": ["madana", "manohara", "veśam"],
+              "at": [2],
+              "meaning": "in charming dress, like Love",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na kuru nitambini gamanavilambanamanusara taṃ hṛdayeśam",
+          "easy": "na kuru nitambini gamana-vilambana-manusara taṃ hṛdayeśam",
+          "words": [
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "meaning": "do not",
+              "confidence": "high"
+            },
+            {
+              "form": "kuru",
+              "parts": ["kuru"],
+              "at": [1],
+              "meaning": "make",
+              "confidence": "high"
+            },
+            {
+              "form": "nitambini",
+              "parts": ["nitambini"],
+              "at": [2],
+              "meaning": "lady with fine hips",
+              "confidence": "high"
+            },
+            {
+              "form": "gamanavilambanam",
+              "parts": ["gamana", "vilambanam"],
+              "at": [3],
+              "meaning": "delay in going",
+              "confidence": "high"
+            },
+            {
+              "form": "anusara",
+              "parts": ["anusara"],
+              "at": [3],
+              "meaning": "follow",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": ["tam"],
+              "at": [4],
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛdayeśam",
+              "parts": ["hṛdaya", "īśam"],
+              "at": [5],
+              "inside": ["a + ī becomes e"],
+              "join": "m before h becomes ṃ",
+              "meaning": "the lord of your heart",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhīrasamīre yamunātīre vasati vane vanamālī",
+          "easy": "dhīra-samīre yamunā-tīre vasati vane vana-mālī",
+          "words": [
+            {
+              "form": "dhīrasamīre",
+              "parts": ["dhīra", "samīre"],
+              "at": [0],
+              "meaning": "where the breeze is gentle",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunātīre",
+              "parts": ["yamunā", "tīre"],
+              "at": [1],
+              "meaning": "on the bank of the Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "vasati",
+              "parts": ["vasati"],
+              "at": [2],
+              "meaning": "he lives",
+              "confidence": "high"
+            },
+            {
+              "form": "vane",
+              "parts": ["vane"],
+              "at": [3],
+              "meaning": "in the forest",
+              "confidence": "high"
+            },
+            {
+              "form": "vanamālī",
+              "parts": ["vana", "mālī"],
+              "at": [4],
+              "meaning": "he with the garland of forest flowers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gopīpīnapayodharamardanacañcalakarayugaśālī",
+          "easy": "gopī-pīna-payodhara-mardana-cañcala-kara-yuga-śālī",
+          "words": [
+            {
+              "form": "gopīpīnapayodharamardanacañcalakarayugaśālī",
+              "parts": ["gopī", "pīna", "payodhara", "mardana", "cañcala", "kara", "yuga", "śālī"],
+              "at": [0],
+              "meaning": "whose two hands are restless to press the cowherd women's full breasts",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-9",
+      "section": "chapter-5",
+      "number": 9,
+      "song": 11,
+      "metre": "song",
+      "meaning": "He plays his soft flute, and it calls your name as a signal. He prizes even the dust that the wind has carried from your body.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "nāmasametaṃ kṛtasaṅketaṃ vādayate mṛduveṇum",
+          "easy": "nāma-sametaṃ kṛta-saṅketaṃ vādayate mṛdu-veṇum",
+          "words": [
+            {
+              "form": "nāmasametam",
+              "parts": ["nāma", "sametam"],
+              "at": [0],
+              "meaning": "with your name in it",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtasaṃketam",
+              "parts": ["kṛta", "saṃketam"],
+              "at": [1],
+              "join": "m before k becomes ṃ",
+              "meaning": "which gives the sign",
+              "confidence": "high"
+            },
+            {
+              "form": "vādayate",
+              "parts": ["vādayate"],
+              "at": [2],
+              "join": "m before v becomes ṃ",
+              "meaning": "he plays",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛduveṇum",
+              "parts": ["mṛdu", "veṇum"],
+              "at": [3],
+              "meaning": "the soft flute",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bahu manute’tanu te tanusaṃgatapavanacalitamapi reṇum",
+          "easy": "bahu manute-’tanu te tanu-saṃgata-pavana-calita-mapi reṇum",
+          "words": [
+            {
+              "form": "bahu",
+              "parts": ["bahu"],
+              "at": [0],
+              "meaning": "much, often",
+              "confidence": "high"
+            },
+            {
+              "form": "manute",
+              "parts": ["manute"],
+              "at": [1],
+              "meaning": "he thinks",
+              "confidence": "high"
+            },
+            {
+              "form": "atanu",
+              "parts": ["atanu"],
+              "at": [1],
+              "join": "after e, the a falls silent",
+              "meaning": "not little",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [2],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "tanusaṃgatapavanacalitam",
+              "parts": ["tanu", "saṃgata", "pavana", "calitam"],
+              "at": [3],
+              "meaning": "stirred by the wind that touched your body",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [3],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "reṇum",
+              "parts": ["reṇum"],
+              "at": [4],
+              "meaning": "the dust",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "bahu manutenanu te tanusaṃgatapavanacalitamapi reṇum"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-10",
+      "section": "chapter-5",
+      "number": 10,
+      "song": 11,
+      "metre": "song",
+      "meaning": "When a feather falls or a leaf stirs, he thinks that you have come. He makes the bed, and with a startled look he watches your path.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "patati patatre vicalati patre śaṅkitabhavadupayānam",
+          "easy": "patati patatre vicalati patre śaṅkita-bhava-dupayānam",
+          "words": [
+            {
+              "form": "patati",
+              "parts": ["patati"],
+              "at": [0],
+              "meaning": "falls",
+              "confidence": "high"
+            },
+            {
+              "form": "patatre",
+              "parts": ["patatre"],
+              "at": [1],
+              "meaning": "when a wing",
+              "confidence": "high"
+            },
+            {
+              "form": "vicalati",
+              "parts": ["vicalati"],
+              "at": [2],
+              "meaning": "moves",
+              "confidence": "high"
+            },
+            {
+              "form": "patre",
+              "parts": ["patre"],
+              "at": [3],
+              "meaning": "when a leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkitabhavadupayānam",
+              "parts": ["śaṅkita", "bhavat", "upayānam"],
+              "at": [4],
+              "inside": ["t before u becomes d"],
+              "meaning": "imagining that you are coming",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "racayati śayanaṃ sacakitanayanaṃ paśyati tava panthānam",
+          "easy": "racayati śayanaṃ sacakita-nayanaṃ paśyati tava panthānam",
+          "words": [
+            {
+              "form": "racayati",
+              "parts": ["racayati"],
+              "at": [0],
+              "meaning": "he makes",
+              "confidence": "high"
+            },
+            {
+              "form": "śayanam",
+              "parts": ["śayanam"],
+              "at": [1],
+              "meaning": "the bed",
+              "confidence": "high"
+            },
+            {
+              "form": "sacakitanayanam",
+              "parts": ["sa", "cakita", "nayanam"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "with startled eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyati",
+              "parts": ["paśyati"],
+              "at": [3],
+              "join": "m before p becomes ṃ",
+              "meaning": "he looks at",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [4],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "panthānam",
+              "parts": ["panthānam"],
+              "at": [5],
+              "meaning": "the path",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-11",
+      "section": "chapter-5",
+      "number": 11,
+      "song": 11,
+      "metre": "song",
+      "meaning": "Leave off your noisy, restless anklet. It is like an enemy that sways in the play of love. Come, my friend, to the dark grove, and put on your blue cloak.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "mukharamadhīraṃ tyaja mañjīraṃ ripumiva kelisulolam",
+          "easy": "mukhara-madhīraṃ tyaja mañjīraṃ ripumiva kelisu-lolam",
+          "words": [
+            {
+              "form": "mukharam",
+              "parts": ["mukharam"],
+              "at": [0],
+              "meaning": "noisy",
+              "confidence": "high"
+            },
+            {
+              "form": "adhīram",
+              "parts": ["a", "dhīram"],
+              "at": [0],
+              "meaning": "unsteady",
+              "confidence": "high"
+            },
+            {
+              "form": "tyaja",
+              "parts": ["tyaja"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "leave off",
+              "confidence": "high"
+            },
+            {
+              "form": "mañjīram",
+              "parts": ["mañjīram"],
+              "at": [2],
+              "meaning": "the anklet",
+              "confidence": "high"
+            },
+            {
+              "form": "ripum",
+              "parts": ["ripum"],
+              "at": [3],
+              "join": "m before r becomes ṃ",
+              "meaning": "an enemy",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [3],
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "kelisulolam",
+              "parts": ["keli", "su", "lolam"],
+              "at": [4],
+              "meaning": "very restless in the game",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cala sakhi kuñjaṃ satimirapuñjaṃ śīlaya nīlanicolam",
+          "easy": "cala sakhi kuñjaṃ satimira-puñjaṃ śīlaya nīla-nicolam",
+          "words": [
+            {
+              "form": "cala",
+              "parts": ["cala"],
+              "at": [0],
+              "meaning": "go",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhi",
+              "parts": ["sakhi"],
+              "at": [1],
+              "meaning": "friend",
+              "confidence": "high"
+            },
+            {
+              "form": "kuñjam",
+              "parts": ["kuñjam"],
+              "at": [2],
+              "meaning": "to the bower",
+              "confidence": "high"
+            },
+            {
+              "form": "satimirapuñjam",
+              "parts": ["sa", "timira", "puñjam"],
+              "at": [3],
+              "join": "m before s becomes ṃ",
+              "meaning": "full of heaped darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "śīlaya",
+              "parts": ["śīlaya"],
+              "at": [4],
+              "join": "m before ś becomes ṃ",
+              "meaning": "wear",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlanicolam",
+              "parts": ["nīla", "nicolam"],
+              "at": [5],
+              "meaning": "a dark cloak",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-12",
+      "section": "chapter-5",
+      "number": 12,
+      "song": 11,
+      "metre": "song",
+      "meaning": "On the chest of Murāri, where his necklace lies, you will shine by the merit of your good deeds, like lightning on a cloud where white cranes fly.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "urasi murārerupahitahāre ghana iva taralabalāke",
+          "easy": "urasi murāre-rupahita-hāre ghana iva tarala-balāke",
+          "words": [
+            {
+              "form": "urasi",
+              "parts": ["urasi"],
+              "at": [0],
+              "meaning": "on the chest",
+              "confidence": "high"
+            },
+            {
+              "form": "murāreḥ",
+              "parts": ["murāreḥ"],
+              "at": [1],
+              "meaning": "of Murāri",
+              "confidence": "high"
+            },
+            {
+              "form": "upahitahāre",
+              "parts": ["upahita", "hāre"],
+              "at": [1],
+              "join": "ḥ before u becomes r",
+              "meaning": "on which a necklace lies",
+              "confidence": "high"
+            },
+            {
+              "form": "ghane",
+              "parts": ["ghane"],
+              "at": [2],
+              "meaning": "on a cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [3],
+              "join": "e before i becomes a",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "taralabalāke",
+              "parts": ["tarala", "balāke"],
+              "at": [4],
+              "meaning": "with moving cranes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "taḍidiva pīte rativiparīte rājasi sukṛtavipāke",
+          "easy": "taḍidiva pīte rati-viparīte rājasi sukṛta-vipāke",
+          "words": [
+            {
+              "form": "taḍit",
+              "parts": ["taḍit"],
+              "at": [0],
+              "meaning": "lightning",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [0],
+              "join": "t before i becomes d",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "pīte",
+              "parts": ["pīte"],
+              "at": [1],
+              "meaning": "O golden one",
+              "confidence": "high",
+              "note": "Read as an address to Rādhā, the golden one."
+            },
+            {
+              "form": "rativiparīte",
+              "parts": ["rati", "viparīte"],
+              "at": [2],
+              "meaning": "in love with the places changed",
+              "confidence": "high"
+            },
+            {
+              "form": "rājasi",
+              "parts": ["rājasi"],
+              "at": [3],
+              "meaning": "you will shine",
+              "confidence": "high"
+            },
+            {
+              "form": "sukṛtavipāke",
+              "parts": ["su", "kṛta", "vipāke"],
+              "at": [4],
+              "meaning": "as the ripe fruit of good deeds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-13",
+      "section": "chapter-5",
+      "number": 13,
+      "song": 11,
+      "metre": "song",
+      "meaning": "Lotus-eyed one, on the bed of young leaves let your garment slip and your belt fall. Uncover your beauty, like a treasure that gives joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vigalitavasanaṃ parihṛtarasanaṃ ghaṭaya jaghanamapidhānam",
+          "easy": "vigalita-vasanaṃ parihṛta-rasanaṃ ghaṭaya jaghana-mapidhānam",
+          "words": [
+            {
+              "form": "vigalitavasanam",
+              "parts": ["vigalita", "vasanam"],
+              "at": [0],
+              "meaning": "from which the cloth has slipped",
+              "confidence": "high"
+            },
+            {
+              "form": "parihṛtarasanam",
+              "parts": ["parihṛta", "rasanam"],
+              "at": [1],
+              "join": "m before p becomes ṃ",
+              "meaning": "from which the belt is taken away",
+              "confidence": "high"
+            },
+            {
+              "form": "ghaṭaya",
+              "parts": ["ghaṭaya"],
+              "at": [2],
+              "join": "m before gh becomes ṃ",
+              "meaning": "place",
+              "confidence": "high"
+            },
+            {
+              "form": "jaghanam",
+              "parts": ["jaghanam"],
+              "at": [3],
+              "meaning": "your hips",
+              "confidence": "high"
+            },
+            {
+              "form": "apidhānam",
+              "parts": ["apidhānam"],
+              "at": [3],
+              "meaning": "without a cover",
+              "confidence": "medium",
+              "note": "Apidhāna usually means \"a cover\". Here it is read as \"uncovered\", or as a cover for the bed of leaves."
+            }
+          ]
+        },
+        {
+          "printed": "kisalayaśayane paṅkajanayane nidhimiva harṣanidhānam",
+          "easy": "kisalaya-śayane paṅkaja-nayane nidhimiva harṣa-nidhānam",
+          "words": [
+            {
+              "form": "kisalayaśayane",
+              "parts": ["kisalaya", "śayane"],
+              "at": [0],
+              "meaning": "on the bed of young leaves",
+              "confidence": "high"
+            },
+            {
+              "form": "paṅkajanayane",
+              "parts": ["paṅkaja", "nayane"],
+              "at": [1],
+              "meaning": "O lotus-eyed one",
+              "confidence": "high"
+            },
+            {
+              "form": "nidhim",
+              "parts": ["nidhim"],
+              "at": [2],
+              "meaning": "a treasure",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [2],
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "harṣanidhānam",
+              "parts": ["harṣa", "nidhānam"],
+              "at": [3],
+              "meaning": "a store of joy",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "kisalayaśayane paṅkajanayane nidhimiva harṣanidānam"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-14",
+      "section": "chapter-5",
+      "number": 14,
+      "song": 11,
+      "metre": "song",
+      "meaning": "Hari is proud, and this night too is coming to its end. Do as I say. Make haste, and fulfil the wish of Kṛṣṇa, the enemy of Madhu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "harirabhimānī rajaniridānīmiyamapi yāti virāmam",
+          "easy": "hari-rabhimānī rajani-ridānī-miya-mapi yāti virāmam",
+          "words": [
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [0],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "abhimānī",
+              "parts": ["abhimānī"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "proud",
+              "confidence": "high"
+            },
+            {
+              "form": "rajaniḥ",
+              "parts": ["rajaniḥ"],
+              "at": [1],
+              "meaning": "the night",
+              "confidence": "high"
+            },
+            {
+              "form": "idānīm",
+              "parts": ["idānīm"],
+              "at": [1],
+              "join": "ḥ before i becomes r",
+              "meaning": "now",
+              "confidence": "high"
+            },
+            {
+              "form": "iyam",
+              "parts": ["iyam"],
+              "at": [1],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [1],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "yāti",
+              "parts": ["yāti"],
+              "at": [2],
+              "meaning": "goes",
+              "confidence": "high"
+            },
+            {
+              "form": "virāmam",
+              "parts": ["virāmam"],
+              "at": [3],
+              "meaning": "to its end",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kuru mama vacanaṃ satvararacanaṃ pūraya madhuripukāmam",
+          "easy": "kuru mama vacanaṃ satvara-racanaṃ pūraya madhu-ripu-kāmam",
+          "words": [
+            {
+              "form": "kuru",
+              "parts": ["kuru"],
+              "at": [0],
+              "meaning": "make",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": ["mama"],
+              "at": [1],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "vacanam",
+              "parts": ["vacanam"],
+              "at": [2],
+              "meaning": "word",
+              "confidence": "high"
+            },
+            {
+              "form": "satvararacanam",
+              "parts": ["satvara", "racanam"],
+              "at": [3],
+              "join": "m before s becomes ṃ",
+              "meaning": "with quick doing",
+              "confidence": "high"
+            },
+            {
+              "form": "pūraya",
+              "parts": ["pūraya"],
+              "at": [4],
+              "join": "m before p becomes ṃ",
+              "meaning": "fulfil",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuripukāmam",
+              "parts": ["madhu", "ripu", "kāmam"],
+              "at": [5],
+              "meaning": "the wish of the foe of Madhu",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-15",
+      "section": "chapter-5",
+      "number": 15,
+      "song": 11,
+      "metre": "song",
+      "meaning": "Jayadeva, who serves Hari, sings this most lovely song. Bow with a glad heart to Hari, who is full of compassion and is loved for his good deeds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śrījayadeve kṛtahariseve bhaṇati paramaramaṇīyam",
+          "easy": "śrī-jayadeve kṛta-hari-seve bhaṇati parama-ramaṇīyam",
+          "words": [
+            {
+              "form": "śrījayadeve",
+              "parts": ["śrī", "jayadeve"],
+              "at": [0],
+              "meaning": "while Śrī Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtahariseve",
+              "parts": ["kṛta", "hari", "seve"],
+              "at": [1],
+              "meaning": "who serves Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaṇati",
+              "parts": ["bhaṇati"],
+              "at": [2],
+              "meaning": "says this",
+              "confidence": "high"
+            },
+            {
+              "form": "paramaramaṇīyam",
+              "parts": ["parama", "ramaṇīyam"],
+              "at": [3],
+              "meaning": "very lovely",
+              "confidence": "high",
+              "note": "It can describe the song, sung most beautifully, or Hari himself."
+            }
+          ]
+        },
+        {
+          "printed": "pramuditahṛdayaṃ harimatisadayaṃ namata sukṛtakamanīyam",
+          "easy": "pramudita-hṛdayaṃ hari-mati-sadayaṃ namata sukṛta-kamanīyam",
+          "words": [
+            {
+              "form": "pramuditahṛdayam",
+              "parts": ["pramudita", "hṛdayam"],
+              "at": [0],
+              "meaning": "whose heart is glad",
+              "confidence": "high"
+            },
+            {
+              "form": "harim",
+              "parts": ["harim"],
+              "at": [1],
+              "join": "m before h becomes ṃ",
+              "meaning": "to Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "atisadayam",
+              "parts": ["ati", "sa", "dayam"],
+              "at": [1],
+              "meaning": "full of mercy",
+              "confidence": "high"
+            },
+            {
+              "form": "namata",
+              "parts": ["namata"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sukṛtakamanīyam",
+              "parts": ["su", "kṛta", "kamanīyam"],
+              "at": [3],
+              "meaning": "lovely through good deeds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-16",
+      "section": "chapter-5",
+      "number": 16,
+      "metre": "harini",
+      "meaning": "Again and again he heaves sighs and looks to every side. Again and again he enters the grove, murmurs, and grows very faint. Again and again he makes the bed and looks about in confusion. Dear one, your lover is worn out by the torment of love.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vikirati muhuḥ śvāsānāśāḥ puro muhurīkṣate praviśati muhuḥ kuñjaṃ guñjanmuhurbahu tāmyati",
+          "easy": "vikirati muhuḥ śvāsānāśāḥ puro muhu-rīkṣate praviśati muhuḥ kuñjaṃ guñjan-muhur-bahu tāmyati",
+          "words": [
+            {
+              "form": "vikirati",
+              "parts": ["vikirati"],
+              "at": [0],
+              "meaning": "he lets out",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [1],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "śvāsān",
+              "parts": ["śvāsān"],
+              "at": [2],
+              "meaning": "sighs",
+              "confidence": "high"
+            },
+            {
+              "form": "āśāḥ",
+              "parts": ["āśāḥ"],
+              "at": [2],
+              "meaning": "the directions",
+              "confidence": "high"
+            },
+            {
+              "form": "puraḥ",
+              "parts": ["puraḥ"],
+              "at": [3],
+              "meaning": "before him",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [4],
+              "join": "aḥ before m becomes o",
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "īkṣate",
+              "parts": ["īkṣate"],
+              "at": [4],
+              "join": "ḥ before ī becomes r",
+              "meaning": "he looks at",
+              "confidence": "high"
+            },
+            {
+              "form": "praviśati",
+              "parts": ["praviśati"],
+              "at": [5],
+              "meaning": "he enters",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [6],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "kuñjam",
+              "parts": ["kuñjam"],
+              "at": [7],
+              "meaning": "the bower",
+              "confidence": "high"
+            },
+            {
+              "form": "guñjan",
+              "parts": ["guñjan"],
+              "at": [8],
+              "join": "m before g becomes ṃ",
+              "meaning": "humming, murmuring",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [8],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "bahu",
+              "parts": ["bahu"],
+              "at": [8],
+              "join": "ḥ before b becomes r",
+              "meaning": "much, often",
+              "confidence": "high"
+            },
+            {
+              "form": "tāmyati",
+              "parts": ["tāmyati"],
+              "at": [9],
+              "meaning": "he suffers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "racayati muhuḥ śayyāṃ paryākulaṃ muhurīkṣate madanakadanaklāntaḥ kānte priyastava vartate",
+          "easy": "racayati muhuḥ śayyāṃ paryākulaṃ muhu-rīkṣate madana-kadana-klāntaḥ kānte priyas-tava vartate",
+          "words": [
+            {
+              "form": "racayati",
+              "parts": ["racayati"],
+              "at": [0],
+              "meaning": "he makes",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [1],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "śayyām",
+              "parts": ["śayyām"],
+              "at": [2],
+              "meaning": "the bed",
+              "confidence": "high"
+            },
+            {
+              "form": "paryākulam",
+              "parts": ["paryākulam"],
+              "at": [3],
+              "join": "m before p becomes ṃ",
+              "meaning": "in confusion",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [4],
+              "join": "m before m becomes ṃ",
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "īkṣate",
+              "parts": ["īkṣate"],
+              "at": [4],
+              "join": "ḥ before ī becomes r",
+              "meaning": "he looks at",
+              "confidence": "high"
+            },
+            {
+              "form": "madanakadanaklāntaḥ",
+              "parts": ["madana", "kadana", "klāntaḥ"],
+              "at": [5],
+              "meaning": "worn out by Love's cruelty",
+              "confidence": "high"
+            },
+            {
+              "form": "kānte",
+              "parts": ["kānte"],
+              "at": [6],
+              "meaning": "lovely one",
+              "confidence": "high"
+            },
+            {
+              "form": "priyaḥ",
+              "parts": ["priyaḥ"],
+              "at": [7],
+              "meaning": "beloved",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [7],
+              "join": "ḥ before t becomes s",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "vartate",
+              "parts": ["vartate"],
+              "at": [8],
+              "meaning": "is so",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-17",
+      "section": "chapter-5",
+      "number": 17,
+      "metre": "shardulavikridita",
+      "meaning": "The sun has now set completely, along with your perverseness. Darkness has grown thick, along with Govinda's desire. My pleading has been as long as the sad cry of the cakravāka birds. Foolish one, it is useless to delay. This is the lovely moment to go to him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "tvadvāmyena samaṃ samagramadhunā tigmāṃśurastaṃ gato govindasya manorathena ca samaṃ prāptaṃ tamaḥ sāndratām",
+          "easy": "tvadvāmyena samaṃ samagra-madhunā tigmāṃ-śurastaṃ gato govindasya mano-rathena ca samaṃ prāptaṃ tamaḥ sāndratām",
+          "words": [
+            {
+              "form": "tvadvāmyena",
+              "parts": ["tvat", "vāmyena"],
+              "at": [0],
+              "inside": ["t before v becomes d"],
+              "meaning": "with your contrariness",
+              "confidence": "high"
+            },
+            {
+              "form": "samam",
+              "parts": ["samam"],
+              "at": [1],
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "samagram",
+              "parts": ["samagram"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "wholly",
+              "confidence": "high"
+            },
+            {
+              "form": "adhunā",
+              "parts": ["adhunā"],
+              "at": [2],
+              "meaning": "now",
+              "confidence": "high"
+            },
+            {
+              "form": "tigmāṃśuḥ",
+              "parts": ["tigma", "aṃśuḥ"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "meaning": "the sun with its sharp rays",
+              "confidence": "high"
+            },
+            {
+              "form": "astam",
+              "parts": ["astam"],
+              "at": [3],
+              "join": "ḥ before a becomes r",
+              "meaning": "to its setting",
+              "confidence": "high"
+            },
+            {
+              "form": "gataḥ",
+              "parts": ["gataḥ"],
+              "at": [4],
+              "join": "m before g becomes ṃ",
+              "meaning": "has gone",
+              "confidence": "high"
+            },
+            {
+              "form": "govindasya",
+              "parts": ["govindasya"],
+              "at": [5],
+              "join": "aḥ before g becomes o",
+              "meaning": "of Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "manorathena",
+              "parts": ["manorathena"],
+              "at": [6],
+              "meaning": "with the wish",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [7],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "samam",
+              "parts": ["samam"],
+              "at": [8],
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "prāptam",
+              "parts": ["prāptam"],
+              "at": [9],
+              "join": "m before p becomes ṃ",
+              "meaning": "has reached",
+              "confidence": "high"
+            },
+            {
+              "form": "tamaḥ",
+              "parts": ["tamaḥ"],
+              "at": [10],
+              "join": "m before t becomes ṃ",
+              "meaning": "the darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "sāndratām",
+              "parts": ["sāndra", "tām"],
+              "at": [11],
+              "meaning": "thickness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kokānāṃ karuṇasvanena sadṛśī dīrghā madabhyarthanā tanmugdhe viphalaṃ vilambanamasau ramyo’bhisārakṣaṇaḥ",
+          "easy": "kokānāṃ karuṇa-svanena sadṛśī dīrghā ma-dabhyarthanā tanmugdhe viphalaṃ vilambana-masau ramyo-’bhisāra-kṣaṇaḥ",
+          "words": [
+            {
+              "form": "kokānām",
+              "parts": ["kokānām"],
+              "at": [0],
+              "meaning": "of the ruddy geese",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇasvanena",
+              "parts": ["karuṇa", "svanena"],
+              "at": [1],
+              "join": "m before k becomes ṃ",
+              "meaning": "to the sad cry",
+              "confidence": "high"
+            },
+            {
+              "form": "sadṛśī",
+              "parts": ["sadṛśī"],
+              "at": [2],
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "dīrghā",
+              "parts": ["dīrghā"],
+              "at": [3],
+              "meaning": "long",
+              "confidence": "high"
+            },
+            {
+              "form": "madabhyarthanā",
+              "parts": ["mat", "abhyarthanā"],
+              "at": [4],
+              "inside": ["t before a becomes d"],
+              "meaning": "my pleading",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": ["tat"],
+              "at": [5],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "mugdhe",
+              "parts": ["mugdhe"],
+              "at": [5],
+              "join": "t before m becomes n",
+              "meaning": "artless one",
+              "confidence": "high"
+            },
+            {
+              "form": "viphalam",
+              "parts": ["viphalam"],
+              "at": [6],
+              "meaning": "useless",
+              "confidence": "high"
+            },
+            {
+              "form": "vilambanam",
+              "parts": ["vilambanam"],
+              "at": [7],
+              "join": "m before v becomes ṃ",
+              "meaning": "delay",
+              "confidence": "high"
+            },
+            {
+              "form": "asau",
+              "parts": ["asau"],
+              "at": [7],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyaḥ",
+              "parts": ["ramyaḥ"],
+              "at": [8],
+              "meaning": "lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "abhisārakṣaṇaḥ",
+              "parts": ["abhisāra", "kṣaṇaḥ"],
+              "at": [8],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the moment for going to a lover",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-18",
+      "section": "chapter-5",
+      "number": 18,
+      "metre": "shardulavikridita",
+      "meaning": "A husband and wife had each gone out to meet another, and they met by mistake in the dark. After an embrace, after a kiss, after the scratch of nails, after love awoke, after excitement, after the beginning of love, they were delighted, and then they knew each other by their voices. What feeling was not there in the dark, mixed with shame?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "āśleṣādanu cumbanādanu nakhollekhādanu svāntajaprodbodhādanu saṃbhramādanu ratārambhādanu prītayoḥ",
+          "easy": "āśleṣā-danu cumbanā-danu nakhol-lekhā-danu svāntaja-prodbodhā-danu saṃbhramā-danu ratā-rambhā-danu prītayoḥ",
+          "words": [
+            {
+              "form": "āśleṣāt",
+              "parts": ["āśleṣāt"],
+              "at": [0],
+              "meaning": "an embrace",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [0],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "cumbanāt",
+              "parts": ["cumbanāt"],
+              "at": [1],
+              "meaning": "a kiss",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [1],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "nakhollekhāt",
+              "parts": ["nakha", "ullekhāt"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "the scratch of nails",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [2],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "svāntajaprodbodhāt",
+              "parts": ["svānta", "ja", "prodbodhāt"],
+              "at": [3],
+              "meaning": "the waking of Love, born in the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [3],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃbhramāt",
+              "parts": ["saṃbhramāt"],
+              "at": [4],
+              "meaning": "excitement",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [4],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "ratārambhāt",
+              "parts": ["rata", "ārambhāt"],
+              "at": [5],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "the beginning of love",
+              "confidence": "high"
+            },
+            {
+              "form": "anu",
+              "parts": ["anu"],
+              "at": [5],
+              "join": "t before a becomes d",
+              "meaning": "after",
+              "confidence": "high"
+            },
+            {
+              "form": "prītayoḥ",
+              "parts": ["prītayoḥ"],
+              "at": [6],
+              "meaning": "of the two, delighted",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anyārthaṃ gatayorbhramānmilitayoḥ saṃbhāṣaṇairjānatordampatyoriha ko na ko na tamasi vrīḍāvimiśro rasaḥ",
+          "easy": "anyārthaṃ gatayor-bhramān-militayoḥ saṃbhāṣaṇair-jānator-dampatyo-riha ko na ko na tamasi vrīḍā-vimiśro rasaḥ",
+          "words": [
+            {
+              "form": "anyārtham",
+              "parts": ["anya", "artham"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "for another",
+              "confidence": "high"
+            },
+            {
+              "form": "gatayoḥ",
+              "parts": ["gatayoḥ"],
+              "at": [1],
+              "join": "m before g becomes ṃ",
+              "meaning": "who had gone",
+              "confidence": "high"
+            },
+            {
+              "form": "bhramāt",
+              "parts": ["bhramāt"],
+              "at": [1],
+              "join": "ḥ before bh becomes r",
+              "meaning": "by mistake",
+              "confidence": "high"
+            },
+            {
+              "form": "militayoḥ",
+              "parts": ["militayoḥ"],
+              "at": [1],
+              "join": "t before m becomes n",
+              "meaning": "who met",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃbhāṣaṇaiḥ",
+              "parts": ["saṃbhāṣaṇaiḥ"],
+              "at": [2],
+              "meaning": "by their talk",
+              "confidence": "high"
+            },
+            {
+              "form": "jānatoḥ",
+              "parts": ["jānatoḥ"],
+              "at": [2],
+              "join": "ḥ before j becomes r",
+              "meaning": "who knew each other",
+              "confidence": "high"
+            },
+            {
+              "form": "dampatyoḥ",
+              "parts": ["dampatyoḥ"],
+              "at": [2],
+              "join": "ḥ before d becomes r",
+              "meaning": "of a husband and wife",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": ["iha"],
+              "at": [2],
+              "join": "ḥ before i becomes r",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "kaḥ",
+              "parts": ["kaḥ"],
+              "at": [3],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [4],
+              "join": "aḥ before n becomes o",
+              "meaning": "was not",
+              "confidence": "high"
+            },
+            {
+              "form": "kaḥ",
+              "parts": ["kaḥ"],
+              "at": [5],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [6],
+              "join": "aḥ before n becomes o",
+              "meaning": "was not",
+              "confidence": "high"
+            },
+            {
+              "form": "tamasi",
+              "parts": ["tamasi"],
+              "at": [7],
+              "meaning": "in the darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "vrīḍāvimiśraḥ",
+              "parts": ["vrīḍā", "vimiśraḥ"],
+              "at": [8],
+              "meaning": "mixed with shame",
+              "confidence": "high"
+            },
+            {
+              "form": "rasaḥ",
+              "parts": ["rasaḥ"],
+              "at": [9],
+              "join": "aḥ before r becomes o",
+              "meaning": "feeling",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-19",
+      "section": "chapter-5",
+      "number": 19,
+      "metre": "harini",
+      "meaning": "You cast frightened, startled looks along the dark path. You stop at every tree and take slow steps. Somehow you reach the secret place, your limbs rippling with love. Fair-faced one, may that fortunate man see you and have all that he wished.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "sabhayacakitaṃ vinyasyantīṃ dṛśaṃ timire pathi pratitaru muhuḥ sthitvā mandaṃ padāni vitanvatīm",
+          "easy": "sabhaya-cakitaṃ vinyasyantīṃ dṛśaṃ timire pathi prati-taru muhuḥ sthitvā mandaṃ padāni vitanvatīm",
+          "words": [
+            {
+              "form": "sabhayacakitam",
+              "parts": ["sa", "bhaya", "cakitam"],
+              "at": [0],
+              "meaning": "with fear and trembling",
+              "confidence": "high"
+            },
+            {
+              "form": "vinyasyantīm",
+              "parts": ["vinyasyantīm"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "casting",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛśam",
+              "parts": ["dṛśam"],
+              "at": [2],
+              "join": "m before d becomes ṃ",
+              "meaning": "her look",
+              "confidence": "high"
+            },
+            {
+              "form": "timire",
+              "parts": ["timire"],
+              "at": [3],
+              "join": "m before t becomes ṃ",
+              "meaning": "dark",
+              "confidence": "high"
+            },
+            {
+              "form": "pathi",
+              "parts": ["pathi"],
+              "at": [4],
+              "meaning": "on the path",
+              "confidence": "high"
+            },
+            {
+              "form": "pratitaru",
+              "parts": ["prati", "taru"],
+              "at": [5],
+              "meaning": "at each tree",
+              "confidence": "high"
+            },
+            {
+              "form": "muhuḥ",
+              "parts": ["muhuḥ"],
+              "at": [6],
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitvā",
+              "parts": ["sthitvā"],
+              "at": [7],
+              "meaning": "stopping",
+              "confidence": "high"
+            },
+            {
+              "form": "mandam",
+              "parts": ["mandam"],
+              "at": [8],
+              "meaning": "slowly",
+              "confidence": "high"
+            },
+            {
+              "form": "padāni",
+              "parts": ["padāni"],
+              "at": [9],
+              "join": "m before p becomes ṃ",
+              "meaning": "steps",
+              "confidence": "high"
+            },
+            {
+              "form": "vitanvatīm",
+              "parts": ["vitanvatīm"],
+              "at": [10],
+              "meaning": "taking",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kathamapi rahaḥ prāptāmaṅgairanaṅgataraṅgibhiḥ sumukhi subhagaḥ paśyansa tvāmupaitu kṛtārthatām",
+          "easy": "kathamapi rahaḥ prāptā-maṅgai-ranaṅga-taraṅgibhiḥ sumukhi subhagaḥ paśyansa tvāmupaitu kṛtārthatām",
+          "words": [
+            {
+              "form": "kathamapi",
+              "parts": ["kathamapi"],
+              "at": [0],
+              "meaning": "with trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "rahaḥ",
+              "parts": ["rahaḥ"],
+              "at": [1],
+              "meaning": "the secret place",
+              "confidence": "high"
+            },
+            {
+              "form": "prāptām",
+              "parts": ["prāptām"],
+              "at": [2],
+              "meaning": "who has reached",
+              "confidence": "high"
+            },
+            {
+              "form": "aṅgaiḥ",
+              "parts": ["aṅgaiḥ"],
+              "at": [2],
+              "meaning": "with limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "anaṅgataraṅgibhiḥ",
+              "parts": ["an", "aṅga", "taraṅgibhiḥ"],
+              "at": [2],
+              "join": "ḥ before a becomes r",
+              "meaning": "on which waves of love move",
+              "confidence": "high"
+            },
+            {
+              "form": "sumukhi",
+              "parts": ["su", "mukhi"],
+              "at": [3],
+              "meaning": "O fair-faced one",
+              "confidence": "high"
+            },
+            {
+              "form": "subhagaḥ",
+              "parts": ["su", "bhagaḥ"],
+              "at": [4],
+              "meaning": "the lucky one",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyan",
+              "parts": ["paśyan"],
+              "at": [5],
+              "meaning": "seeing",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": ["saḥ"],
+              "at": [5],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": ["tvām"],
+              "at": [6],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "upaitu",
+              "parts": ["upaitu"],
+              "at": [6],
+              "meaning": "may he come to",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtārthatām",
+              "parts": ["kṛta", "artha", "tām"],
+              "at": [7],
+              "inside": ["a + a becomes ā"],
+              "meaning": "the fulfilment of his wish",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-5-20",
+      "section": "chapter-5",
+      "number": 20,
+      "metre": "shardulavikridita",
+      "meaning": "He is the bee on the lotus of Rādhā's lovely face. He is the sapphire that suits the crown of the three worlds. He is death to those who burden the earth. He is the evening that freely gladdens the hearts of the women of Vraja. He is the comet that brought the end of Kaṃsa. May Devakī's son protect you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "rādhāmugdhamukhāravindamadhupastrailokyamaulisthalīnepathyocitanīlaratnamavanībhārāvatārāntakaḥ",
+          "easy": "rādhā-mugdha-mukhā-ravinda-madhupas-trailokya-mauli-sthalī-nepathyo-cita-nīla-ratna-mavanī-bhārā-vatārān-takaḥ",
+          "words": [
+            {
+              "form": "rādhāmugdhamukhāravindamadhupaḥ",
+              "parts": ["rādhā", "mugdha", "mukha", "aravinda", "madhupaḥ"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "the bee on the lotus of Rādhā's lovely face",
+              "confidence": "high"
+            },
+            {
+              "form": "trailokyamaulisthalīnepathyocitanīlaratnam",
+              "parts": ["trailokya", "mauli", "sthalī", "nepathya", "ucita", "nīla", "ratnam"],
+              "at": [0],
+              "inside": ["a + u becomes o"],
+              "join": "ḥ before t becomes s",
+              "meaning": "the sapphire fit to adorn the crown of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "avanībhārāvatārāntakaḥ",
+              "parts": ["avanī", "bhāra", "avatāra", "antakaḥ"],
+              "at": [0],
+              "inside": ["a + a becomes ā", "a + a becomes ā"],
+              "meaning": "death to those who came down as a burden on the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svacchandaṃ vrajasundarījanamanastoṣapradoṣodayaḥ kaṃsadhvaṃsanadhūmaketuravatu tvāṃ devakīnandanaḥ",
+          "easy": "svacchandaṃ vraja-sundarī-jana-manas-toṣa-pradoṣo-dayaḥ kaṃsa-dhvaṃsana-dhūmaketu-ravatu tvāṃ devakī-nandanaḥ",
+          "words": [
+            {
+              "form": "svacchandam",
+              "parts": ["svacchandam"],
+              "at": [0],
+              "meaning": "freely",
+              "confidence": "high"
+            },
+            {
+              "form": "vrajasundarījanamanastoṣapradoṣodayaḥ",
+              "parts": ["vraja", "sundarī", "jana", "manaḥ", "toṣa", "pradoṣa", "udayaḥ"],
+              "at": [1],
+              "inside": ["ḥ before t becomes s", "a + u becomes o"],
+              "join": "m before v becomes ṃ",
+              "meaning": "the coming of the evening that gladdens the minds of the women of Vraja",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṃsadhvaṃsanadhūmaketuḥ",
+              "parts": ["kaṃsa", "dhvaṃsana", "dhūmaketuḥ"],
+              "at": [2],
+              "meaning": "the comet of Kaṃsa's destruction",
+              "confidence": "high"
+            },
+            {
+              "form": "avatu",
+              "parts": ["avatu"],
+              "at": [2],
+              "join": "ḥ before a becomes r",
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": ["tvām"],
+              "at": [3],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "devakīnandanaḥ",
+              "parts": ["devakī", "nandanaḥ"],
+              "at": [4],
+              "join": "m before d becomes ṃ",
+              "meaning": "Devakī's son",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

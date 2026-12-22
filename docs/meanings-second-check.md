@@ -4,6 +4,22 @@
 
 The few entries that were translated again after the English was corrected on 2026-12-22. Everything else has been read by a second Claude, and nothing by a person.
 
+In Odia and Hindi: the whole Gīta Govinda and the Daśāvatāra hymn, translated on 2026-12-22 from the app's own English. The other six languages do not have them yet, so the English shows there.
+
+### How people address each other in the Gīta Govinda
+
+The English "you" does not show this, so it is a choice. A reader of each language should say whether it sounds right.
+
+| Who speaks | Hindi | Odia |
+|---|---|---|
+| The poet, and Rādhā's friend, to Kṛṣṇa | आप | ଆପଣ |
+| Rādhā and Kṛṣṇa to each other, and the friend to Rādhā | तुम | ତୁମେ |
+| About Kṛṣṇa | वे | ସେ, with a verb of respect |
+| About Rādhā, in the story | वे | ସେ, with a verb of respect |
+| About Rādhā, when her friend or Kṛṣṇa speaks | वह | ସେ, with a verb of respect |
+
+The refrain is called टेक in Hindi and ଘୋଷା in Odia, and a canto is सर्ग and ସର୍ଗ. Names of flowers and trees follow common use, such as ପଳାଶ for kiṃśuka and କିଆ for ketakī.
+
 ## Odia and Hindi
 
 On 2026-12-22 a second Claude read every Odia and Hindi verse meaning, explanation, note, "Simple" meaning and word meaning against the English, and corrected what was clearly wrong. The names were not read again, apart from a few words that are now spelled or chosen the same way everywhere. This is not a review by a reader of either language, so everything stays marked "Unreviewed".

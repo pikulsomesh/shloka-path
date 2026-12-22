@@ -40,7 +40,7 @@ describe('a long book', () => {
     ['ramayan', '#/book/ramayana'], ['valmiki ramayana', '#/book/ramayana'], ['ramcharitmanas', '#/book/ramcharitmanas'], ['manas', '#/book/ramcharitmanas'], ['tulsidas', '#/book/hanuman-chalisa'],
     ['sundar kand', '#/book/ramcharitmanas/sundara'], ['sundara kanda', '#/book/ramayana/5'],
     ['chandi', '#/book/devi-mahatmyam'], ['durga saptashati', '#/book/devi-mahatmyam'], ['devi mahatmyam', '#/book/devi-mahatmyam'],
-    ['gita govinda', '#/book/gita-govinda'], ['gita govindam', '#/book/gita-govinda'], ['ashtapadi', '#/book/gita-govinda'], ['jayadeva', '#/book/gita-govinda'], ['dasavatara', '#/book/gita-govinda'],
+    ['gita govinda', '#/read/gita-govinda-1-1'], ['gita govindam', '#/read/gita-govinda-1-1'], ['ashtapadi', '#/read/gita-govinda-1-1'], ['jayadeva', '#/read/gita-govinda-1-1'], ['dasavatara', '#/read/gita-govinda-1-1'],
     ['odia bhagabata', '#/book/odia-bhagabata'], ['bhagabata', '#/book/odia-bhagabata'], ['ଭାଗବତ', '#/book/odia-bhagabata'], ['laxmi purana', '#/book/lakshmi-purana'], ['salabega', '#/book/salabega'], ['padma purana', '#/book/padma-purana'],
     ['mahabharat', '#/book/mahabharata'], ['srimad bhagavatam', '#/book/bhagavata'], ['bhagwat', '#/book/bhagavata'],
     ['purusha suktam', '#/book/purusha-suktam'], ['sri suktam', '#/book/sri-suktam'], ['rudram', '#/book/sri-rudram'], ['chamakam', '#/book/sri-rudram'],

@@ -131,6 +131,6 @@
   "book/katha-upanishad": { "kind": "upanishads", "meanings": "all" },
   "book/ganapati-atharvashirsha": { "kind": "upanishads", "deity": "ganesha", "meanings": "all" },
   "book/shanti-mantras": { "kind": "prayers", "meanings": "all" },
-  "book/gita-govinda": { "kind": "songs", "deity": "vishnu", "meanings": "all" },
+  "text/gita-govinda": { "kind": "songs", "deity": "vishnu", "about": "Jayadeva's songs of Rādhā and Kṛṣṇa, complete in twelve cantos and 24 songs" },
   "book/salabega": { "kind": "songs", "deity": "vishnu", "meanings": "all" }
 }

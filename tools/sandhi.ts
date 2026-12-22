@@ -108,7 +108,7 @@ const APART: Record<string, '' | 'a' | 'o'> = {
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. The second kind are only whole words. */
 const HIDDEN_R = /punaḥ$/
-const HIDDEN_R_WORDS = new Set(['prātaḥ', 'mātaḥ'])
+const HIDDEN_R_WORDS = new Set(['prātaḥ', 'mātaḥ', 'bhrātaḥ'])
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 

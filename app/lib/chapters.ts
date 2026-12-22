@@ -12,7 +12,7 @@ import type { Line, Part, Verse, Word } from '../../content/types'
 export interface Outline {
   section: string
   title: string
-  verses: (Pick<Verse, 'id' | 'number' | 'metre' | 'metreNote' | 'review'> & { speaker?: true; lines: number })[]
+  verses: (Pick<Verse, 'id' | 'number' | 'song' | 'metre' | 'metreNote' | 'review'> & { speaker?: true; lines: number })[]
 }
 
 interface Chapter {
