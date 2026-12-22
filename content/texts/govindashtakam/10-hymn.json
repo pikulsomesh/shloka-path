@@ -1,0 +1,2128 @@
+{
+  "section": "hymn",
+  "title": "Govindāṣṭakam",
+  "verses": [
+    {
+      "id": "govindashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "satyaṃ jñānamanantaṃ nityamanākāśaṃ paramākāśaṃ",
+          "easy": "satyaṃ jñāna-manantaṃ nitya-manākāśaṃ paramā-kāśaṃ",
+          "words": [
+            {
+              "form": "satyam",
+              "parts": [
+                "satyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "truth",
+              "confidence": "high"
+            },
+            {
+              "form": "jñānam",
+              "parts": [
+                "jñānam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "anantam",
+              "parts": [
+                "anantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "without end",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "lasting",
+              "confidence": "high"
+            },
+            {
+              "form": "anākāśam",
+              "parts": [
+                "an",
+                "ākāśam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "not space",
+              "confidence": "high"
+            },
+            {
+              "form": "paramākāśam",
+              "parts": [
+                "parama",
+                "ākāśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest space",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "goṣṭhaprāṅgaṇariṅgaṇalolamanāyāsaṃ paramāyāsam",
+          "easy": "goṣṭha-prāṅgaṇa-riṅgaṇa-lola-manāyāsaṃ paramā-yāsam",
+          "words": [
+            {
+              "form": "goṣṭhaprāṅgaṇariṅgaṇalolam",
+              "parts": [
+                "goṣṭha",
+                "prāṅgaṇa",
+                "riṅgaṇa",
+                "lolam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "eager to crawl in the yard of the cowpen",
+              "confidence": "high"
+            },
+            {
+              "form": "anāyāsam",
+              "parts": [
+                "an",
+                "āyāsam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "free of effort",
+              "confidence": "high"
+            },
+            {
+              "form": "paramāyāsam",
+              "parts": [
+                "parama",
+                "āyāsam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in great effort",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māyākalpitanānākāramanākāraṃ bhuvanākāraṃ",
+          "easy": "māyā-kalpita-nānā-kāra-manākāraṃ bhuvanā-kāraṃ",
+          "words": [
+            {
+              "form": "māyākalpitanānākāram",
+              "parts": [
+                "māyā",
+                "kalpita",
+                "nānā",
+                "ākāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "to whom illusion gives many forms",
+              "confidence": "high"
+            },
+            {
+              "form": "anākāram",
+              "parts": [
+                "an",
+                "ākāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without form",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvanākāram",
+              "parts": [
+                "bhuvana",
+                "ākāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "whose form is the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṣmāyā nāthamanāthaṃ praṇamata govindaṃ paramānandam",
+          "easy": "kṣmāyā nātha-manāthaṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "kṣmāyāḥ",
+              "parts": [
+                "kṣmāyāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "nātham",
+              "parts": [
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "anātham",
+              "parts": [
+                "a",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "without a lord",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He is truth, knowledge, without end, lasting. He is not space, yet he is the highest space. He crawled about eagerly in the yard of the cowpen, free of effort, though it looked like great effort. Illusion gives him many forms, yet he has no form, and the world is his form. He is the lord of the earth and has no lord. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "mṛtsnāmatsīheti yaśodātāḍanaśaiśavasantrāsaṃ",
+          "easy": "mṛtsnā-matsīheti yaśodā-tāḍana-śaiśava-santrāsaṃ",
+          "words": [
+            {
+              "form": "mṛtsnām",
+              "parts": [
+                "mṛtsnām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "mud",
+              "confidence": "high"
+            },
+            {
+              "form": "atsi",
+              "parts": [
+                "atsi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you are eating",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": [
+                "iha"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśodātāḍanaśaiśavasantrāsam",
+              "parts": [
+                "yaśodā",
+                "tāḍana",
+                "śaiśava",
+                "santrāsam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who as a child feared a beating from Yaśodā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vyāditavaktrālokitalokālokacaturdaśalokālim",
+          "easy": "vyādita-vaktrā-lokita-lokā-loka-caturdaśa-lokālim",
+          "words": [
+            {
+              "form": "vyāditavaktrālokitalokālokacaturdaśalokālim",
+              "parts": [
+                "vyādita",
+                "vaktra",
+                "ālokita",
+                "loka",
+                "aloka",
+                "catur",
+                "daśa",
+                "loka",
+                "ālim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "in whose open mouth the row of the fourteen worlds and Mount Lokāloka was seen",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lokatrayapuramūlastambhaṃ lokālokamanālokaṃ",
+          "easy": "loka-traya-pura-mūla-stambhaṃ lokā-loka-manālokaṃ",
+          "words": [
+            {
+              "form": "lokatrayapuramūlastambham",
+              "parts": [
+                "loka",
+                "traya",
+                "pura",
+                "mūla",
+                "stambham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the root pillar of the city of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "lokālokam",
+              "parts": [
+                "loka",
+                "ālokam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "the light of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "anālokam",
+              "parts": [
+                "an",
+                "ālokam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whom none can see",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lokeśaṃ parameśaṃ praṇamata govindaṃ paramānandam",
+          "easy": "lokeśaṃ parameśaṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "lokeśam",
+              "parts": [
+                "loka",
+                "īśam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "parameśam",
+              "parts": [
+                "parama",
+                "īśam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest lord",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "\"You are eating mud here!\" said Yaśodā, and as a child he was afraid she would beat him. In his open mouth she saw the fourteen worlds with the mountains that bound them. He is the root pillar of the city of the three worlds. He is the light of the world, and none can see him. He is the lord of the world, the highest lord. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "traiviṣṭaparipuvīraghnaṃ kṣitibhāraghnaṃ bhavarogaghnaṃ",
+          "easy": "traiviṣṭapa-ripu-vīraghnaṃ kṣiti-bhāraghnaṃ bhava-rogaghnaṃ",
+          "words": [
+            {
+              "form": "traiviṣṭaparipuvīraghnam",
+              "parts": [
+                "traiviṣṭapa",
+                "ripu",
+                "vīra",
+                "ghnam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who kills the strong enemies of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣitibhāraghnam",
+              "parts": [
+                "kṣiti",
+                "bhāra",
+                "ghnam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who destroys the burden of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavarogaghnam",
+              "parts": [
+                "bhava",
+                "roga",
+                "ghnam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who destroys the sickness of worldly life",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kaivalyaṃ navanītāhāramanāhāraṃ bhuvanāhāram",
+          "easy": "kaivalyaṃ nava-nītāhāra-manāhāraṃ bhuvanā-hāram",
+          "words": [
+            {
+              "form": "kaivalyam",
+              "parts": [
+                "kaivalyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "freedom itself",
+              "confidence": "high"
+            },
+            {
+              "form": "navanītāhāram",
+              "parts": [
+                "navanīta",
+                "āhāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who eats fresh butter",
+              "confidence": "high"
+            },
+            {
+              "form": "anāhāram",
+              "parts": [
+                "an",
+                "āhāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who needs no food",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvanāhāram",
+              "parts": [
+                "bhuvana",
+                "āhāram"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who swallows the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vaimalyasphuṭacetovṛttiviśeṣābhāsamanābhāsaṃ",
+          "easy": "vaimalya-sphuṭa-ceto-vṛtti-viśeṣā-bhāsa-manābhāsaṃ",
+          "words": [
+            {
+              "form": "vaimalyasphuṭacetovṛttiviśeṣābhāsam",
+              "parts": [
+                "vaimalya",
+                "sphuṭa",
+                "cetas",
+                "vṛtti",
+                "viśeṣa",
+                "ābhāsam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before v becomes o",
+                "a + ā becomes ā"
+              ],
+              "meaning": "who shines in the clear state of a pure mind",
+              "confidence": "high"
+            },
+            {
+              "form": "anābhāsam",
+              "parts": [
+                "an",
+                "ābhāsam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who is no reflection",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śaivaṃ kevalaśāntaṃ praṇamata govindaṃ paramānandam",
+          "easy": "śaivaṃ kevala-śāntaṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "śaivam",
+              "parts": [
+                "śaivam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kind",
+              "confidence": "medium"
+            },
+            {
+              "form": "kevalaśāntam",
+              "parts": [
+                "kevala",
+                "śāntam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "wholly calm",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He kills the strong enemies of the gods, he destroys the burden of the earth, and he destroys the sickness of worldly life. He is freedom itself. He eats fresh butter, yet needs no food, and he swallows the world. He shines in the clear state of a pure mind, yet he is no reflection. He is kind and wholly calm. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "gopālaṃ prabhulīlāvigrahagopālaṃ kulagopālaṃ",
+          "easy": "gopālaṃ prabhu-līlā-vigraha-gopālaṃ kula-gopālaṃ",
+          "words": [
+            {
+              "form": "gopālam",
+              "parts": [
+                "go",
+                "pālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who guards the cows",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhulīlāvigrahagopālam",
+              "parts": [
+                "prabhu",
+                "līlā",
+                "vigraha",
+                "gopālam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who in lordly play took the form of a cowherd",
+              "confidence": "high"
+            },
+            {
+              "form": "kulagopālam",
+              "parts": [
+                "kula",
+                "gopālam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the cowherd of his family",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gopīkhelanagovardhanadhṛtilīlālālitagopālam",
+          "easy": "gopī-khelana-govar-dhana-dhṛti-līlā-lālita-gopālam",
+          "words": [
+            {
+              "form": "gopīkhelanagovardhanadhṛtilīlālālitagopālam",
+              "parts": [
+                "gopī",
+                "khelana",
+                "govardhana",
+                "dhṛti",
+                "līlā",
+                "lālita",
+                "gopālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who charmed the cowherds by playing with the cowherd women and by lifting Govardhana",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gobhirnigaditagovindasphuṭanāmānaṃ bahunāmānaṃ",
+          "easy": "gobhir-nigadita-govinda-sphuṭa-nāmānaṃ bahu-nāmānaṃ",
+          "words": [
+            {
+              "form": "gobhiḥ",
+              "parts": [
+                "gobhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by the cows",
+              "confidence": "high"
+            },
+            {
+              "form": "nigaditagovindasphuṭanāmānam",
+              "parts": [
+                "nigadita",
+                "govinda",
+                "sphuṭa",
+                "nāmānam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "who was called by the clear name Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "bahunāmānam",
+              "parts": [
+                "bahu",
+                "nāmānam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "who has many names",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gopīgocaradūraṃ praṇamata govindaṃ paramānandam",
+          "easy": "gopī-gocara-dūraṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "gopīgocaradūram",
+              "parts": [
+                "gopī",
+                "gocara",
+                "dūram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who is far beyond the reach of the cowherd women",
+              "confidence": "medium"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He guards the cows. In his lordly play he took the form of a cowherd, the protector of his family. He charmed the cowherds by playing with the cowherd women and by lifting Mount Govardhana. The cows themselves called him by the clear name Govinda, and he has many names. He is far beyond the reach of the senses. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "gopīmaṇḍalagoṣṭhībhedaṃ bhedāvasthamabhedābhaṃ",
+          "easy": "gopī-maṇḍala-goṣṭhī-bhedaṃ bhedā-vastha-mabhedā-bhaṃ",
+          "words": [
+            {
+              "form": "gopīmaṇḍalagoṣṭhībhedam",
+              "parts": [
+                "gopī",
+                "maṇḍala",
+                "goṣṭhī",
+                "bhedam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who joined in the many gatherings of the circle of cowherd women",
+              "confidence": "high"
+            },
+            {
+              "form": "bhedāvastham",
+              "parts": [
+                "bheda",
+                "avastham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "found where things are divided",
+              "confidence": "high"
+            },
+            {
+              "form": "abhedābham",
+              "parts": [
+                "a",
+                "bheda",
+                "ābham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who shines undivided",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śaśvadgokhuranirdhūtodgatadhūlīdhūsarasaubhāgyam",
+          "easy": "śaśvad-gokhura-nirdhū-todgata-dhūlī-dhūsara-saubhāgyam",
+          "words": [
+            {
+              "form": "śaśvadgokhuranirdhūtodgatadhūlīdhūsarasaubhāgyam",
+              "parts": [
+                "śaśvat",
+                "go",
+                "khura",
+                "nirdhūta",
+                "udgata",
+                "dhūlī",
+                "dhūsara",
+                "saubhāgyam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before g becomes d",
+                "a + u becomes o"
+              ],
+              "meaning": "whose beauty is grey with the dust that the cows' hooves keep raising",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śraddhābhaktigṛhītānandamacintyaṃ cintitasadbhāvaṃ",
+          "easy": "śraddhā-bhakti-gṛhītā-nanda-macintyaṃ cintita-sadbhāvaṃ",
+          "words": [
+            {
+              "form": "śraddhābhaktigṛhītānandam",
+              "parts": [
+                "śraddhā",
+                "bhakti",
+                "gṛhīta",
+                "ānandam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose joy is grasped by faith and devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "acintyam",
+              "parts": [
+                "a",
+                "cintyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "beyond thought",
+              "confidence": "high"
+            },
+            {
+              "form": "cintitasadbhāvam",
+              "parts": [
+                "cintita",
+                "sat",
+                "bhāvam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before bh becomes d"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "whose goodness is thought upon",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cintāmaṇimahimānaṃ praṇamata govindaṃ paramānandam",
+          "easy": "cintā-maṇi-mahimānaṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "cintāmaṇimahimānam",
+              "parts": [
+                "cintā",
+                "maṇi",
+                "mahimānam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose greatness is that of the wishing jewel",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He joined in the many gatherings of the circle of cowherd women. He is found where things are divided, yet he is undivided. He is lovely when he is grey with the dust that the cows' hooves keep raising. Faith and devotion grasp his joy. He is beyond thought, yet thought finds that he is good. His greatness is that of the wishing jewel. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "snānavyākulayoṣidvastramupādāyāgamupārūḍhaṃ",
+          "easy": "snāna-vyākula-yoṣid-vastra-mupādā-yāga-mupārūḍhaṃ",
+          "words": [
+            {
+              "form": "snānavyākulayoṣidvastram",
+              "parts": [
+                "snāna",
+                "vyākula",
+                "yoṣit",
+                "vastram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "meaning": "the clothes of the women busy with bathing",
+              "confidence": "high"
+            },
+            {
+              "form": "upādāya",
+              "parts": [
+                "upādāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having taken",
+              "confidence": "high"
+            },
+            {
+              "form": "agam",
+              "parts": [
+                "agam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "a tree",
+              "confidence": "high"
+            },
+            {
+              "form": "upārūḍham",
+              "parts": [
+                "upārūḍham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who climbed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vyāditsantīratha digvastrā dātumupākarṣantaṃ tāḥ",
+          "easy": "vyādit-santīratha dig-vastrā dātu-mupā-karṣantaṃ tāḥ",
+          "words": [
+            {
+              "form": "vyāditsantīḥ",
+              "parts": [
+                "vyāditsantīḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "wanting to take",
+              "confidence": "medium"
+            },
+            {
+              "form": "atha",
+              "parts": [
+                "atha"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "digvastrāḥ",
+              "parts": [
+                "dik",
+                "vastrāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "k before v becomes g"
+              ],
+              "meaning": "bare",
+              "confidence": "high"
+            },
+            {
+              "form": "dātum",
+              "parts": [
+                "dātum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before d",
+              "meaning": "to give",
+              "confidence": "high"
+            },
+            {
+              "form": "upākarṣantam",
+              "parts": [
+                "upākarṣantam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "drawing near",
+              "confidence": "high"
+            },
+            {
+              "form": "tāḥ",
+              "parts": [
+                "tāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "them",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nirdhūtadvayaśokavimohaṃ buddhaṃ buddherantasthaṃ",
+          "easy": "nirdhūta-dvaya-śoka-vimohaṃ buddhaṃ buddhe-rantasthaṃ",
+          "words": [
+            {
+              "form": "nirdhūtadvayaśokavimoham",
+              "parts": [
+                "nirdhūta",
+                "dvaya",
+                "śoka",
+                "vimoham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has cast off twoness, pain and confusion",
+              "confidence": "high"
+            },
+            {
+              "form": "buddham",
+              "parts": [
+                "buddham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "awake",
+              "confidence": "high"
+            },
+            {
+              "form": "buddheḥ",
+              "parts": [
+                "buddheḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "of the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "antastham",
+              "parts": [
+                "anta",
+                "stham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who lives within",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "printed": "sattāmātraśarīraṃ praṇamata govindaṃ paramānandam",
+          "easy": "sattā-mātra-śarīraṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "sattāmātraśarīram",
+              "parts": [
+                "sattā",
+                "mātra",
+                "śarīram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose body is pure being",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "While the women were busy bathing he took their clothes and climbed a tree. They were bare and wanted to take them back, and he drew them near to give them. He has cast off pain and confusion, which come from seeing two. He is awake and lives within the mind. His body is pure being. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "kāntaṃ kāraṇakāraṇamādimanādiṃ kālamanābhāsaṃ",
+          "easy": "kāntaṃ kāraṇa-kāraṇa-mādi-manādiṃ kāla-manābhāsaṃ",
+          "words": [
+            {
+              "form": "kāntam",
+              "parts": [
+                "kāntam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "beloved",
+              "confidence": "high"
+            },
+            {
+              "form": "kāraṇakāraṇam",
+              "parts": [
+                "kāraṇa",
+                "kāraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the cause of causes",
+              "confidence": "high"
+            },
+            {
+              "form": "ādim",
+              "parts": [
+                "ādim"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the first",
+              "confidence": "high"
+            },
+            {
+              "form": "anādim",
+              "parts": [
+                "an",
+                "ādim"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "without beginning",
+              "confidence": "high"
+            },
+            {
+              "form": "kālam",
+              "parts": [
+                "kālam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "time",
+              "confidence": "high"
+            },
+            {
+              "form": "anābhāsam",
+              "parts": [
+                "an",
+                "ābhāsam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "no reflection",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālindīgatakāliyaśirasi sunṛtyantaṃ muhuratyantam",
+          "easy": "kālindī-gata-kāliya-śirasi sunṛtyantaṃ muhu-ratyantam",
+          "words": [
+            {
+              "form": "kālindīgatakāliyaśirasi",
+              "parts": [
+                "kālindī",
+                "gata",
+                "kāliya",
+                "śirasi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the heads of Kāliya in the Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "sunṛtyantam",
+              "parts": [
+                "su",
+                "nṛtyantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "dancing well",
+              "confidence": "high"
+            },
+            {
+              "form": "muhur",
+              "parts": [
+                "muhur"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "again and again",
+              "confidence": "high"
+            },
+            {
+              "form": "atyantam",
+              "parts": [
+                "atyantam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "greatly",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālaṃ kālakalātītaṃ kalitāśeṣaṃ kalidoṣaghnaṃ",
+          "easy": "kālaṃ kāla-kalātītaṃ kalitā-śeṣaṃ kali-doṣaghnaṃ",
+          "words": [
+            {
+              "form": "kālam",
+              "parts": [
+                "kālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "time",
+              "confidence": "high"
+            },
+            {
+              "form": "kālakalātītam",
+              "parts": [
+                "kāla",
+                "kalā",
+                "atītam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "beyond the parts of time",
+              "confidence": "high"
+            },
+            {
+              "form": "kalitāśeṣam",
+              "parts": [
+                "kalita",
+                "aśeṣam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who holds everything",
+              "confidence": "high"
+            },
+            {
+              "form": "kalidoṣaghnam",
+              "parts": [
+                "kali",
+                "doṣa",
+                "ghnam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who destroys the faults of the Kali age",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālatrayagatihetuṃ praṇamata govindaṃ paramānandam",
+          "easy": "kāla-traya-gati-hetuṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "kālatrayagatihetum",
+              "parts": [
+                "kāla",
+                "traya",
+                "gati",
+                "hetum"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the cause of the course of the three times",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He is beloved, the cause of causes, the first, without beginning. He is time, and no reflection. He danced well, again and again, on the heads of Kāliya in the Yamunā. He is time, beyond the parts of time. He holds everything, and he destroys the faults of the Kali age. He is the cause of the course of past, present and future. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "vṛndāvanabhuvi vṛndārakagaṇavṛndārādhitavandyāyāṃ",
+          "easy": "vṛndāvana-bhuvi vṛndāraka-gaṇa-vṛndārā-dhita-vandyāyāṃ",
+          "words": [
+            {
+              "form": "vṛndāvanabhuvi",
+              "parts": [
+                "vṛndāvana",
+                "bhuvi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the land of Vṛndāvana",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛndārakagaṇavṛndārādhitavandyāyām",
+              "parts": [
+                "vṛndāraka",
+                "gaṇa",
+                "vṛnda",
+                "ārādhita",
+                "vandyāyām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "honoured and worshipped by hosts of gods",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "printed": "kundābhāmalamandasmerasudhānandaṃ suhṛdānandam",
+          "easy": "kundā-bhāmala-manda-smera-sudhā-nandaṃ suhṛdā-nandam",
+          "words": [
+            {
+              "form": "kundābhāmalamandasmerasudhānandam",
+              "parts": [
+                "kunda",
+                "ābha",
+                "amala",
+                "manda",
+                "smera",
+                "sudhā",
+                "ānandam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā",
+                "ā + ā becomes ā"
+              ],
+              "meaning": "the joy of whose gentle smile, spotless as jasmine, is nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "suhṛdānandam",
+              "parts": [
+                "suhṛt",
+                "ānandam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the joy of his friends",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vandyāśeṣamahāmunimānasavandyānandapadadvandvaṃ",
+          "easy": "vandyā-śeṣa-mahā-muni-mānasa-vandyā-nanda-pada-dvandvaṃ",
+          "words": [
+            {
+              "form": "vandyāśeṣamahāmunimānasavandyānandapadadvandvam",
+              "parts": [
+                "vandya",
+                "aśeṣa",
+                "mahā",
+                "muni",
+                "mānasa",
+                "vandya",
+                "ānanda",
+                "pada",
+                "dvandvam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "to whose two blissful feet the minds of all the honoured great sages bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vandyāśeṣaguṇābdhiṃ praṇamata govindaṃ paramānandam",
+          "easy": "vandyā-śeṣa-guṇābdhiṃ praṇamata govindaṃ paramā-nandam",
+          "words": [
+            {
+              "form": "vandyāśeṣaguṇābdhim",
+              "parts": [
+                "vandya",
+                "aśeṣa",
+                "guṇa",
+                "abdhim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "an ocean of every quality worth praising",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamata",
+              "parts": [
+                "praṇamata"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "In the land of Vṛndāvana, honoured and worshipped by hosts of gods, his gentle smile is spotless as jasmine, and its joy is nectar. He is the joy of his friends. The minds of all the honoured great sages bow to his two blissful feet. He is an ocean of every quality worth praising. Bow to Govinda, the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "govindashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "govindāṣṭakametadadhīte govindārpitacetā yo govindācyuta mādhava viṣṇo gokulanāyaka kṛṣṇeti",
+          "easy": "govindāṣṭaka-meta-dadhīte govindār-pita-cetā yo govindā-cyuta mādhava viṣṇo gokula-nāyaka kṛṣṇeti",
+          "words": [
+            {
+              "form": "govindāṣṭakam",
+              "parts": [
+                "govinda",
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "adhīte",
+              "parts": [
+                "adhīte"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before a becomes d",
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "govindārpitacetāḥ",
+              "parts": [
+                "govinda",
+                "arpita",
+                "cetāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose mind is given to Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before y",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "govinda",
+              "parts": [
+                "govinda"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "O Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "acyuta",
+              "parts": [
+                "acyuta"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "O Acyuta",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhava",
+              "parts": [
+                "mādhava"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Mādhava",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇo",
+              "parts": [
+                "viṣṇo"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "gokulanāyaka",
+              "parts": [
+                "gokula",
+                "nāyaka"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O leader of Gokula",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇa",
+              "parts": [
+                "kṛṣṇa"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "O Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                7
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "govindāṅghrisarojadhyānasudhājaladhautasamastāgho govindaṃ paramānandāmṛtamantaḥsthaṃ sa samabhyeti",
+          "easy": "govindāṅghri-saroja-dhyāna-sudhā-jala-dhauta-samastāgho govindaṃ paramā-nandā-mṛta-mantaḥsthaṃ sa samabhyeti",
+          "words": [
+            {
+              "form": "govindāṅghrisarojadhyānasudhājaladhautasamastāghaḥ",
+              "parts": [
+                "govinda",
+                "aṅghri",
+                "saroja",
+                "dhyāna",
+                "sudhā",
+                "jala",
+                "dhauta",
+                "samasta",
+                "aghaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose every wrong is washed away in the nectar water of meditation on Govinda's lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandāmṛtam",
+              "parts": [
+                "parama",
+                "ānanda",
+                "amṛtam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the nectar of the highest joy",
+              "confidence": "high"
+            },
+            {
+              "form": "antaḥstham",
+              "parts": [
+                "antar",
+                "stham"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "r before s becomes ḥ"
+              ],
+              "meaning": "who is within",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "samabhyeti",
+              "parts": [
+                "samabhyeti"
+              ],
+              "at": [
+                4
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "reaches",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "Whoever gives their mind to Govinda and recites these eight verses, calling \"Govinda, Acyuta, Mādhava, Viṣṇu, Kṛṣṇa, leader of Gokula\", washes away every wrong in the nectar water of meditation on Govinda's lotus feet. That person reaches Govinda within, the nectar of the highest joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

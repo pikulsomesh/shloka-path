@@ -1,0 +1,1389 @@
+{
+  "section": "hymn",
+  "title": "Śrī Sītā Rāma Stotram",
+  "verses": [
+    {
+      "id": "sita-rama-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ayodhyāpuranetāraṃ mithilāpuranāyikām",
+          "easy": "ayodhyā-pura-netāraṃ mithilā-pura-nāyikām",
+          "words": [
+            {
+              "form": "ayodhyāpuranetāram",
+              "parts": [
+                "ayodhyā",
+                "pura",
+                "netāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the leader of the city of Ayodhyā",
+              "confidence": "high"
+            },
+            {
+              "form": "mithilāpuranāyikām",
+              "parts": [
+                "mithilā",
+                "pura",
+                "nāyikām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the lady of the city of Mithilā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāghavāṇāmalaṅkāraṃ vaidehānāmalaṅkriyām",
+          "easy": "rāghavāṇā-malaṅkāraṃ vaidehānā-malaṅkriyām",
+          "words": [
+            {
+              "form": "rāghavāṇām",
+              "parts": [
+                "rāghavāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "alaṅkāram",
+              "parts": [
+                "alaṅkāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the ornament",
+              "confidence": "high"
+            },
+            {
+              "form": "vaidehānām",
+              "parts": [
+                "vaidehānām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "of the people of Videha",
+              "confidence": "high"
+            },
+            {
+              "form": "alaṅkriyām",
+              "parts": [
+                "alaṅkriyām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the ornament",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the leader of the city of Ayodhyā, and she is the lady of the city of Mithilā. He is the ornament of the Raghus, and she is the ornament of the people of Videha.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "raghūṇāṃ kuladīpaṃ ca nimīnāṃ kuladīpikām",
+          "easy": "raghūṇāṃ kula-dīpaṃ ca nimīnāṃ kula-dīpikām",
+          "words": [
+            {
+              "form": "raghūṇām",
+              "parts": [
+                "raghūṇām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "kuladīpam",
+              "parts": [
+                "kula",
+                "dīpam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the lamp of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "nimīnām",
+              "parts": [
+                "nimīnām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of the Nimis",
+              "confidence": "high"
+            },
+            {
+              "form": "kuladīpikām",
+              "parts": [
+                "kula",
+                "dīpikām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the lamp of the family",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sūryavaṃśasamudbhūtaṃ somavaṃśasamudbhavām",
+          "easy": "sūrya-vaṃśa-samudbhūtaṃ soma-vaṃśa-samud-bhavām",
+          "words": [
+            {
+              "form": "sūryavaṃśasamudbhūtam",
+              "parts": [
+                "sūrya",
+                "vaṃśa",
+                "samudbhūtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born in the line of the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "somavaṃśasamudbhavām",
+              "parts": [
+                "soma",
+                "vaṃśa",
+                "samudbhavām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "born in the line of the moon",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the lamp of the family of the Raghus, and she is the lamp of the family of the Nimis. He was born in the line of the sun, and she in the line of the moon.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "putraṃ daśarathasyādyaṃ putrīṃ janakabhūpateḥ",
+          "easy": "putraṃ daśa-rathasyā-dyaṃ putrīṃ janaka-bhūpateḥ",
+          "words": [
+            {
+              "form": "putram",
+              "parts": [
+                "putram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son",
+              "confidence": "high"
+            },
+            {
+              "form": "daśarathasya",
+              "parts": [
+                "daśarathasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "of Daśaratha",
+              "confidence": "high"
+            },
+            {
+              "form": "ādyam",
+              "parts": [
+                "ādyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "eldest",
+              "confidence": "high"
+            },
+            {
+              "form": "putrīm",
+              "parts": [
+                "putrīm"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the daughter",
+              "confidence": "high"
+            },
+            {
+              "form": "janakabhūpateḥ",
+              "parts": [
+                "janaka",
+                "bhū",
+                "pateḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "of King Janaka",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vasiṣṭhānumatācāraṃ śatānandamatānugām",
+          "easy": "vasiṣṭhā-numatā-cāraṃ śatānanda-matānu-gām",
+          "words": [
+            {
+              "form": "vasiṣṭhānumatācāram",
+              "parts": [
+                "vasiṣṭha",
+                "anumata",
+                "ācāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose ways had Vasiṣṭha's approval",
+              "confidence": "high"
+            },
+            {
+              "form": "śatānandamatānugām",
+              "parts": [
+                "śatānanda",
+                "mata",
+                "anugām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who followed the advice of Śatānanda",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the eldest son of Daśaratha, and she is the daughter of King Janaka. His ways had Vasiṣṭha's approval, and she followed the advice of Śatānanda.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kausalyāgarbhasambhūtaṃ vedigarbhoditāṃ svayam",
+          "easy": "kausalyā-garbha-sambhūtaṃ vedi-garbho-ditāṃ svayam",
+          "words": [
+            {
+              "form": "kausalyāgarbhasambhūtam",
+              "parts": [
+                "kausalyā",
+                "garbha",
+                "sambhūtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born from Kausalyā's womb",
+              "confidence": "high"
+            },
+            {
+              "form": "vedigarbhoditām",
+              "parts": [
+                "vedi",
+                "garbha",
+                "uditām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who rose from the inside of an altar",
+              "confidence": "high"
+            },
+            {
+              "form": "svayam",
+              "parts": [
+                "svayam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "by herself",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "puṇḍarīkaviśālākṣaṃ sphuradindīvarekṣaṇām",
+          "easy": "puṇḍarīka-viśālākṣaṃ sphura-dindī-varekṣaṇām",
+          "words": [
+            {
+              "form": "puṇḍarīkaviśālākṣam",
+              "parts": [
+                "puṇḍarīka",
+                "viśāla",
+                "akṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose eyes are wide as white lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "sphuradindīvarekṣaṇām",
+              "parts": [
+                "sphurat",
+                "indīvara",
+                "īkṣaṇām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before i becomes d",
+                "a + ī becomes e"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whose eyes are like an open blue lotus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He was born from Kausalyā's womb, and she rose by herself from the inside of an altar. His eyes are wide as white lotus petals, and hers are like an open blue lotus.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "candrakāntānanāmbhojaṃ candrabimbopamānanām",
+          "easy": "candra-kāntā-nanāmbhojaṃ candra-bimbo-pamā-nanām",
+          "words": [
+            {
+              "form": "candrakāntānanāmbhojam",
+              "parts": [
+                "candra",
+                "kānta",
+                "ānana",
+                "ambhojam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus face is lovely as the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "candrabimbopamānanām",
+              "parts": [
+                "candra",
+                "bimba",
+                "upama",
+                "ānanām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + ā becomes ā"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "whose face is like the disc of the moon",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mattamātaṅgagamanaṃ mattahaṃsavadhūgatām",
+          "easy": "matta-mātaṅga-gamanaṃ matta-haṃsa-vadhū-gatām",
+          "words": [
+            {
+              "form": "mattamātaṅgagamanam",
+              "parts": [
+                "matta",
+                "mātaṅga",
+                "gamanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who walks like a proud elephant",
+              "confidence": "high"
+            },
+            {
+              "form": "mattahaṃsavadhūgatām",
+              "parts": [
+                "matta",
+                "haṃsa",
+                "vadhū",
+                "gatām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who walks like a proud goose",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His lotus face is lovely as the moon, and her face is like the disc of the moon. He walks like a proud elephant, and she walks like a proud goose.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "candanārdrabhujāmadhyaṃ kuṅkumārdrakucasthalīm",
+          "easy": "candanārdra-bhujā-madhyaṃ kuṅkumārdra-kuca-sthalīm",
+          "words": [
+            {
+              "form": "candanārdrabhujāmadhyam",
+              "parts": [
+                "candana",
+                "ārdra",
+                "bhujā",
+                "madhyam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose chest is moist with sandal paste",
+              "confidence": "high"
+            },
+            {
+              "form": "kuṅkumārdrakucasthalīm",
+              "parts": [
+                "kuṅkuma",
+                "ārdra",
+                "kuca",
+                "sthalīm"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "whose breast is moist with saffron",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cāpālaṅkṛtahastābjaṃ padmālaṅkṛtapāṇikām",
+          "easy": "cāpālaṅkṛta-hastābjaṃ padmā-laṅkṛta-pāṇikām",
+          "words": [
+            {
+              "form": "cāpālaṅkṛtahastābjam",
+              "parts": [
+                "cāpa",
+                "alaṅkṛta",
+                "hasta",
+                "abjam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus hand is adorned by a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "padmālaṅkṛtapāṇikām",
+              "parts": [
+                "padma",
+                "alaṅkṛta",
+                "pāṇikām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "whose hand is adorned by a lotus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Moist sandal paste lies between his arms, and moist saffron on her breast. A bow adorns his lotus hand, and a lotus adorns hers.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śaraṇāgatagoptāraṃ praṇipātaprasādikām",
+          "easy": "śaraṇā-gata-goptāraṃ praṇipāta-prasādikām",
+          "words": [
+            {
+              "form": "śaraṇāgatagoptāram",
+              "parts": [
+                "śaraṇa",
+                "āgata",
+                "goptāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who protects those who come for refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇipātaprasādikām",
+              "parts": [
+                "praṇipāta",
+                "prasādikām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who is gracious to those who bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālameghanibhaṃ rāmaṃ kārtasvarasamaprabhām",
+          "easy": "kāla-megha-nibhaṃ rāmaṃ kārta-svara-sama-prabhām",
+          "words": [
+            {
+              "form": "kālameghanibham",
+              "parts": [
+                "kāla",
+                "megha",
+                "nibham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "like a dark cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kārtasvarasamaprabhām",
+              "parts": [
+                "kārtasvara",
+                "sama",
+                "prabhām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who shines like gold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He protects those who come for refuge, and she is gracious to those who bow. Rāma is like a dark cloud, and she shines like gold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "divyasiṃhāsanāsīnaṃ divyasragvastrabhūṣaṇām",
+          "easy": "divya-siṃhāsanā-sīnaṃ divya-sragvastra-bhūṣaṇām",
+          "words": [
+            {
+              "form": "divyasiṃhāsanāsīnam",
+              "parts": [
+                "divya",
+                "siṃha",
+                "āsana",
+                "āsīnam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "who sits on a divine lion throne",
+              "confidence": "high"
+            },
+            {
+              "form": "divyasragvastrabhūṣaṇām",
+              "parts": [
+                "divya",
+                "srak",
+                "vastra",
+                "bhūṣaṇām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "k before v becomes g"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "who wears divine garlands, clothes and jewels",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anukṣaṇaṃ kaṭākṣābhyāmanyonyekṣaṇakāṅkṣiṇau",
+          "easy": "anukṣaṇaṃ kaṭākṣā-bhyā-manyonye-kṣaṇa-kāṅkṣiṇau",
+          "words": [
+            {
+              "form": "anukṣaṇam",
+              "parts": [
+                "anukṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "every moment",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭākṣābhyām",
+              "parts": [
+                "kaṭākṣābhyām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "with sidelong glances",
+              "confidence": "high"
+            },
+            {
+              "form": "anyonyekṣaṇakāṅkṣiṇau",
+              "parts": [
+                "anyonya",
+                "īkṣaṇa",
+                "kāṅkṣiṇau"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the two who long to look at each other",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He sits on a divine lion throne, and she wears divine garlands, clothes and jewels. Every moment, with sidelong glances, the two long to look at each other.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anyonyasadṛśākārau trailokyagṛhadampatī",
+          "easy": "anyonya-sadṛśā-kārau trailokya-gṛha-dampatī",
+          "words": [
+            {
+              "form": "anyonyasadṛśākārau",
+              "parts": [
+                "anyonya",
+                "sadṛśa",
+                "ākārau"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose forms match each other",
+              "confidence": "high"
+            },
+            {
+              "form": "trailokyagṛhadampatī",
+              "parts": [
+                "trailokya",
+                "gṛha",
+                "dampatī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the married pair whose house is the three worlds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "imau yuvāṃ praṇamyāhaṃ bhajāmyadya kṛtārthatām",
+          "easy": "imau yuvāṃ praṇamyāhaṃ bhajāmyadya kṛtārthatām",
+          "words": [
+            {
+              "form": "imau",
+              "parts": [
+                "imau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "yuvām",
+              "parts": [
+                "yuvām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you two",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamya",
+              "parts": [
+                "praṇamya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having bowed to",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajāmi",
+              "parts": [
+                "bhajāmi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "come to",
+              "confidence": "high"
+            },
+            {
+              "form": "adya",
+              "parts": [
+                "adya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "today",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtārthatām",
+              "parts": [
+                "kṛta",
+                "arthatām"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the state of having reached my aim",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Their forms match each other. They are the married pair whose house is the three worlds. Bowing to you two, today I reach my aim.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anena stauti yaḥ stutyaṃ rāmaṃ sītāṃ ca bhaktitaḥ",
+          "easy": "anena stauti yaḥ stutyaṃ rāmaṃ sītāṃ ca bhaktitaḥ",
+          "words": [
+            {
+              "form": "anena",
+              "parts": [
+                "anena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with this",
+              "confidence": "high"
+            },
+            {
+              "form": "stauti",
+              "parts": [
+                "stauti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "praises",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "stutyam",
+              "parts": [
+                "stutyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "worthy of praise",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sītām",
+              "parts": [
+                "sītām"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktitaḥ",
+              "parts": [
+                "bhaktitaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "with devotion",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasya tau tanutāṃ puṇyāḥ sampadaḥ sakalārthadāḥ",
+          "easy": "tasya tau tanutāṃ puṇyāḥ sampadaḥ sakalārthadāḥ",
+          "words": [
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for that person",
+              "confidence": "high"
+            },
+            {
+              "form": "tau",
+              "parts": [
+                "tau"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the two",
+              "confidence": "high"
+            },
+            {
+              "form": "tanutām",
+              "parts": [
+                "tanutām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may they spread",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyāḥ",
+              "parts": [
+                "puṇyāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "sampadaḥ",
+              "parts": [
+                "sampadaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "riches",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalārthadāḥ",
+              "parts": [
+                "sakala",
+                "artha",
+                "dāḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "that give every aim",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever praises Rāma and Sītā, who are worthy of praise, with this hymn and with devotion: may the two spread for that person holy riches that give every aim.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sita-rama-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "evaṃ śrīrāmacandrasya jānakyāśca viśeṣataḥ",
+          "easy": "evaṃ śrīrāma-candrasya jānakyāśca viśeṣataḥ",
+          "words": [
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmacandrasya",
+              "parts": [
+                "śrī",
+                "rāmacandrasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "of blessed Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "jānakyāḥ",
+              "parts": [
+                "jānakyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Jānakī",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "viśeṣataḥ",
+              "parts": [
+                "viśeṣataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "above all",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛtaṃ hanūmatā puṇyaṃ stotraṃ sadyo vimuktidam",
+          "easy": "kṛtaṃ hanūmatā puṇyaṃ stotraṃ sadyo vimuktidam",
+          "words": [
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "made",
+              "confidence": "high"
+            },
+            {
+              "form": "hanūmatā",
+              "parts": [
+                "hanūmatā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "by Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "sadyaḥ",
+              "parts": [
+                "sadyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "at once",
+              "confidence": "high"
+            },
+            {
+              "form": "vimuktidam",
+              "parts": [
+                "vimukti",
+                "dam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "which gives freedom",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ paṭhetprātarutthāya sarvānkāmānavāpnuyāt",
+          "easy": "yaḥ paṭhet-prāta-rutthāya sarvān-kāmāna-vāpnu-yāt",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvān",
+              "parts": [
+                "sarvān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "every",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmān",
+              "parts": [
+                "kāmān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "wish",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnuyāt",
+              "parts": [
+                "avāpnuyāt"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "will gain",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Hanumān made this holy hymn to blessed Rāmacandra and above all to Jānakī. It gives freedom at once. Whoever rises in the morning and recites it will gain every wish.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

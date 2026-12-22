@@ -49,6 +49,13 @@ const IRREGULAR = [
  * is what a final aḥ turns into there.
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
+  // Each name of the Nāma Rāmāyaṇam ends with a pause.
+  'rāma avanītanayākāmita': '',
+  'rāma agastyānugrahavardhita': '',
+  'rāma ahimahirāvaṇacāraṇa': '',
+  'rāma abhiṣiktavibhīṣaṇanuta': '',
+  'rāma aśvamedhakratudīkṣita': '',
+  'rāma āyodhyakajanamuktida': '',
   'jñātvā antakāle': '',
   'ca udagraḥ': '',
   'ca ārdracarmāmbarāvṛtaḥ': '',

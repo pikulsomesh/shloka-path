@@ -1,0 +1,534 @@
+{
+  "section": "ayodhya",
+  "title": "Ayodhyākāṇḍa",
+  "verses": [
+    {
+      "id": "nama-ramayanam-ayodhya-1",
+      "section": "ayodhya",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "agaṇitaguṇagaṇabhūṣita rāma avanītanayākāmita rāma",
+          "easy": "agaṇita-guṇa-gaṇa-bhūṣita rāma avanī-tanayā-kāmita rāma",
+          "words": [
+            {
+              "form": "agaṇitaguṇagaṇabhūṣita",
+              "parts": [
+                "agaṇita",
+                "guṇa",
+                "gaṇa",
+                "bhūṣita"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "adorned with countless good qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "avanītanayākāmita",
+              "parts": [
+                "avanī",
+                "tanayā",
+                "kāmita"
+              ],
+              "at": [
+                2
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "loved by the daughter of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rākācandrasamānana rāma pitṛvākyāśritakānana rāma",
+          "easy": "rākā-candra-samānana rāma pitṛ-vākyāśrita-kānana rāma",
+          "words": [
+            {
+              "form": "rākācandrasamānana",
+              "parts": [
+                "rākā",
+                "candra",
+                "sama",
+                "ānana"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose face is like the full moon",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "pitṛvākyāśritakānana",
+              "parts": [
+                "pitṛ",
+                "vākya",
+                "āśrita",
+                "kānana"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who went to the forest at his father's word",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, adorned with countless good qualities. O Rāma, loved by the daughter of the earth. O Rāma, whose face is like the full moon. O Rāma, who went to the forest at his father's word.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-ayodhya-2",
+      "section": "ayodhya",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "priyaguhaviniveditapada rāma tatkṣālitanijamṛdupada rāma",
+          "easy": "priya-guha-vinive-dita-pada rāma tatkṣālita-nija-mṛdu-pada rāma",
+          "words": [
+            {
+              "form": "priyaguhaviniveditapada",
+              "parts": [
+                "priya",
+                "guha",
+                "vinivedita",
+                "pada"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to whose feet dear Guha offered himself",
+              "confidence": "medium"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "tatkṣālitanijamṛdupada",
+              "parts": [
+                "tat",
+                "kṣālita",
+                "nija",
+                "mṛdu",
+                "pada"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose own soft feet he washed",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bharadvājamukhānandaka rāma citrakūṭādriniketana rāma",
+          "easy": "bharadvāja-mukhānandaka rāma citrakūṭādri-niketana rāma",
+          "words": [
+            {
+              "form": "bharadvājamukhānandaka",
+              "parts": [
+                "bharadvāja",
+                "mukha",
+                "ānandaka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who gave joy to Bharadvāja and the others",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "citrakūṭādriniketana",
+              "parts": [
+                "citra",
+                "kūṭa",
+                "adri",
+                "niketana"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who lived on Mount Citrakūṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, to whose feet dear Guha offered himself. O Rāma, whose own soft feet he washed. O Rāma, who gave joy to Bharadvāja and the others. O Rāma, who lived on Mount Citrakūṭa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-ayodhya-3",
+      "section": "ayodhya",
+      "number": 3,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "daśarathasantatacintita rāma kaikeyītanayārpita rāma",
+          "easy": "daśaratha-santata-cintita rāma kaikeyī-tanayārpita rāma",
+          "words": [
+            {
+              "form": "daśarathasantatacintita",
+              "parts": [
+                "daśaratha",
+                "santata",
+                "cintita"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always in Daśaratha's thoughts",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kaikeyītanayārpita",
+              "parts": [
+                "kaikeyī",
+                "tanaya",
+                "arpita"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to whom Kaikeyī's son gave the kingdom",
+              "confidence": "medium"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "viracitanijapitṛkarmaka rāma bharatārpitanijapāduka rāma",
+          "easy": "viracita-nija-pitṛ-karmaka rāma bharatārpita-nija-pāduka rāma",
+          "words": [
+            {
+              "form": "viracitanijapitṛkarmaka",
+              "parts": [
+                "viracita",
+                "nija",
+                "pitṛ",
+                "karmaka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who did the last rites for his father",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "bharatārpitanijapāduka",
+              "parts": [
+                "bharata",
+                "arpita",
+                "nija",
+                "pāduka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who gave his own sandals to Bharata",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, always in Daśaratha's thoughts. O Rāma, to whom Kaikeyī's son gave the kingdom. O Rāma, who did the last rites for his father. O Rāma, who gave his own sandals to Bharata.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-ayodhya-4",
+      "section": "ayodhya",
+      "number": 4,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": [
+                "rājā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "king",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "sītā",
+              "parts": [
+                "sītā"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
