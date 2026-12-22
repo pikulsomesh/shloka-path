@@ -57,7 +57,8 @@ test('English that has no translation yet is not called a translation', async ({
   for (const file of site.list('assets').filter((path) => path.includes('/meanings-hi-'))) site.write(file, empty)
   site.release()
   await page.goto(`${site.url}#/settings`)
-  await page.getByLabel('Meanings in').selectOption('hi')
+  await page.getByLabel('Language', { exact: true }).selectOption('hi')
+  await keepEnglishMenus(page)
   await page.goto(`${site.url}#/verse/vsn-names-1`)
   await expect(page.getByText('Not translated into Hindi yet, so this is in English.')).toBeVisible()
   await expect(page.getByText('Unreviewed translation')).toHaveCount(0)
@@ -65,7 +66,8 @@ test('English that has no translation yet is not called a translation', async ({
 
 test('the list of themes, which is in English, is not called a translation', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Meanings in').selectOption('hi')
+  await page.getByLabel('Language', { exact: true }).selectOption('hi')
+  await keepEnglishMenus(page)
   await page.goto('./#/names/avatars')
   await expect(page.getByText('Unreviewed translation')).toBeVisible()
   await page.goto('./#/names')

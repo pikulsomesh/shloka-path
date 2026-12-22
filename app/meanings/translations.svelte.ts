@@ -14,7 +14,6 @@ export const loadFailed = (): boolean => status.failed
 
 /** What has been loaded for a language. It is another object once more has arrived. */
 export const translationsOf = (language: string): unknown => loaded[language as OtherLanguage]
-
 /** True when the translations in the chosen language are here. Never for English, which has none. */
 export const isLoaded = (): boolean => settings.meanings !== 'en' && !!loaded[settings.meanings]
 
