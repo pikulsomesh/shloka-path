@@ -210,18 +210,15 @@
    "line": 0,
    "src": "audio/achyutashtakam-7-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.16,
-   "bytes": 49965,
-   "sha256": "e50cacc9097382febc767f3d606e1a677b31f5056e74a5515f95b6b609cc2aeb",
+   "seconds": 6.1,
+   "bytes": 49581,
+   "sha256": "31ed4a77c4e16226ecd6f2a34ea59e1bedd3da970e9aed8c2d488328f9aff01e",
    "text": "vidyududdyotavatprasphuradvāsasaṃ prāvṛḍambhodavatprollasadvigraham",
    "screen": {
-    "result": "mismatch",
-    "score": 0.938,
-    "heard": "विद्युदुद्योतवत् प्रस्फुरद्ससं प्रावृडं भोधवत् प्रोल्लसद् विग्रहम्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.953,
+    "heard": "विद्युदुद्योतवत् प्रस्फुरद्ाससं प्रावृडं भोधवत् प्रोल्लसद् विग्रहम्",
+    "problems": []
    }
   },
   {
@@ -1794,23 +1791,21 @@
    "line": 0,
    "src": "audio/apaduddharaka-rama-1-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.69,
-   "bytes": 38253,
-   "sha256": "79ecf2a938128c9fbd816c2db242c3eb81ac4f50550e44e7511f61e5e426cdee",
+   "seconds": 5.41,
+   "bytes": 44013,
+   "sha256": "7f604a645c15617968e9d3d3902cea6e32ae711d4db7a8452c94eaf35d838332",
    "text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 1.0,
     "heard": "आपदामपहर्तारं दातारं सर्वसम्पदाम्",
-    "problems": [
-     "om"
-    ],
+    "problems": [],
     "om": {
-     "gain": -80.97,
-     "over_o": -54.91,
-     "over_others": -64.54,
-     "o": 0.03,
-     "m": 0.03
+     "gain": 439.79,
+     "over_o": 96.06,
+     "over_others": 130.05,
+     "o": 0.37,
+     "m": 0.11
     }
    }
   },
@@ -6990,17 +6985,15 @@
    "line": 0,
    "src": "audio/daridrya-dahana-1-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 3.41,
-   "bytes": 27885,
-   "sha256": "9205d9cd0ef08cf752b28bafa9ecd23f42b6122864284c6354ead0735f081b22",
+   "seconds": 3.49,
+   "bytes": 28653,
+   "sha256": "5723a566d14cee14e7412c4a37abb0820af0353a9efa68c7159ee931b242676a",
    "text": "viśveśvarāya narakārṇavatāraṇāya",
    "screen": {
-    "result": "mismatch",
-    "score": 0.968,
-    "heard": "विश्वेश्वराय नरकाराणवतारणाय",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विश्वेश्वराय नरकार्णवतारणाय",
+    "problems": []
    }
   },
   {
@@ -7417,18 +7410,15 @@
    "line": 1,
    "src": "audio/daridrya-dahana-7-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 3.43,
-   "bytes": 28077,
-   "sha256": "5b23dc97833fb067e65bf55c8ad1e3d84ee2ce0565ca8d581f176b7adcc940d7",
+   "seconds": 3.49,
+   "bytes": 28653,
+   "sha256": "b47214734ac0124dfb0394dca473dc7a58dd9f7d084e381dc4e2e1c0dfd3a33c",
    "text": "nāgapriyāya narakārṇavatāraṇāya",
    "screen": {
-    "result": "mismatch",
-    "score": 0.933,
-    "heard": "नागप्रियाय नरकारार्णवतारणाय",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नागप्रियाय नरकार्णवतारणाय",
+    "problems": []
    }
   },
   {
@@ -10931,17 +10921,15 @@
    "line": 1,
    "src": "audio/gajendra-moksha-4-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.95,
-   "bytes": 48237,
-   "sha256": "92eb8214e42df048aeff3436277cc305f2e8579c73f2bea3998fe96dcb5eca98",
+   "seconds": 6.11,
+   "bytes": 49581,
+   "sha256": "b24f7c7515f366a7e596a7ffc30b02f0a9085fbb211da5b5f46d53d63a9adb20",
    "text": "aviddhadṛksākṣyubhayaṃ tadīkṣate sa ātmamūlo’vatu māṃ parātparaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.964,
-    "heard": "अविद्धदृक् साक्ष्युभयन्त दीक्षते स आत्ममूलो वतु मां परात् पररः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अविद्धदृक् साक्ष्युभयं तदीक्षते स आत्ममूलो वतु मां परात्परः",
+    "problems": []
    }
   },
   {
@@ -11494,17 +11482,15 @@
    "line": 0,
    "src": "audio/gajendra-moksha-21-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.8,
-   "bytes": 47085,
-   "sha256": "49c374922067f0d17ddec4809718d4b2657d09f4f9c91888a0ad157ed0ba1dce",
+   "seconds": 5.88,
+   "bytes": 47661,
+   "sha256": "1a90fc98f2009553a452064fabd0d150f2cefbd06953c7f9a88ec6417cb3fcfc",
    "text": "tamakṣaraṃ brahma paraṃ pareśamavyaktamādhyātmikayogagamyam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.964,
-    "heard": "तमक्षरं ब्रह्म पररं परेशमव्यक्तमाध्यात्मिकयोगगम्यम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.982,
+    "heard": "तमक्षरं ब्रह्म परं परेशमव्यक्तमाध्यात्मिकयोगगमम्",
+    "problems": []
    }
   },
   {
@@ -11989,18 +11975,15 @@
    "line": 1,
    "src": "audio/ganesha-108-names-2-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.47,
-   "bytes": 36525,
-   "sha256": "a5bea68e951372c97120cdfa9897f4a9dad66fd22ddd3a90614d4609c2cdce92",
+   "seconds": 4.29,
+   "bytes": 34989,
+   "sha256": "367c59855834b23d76e5eca0d321a2fbd3cd3fe4c4945f5b79942c9bcb6be562",
    "text": "sarvasiddhipradaḥ śarvatanayaḥ śarvarīpriyaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.927,
-    "heard": "सर्वसिद्धिप्रदः शतनयः शर्वरीप्रियः",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वसिद्धिप्रदः शर्वतनयः शर्वरीप्रियः",
+    "problems": []
    }
   },
   {
@@ -12094,17 +12077,15 @@
    "line": 1,
    "src": "audio/ganesha-108-names-5-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.69,
-   "bytes": 38253,
-   "sha256": "4fe5064f4638545bce320af4d984e73510c0eb3745fe1f60e5a97fb53589c493",
+   "seconds": 4.59,
+   "bytes": 37485,
+   "sha256": "4ed92e2cce42edb7a6207e2489562c979b9e2201448d44f464f41cb5c3bcdf56",
    "text": "kālo grahapatiḥ kāmī somasūryāgnilocanaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.973,
-    "heard": "कालो ग्रहपतिः कामी सोमसूर्या गनिलोचनः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कालो ग्रहपतिः कामी सोमसूर्याग्निलोचनः",
+    "problems": []
    }
   },
   {
@@ -13439,17 +13420,15 @@
    "line": 0,
    "src": "audio/ganesha-bhujangam-9-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.61,
-   "bytes": 53613,
-   "sha256": "b428a4754b53eae52268daa6afc0f768c02f15a960a3c911171306bd76dd2f12",
+   "seconds": 6.87,
+   "bytes": 55725,
+   "sha256": "d66cd05fd46743d02acd17df68ac555d9036e97f9c2c68fa132363ac7fca860e",
    "text": "imaṃ sustavaṃ prātarutthāya bhaktyā paṭhedyastu martyo labhetsarvakāmān",
    "screen": {
-    "result": "mismatch",
-    "score": 0.984,
-    "heard": "इमं सुस्तवं प्रातरुत्थाय भक्त्या पठेद यस्तु मर्त्यो लभेत् सर्वकामान्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इमं सुस्तवं प्रातरुत्थाय भक्त्या पठेद्यस्तु मर्त्यो लभेत् सर्वकामान्",
+    "problems": []
    }
   },
   {
@@ -14242,17 +14221,15 @@
    "line": 1,
    "src": "audio/ganga-stotram-7-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.07,
-   "bytes": 49197,
-   "sha256": "e317028002530ed0c54477099df7d5743d98691d9940dd830681ab57bab4a120",
+   "seconds": 5.25,
+   "bytes": 42669,
+   "sha256": "f37eced8891a3e0eb94eca2bcdc302fd969a5def44b0da7a17ed9afd4adad11d",
    "text": "narakanivāriṇi jāhnavi gaṅge kaluṣavināśini mahimottuṅge",
    "screen": {
-    "result": "mismatch",
-    "score": 0.942,
-    "heard": "नरकनिवारिणि जाहनविगङ्गे कलुषविनाशिनि महिमोत्तुङ्गे",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नरकनिवारिणि जाह्नविगङ्गे कलुषविनाशिनि महिमोत्तुङ्गे",
+    "problems": []
    }
   },
   {
@@ -15485,17 +15462,15 @@
    "line": 0,
    "src": "audio/gita-1-30-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.71,
-   "bytes": 38445,
-   "sha256": "f4d4bf79ef8fb169c1157c663645c5f1b5b60a8d693a4551a0c51df7826a8cf8",
+   "seconds": 4.59,
+   "bytes": 37485,
+   "sha256": "0b0ddeff0572c7c978a6639f4dbcba9db2bd47a2bff611f3f0bdeda74e20e058",
    "text": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate",
    "screen": {
-    "result": "mismatch",
-    "score": 0.927,
-    "heard": "गाण्डीवं श्रंसते हस्ता तक् चैव परिदह्यते",
-    "problems": [
-     "letters"
-    ]
+    "result": "pass",
+    "score": 0.951,
+    "heard": "गाण्डीवं श्रंसते हस्तात्वक् चैव परिदह्यते",
+    "problems": []
    }
   },
   {
@@ -18413,17 +18388,15 @@
    "line": 0,
    "src": "audio/gita-2-69-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.79,
-   "bytes": 39021,
-   "sha256": "222fc8e3a45611b53351ac3ec61165995b4b91b13740c7de0b26f6fe01b92ad4",
+   "seconds": 4.85,
+   "bytes": 39597,
+   "sha256": "fe3d24a7a3c7dc4342dba4be4c6dffb91a711a81d88be32fa8a4c9818adb7629",
    "text": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī",
    "screen": {
-    "result": "mismatch",
-    "score": 0.947,
-    "heard": "या निशा सर्वभूतानां तस्यां जागर्ति संमयमी",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी",
+    "problems": []
    }
   },
   {
@@ -21700,16 +21673,13 @@
    "voice": "vagdhenu",
    "seconds": 4.99,
    "bytes": 40557,
-   "sha256": "59344d129a85322245ed841007f614bbc6c82f6e337c0421c132da30ed41de88",
+   "sha256": "e40ab2cace08ee37786718f89902ea4aec1a282e38a0dbb6ea1ff6c2735ec248",
    "text": "paśyan śṛṇvanspṛśañjighrannaśnangacchansvapan śvasan",
    "screen": {
-    "result": "mismatch",
-    "score": 0.938,
-    "heard": "पश्यन् शृण्वन् स्पृशन् जिघ््रं नशनन् गच्छन् स्वपंश्वसन्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.958,
+    "heard": "पश्यन् शृण्वन् स्पृशन् जिघ््रन्नष्नन् गच्छन् स्वपं श्वसन्",
+    "problems": []
    }
   },
   {
@@ -22942,17 +22912,15 @@
    "line": 0,
    "src": "audio/gita-6-16-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.57,
-   "bytes": 37293,
-   "sha256": "83fc4d85c562addda87c2d050c0fe3dc477c519eab7f4748c1d9eb66b0fcbde8",
+   "seconds": 4.59,
+   "bytes": 37485,
+   "sha256": "6a6e8a8edfbbb0cc7819c884ea3c5eb0b83d9f96ce769fac45dba2a27312fb09",
    "text": "nātyaśnatastu yogo’sti na caikāntamanaśnataḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.974,
-    "heard": "नात्यश्नतस्तु योगो स्ति नचैकान्तमनशनतः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नात्यश्नतस्तु योगो स्ति नचैकान्तमनश्नतः",
+    "problems": []
    }
   },
   {
@@ -23983,17 +23951,15 @@
    "line": 1,
    "src": "audio/gita-6-46-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.99,
-   "bytes": 40557,
-   "sha256": "b8b009c0095f9fc38da52bef802a47b36b2d9715dec026e10e8bb63f353c7da1",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "b1283109f5e6788a8d55a25b4e55a5a782c08355746ee4afcf5042bc2ef5f750",
    "text": "karmibhyaścādhiko yogī tasmādyogī bhavārjuna",
    "screen": {
-    "result": "mismatch",
-    "score": 0.947,
-    "heard": "कर्मिभ्यश्चाधिको योगी तस्माद् योगी भर्जुन",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कर्मिभ्यश्चाधिको योगी तस्माद् योगी भवार्जुन",
+    "problems": []
    }
   },
   {
@@ -24191,17 +24157,15 @@
    "line": 1,
    "src": "audio/gita-7-5-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.57,
-   "bytes": 37293,
-   "sha256": "342269521e455bef84ee98209575e8875d630d275ec19caf30bfd52a8cf605fe",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "98c27aa731f2547dab9ca78d5adfeaaa1e13dc8df934f75c11c202b4980fdc7d",
    "text": "jīvabhūtāṃ mahābāho yayedaṃ dhāryate jagat",
    "screen": {
-    "result": "mismatch",
-    "score": 0.972,
-    "heard": "जीवभूतां महाबाहो य एेदं धार्यते जगत्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जीवभूतां महाबाहो ययेदं धार्यते जगत्",
+    "problems": []
    }
   },
   {
@@ -25230,17 +25194,15 @@
    "line": 0,
    "src": "audio/gita-8-6-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.65,
-   "bytes": 37869,
-   "sha256": "4f286b4d293c068b04dc928384e53a269cdcaef28b5cd2d568584b5c4428f0f5",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "721a37ae2a8dceb96d4132f88be0ccfae79e76c1e1b348e7e372c30a79e40a34",
    "text": "yaṃ yaṃ vāpi smaranbhāvaṃ tyajatyante kalevaram",
    "screen": {
-    "result": "mismatch",
-    "score": 0.951,
-    "heard": "यं यं वापि स्मरन् भं त्यजत्यन्ते कलेवरम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यं यं वापि स्मरन् भावन्त्यजत्यन्ते कलेवरं",
+    "problems": []
    }
   },
   {
@@ -25640,17 +25602,15 @@
    "line": 0,
    "src": "audio/gita-8-18-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.57,
-   "bytes": 37293,
-   "sha256": "b6f5b318abdbe882ca584940b3197102970691d606248c1a885dbd220a08ff5e",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "f34741af7724a3b79533d2052f8cc5a8fa8bd5413ae0b5877ab396a76a1477b2",
    "text": "avyaktādvyaktayaḥ sarvāḥ prabhavantyaharāgame",
    "screen": {
-    "result": "mismatch",
-    "score": 0.976,
-    "heard": "अव्यक्ताद व्यक्तयः सर्वाः प्रभवन्त्यहरागमे",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे",
+    "problems": []
    }
   },
   {
@@ -29503,17 +29463,15 @@
    "line": 1,
    "src": "audio/gita-11-27-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.9,
-   "bytes": 47853,
-   "sha256": "04563d1acf93d736e9ea97c800c12c800bbb922c61acc8a571d677ea4f2ad5ed",
+   "seconds": 5.98,
+   "bytes": 48429,
+   "sha256": "758ec1e8e59a6b59f4c24551e2ac0962fe32e7806ef0b7f51e42b91ed6da4250",
    "text": "kecidvilagnā daśanāntareṣu saṃdṛśyante cūrṇitairuttamāṅgaiḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.944,
-    "heard": "केचिद्व विलग्न दशनान्तरेषु सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "केचिद् विलग्ना दशनान्तरेषु सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः",
+    "problems": []
    }
   },
   {
@@ -29522,17 +29480,15 @@
    "line": 0,
    "src": "audio/gita-11-28-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.21,
-   "bytes": 50349,
-   "sha256": "1af629b62e5d5d113ade6f59ad48fe062643c014abf1b78798693222b63e8bbd",
+   "seconds": 5.97,
+   "bytes": 48429,
+   "sha256": "90e8051de79a5b1176ead35b910fbc28ed1cb04ed2d08a8ae2608c68d33e84d8",
    "text": "yathā nadīnāṃ bahavo’mbuvegāḥ samudramevābhimukhā dravanti",
    "screen": {
-    "result": "mismatch",
-    "score": 0.96,
-    "heard": "यथा नदीनां बहवो म्बुवेगाः समुद्रमेवाभिमुखाद द्रवन्ति",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.98,
+    "heard": "यथा नदीनां बहवो म्बुवेगाः समुद्रमेवाभिमुखाद् द्रवन्ति",
+    "problems": []
    }
   },
   {
@@ -31260,18 +31216,15 @@
    "line": 0,
    "src": "audio/gita-13-4-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.45,
-   "bytes": 36333,
-   "sha256": "a8396a77feb6083d0cc3a6931d3093425f99c68e1724458390457fa0f6315a2f",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "f0e4a169ec4fce5f9282ebee81375b35c569e1a7e02ce49e123d01a01745c7d2",
    "text": "tatkṣetraṃ yacca yādṛk ca yadvikāri yataśca yat",
    "screen": {
-    "result": "mismatch",
-    "score": 0.927,
-    "heard": "तत् क्षेत्रं यच्च यादृक् च यद्वकारारि यतश्च यत्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत् क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत्",
+    "problems": []
    }
   },
   {
@@ -35524,12 +35477,17 @@
    "sha256": "b61953f8140827b2d5fd11242cc75892f5f3dbe33f6fe4e88c88abc70c38665b",
    "text": "oṃ tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 1.0,
     "heard": "तत् सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः",
-    "problems": [
-     "om"
-    ]
+    "problems": [],
+    "om": {
+     "gain": 355.52,
+     "over_o": 91.58,
+     "over_others": 145.63,
+     "o": 0.27,
+     "m": 0.11
+    }
    }
   },
   {
@@ -38707,17 +38665,15 @@
    "line": 1,
    "src": "audio/gopi-gita-10-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.31,
-   "bytes": 43245,
-   "sha256": "2915b723f2623996e9fdaa46add1a24f7546619437f2f9c77a08b08406294ffc",
+   "seconds": 5.53,
+   "bytes": 44973,
+   "sha256": "f113f5fb7805497bd0d39e59ec3788a5d0bbd889336e8c292e2221b34313311d",
    "text": "rahasi saṃvido yā hṛdispṛśaḥ kuhaka no manaḥ kṣobhayanti hi",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.98,
-    "heard": "रहसि संविदो या हृदि सपृशः कुह क नो मनः क्षोभयन्ति हि",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "रहसि संविदो या हृदिः स्पृशः कुह कनो मनः क्षो भयन्ति हि",
+    "problems": []
    }
   },
   {
@@ -43196,6 +43152,2538 @@
    }
   },
   {
+   "id": "hanuman-108-names-1-1",
+   "verse": "hanuman-108-names-1",
+   "line": 0,
+   "src": "audio/hanuman-108-names-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.68,
+   "bytes": 22125,
+   "sha256": "d2f4f6a2cbce28db57ff0d2c6ad482fb3b0c40467f30205ca3182bc8a98dc8fb",
+   "text": "oṃ āñjaneyāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "आञ्जनेयाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 103.99,
+     "over_o": 66.91,
+     "over_others": 0.62,
+     "o": 0.27,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-1-2",
+   "verse": "hanuman-108-names-1",
+   "line": 1,
+   "src": "audio/hanuman-108-names-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.59,
+   "bytes": 21357,
+   "sha256": "db7817a60f6febe9139b5af3d279a1c81373de8197e2be5b2f355e261b35a198",
+   "text": "oṃ mahāvīrāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महावीराय नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-1-3",
+   "verse": "hanuman-108-names-1",
+   "line": 2,
+   "src": "audio/hanuman-108-names-1-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.75,
+   "bytes": 22701,
+   "sha256": "c40577a035b3222bc67ef757dba781900fce5f6f15a673c883480a5a88ea42d3",
+   "text": "oṃ mārutātmajāya namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "मारुतात्मजाय नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 162.07,
+     "over_o": -10.27,
+     "over_others": 30.14,
+     "o": 0.25,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-1-4",
+   "verse": "hanuman-108-names-1",
+   "line": 3,
+   "src": "audio/hanuman-108-names-1-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.63,
+   "bytes": 29805,
+   "sha256": "366cea4cfdf8a75882bc2bc1f396d6a67e10a3e6ee56149e510965d55512fb6c",
+   "text": "oṃ tattvajñānapradāyakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत्त्वज्ञानप्रदायकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 123.95,
+     "over_o": 56.27,
+     "over_others": 17.66,
+     "o": 0.15,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-1-5",
+   "verse": "hanuman-108-names-1",
+   "line": 4,
+   "src": "audio/hanuman-108-names-1-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.03,
+   "bytes": 16941,
+   "sha256": "37c0e5fe592df3213f435b3f10d6000b4467eb44bcfff56b6808587c68b4cbb3",
+   "text": "oṃ hanumate namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हनुमते नमः",
+    "problems": [],
+    "om": {
+     "gain": 314.72,
+     "over_o": 143.16,
+     "over_others": 159.86,
+     "o": 0.25,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-1-6",
+   "verse": "hanuman-108-names-1",
+   "line": 5,
+   "src": "audio/hanuman-108-names-1-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "1d6705febf2ba774144899dd4b24fdf1151d5e1dc11502f0315141701cfb1974",
+   "text": "oṃ sītādevīmudrāpradāyakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सीतादेवीमुद्राप्रदायकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 221.34,
+     "over_o": 111.7,
+     "over_others": 69.67,
+     "o": 0.31,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-1",
+   "verse": "hanuman-108-names-2",
+   "line": 0,
+   "src": "audio/hanuman-108-names-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.42,
+   "bytes": 28077,
+   "sha256": "b83269efc3bb4c556867eb9a0bd444d2d531cf509feb331f6d255a8d841317de",
+   "text": "oṃ aśokavanavicchetre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.955,
+    "heard": "अशोकवनवि क्च्छेत्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 462.39,
+     "over_o": 126.79,
+     "over_others": 163.81,
+     "o": 0.34,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-2",
+   "verse": "hanuman-108-names-2",
+   "line": 1,
+   "src": "audio/hanuman-108-names-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.37,
+   "bytes": 27693,
+   "sha256": "0b9ec1ab3f1786acab9970c4ad42ce6b201236bef90404ceba0c067eee858bcc",
+   "text": "oṃ sarvamāyāvibhañjanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वमायाविभञ्जनाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 172.22,
+     "over_o": 44.15,
+     "over_others": 82.37,
+     "o": 0.23,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-3",
+   "verse": "hanuman-108-names-2",
+   "line": 2,
+   "src": "audio/hanuman-108-names-2-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.19,
+   "bytes": 26157,
+   "sha256": "896d50d450a61405543a4515d334640a3983b90f99ce1260c0fa939f399cbe29",
+   "text": "oṃ sarvabandhavimoktre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.957,
+    "heard": "ं सर्वबन्धविमोक्त्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 332.26,
+     "over_o": 135.59,
+     "over_others": 147.86,
+     "o": 0.25,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-4",
+   "verse": "hanuman-108-names-2",
+   "line": 3,
+   "src": "audio/hanuman-108-names-2-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.53,
+   "bytes": 29037,
+   "sha256": "75810fa2fbf7993fb69cb57eefe997c2af6c57f4773415373143ec4246baba4f",
+   "text": "oṃ rakṣovidhvaṃsakārakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रक्षो विध्वंसकारकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 219.41,
+     "over_o": 87.73,
+     "over_others": 129.51,
+     "o": 0.22,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-5",
+   "verse": "hanuman-108-names-2",
+   "line": 4,
+   "src": "audio/hanuman-108-names-2-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.46,
+   "bytes": 28461,
+   "sha256": "cd20f63ffbea6e276e7eb6cf34508cb045c10783c83b4a3eb23340196eb2ad1e",
+   "text": "oṃ paravidyāparihārāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परविद्यापरिहाराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 349.86,
+     "over_o": 105.72,
+     "over_others": 166.09,
+     "o": 0.3,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-2-6",
+   "verse": "hanuman-108-names-2",
+   "line": 5,
+   "src": "audio/hanuman-108-names-2-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.15,
+   "bytes": 25965,
+   "sha256": "47739e17dbf9a3df060ac48e1f2d286477f17fbf00a3f928509d68238eeb26c4",
+   "text": "oṃ paraśauryavināśāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परशौर्यविनाशाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 514.07,
+     "over_o": 221.28,
+     "over_others": 266.52,
+     "o": 0.34,
+     "m": 0.18
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-1",
+   "verse": "hanuman-108-names-3",
+   "line": 0,
+   "src": "audio/hanuman-108-names-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.26,
+   "bytes": 26925,
+   "sha256": "1932eaed737d4efe8b89f475ec13c40bcae2ae847418b550a1d35678e77c78c9",
+   "text": "oṃ paramantranirākartre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परमन्त्रनिराकर्त्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 531.12,
+     "over_o": 181.31,
+     "over_others": 221.25,
+     "o": 0.36,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-2",
+   "verse": "hanuman-108-names-3",
+   "line": 1,
+   "src": "audio/hanuman-108-names-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.29,
+   "bytes": 27117,
+   "sha256": "039bcc89107a820ba836bd9301bf663c6209c68c3e5e2e10f707c9ee5e1c8493",
+   "text": "oṃ parayantraprabhedakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परयन्त्रप्रभेदकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 323.25,
+     "over_o": 64.23,
+     "over_others": 123.72,
+     "o": 0.26,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-3",
+   "verse": "hanuman-108-names-3",
+   "line": 2,
+   "src": "audio/hanuman-108-names-3-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.26,
+   "bytes": 26925,
+   "sha256": "414de48dbe03525d011cec1befdec707ad73c7cfaa6a84eaaf9dd1a6793ca639",
+   "text": "oṃ sarvagrahavināśine namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वग्रहविनाशिने नमः",
+    "problems": [],
+    "om": {
+     "gain": 397.84,
+     "over_o": 128.3,
+     "over_others": 177.22,
+     "o": 0.29,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-4",
+   "verse": "hanuman-108-names-3",
+   "line": 3,
+   "src": "audio/hanuman-108-names-3-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.45,
+   "bytes": 28269,
+   "sha256": "7d4df00682653cae24cc7ccde9546e44f15ffee8e1dc8ba72b8568fe443707a7",
+   "text": "oṃ bhīmasenasahāyakṛte namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भीमसेन सहायकृते नमः",
+    "problems": [],
+    "om": {
+     "gain": 501.21,
+     "over_o": 233.18,
+     "over_others": 266.63,
+     "o": 0.32,
+     "m": 0.22
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-5",
+   "verse": "hanuman-108-names-3",
+   "line": 4,
+   "src": "audio/hanuman-108-names-3-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.95,
+   "bytes": 24429,
+   "sha256": "46911ebf26f6107592bdb621b60a5e50629d8ae883982f5081cd7ad9070209f9",
+   "text": "oṃ sarvaduḥkhaharāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वदुःखहराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 198.69,
+     "over_o": 79.11,
+     "over_others": 89.96,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-3-6",
+   "verse": "hanuman-108-names-3",
+   "line": 5,
+   "src": "audio/hanuman-108-names-3-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.89,
+   "bytes": 23853,
+   "sha256": "f103e72d5aa56d7920cdfe81ceb6ec8dcf3a948d4d9dc875722d9fc28c6db0d2",
+   "text": "oṃ sarvalokacāriṇe namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वलोकचारिणे नमः",
+    "problems": [],
+    "om": {
+     "gain": 384.02,
+     "over_o": 110.96,
+     "over_others": 162.76,
+     "o": 0.27,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-1",
+   "verse": "hanuman-108-names-4",
+   "line": 0,
+   "src": "audio/hanuman-108-names-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "172dbb1eaa6b603cf289c32eeafbaaa068c5e0db6e5197c6fa38eccd87aa79d9",
+   "text": "oṃ manojavāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ मनोजवाय नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-2",
+   "verse": "hanuman-108-names-4",
+   "line": 1,
+   "src": "audio/hanuman-108-names-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.61,
+   "bytes": 29613,
+   "sha256": "a87bec5c0f6b4df62889d5af245168619170103c10003ae304e594d965f56d52",
+   "text": "oṃ pārijātadrumūlasthāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पारिजातद्रुमूलस्थाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 395.04,
+     "over_o": 83.8,
+     "over_others": 130.49,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-3",
+   "verse": "hanuman-108-names-4",
+   "line": 2,
+   "src": "audio/hanuman-108-names-4-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.26,
+   "bytes": 26925,
+   "sha256": "91a6f7a6d54ef91f3b6df36c4a71a3de970f2c7ce4b432f374ec71cfd3894fe1",
+   "text": "oṃ sarvamantrasvarūpāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वमन्त्रस्वरूपाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 355.39,
+     "over_o": 131.47,
+     "over_others": 157.81,
+     "o": 0.28,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-4",
+   "verse": "hanuman-108-names-4",
+   "line": 3,
+   "src": "audio/hanuman-108-names-4-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.28,
+   "bytes": 26925,
+   "sha256": "af4a2815efe11fe32a6f4d1d0b2b4e26b6372c776529a4e8c2b5ccf95a299923",
+   "text": "oṃ sarvatantrasvarūpāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वतन्त्रस्वरूपाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 252.55,
+     "over_o": 84.03,
+     "over_others": 109.66,
+     "o": 0.26,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-5",
+   "verse": "hanuman-108-names-4",
+   "line": 4,
+   "src": "audio/hanuman-108-names-4-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.09,
+   "bytes": 25389,
+   "sha256": "31e1417407ce8a30d4cbf423d29f9906ef133c2b6e6494f50f90eec81f9fa477",
+   "text": "oṃ sarvayantrātmakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वयन्त्रात्मकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 349.33,
+     "over_o": 96.35,
+     "over_others": 153.13,
+     "o": 0.3,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-4-6",
+   "verse": "hanuman-108-names-4",
+   "line": 5,
+   "src": "audio/hanuman-108-names-4-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "2e9c9899c619416d31c0dd99a1dded0103380bb6dc3d4158deba1fe8509f2c4c",
+   "text": "oṃ kapīśvarāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ कपेश्वराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 136.6,
+     "over_o": 104.21,
+     "over_others": 35.42,
+     "o": 0.2,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-1",
+   "verse": "hanuman-108-names-5",
+   "line": 0,
+   "src": "audio/hanuman-108-names-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "9e563abefdef6933bc163f6e42a9fd669f4eda25acc6fa40721f244ed5bc6583",
+   "text": "oṃ mahākāyāya namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाकायाय नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 142.36,
+     "over_o": -20.9,
+     "over_others": 32.15,
+     "o": 0.3,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-2",
+   "verse": "hanuman-108-names-5",
+   "line": 1,
+   "src": "audio/hanuman-108-names-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.89,
+   "bytes": 23853,
+   "sha256": "434197299fb421ea815d503b53aea879dba365bca30167a1a4fc8e25bafb95e2",
+   "text": "oṃ sarvarogaharāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वरोगहराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 214.95,
+     "over_o": 67.9,
+     "over_others": 101.9,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-3",
+   "verse": "hanuman-108-names-5",
+   "line": 2,
+   "src": "audio/hanuman-108-names-5-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.85,
+   "bytes": 15597,
+   "sha256": "05d0a979c2eacb58ac64ca8e5efe3234277bc93aa63e4175bb2a5181c135b7f1",
+   "text": "oṃ prabhave namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रभवे नमः",
+    "problems": [],
+    "om": {
+     "gain": 325.22,
+     "over_o": 49.59,
+     "over_others": 91.5,
+     "o": 0.33,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-4",
+   "verse": "hanuman-108-names-5",
+   "line": 3,
+   "src": "audio/hanuman-108-names-5-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.81,
+   "bytes": 23277,
+   "sha256": "7462ecf5b4d1d39e9a10bdd5ae06a414db93d8211b70b87cc3ab73f93dd59d59",
+   "text": "oṃ balasiddhikarāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "बलसिद्धिकराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 325.14,
+     "over_o": 131.67,
+     "over_others": 158.96,
+     "o": 0.23,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-5",
+   "verse": "hanuman-108-names-5",
+   "line": 4,
+   "src": "audio/hanuman-108-names-5-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.21,
+   "bytes": 34413,
+   "sha256": "292a2302fab7cd748576a1bf8d772eb958bff12198c9446320ec854a645a06ae",
+   "text": "oṃ sarvavidyāsampatpradāyakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वविद्यासम्पत्प्रदायकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 211.76,
+     "over_o": 99.86,
+     "over_others": 55.1,
+     "o": 0.19,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-5-6",
+   "verse": "hanuman-108-names-5",
+   "line": 5,
+   "src": "audio/hanuman-108-names-5-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.11,
+   "bytes": 25581,
+   "sha256": "6f7a5913a9cbe456006db936f87178861c1dbd6f9f5c986242a13af050c07d95",
+   "text": "oṃ kapisenānāyakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कपिसेनानायकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 166.03,
+     "over_o": 55.98,
+     "over_others": 69.61,
+     "o": 0.23,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-1",
+   "verse": "hanuman-108-names-6",
+   "line": 0,
+   "src": "audio/hanuman-108-names-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.33,
+   "bytes": 27309,
+   "sha256": "351742fbf809723b9d79ea5e0579232a41a61e9d151e7270174a4ce3ade18294",
+   "text": "oṃ bhaviṣyaccaturānanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भविष्यच्चतुराननाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 417.53,
+     "over_o": 175.5,
+     "over_others": 236.31,
+     "o": 0.28,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-2",
+   "verse": "hanuman-108-names-6",
+   "line": 1,
+   "src": "audio/hanuman-108-names-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.26,
+   "bytes": 26925,
+   "sha256": "9c172dc7c5ee11c9fe46f7bae42e2fdbb22235e1d63c86bd853fdbd9f28f3bba",
+   "text": "oṃ kumārabrahmacāriṇe namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.96,
+    "heard": "ओ कुमारब्रह्मचारिणे नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-3",
+   "verse": "hanuman-108-names-6",
+   "line": 2,
+   "src": "audio/hanuman-108-names-6-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.29,
+   "bytes": 27117,
+   "sha256": "3f6d4af692e47b2cbb0f9e69034a0b70a8fce0caaacbfcc35134433ce583fa0f",
+   "text": "oṃ ratnakuṇḍaladīptimate namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रत्नकुण्डलदीप्तिमते नमः",
+    "problems": [],
+    "om": {
+     "gain": 384.68,
+     "over_o": 184.38,
+     "over_others": 196.53,
+     "o": 0.27,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-4",
+   "verse": "hanuman-108-names-6",
+   "line": 3,
+   "src": "audio/hanuman-108-names-6-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.45,
+   "bytes": 44397,
+   "sha256": "76a5cc2e4ef63f75030c25e73092fe3fca84560c2c1d805f2e691be250e27a38",
+   "text": "oṃ sañcaladvālasannaddhalambamānaśikhojjvalāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.978,
+    "heard": "सञ्चलद्वालसन्नद्धलम्बमानशिखो्ज्वलाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 324.45,
+     "over_o": 114.11,
+     "over_others": 177.07,
+     "o": 0.27,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-5",
+   "verse": "hanuman-108-names-6",
+   "line": 4,
+   "src": "audio/hanuman-108-names-6-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.06,
+   "bytes": 33069,
+   "sha256": "3470a248a12bb60073dd5a80467aa5de47a75c3737098656b2ed8b9202d2f039",
+   "text": "oṃ gandharvavidyātattvajñānāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "गन्धर्वविद्यातत्त्वज्ञानाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 104.77,
+     "over_o": 88.74,
+     "over_others": 19.57,
+     "o": 0.2,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-6-6",
+   "verse": "hanuman-108-names-6",
+   "line": 5,
+   "src": "audio/hanuman-108-names-6-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.21,
+   "bytes": 26349,
+   "sha256": "cb7eb5f890e7a658e25d5f3471dc25bfcf031df192392f8934b3cf7056d7b838",
+   "text": "oṃ mahābalaparākramāya namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाबलपराक्रमाय नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 86.95,
+     "over_o": -11.75,
+     "over_others": -11.26,
+     "o": 0.25,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-1",
+   "verse": "hanuman-108-names-7",
+   "line": 0,
+   "src": "audio/hanuman-108-names-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.93,
+   "bytes": 24237,
+   "sha256": "feb8d790ee089e478d4fd85206aab0ec0d5e2f8e2c17604c90fac46f7c05c518",
+   "text": "oṃ kārāgṛhavimoktre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओङ्कारागृहविमोक्त्रे नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-2",
+   "verse": "hanuman-108-names-7",
+   "line": 1,
+   "src": "audio/hanuman-108-names-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.41,
+   "bytes": 28077,
+   "sha256": "7f659565332d9a5423b268f4c7e91ac2dc573a9ab6355132686960f6930cec5a",
+   "text": "oṃ śṛṅkhalābandhavimuktāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शृङ्खलाबन्धविमुक्ताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 295.48,
+     "over_o": 76.26,
+     "over_others": 136.8,
+     "o": 0.26,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-3",
+   "verse": "hanuman-108-names-7",
+   "line": 2,
+   "src": "audio/hanuman-108-names-7-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.99,
+   "bytes": 24621,
+   "sha256": "12c5564c0e2762cc8c860ba95c87421847134038c8e3246b3b2400bcbcc3b0c5",
+   "text": "oṃ sāgarottārakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सागरोत्तारकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 190.49,
+     "over_o": 44.0,
+     "over_others": 91.72,
+     "o": 0.26,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-4",
+   "verse": "hanuman-108-names-7",
+   "line": 3,
+   "src": "audio/hanuman-108-names-7-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "1d194acdc0acecba1e8742baf42c191297a8608a30d31f70d70d37d69f74a1e0",
+   "text": "oṃ prājñāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्राज्ञाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 187.97,
+     "over_o": 91.62,
+     "over_others": 94.68,
+     "o": 0.23,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-5",
+   "verse": "hanuman-108-names-7",
+   "line": 4,
+   "src": "audio/hanuman-108-names-7-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.62,
+   "bytes": 21741,
+   "sha256": "2ffc63e503e646484c75da559376847017bba803b3f547d30a8fcc835c6af05a",
+   "text": "oṃ rāmadūtāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रामदूताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 112.15,
+     "over_o": 85.71,
+     "over_others": 10.33,
+     "o": 0.2,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-7-6",
+   "verse": "hanuman-108-names-7",
+   "line": 5,
+   "src": "audio/hanuman-108-names-7-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.38,
+   "bytes": 19821,
+   "sha256": "971faac4fad9f24e9589e6e7bf3d26a13da7a4973ce430473f5fe9f295f2944a",
+   "text": "oṃ pratāpavate namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रतापवते नमः",
+    "problems": [],
+    "om": {
+     "gain": 425.04,
+     "over_o": 144.22,
+     "over_others": 198.54,
+     "o": 0.34,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-1",
+   "verse": "hanuman-108-names-8",
+   "line": 0,
+   "src": "audio/hanuman-108-names-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.13,
+   "bytes": 17709,
+   "sha256": "dda2d17f9cb0c1cc8b441f48750ad4a0ed26bf21e00aba1bd619f24057b0081b",
+   "text": "oṃ vānarāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वानराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 307.78,
+     "over_o": 117.21,
+     "over_others": 168.97,
+     "o": 0.29,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-2",
+   "verse": "hanuman-108-names-8",
+   "line": 1,
+   "src": "audio/hanuman-108-names-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.69,
+   "bytes": 22317,
+   "sha256": "750ad0b70096bc1b3f0bf66c9b8f1ce3174cf4fb7ca25b0819eeee8ca844e441",
+   "text": "oṃ kesarīsutāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.947,
+    "heard": "ओ केसरीसुताय नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-3",
+   "verse": "hanuman-108-names-8",
+   "line": 2,
+   "src": "audio/hanuman-108-names-8-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.55,
+   "bytes": 29037,
+   "sha256": "e6b482c5ef63169d3d8c3f4d9fc76e34a47a04efa5f7948a887d6fe33b859800",
+   "text": "oṃ sītāśokanivāraṇāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सीताशोकनिवारणाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 200.76,
+     "over_o": 107.58,
+     "over_others": 81.5,
+     "o": 0.24,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-4",
+   "verse": "hanuman-108-names-8",
+   "line": 3,
+   "src": "audio/hanuman-108-names-8-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.68,
+   "bytes": 30189,
+   "sha256": "d839f697b309b8617eaa8cc9858f5b910c72aa2f25bd352251941aa00be2cacc",
+   "text": "oṃ añjanāgarbhasambhūtāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अञ्जनागर्भसम्भूताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 247.04,
+     "over_o": 90.51,
+     "over_others": 109.93,
+     "o": 0.25,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-5",
+   "verse": "hanuman-108-names-8",
+   "line": 4,
+   "src": "audio/hanuman-108-names-8-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.58,
+   "bytes": 29421,
+   "sha256": "2f91b0d97ae9c4572f98493ad322acac9c6e991c820a18a402154c1cc0d152cc",
+   "text": "oṃ bālārkasadṛśānanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "बालार्कसदृशाननाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 231.34,
+     "over_o": 103.53,
+     "over_others": 129.56,
+     "o": 0.24,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-8-6",
+   "verse": "hanuman-108-names-8",
+   "line": 5,
+   "src": "audio/hanuman-108-names-8-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.19,
+   "bytes": 26157,
+   "sha256": "44aed329af90d9b02ca41fff927633952613106b0c8a409d578b12514c876b26",
+   "text": "oṃ vibhīṣaṇapriyakarāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विभीषणप्रियकराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 172.06,
+     "over_o": 97.49,
+     "over_others": 94.2,
+     "o": 0.24,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-1",
+   "verse": "hanuman-108-names-9",
+   "line": 0,
+   "src": "audio/hanuman-108-names-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.25,
+   "bytes": 26733,
+   "sha256": "9b28091473d2152e57ec764e46beffb78dcf0535d21115a7a64850bea86d0074",
+   "text": "oṃ daśagrīvakulāntakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दशग्रीवकुलान्तकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 262.06,
+     "over_o": 80.05,
+     "over_others": 150.08,
+     "o": 0.23,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-2",
+   "verse": "hanuman-108-names-9",
+   "line": 1,
+   "src": "audio/hanuman-108-names-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.25,
+   "bytes": 26733,
+   "sha256": "1c4d015df36f03c6a534c769b729d1ff2e7d407faab12a57c827c0c0bdc98e15",
+   "text": "oṃ lakṣmaṇaprāṇadātre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लक्ष्मणप्राणदात्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 214.34,
+     "over_o": 137.44,
+     "over_others": 134.61,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-3",
+   "verse": "hanuman-108-names-9",
+   "line": 2,
+   "src": "audio/hanuman-108-names-9-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.46,
+   "bytes": 20397,
+   "sha256": "a957b1335475e8299390a7125d3c45c84ef9c870e324467fbaa541ead0682603",
+   "text": "oṃ vajrakāyāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वज्रकायाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 413.18,
+     "over_o": 143.09,
+     "over_others": 199.13,
+     "o": 0.28,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-4",
+   "verse": "hanuman-108-names-9",
+   "line": 3,
+   "src": "audio/hanuman-108-names-9-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.47,
+   "bytes": 20397,
+   "sha256": "3c2be5c209b9b99daf3dccdddc03f9e44ba664216e4c7a2e7e7132c4877b55d5",
+   "text": "oṃ mahādyutaye namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ महाद्युतये नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-5",
+   "verse": "hanuman-108-names-9",
+   "line": 4,
+   "src": "audio/hanuman-108-names-9-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.53,
+   "bytes": 20973,
+   "sha256": "6b0adfa41709ac723515381bb4b5faeadda3b13ef5282588f1380f16457a6d93",
+   "text": "oṃ cirañjīvine namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चिरञ्जीविने नमः",
+    "problems": [],
+    "om": {
+     "gain": 203.44,
+     "over_o": 69.01,
+     "over_others": 88.36,
+     "o": 0.2,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-9-6",
+   "verse": "hanuman-108-names-9",
+   "line": 5,
+   "src": "audio/hanuman-108-names-9-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "9634dd9e29d1478a82db82d4e2c3863ebde4952576f1afe69920bf8907576988",
+   "text": "oṃ rāmabhaktāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रामभक्ताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 326.73,
+     "over_o": 140.22,
+     "over_others": 158.83,
+     "o": 0.33,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-1",
+   "verse": "hanuman-108-names-10",
+   "line": 0,
+   "src": "audio/hanuman-108-names-10-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.17,
+   "bytes": 26157,
+   "sha256": "b7242ebd306ef283800ddbcdc1d5b17c03aa14906544d5555e5a31a60eae4958",
+   "text": "oṃ daityakāryavighātāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दैत्यकार्यविघाताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 289.79,
+     "over_o": 90.41,
+     "over_others": 146.91,
+     "o": 0.23,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-2",
+   "verse": "hanuman-108-names-10",
+   "line": 1,
+   "src": "audio/hanuman-108-names-10-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.37,
+   "bytes": 19629,
+   "sha256": "14fe3e152bfa603a843b0c7b1f4cab67c9fbd39e800e7837f109fda8a6ed3f20",
+   "text": "oṃ akṣahantre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अक्षहन्त्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 393.1,
+     "over_o": 190.62,
+     "over_others": 196.14,
+     "o": 0.28,
+     "m": 0.17
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-3",
+   "verse": "hanuman-108-names-10",
+   "line": 2,
+   "src": "audio/hanuman-108-names-10-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "831748bb1ae27e7b6058d0775aa4098687846b05dd69c0d28ab2c88ed5d14100",
+   "text": "oṃ kāñcanābhāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "काञ्चनाभाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 272.55,
+     "over_o": 84.68,
+     "over_others": 140.68,
+     "o": 0.29,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-4",
+   "verse": "hanuman-108-names-10",
+   "line": 3,
+   "src": "audio/hanuman-108-names-10-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "7b8c351cc185a1fc1a9a3522124dcf6e3ffc3cc2716c29162c9af57ef04646e3",
+   "text": "oṃ pañcavaktrāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पञ्चवक्त्राय नमः",
+    "problems": [],
+    "om": {
+     "gain": 375.0,
+     "over_o": 133.93,
+     "over_others": 175.67,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-5",
+   "verse": "hanuman-108-names-10",
+   "line": 4,
+   "src": "audio/hanuman-108-names-10-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.46,
+   "bytes": 20397,
+   "sha256": "058c39a3633d3c036dbe39428d4ef368d83c2e42a089c78bd303b4c9ef515a88",
+   "text": "oṃ mahātapase namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महातपसे नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-10-6",
+   "verse": "hanuman-108-names-10",
+   "line": 5,
+   "src": "audio/hanuman-108-names-10-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.91,
+   "bytes": 24045,
+   "sha256": "bd82368df6f6abfe6e272a6852407fa88a8a3f4412d1b8048b3c80697d1b6ba5",
+   "text": "oṃ laṅkiṇībhañjanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लङ्किणीभञ्जनाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 322.42,
+     "over_o": 56.48,
+     "over_others": 110.46,
+     "o": 0.28,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-1",
+   "verse": "hanuman-108-names-11",
+   "line": 0,
+   "src": "audio/hanuman-108-names-11-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "cc459ed97bc941dd1c47da243469aa6e097209a988a2b112a3d644902d05f384",
+   "text": "oṃ śrīmate namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीमते नमः",
+    "problems": [],
+    "om": {
+     "gain": 419.55,
+     "over_o": 162.34,
+     "over_others": 218.31,
+     "o": 0.28,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-2",
+   "verse": "hanuman-108-names-11",
+   "line": 1,
+   "src": "audio/hanuman-108-names-11-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.45,
+   "bytes": 28269,
+   "sha256": "4b2e5fee1f2d8396b0511b296334f8be362c86259e2bf9ecc5b686acf98018d8",
+   "text": "oṃ siṃhikāprāṇabhañjanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सिंहिकाप्राणभञ्जनाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 301.56,
+     "over_o": 38.23,
+     "over_others": 95.18,
+     "o": 0.26,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-3",
+   "verse": "hanuman-108-names-11",
+   "line": 2,
+   "src": "audio/hanuman-108-names-11-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.58,
+   "bytes": 29421,
+   "sha256": "5aba221c6ff3b5b9310939eed289379eece5d0ef89dad8fa14f297e68df229a0",
+   "text": "oṃ gandhamādanaśailasthāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "गन्धमादनशैलस्थाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 221.72,
+     "over_o": 88.63,
+     "over_others": 120.58,
+     "o": 0.24,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-4",
+   "verse": "hanuman-108-names-11",
+   "line": 3,
+   "src": "audio/hanuman-108-names-11-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.49,
+   "bytes": 28653,
+   "sha256": "7fdb0641e2fbf7823785a29bf73eb9c0fd36c0768a75c3647bd387be6749662f",
+   "text": "oṃ laṅkāpuravidāhakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लङ्कापुरविदाहकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 249.37,
+     "over_o": 79.02,
+     "over_others": 127.18,
+     "o": 0.25,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-5",
+   "verse": "hanuman-108-names-11",
+   "line": 4,
+   "src": "audio/hanuman-108-names-11-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.93,
+   "bytes": 24237,
+   "sha256": "b7b4b32eb942a8b56a066539f72276ae60db1b68ef2de06a4c7699f969e5e3f8",
+   "text": "oṃ sugrīvasacivāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुग्रीवसचिवाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 271.19,
+     "over_o": 119.48,
+     "over_others": 131.21,
+     "o": 0.27,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-11-6",
+   "verse": "hanuman-108-names-11",
+   "line": 5,
+   "src": "audio/hanuman-108-names-11-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "ef0c3da5720f20523e0d86e5c43451332c465d2e0900374f65bed5ff5ab74dbc",
+   "text": "oṃ dhīrāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "धीराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 307.06,
+     "over_o": 103.09,
+     "over_others": 168.06,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-1",
+   "verse": "hanuman-108-names-12",
+   "line": 0,
+   "src": "audio/hanuman-108-names-12-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "5a39251834be6e39b25d722f267c3a864293b0e3c8993b4ee3bde216e432dd18",
+   "text": "oṃ śūrāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शूराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 320.8,
+     "over_o": 146.77,
+     "over_others": 144.14,
+     "o": 0.26,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-2",
+   "verse": "hanuman-108-names-12",
+   "line": 1,
+   "src": "audio/hanuman-108-names-12-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.81,
+   "bytes": 23277,
+   "sha256": "a58117b5a467c4debe2e29a1996e58a3fa282fb7342603c6d8c5216e29fea56b",
+   "text": "oṃ daityakulāntakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दैत्यकुलान्तकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 181.1,
+     "over_o": 65.77,
+     "over_others": 96.69,
+     "o": 0.18,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-3",
+   "verse": "hanuman-108-names-12",
+   "line": 2,
+   "src": "audio/hanuman-108-names-12-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.59,
+   "bytes": 21357,
+   "sha256": "c5153aa110733417fc9ad2933da3f345b3ed696c2b7905034a4fe40bd0ac1a73",
+   "text": "oṃ surārcitāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरार्चिताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 342.29,
+     "over_o": 125.72,
+     "over_others": 175.52,
+     "o": 0.29,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-4",
+   "verse": "hanuman-108-names-12",
+   "line": 3,
+   "src": "audio/hanuman-108-names-12-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.62,
+   "bytes": 21741,
+   "sha256": "aa1bc7aec723bfd2a231493f32ba9517c94d9121791d9e7a8c67ee731137cf11",
+   "text": "oṃ mahātejase namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महातेजसे नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 192.32,
+     "over_o": -6.67,
+     "over_others": 46.2,
+     "o": 0.29,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-5",
+   "verse": "hanuman-108-names-12",
+   "line": 4,
+   "src": "audio/hanuman-108-names-12-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.89,
+   "bytes": 31917,
+   "sha256": "96e1c62a26a5a72e2d1f6028501956be0f469ff3e321e446bd964c9a5f5e8b08",
+   "text": "oṃ rāmacūḍāmaṇipradāyakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रामचूडामणिप्रदायकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 281.63,
+     "over_o": 145.99,
+     "over_others": 116.75,
+     "o": 0.25,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-12-6",
+   "verse": "hanuman-108-names-12",
+   "line": 5,
+   "src": "audio/hanuman-108-names-12-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.46,
+   "bytes": 20397,
+   "sha256": "406cf780e192b579b140107860fe96d34dc4a75c5c92bdb98661aa13407b7892",
+   "text": "oṃ kāmarūpāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कामरूपाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 288.04,
+     "over_o": 52.5,
+     "over_others": 96.5,
+     "o": 0.3,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-1",
+   "verse": "hanuman-108-names-13",
+   "line": 0,
+   "src": "audio/hanuman-108-names-13-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "039629717dcc90648a9143959d2293207538d963ff7cb2d156df88f3c2a0fda2",
+   "text": "oṃ piṅgalākṣāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पिङ्गलाक्षाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 329.1,
+     "over_o": 75.55,
+     "over_others": 128.97,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-2",
+   "verse": "hanuman-108-names-13",
+   "line": 1,
+   "src": "audio/hanuman-108-names-13-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.49,
+   "bytes": 28653,
+   "sha256": "dfdf384f2257d5b76515fab2f4d00e2a27320ac5f34ec3fc4e5b56cb85bd48a1",
+   "text": "oṃ vārdhimainākapūjitāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.958,
+    "heard": "वाधिमैनाकपूजिताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 389.17,
+     "over_o": 111.31,
+     "over_others": 172.49,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-3",
+   "verse": "hanuman-108-names-13",
+   "line": 2,
+   "src": "audio/hanuman-108-names-13-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.23,
+   "bytes": 34605,
+   "sha256": "c5daf0aa1ecfe9233aade5072541be802ad9f6e7b4960a53cbf1fbf8ea5fc43b",
+   "text": "oṃ kabalīkṛtamārtāṇḍamaṇḍalāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कबलीकृतमार्ताण्डमण्डलाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 274.9,
+     "over_o": 145.59,
+     "over_others": 103.45,
+     "o": 0.29,
+     "m": 0.17
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-4",
+   "verse": "hanuman-108-names-13",
+   "line": 3,
+   "src": "audio/hanuman-108-names-13-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.69,
+   "bytes": 22317,
+   "sha256": "aaab683813ca6fb83b7381c1f9012c341feda605ef1f6f4e6f0d07d33e6d1a49",
+   "text": "oṃ vijitendriyāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विजितेन्द्रियाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 461.64,
+     "over_o": 118.61,
+     "over_others": 182.75,
+     "o": 0.29,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-5",
+   "verse": "hanuman-108-names-13",
+   "line": 4,
+   "src": "audio/hanuman-108-names-13-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.47,
+   "bytes": 28461,
+   "sha256": "f50f337f98b8056284f8a59ce38d43caeff1a2240a2f0d2717dfa47b2e1ed378",
+   "text": "oṃ rāmasugrīvasandhātre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "राम सुुग्रीवसन्धात्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 337.46,
+     "over_o": 126.17,
+     "over_others": 178.07,
+     "o": 0.25,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-13-6",
+   "verse": "hanuman-108-names-13",
+   "line": 5,
+   "src": "audio/hanuman-108-names-13-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.41,
+   "bytes": 28077,
+   "sha256": "0d38e99c1fa2dca31c7b6598812e704731d43cbd374254a26488abb6ae2e6fc7",
+   "text": "oṃ mahārāvaṇamardanāya namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महारावणमर्दनाय नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 50.93,
+     "over_o": -1.54,
+     "over_others": 24.05,
+     "o": 0.19,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-1",
+   "verse": "hanuman-108-names-14",
+   "line": 0,
+   "src": "audio/hanuman-108-names-14-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.5,
+   "bytes": 20781,
+   "sha256": "8a07ae395ec36205d19b6c3365dd6fe34ad8f5f4d2a2b22ae54b0ab024021485",
+   "text": "oṃ sphaṭikābhāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स्फटिकाभाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 307.03,
+     "over_o": 65.63,
+     "over_others": 115.32,
+     "o": 0.28,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-2",
+   "verse": "hanuman-108-names-14",
+   "line": 1,
+   "src": "audio/hanuman-108-names-14-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "2087abf039327021b0db212e4d1c578db6d94318dc1cb73fc198f71a05a70d59",
+   "text": "oṃ vāgadhīśāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वागधीशाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 387.43,
+     "over_o": 173.05,
+     "over_others": 230.63,
+     "o": 0.32,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-3",
+   "verse": "hanuman-108-names-14",
+   "line": 2,
+   "src": "audio/hanuman-108-names-14-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.29,
+   "bytes": 27117,
+   "sha256": "014c4d163fcebec09af9d639f70e85797c079c1d26f1e02074fca3ea805114f4",
+   "text": "oṃ navavyākṛtipaṇḍitāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.963,
+    "heard": "ओ नवव्याकृतिपण्डिताय नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-4",
+   "verse": "hanuman-108-names-14",
+   "line": 3,
+   "src": "audio/hanuman-108-names-14-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.36,
+   "bytes": 19629,
+   "sha256": "cabcca9f3c0bae3bffa9de8075152a9b96c6224098f23fb460c55454c1fbc18f",
+   "text": "oṃ caturbāhave namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चतुर्बाहवे नमः",
+    "problems": [],
+    "om": {
+     "gain": 175.13,
+     "over_o": 36.13,
+     "over_others": 93.23,
+     "o": 0.24,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-5",
+   "verse": "hanuman-108-names-14",
+   "line": 4,
+   "src": "audio/hanuman-108-names-14-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.61,
+   "bytes": 21549,
+   "sha256": "d2637a299f6c8e66a244b00fcd303d91a2c87e8b94bba38e6c188589608a871b",
+   "text": "oṃ dīnabandhave namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ दीनबन्धवे नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-14-6",
+   "verse": "hanuman-108-names-14",
+   "line": 5,
+   "src": "audio/hanuman-108-names-14-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "c9ef068a91c6a15c745dcff057340ff3f763d3b855eb9f2f64b6bd9cc28f6da5",
+   "text": "oṃ mahātmane namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओ महात्मने नमः",
+    "problems": [],
+    "om": {
+     "gain": 182.91,
+     "over_o": 5.01,
+     "over_others": 56.97,
+     "o": 0.27,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-1",
+   "verse": "hanuman-108-names-15",
+   "line": 0,
+   "src": "audio/hanuman-108-names-15-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.74,
+   "bytes": 22701,
+   "sha256": "947f53fbb1db76bf01d07c8b933b3d8055fd49d59b3f7acb90925efb4f79ea6f",
+   "text": "oṃ bhaktavatsalāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भक्तवत्सलाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 445.13,
+     "over_o": 93.14,
+     "over_others": 142.7,
+     "o": 0.32,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-2",
+   "verse": "hanuman-108-names-15",
+   "line": 1,
+   "src": "audio/hanuman-108-names-15-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.23,
+   "bytes": 26541,
+   "sha256": "da930bb970d74155fd87ac6f70eb874cd4e91c45d7d9fe817b60bff7781c2e0b",
+   "text": "oṃ sañjīvananagāhartre namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सञ्जीवननगाहर्त्रे नमः",
+    "problems": [],
+    "om": {
+     "gain": 382.84,
+     "over_o": 68.93,
+     "over_others": 129.76,
+     "o": 0.29,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-3",
+   "verse": "hanuman-108-names-15",
+   "line": 2,
+   "src": "audio/hanuman-108-names-15-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "3ffa15b6cb35295caedf81cf623091d7b05baa0a0e860a29df6ef53ef2d5cb68",
+   "text": "oṃ śucaye namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शुचये नमः",
+    "problems": [],
+    "om": {
+     "gain": 344.75,
+     "over_o": 185.3,
+     "over_others": 143.36,
+     "o": 0.23,
+     "m": 0.18
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-4",
+   "verse": "hanuman-108-names-15",
+   "line": 3,
+   "src": "audio/hanuman-108-names-15-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "5aeaae129f75bd656f8454610bfb491618ea4d835c20135a9c490fa8b1168bac",
+   "text": "oṃ vāgmine namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वाग्मिने नमः",
+    "problems": [],
+    "om": {
+     "gain": 446.35,
+     "over_o": 191.06,
+     "over_others": 243.2,
+     "o": 0.27,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-5",
+   "verse": "hanuman-108-names-15",
+   "line": 4,
+   "src": "audio/hanuman-108-names-15-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "d75781a8da074cef0ee6f9fba132297701db942c2e04529e29a3248b74d17f02",
+   "text": "oṃ dṛḍhavratāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दृढव्रताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 167.55,
+     "over_o": 94.09,
+     "over_others": 68.38,
+     "o": 0.16,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-15-6",
+   "verse": "hanuman-108-names-15",
+   "line": 5,
+   "src": "audio/hanuman-108-names-15-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.31,
+   "bytes": 27117,
+   "sha256": "c25d9cac49ce4e09ebecf78ef25db5fa112e372c66eae34a5c2a83022cf414d9",
+   "text": "oṃ kālanemipramathanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.962,
+    "heard": "ओ कालनेमि प्रमथनाय नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-1",
+   "verse": "hanuman-108-names-16",
+   "line": 0,
+   "src": "audio/hanuman-108-names-16-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.19,
+   "bytes": 26157,
+   "sha256": "6f25b8d913f6cc271e4e4f6e9bc24ffb1324e7182bdc4fb4f50eae6706e27d6f",
+   "text": "oṃ harimarkaṭamarkaṭāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हरिमर्कटमर्कटाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 303.86,
+     "over_o": 171.31,
+     "over_others": 145.56,
+     "o": 0.24,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-2",
+   "verse": "hanuman-108-names-16",
+   "line": 1,
+   "src": "audio/hanuman-108-names-16-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "8c7d1bb7d0394d607105e14abe97e8ba2ce8e407e3151da347f1a95e067c9bb3",
+   "text": "oṃ dāntāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दान्ताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 192.69,
+     "over_o": 83.31,
+     "over_others": 91.57,
+     "o": 0.22,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-3",
+   "verse": "hanuman-108-names-16",
+   "line": 2,
+   "src": "audio/hanuman-108-names-16-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "f693ee54e3e0c50c6a94502ada010292286dcff5e754de47515086ef2dbe8463",
+   "text": "oṃ śāntāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शान्ताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 166.4,
+     "over_o": 71.12,
+     "over_others": 103.54,
+     "o": 0.21,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-4",
+   "verse": "hanuman-108-names-16",
+   "line": 3,
+   "src": "audio/hanuman-108-names-16-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.5,
+   "bytes": 20781,
+   "sha256": "b84aea843fe646f5d9a924e5578919d6bf2a2885f8924e5ab132b2be0fbf2259",
+   "text": "oṃ prasannātmane namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "प्रसनात्मने नमः",
+    "problems": [],
+    "om": {
+     "gain": 286.5,
+     "over_o": 98.55,
+     "over_others": 146.88,
+     "o": 0.28,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-5",
+   "verse": "hanuman-108-names-16",
+   "line": 4,
+   "src": "audio/hanuman-108-names-16-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.21,
+   "bytes": 26349,
+   "sha256": "5bf1419243a071d027ad42436be2f48bc4198d79d25310fd82c556c6ba9a8320",
+   "text": "oṃ śatakaṇṭhamadāpahṛte namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शतकण्ठमदापहृते नमः",
+    "problems": [],
+    "om": {
+     "gain": 183.06,
+     "over_o": 65.02,
+     "over_others": 77.66,
+     "o": 0.23,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-16-6",
+   "verse": "hanuman-108-names-16",
+   "line": 5,
+   "src": "audio/hanuman-108-names-16-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "f34e037e7dced441cdc19e90593c6a96217d3443dbfe8fb35b7d0d2964d9cc12",
+   "text": "oṃ yogine namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "योगिने नमः",
+    "problems": [],
+    "om": {
+     "gain": 321.08,
+     "over_o": 116.55,
+     "over_others": 170.78,
+     "o": 0.33,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-1",
+   "verse": "hanuman-108-names-17",
+   "line": 0,
+   "src": "audio/hanuman-108-names-17-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.95,
+   "bytes": 24429,
+   "sha256": "861a98398b09f5a290211a8a8f5236ac96091cfe291874094595620c2573c81f",
+   "text": "oṃ rāmakathālolāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रामकथालोलाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 187.36,
+     "over_o": 93.3,
+     "over_others": 77.6,
+     "o": 0.21,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-2",
+   "verse": "hanuman-108-names-17",
+   "line": 1,
+   "src": "audio/hanuman-108-names-17-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.67,
+   "bytes": 29997,
+   "sha256": "80975ce4ff434947ff1b6f08e9be872d1db3479c54408e3a06342bd076e31a95",
+   "text": "oṃ sītānveṣaṇapaṇḍitāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सीतान्वेषणपण्डिताय नमः",
+    "problems": [],
+    "om": {
+     "gain": 210.23,
+     "over_o": 79.61,
+     "over_others": 82.32,
+     "o": 0.26,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-3",
+   "verse": "hanuman-108-names-17",
+   "line": 2,
+   "src": "audio/hanuman-108-names-17-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "bfd99945da345a2a2e8b7f3af31c97971bac96a908ac3f6f622355afedebc616",
+   "text": "oṃ vajradaṃṣṭrāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वज्रदंष्ट्राय नमः",
+    "problems": [],
+    "om": {
+     "gain": 458.75,
+     "over_o": 201.8,
+     "over_others": 228.02,
+     "o": 0.29,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-4",
+   "verse": "hanuman-108-names-17",
+   "line": 3,
+   "src": "audio/hanuman-108-names-17-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.38,
+   "bytes": 19821,
+   "sha256": "03ffdc07ecd21ccf528c54c13c4db26215751141fcb28053dd66ef1e571f8a5e",
+   "text": "oṃ vajranakhāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वज्रनखाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 491.33,
+     "over_o": 214.0,
+     "over_others": 222.52,
+     "o": 0.32,
+     "m": 0.18
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-5",
+   "verse": "hanuman-108-names-17",
+   "line": 4,
+   "src": "audio/hanuman-108-names-17-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.27,
+   "bytes": 26925,
+   "sha256": "dbd00851d77e93091a3b98d02f1989307a3d6d10e09612869724841e77bca7d6",
+   "text": "oṃ rudravīryasamudbhavāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रुद्रवीर्यसमुद्भवाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 334.08,
+     "over_o": 118.44,
+     "over_others": 179.87,
+     "o": 0.26,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-17-6",
+   "verse": "hanuman-108-names-17",
+   "line": 5,
+   "src": "audio/hanuman-108-names-17-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.51,
+   "bytes": 44781,
+   "sha256": "239642948deab8fbf9ae67c9e15d799eb4a9113e923a0710237cfef1ab7ecd0c",
+   "text": "oṃ indrajitprahitāmoghabrahmāstranivārakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इन्द्रजित्प्रहिताामोघ ब्रह्मास्त्रनिवारकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 285.15,
+     "over_o": 71.61,
+     "over_others": 116.26,
+     "o": 0.23,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-1",
+   "verse": "hanuman-108-names-18",
+   "line": 0,
+   "src": "audio/hanuman-108-names-18-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.46,
+   "bytes": 28461,
+   "sha256": "6b82587ea2663d2f35d7def9386df7edfd169ad8a78c29cb2a86dc253dddfed5",
+   "text": "oṃ pārthadhvajāgravāsine namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पार्थध्वजाग्रवासिने नमः",
+    "problems": [],
+    "om": {
+     "gain": 383.55,
+     "over_o": 80.63,
+     "over_others": 136.58,
+     "o": 0.32,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-2",
+   "verse": "hanuman-108-names-18",
+   "line": 1,
+   "src": "audio/hanuman-108-names-18-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.29,
+   "bytes": 27117,
+   "sha256": "56e7cca394f41b98551a90cbe7de900ce249ce8558979808c8ae80af40ed335d",
+   "text": "oṃ śarapañjaravibhedakāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शरपञ्जरविभेदकाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 200.0,
+     "over_o": 59.26,
+     "over_others": 73.51,
+     "o": 0.23,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-3",
+   "verse": "hanuman-108-names-18",
+   "line": 2,
+   "src": "audio/hanuman-108-names-18-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.21,
+   "bytes": 18477,
+   "sha256": "dbcc53b94ba6a0295d30241e50e43c7a4c649a63eb842235ce6c3f3c1e828aca",
+   "text": "oṃ daśabāhave namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दशबाहवे नमः",
+    "problems": [],
+    "om": {
+     "gain": 204.11,
+     "over_o": 85.74,
+     "over_others": 57.09,
+     "o": 0.22,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-4",
+   "verse": "hanuman-108-names-18",
+   "line": 3,
+   "src": "audio/hanuman-108-names-18-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "b4d4e3e2a506f21ddacffc3b61f134908bf9b071f223c6c717b8bcb2d87eb055",
+   "text": "oṃ lokapūjyāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लोकपूज्याय नमः",
+    "problems": [],
+    "om": {
+     "gain": 387.76,
+     "over_o": 166.17,
+     "over_others": 209.97,
+     "o": 0.34,
+     "m": 0.2
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-5",
+   "verse": "hanuman-108-names-18",
+   "line": 4,
+   "src": "audio/hanuman-108-names-18-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.43,
+   "bytes": 28077,
+   "sha256": "7e5a5f5df357b3317233de0af50e413003dca8dd391bef9694291678fcb1eb2f",
+   "text": "oṃ jāmbavatprītivardhanāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जाम्बवत्प्रीतिवर्धनाय नमः",
+    "problems": [],
+    "om": {
+     "gain": 245.96,
+     "over_o": 83.92,
+     "over_others": 123.14,
+     "o": 0.24,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "hanuman-108-names-18-6",
+   "verse": "hanuman-108-names-18",
+   "line": 5,
+   "src": "audio/hanuman-108-names-18-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.89,
+   "bytes": 47853,
+   "sha256": "8a0b114d8ec5fe721ecf4f2962f6a52307e60c630012cbe571e7b0b17070fe30",
+   "text": "oṃ sītāsametaśrīrāmapādasevādhurandharāya namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.976,
+    "heard": "सीतासमेतः श्रीरामपादसेवाधुरन्धराय नमः",
+    "problems": [],
+    "om": {
+     "gain": 493.81,
+     "over_o": 142.02,
+     "over_others": 204.91,
+     "o": 0.35,
+     "m": 0.17
+    }
+   }
+  },
+  {
    "id": "hanuman-twelve-names-1-1",
    "verse": "hanuman-twelve-names-1",
    "line": 0,
@@ -43252,17 +45740,15 @@
    "line": 1,
    "src": "audio/hanuman-twelve-names-2-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.25,
+   "seconds": 4.27,
    "bytes": 34797,
-   "sha256": "8ccb22ba90beb7f461cec3331d6fe104d0fa7647196a6ac6d7b9ac41ec5d2131",
+   "sha256": "18261b267740a757ec5db0d6dee979d7105be724c5d5d7a9450e990691f1c87e",
    "text": "lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā",
    "screen": {
-    "result": "mismatch",
-    "score": 0.947,
-    "heard": "लक्ष्मणप्राणदाता च दशग्रीवस्य दर्पः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लक्ष्मणप्राणदाता च दशग्रीवस्य दर्पहा",
+    "problems": []
    }
   },
   {
@@ -48972,18 +51458,15 @@
    "line": 0,
    "src": "audio/lakshmi-108-names-4-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.69,
-   "bytes": 38253,
-   "sha256": "44e458a4642926631043a851715fb7fcde6c9c74b1d322e0e7da90154d9b357d",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "3d104c56f1a30d8693a2b3fdc0d5d0d0238703f1f40bc70f4e090018269ab09f",
    "text": "anugrahapradāṃ buddhim anaghāṃ harivallabhām",
    "screen": {
-    "result": "mismatch",
-    "score": 0.921,
-    "heard": "अनुग्रहप्रदां बुद्धिम अनघां हरिवल्लभम्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.947,
+    "heard": "अनुग्रहप्रदां बुद्धिमनघां हरिवल्लभम्",
+    "problems": []
    }
   },
   {
@@ -49727,17 +52210,15 @@
    "line": 0,
    "src": "audio/lakshmi-nrisimha-karavalambam-8-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.89,
-   "bytes": 55917,
-   "sha256": "7b9db9b5a123d287ec58cfd67f15e9d1d6213a97aafe1a81802abd0c395aaa7e",
+   "seconds": 7.13,
+   "bytes": 57837,
+   "sha256": "af23f79b0aa36faa623bd3ea6f0822690e0e5f2936fc9bdab5e9194b5eaa6396",
    "text": "saṃsāravṛkṣamaghabījamanantakarmaśākhāyutaṃ karaṇapatramanaṅgapuṣpam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.985,
-    "heard": "संसारवृक्षमघबीजमनन्तकर्म शाखायुतं कर्णपत्रमनङ्गपुष्पं",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "संसारवृक्षमघबीजमनन्तकर्मशाखायुतं करणपत्रमनङ्गपुष्पं",
+    "problems": []
    }
   },
   {
@@ -55188,17 +57669,15 @@
    "line": 0,
    "src": "audio/lalita-trishati-closing-48-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.67,
-   "bytes": 38061,
-   "sha256": "3b860925e8a5c629bca93d879072c0a4aa47a1f218737378018d067b5025992e",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "c1d33229a2641ea1fa3ad4b20a4c769cbf377786fc6b21db5980993af84571c4",
    "text": "yadyatsādhyatamaṃ kāryaṃ tattadarthamidaṃ japet",
    "screen": {
-    "result": "mismatch",
-    "score": 0.952,
-    "heard": "यद्य यत् साध्यतमं कार्यं तत् तदर्थमिदं जपेत्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यद्यत् साध्यतमं कार्यं तत् तदर्थमिदं जपेत्",
+    "problems": []
    }
   },
   {
@@ -55462,17 +57941,15 @@
    "line": 0,
    "src": "audio/lalita-trishati-closing-56-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.01,
-   "bytes": 40749,
-   "sha256": "dac3546b20a88848af982de9794af046ff813b7156575cc84e2d844b3cfedc27",
+   "seconds": 4.97,
+   "bytes": 40365,
+   "sha256": "2f01f6196f17791e0063e69c612182b8621057d36f4e8287ae9bbfafc52de371",
    "text": "yo brūyāttriśatīṃ nāmnāṃ tasyānartho mahānbhavet",
    "screen": {
-    "result": "mismatch",
-    "score": 0.905,
-    "heard": "यो ब्रूया त्रिशतीन्नाम्न तस्यानर्थो महान् भवेत्",
-    "problems": [
-     "letters"
-    ]
+    "result": "pass",
+    "score": 0.976,
+    "heard": "यो ब्रूया त्रिशतींनाम्नां तस्यानर्थो महान् भवेत्",
+    "problems": []
    }
   },
   {
@@ -58762,17 +61239,15 @@
    "line": 1,
    "src": "audio/lsn-names-33-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.55,
-   "bytes": 37101,
-   "sha256": "d88756b731d8fa51b79bb0206b73e5ac848f6a41b9b3be490f5f10ede996be05",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "ec259a47bc67b3475601e7933d5d7065b7b21f44c54b260999a359f6df7c44a5",
    "text": "brahmopendramahendrādidevasaṃstutavaibhavā",
    "screen": {
-    "result": "mismatch",
-    "score": 0.95,
-    "heard": "ब्रह्मोपेन्द्रमहेन्द्रादिदेवसंस्तुतवैभ",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.975,
+    "heard": "ब्रह्मोपेन्द्रमहेन्द्रादिदेवसंस्तुतवै भव",
+    "problems": []
    }
   },
   {
@@ -62135,17 +64610,15 @@
    "line": 1,
    "src": "audio/lsn-names-132-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.81,
-   "bytes": 39213,
-   "sha256": "0c967e09e3322d7900f2883091ce0feccb7658cd3aaddb058a610b1b26cd93f4",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "faa2a97b03ad1a5de60ca0202d7cce1df1cdd41e1f61ab491f3209dae7549598",
    "text": "bṛhatī brāhmaṇī brāhmī brahmānandā balipriyā",
    "screen": {
-    "result": "mismatch",
-    "score": 0.95,
-    "heard": "बृहती ब्राह्मणी ब्राह्मी ब्रह्मन्दा बलिप्रिया",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.975,
+    "heard": "बृहती ब्राह्मणी ब्राह्मी ब्रह्म नन्दा बलिप्रिया",
+    "problems": []
    }
   },
   {
@@ -64024,17 +66497,15 @@
    "line": 1,
    "src": "audio/lsn-closing-5-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.69,
-   "bytes": 38253,
-   "sha256": "4365bddecbc85c940ecfc4005feee610f9c4704a6b9eadcd5b4b004587a8465f",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "35f81663c1968b46bb227a46dc8bb12171e9fd3d73cfc86693bf21c6836fa092",
    "text": "japennityaṃ prayatnena lalitopāstitatparaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.95,
-    "heard": "जपेन्नित्यं प्रयत्नेन ललितोपास्ति तत् पररः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जपेन्नित्यं प्रयत्नेन ललितोपास्ति तत्परः",
+    "problems": []
    }
   },
   {
@@ -66117,17 +68588,15 @@
    "line": 0,
    "src": "audio/lsn-closing-68-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.47,
-   "bytes": 36525,
-   "sha256": "f50868f3279b7092d1afd430502b9a8bbb88ed33bac4357e44e9a94dcbf53305",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "a504ea408fb351e2c18716b4d9dd4c9df7811d6c6ecccca619b3966c219fc132",
    "text": "kalau pāpaikabahule dharmānuṣṭhānavarjite",
    "screen": {
-    "result": "mismatch",
-    "score": 0.943,
-    "heard": "कलौपापैकबहुले धर्मुष्ठानवर्जिते",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कलौपापैकबहुले धर्मानुुष्ठानवर्जिते",
+    "problems": []
    }
   },
   {
@@ -66629,17 +69098,15 @@
    "line": 0,
    "src": "audio/lsn-closing-84-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.11,
-   "bytes": 41517,
-   "sha256": "9fc519fcadb0ce00373553a05b98b1db65ae257ece7e5ff50617feb93b090fb6",
+   "seconds": 4.83,
+   "bytes": 39405,
+   "sha256": "ccbd38249208854585178f20da4741c0778c312230e9e20ac1cfb3d17462430d",
    "text": "tasmai kupyanti yoginyaḥ so’narthaḥ sumahānsmṛtaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.952,
-    "heard": "तस्मै कुप्यन्ति योगिन्यः सो नर्थः सुमान् स्मृतः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्मै कुप्यन्ति योगिन्यः सो नर्थः सु महान् स्मृतः",
+    "problems": []
    }
   },
   {
@@ -66665,18 +69132,15 @@
    "line": 0,
    "src": "audio/lsn-closing-85-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.25,
-   "bytes": 34797,
-   "sha256": "f5ee13beda151ea8ee19ac46a3303a42c053fad3938af1694728c66408953d95",
+   "seconds": 4.17,
+   "bytes": 34029,
+   "sha256": "0fb75e0269bc3e38c6ece5113782b1d7fedaeeab6555d332fff77600630ea5be",
    "text": "svatantreṇa mayā noktaṃ tavāpi kalaśībhava",
    "screen": {
-    "result": "mismatch",
-    "score": 0.919,
-    "heard": "स्वतन्त्रेण मया नोक्तं तव पि कलशीभ",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.973,
+    "heard": "स्वतन्त्रेण मया नोक्तं तव पि कलशी भव",
+    "problems": []
    }
   },
   {
@@ -68729,17 +71193,15 @@
    "line": 0,
    "src": "audio/mahishasura-mardini-20-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.79,
-   "bytes": 54957,
-   "sha256": "ba007ef393209d889dbaa2569a0295e35ffbfa43f3dc181a2809480169023f52",
+   "seconds": 5.49,
+   "bytes": 44589,
+   "sha256": "7f1887f38d8b84e0ce99817e7d8d5505c76a7bff1df2f58419b5453e7a68317c",
    "text": "tava vimalendukulaṃ vadanendumalaṃ kalayannanukūlayate",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 1.0,
     "heard": "तव विमलेन्दुकुलं वदनेन्दुमलं कलयन्ननुकूलयते",
-    "problems": [
-     "pause"
-    ]
+    "problems": []
    }
   },
   {
@@ -70533,23 +72995,21 @@
    "line": 1,
    "src": "audio/narayana-kavacham-6-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.45,
-   "bytes": 36333,
-   "sha256": "4cd34c541c8a617fd8087167ad88776b266f84578ef267a9d1fb570dbe7a58b8",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "9e08150f39aedec28309bb97ddf6864370b2f2ed9607ac98115338e348e0593d",
    "text": "oṃ namo nārāyaṇāyeti viparyayamathāpi vā",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.97,
     "heard": "नमो नारायणायेति विपर्ययमथ पि वा",
-    "problems": [
-     "om"
-    ],
+    "problems": [],
     "om": {
-     "gain": 80.46,
-     "over_o": 30.81,
-     "over_others": -35.53,
-     "o": 0.15,
-     "m": 0.1
+     "gain": 113.9,
+     "over_o": 5.82,
+     "over_others": 41.0,
+     "o": 0.21,
+     "m": 0.11
     }
    }
   },
@@ -70610,17 +73070,15 @@
    "line": 1,
    "src": "audio/narayana-kavacham-8-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.69,
-   "bytes": 38253,
-   "sha256": "d53952c5f8cd89abc65842faae0e41a5dce48dc8a309ac9ebfbfe4a249eb86ab",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "05f3d17e124b3f9df9f50d563c37dd6b05b18c679b6e93dba7964ab52ae229ad",
    "text": "ṣakāraṃ tu bhruvormadhye ṇakāraṃ śikhayā nyaset",
    "screen": {
-    "result": "mismatch",
-    "score": 0.974,
-    "heard": "षकारं तु भ्रुवोर्मध्य ेणकारं शिखयाान्यसेत्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "षकारं तु भ्रुवोर्मध्येणकारं शिखयाान्यसेत्",
+    "problems": []
    }
   },
   {
@@ -70847,17 +73305,15 @@
    "line": 0,
    "src": "audio/narayana-kavacham-15-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.1,
-   "bytes": 49581,
-   "sha256": "928ac48b671aec3d2f33c9f43a72c7870ca54882d8fceba4ee2870c3778fa2a9",
+   "seconds": 6.16,
+   "bytes": 49965,
+   "sha256": "42b672c0a7c04f14d958a009aba49ab5b880cb9c2cfad2473e066bdbf8526ee0",
    "text": "rakṣatvasau mādhvani yajñakalpaḥ svadaṃṣṭrayonnītadharo varāhaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.964,
-    "heard": "रक्षत्वसौमाध्वनियज्ञकल्पः स्वदंष्ट्रयो ननेीतधरो वराहः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रक्षत्वसौमाध्वनि यज्ञकल्पः स्वदंष्ट्रयोन्नीतधरो वराहः",
+    "problems": []
    }
   },
   {
@@ -71954,18 +74410,15 @@
    "line": 0,
    "src": "audio/narayana-stotram-5-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 3.93,
-   "bytes": 32109,
-   "sha256": "26ad61131aed38dbe23d4ef32960fb8f40702c0c2be15bfd62dfdf6731ad5172",
+   "seconds": 3.73,
+   "bytes": 30573,
+   "sha256": "7f59c5de4dcab3b5321b336d02cbe22129952259559d25dccc1072d9f8063b4c",
    "text": "muralīgānavinoda vedastutabhūpāda",
    "screen": {
-    "result": "mismatch",
-    "score": 0.935,
-    "heard": "मुरली गानविनोदवेद्तुत भूपाद",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मुरली गानविनोदवेदस्तुत भूपाद",
+    "problems": []
    }
   },
   {
@@ -73334,17 +75787,15 @@
    "line": 0,
    "src": "audio/padma-purana-6-40-2-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.35,
-   "bytes": 35565,
-   "sha256": "11cbe4a1181d2df5da8a0337c58e1db58dc9a7d43d6ab62f9ad2cfbc824f22b0",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "8d63f6d31f764543da58c123b13eed9fbb5efbfca9b900465018284470289fdb",
    "text": "kathayiṣyāmi rājendra bhavataḥ snehabandhanāt",
    "screen": {
-    "result": "mismatch",
-    "score": 0.949,
-    "heard": "कथयिष्यामि राजेन्द्रभतः स्नेहबन्धनात्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कथयिष्यामि राजेन्द्रभवतः स्नेहबन्धनात्",
+    "problems": []
    }
   },
   {
@@ -75752,23 +78203,21 @@
    "line": 0,
    "src": "audio/prayers-6-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 3.25,
-   "bytes": 26733,
-   "sha256": "7b03ea07b3d0a8c39ed5b561e475d56bf000ad92f97886dc104c30560a71c38d",
+   "seconds": 3.17,
+   "bytes": 26157,
+   "sha256": "7ce7e7060f8b9c2e45729a9434641d5641ce31ab024d49f42b53f89854be9b21",
    "text": "oṃ saha nāvavatu saha nau bhunaktu",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 1.0,
     "heard": "सहनाववतु सहनौ भुनक्तु",
-    "problems": [
-     "om"
-    ],
+    "problems": [],
     "om": {
-     "gain": 153.53,
-     "over_o": 85.1,
-     "over_others": -26.09,
-     "o": 0.27,
-     "m": 0.12
+     "gain": 262.43,
+     "over_o": 146.59,
+     "over_others": 43.28,
+     "o": 0.21,
+     "m": 0.15
     }
    }
   },
@@ -75812,18 +78261,22 @@
    "line": 3,
    "src": "audio/prayers-6-4.mp3",
    "voice": "vagdhenu",
-   "seconds": 2.37,
-   "bytes": 19629,
-   "sha256": "45c968627896fb7bb039e18227956def202b2e7d80c92ca61d15ea06ca0239e7",
+   "seconds": 2.56,
+   "bytes": 21165,
+   "sha256": "4404b8417ae9968a64d9602ec0ada7c44db8de9302d4d8c5b37d41fc3850602d",
    "text": "oṃ śāntiḥ śāntiḥ śāntiḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.8,
-    "heard": "ओ शिः शान्तिः शान्तिः",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शान्तिः शान्तिः शान्तिः",
+    "problems": [],
+    "om": {
+     "gain": 181.32,
+     "over_o": 28.91,
+     "over_others": 63.06,
+     "o": 0.23,
+     "m": 0.12
+    }
    }
   },
   {
@@ -76563,17 +79016,15 @@
    "line": 1,
    "src": "audio/rama-108-names-17-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.59,
-   "bytes": 37485,
-   "sha256": "6fa09f1724a1dfe5a2ee632ba0ad94d39de2aa944fbda76c25bf43333ec1db08",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "f19b77f907381bbf05658fd307f67013ee35abd4d47682db8327f9da5d0a8880",
    "text": "paraṃ jyotiḥ paraṃ dhāma parākāśaḥ parātparaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.949,
-    "heard": "परं ज्योतिः परं धाम पराकाशः परात् पररः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परं ज्योतिः परं धाम पराकाशः परात् परः",
+    "problems": []
    }
   },
   {
@@ -80174,17 +82625,15 @@
    "line": 0,
    "src": "audio/ranganathashtakam-11-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.15,
-   "bytes": 41901,
-   "sha256": "52a026229c2d7c58f5ad13719d0ad538639ddbc7a3c29509b0640b7e792833f9",
+   "seconds": 5.01,
+   "bytes": 40749,
+   "sha256": "f4af09e9eb9f6fffaaf4839b60d1b30eee5356c41bd934ddaf90cef326bcfd7a",
    "text": "raṅgastotramidaṃ puṇyaṃ prātaḥkāle paṭhennaraḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.952,
-    "heard": "रङ्ग्तोत्रमिदं पुण्यं प्रातः काले पठेन्नरः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रङ्गस्तोत्रमिदं पुण्यं प्रातः काले पठेन्नरः",
+    "problems": []
    }
   },
   {
@@ -80796,6 +83245,2478 @@
     "result": "pass",
     "score": 1.0,
     "heard": "तस्य विद्या भवेत् सर्वा गणेशस्य प्रसादतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-1",
+   "verse": "saraswati-108-names-1",
+   "line": 0,
+   "src": "audio/saraswati-108-names-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "997444f9a9cde8aacc47255b743efb1b82b49e580098f827e1cfb496f3e0b9cf",
+   "text": "oṃ sarasvatyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सरस्वत्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 311.68,
+     "over_o": 125.38,
+     "over_others": 136.65,
+     "o": 0.28,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-2",
+   "verse": "saraswati-108-names-1",
+   "line": 1,
+   "src": "audio/saraswati-108-names-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.68,
+   "bytes": 22125,
+   "sha256": "5f7926db5a49de605659e3735956de8ca8e7749e5055288847be329db298d39c",
+   "text": "oṃ mahābhadrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ महाभद्रायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-3",
+   "verse": "saraswati-108-names-1",
+   "line": 2,
+   "src": "audio/saraswati-108-names-1-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "3567bafabeb48f86af167972bec807b6f4e34b4e1c5c2b527d36595a13f04ae0",
+   "text": "oṃ mahāmāyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं महामायायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-4",
+   "verse": "saraswati-108-names-1",
+   "line": 3,
+   "src": "audio/saraswati-108-names-1-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.52,
+   "bytes": 20973,
+   "sha256": "84c942809f2282a80c7a42ddad62c6f18d39f030f4ec705f4fe670204f830436",
+   "text": "oṃ varapradāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वरप्रदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 242.66,
+     "over_o": 114.2,
+     "over_others": 154.95,
+     "o": 0.22,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-5",
+   "verse": "saraswati-108-names-1",
+   "line": 4,
+   "src": "audio/saraswati-108-names-1-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "a1e5db47f0ae132ef456dde463f437d6392d346fe43947e2205cbe23c70e80e4",
+   "text": "oṃ śrīpradāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीप्रदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 408.35,
+     "over_o": 112.09,
+     "over_others": 165.2,
+     "o": 0.26,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-1-6",
+   "verse": "saraswati-108-names-1",
+   "line": 5,
+   "src": "audio/saraswati-108-names-1-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.74,
+   "bytes": 22701,
+   "sha256": "dd3d2f706d7fbd740c503b7fee1b1e05fa9e8a67640b96bfedba41b94c1f49b9",
+   "text": "oṃ padmanilayāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पद्मनिलयायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 456.13,
+     "over_o": 105.89,
+     "over_others": 167.38,
+     "o": 0.32,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-1",
+   "verse": "saraswati-108-names-2",
+   "line": 0,
+   "src": "audio/saraswati-108-names-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "b909212152f08818fb0fd1f2ae020dc9549db63d35494db2bac53acbcaa8d290",
+   "text": "oṃ padmākṣyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पद्माक्ष्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 174.65,
+     "over_o": 61.68,
+     "over_others": 84.92,
+     "o": 0.19,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-2",
+   "verse": "saraswati-108-names-2",
+   "line": 1,
+   "src": "audio/saraswati-108-names-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.98,
+   "bytes": 24621,
+   "sha256": "bbb66c4552254afb5a2658fe269220ede10b4f3ae049d75d50bbcc15c0bdc511",
+   "text": "oṃ padmavaktrikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पद्मवक्त्रिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 459.76,
+     "over_o": 183.74,
+     "over_others": 231.73,
+     "o": 0.34,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-3",
+   "verse": "saraswati-108-names-2",
+   "line": 2,
+   "src": "audio/saraswati-108-names-2-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "8e63f5958a2e946fa42f960de2667b78b498207f1ec23e8fcf8f41a1c6433169",
+   "text": "oṃ śivānujāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवानुजायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 286.19,
+     "over_o": 86.89,
+     "over_others": 150.74,
+     "o": 0.29,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-4",
+   "verse": "saraswati-108-names-2",
+   "line": 3,
+   "src": "audio/saraswati-108-names-2-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.88,
+   "bytes": 23853,
+   "sha256": "f4792f44cf154960163657178d183d2af017d55580b409b6165d2afd68ec74e4",
+   "text": "oṃ pustakahastāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पुस्तकहस्तायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 287.09,
+     "over_o": 124.39,
+     "over_others": 164.03,
+     "o": 0.33,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-5",
+   "verse": "saraswati-108-names-2",
+   "line": 4,
+   "src": "audio/saraswati-108-names-2-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.68,
+   "bytes": 22125,
+   "sha256": "48c226f4557958c45fd3ed0edb96ca8821ae80cdae76f323b93bb6293d1df2fe",
+   "text": "oṃ jñānamudrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.947,
+    "heard": "ओ ज्ञानमुद्रायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-2-6",
+   "verse": "saraswati-108-names-2",
+   "line": 5,
+   "src": "audio/saraswati-108-names-2-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "e019d9b83a1061eec6634ba53e320fbe149d98e02cad99755c90b2672fe63ef0",
+   "text": "oṃ ramāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रमायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 351.21,
+     "over_o": 150.9,
+     "over_others": 197.21,
+     "o": 0.27,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-1",
+   "verse": "saraswati-108-names-3",
+   "line": 0,
+   "src": "audio/saraswati-108-names-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.66,
+   "bytes": 21933,
+   "sha256": "3938e92f9b83a89928c83279ec2be6baba1fb059ecdfc3c919347f0cb431e11e",
+   "text": "oṃ kāmarūpāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कामरूपायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 180.11,
+     "over_o": 146.65,
+     "over_others": 34.97,
+     "o": 0.27,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-2",
+   "verse": "saraswati-108-names-3",
+   "line": 1,
+   "src": "audio/saraswati-108-names-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.7,
+   "bytes": 22317,
+   "sha256": "ab4beb4ea50a60aa9b3f4c1c563d6ac0d42addcdac2ec076f92a687ad42e0dda",
+   "text": "oṃ mahāvidyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ महाविद्यायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-3",
+   "verse": "saraswati-108-names-3",
+   "line": 2,
+   "src": "audio/saraswati-108-names-3-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.34,
+   "bytes": 27501,
+   "sha256": "abbead7cc290d695000efa889a526f9688ae3600964d1320fc65c31c3059974d",
+   "text": "oṃ mahāpātakanāśinyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महापातकनाशिन्यै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 125.21,
+     "over_o": -4.61,
+     "over_others": 31.8,
+     "o": 0.24,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-4",
+   "verse": "saraswati-108-names-3",
+   "line": 3,
+   "src": "audio/saraswati-108-names-3-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "8016a51b496b3a2514cb14b09a99a020ec054eaa3d755bc482993680fe4d269c",
+   "text": "oṃ mahāśrayāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाश्रयायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 232.43,
+     "over_o": -15.33,
+     "over_others": 49.58,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-5",
+   "verse": "saraswati-108-names-3",
+   "line": 4,
+   "src": "audio/saraswati-108-names-3-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "30450b2e10e936e0cba898cce88eb8d82dae0b69109b0491fb84ec8fad51ff67",
+   "text": "oṃ mālinyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "ओ मालिन्यै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 131.48,
+     "over_o": -5.31,
+     "over_others": 47.68,
+     "o": 0.21,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-3-6",
+   "verse": "saraswati-108-names-3",
+   "line": 5,
+   "src": "audio/saraswati-108-names-3-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "764516071c22b0a8709ded957d8580aa06a85928716d31df2578fe9e92404e18",
+   "text": "oṃ mahābhogāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महाभोगायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-1",
+   "verse": "saraswati-108-names-4",
+   "line": 0,
+   "src": "audio/saraswati-108-names-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "b85903f547624a4bb167906f58de1bfe7f8cd4022720440549e39da27edce7f6",
+   "text": "oṃ mahābhujāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महाभुजायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-2",
+   "verse": "saraswati-108-names-4",
+   "line": 1,
+   "src": "audio/saraswati-108-names-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.58,
+   "bytes": 21357,
+   "sha256": "764f91c1b95800900a7f8bbfb1e4113f521e8557551027543db523d8fca73bbb",
+   "text": "oṃ mahābhāgāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महाभागायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-3",
+   "verse": "saraswati-108-names-4",
+   "line": 2,
+   "src": "audio/saraswati-108-names-4-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "06647f6a999994b743d1002fffca6b935b7c589eafff1c09b7cd313190193d7b",
+   "text": "oṃ mahotsāhāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महोत्साहायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 105.14,
+     "over_o": -11.99,
+     "over_others": 12.48,
+     "o": 0.2,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-4",
+   "verse": "saraswati-108-names-4",
+   "line": 3,
+   "src": "audio/saraswati-108-names-4-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "242e7382d4180f0654ce132f664029be7433bed1616c6a14f991f0155d38e5d2",
+   "text": "oṃ divyāṅgāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ दिव्याङ्गायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-5",
+   "verse": "saraswati-108-names-4",
+   "line": 4,
+   "src": "audio/saraswati-108-names-4-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.75,
+   "bytes": 22701,
+   "sha256": "e66c0884f237060426dad0fde9a17eb55e7640b303ed0107e2b88a55f3308b4a",
+   "text": "oṃ suravanditāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरवन्दितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 446.52,
+     "over_o": 136.51,
+     "over_others": 185.27,
+     "o": 0.29,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-4-6",
+   "verse": "saraswati-108-names-4",
+   "line": 5,
+   "src": "audio/saraswati-108-names-4-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "53ae9b235f2f59af30c6e305ad7d7b869ba518a93c9c888377810359cf20cf89",
+   "text": "oṃ mahākālyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं महाकाल्यै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-1",
+   "verse": "saraswati-108-names-5",
+   "line": 0,
+   "src": "audio/saraswati-108-names-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.68,
+   "bytes": 22125,
+   "sha256": "a83eecba118ad7b220fbee3db9a15c098d3de5955a950c8e20822f48886a2b1e",
+   "text": "oṃ mahāpāśāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महापाशायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 92.14,
+     "over_o": -31.0,
+     "over_others": -6.44,
+     "o": 0.24,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-2",
+   "verse": "saraswati-108-names-5",
+   "line": 1,
+   "src": "audio/saraswati-108-names-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "edda24b41de3b50c4b2d8b9e8eff6f2a05fc2d1f41f06bb3193aa6d7a5f632f7",
+   "text": "oṃ mahākārāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाकारायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 163.19,
+     "over_o": -24.47,
+     "over_others": 29.1,
+     "o": 0.26,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-3",
+   "verse": "saraswati-108-names-5",
+   "line": 2,
+   "src": "audio/saraswati-108-names-5-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.62,
+   "bytes": 21741,
+   "sha256": "feeafc8aed95e6bc7cf3a15f1a920f54b763f0cd9631301516b990ac2cc47a10",
+   "text": "oṃ mahāṅkuśāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाङ्कुशायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 127.55,
+     "over_o": -15.44,
+     "over_others": 18.42,
+     "o": 0.25,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-4",
+   "verse": "saraswati-108-names-5",
+   "line": 3,
+   "src": "audio/saraswati-108-names-5-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.05,
+   "bytes": 17133,
+   "sha256": "6d414659db529fc7d87d02c9f8aaf96ef8d09b19a4556c621613a86a762f6ca9",
+   "text": "oṃ sītāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सीतायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 250.86,
+     "over_o": 105.61,
+     "over_others": 106.01,
+     "o": 0.23,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-5",
+   "verse": "saraswati-108-names-5",
+   "line": 4,
+   "src": "audio/saraswati-108-names-5-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.09,
+   "bytes": 17517,
+   "sha256": "66e362c827fee78e2776fa99f989a9f4f90e1cbcb1b559e8be99c0297dc793dd",
+   "text": "oṃ vimalāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विमलायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 201.32,
+     "over_o": 87.37,
+     "over_others": 117.93,
+     "o": 0.23,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-5-6",
+   "verse": "saraswati-108-names-5",
+   "line": 5,
+   "src": "audio/saraswati-108-names-5-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "200b9c2c6d6ad0446be1e750d29ba41eefc55f1e1b4129ad92c4ea6b63ba9392",
+   "text": "oṃ viśvāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विश्वायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 273.03,
+     "over_o": 105.64,
+     "over_others": 144.68,
+     "o": 0.22,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-1",
+   "verse": "saraswati-108-names-6",
+   "line": 0,
+   "src": "audio/saraswati-108-names-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "f09fde2ecee3c0c1123e29caf39d4b761b78057297882257870813069f88fa81",
+   "text": "oṃ vidyunmālāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ं विद्युन्मालायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 362.64,
+     "over_o": 116.11,
+     "over_others": 175.13,
+     "o": 0.27,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-2",
+   "verse": "saraswati-108-names-6",
+   "line": 1,
+   "src": "audio/saraswati-108-names-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "8014b656a539105fed1982fcb7aea4cf286c7cea20d3d65c8b19a93d0432c660",
+   "text": "oṃ vaiṣṇavyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वैष्णव्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 352.34,
+     "over_o": 118.94,
+     "over_others": 176.73,
+     "o": 0.25,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-3",
+   "verse": "saraswati-108-names-6",
+   "line": 2,
+   "src": "audio/saraswati-108-names-6-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "540007be823ad8afb005e9a66bcadd09c76d01a8331d545b6fed5a37a1dfbdbb",
+   "text": "oṃ candrikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चन्द्रिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 123.65,
+     "over_o": 66.12,
+     "over_others": 22.16,
+     "o": 0.2,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-4",
+   "verse": "saraswati-108-names-6",
+   "line": 3,
+   "src": "audio/saraswati-108-names-6-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.53,
+   "bytes": 29037,
+   "sha256": "0a93422229c01b9b8f6043a3c08e4a79df89a18e1039f14babf390fdd8e7cd30",
+   "text": "oṃ candralekhāvibhūṣitāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चन्द्रलेखाविभूषितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 238.0,
+     "over_o": 67.98,
+     "over_others": 131.31,
+     "o": 0.22,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-5",
+   "verse": "saraswati-108-names-6",
+   "line": 4,
+   "src": "audio/saraswati-108-names-6-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.59,
+   "bytes": 21357,
+   "sha256": "2067da627e3c8942dbbff12df972e9547b93187cbb71bb7fc2fdea6f7e781a50",
+   "text": "oṃ mahāphalāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "महाफलायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 205.41,
+     "over_o": -9.37,
+     "over_others": 50.22,
+     "o": 0.26,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-6-6",
+   "verse": "saraswati-108-names-6",
+   "line": 5,
+   "src": "audio/saraswati-108-names-6-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "9d9347eba057fca2bb48884a151b9d523f7bf775a46eb4ed3c91074dc59c4f9d",
+   "text": "oṃ sāvitryai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सावित्र्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 309.68,
+     "over_o": 88.39,
+     "over_others": 142.88,
+     "o": 0.23,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-1",
+   "verse": "saraswati-108-names-7",
+   "line": 0,
+   "src": "audio/saraswati-108-names-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.13,
+   "bytes": 17709,
+   "sha256": "1aab0a444bcd4044e1cb2a2368d1824264d5c17d662a24ef180030cf5da25ae1",
+   "text": "oṃ surasāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरसायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 426.73,
+     "over_o": 138.68,
+     "over_others": 181.96,
+     "o": 0.29,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-2",
+   "verse": "saraswati-108-names-7",
+   "line": 1,
+   "src": "audio/saraswati-108-names-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.7,
+   "bytes": 14253,
+   "sha256": "865f418f61b7ddca81b873e7d5d8ba3e4437e0d64dcc52eb953b05006ba27ace",
+   "text": "oṃ devyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "देव्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 187.56,
+     "over_o": 104.79,
+     "over_others": 48.09,
+     "o": 0.19,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-3",
+   "verse": "saraswati-108-names-7",
+   "line": 2,
+   "src": "audio/saraswati-108-names-7-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.82,
+   "bytes": 31341,
+   "sha256": "89ac6e1e19d8cf07503f966588da02ec0e06bfd57dee4a10236392d27cd3b33f",
+   "text": "oṃ divyālaṅkārabhūṣitāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दिव्यालङ्कारभूषितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 260.45,
+     "over_o": 77.43,
+     "over_others": 120.92,
+     "o": 0.24,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-4",
+   "verse": "saraswati-108-names-7",
+   "line": 3,
+   "src": "audio/saraswati-108-names-7-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.07,
+   "bytes": 17325,
+   "sha256": "87dc260d767bedd4b7b23df356d3025ec5f311895aedcc05c48df9dcbe3795df",
+   "text": "oṃ vāgdevyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वाग्देव्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 202.67,
+     "over_o": 96.57,
+     "over_others": 113.12,
+     "o": 0.18,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-5",
+   "verse": "saraswati-108-names-7",
+   "line": 4,
+   "src": "audio/saraswati-108-names-7-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.19,
+   "bytes": 18285,
+   "sha256": "7d280234b10bef2e076fc5861d93bf9c1218798e2b183bc0ecf816a21463f06a",
+   "text": "oṃ vasudhāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वसुधायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 406.81,
+     "over_o": 136.83,
+     "over_others": 189.08,
+     "o": 0.29,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-7-6",
+   "verse": "saraswati-108-names-7",
+   "line": 5,
+   "src": "audio/saraswati-108-names-7-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.03,
+   "bytes": 16941,
+   "sha256": "308f69645e27abbec1b5798047e29865f47f9b2028b741f61cfe6436bd1fbcc4",
+   "text": "oṃ tīvrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओ तीव्रायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 114.65,
+     "over_o": 67.39,
+     "over_others": 46.01,
+     "o": 0.16,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-1",
+   "verse": "saraswati-108-names-8",
+   "line": 0,
+   "src": "audio/saraswati-108-names-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.68,
+   "bytes": 22125,
+   "sha256": "5f7926db5a49de605659e3735956de8ca8e7749e5055288847be329db298d39c",
+   "text": "oṃ mahābhadrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ महाभद्रायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-2",
+   "verse": "saraswati-108-names-8",
+   "line": 1,
+   "src": "audio/saraswati-108-names-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.62,
+   "bytes": 21741,
+   "sha256": "30723f9ec68b1efaa6c9c29d3eb234f797350ebf7372cab3f9b04305944e5db2",
+   "text": "oṃ mahābalāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ महाबलायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-3",
+   "verse": "saraswati-108-names-8",
+   "line": 2,
+   "src": "audio/saraswati-108-names-8-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "8751658e1024a5f1bbeb43d212622aed61ca0a4cc0450a6b7d35f92e3b446e73",
+   "text": "oṃ bhogadāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भोगदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 324.76,
+     "over_o": 153.95,
+     "over_others": 168.03,
+     "o": 0.25,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-4",
+   "verse": "saraswati-108-names-8",
+   "line": 3,
+   "src": "audio/saraswati-108-names-8-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "61664d651dce68be784835691eb309544a325fa4eb5244dd24a8fa43a3750603",
+   "text": "oṃ bhāratyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भारत्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 263.35,
+     "over_o": 146.1,
+     "over_others": 132.24,
+     "o": 0.19,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-5",
+   "verse": "saraswati-108-names-8",
+   "line": 4,
+   "src": "audio/saraswati-108-names-8-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "f6e2d84bfb9280a7990b62a8e646db50ef39f85178d5dad261554760fac456d0",
+   "text": "oṃ bhāmāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भामायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 192.77,
+     "over_o": 105.61,
+     "over_others": 102.17,
+     "o": 0.2,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-8-6",
+   "verse": "saraswati-108-names-8",
+   "line": 5,
+   "src": "audio/saraswati-108-names-8-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "aee25bd3def976f49873ab8db32e146ce6f74c424f1d8d59938a4497b2aee243",
+   "text": "oṃ gomatyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओ गोमत्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 236.1,
+     "over_o": 165.97,
+     "over_others": 50.41,
+     "o": 0.19,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-1",
+   "verse": "saraswati-108-names-9",
+   "line": 0,
+   "src": "audio/saraswati-108-names-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.09,
+   "bytes": 17517,
+   "sha256": "4b0c05d0bcb54b506c200ea6708ad3d306789cdef0bc765d91d0e918b9a79307",
+   "text": "oṃ jaṭilāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जटिलायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 338.48,
+     "over_o": 112.71,
+     "over_others": 176.79,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-2",
+   "verse": "saraswati-108-names-9",
+   "line": 1,
+   "src": "audio/saraswati-108-names-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "918d04b9f8622c6cb0f2292bbcafc1b3a6ba2190e7e3a33c4571b7719e080497",
+   "text": "oṃ vindhyāvāsāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विन्ध्यावासायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 265.43,
+     "over_o": 85.44,
+     "over_others": 139.4,
+     "o": 0.23,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-3",
+   "verse": "saraswati-108-names-9",
+   "line": 2,
+   "src": "audio/saraswati-108-names-9-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "de51a2320524d4a57dacf2ffd7c24b5b051c86f73080b0958f3fee07a193df54",
+   "text": "oṃ caṇḍikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओ चण्डिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 314.44,
+     "over_o": 129.78,
+     "over_others": 141.48,
+     "o": 0.29,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-4",
+   "verse": "saraswati-108-names-9",
+   "line": 3,
+   "src": "audio/saraswati-108-names-9-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "55a032fa6e5cf094b8257d32045cdb97d39b2f8a1c804464c22b037fdf9112ab",
+   "text": "oṃ subhadrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुभद्रायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 427.05,
+     "over_o": 164.07,
+     "over_others": 209.69,
+     "o": 0.28,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-5",
+   "verse": "saraswati-108-names-9",
+   "line": 4,
+   "src": "audio/saraswati-108-names-9-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.93,
+   "bytes": 24237,
+   "sha256": "25e60057175e5d1818da22a0f5d7cb60ae09d5276ea98bee3f618e7d13e87b2a",
+   "text": "oṃ surapūjitāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरपूजितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 280.63,
+     "over_o": 148.32,
+     "over_others": 104.08,
+     "o": 0.32,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-9-6",
+   "verse": "saraswati-108-names-9",
+   "line": 5,
+   "src": "audio/saraswati-108-names-9-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.35,
+   "bytes": 19629,
+   "sha256": "2bf3893d5210a0e74b20dde6e11dfa2fb6b2f2deef458818651cfa0dc91ba2a8",
+   "text": "oṃ vinidrāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विनिद्रायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 278.4,
+     "over_o": 114.43,
+     "over_others": 176.69,
+     "o": 0.24,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-1",
+   "verse": "saraswati-108-names-10",
+   "line": 0,
+   "src": "audio/saraswati-108-names-10-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "8014b656a539105fed1982fcb7aea4cf286c7cea20d3d65c8b19a93d0432c660",
+   "text": "oṃ vaiṣṇavyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वैष्णव्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 352.34,
+     "over_o": 118.94,
+     "over_others": 176.73,
+     "o": 0.25,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-2",
+   "verse": "saraswati-108-names-10",
+   "line": 1,
+   "src": "audio/saraswati-108-names-10-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.7,
+   "bytes": 14253,
+   "sha256": "22ae36780505e259236a5653a9fecb1cf5559194ba498c899b4e6083c760f75b",
+   "text": "oṃ brāhmyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं ब्राह्म्यै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-3",
+   "verse": "saraswati-108-names-10",
+   "line": 2,
+   "src": "audio/saraswati-108-names-10-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.87,
+   "bytes": 31725,
+   "sha256": "061a94a7f180e403a4dc0de06a3705f77cb9cb5e4f771a1df1b6313c3116c7dc",
+   "text": "oṃ brahmajñānaikasādhanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.962,
+    "heard": "ं ब्रह्मज्ञानैकसाधनायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 355.22,
+     "over_o": 109.97,
+     "over_others": 174.66,
+     "o": 0.33,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-4",
+   "verse": "saraswati-108-names-10",
+   "line": 3,
+   "src": "audio/saraswati-108-names-10-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "b81df3e4c6f193ced5bfcf43fccc4bea4748bb1fbdd32f58a9455157e159e33c",
+   "text": "oṃ saudāminyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सौदामिन्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 234.63,
+     "over_o": 111.48,
+     "over_others": 105.2,
+     "o": 0.21,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-5",
+   "verse": "saraswati-108-names-10",
+   "line": 4,
+   "src": "audio/saraswati-108-names-10-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "032e9c2324ec0336b5c203fbe4529daba7020ebb325941884c391a00696ee05f",
+   "text": "oṃ sudhāmūrtaye namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुधामूर्तये नमः",
+    "problems": [],
+    "om": {
+     "gain": 399.88,
+     "over_o": 119.08,
+     "over_others": 160.09,
+     "o": 0.3,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-10-6",
+   "verse": "saraswati-108-names-10",
+   "line": 5,
+   "src": "audio/saraswati-108-names-10-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.35,
+   "bytes": 19629,
+   "sha256": "55aa6a00ad50d0b2622f2f302aad305179ed671d4576b3c267563dc7df07e256",
+   "text": "oṃ suvīṇāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुवीणायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 147.22,
+     "over_o": 82.26,
+     "over_others": 73.65,
+     "o": 0.21,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-1",
+   "verse": "saraswati-108-names-11",
+   "line": 0,
+   "src": "audio/saraswati-108-names-11-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.35,
+   "bytes": 19629,
+   "sha256": "6818f64a32f7374cb6f55d130325f28756d22ac68e37e98b04569102fe94a168",
+   "text": "oṃ suvāsinyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुवासिन्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 294.57,
+     "over_o": 110.83,
+     "over_others": 157.73,
+     "o": 0.26,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-2",
+   "verse": "saraswati-108-names-11",
+   "line": 1,
+   "src": "audio/saraswati-108-names-11-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.7,
+   "bytes": 22317,
+   "sha256": "e22b0fd298c2461b0e47f72a85a62de6c74a378b31017f2fcd417b19557d100a",
+   "text": "oṃ vidyārūpāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विद्यारूपायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 177.53,
+     "over_o": 85.05,
+     "over_others": 87.1,
+     "o": 0.22,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-3",
+   "verse": "saraswati-108-names-11",
+   "line": 2,
+   "src": "audio/saraswati-108-names-11-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "ee2a7a21bc15dd5d3d7457365aacf6bbd0e562661f1ec3344e9bf84d10823e80",
+   "text": "oṃ brahmajāyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ब्रह्मजायायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 313.22,
+     "over_o": 99.41,
+     "over_others": 160.83,
+     "o": 0.25,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-4",
+   "verse": "saraswati-108-names-11",
+   "line": 3,
+   "src": "audio/saraswati-108-names-11-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "0de765566beca9a6e0b71d5bdf8528f46bdf33c39fe28b9ccd041328e0a8cb7d",
+   "text": "oṃ viśālāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विशालायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 213.87,
+     "over_o": 108.67,
+     "over_others": 125.64,
+     "o": 0.26,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-5",
+   "verse": "saraswati-108-names-11",
+   "line": 4,
+   "src": "audio/saraswati-108-names-11-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.82,
+   "bytes": 23277,
+   "sha256": "a86e08a7636d0173b4ffc81011e7a0acab73ff32eba4fe6e7c438b05649f0d8f",
+   "text": "oṃ padmalocanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पद्मलोचनायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 409.7,
+     "over_o": 81.0,
+     "over_others": 140.86,
+     "o": 0.33,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-11-6",
+   "verse": "saraswati-108-names-11",
+   "line": 5,
+   "src": "audio/saraswati-108-names-11-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.4,
+   "bytes": 27885,
+   "sha256": "eaa2fad15ba9db32ce0e890ab18555932aa0e658808a1f554b0a32e934c3cb89",
+   "text": "oṃ śumbhāsurapramathinyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शुम्भासुरप्रमथिन्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 378.64,
+     "over_o": 85.6,
+     "over_others": 138.9,
+     "o": 0.28,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-1",
+   "verse": "saraswati-108-names-12",
+   "line": 0,
+   "src": "audio/saraswati-108-names-12-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.5,
+   "bytes": 28845,
+   "sha256": "475849bc007adcca461d6205a02c9395ee094de6922eadfb0efac71514ae4225",
+   "text": "oṃ dhūmralocanamardinyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "धूम्रलोचनमर्दिन्यैै नमः",
+    "problems": [],
+    "om": {
+     "gain": 302.24,
+     "over_o": 104.94,
+     "over_others": 166.66,
+     "o": 0.24,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-2",
+   "verse": "saraswati-108-names-12",
+   "line": 1,
+   "src": "audio/saraswati-108-names-12-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "16ee7973c83083bccd9368064d91c713f5d7bdf2b4e90f437cedcdca268aa1eb",
+   "text": "oṃ sarvātmikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वात्मिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 241.32,
+     "over_o": 88.39,
+     "over_others": 140.74,
+     "o": 0.22,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-3",
+   "verse": "saraswati-108-names-12",
+   "line": 2,
+   "src": "audio/saraswati-108-names-12-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.31,
+   "bytes": 19245,
+   "sha256": "879710fd3f3b57117229e419a2605d1a4b1a6dfca4173ec9723e8e769e6af47f",
+   "text": "oṃ trayīmūrtyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "ओ त्रये मूर्त्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 279.61,
+     "over_o": 90.94,
+     "over_others": 148.85,
+     "o": 0.23,
+     "m": 0.09
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-4",
+   "verse": "saraswati-108-names-12",
+   "line": 3,
+   "src": "audio/saraswati-108-names-12-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.19,
+   "bytes": 18285,
+   "sha256": "763d0157c22c153b31d581722e78f63ff737604605e6be32ca83f75445b675c4",
+   "text": "oṃ śubhadāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शुभदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 457.91,
+     "over_o": 155.93,
+     "over_others": 211.76,
+     "o": 0.33,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-5",
+   "verse": "saraswati-108-names-12",
+   "line": 4,
+   "src": "audio/saraswati-108-names-12-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "3b52ac43604dc3b551e34514c213ba53c99d9f2d0588730e3eb50677e2f520da",
+   "text": "oṃ śāstrarūpiṇyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शास्त्ररूपिण्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 291.31,
+     "over_o": 97.52,
+     "over_others": 142.34,
+     "o": 0.21,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-12-6",
+   "verse": "saraswati-108-names-12",
+   "line": 5,
+   "src": "audio/saraswati-108-names-12-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.29,
+   "bytes": 27117,
+   "sha256": "a5b46b10600eaa4def66ffa77cc36a821f0978721fa66376e763f31de1a566ec",
+   "text": "oṃ sarvadevastutāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वदेवस्तुतायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 344.33,
+     "over_o": 117.25,
+     "over_others": 181.51,
+     "o": 0.32,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-1",
+   "verse": "saraswati-108-names-13",
+   "line": 0,
+   "src": "audio/saraswati-108-names-13-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.01,
+   "bytes": 16749,
+   "sha256": "1e73689268ddad36b75d1c0b3acdb6d475e2a84529a4f41753ac4cf56b51232b",
+   "text": "oṃ saumyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सौम्यायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 225.23,
+     "over_o": 88.12,
+     "over_others": 141.28,
+     "o": 0.22,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-2",
+   "verse": "saraswati-108-names-13",
+   "line": 1,
+   "src": "audio/saraswati-108-names-13-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.31,
+   "bytes": 27117,
+   "sha256": "e2b24f6b17ef34e04e835613ff66b3a19b63673f394cd7e299a4aff8639b0e01",
+   "text": "oṃ surāsuranamaskṛtāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरासुर नमस्कृतायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 272.09,
+     "over_o": 99.26,
+     "over_others": 139.19,
+     "o": 0.25,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-3",
+   "verse": "saraswati-108-names-13",
+   "line": 2,
+   "src": "audio/saraswati-108-names-13-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.05,
+   "bytes": 25197,
+   "sha256": "de172fab5e25e85a029fe722cc0eeb742b6a59bcbde1e44c7ab4c04c87df7629",
+   "text": "oṃ raktabījanihantryai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रक्तबीजनिहन्त्र्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 233.95,
+     "over_o": 100.92,
+     "over_others": 100.56,
+     "o": 0.21,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-4",
+   "verse": "saraswati-108-names-13",
+   "line": 3,
+   "src": "audio/saraswati-108-names-13-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "793316c021f5ca2d5df23e6652f0b8fcdf3799597298cb0467a89fdc25d65bfb",
+   "text": "oṃ cāmuṇḍāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चामुण्डायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 118.11,
+     "over_o": 54.32,
+     "over_others": 32.45,
+     "o": 0.21,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-5",
+   "verse": "saraswati-108-names-13",
+   "line": 4,
+   "src": "audio/saraswati-108-names-13-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.94,
+   "bytes": 24237,
+   "sha256": "9277f98f041eabb5da95f5c684e41131b6d4dcd137bfed34e5a36bf0416f2145",
+   "text": "oṃ muṇḍakāmbikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मुण्डकाम्बिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 425.43,
+     "over_o": 41.16,
+     "over_others": 105.18,
+     "o": 0.4,
+     "m": 0.16
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-13-6",
+   "verse": "saraswati-108-names-13",
+   "line": 5,
+   "src": "audio/saraswati-108-names-13-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "6213d793d6487425a34048c8e0529ca2b434c4e448f65b6dc339ab06616902cc",
+   "text": "oṃ kālarātryai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कालरात्र्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 340.92,
+     "over_o": 135.66,
+     "over_others": 175.5,
+     "o": 0.24,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-1",
+   "verse": "saraswati-108-names-14",
+   "line": 0,
+   "src": "audio/saraswati-108-names-14-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.51,
+   "bytes": 20781,
+   "sha256": "400bf1e82be9ca9223e43507215adfb6a466e4ab6f80dc581be631be49e1ad38",
+   "text": "oṃ praharaṇāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रहरणायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 285.71,
+     "over_o": 135.01,
+     "over_others": 98.43,
+     "o": 0.32,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-2",
+   "verse": "saraswati-108-names-14",
+   "line": 1,
+   "src": "audio/saraswati-108-names-14-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "e31e1f764dc5a915f0225c5f5afbe78f1d9d392a48dbb4af11811ed945a682f4",
+   "text": "oṃ kalādhārāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कलाधारायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 254.61,
+     "over_o": 115.98,
+     "over_others": 151.94,
+     "o": 0.28,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-3",
+   "verse": "saraswati-108-names-14",
+   "line": 2,
+   "src": "audio/saraswati-108-names-14-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.4,
+   "bytes": 20013,
+   "sha256": "50c6aabaaddd104c1cccd52f213d7a4ccc65bcc5e9d334b6bee7820f2a751c37",
+   "text": "oṃ nirañjanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं निरञ्जनायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-4",
+   "verse": "saraswati-108-names-14",
+   "line": 3,
+   "src": "audio/saraswati-108-names-14-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "7b64efbebc5727b966a7f73aa59c672fd54c2237189ca1423839c4bd103e011e",
+   "text": "oṃ varārohāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वरारोहायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 339.13,
+     "over_o": 159.91,
+     "over_others": 191.17,
+     "o": 0.29,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-5",
+   "verse": "saraswati-108-names-14",
+   "line": 4,
+   "src": "audio/saraswati-108-names-14-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.07,
+   "bytes": 17325,
+   "sha256": "87dc260d767bedd4b7b23df356d3025ec5f311895aedcc05c48df9dcbe3795df",
+   "text": "oṃ vāgdevyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वाग्देव्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 202.67,
+     "over_o": 96.57,
+     "over_others": 113.12,
+     "o": 0.18,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-14-6",
+   "verse": "saraswati-108-names-14",
+   "line": 5,
+   "src": "audio/saraswati-108-names-14-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "4e53b9594f3c0cb5b6adcb24122bf76f279617d0be376e51b31a3d17a7ee50c6",
+   "text": "oṃ vārāhyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 0.714,
+    "heard": "वाराह्ययै नमः",
+    "problems": [
+     "letters"
+    ]
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-1",
+   "verse": "saraswati-108-names-15",
+   "line": 0,
+   "src": "audio/saraswati-108-names-15-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.8,
+   "bytes": 23085,
+   "sha256": "72890599d89d017a7d159e39d772cca6eae0b4589a6c93123817bb357b3ead47",
+   "text": "oṃ vārijāsanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वारिजासनायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 354.87,
+     "over_o": 118.52,
+     "over_others": 177.4,
+     "o": 0.29,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-2",
+   "verse": "saraswati-108-names-15",
+   "line": 1,
+   "src": "audio/saraswati-108-names-15-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "3a2e703f7599ebfa18f1e9280056a2c71c265ce25390f7d2e72c1764ba0d022f",
+   "text": "oṃ citrāmbarāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.941,
+    "heard": "चित्रम्बरायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 320.7,
+     "over_o": 92.4,
+     "over_others": 137.87,
+     "o": 0.27,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-3",
+   "verse": "saraswati-108-names-15",
+   "line": 2,
+   "src": "audio/saraswati-108-names-15-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "ee25bed87a5829ccb83d578cbf83cbce17bce31a5b65f3abe561071df2fdd119",
+   "text": "oṃ citragandhāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चित्रगन्धायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 385.35,
+     "over_o": 111.51,
+     "over_others": 166.24,
+     "o": 0.27,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-4",
+   "verse": "saraswati-108-names-15",
+   "line": 3,
+   "src": "audio/saraswati-108-names-15-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.43,
+   "bytes": 28077,
+   "sha256": "20f0ed8b2aab48a6ae58cc40ad7fa879ca42cf43be0347a22b75f3e278e9fd58",
+   "text": "oṃ citramālyavibhūṣitāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चित्रमाल्यविभूषितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 307.22,
+     "over_o": 72.05,
+     "over_others": 137.91,
+     "o": 0.24,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-5",
+   "verse": "saraswati-108-names-15",
+   "line": 4,
+   "src": "audio/saraswati-108-names-15-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "46e86e2e106fa7da339524f2b53a0e6c81dec15be489e2a4961310181f1fc861",
+   "text": "oṃ kāntāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओ कान्तायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 108.58,
+     "over_o": 65.18,
+     "over_others": 40.32,
+     "o": 0.15,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-15-6",
+   "verse": "saraswati-108-names-15",
+   "line": 5,
+   "src": "audio/saraswati-108-names-15-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "83603b0609384c862e27f21a3e1cb9b7667644ff098399e4a55a36f3c4ffb9d0",
+   "text": "oṃ kāmapradāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कामप्रदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 242.4,
+     "over_o": 107.55,
+     "over_others": 135.54,
+     "o": 0.25,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-1",
+   "verse": "saraswati-108-names-16",
+   "line": 0,
+   "src": "audio/saraswati-108-names-16-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 1.99,
+   "bytes": 16749,
+   "sha256": "008627fa6c1f3c3f0a72cd9cb68e722bbb212d04f8340ff71f6eb0461ab85fa5",
+   "text": "oṃ vandyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वन्द्यायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 278.79,
+     "over_o": 120.61,
+     "over_others": 150.7,
+     "o": 0.23,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-2",
+   "verse": "saraswati-108-names-16",
+   "line": 1,
+   "src": "audio/saraswati-108-names-16-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.64,
+   "bytes": 29805,
+   "sha256": "f82e48c488e8af811e2b4dd6aba6bf44c562432ff15c92a37ca59c50a6312432",
+   "text": "oṃ rūpasaubhāgyadāyinyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रूपसौभाग्यदायिन्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 349.74,
+     "over_o": 168.57,
+     "over_others": 169.21,
+     "o": 0.29,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-3",
+   "verse": "saraswati-108-names-16",
+   "line": 2,
+   "src": "audio/saraswati-108-names-16-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "69f26a70cfb6bf03e627bb4f3629cf5b0a706bfb4bf7310d7aef2c3e341f481a",
+   "text": "oṃ śvetānanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्वेताननायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 257.08,
+     "over_o": 96.58,
+     "over_others": 153.9,
+     "o": 0.25,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-4",
+   "verse": "saraswati-108-names-16",
+   "line": 3,
+   "src": "audio/saraswati-108-names-16-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "c4d926e63219d02f9b87da3969f5cbbebc5ed6c714559e1acd5c2a872852cd97",
+   "text": "oṃ raktamadhyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रक्तमध्यायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 424.41,
+     "over_o": 123.91,
+     "over_others": 173.95,
+     "o": 0.27,
+     "m": 0.11
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-5",
+   "verse": "saraswati-108-names-16",
+   "line": 4,
+   "src": "audio/saraswati-108-names-16-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.25,
+   "bytes": 18669,
+   "sha256": "4b14e279faa1f02704f2bc3a70666e5196f29bca78c9271e668c4773739a3e00",
+   "text": "oṃ dvibhujāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं द्विभुजायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-16-6",
+   "verse": "saraswati-108-names-16",
+   "line": 5,
+   "src": "audio/saraswati-108-names-16-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.93,
+   "bytes": 24237,
+   "sha256": "25e60057175e5d1818da22a0f5d7cb60ae09d5276ea98bee3f618e7d13e87b2a",
+   "text": "oṃ surapūjitāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरपूजितायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 280.63,
+     "over_o": 148.32,
+     "over_others": 104.08,
+     "o": 0.32,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-1",
+   "verse": "saraswati-108-names-17",
+   "line": 0,
+   "src": "audio/saraswati-108-names-17-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.43,
+   "bytes": 20205,
+   "sha256": "58cbf3b74d7af1458e357f895a27cf5cd16ef406add4f7548eac489946932420",
+   "text": "oṃ nirañjanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं निरञ्जनायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-2",
+   "verse": "saraswati-108-names-17",
+   "line": 1,
+   "src": "audio/saraswati-108-names-17-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "088711e87c1035e39267bef6f348c55e00bfa20e35a3ed68a08a1fa101c1e7a6",
+   "text": "oṃ nīlajaṅghāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ नीलजङ्घायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-3",
+   "verse": "saraswati-108-names-17",
+   "line": 2,
+   "src": "audio/saraswati-108-names-17-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.35,
+   "bytes": 27501,
+   "sha256": "ad126673c94aed998a117d1cd248c39a90433686d53c9aebde3b18df504c064d",
+   "text": "oṃ caturvargaphalapradāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चतुर्वर्गफलप्रदायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 199.28,
+     "over_o": 50.99,
+     "over_others": 104.07,
+     "o": 0.22,
+     "m": 0.1
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-4",
+   "verse": "saraswati-108-names-17",
+   "line": 3,
+   "src": "audio/saraswati-108-names-17-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.28,
+   "bytes": 26925,
+   "sha256": "ab60ae22519a9018ac2a8ed983f1e900d782eaaef88e545dc18f01ce956b3189",
+   "text": "oṃ caturānanasāmrājyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चतुराननसाम्राज्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 186.05,
+     "over_o": 107.73,
+     "over_others": 65.87,
+     "o": 0.19,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-5",
+   "verse": "saraswati-108-names-17",
+   "line": 4,
+   "src": "audio/saraswati-108-names-17-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.51,
+   "bytes": 28845,
+   "sha256": "43f87ba9caac5937c5913f276173bc926027f9238021102024ecfb0d7ed117a2",
+   "text": "oṃ brahmaviṣṇuśivātmikāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ब्रह्मविष्णुशिवात्मिकायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 322.51,
+     "over_o": 118.69,
+     "over_others": 182.13,
+     "o": 0.26,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-17-6",
+   "verse": "saraswati-108-names-17",
+   "line": 5,
+   "src": "audio/saraswati-108-names-17-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.64,
+   "bytes": 21933,
+   "sha256": "4201aa7d10848a4404c995cd3259ac0949ddb426da4c5957b5ce4bbf0a8b8c57",
+   "text": "oṃ haṃsāsanāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हंसासनायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 393.01,
+     "over_o": 157.4,
+     "over_others": 217.45,
+     "o": 0.26,
+     "m": 0.15
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-1",
+   "verse": "saraswati-108-names-18",
+   "line": 0,
+   "src": "audio/saraswati-108-names-18-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.7,
+   "bytes": 22317,
+   "sha256": "ab4beb4ea50a60aa9b3f4c1c563d6ac0d42addcdac2ec076f92a687ad42e0dda",
+   "text": "oṃ mahāvidyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.944,
+    "heard": "ओ महाविद्यायै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-2",
+   "verse": "saraswati-108-names-18",
+   "line": 1,
+   "src": "audio/saraswati-108-names-18-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.7,
+   "bytes": 22317,
+   "sha256": "68f6c96b658bcf3049b72b14384a754db879d8817fea7b4df858c098f84ccacb",
+   "text": "oṃ mantravidyāyai namaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 1.0,
+    "heard": "मन्त्रविद्यायै नमः",
+    "problems": [
+     "om"
+    ],
+    "om": {
+     "gain": 175.87,
+     "over_o": -6.79,
+     "over_others": 35.43,
+     "o": 0.25,
+     "m": 0.13
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-3",
+   "verse": "saraswati-108-names-18",
+   "line": 2,
+   "src": "audio/saraswati-108-names-18-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.33,
+   "bytes": 19437,
+   "sha256": "997444f9a9cde8aacc47255b743efb1b82b49e580098f827e1cfb496f3e0b9cf",
+   "text": "oṃ sarasvatyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सरस्वत्यै नमः",
+    "problems": [],
+    "om": {
+     "gain": 311.68,
+     "over_o": 125.38,
+     "over_others": 136.65,
+     "o": 0.28,
+     "m": 0.14
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-4",
+   "verse": "saraswati-108-names-18",
+   "line": 3,
+   "src": "audio/saraswati-108-names-18-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.94,
+   "bytes": 24237,
+   "sha256": "a476553edada092117fbce4b1129209a38948ffe6a7cffedbae7b2ed8578db26",
+   "text": "oṃ mahāsarasvatyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ओं महासरस्वत्यै नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-5",
+   "verse": "saraswati-108-names-18",
+   "line": 4,
+   "src": "audio/saraswati-108-names-18-5.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.05,
+   "bytes": 17133,
+   "sha256": "44ea858e8cde6db8f8483a12a8152d21d7844bce266f34954463d8254aa66cbe",
+   "text": "oṃ vidyāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विद्यायै नमः",
+    "problems": [],
+    "om": {
+     "gain": 236.22,
+     "over_o": 91.96,
+     "over_others": 141.02,
+     "o": 0.22,
+     "m": 0.12
+    }
+   }
+  },
+  {
+   "id": "saraswati-108-names-18-6",
+   "verse": "saraswati-108-names-18",
+   "line": 5,
+   "src": "audio/saraswati-108-names-18-6.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.13,
+   "bytes": 25773,
+   "sha256": "93f0674f3dc844f8f65f8c9a19734612cecfa41116b3b50d52e752e2ab2201b0",
+   "text": "oṃ jñānaikatatparāyai namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.957,
+    "heard": "ओ ज्ञानैकतत्परायै नमः",
     "problems": []
    }
   },
@@ -81825,18 +86746,15 @@
    "line": 0,
    "src": "audio/shiva-108-names-3-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.75,
-   "bytes": 38637,
-   "sha256": "4a2b0b9f98139d372aa30d45f9632e0ca9ef8bb8260e9daa7fb1194bc43c91c8",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "68185aee6823cd1a3c1ab582409efc7e73af424cd5edf246f5e955046e21c03e",
    "text": "bhavaḥ śarvas trilokeśaḥ śitikaṇṭhaḥ śivāpriyaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.927,
-    "heard": "भवः शस्त्रिलोकेशः शितिकण्ठः शिवाप्रियः",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.951,
+    "heard": "भवः शुवस्त्रिलोकेशः शितिकण्ठः शिवाप्रियः",
+    "problems": []
    }
   },
   {
@@ -82257,17 +87175,15 @@
    "line": 2,
    "src": "audio/shiva-aparadha-1-3.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.29,
-   "bytes": 43053,
-   "sha256": "4b1b99cdd014da7f2e86eab617ce6e1500676db6ea2a20a5e2e531091f95db6d",
+   "seconds": 5.75,
+   "bytes": 46701,
+   "sha256": "4e0fa87f611536c26629510acd5992d0eacf3a63cab3455c2e9c7952ae86c902",
    "text": "yadyadvai tatra duḥkhaṃ vyathayati nitarāṃ śakyate kena vaktum",
    "screen": {
-    "result": "mismatch",
-    "score": 0.942,
-    "heard": "यद्यद् वै तत्रखं व्यथयति नितरां शक्यते केन वक्तुम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यद्यद् वै तत्र दुःखं व्यथयति नितरां शक्यते केन वक्तुम्",
+    "problems": []
    }
   },
   {
@@ -82805,17 +87721,15 @@
    "line": 2,
    "src": "audio/shiva-aparadha-9-3.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.37,
-   "bytes": 43629,
-   "sha256": "218ec37144b83b520cd0f003cc8e1c6de8be2ad59199322f2d3f834bd83ca81b",
+   "seconds": 5.79,
+   "bytes": 47085,
+   "sha256": "057d9742f7a290ab3acb7f38fe7388707e756f53e99984458aa20798d0b8c60e",
    "text": "unmanyāvasthayā tvāṃ vigatagatimatiḥ śaṅkaraṃ na smarāmi",
    "screen": {
-    "result": "mismatch",
-    "score": 0.96,
-    "heard": "उन्मन्यावस्थया त्वां वितगतिमतिः शङ्करं न स्मरामि",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.98,
+    "heard": "उन्मन्यावस्थया त्वां विगदगतिमतिः शङ्करं न स्मरामि",
+    "problems": []
    }
   },
   {
@@ -83589,17 +88503,15 @@
    "line": 0,
    "src": "audio/shiva-mahimna-6-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.16,
-   "bytes": 34029,
-   "sha256": "1c2b28352fd3792474286fb7e01e9b570fe8ca0009f77dae7203977bf2325ed2",
+   "seconds": 4.26,
+   "bytes": 34797,
+   "sha256": "68a786f162020431dc927abfe6a1ce3dd14e1985622390ccc2821a8c0e305a02",
    "text": "ajanmāno lokāḥ kimavayavavanto’pi jagatām",
    "screen": {
-    "result": "mismatch",
-    "score": 0.946,
-    "heard": "अजन्मानो लोकाः किमवय भववन्तो पि जगताम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अजन्मानो लोकाः किमवयववन्तो पि जगताम्",
+    "problems": []
    }
   },
   {
@@ -85378,17 +90290,15 @@
    "line": 3,
    "src": "audio/shiva-mahimna-32-4.mp3",
    "voice": "vagdhenu",
-   "seconds": 3.61,
-   "bytes": 29613,
-   "sha256": "3a44c27207028a9cbbcc8c366a54405385dfaef6a1d650fad53ab9a7716576f5",
+   "seconds": 3.69,
+   "bytes": 30189,
+   "sha256": "d2bd44b63e9fe79b7b9ea0591d7f3fc3f554a5c408bff3c5c0521c3a313fcbb2",
    "text": "tadapi tava guṇānāmīśa pāraṃ na yāti",
    "screen": {
-    "result": "mismatch",
-    "score": 0.935,
-    "heard": "तदपि तव गुणानामेष पारं न याति",
-    "problems": [
-     "letters"
-    ]
+    "result": "pass",
+    "score": 0.968,
+    "heard": "तदपि तव गुणानामीष पारं न याति",
+    "problems": []
    }
   },
   {
@@ -85975,17 +90885,15 @@
    "line": 0,
    "src": "audio/shiva-manasa-puja-3-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.03,
-   "bytes": 40941,
-   "sha256": "7644cada352efabb0f6e5d53003c58f8de179b4015b466c9dfe11de7f853edd9",
+   "seconds": 4.97,
+   "bytes": 40557,
+   "sha256": "db7e92fe86914f308ebeb696f8623de3a43a28ad02e2b42363b6edaf818e1fda",
    "text": "chatraṃ cāmarayoryugaṃ vyajanakaṃ cādarśakaṃ nirmalam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.958,
-    "heard": "च छत्रं चामरयोर्युगं व्यजनकं चादर्शकं निर्मलं",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "छत्रं चामरयोर्युगं व्यजनकं चादर्शकं निर्मलं",
+    "problems": []
    }
   },
   {
@@ -86101,17 +91009,15 @@
    "line": 3,
    "src": "audio/shiva-manasa-puja-4-4.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.07,
-   "bytes": 41325,
-   "sha256": "80f9d25d151f990bddf35782367245d977e8bf8262444bf2a6ceb488f804f849",
+   "seconds": 5.05,
+   "bytes": 41133,
+   "sha256": "7613ce29eda848a4c4621ad706d69930c653bb3a58763b960da226ace45e9bc9",
    "text": "yadyatkarma karomi tattadakhilaṃ śambho tavārādhanam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.956,
-    "heard": "यद्य यत् कर्म करोमि तत् तदखिलं शम्भो तवाराधनम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यद् यत् कर्म करोमि तत् तदखिलं शम्भो तवाराधनम्",
+    "problems": []
    }
   },
   {
@@ -87038,17 +91944,22 @@
    "line": 0,
    "src": "audio/shiva-raksha-p1-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.59,
-   "bytes": 45357,
-   "sha256": "626b700965bdc68715c2b694992ee31a2c4e02e51b283847cec2fcc83c94cd0f",
+   "seconds": 5.91,
+   "bytes": 48045,
+   "sha256": "1ffa6ccf27aafcf0b1d6fc452b0b916eada085886ade2fa6cd71b5347c1ea681",
    "text": "oṃ asya śrīśivarakṣāstotramahāmantrasya yājñavalkya ṛṣiḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.962,
-    "heard": "ओस्य श्रीशिवरक्षा स्तोत्र महामन्त्रस्य याज्ञवल्क्य ऋषिः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अस्य श्रीशिवरक्षा स्तोत्र महामन्त्रस्य याज्ञवल्क्य ऋषिः",
+    "problems": [],
+    "om": {
+     "gain": 423.13,
+     "over_o": 152.26,
+     "over_others": 208.22,
+     "o": 0.26,
+     "m": 0.11
+    }
    }
   },
   {
@@ -88521,16 +93432,13 @@
    "voice": "vagdhenu",
    "seconds": 4.57,
    "bytes": 37293,
-   "sha256": "57824e288fd12048b18215fcfa2f898207e4f89483ea83c11bbbef2eccc36bd4",
+   "sha256": "0d828a3406f186a8f5a3df471749ae4c89f55cc433c96c00af4baac3aa952ea2",
    "text": "aṣṭottarasahasraṃ tu nāmnāṃ śarvasya me śṛṇu",
    "screen": {
-    "result": "mismatch",
-    "score": 0.923,
-    "heard": "अष्टोत्तरसहस्रं तु नाम्नां शस्य मे शृणु",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.974,
+    "heard": "अष्टोत्तरसहस्रं तु नाम्नां सर्वस्य मे शृणु",
+    "problems": []
    }
   },
   {
@@ -89153,17 +94061,15 @@
    "line": 1,
    "src": "audio/shiva-sahasranama-48-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.93,
-   "bytes": 40173,
-   "sha256": "8ea37f78e3bcfe236122df775a24a6f406ad7322514db8f9c922c357f0048aba",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "ec0c2f40379a3a07af04d20ec2acea6d01077ea124ad022fa08304eded725c0c",
    "text": "siṃhaśārdūlarūpaśca ārdracarmāmbarāvṛtaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.949,
-    "heard": "सिंहशार्दोलरूपश्चार्द्रचर्मांबरावृतः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.974,
+    "heard": "सिंहशार्दोलरूपश्च आर्द्रचर्मां बरावृतः",
+    "problems": []
    }
   },
   {
@@ -90315,17 +95221,15 @@
    "line": 1,
    "src": "audio/shiva-sahasranama-82-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.55,
-   "bytes": 37101,
-   "sha256": "0ffdba0183aba8bd8b3946f44e338e737342c07419753c60c546a238c6c4501c",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "2b9e1d3aa1dd01f96aadab424d7e291926ace7ceb025d8bffaefe4cd6e58a00a",
    "text": "agnijvālo mahājvālo atidhūmro huto haviḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.971,
-    "heard": "अग्निज्वालो महाज्वालोतिधूम्रो हुतो हविः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अग्निज्वालो महाज्वालो अतिधूम्रो हुतो हविः",
+    "problems": []
    }
   },
   {
@@ -90472,18 +95376,15 @@
    "line": 0,
    "src": "audio/shiva-sahasranama-87-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.77,
-   "bytes": 38829,
-   "sha256": "9834b49f9a76bba5595b09542809b066ae82ee9a67fe08eed5d6de6060992454",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "78030ee8a0867e413b29faf93807c80c66283ebe0fad50e3bacfab802f9b7d95",
    "text": "mahānāso mahākamburmahāgrīvaḥ śmaśānabhāk",
    "screen": {
-    "result": "mismatch",
-    "score": 0.921,
-    "heard": "महानासो महाकम्बुर्माग्रीवश्मशानभाक्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.974,
+    "heard": "महानासो महाकम्बुर् महाग्रीवश्मशानभाक्",
+    "problems": []
    }
   },
   {
@@ -90577,17 +95478,15 @@
    "line": 0,
    "src": "audio/shiva-sahasranama-90-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.27,
-   "bytes": 34797,
-   "sha256": "4e472463b912360fc931ebdf869583b4c97fb58871645c2118408651bed42ddc",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "edd282c565806b032431f51b184a7f015320f766fab50dcf1a06447b79d6aa44",
    "text": "snehano’snehanaścaiva ajitaśca mahāmuniḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.972,
-    "heard": "स्नेहनो स्नेहनश्चैवजितश्च महामुनिः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स्नेहनो स्नेहनश्चैव अजितश्च महामुनिः",
+    "problems": []
    }
   },
   {
@@ -90700,17 +95599,15 @@
    "line": 1,
    "src": "audio/shiva-sahasranama-93-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.57,
-   "bytes": 37293,
-   "sha256": "add42d4547cf02eeaa39187805ab94c040dacd66a494cf7d7366f5299a962db1",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "fa671f65cb48d43c623670cd6e310054b727e2e04db61d67446a45bace02ab21",
    "text": "nābhirnandikaro bhāvaḥ puṣkarasthapatiḥ sthiraḥ",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.975,
-    "heard": "नाभिर्नन्दिकरो भावः पुष्कर सथपतिः स्थिरः",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "नाभिर्नन्दिकरो भावः पुष्कर स्थपति स्थिरः",
+    "problems": []
    }
   },
   {
@@ -92134,18 +97031,15 @@
    "line": 0,
    "src": "audio/shiva-sahasranama-136-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.59,
-   "bytes": 37485,
-   "sha256": "d14957e339f8d03775550282c370999b36a17c8ca809470af8f1a306cc2bf7ec",
+   "seconds": 4.63,
+   "bytes": 37677,
+   "sha256": "bbe6c5f2bb5cea011fb6feffc2dfed712cca09693596b4f5e28043e10ac0364e",
    "text": "ūrdhvagātmā paśupatirvātaraṃhā manojavaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.919,
-    "heard": "ऊर्ध्वगात्मा पशुपतिर्वातर्मा मनोजवः",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.973,
+    "heard": "ऊर्ध्वगात्मा पशुपतिर्वातरंमा मनोजवः",
+    "problems": []
    }
   },
   {
@@ -92785,18 +97679,15 @@
    "line": 2,
    "src": "audio/shiva-sahasranama-154-3.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.65,
-   "bytes": 37869,
-   "sha256": "988b548d67b25ab27982f280f0258473aa00481a40aa01d53e2ad3c3edd987a1",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "020f1f7f861ed968c439b4eac9877569795ee9a160d7bed630254424b3fdc9a8",
    "text": "stotavyamarcyaṃ vandyaṃ ca kaḥ stoṣyati jagatpatim",
    "screen": {
-    "result": "mismatch",
-    "score": 0.933,
-    "heard": "स्तोतव्यमर्च्यं वन्द्यं च क्तोष्यति जगत्पतिं",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.978,
+    "heard": "स्तोतव्यमर्च्यं वन्द्यं च क स्तोष्यति जगत्पतिं",
+    "problems": []
    }
   },
   {
@@ -94304,17 +99195,15 @@
    "line": 0,
    "src": "audio/shiva-tandava-7-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 7.57,
-   "bytes": 61293,
-   "sha256": "514aaf80fd61630b22713e3f4215195f6af3bd51d99dba5b19a6c3ca9ecb1587",
+   "seconds": 7.45,
+   "bytes": 60333,
+   "sha256": "190f57bf6d72a90e0166c4139bb33ca234b00b22dffdf6ead26033a025b0cf6f",
    "text": "karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.973,
-    "heard": "कराल बालपट्टिका धगद् धगद् धगजज्वलद् धनञ्जया हुतीकृतप्रचण्ड पञ्चसायके",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "कराल बालपट्टिका धगद् धगद् धगज्ज्वलद्द्धनञ जया हुतीकृत प्रचण्ड पञ्चसायके",
+    "problems": []
    }
   },
   {
@@ -95530,18 +100419,15 @@
    "line": 0,
    "src": "audio/sita-rama-stotram-10-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.75,
-   "bytes": 38637,
-   "sha256": "e2e2da7559d254e23b90e8a52dc615b41ffa21e2691e6b29b3271bbf46d793a8",
+   "seconds": 4.85,
+   "bytes": 39597,
+   "sha256": "37ee5baade6b6a6039b8c421110e73d254b14e7b4bb48d4fc7af5ed58ce095c4",
    "text": "anena stauti yaḥ stutyaṃ rāmaṃ sītāṃ ca bhaktitaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.925,
-    "heard": "अनेन स्तौतिय्तुत्यं रामं सीतां च भक्तितः",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.975,
+    "heard": "अनेन स्तौति यः्तुत्यं रामं सीतां च भक्तितः",
+    "problems": []
    }
   },
   {
@@ -96383,17 +101269,15 @@
    "line": 2,
    "src": "audio/soundarya-lahari-12-3.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.15,
-   "bytes": 33837,
-   "sha256": "54f9765b285317df9a9350f3841d598aee5748f7b669b44aa43c1645d2c13dcb",
+   "seconds": 4.21,
+   "bytes": 34413,
+   "sha256": "45012ef32d576779442cab67fc361cb39f858d41571c16db2a953324c46da680",
    "text": "yadālokautsukyādamaralalanā yānti manasā",
    "screen": {
-    "result": "mismatch",
-    "score": 0.946,
-    "heard": "यदा लोकौत्सुक्यादमरलना यान्ति मनसा",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.973,
+    "heard": "यदा लोकौत्सुक्यादमलललना यान्ति मनसा",
+    "problems": []
    }
   },
   {
@@ -97647,17 +102531,15 @@
    "line": 1,
    "src": "audio/soundarya-lahari-31-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.41,
-   "bytes": 35949,
-   "sha256": "6ad09f904d07b627b6f5ad802d11ceedc0e18678abd463f3fe7143f691b760b9",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "9e002ab0a756591cff4f28008484c752826b576747c2bc347d3e11015cc5ba17",
    "text": "sthitastattatsiddhiprasavaparatantraiḥ paśupatiḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.955,
-    "heard": "स्थितस्तत् तत् सिद्धि प्रसवपतन्त्रैः पशुपतिः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स्थितस्तत् तत्सििद्धि प्रसव परतन्त्रैः पशुपतिः",
+    "problems": []
    }
   },
   {
@@ -99060,17 +103942,15 @@
    "line": 3,
    "src": "audio/soundarya-lahari-52-4.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.41,
-   "bytes": 35949,
-   "sha256": "9789c3c2a1a365e91c8e52cb27636b0c86b713d25bd965e09e03bab23834bb73",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "9a3c211b1c07b839252fb173d9c8a2d63146122b522206a6f8f7f2335d543050",
    "text": "tavākarṇākṛṣṭasmaraśaravilāsaṃ kalayataḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.974,
-    "heard": "तवाकर्णाकृष्ट समरशरविलासं कलयतः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तवाकर्णा कृष्टस्मरशरविलासं कलयतः",
+    "problems": []
    }
   },
   {
@@ -99574,18 +104454,15 @@
    "line": 1,
    "src": "audio/soundarya-lahari-60-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.14,
-   "bytes": 33837,
-   "sha256": "35b5d8a2906e526471f7bef865bddfa3ecda5c06d7a8ee777a34c256a11e526e",
+   "seconds": 4.24,
+   "bytes": 34605,
+   "sha256": "cea033cdd83d47c92059626a1c1ffdc74dd9a56b83b37c434f496a2bd0b229a8",
    "text": "pibantyāḥ śarvāṇi śravaṇaculukābhyāmaviralam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.927,
-    "heard": "पिबन्त्याः शाणि श्रवणचुलुकाभ्यामविरलम्",
-    "problems": [
-     "letters",
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पिबन्त्याः शर्वाणि श्रवणचुलुकाभ्यामविरलम्",
+    "problems": []
    }
   },
   {
@@ -101672,15 +106549,13 @@
    "voice": "vagdhenu",
    "seconds": 8.19,
    "bytes": 66285,
-   "sha256": "ec78a8b716d5a2d8a46c057f18a5719c3ade7db6f38a390115a22a3e6c5d60d4",
+   "sha256": "d913a97e0353cb23ad4a8fc83a14d6b96f22395a95dafd6f43ca5908f6a49cde",
    "text": "atasteṣāṃ śikṣāṃ subhagamaṇimañjīraraṇitacchalādācakṣāṇaṃ caraṇakamalaṃ cārucarite",
    "screen": {
-    "result": "mismatch",
-    "score": 0.974,
-    "heard": "अतस्तेषां शिक्षां सुभगमणिमञ्जीरणितच्छलादाचक्षाणं चरणकमलं चारुचरिते",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अतस्तेषां शिक्षां सुभगमणिमञ्जीर रणितच्छलादाचक्षाणं चरणकमलं चारुचरिते",
+    "problems": []
    }
   },
   {
@@ -104358,17 +109233,15 @@
    "line": 1,
    "src": "audio/subrahmanya-bhujangam-28-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.19,
-   "bytes": 50157,
-   "sha256": "36f35b7b82193f321675cced3c61ebb383b14dbc53d0afb520d17cbbb19711f0",
+   "seconds": 6.57,
+   "bytes": 53229,
+   "sha256": "6463be779bd7c21ef076713ec857dfae82d06aeff9023283a9aef1af37641b53",
    "text": "yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
    "screen": {
-    "result": "mismatch",
-    "score": 0.95,
-    "heard": "यजन्तो नमन्त्तुवन्तो भवन्तं स्मरन्तश्च ते सन्तु सर्वे कुमार",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.983,
+    "heard": "यजन्तो नमन्तस्तुवन्तो भवन्तं स्मरन्तश्च ते सन्तु सर्वे कुमार",
+    "problems": []
    }
   },
   {
@@ -104581,17 +109454,15 @@
    "line": 0,
    "src": "audio/surya-108-names-2-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.93,
-   "bytes": 40173,
-   "sha256": "77817330770eed3ccac9c0e0c0771d761324b06e9e108fe00619aeb0a6bf61cd",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "d41d8b6833c8505c612d4c1bcf7ebb2c179bde0711f631da730384541ba6d383",
    "text": "pṛthivy āpaś ca tejaś ca khaṃ vāyuś ca parāyaṇam",
    "screen": {
-    "result": "mismatch",
-    "score": 0.974,
-    "heard": "पृथिवी आपश्च तेजश्च खं वायुश्च परायणम्",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पृथिव्यापश्च तेजश्च खं वायुश्च परायणम्",
+    "problems": []
    }
   },
   {
@@ -107273,17 +112144,15 @@
    "line": 1,
    "src": "audio/venkatesha-prapatti-1-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.11,
-   "bytes": 41709,
-   "sha256": "6a1c17ab3ae4e7b75812cb6948e92abfcd717b1caa85a287318358447bf56ce5",
+   "seconds": 4.99,
+   "bytes": 40749,
+   "sha256": "0b0366ae2fcb3e77e48c1df456627bc8cde1047605620c919e26052dd08f1381",
    "text": "tadvakṣaḥsthalanityavāsarasikāṃ tatkṣāntisaṃvardhinīm",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.98,
-    "heard": "तद्वक्ष सथलनित्यवा सरसिकान् तत्क्षान्तिसंवर्धिनीम्",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "तद्वक्षस्थलनित्यवा सरसिकान् तत्क्षान्तिसंवर्धिनीम्",
+    "problems": []
    }
   },
   {
@@ -107360,17 +112229,15 @@
    "line": 0,
    "src": "audio/venkatesha-prapatti-3-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 6.91,
-   "bytes": 55917,
-   "sha256": "78089204665342312e56fdce472647825dcf6f2d09ce49490e08a1a36a44c7ee",
+   "seconds": 7.01,
+   "bytes": 56877,
+   "sha256": "f1e0d02194719d71ef022e9ebfb28f71c1c146a639eba73e48e27eedef2cd85e",
    "text": "ānūpurārpitasujātasugandhipuṣpasaurabhyasaurabhakarau samasanniveśau",
    "screen": {
-    "result": "mismatch",
-    "score": 0.967,
-    "heard": "आनूप पुरार्पित सुजातसुगन्धिपुष्प सौरभ्य सौरभकरौ समसन्निवेशौ",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 1.0,
+    "heard": "आनूपुरार्पित सुजात सुुगन्धि पुष्प सौरभ्य सौरभकरौ समसन्निवेशौ",
+    "problems": []
    }
   },
   {
@@ -110936,17 +115803,15 @@
    "line": 0,
    "src": "audio/vsn-dialogue-1-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.55,
-   "bytes": 37101,
-   "sha256": "6c3ae37fa4f5cd32e02f067affb3b477a512c950349adaeded5c2f74770b941d",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "cf5f64f8ec689ce58d0c612b887866486904cccef882d44bfcf91fab70a67065",
    "text": "śrutvā dharmānaśeṣeṇa pāvanāni ca sarvaśaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.946,
-    "heard": "श्रुत्वा धर्मशेषेण पावनानि च सर्वशः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.973,
+    "heard": "श्रुत्वा धर्म नशेषेण पावनानि च सर्वशः",
+    "problems": []
    }
   },
   {
@@ -111788,17 +116653,15 @@
    "line": 3,
    "src": "audio/vsn-dhyana-1-4.mp3",
    "voice": "vagdhenu",
-   "seconds": 5.55,
-   "bytes": 45165,
-   "sha256": "711a1baca9c2d0bf1b1ded88ebef173b7e7a249e1facee280266f0fa567f9f7a",
+   "seconds": 5.63,
+   "bytes": 45741,
+   "sha256": "5d0ab4a538dc01bc3d3f71b70efd6767f26becce59151213defc7ca371f97416",
    "text": "ānandī naḥ punīyādarinalinagadāśaṅkhapāṇirmukundaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.957,
-    "heard": "आनन्दीनः पुनीया दरिलिनगदाशङ्खपाणिर्मुकुन्दः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.979,
+    "heard": "आनन्दीनः पुनीया दरिनरिन गदाशङ्खपाणिर्मुकुन्दः",
+    "problems": []
    }
   },
   {
@@ -113208,15 +118071,13 @@
    "voice": "vagdhenu",
    "seconds": 4.85,
    "bytes": 39597,
-   "sha256": "5660f981c3cd1149e4257a202028c71755cc6c6e9621140f591f8040796bd3d9",
+   "sha256": "f83f4f1713550c4b55dbfed41d42a93542d500787c9ccc9aa50cb5944e613f3c",
    "text": "ṛddhaḥ spaṣṭākṣaro mantraścandrāṃśurbhāskaradyutiḥ",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.957,
-    "heard": "रऋद्धः स्पष्टाक्षरो मन्त्रश्चन्द्रांशुर्भास्करद्युतिः",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "रुद्धः स्पष्टाक्षरो मन्त्रश्चन्द्रांशुर्भास्करद्युतिः",
+    "problems": []
    }
   },
   {
@@ -113276,17 +118137,15 @@
    "line": 1,
    "src": "audio/vsn-names-32-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.91,
-   "bytes": 39981,
-   "sha256": "90b9469140e099c20bb2bfe100e59a251d47e4e446b327fbfa29563b7cdf3f06",
+   "seconds": 4.93,
+   "bytes": 40173,
+   "sha256": "53b1fc5ced8ed7eb923dafe16757af5cd7f7e5a8d52f10ce8984419d7205889d",
    "text": "kāmahā kāmakṛtkāntaḥ kāmaḥ kāmapradaḥ prabhuḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.95,
-    "heard": "कामः कामकृत्कान्तः कामः कामप्रदः प्रभुः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.975,
+    "heard": "कामःा कामकृत्कान्तः कामः कामप्रदः प्रभुः",
+    "problems": []
    }
   },
   {
@@ -113739,17 +118598,15 @@
    "line": 0,
    "src": "audio/vsn-names-46-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.71,
-   "bytes": 38445,
-   "sha256": "1ce4b83ee4ff8f43bf26dc9d80d7f0e5a3afe4be144b025e42ace2215eca906c",
+   "seconds": 4.89,
+   "bytes": 39789,
+   "sha256": "e0aa95e5f0cb71d33bf52371185dad385b59e2182d34cc76cf53417d4ae4e3bb",
    "text": "vistāraḥ sthāvarasthāṇuḥ pramāṇaṃ bījamavyayam",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.976,
-    "heard": "विस्तारः स्थावर सथाणुः प्रमाणं बीजमव्ययम्",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "विस्तारः स्थावरः स्थाणुः प्रमाणं बीजमव्ययम्",
+    "problems": []
    }
   },
   {
@@ -114884,17 +119741,15 @@
    "line": 1,
    "src": "audio/vsn-names-79-2.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.49,
-   "bytes": 36717,
-   "sha256": "480195c2479657637f9c53d9905ce6b0c55c7e0e34d93807e2f0ae541e35e11b",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "db54e8b461514707e40430a782d5a4d0968e6daee2718843857b24cafb1b12fe",
    "text": "vīrahā viṣamaḥ śūnyo ghṛtāśīracalaścalaḥ",
    "screen": {
-    "result": "mismatch",
-    "score": 0.944,
-    "heard": "वीरः विषमः शून्यो घृता शीरचलश्चलः",
-    "problems": [
-     "syllables"
-    ]
+    "result": "pass",
+    "score": 0.972,
+    "heard": "वीरःा विषमः शून्यो घृता शीरचलश्चलः",
+    "problems": []
    }
   },
   {
@@ -115243,17 +120098,15 @@
    "line": 0,
    "src": "audio/vsn-names-90-1.mp3",
    "voice": "vagdhenu",
-   "seconds": 4.57,
-   "bytes": 37293,
-   "sha256": "09126439d0dc14f4c73c40372a0bf422c3a9c8924a6dc8e8c30970616d32252f",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "7119808b935ee6acb004d211d5e18a78bd4c5b1778981d0b81e3ccda3477e4bd",
    "text": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
    "screen": {
-    "result": "mismatch",
+    "result": "pass",
     "score": 0.974,
-    "heard": "अणुर्बृहत्कृशः सथूलो गुणभृन्निर्गुणो महान्",
-    "problems": [
-     "syllables"
-    ]
+    "heard": "अणुर्बृहत्कृषः स्थूलो गुणभृन्निर्गुणो महान्",
+    "problems": []
    }
   },
   {
