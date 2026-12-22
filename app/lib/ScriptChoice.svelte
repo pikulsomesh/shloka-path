@@ -1,7 +1,7 @@
 <script lang="ts">
   import { t } from './labels'
   import { scripts, type Script } from './scripts'
-  import { settings } from './settings.svelte'
+  import { chooseScript, settings } from './settings.svelte'
 
   const id = $props.id()
   const names = Object.entries(scripts) as [Script, (typeof scripts)[Script]][]
@@ -20,7 +20,7 @@
 
 <div>
   <label for={id}>Script</label>
-  <select {id} bind:value={settings.script} aria-describedby={note ? `${id}-note` : undefined}>
+  <select {id} bind:value={() => settings.script, chooseScript} aria-describedby={note ? `${id}-note` : undefined}>
     {#each names as [script, { name, own }] (script)}
       <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
     {/each}
