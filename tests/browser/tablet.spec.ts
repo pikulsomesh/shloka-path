@@ -105,6 +105,28 @@ test('turning the tablet keeps the verse', async ({ page }) => {
   await expect(page.locator('#vsn-names-40')).toBeInViewport()
 })
 
+test('turning the tablet keeps the verse even when the browser reports the new size late', async ({ page }) => {
+  await page.addInitScript(() => {
+    let late = false
+    addEventListener('resize', (event) => {
+      if (late) return
+      event.stopImmediatePropagation()
+      setTimeout(() => {
+        late = true
+        dispatchEvent(new Event('resize'))
+        late = false
+      }, 60)
+    })
+  })
+  await open(page, 'ekadashi/read', upright[2])
+  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+  await expect(page.locator('.place')).toContainText('Verse 40')
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await page.waitForTimeout(500)
+  await expect(page.locator('.place')).toContainText('Verse 40')
+  await expect(page.locator('#vsn-names-40')).toBeInViewport()
+})
+
 test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {
   await open(page, 'read/vsn-names-1', upright[2])
   await page.locator('#vsn-names-1 .word').first().focus()
