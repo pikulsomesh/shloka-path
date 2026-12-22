@@ -27,7 +27,10 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      # The usual package installer took over 12 minutes, so this takes ready-made ffmpeg from npm.
+      - run: |
+          npm install --no-save ffmpeg-static@5
+          dirname "$(node -p 'require("ffmpeg-static")')" >> "$GITHUB_PATH"
       - run: node tools/speech-trial/listen.ts trial-clips heard
       - run: node tools/speech-trial/score.ts heard heard/results.json
       - run: |
