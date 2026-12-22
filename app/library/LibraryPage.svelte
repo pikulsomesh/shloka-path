@@ -3,7 +3,7 @@
   import { t } from '../lib/labels'
   import { askInside } from '../reader/ask'
   import BookRow from './BookRow.svelte'
-  import { allUnreviewed, books, modes } from './catalog'
+  import { books, modes } from './catalog'
   import { addressFor, everything, found, groups, options, readView, type Group, type Order, type View } from './filter'
   import Filters from './Filters.svelte'
   import { mine } from './mine.svelte'
@@ -59,7 +59,6 @@
 
 <p>
   {view.mode ? t(purpose[view.mode]) : t('Every book in the app. Choose one, then read it, hear it or practise it.')}
-  {#if allUnreviewed}Word breaks, meanings and chanting are <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
 </p>
 
 <div class="page">

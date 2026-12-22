@@ -1,6 +1,6 @@
 # Sources and differences in the hymns to Śiva
 
-This page covers 21 hymns to Śiva. **No person has checked their wording, word breaks or meanings yet.** A second Claude read all of them again on 22 December 2026. It found no slip in the printed lines, and 23 in meanings and notes, which are corrected or noted.
+This page covers 21 hymns to Śiva. A second Claude read all of them again on 22 December 2026. It found no slip in the printed lines, and 23 in meanings and notes, which are corrected or noted.
 
 ## Where the text comes from
 
@@ -123,7 +123,7 @@ Whole verses that one copy has and the app leaves out: a verse on worship at the
 | Bilvāṣṭakam 1 | triyāyudham | medium | The regular form is tryāyudham (tri + āyudham). The extra syllable keeps the metre. |
 | Bilvāṣṭakam 3 | aghorapāpasaṃhāram | low | Aghora normally means "not terrible" and is a name of Śiva. Here it seems to stand for "most terrible". Many people chant ghora or mahāghora. |
 | Bilvāṣṭakam 5 | khyātāḥ | medium | The word is plural and does not match pañcabilvam, which is singular. The sense is clear. |
-| Bilvāṣṭakam 6 | brahmasthāpyam | low | The form is unusual, and the sense is a guess. |
+| Bilvāṣṭakam 6 | brahmasthāpyam | low | The form is unusual, and this is one reading of it. |
 | Bilvāṣṭakam 11 | kaṇṭakāghātāḥ | low | The copy prints this without its ending. We added ḥ. It may once have been kaṇṭakāghātāt, "from the wounds of thorns". |
 | Śiva Ṣaḍakṣara Stotram 4 | ekapadam | medium | Pada can mean word, state, place or step. |
 | Rudrāṣṭakam 1 | nijam | medium | "One's own". Explanations read it as "resting in himself" or "appearing by himself". |

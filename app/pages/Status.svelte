@@ -12,7 +12,7 @@
 </script>
 
 <h1>What is new and next</h1>
-<p>Tap a line to try it. New texts, meanings and stories are <a class="within" href="#/help/unreviewed">unreviewed</a> until a person has checked them.</p>
+<p>Tap a line to try it.</p>
 
 {#each days as { date, notes } (date)}
   <section aria-labelledby="new-{date}">

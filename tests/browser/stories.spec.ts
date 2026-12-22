@@ -7,7 +7,6 @@ test('a name leads to its story, which names its source', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1, name: 'Tied with a rope' })).toBeVisible()
   const main = page.getByRole('main')
   await expect(main).toContainText('Viṣṇu Purāṇa. Book 5, chapter 6. The English translation used: H. H. Wilson’s translation, 1840.')
-  await expect(main.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await main.getByRole('link', { name: 'dāmodaraḥ' }).click()
   await expect(page).toHaveURL(/#\/name\/367$/)
 })
@@ -38,7 +37,6 @@ test('a verse can be explained in short, in full or simply, and the choice is re
   await expect(verse).toContainText('He took the form of the man-lion.')
   await page.goto('./#/name/1')
   await expect(page.getByRole('main')).toContainText('The universe')
-  await expect(page.getByRole('main')).not.toContainText('Written by Claude')
 })
 
 test('a story follows the chosen language', async ({ page }) => {
@@ -49,5 +47,4 @@ test('a story follows the chosen language', async ({ page }) => {
   await page.goto('./#/stories/fish')
   await expect(page.locator('h1 [lang=ta]')).toBeVisible()
   await expect(page.locator('article > p > [lang=en]')).toHaveCount(0)
-  await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
 })

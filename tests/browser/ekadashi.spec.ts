@@ -62,7 +62,6 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.getByRole('button', { name: 'Display' }).click()
   await expect(page.getByRole('radio', { name: 'Easy to say' })).toBeChecked()
   await page.getByRole('button', { name: 'Display' }).click()
-  await expect(page.getByText('Unreviewed').first()).toBeVisible()
 
   const place = () => page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))
   await expect(async () => {

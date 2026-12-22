@@ -62,7 +62,7 @@
 
 {#if page === 'repeats'}
   <p>{same.length} of the names are printed more than once. Open one to see how Śaṅkara’s commentary explains it in each place.</p>
-  <p class="quiet">Translated by R. A. Sastry, 1927. The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
+  <p class="quiet">Translated by R. A. Sastry, 1927. The text comes from a scan of the book, so it has some stray marks.</p>
   {#each same as group (group[0]!.n)}<Repeat same={group} />{/each}
 {:else if page === 'commentaries'}
   <Commentaries />
@@ -78,20 +78,8 @@
     </ul>
   {:else}
     <p>{theme ? t(theme.about) : textId === 'lsn' ? 'The thousand names of Lalitā, grouped by what they mean. A name can be in more than one theme.' : 'The thousand names of Viṣṇu, grouped by what they mean. A name can be in more than one theme.'}</p>
-    {#if file.review === 'unreviewed'}
-      {#if textId === 'lsn'}
-        <p class="quiet">
-          <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-          Written by Claude, with a rough scan of Bhāskararāya’s commentary.
-        </p>
-      {:else}
-        <p class="quiet">
-          <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-          Written by Claude from the 1927 translation of Śaṅkara’s commentary.
-        </p>
-      {/if}
-      <TranslationNote of={meanings} />
-    {/if}
+    <p class="quiet">{textId === 'lsn' ? 'Based on Bhāskararāya’s commentary.' : 'Based on the 1927 translation of Śaṅkara’s commentary.'}</p>
+    <TranslationNote of={meanings} />
     {#if theme}
       {#each theme.groups as group, i (i)}
         {#if group.title}<h2>{group.title}</h2>{/if}

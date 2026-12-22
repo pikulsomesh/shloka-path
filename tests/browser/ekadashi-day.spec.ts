@@ -9,7 +9,6 @@ test('the guide opens at the part for this moment', async ({ page }) => {
   await expect(page.getByText('Be my refuge, Acyuta.')).toBeVisible()
   await expect(page.getByText('Many eat one meal only')).toBeHidden()
   await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
-  await expect(page.getByText('No person has checked them yet.')).toBeVisible()
 })
 
 test('the day after, it still guides the same Ekadashi and gives the time', async ({ page }) => {

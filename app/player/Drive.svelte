@@ -59,8 +59,8 @@
     <p>Press Start before you set off. Everything after that is sound only, so you can lock the phone and leave it alone.</p>
     {#if catalog.placeholder}
       <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
-    {:else if session.playable.some((item) => !item.voice && item.verse.audioReview !== 'approved')}
-      <p>Some of this chanting is unreviewed. A computer voice made it, and no person has checked it yet.</p>
+    {:else if session.playable.some((item) => !item.voice)}
+      <p>Chanted by a computer voice.</p>
     {/if}
   {/if}
   <p><a class="go" href="#/listen/now">Change what plays</a></p>

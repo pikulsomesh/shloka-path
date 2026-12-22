@@ -20,7 +20,6 @@ test('the page of a stanza names its song and explains it', async ({ page }) => 
   await page.goto('#/verse/gita-govinda-8-2')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 8.2')
   await expect(page.getByText('Song 17', { exact: true })).toBeVisible()
-  await expect(page.getByText('Unreviewed', { exact: true }).first()).toBeVisible()
 })
 
 test('the address it had as a long book still opens it', async ({ page }) => {

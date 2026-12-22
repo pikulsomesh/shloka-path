@@ -12,7 +12,7 @@
 
   const place = $derived(offering.place)
   const begun = $derived(place.now > 1)
-  const uncertain = $derived(file.names.filter(({ note }) => note))
+  const noted = $derived(file.names.filter(({ note }) => note))
   const shown = $derived(place.now === 1 ? file.names.slice(0, 2) : [file.names[place.now - 1]!])
 
   let wanted = $state<number | null>(null)
@@ -52,21 +52,18 @@
   </div>
 </form>
 
-{#if file.review === 'unreviewed'}
-  <h2>About these forms</h2>
-  <p>
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    After “oṃ”, a name changes its ending to mean “to Viṣṇu”: viṣṇuḥ becomes viṣṇave. Claude wrote all {LAST} forms by the rules of grammar. Nobody has checked them yet, and your own teacher’s form comes first.
-  </p>
-  <details>
-    <summary>{uncertain.length} forms with a doubt or another choice</summary>
-    <ul>
-      {#each uncertain as { n, roman, note } (n)}
-        <li><a class="go" href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br /><span lang="en">{note}</span></li>
-      {/each}
-    </ul>
-  </details>
-{/if}
+<h2>About these forms</h2>
+<p>
+  After “oṃ”, a name changes its ending to mean “to Viṣṇu”: viṣṇuḥ becomes viṣṇave. All {LAST} forms follow the rules of grammar. If your teacher says one differently, follow your teacher.
+</p>
+<details>
+  <summary>{noted.length} forms with a note</summary>
+  <ul>
+    {#each noted as { n, roman, note } (n)}
+      <li><a class="go" href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br /><span lang="en">{note}</span></li>
+    {/each}
+  </ul>
+</details>
 <p class="quiet">Your place is part of your progress, so it follows you to your other devices when you are signed in. Saying the names to the end counts as a day of practice.</p>
 
 <style>

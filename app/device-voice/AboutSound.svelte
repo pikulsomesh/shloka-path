@@ -19,7 +19,7 @@
       <dt>Voice</dt><dd>Vāgdhenu by Prof. Prathosh A P, weights of 17 June 2026, at full size</dd>
       <dt>Made</dt><dd>In Google Colab, and downloaded as MP3</dd>
       <dt>Licence</dt><dd>Apache 2.0</dd>
-      <dt>Checked</dt><dd>By a listening program. Lines that failed are left out. By a person: {item.verse.audioReview === 'approved' ? 'yes' : 'not yet'}.</dd>
+      <dt>Checked</dt><dd>By a listening program. Lines that failed are left out.</dd>
     </dl>
   {/if}
   {#if made}
@@ -31,7 +31,6 @@
       <dt>Steps for each line</dt><dd>{STEPS[deviceVoice.way].times.length - 1}</dd>
       {#if pace}<dt>Time to make 10 seconds of sound</dt><dd>{Math.round(pace * 10)} seconds</dd>{/if}
       <dt>Licence</dt><dd>Apache 2.0 for Vāgdhenu, MIT for the browser version</dd>
-      <dt>Checked</dt><dd>Not by a program and not by a person</dd>
     </dl>
   {/if}
 </details>

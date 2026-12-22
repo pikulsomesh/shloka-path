@@ -5,7 +5,6 @@ test('a theme is found from Read, and each name leads to its verse and its page'
   await page.goto('./#/read')
   await page.getByRole('link', { name: 'Names by theme' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Names by theme' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await page.getByRole('link', { name: /^Avatars/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Avatars' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'The Fish' })).toBeVisible()
@@ -43,7 +42,6 @@ test('going from one theme to another starts at the top', async ({ page }) => {
 test('two commentaries stand side by side, and a name shows them on its own page', async ({ page }) => {
   await page.goto('./#/names')
   await page.getByRole('link', { name: /^Two commentaries/ }).click()
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await expect(page.getByText('As Rāma, he shone all the more when he married Sītā.')).toBeVisible()
   await page.getByRole('link', { name: 'parameśvaraḥ' }).click()
   await expect(page.getByRole('heading', { name: 'Explained in two ways' })).toBeVisible()
@@ -57,7 +55,6 @@ test('a name of Lalitā leads to her themes, never to Viṣṇu’s, and to its 
   await page.goto('./#/read/lsn-names-1/1')
   const details = page.getByRole('dialog')
   await expect(details).toContainText('Name 1')
-  await expect(details).toContainText('Unreviewed')
   const themes = details.locator('p', { hasText: /^\s*Themes?:/ }).getByRole('link')
   await expect(themes.first()).toBeVisible()
   for (const link of await themes.all()) expect(await link.getAttribute('href')).toMatch(/^#\/names\/lsn\/[a-z]+$/)
@@ -75,7 +72,6 @@ test('the names of Lalitā have themes of their own', async ({ page }) => {
   await page.getByRole('link', { name: /^The names of Lalitā/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'The names of Lalitā' })).toBeVisible()
   await expect(page.getByText('The thousand names of Lalitā, grouped')).toBeVisible()
-  await expect(page.getByRole('main').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await expect(page.getByRole('link', { name: /^Names that repeat/ })).toHaveCount(0)
   await page.getByRole('link', { name: /^Victory in battle/ }).click()
   await expect(page.getByRole('heading', { name: 'The war with Bhaṇḍa' })).toBeVisible()
@@ -94,7 +90,6 @@ test('five questions are asked gently, and a missed name comes back', async ({ p
   await page.goto('./#/names')
   await page.getByRole('link', { name: /^Five gentle questions/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Five gentle questions' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   const round = page.locator('.round')
 
   /** Answers one question, and says which name it was about. */
@@ -139,7 +134,6 @@ test('the questions can be asked in Hindi', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'hi' })))
   await page.goto('./#/names/questions')
   await expect(page.locator('.round .translated[lang="hi"]').first()).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
 })
 
 test('a word with the same sound change twice opens, and the change is said once', async ({ page }) => {

@@ -1,6 +1,6 @@
 # The Devī hymns: sources, corrected slips and differing readings
 
-Claude chose these twelve hymns, compared the copies and wrote the word breaks, meanings and explanations. **No person has checked any of it.** Every line was compared by a script with the pages on Sanskrit Wikisource (CC BY-SA 4.0). Most of those pages are typed copies that nobody there has proofread. Other readings of a whole line are kept with the line in `content/drafts/`.
+Claude chose these twelve hymns, compared the copies and wrote the word breaks, meanings and explanations. Every line was compared by a script with the pages on Sanskrit Wikisource (CC BY-SA 4.0). Most of those pages are typed copies that nobody there has proofread. Other readings of a whole line are kept with the line in `content/drafts/`.
 
 | Hymn | Follows | Compared with |
 |---|---|---|

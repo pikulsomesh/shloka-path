@@ -43,7 +43,7 @@ function readLook() {
   }
   const { script } = languages[settings.meanings]
   const look = {
-    paper: colour('paper'), ink: colour('ink'), muted: colour('muted'), accent: colour('accent'), wash: colour('accent-wash'),
+    paper: colour('paper'), ink: colour('ink'), muted: colour('muted'), accent: colour('accent'),
     line: colour('line'), mark: colour('mark'), panel: colour('panel'), panelEnd: colour('panel-end'),
     script: family('script'), roman: family('verse'), ui: family('ui'),
     meaning: script === 'devanagari' ? family('deva') : family('verse', familyOf(script)),
@@ -133,10 +133,7 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   const top = y
   const small: Style = { size: 26, leading: 1.45, colour: look.muted, family: look.ui }
   y += 28
-  const label = rows.length
-  if (share.unreviewed) add(share.unreviewed, { ...small, colour: look.accent })
-  const labelled = rows.length - label
-  if (labelled) y += 12
+  const credits = rows.length
   if (share.by) add(share.by, small)
   add(`Licence: ${share.licence}`, small)
   y += 12
@@ -147,9 +144,9 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   const height = Math.ceil(Math.max(y, WIDTH))
   // On a short picture, the credits stand at the foot, and the meaning, or else the verse, in the middle of what is left.
   const spare = height - y
-  const hasMeaning = label > panelRows
+  const hasMeaning = credits > panelRows
   rows.forEach((row, i) => {
-    if (i >= label) row.y += spare
+    if (i >= credits) row.y += spare
     else if (hasMeaning ? i >= panelRows : i >= 1) row.y += spare / 2
   })
   if (!hasMeaning) panelEnd += spare
@@ -165,13 +162,6 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   context.fillRect(0, 0, WIDTH, panelEnd)
   context.fillStyle = look.line
   context.fillRect(EDGE, top + spare + 6, ROOM, 2)
-  if (labelled) {
-    context.fillStyle = look.wash
-    const first = rows[label]!
-    context.beginPath()
-    context.roundRect(EDGE - 20, first.y - small.size * 1.15, ROOM + 40, labelled * small.size * small.leading + 8, 20)
-    context.fill()
-  }
   for (const row of rows) drawRow(context, row, look.mark)
 }
 

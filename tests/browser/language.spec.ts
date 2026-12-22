@@ -11,7 +11,6 @@ test('one choice puts meanings and menus in Hindi, and a tick puts the menus bac
   await page.getByLabel('Language', { exact: true }).selectOption('hi')
   await expect(page.getByRole('heading', { level: 1, name: 'सेटिंग' })).toBeVisible()
   await expect(page.locator('html')).toHaveAttribute('lang', 'hi')
-  await expect(page.getByText('Claude', { exact: false }).first()).toBeVisible()
   await page.getByRole('checkbox', { name: 'मेन्यू और बटन भी' }).uncheck()
   await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')

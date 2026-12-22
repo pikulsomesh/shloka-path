@@ -219,7 +219,7 @@ const SMALL_GAPS: Record<string, string> = {
   '11/11': 'The source skips the number 13. We could not tell whether a verse is missing.',
 }
 
-const STATE = 'The whole Sanskrit text, with a first English meaning for every verse and word breaks for most lines. No person has checked the text, the meanings or the breaks yet.'
+const STATE = 'The whole Sanskrit text, with an English meaning for every verse and word breaks for most lines.'
 
 function bookInfo(): BookInfo {
   return {
@@ -231,14 +231,14 @@ function bookInfo(): BookInfo {
     source: 'Sanskrit Wikisource, where volunteers typed it. Saved in December 2026',
     licence: 'CC BY-SA 4.0',
     edition: 'All twelve books, with 335 chapters. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.',
-    breaks: 'Many of the breaks in Books 1 to 4 and 11 are from the Digital Corpus of Sanskrit. The others were made by an AI, and a program checked that the words join into the printed line. A line with a typing mistake has no breaks.',
+    breaks: 'Many of the breaks in Books 1 to 4 and 11 are from the Digital Corpus of Sanskrit. The others were made for this app, and a program checked that the words join into the printed line. A line with a typing slip in the source has no breaks.',
     meanings: true,
     state: STATE,
     gaps: [
-      'Every chapter is here. The source has typing mistakes. We corrected those that leave no doubt, and the lines still in doubt are listed in the app’s public files (docs/bhagavata-doubts.md).',
+      'Every chapter is here. We corrected clear typing slips of the source. The lines with an open reading are listed in the app’s public files (docs/bhagavata-doubts.md).',
       'In many verses the source writes words apart that are recited joined, such as “yato’nvayāditarataḥ cārtheṣu”. A line can then have a syllable too many.',
       'Where two verses stood under one number, or a number was misprinted, a program put the numbers in order again.',
-      'The English meanings were made from the Sanskrit by an AI. No person has checked them.',
+      'The English meanings were made from the Sanskrit for this app.',
       'The short summaries that the website puts above some chapters are left out.',
     ],
     divisionName: 'Book',

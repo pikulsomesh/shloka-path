@@ -13,12 +13,7 @@
   <p>The comparisons could not be loaded. Check your connection, then open this page again.</p>
 {:else if file}
   <p>These {file.names.length} names are explained in clearly different ways by two commentaries.</p>
-  {#if file.review === 'unreviewed'}
-    <p class="quiet">
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-      Put in short by Claude. Open a name to read what the book itself says.
-    </p>
-  {/if}
+  <p class="quiet">Each is put in short here. Open a name to read what the book itself says.</p>
   <details>
     <summary>Where these come from</summary>
     <p>Both commentaries are in R. A. Sastry’s English book of 1927. The first is Śaṅkara’s, the main commentary of the Advaita tradition.</p>

@@ -1,3 +1,12 @@
+# Review
+
+## What the app says about it
+
+- The app has no "Unreviewed" labels, and no sentences saying that nobody has checked something. Somesh decided this on 2026-12-22. `tests/unit/wording.test.ts` keeps it so.
+- The app never says or suggests that a person has checked something either.
+- It does state facts about a text: its source and licence, another reading, a missing verse, a word that can be divided in two ways, and that a voice is a computer's. The Credits page says which parts were written with Claude.
+- The state of review stays in the data (`review` in `content/`, and `content/review/decisions.json`) and in docs/status.md. As of 2026-12-22 no person has approved any word break, meaning, translation or recording.
+
 # Applying a review file
 
 Somesh reviews at `#/review` and hands over a file named `shloka-path-review-<date>.json`. To apply it:

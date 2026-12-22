@@ -1,6 +1,6 @@
 # Vedic hymns and Upanishads: sources, corrections and doubts
 
-The text of the Vedic books in `content/books` comes from Sanskrit Wikisource (CC BY-SA 4.0), except the Nārāyaṇa, Durgā and Medhā Sūktas, which were read from a book printed in 1872 (below). It was compared by machine with a second copy where one could be found. No person has checked it. The English meanings are written by a machine and are unreviewed.
+The text of the Vedic books in `content/books` comes from Sanskrit Wikisource (CC BY-SA 4.0), except the Nārāyaṇa, Durgā and Medhā Sūktas, which were read from a book printed in 1872 (below). It was compared by machine with a second copy where one could be found. The English meanings were written for this app.
 
 | Text | Version and school | Tone marks | Compared with |
 |---|---|---|---|
@@ -31,7 +31,7 @@ The [Digital Corpus of Sanskrit](https://github.com/OliverHellwig/sanskrit) (Oli
 
 ## The 1872 edition of the Taittirīya Āraṇyaka
 
-*The Taittirīya Āraṇyaka of the Black Yajur Veda, with the commentary of Sāyaṇāchārya*, edited by Rājendralāla Mitra, Bibliotheca Indica, Calcutta 1872. It is in the public domain. Claude read it by eye from [the scan on the Internet Archive](https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis) on 22 December 2026. No person has checked the reading, and a small mark is easy to miss in a scan. In the viewer the texts stand at n277 to n281 and n335 (Mantra Puṣpam), n475 to n492 (Puruṣa Sūkta), n918 to n920 and n935 to n939 (Durgā, with the two Gāyatrīs), n969 to n977 (Nārāyaṇa) and n1007 to n1011 (Medhā).
+*The Taittirīya Āraṇyaka of the Black Yajur Veda, with the commentary of Sāyaṇāchārya*, edited by Rājendralāla Mitra, Bibliotheca Indica, Calcutta 1872. It is in the public domain. Claude read it by eye from [the scan on the Internet Archive](https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis) on 22 December 2026. A small mark is easy to miss in a scan. In the viewer the texts stand at n277 to n281 and n335 (Mantra Puṣpam), n475 to n492 (Puruṣa Sūkta), n918 to n920 and n935 to n939 (Durgā, with the two Gāyatrīs), n969 to n977 (Nārāyaṇa) and n1007 to n1011 (Medhā).
 
 The book writes ṃ at the end of a line where the app writes m. It writes a nasal joined to the next letter in some places where the app writes ṃ. Avagrahas it leaves out are added.
 

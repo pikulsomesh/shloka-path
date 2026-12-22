@@ -8,7 +8,7 @@
   ]
 </script>
 
-<p>You can read the verses in Roman letters, Devanagari or seven other Indian scripts. Choose one in <a class="within" href="#/settings">Settings</a>. The text is the same in all of them, with the same hyphens and marks. The app writes each script from the Roman text by rule, and no reader of each script has checked the result yet.</p>
+<p>You can read the verses in Roman letters, Devanagari or seven other Indian scripts. Choose one in <a class="within" href="#/settings">Settings</a>. The text is the same in all of them, with the same hyphens and marks. The app writes each script from the Roman text by rule.</p>
 <ul>
   <li><strong>Telugu, Kannada, Malayalam:</strong> a small circle before k, c, t or p and their partners is the matching nasal, as in ordinary print. Malayalam does this only where it has no joined letter. The long e and o are always used, because Sanskrit has no short ones.</li>
   <li><strong>Bengali:</strong> v and b are both ব. Roman shows which one is meant.</li>

@@ -4,12 +4,10 @@
   import { settings, show } from '../lib/settings.svelte'
   import { meaningOfName } from '../lib/meanings'
   import { commentaryOn, nameOf, pageOfName, textIdOf } from '../lib/text'
-  import { languages } from '../meanings/languages'
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource, otherSource, sourceOf } from '../meanings/sources'
   import { translate } from '../meanings/translations.svelte'
   import WordMeaning from '../meanings/WordMeaning.svelte'
-  import MeaningLabel from '../review/MeaningLabel.svelte'
   import Commentary from './Commentary.svelte'
   import { t } from '../lib/labels'
 
@@ -22,8 +20,8 @@
   // labels
   const sure = {
     high: 'The sources agree on this split.',
-    medium: 'This split is likely, but not certain.',
-    low: 'This split is uncertain.',
+    medium: 'This is the likeliest way to divide the word.',
+    low: 'This word can also be divided in other ways.',
   }
 </script>
 
@@ -38,7 +36,6 @@
     {#await settings.depth !== 'short' && meaningOfName(name) then more}
       {#if more && more.explanation}<p><Meaning source={nameSource(name, 'explanation')} english={more.explanation} /></p>{/if}
       {#if more && more.uncertain}<p class="doubt"><Meaning source={nameSource(name, 'uncertain')} english={more.uncertain} /></p>{/if}
-      {#if more && more.explanation}<p class="source"><MeaningLabel id="sense/{textIdOf(name)}/{name.n}" meaning={more} /></p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then open the name again.</p>
     {/await}
@@ -47,7 +44,7 @@
     <p class="meaning"><WordMeaning {word} /></p>
   {/if}
   {#if translated}
-    <p class="english">In English: <span lang="en">{english}</span>. The {t(languages[settings.meanings].name)} is an <a class="within" href="#/help/unreviewed">unreviewed translation</a>.</p>
+    <p class="english">In English: <span lang="en">{english}</span>.</p>
   {/if}
   {#if word.parts.length > 1}
     <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>

@@ -1,6 +1,6 @@
 # Śrīmad Bhāgavatam: corrected and doubtful lines
 
-The text is from Sanskrit Wikisource. Its typing mistakes were found on 22 December 2026 by an AI, which divided every line into words while a program checked that the words join into the printed line. No printed edition was compared, and no person has checked the result.
+The text is from Sanskrit Wikisource. Its typing mistakes were found on 22 December 2026 by dividing every line into words while a program checked that the words join into the printed line. No printed edition was compared.
 
 The corrected lines are in `content/sources/bhagavata/corrections.tsv`, with the printed form beside the corrected one.
 

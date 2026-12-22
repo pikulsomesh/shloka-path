@@ -74,8 +74,6 @@ export interface Share {
   meaning?: string
   /** The words with their meanings, for a verse that has no meaning as a whole. */
   words: { word: string; meaning: string }[]
-  /** Says what no person has checked. */
-  unreviewed?: string
   /** Who wrote the meanings. */
   by?: string
   licence: string
@@ -84,7 +82,7 @@ export interface Share {
 
 const SASTRY = 'R. A. Sastry, 1927'
 const OPEN_DATA = 'the Śrī Viṣṇu Sahasranāma library'
-const OURS = 'Claude (AI)'
+const OURS = 'Shloka Path'
 const SHORTENED = `${OURS}, from ${SASTRY}`
 
 function nameBy({ meaningSource }: Name): string {
@@ -114,13 +112,9 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     const english = nameOf(word)?.meaning ?? word.meaning
     return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []
   }) : []
-  const translator = translated ? t`. ${t(languages[settings.meanings].name)} translation by ${OURS}, unreviewed` : ''
+  const translator = translated ? t`. ${t(languages[settings.meanings].name)} translation by ${OURS}` : ''
 
   const by = [...new Set(sources)].join('; ')
-  const breaksShown = verse.review.breaks === 'unreviewed' && breaks && (!name || !!parts)
-  const unchecked = !meaning ? (breaksShown ? t('Unreviewed: word breaks not checked by a person yet.') : '')
-    : breaksShown ? (listed ? t('Unreviewed: word breaks and meanings not checked by a person yet.') : t('Unreviewed: word breaks and meaning not checked by a person yet.'))
-    : listed ? t('Unreviewed: meanings not checked by a person yet.') : t('Unreviewed: meaning not checked by a person yet.')
 
   return {
     title,
@@ -138,7 +132,6 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     ...(parts && { parts }),
     ...(meaning && about && { meaning: about }),
     words: meaning ? list : [],
-    ...(unchecked && { unreviewed: unchecked }),
     ...(sources.length && { by: (words.length > 1 && listed ? t`Meanings by ${by}` : t`Meaning by ${by}`) + translator }),
     licence,
     link: APP + href,
@@ -153,7 +146,6 @@ export function asText(share: Share): string {
     share.title,
     [...(share.speaker ? [share.speaker] : []), ...lines, ...(share.parts ? [share.parts] : [])].join('\n'),
     share.meaning ?? share.words.map(({ word, meaning }) => `${word}: ${meaning}`).join('\n'),
-    share.unreviewed ?? '',
     [share.link, ...(share.by ? [share.by] : []), t`Licence: ${share.licence}. Sources: ${`${APP}#/credits`}`].join('\n'),
   ].filter(Boolean).join('\n\n')
 }

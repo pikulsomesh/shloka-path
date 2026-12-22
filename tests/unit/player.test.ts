@@ -19,7 +19,6 @@ const verse = (id: string, section = 'Names'): PlayerVerse => ({
   sectionId: section.toLowerCase(),
   section,
   lines: [{ printed: 'viśvaṃ viṣṇur', easy: 'viśvaṃ viṣṇur' }, { printed: 'vaṣaṭkāro', easy: 'vaṣaṭ-kāro' }],
-  audioReview: 'unreviewed',
 })
 const clip = (id: string, line: number, more = {}) => ({ id: `${id}-${line + 1}`, verse: id, line, src: `audio/${id}-${line + 1}.mp3`, ...more })
 

@@ -1,6 +1,6 @@
 # The Bhagavad Gītā in other languages
 
-The meanings, explanations, notes on doubts and word meanings of all chapters were translated by Claude from the app's own English, and read a second time by another Claude. Nothing comes from a published translation. **No reader of any of these languages has checked them**, and the app shows them as unreviewed.
+The meanings, explanations, notes on doubts and word meanings of all chapters were translated by Claude from the app's own English, and read a second time by another Claude. Nothing comes from a published translation. **No reader of any of these languages has checked them**.
 
 Done so far: Odia, Hindi, Bengali, Gujarati, Telugu, Tamil, Kannada, Malayalam. In a language that is not done, the app shows the English for every chapter except 12 and 15.
 

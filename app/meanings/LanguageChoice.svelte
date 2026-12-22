@@ -28,9 +28,9 @@
   {#if settings.meanings !== 'en'}
     <p id="{id}-note">
       {#if both}
-        Unreviewed. Claude translated the meanings, menus and buttons from the English, and no {name} reader has checked them yet. Anything not translated stays in English.
+        The meanings, menus and buttons are translated from the English. Anything not translated stays in English.
       {:else}
-        Unreviewed. Claude translated the meanings from the English, and no {name} reader has checked them yet. Menus and buttons stay in English for now.
+        The meanings are translated from the English. Menus and buttons stay in English for now.
       {/if}
     </p>
   {/if}
