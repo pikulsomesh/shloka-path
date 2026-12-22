@@ -17,7 +17,12 @@ export interface TextInfo {
   language: TextLanguage
   source: string
   licence: string
+  /** True for a text whose divided words and meanings are fetched just after the app opens, so that it opens quickly. */
+  wordsLate?: true
 }
+
+/** What the texts with wordsLate open without, by verse. The lines begin with the speaker, if the verse has one. */
+export type LateWords = Record<string, Pick<Verse, 'meaning' | 'meaningSource'> & { lines: Pick<Line, 'words' | 'variants'>[] }>
 
 /**
  * Every other .json file in content/texts/<id>/, except names.data.json. Files are read in order of file name, so a
@@ -35,7 +40,9 @@ export interface Verse {
   section: string
   /** The printed verse number. Missing for prose and unnumbered verses. */
   number?: number
-  /** A key of METRES in app/lib/metre.ts, or "prose". */
+  /** The song it is a stanza of, in a text where songs stand between other verses. */
+  song?: number
+  /** A key of METRES in app/lib/metre.ts, "prose", or "names" for a list with one name on each line, which is practised like a verse. */
   metre: string
   /** Why a line does not have the usual number of syllables. Required when one does not. */
   metreNote?: string

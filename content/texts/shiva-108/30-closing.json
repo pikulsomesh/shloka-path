@@ -1,0 +1,89 @@
+{
+  "section": "closing",
+  "title": "After the 108 names of Śiva",
+  "verses": [
+    {
+      "id": "shiva-108-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "evaṃ śrīśambhudevasya nāmnām aṣṭottaraṃ śatam",
+          "easy": "evaṃ śrīśambhu-devasya nāmnām aṣṭottaraṃ śatam",
+          "words": [
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśambhudevasya",
+              "parts": [
+                "śrī",
+                "śambhu",
+                "devasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "of the glorious god Śambhu",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmnām",
+              "parts": [
+                "nāmnām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of names",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭottaram",
+              "parts": [
+                "aṣṭa",
+                "uttaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "with eight more",
+              "confidence": "high"
+            },
+            {
+              "form": "śatam",
+              "parts": [
+                "śatam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "a hundred",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "These are the hundred and eight names of the glorious god Śambhu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

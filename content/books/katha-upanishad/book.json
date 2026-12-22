@@ -1,0 +1,40 @@
+{
+  "id": "katha-upanishad",
+  "title": "Kaṭha Upaniṣad",
+  "about": "The boy Naciketas asks Death what lies beyond death",
+  "order": 55,
+  "source": "Sanskrit Wikisource, revisions 403120, 403128, 403129, 403126, 403132 and 403133",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The Upaniṣad belongs to the Kaṭha school of the Kṛṣṇa Yajurveda. It has two parts of three sections each, numbered here from 1 to 6. The Wikisource pages do not name a printed edition.",
+  "gaps": [
+    "There are no tone marks in this copy.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "valli",
+      "title": "Section",
+      "note": "Kaṭha school of the Kṛṣṇa Yajurveda, in six sections. This copy has no tone marks: a line below a letter shows a long vowel.",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        }
+      ]
+    }
+  ]
+}

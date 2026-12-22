@@ -7,6 +7,10 @@ export function minutesAhead(timeZone: string, at: number): number {
   return Math.round((Date.UTC(part('year'), part('month') - 1, part('day'), part('hour'), part('minute')) - Math.floor(at / 60_000) * 60_000) / 60_000)
 }
 
+/** Local date and time at an instant, as YYYY-MM-DDTHH:MM. */
+export const localTimeAt = (at: number, timeZone: string): string =>
+  new Date(at + minutesAhead(timeZone, at) * 60_000).toISOString().slice(0, 16)
+
 /** The instant of a local date and time, written YYYY-MM-DDTHH:MM. */
 export function instantAt(local: string, timeZone: string): number {
   const asUtc = Date.parse(`${local}Z`)

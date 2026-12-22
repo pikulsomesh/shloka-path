@@ -3,8 +3,8 @@
 //   node tools/draft-passage.ts content/drafts/<text>.txt > content/texts/<text>/10-<section>.json
 //
 // The first line is "<text id> | <section> | <title>". Then a block for each verse, with a blank line between blocks:
-//   12                                       the verse number, or "p1" for a line of prose
-//   metre: malini                            only when it is not anushtubh, a key of METRES or "prose"
+//   12                                       the verse number, "names-12" in a text whose sections each count from 1, "12a" for a verse without one, or "p1" for a line of prose
+//   metre: malini                            only when it is not anushtubh, a key of METRES, "prose" or "names"
 //   metre note: ...                          only for a verse with an irregular line
 //   meaning: ...                             what the verse means
 //   @ kṛṣṇa uvāca                            optional speaker, then its words in the next row
@@ -64,7 +64,7 @@ const verses = blocks.map((block): Verse | undefined => {
   const verse: Verse = {
     id: `${text}-${label}`,
     section,
-    ...(prose ? {} : { number: Number(label) }),
+    ...(/^([a-z]+-)?\d+$/.test(label) ? { number: Number(label.replace(/^\D+/, '')) } : {}),
     metre: prose ? 'prose' : 'anushtubh',
     lines: [],
     review: { breaks: 'unreviewed', audio: 'unreviewed' },

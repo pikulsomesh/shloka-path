@@ -8,7 +8,8 @@ test('a verse opens on a page of its own, and leads to the next', async ({ page 
   await page.locator('#vsn-names-2').getByRole('link', { name: 'Verse 2' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 2')
   await expect(page.getByRole('main')).toContainText('pūtātmā')
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+  // The first one is about the words of the verse, the other about the chanting.
+  await expect(page.getByRole('link', { name: 'Unreviewed' }).first()).toBeVisible()
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
   await page.getByRole('link', { name: 'Next', exact: true }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 3')
@@ -34,4 +35,21 @@ test('two scripts stand together on a narrow phone', async ({ page }) => {
     expect(await second.evaluate((line) => getComputedStyle(line).fontFamily), name).toContain('Gentium')
     expect(await extra(page), name).toBeLessThanOrEqual(0)
   }
+})
+
+test('the words of a text that opens without them arrive by themselves', async ({ page }) => {
+  let arrive = () => {}
+  const wait = new Promise<void>((resolve) => { arrive = resolve })
+  await page.route(/late-words/, async (route) => {
+    await wait
+    await route.continue()
+  })
+  await page.goto('./#/verse/shiva-tandava-2')
+  const main = page.getByRole('main')
+  await expect(main.locator('.word').first()).toBeVisible()
+  await expect(main).not.toContainText('Every moment my delight is in him')
+  arrive()
+  await expect(main).toContainText('Every moment my delight is in him')
+  await main.locator('.word').first().click()
+  await expect(page.getByRole('dialog')).toContainText('jaṭā')
 })

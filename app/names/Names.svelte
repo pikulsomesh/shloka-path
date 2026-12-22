@@ -103,19 +103,19 @@
       <ul class="themes">
         {#if textId === 'vsn'}
           <li>
-            <a href="#/birth-star">
+            <a class="opens" href="#/birth-star">
               <strong>Your birth star</strong>
               <span class="about">Find it from your date, time and place of birth, and read the verse that goes with it.</span>
             </a>
           </li>
           <li>
-            <a href="#/stories">
+            <a class="opens" href="#/stories">
               <strong>Stories behind the names</strong>
               <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
             </a>
           </li>
           <li>
-            <a href="#/names/questions">
+            <a class="opens" href="#/names/questions">
               <strong>{t(titles.questions)}</strong>
               <span class="about">See which meanings have stayed with you. No timer and no score.</span>
             </a>
@@ -123,7 +123,7 @@
         {/if}
         {#each file.themes as item (item.id)}
           <li>
-            <a href={themesPage(textId, item.id)}>
+            <a class="opens" href={themesPage(textId, item.id)}>
               <strong>{item.title}</strong>
               <span class="quiet">{numbersIn(item).length} names</span>
               <span class="about">{item.about}</span>
@@ -132,40 +132,40 @@
         {/each}
         {#if textId === 'vsn'}
           <li>
-            <a href="#/names/repeats">
+            <a class="opens" href="#/names/repeats">
               <strong>{t(titles.repeats)}</strong>
               <span class="quiet">{same.length} names</span>
               <span class="about">The same name in different places, such as <span class="sanskrit" lang="sa">{show(same[0]![0]!.roman)}</span>, and what the commentary says each time.</span>
             </a>
           </li>
           <li>
-            <a href="#/names/commentaries">
+            <a class="opens" href="#/names/commentaries">
               <strong>{t(titles.commentaries)}</strong>
               <span class="about">Names that Śaṅkara explains one way and another commentary explains differently.</span>
             </a>
           </li>
           <li>
-            <a href="#/offering">
+            <a class="opens" href="#/offering">
               <strong>The names, one by one</strong>
               <span class="about">Say all thousand in order, each with “namaḥ”, a bow.</span>
             </a>
           </li>
           <li>
-            <a href="#/names/lsn">
+            <a class="opens" href="#/names/lsn">
               <strong>The names of Lalitā</strong>
               <span class="about">The thousand names of the Goddess in the Lalitā Sahasranāma, grouped in the same way.</span>
             </a>
           </li>
         {:else}
           <li>
-            <a href="#/names">
+            <a class="opens" href="#/names">
               <strong>The names of Viṣṇu</strong>
               <span class="about">The thousand names in the Viṣṇu Sahasranāma, by theme.</span>
             </a>
           </li>
         {/if}
       </ul>
-      {#if others.length > 0}<p><a class="more" href={themesPage(textId, 'others')}>{others.length} names without a theme</a></p>{/if}
+      {#if others.length > 0}<p><a class="more go" href={themesPage(textId, 'others')}>{others.length} names without a theme</a></p>{/if}
     {/if}
   {/if}
 {/if}
@@ -173,10 +173,11 @@
 <style>
   .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
-  .back a, .more { display: inline-block; line-height: 2.75rem; }
+  
   .quiet { color: var(--muted); }
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0.75rem; border: 0; }
+.themes a::after { right: 1.1rem; }
   .themes a {
     display: flex;
     flex-wrap: wrap;
@@ -185,12 +186,11 @@
     justify-content: space-between;
     gap: 0.1rem 0.75rem;
     height: 100%;
-    padding: 1rem 1.1rem;
+    padding: 1rem 2.5rem 1rem 1.1rem;
     border: 1px solid var(--line);
     border-radius: var(--edge);
     background: var(--raised);
     color: var(--ink);
-    text-decoration: none;
   }
   strong { font: 700 1.2rem/1.4 var(--verse); }
   .about { flex: 1 0 100%; }

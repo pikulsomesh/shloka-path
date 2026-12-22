@@ -21,7 +21,7 @@
   {/each}
 </dl>
 <p>The play, pause and skip keys on a keyboard or headphones work on every page, and usually while you use another program.</p>
-<p>To print or download a text, <a href="#/download">choose what goes in it</a>.</p>
+<p>To print or download a text, <a class="within" href="#/download">choose what goes in it</a>.</p>
 
 <style>
   dl { max-width: 40rem; margin: 0.5rem 0; }

@@ -1,6 +1,7 @@
 import type { Line } from '../../content/types'
 import { METRES } from '../lib/metre'
 import { isConsonant, isVowel, toSounds } from '../lib/sanskrit'
+import { hasTones } from '../lib/tones'
 import { respell, type Script } from '../lib/scripts'
 
 /** A run of sounds that carry the same marks, in Roman. */
@@ -121,6 +122,12 @@ export function markLine(line: Line, view: 'easy' | 'printed', metre: string, sc
       let vowelSeen = false
       for (const _ of toSounds(part)) {
         const sound = written[w++]!
+        if (hasTones(sound)) {
+          // A tone mark belongs to the vowel before it, whatever else is marked there.
+          unit.roman += sound
+          position++
+          continue
+        }
         if (!bySyllable || ((isConsonant(sound) || isVowel(sound)) && vowelSeen)) {
           flush()
           vowelSeen = false

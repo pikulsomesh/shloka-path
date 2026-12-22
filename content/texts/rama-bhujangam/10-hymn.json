@@ -1,0 +1,6200 @@
+{
+  "section": "hymn",
+  "title": "Śrī Rāma Bhujaṅga Prayāta Stotram",
+  "verses": [
+    {
+      "id": "rama-bhujangam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "viśuddhaṃ paraṃ saccidānandarūpaṃ guṇādhāramādhārahīnaṃ vareṇyam",
+          "easy": "viśuddhaṃ paraṃ saccidā-nanda-rūpaṃ guṇādhāra-mādhāra-hīnaṃ vareṇyam",
+          "words": [
+            {
+              "form": "viśuddham",
+              "parts": [
+                "viśuddham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "pure",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "saccidānandarūpam",
+              "parts": [
+                "sat",
+                "cit",
+                "ānanda",
+                "rūpam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before c becomes c",
+                "t before ā becomes d"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whose form is being, consciousness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "guṇādhāram",
+              "parts": [
+                "guṇa",
+                "ādhāram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the support of qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "ādhārahīnam",
+              "parts": [
+                "ādhāra",
+                "hīnam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "without support",
+              "confidence": "high"
+            },
+            {
+              "form": "vareṇyam",
+              "parts": [
+                "vareṇyam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the best",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahāntaṃ vibhāntaṃ guhāntaṃ guṇāntaṃ sukhāntaṃ svayaṃ dhāma rāmaṃ prapadye",
+          "easy": "mahāntaṃ vibhāntaṃ guhāntaṃ guṇāntaṃ sukhāntaṃ svayaṃ dhāma rāmaṃ prapadye",
+          "words": [
+            {
+              "form": "mahāntam",
+              "parts": [
+                "mahāntam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhāntam",
+              "parts": [
+                "vibhāntam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "shining",
+              "confidence": "high"
+            },
+            {
+              "form": "guhāntam",
+              "parts": [
+                "guhā",
+                "antam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "hidden in the heart",
+              "confidence": "medium",
+              "note": "The endings of this line play on \"anta\", which means both \"end\" and \"inside\"."
+            },
+            {
+              "form": "guṇāntam",
+              "parts": [
+                "guṇa",
+                "antam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "where qualities end",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāntam",
+              "parts": [
+                "sukha",
+                "antam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "where happiness ends, its limit",
+              "confidence": "medium",
+              "note": "The endings of this line play on \"anta\", which means both \"end\" and \"inside\"."
+            },
+            {
+              "form": "svayam",
+              "parts": [
+                "svayam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "himself",
+              "confidence": "high"
+            },
+            {
+              "form": "dhāma",
+              "parts": [
+                "dhāma"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "light",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take refuge in",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is pure, the highest, whose form is being, consciousness and joy. He is the support of all qualities and has no support himself. He is the best and the great, he shines, and he is hidden in the heart. Qualities end in him, and so does happiness. He is his own light. I take refuge in Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "śivaṃ nityamekaṃ vibhuṃ tārakākhyaṃ sukhākāramākāraśūnyaṃ sumānyam",
+          "easy": "śivaṃ nitya-mekaṃ vibhuṃ tārakākhyaṃ sukhākāra-mākāra-śūnyaṃ sumānyam",
+          "words": [
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kind",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "lasting",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhum",
+              "parts": [
+                "vibhum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "all-pervading",
+              "confidence": "high"
+            },
+            {
+              "form": "tārakākhyam",
+              "parts": [
+                "tāraka",
+                "ākhyam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "called the one who carries across",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhākāram",
+              "parts": [
+                "sukha",
+                "ākāram"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whose form is happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "ākāraśūnyam",
+              "parts": [
+                "ākāra",
+                "śūnyam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "without form",
+              "confidence": "high"
+            },
+            {
+              "form": "sumānyam",
+              "parts": [
+                "su",
+                "mānyam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "worthy of honour",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "maheśaṃ kaleśaṃ sureśaṃ pareśaṃ nareśaṃ nirīśaṃ mahīśaṃ prapadye",
+          "easy": "maheśaṃ kaleśaṃ sureśaṃ pareśaṃ nareśaṃ nirīśaṃ mahīśaṃ prapadye",
+          "words": [
+            {
+              "form": "maheśam",
+              "parts": [
+                "mahā",
+                "īśam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "the great Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "kaleśam",
+              "parts": [
+                "kalā",
+                "īśam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the lord of the arts",
+              "confidence": "high"
+            },
+            {
+              "form": "sureśam",
+              "parts": [
+                "sura",
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the lord of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "pareśam",
+              "parts": [
+                "para",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest lord",
+              "confidence": "high"
+            },
+            {
+              "form": "nareśam",
+              "parts": [
+                "nara",
+                "īśam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the lord of people",
+              "confidence": "high"
+            },
+            {
+              "form": "nirīśam",
+              "parts": [
+                "niḥ",
+                "īśam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "ḥ before ī becomes r"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who has no lord",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīśam",
+              "parts": [
+                "mahī",
+                "īśam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the lord of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take refuge in",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is kind, lasting, one, all-pervading, and called the one who carries us across. His form is happiness, yet he has no form, and he is worthy of honour. He is the great Lord, the lord of the arts, the lord of gods, the highest lord, the lord of people, who has no lord, the lord of the earth. I take refuge in him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "yadāvarṇayatkarṇamūle’ntakāle śivo rāma rāmeti rāmeti kāśyām",
+          "easy": "yadāvarṇa-yatkarṇa-mūle’nta-kāle śivo rāma rāmeti rāmeti kāśyām",
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "āvarṇayat",
+              "parts": [
+                "ā",
+                "avarṇayat"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "t before ā becomes d",
+              "meaning": "told",
+              "confidence": "medium",
+              "note": "It can also be divided as yadā+avarṇayat, \"when he told\"."
+            },
+            {
+              "form": "karṇamūle",
+              "parts": [
+                "karṇa",
+                "mūle"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the root of the ear",
+              "confidence": "high"
+            },
+            {
+              "form": "antakāle",
+              "parts": [
+                "anta",
+                "kāle"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "at the time of death",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "kāśyām",
+              "parts": [
+                "kāśyām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "in Kāśī",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tadekaṃ paraṃ tārakabrahmarūpaṃ bhaje’haṃ bhaje’haṃ bhaje’haṃ bhaje’ham",
+          "easy": "tadekaṃ paraṃ tāraka-brahma-rūpaṃ bhaje’haṃ bhaje’haṃ bhaje’haṃ bhaje’ham",
+          "words": [
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before e becomes d",
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "tārakabrahmarūpam",
+              "parts": [
+                "tāraka",
+                "brahma",
+                "rūpam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the form of Brahman that carries across",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In Kāśī, at the time of death, Śiva whispers at the root of the ear \"Rāma, Rāma, Rāma\". That is the one, the highest, the form of Brahman that carries us across. I worship him, I worship him, I worship him, I worship him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "mahāratnapīṭhe śubhe kalpamūle sukhāsīnamādityakoṭiprakāśam",
+          "easy": "mahā-ratna-pīṭhe śubhe kalpa-mūle sukhāsīna-māditya-koṭi-prakāśam",
+          "words": [
+            {
+              "form": "mahāratnapīṭhe",
+              "parts": [
+                "mahā",
+                "ratna",
+                "pīṭhe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on a throne of great jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhe",
+              "parts": [
+                "śubhe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "kalpamūle",
+              "parts": [
+                "kalpa",
+                "mūle"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "at the foot of the wishing tree",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāsīnam",
+              "parts": [
+                "sukha",
+                "āsīnam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "sitting happily",
+              "confidence": "high"
+            },
+            {
+              "form": "ādityakoṭiprakāśam",
+              "parts": [
+                "āditya",
+                "koṭi",
+                "prakāśam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who shines like ten million suns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadā jānakīlakṣmaṇopetamekaṃ sadā rāmacandraṃ bhaje’haṃ bhaje’ham",
+          "easy": "sadā jānakī-lakṣmaṇo-peta-mekaṃ sadā rāma-candraṃ bhaje’haṃ bhaje’ham",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "jānakīlakṣmaṇopetam",
+              "parts": [
+                "jānakī",
+                "lakṣmaṇa",
+                "upetam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "with Sītā and Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandram",
+              "parts": [
+                "rāmacandram"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He sits happily on a lovely throne of great jewels at the foot of the wishing tree. He shines like ten million suns. Sītā and Lakṣmaṇa are always with him. He is the one. I always worship Rāmacandra, I worship him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "kvaṇadratnamañjīrapādāravindaṃ lasanmekhalācārupītāmbarāḍhyam",
+          "easy": "kvaṇad-ratna-mañjīra-pādāra-vindaṃ lasan-mekhalā-cāru-pītām-barāḍhyam",
+          "words": [
+            {
+              "form": "kvaṇadratnamañjīrapādāravindam",
+              "parts": [
+                "kvaṇat",
+                "ratna",
+                "mañjīra",
+                "pāda",
+                "aravindam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before r becomes d",
+                "a + a becomes ā"
+              ],
+              "meaning": "with ringing jewelled anklets at his lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "lasanmekhalācārupītāmbarāḍhyam",
+              "parts": [
+                "lasat",
+                "mekhalā",
+                "cāru",
+                "pīta",
+                "ambara",
+                "āḍhyam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before m becomes n",
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "splendid in a lovely yellow robe with a shining belt",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahāratnahārollasatkaustubhāṅgaṃ nadaccañcarīmañjarīlolamālam",
+          "easy": "mahā-ratna-hārollasat-kaustubhāṅgaṃ nadac-cañcarī-mañjarī-lola-mālam",
+          "words": [
+            {
+              "form": "mahāratnahārollasatkaustubhāṅgam",
+              "parts": [
+                "mahā",
+                "ratna",
+                "hāra",
+                "ullasat",
+                "kaustubha",
+                "aṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + a becomes ā"
+              ],
+              "meaning": "on whose body the Kaustubha glows with a necklace of great jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "nadaccañcarīmañjarīlolamālam",
+              "parts": [
+                "nadat",
+                "cañcarī",
+                "mañjarī",
+                "lola",
+                "mālam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before c becomes c"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "whose swaying garland of blossoms has humming bees",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Jewelled anklets ring at his lotus feet. He is splendid in a lovely yellow robe with a shining belt. The Kaustubha glows on his body with a necklace of great jewels. Bees hum around his swaying garland of blossoms.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "lasaccandrikāsmeraśoṇādharābhaṃ samudyatpataṅgendukoṭiprakāśam",
+          "easy": "lasac-candrikā-smera-śoṇā-dharābhaṃ samudyat-pataṅgendu-koṭi-prakāśam",
+          "words": [
+            {
+              "form": "lasaccandrikāsmeraśoṇādharābham",
+              "parts": [
+                "lasat",
+                "candrikā",
+                "smera",
+                "śoṇa",
+                "adhara",
+                "ābham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before c becomes c",
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose red lips glow with a smile like bright moonlight",
+              "confidence": "high"
+            },
+            {
+              "form": "samudyatpataṅgendukoṭiprakāśam",
+              "parts": [
+                "samudyat",
+                "pataṅga",
+                "indu",
+                "koṭi",
+                "prakāśam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who shines like ten million rising suns and moons",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namadbrahmarudrādikoṭīraratnasphuratkāntinīrājanārādhitāṅghrim",
+          "easy": "namad-brahma-rudrādi-koṭīra-ratna-sphurat-kānti-nīrājanā-rādhi-tāṅghrim",
+          "words": [
+            {
+              "form": "namadbrahmarudrādikoṭīraratnasphuratkāntinīrājanārādhitāṅghrim",
+              "parts": [
+                "namat",
+                "brahma",
+                "rudra",
+                "ādi",
+                "koṭīra",
+                "ratna",
+                "sphurat",
+                "kānti",
+                "nīrājana",
+                "ārādhita",
+                "aṅghrim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before b becomes d",
+                "a + ā becomes ā",
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose feet are worshipped with the waving light of the jewels in the crowns of Brahmā, Śiva and the others as they bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His red lips glow with a smile like bright moonlight. He shines like ten million rising suns and moons. Brahmā, Śiva and the others bow, and the flashing light of the jewels in their crowns is waved before his feet in worship.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "puraḥ prāñjalīnāñjaneyādibhaktānsvacinmudrayā bhadrayā bodhayantam",
+          "easy": "puraḥ prāñjalī-nāñja-neyādi-bhaktān-svacin-mudrayā bhadrayā bodha-yantam",
+          "words": [
+            {
+              "form": "puraḥ",
+              "parts": [
+                "puraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "prāñjalīn",
+              "parts": [
+                "prāñjalīn"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with joined hands",
+              "confidence": "high"
+            },
+            {
+              "form": "āñjaneyādibhaktān",
+              "parts": [
+                "āñjaneya",
+                "ādi",
+                "bhaktān"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "Hanumān and other devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "svacinmudrayā",
+              "parts": [
+                "sva",
+                "cit",
+                "mudrayā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "with his sign of knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "bhadrayā",
+              "parts": [
+                "bhadrayā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "bodhayantam",
+              "parts": [
+                "bodhayantam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "waking",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaje’haṃ bhaje’haṃ sadā rāmacandraṃ tvadanyaṃ na manye na manye na manye",
+          "easy": "bhaje’haṃ bhaje’haṃ sadā rāma-candraṃ tvadanyaṃ na manye na manye na manye",
+          "words": [
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandram",
+              "parts": [
+                "rāmacandram"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadanyam",
+              "parts": [
+                "tvat",
+                "anyam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "other than you",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "manye",
+              "parts": [
+                "manye"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "I think of",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "manye",
+              "parts": [
+                "manye"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "I think of",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "manye",
+              "parts": [
+                "manye"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "I think of",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Hanumān and other devotees stand before him with joined hands, and he wakes them with the blessed sign of knowledge. I always worship Rāmacandra, I worship him. I think of none other than you, none, none.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "yadā matsamīpaṃ kṛtāntaḥ sametya pracaṇḍaprakopairbhaṭairbhīṣayenmām",
+          "easy": "yadā matsa-mīpaṃ kṛtāntaḥ sametya pracaṇḍa-prakopair-bhaṭair-bhīṣa-yenmām",
+          "words": [
+            {
+              "form": "yadā",
+              "parts": [
+                "yadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "when",
+              "confidence": "high"
+            },
+            {
+              "form": "matsamīpam",
+              "parts": [
+                "mat",
+                "samīpam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "near me",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtāntaḥ",
+              "parts": [
+                "kṛtāntaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Death",
+              "confidence": "high"
+            },
+            {
+              "form": "sametya",
+              "parts": [
+                "sametya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "having come",
+              "confidence": "high"
+            },
+            {
+              "form": "pracaṇḍaprakopaiḥ",
+              "parts": [
+                "pracaṇḍa",
+                "prakopaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fierce and angry",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaṭaiḥ",
+              "parts": [
+                "bhaṭaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "with servants",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīṣayet",
+              "parts": [
+                "bhīṣayet"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "may frighten",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before m becomes n",
+              "meaning": "me",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tadāviṣkaroṣi tvadīyaṃ svarūpaṃ sadāpatpraṇāśaṃ sakodaṇḍabāṇam",
+          "easy": "tadā-viṣkaroṣi tvadīyaṃ svarūpaṃ sadā-patpraṇāśaṃ sakodaṇḍa-bāṇam",
+          "words": [
+            {
+              "form": "tadā",
+              "parts": [
+                "tadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "āviṣkaroṣi",
+              "parts": [
+                "āviṣkaroṣi"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "you show",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadīyam",
+              "parts": [
+                "tvadīyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "svarūpam",
+              "parts": [
+                "svarūpam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "own form",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "āpatpraṇāśam",
+              "parts": [
+                "āpat",
+                "praṇāśam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "which destroys misfortune",
+              "confidence": "high"
+            },
+            {
+              "form": "sakodaṇḍabāṇam",
+              "parts": [
+                "sa",
+                "kodaṇḍa",
+                "bāṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with bow and arrows",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "When Death comes near me and frightens me with his fierce and angry servants, then you will show your own form with bow and arrows, which always destroys misfortune.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "nije mānase mandire sannidhehi prasīda prasīda prabho rāmacandra",
+          "easy": "nije mānase mandire sanni-dhehi prasīda prasīda prabho rāma-candra",
+          "words": [
+            {
+              "form": "nije",
+              "parts": [
+                "nije"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "own",
+              "confidence": "high"
+            },
+            {
+              "form": "mānase",
+              "parts": [
+                "mānase"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "mandire",
+              "parts": [
+                "mandire"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the temple",
+              "confidence": "high"
+            },
+            {
+              "form": "sannidhehi",
+              "parts": [
+                "sannidhehi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be near",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "O Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sasaumitriṇā kaikayīnandanena svaśaktyānubhaktyā ca saṃsevyamāna",
+          "easy": "sasau-mitriṇā kaikayī-nandanena svaśaktyānu-bhaktyā ca saṃsevya-māna",
+          "words": [
+            {
+              "form": "sasaumitriṇā",
+              "parts": [
+                "sa",
+                "saumitriṇā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "kaikayīnandanena",
+              "parts": [
+                "kaikayī",
+                "nandanena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by the son of Kaikeyī",
+              "confidence": "high"
+            },
+            {
+              "form": "svaśaktyā",
+              "parts": [
+                "sva",
+                "śaktyā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with their strength",
+              "confidence": "high"
+            },
+            {
+              "form": "anubhaktyā",
+              "parts": [
+                "anubhaktyā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsevyamāna",
+              "parts": [
+                "saṃsevyamāna"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "you who are served",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Be near in the temple of my mind. Be gracious, be gracious, Lord Rāmacandra. Lakṣmaṇa and Bharata, the son of Kaikeyī, serve you with all their strength and devotion.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "svabhaktāgragaṇyaiḥ kapīśairmahīśairanīkairanekaiśca rāma prasīda",
+          "easy": "svabhaktāgra-gaṇyaiḥ kapīśair-mahīśai-ranīkai-ranekaiśca rāma prasīda",
+          "words": [
+            {
+              "form": "svabhaktāgragaṇyaiḥ",
+              "parts": [
+                "sva",
+                "bhakta",
+                "agra",
+                "gaṇyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with the foremost of your devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "kapīśaiḥ",
+              "parts": [
+                "kapi",
+                "īśaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "the lords of the monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīśaiḥ",
+              "parts": [
+                "mahī",
+                "īśaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "the kings",
+              "confidence": "high"
+            },
+            {
+              "form": "anīkaiḥ",
+              "parts": [
+                "anīkaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "with armies",
+              "confidence": "high"
+            },
+            {
+              "form": "anekaiḥ",
+              "parts": [
+                "an",
+                "ekaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "many",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namaste namo’stvīśa rāma prasīda praśādhi praśādhi prakāśaṃ prabho mām",
+          "easy": "namaste namo’stvīśa rāma prasīda praśādhi praśādhi prakāśaṃ prabho mām",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "īśa",
+              "parts": [
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "join": "u + ī becomes vī",
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "praśādhi",
+              "parts": [
+                "praśādhi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "teach",
+              "confidence": "high"
+            },
+            {
+              "form": "praśādhi",
+              "parts": [
+                "praśādhi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "teach",
+              "confidence": "high"
+            },
+            {
+              "form": "prakāśam",
+              "parts": [
+                "prakāśam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "clearly",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The foremost of your devotees, the lords of the monkeys, the kings and many armies are with you. Rāma, be gracious. I bow to you, I bow, O Lord Rāma. Be gracious. Teach me, teach me clearly, O Lord.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "tvamevāsi daivaṃ paraṃ me yadekaṃ sucaitanyametattvadanyaṃ na manye",
+          "easy": "tvamevāsi daivaṃ paraṃ me yadekaṃ sucaitanya-metat-tvadanyaṃ na manye",
+          "words": [
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": [
+                "asi"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "are",
+              "confidence": "high"
+            },
+            {
+              "form": "daivam",
+              "parts": [
+                "daivam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "god",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before e becomes d",
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "sucaitanyam",
+              "parts": [
+                "su",
+                "caitanyam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "pure consciousness",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadanyam",
+              "parts": [
+                "tvat",
+                "anyam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "other than you",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "manye",
+              "parts": [
+                "manye"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "I think of",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yato’bhūdameyaṃ viyadvāyutejojalorvyādikāryaṃ caraṃ cācaraṃ ca",
+          "easy": "yato-’bhūda-meyaṃ viyad-vāyu-tejo-jalorvyādi-kāryaṃ caraṃ cācaraṃ ca",
+          "words": [
+            {
+              "form": "yataḥ",
+              "parts": [
+                "yataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from whom",
+              "confidence": "high"
+            },
+            {
+              "form": "abhūt",
+              "parts": [
+                "abhūt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "came",
+              "confidence": "high"
+            },
+            {
+              "form": "ameyam",
+              "parts": [
+                "a",
+                "meyam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before a becomes d",
+              "meaning": "measureless",
+              "confidence": "high"
+            },
+            {
+              "form": "viyadvāyutejojalorvyādikāryam",
+              "parts": [
+                "viyat",
+                "vāyu",
+                "tejas",
+                "jala",
+                "urvī",
+                "ādi",
+                "kāryam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before v becomes d",
+                "as before j becomes o",
+                "a + u becomes o",
+                "ī + ā becomes yā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the creation of sky, wind, fire, water, earth and the rest",
+              "confidence": "high"
+            },
+            {
+              "form": "caram",
+              "parts": [
+                "caram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "moving",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "acaram",
+              "parts": [
+                "a",
+                "caram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "unmoving",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You alone are my highest god. I know of no other pure consciousness than you. From you came this measureless creation of sky, wind, fire, water and earth, all that moves and all that does not.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "namaḥ saccidānandarūpāya tasmai namo devadevāya rāmāya tubhyam",
+          "easy": "namaḥ saccidā-nanda-rūpāya tasmai namo deva-devāya rāmāya tubhyam",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "saccidānandarūpāya",
+              "parts": [
+                "sat",
+                "cit",
+                "ānanda",
+                "rūpāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before c becomes c",
+                "t before ā becomes d"
+              ],
+              "meaning": "to the one whose form is being, consciousness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "devadevāya",
+              "parts": [
+                "deva",
+                "devāya"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "to the god of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmāya",
+              "parts": [
+                "rāmāya"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namo jānakījīviteśāya tubhyaṃ namaḥ puṇḍarīkāyatākṣāya tubhyam",
+          "easy": "namo jānakī-jīvi-teśāya tubhyaṃ namaḥ puṇḍarīkā-yatākṣāya tubhyam",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "jānakījīviteśāya",
+              "parts": [
+                "jānakī",
+                "jīvita",
+                "īśāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "to the lord of Sītā's life",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇḍarīkāyatākṣāya",
+              "parts": [
+                "puṇḍarīka",
+                "āyata",
+                "akṣāya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "to the one whose eyes are long as white lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to him whose form is being, consciousness and joy. I bow to you, Rāma, the god of gods. I bow to you, the lord of Sītā's life. I bow to you whose eyes are long as white lotus petals.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "namo bhaktiyuktānuraktāya tubhyaṃ namaḥ puṇyapuñjaikalabhyāya tubhyam",
+          "easy": "namo bhakti-yuktānu-raktāya tubhyaṃ namaḥ puṇya-puñjaika-labhyāya tubhyam",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktiyuktānuraktāya",
+              "parts": [
+                "bhakti",
+                "yukta",
+                "anuraktāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "to the one who loves those full of devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyapuñjaikalabhyāya",
+              "parts": [
+                "puṇya",
+                "puñja",
+                "eka",
+                "labhyāya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "to the one whom only a heap of merit can reach",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namo vedavedyāya cādyāya puṃse namaḥ sundarāyendirāvallabhāya",
+          "easy": "namo veda-vedyāya cādyāya puṃse namaḥ sundarā-yendirā-vallabhāya",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "vedavedyāya",
+              "parts": [
+                "veda",
+                "vedyāya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the one known through the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ādyāya",
+              "parts": [
+                "ādyāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "to the first",
+              "confidence": "high"
+            },
+            {
+              "form": "puṃse",
+              "parts": [
+                "puṃse"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "being",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sundarāya",
+              "parts": [
+                "sundarāya"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to the beautiful one",
+              "confidence": "high"
+            },
+            {
+              "form": "indirāvallabhāya",
+              "parts": [
+                "indirā",
+                "vallabhāya"
+              ],
+              "at": [
+                5
+              ],
+              "join": "a + i becomes e",
+              "meaning": "to the beloved of Lakṣmī",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to you, who love those full of devotion. I bow to you, whom only a heap of merit can reach. I bow to the first being, known through the Vedas. I bow to the beautiful one, the beloved of Lakṣmī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "namo viśvakartre namo viśvahartre namo viśvabhoktre namo viśvamātre",
+          "easy": "namo viśva-kartre namo viśva-hartre namo viśva-bhoktre namo viśva-mātre",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvakartre",
+              "parts": [
+                "viśva",
+                "kartre"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the maker of all",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvahartre",
+              "parts": [
+                "viśva",
+                "hartre"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the one who takes all back",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvabhoktre",
+              "parts": [
+                "viśva",
+                "bhoktre"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the enjoyer of all",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvamātre",
+              "parts": [
+                "viśva",
+                "mātre"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the one who measures all",
+              "confidence": "medium",
+              "note": "\"mātṛ\" means both \"one who measures\" and \"mother\". The word comes twice in this verse, so each meaning is used once."
+            }
+          ]
+        },
+        {
+          "printed": "namo viśvanetre namo viśvajetre namo viśvapitre namo viśvamātre",
+          "easy": "namo viśva-netre namo viśva-jetre namo viśva-pitre namo viśva-mātre",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvanetre",
+              "parts": [
+                "viśva",
+                "netre"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the leader of all",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvajetre",
+              "parts": [
+                "viśva",
+                "jetre"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the one who wins over all",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvapitre",
+              "parts": [
+                "viśva",
+                "pitre"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the father of all",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvamātre",
+              "parts": [
+                "viśva",
+                "mātre"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "to the mother of all",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the maker of all and to the one who takes all back. I bow to the enjoyer of all and to the one who measures all. I bow to the leader of all and to the one who wins over all. I bow to the father of all and to the mother of all.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-15",
+      "section": "hymn",
+      "number": 15,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "namaste namaste samastaprapañcaprabhāgaprayogapramāṇapravīṇa",
+          "easy": "namaste namaste samasta-prapañca-prabhāga-prayoga-pramāṇa-pravīṇa",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "samastaprapañcaprabhāgaprayogapramāṇapravīṇa",
+              "parts": [
+                "samasta",
+                "prapañca",
+                "prabhāga",
+                "prayoga",
+                "pramāṇa",
+                "pravīṇa"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "skilled in dividing, using and measuring the whole wide world",
+              "confidence": "medium",
+              "note": "The division of this long word is not settled."
+            }
+          ]
+        },
+        {
+          "printed": "madīyaṃ manastvatpadadvandvasevāṃ vidhātuṃ pravṛttaṃ sucaitanyasiddhyai",
+          "easy": "madīyaṃ manas-tvatpada-dvandva-sevāṃ vidhātuṃ pravṛttaṃ sucaitanya-siddhyai",
+          "words": [
+            {
+              "form": "madīyam",
+              "parts": [
+                "madīyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "tvatpadadvandvasevām",
+              "parts": [
+                "tvat",
+                "pada",
+                "dvandva",
+                "sevām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "service of your two feet",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhātum",
+              "parts": [
+                "vidhātum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "to do",
+              "confidence": "high"
+            },
+            {
+              "form": "pravṛttam",
+              "parts": [
+                "pravṛttam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "has begun",
+              "confidence": "high"
+            },
+            {
+              "form": "sucaitanyasiddhyai",
+              "parts": [
+                "su",
+                "caitanya",
+                "siddhyai"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "to gain pure consciousness",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to you, I bow to you. You are skilled in dividing, using and measuring the whole wide world. My mind has begun to serve your two feet, so that I may gain pure consciousness.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-16",
+      "section": "hymn",
+      "number": 16,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "śilāpi tvadaṅghrikṣamāsaṅgireṇuprasādāddhi caitanyamādhatta rāma",
+          "easy": "śilāpi tvadaṅghri-kṣamāsaṅgi-reṇu-prasādāddhi caitanya-mādhatta rāma",
+          "words": [
+            {
+              "form": "śilā",
+              "parts": [
+                "śilā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a stone",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadaṅghrikṣamāsaṅgireṇuprasādāt",
+              "parts": [
+                "tvat",
+                "aṅghri",
+                "kṣamā",
+                "saṅgi",
+                "reṇu",
+                "prasādāt"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "by the grace of the dust of the ground that touched your feet",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t + h becomes ddh",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "caitanyam",
+              "parts": [
+                "caitanyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "consciousness",
+              "confidence": "high"
+            },
+            {
+              "form": "ādhatta",
+              "parts": [
+                "ādhatta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "gained",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "narastvatpadadvandvasevāvidhānātsucaitanyametīti kiṃ citramadya",
+          "easy": "naras-tvatpada-dvandva-sevāvi-dhānāt-sucaitanya-metīti kiṃ citra-madya",
+          "words": [
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "tvatpadadvandvasevāvidhānāt",
+              "parts": [
+                "tvat",
+                "pada",
+                "dvandva",
+                "sevā",
+                "vidhānāt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "by serving your two feet",
+              "confidence": "high"
+            },
+            {
+              "form": "sucaitanyam",
+              "parts": [
+                "su",
+                "caitanyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "pure consciousness",
+              "confidence": "high"
+            },
+            {
+              "form": "eti",
+              "parts": [
+                "eti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "citram",
+              "parts": [
+                "citram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "wonder",
+              "confidence": "high"
+            },
+            {
+              "form": "adya",
+              "parts": [
+                "adya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "today",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma, even a stone gained consciousness by the grace of the dust that had touched your feet. Is it any wonder, then, that a person gains pure consciousness by serving your two feet?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-17",
+      "section": "hymn",
+      "number": 17,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "pavitraṃ caritraṃ vicitraṃ tvadīyaṃ narā ye smarantyanvahaṃ rāmacandra",
+          "easy": "pavitraṃ caritraṃ vicitraṃ tvadīyaṃ narā ye smarantyan-vahaṃ rāma-candra",
+          "words": [
+            {
+              "form": "pavitram",
+              "parts": [
+                "pavitram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "pure",
+              "confidence": "high"
+            },
+            {
+              "form": "caritram",
+              "parts": [
+                "caritram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "the deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "vicitram",
+              "parts": [
+                "vicitram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "wonderful",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadīyam",
+              "parts": [
+                "tvadīyam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "narāḥ",
+              "parts": [
+                "narāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "people",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ drops before y",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "smaranti",
+              "parts": [
+                "smaranti"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "remember",
+              "confidence": "high"
+            },
+            {
+              "form": "anvaham",
+              "parts": [
+                "anvaham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "O Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavantaṃ bhavāntaṃ bharantaṃ bhajanto labhante kṛtāntaṃ na paśyantyato’nte",
+          "easy": "bhavantaṃ bhavāntaṃ bharantaṃ bhajanto labhante kṛtāntaṃ na paśyan-tyato’nte",
+          "words": [
+            {
+              "form": "bhavantam",
+              "parts": [
+                "bhavantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavāntam",
+              "parts": [
+                "bhava",
+                "antam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who end worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "bharantam",
+              "parts": [
+                "bharantam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who support all",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajantaḥ",
+              "parts": [
+                "bhajantaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "worshipping",
+              "confidence": "high"
+            },
+            {
+              "form": "labhante",
+              "parts": [
+                "labhante"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before l becomes o",
+              "meaning": "gain",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtāntam",
+              "parts": [
+                "kṛtāntam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Death",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyanti",
+              "parts": [
+                "paśyanti"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "they see",
+              "confidence": "high"
+            },
+            {
+              "form": "ataḥ",
+              "parts": [
+                "ataḥ"
+              ],
+              "at": [
+                7
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "therefore",
+              "confidence": "high"
+            },
+            {
+              "form": "ante",
+              "parts": [
+                "ante"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "at the end",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāmacandra, your deeds are pure and wonderful. People who remember them every day, and who worship you, who end worldly life and support all, gain you and do not see Death at the end.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-18",
+      "section": "hymn",
+      "number": 18,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "sa puṇyaḥ sa gaṇyaḥ śaraṇyo mamāyaṃ naro veda yo devacūḍāmaṇiṃ tvām",
+          "easy": "sa puṇyaḥ sa gaṇyaḥ śaraṇyo mamāyaṃ naro veda yo deva-cūḍāmaṇiṃ tvām",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyaḥ",
+              "parts": [
+                "puṇyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "has merit",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇyaḥ",
+              "parts": [
+                "gaṇyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "counts",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇyaḥ",
+              "parts": [
+                "śaraṇyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "ayam",
+              "parts": [
+                "ayam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "veda",
+              "parts": [
+                "veda"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "knows",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "devacūḍāmaṇim",
+              "parts": [
+                "deva",
+                "cūḍāmaṇim"
+              ],
+              "at": [
+                9
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "the crest jewel of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                10
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadākāramekaṃ cidānandarūpaṃ manovāgagamyaṃ paraṃdhāma rāma",
+          "easy": "sadākāra-mekaṃ cidānanda-rūpaṃ mano-vāgagamyaṃ paraṃdhāma rāma",
+          "words": [
+            {
+              "form": "sadākāram",
+              "parts": [
+                "sadā",
+                "ākāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "always of one form",
+              "confidence": "medium",
+              "note": "It can also be divided as sat+ākāram, \"whose form is being\"."
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpam",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "whose form is consciousness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "manovāgagamyam",
+              "parts": [
+                "manaḥ",
+                "vāk",
+                "a",
+                "gamyam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "aḥ before v becomes o",
+                "k before a becomes g"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "beyond mind and speech",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "dhāma",
+              "parts": [
+                "dhāma"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "home",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "That person has merit, that person counts, that person is a refuge for me, who knows you, the crest jewel of the gods: always of one form, consciousness and joy itself, beyond speech and mind, the highest home, O Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-19",
+      "section": "hymn",
+      "number": 19,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "pracaṇḍapratāpaprabhāvābhibhūtaprabhūtārivīra prabho rāmacandra",
+          "easy": "pracaṇḍa-pratāpa-prabhāvābhi-bhūta-prabhūtāri-vīra prabho rāma-candra",
+          "words": [
+            {
+              "form": "pracaṇḍapratāpaprabhāvābhibhūtaprabhūtārivīra",
+              "parts": [
+                "pracaṇḍa",
+                "pratāpa",
+                "prabhāva",
+                "abhibhūta",
+                "prabhūta",
+                "ari",
+                "vīra"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "who overcame countless enemy heroes by the might of fierce glory",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "balaṃ te kathaṃ varṇyate’tīva bālye yato’khaṇḍi caṇḍīśakodaṇḍadaṇḍam",
+          "easy": "balaṃ te kathaṃ varṇyate-’tīva bālye yato-’khaṇḍi caṇḍīśa-kodaṇḍa-daṇḍam",
+          "words": [
+            {
+              "form": "balam",
+              "parts": [
+                "balam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "strength",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "katham",
+              "parts": [
+                "katham"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "how",
+              "confidence": "high"
+            },
+            {
+              "form": "varṇyate",
+              "parts": [
+                "varṇyate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "is told",
+              "confidence": "high"
+            },
+            {
+              "form": "atīva",
+              "parts": [
+                "atīva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "very",
+              "confidence": "high"
+            },
+            {
+              "form": "bālye",
+              "parts": [
+                "bālye"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "in youth",
+              "confidence": "high"
+            },
+            {
+              "form": "yataḥ",
+              "parts": [
+                "yataḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "since",
+              "confidence": "high"
+            },
+            {
+              "form": "akhaṇḍi",
+              "parts": [
+                "akhaṇḍi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "was broken",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍīśakodaṇḍadaṇḍam",
+              "parts": [
+                "caṇḍī",
+                "īśa",
+                "kodaṇḍa",
+                "daṇḍam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "meaning": "the staff of Śiva's bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lord Rāmacandra, by the might of your fierce glory you overcame countless enemy heroes. How can your strength be told? In your early youth you broke Śiva's bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-20",
+      "section": "hymn",
+      "number": 20,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "daśagrīvamugraṃ saputraṃ samitraṃ sariddurgamadhyastharakṣogaṇeśam",
+          "easy": "daśagrīva-mugraṃ saputraṃ samitraṃ sarid-durga-madhyastha-rakṣo-gaṇeśam",
+          "words": [
+            {
+              "form": "daśagrīvam",
+              "parts": [
+                "daśa",
+                "grīvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ten-necked Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ugram",
+              "parts": [
+                "ugram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fierce",
+              "confidence": "high"
+            },
+            {
+              "form": "saputram",
+              "parts": [
+                "sa",
+                "putram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with his sons",
+              "confidence": "high"
+            },
+            {
+              "form": "samitram",
+              "parts": [
+                "sa",
+                "mitram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with his friends",
+              "confidence": "high"
+            },
+            {
+              "form": "sariddurgamadhyastharakṣogaṇeśam",
+              "parts": [
+                "sarit",
+                "durga",
+                "madhya",
+                "stha",
+                "rakṣaḥ",
+                "gaṇa",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before d becomes d",
+                "aḥ before g becomes o",
+                "a + ī becomes e"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the lord of the demon hosts who lived in a fort amid the waters",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavantaṃ vinā rāma vīro naro vāsuro vāmaro vā jayetkastrilokyām",
+          "easy": "bhavantaṃ vinā rāma vīro naro vā-suro vāmaro vā jayet-kastri-lokyām",
+          "words": [
+            {
+              "form": "bhavantam",
+              "parts": [
+                "bhavantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "vinā",
+              "parts": [
+                "vinā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "without",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "vīraḥ",
+              "parts": [
+                "vīraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "hero",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "human",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "asuraḥ",
+              "parts": [
+                "asuraḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "demon",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "amaraḥ",
+              "parts": [
+                "amaraḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "god",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "jayet",
+              "parts": [
+                "jayet"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "could defeat",
+              "confidence": "high"
+            },
+            {
+              "form": "kaḥ",
+              "parts": [
+                "kaḥ"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "trilokyām",
+              "parts": [
+                "tri",
+                "lokyām"
+              ],
+              "at": [
+                8
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "in the three worlds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Fierce ten-necked Rāvaṇa, lord of the demon hosts, lived with his sons and friends in a fort amid the waters. Rāma, but for you, what hero in the three worlds, human, demon or god, could have defeated him?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-21",
+      "section": "hymn",
+      "number": 21,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "sadā rāma rāmeti rāmāmṛtaṃ te sadārāmamānandaniṣyandakandam",
+          "easy": "sadā rāma rāmeti rāmāmṛtaṃ te sadārāma-mānanda-niṣyanda-kandam",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmāmṛtam",
+              "parts": [
+                "rāma",
+                "amṛtam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the nectar of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "sadārāmam",
+              "parts": [
+                "sat",
+                "ārāmam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "a good garden of delight",
+              "confidence": "medium",
+              "note": "It can also be divided as sadā+ārāmam, \"always a delight\"."
+            },
+            {
+              "form": "ānandaniṣyandakandam",
+              "parts": [
+                "ānanda",
+                "niṣyanda",
+                "kandam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a root that drips with joy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pibantaṃ namantaṃ sudantaṃ hasantaṃ hanūmantamantarbhaje taṃ nitāntam",
+          "easy": "pibantaṃ namantaṃ sudantaṃ hasantaṃ hanūmanta-mantar-bhaje taṃ nitāntam",
+          "words": [
+            {
+              "form": "pibantam",
+              "parts": [
+                "pibantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "drinking",
+              "confidence": "high"
+            },
+            {
+              "form": "namantam",
+              "parts": [
+                "namantam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "bowing",
+              "confidence": "high"
+            },
+            {
+              "form": "sudantam",
+              "parts": [
+                "su",
+                "dantam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with fine teeth",
+              "confidence": "high"
+            },
+            {
+              "form": "hasantam",
+              "parts": [
+                "hasantam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "smiling",
+              "confidence": "high"
+            },
+            {
+              "form": "hanūmantam",
+              "parts": [
+                "hanūmantam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "antar",
+              "parts": [
+                "antar"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "within",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "I worship",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "nitāntam",
+              "parts": [
+                "nitāntam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "deeply",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Hanumān always drinks the nectar of your name, \"Rāma, Rāma\", a garden of delight, a root that drips with joy. He drinks and bows and smiles, showing his fine teeth. In my heart I worship him deeply.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-22",
+      "section": "hymn",
+      "number": 22,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "sadā rāma rāmeti rāmāmṛtaṃ te sadārāmamānandaniṣyandakandam",
+          "easy": "sadā rāma rāmeti rāmāmṛtaṃ te sadārāma-mānanda-niṣyanda-kandam",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmāmṛtam",
+              "parts": [
+                "rāma",
+                "amṛtam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the nectar of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "sadārāmam",
+              "parts": [
+                "sat",
+                "ārāmam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "a good garden of delight",
+              "confidence": "medium",
+              "note": "It can also be divided as sadā+ārāmam, \"always a delight\"."
+            },
+            {
+              "form": "ānandaniṣyandakandam",
+              "parts": [
+                "ānanda",
+                "niṣyanda",
+                "kandam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a root that drips with joy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pibannanvahaṃ nanvahaṃ naiva mṛtyorbibhemi prasādādasādāttavaiva",
+          "easy": "pibannan-vahaṃ nanvahaṃ naiva mṛtyor-bibhemi prasādā-dasādāt-tavaiva",
+          "words": [
+            {
+              "form": "piban",
+              "parts": [
+                "piban"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "drinking",
+              "confidence": "high"
+            },
+            {
+              "form": "anvaham",
+              "parts": [
+                "anvaham"
+              ],
+              "at": [
+                0
+              ],
+              "join": "n doubles between a short vowel and a",
+              "meaning": "day after day",
+              "confidence": "high"
+            },
+            {
+              "form": "nanu",
+              "parts": [
+                "nanu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "surely",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "u + a becomes va",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtyoḥ",
+              "parts": [
+                "mṛtyoḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of death",
+              "confidence": "high"
+            },
+            {
+              "form": "bibhemi",
+              "parts": [
+                "bibhemi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "I fear",
+              "confidence": "high"
+            },
+            {
+              "form": "prasādāt",
+              "parts": [
+                "prasādāt"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "by the grace",
+              "confidence": "high"
+            },
+            {
+              "form": "asādāt",
+              "parts": [
+                "a",
+                "sādāt"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before a becomes d",
+              "meaning": "unfailing",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "alone",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I always drink the nectar of your name, \"Rāma, Rāma\", a garden of delight, a root that drips with joy, day after day. By your unfailing grace I have no fear of death at all.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-23",
+      "section": "hymn",
+      "number": 23,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "asītāsametairakodaṇḍabhūṣairasaumitrivandyairacaṇḍapratāpaiḥ",
+          "easy": "asītā-sametai-rakodaṇḍa-bhūṣai-rasaumitri-vandyai-racaṇḍa-pratāpaiḥ",
+          "words": [
+            {
+              "form": "asītāsametaiḥ",
+              "parts": [
+                "a",
+                "sītā",
+                "sametaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "akodaṇḍabhūṣaiḥ",
+              "parts": [
+                "a",
+                "kodaṇḍa",
+                "bhūṣaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "without the ornament of the bow",
+              "confidence": "high"
+            },
+            {
+              "form": "asaumitrivandyaiḥ",
+              "parts": [
+                "a",
+                "saumitri",
+                "vandyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whom Lakṣmaṇa does not bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "acaṇḍapratāpaiḥ",
+              "parts": [
+                "a",
+                "caṇḍa",
+                "pratāpaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "without fierce glory",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "alaṅkeśakālairasugrīvamitrairarāmābhidheyairalaṃ daivatairnaḥ",
+          "easy": "alaṅkeśa-kālai-rasugrīva-mitrai-rarāmābhi-dheyai-ralaṃ daivatairnaḥ",
+          "words": [
+            {
+              "form": "alaṅkeśakālaiḥ",
+              "parts": [
+                "a",
+                "laṅkā",
+                "īśa",
+                "kālaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "who did not end the lord of Laṅkā",
+              "confidence": "high"
+            },
+            {
+              "form": "asugrīvamitraiḥ",
+              "parts": [
+                "a",
+                "sugrīva",
+                "mitraiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who are no friends of Sugrīva",
+              "confidence": "high"
+            },
+            {
+              "form": "arāmābhidheyaiḥ",
+              "parts": [
+                "a",
+                "rāma",
+                "abhidheyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whose name is not Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "alam",
+              "parts": [
+                "alam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "enough",
+              "confidence": "high"
+            },
+            {
+              "form": "daivataiḥ",
+              "parts": [
+                "daivataiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "for us",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Gods without Sītā, without the ornament of the bow, whom Lakṣmaṇa does not bow to, without fierce glory, who did not end the lord of Laṅkā, who are no friends of Sugrīva, whose name is not Rāma: we have no need of such gods.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-24",
+      "section": "hymn",
+      "number": 24,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "avīrāsanasthairacinmudrikāḍhyairabhaktāñjaneyāditattvaprakāśaiḥ",
+          "easy": "avīrā-sanasthai-racin-mudrikāḍhyai-rabhaktāñja-neyādi-tattva-prakāśaiḥ",
+          "words": [
+            {
+              "form": "avīrāsanasthaiḥ",
+              "parts": [
+                "a",
+                "vīra",
+                "āsana",
+                "sthaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who do not sit in the hero's posture",
+              "confidence": "high"
+            },
+            {
+              "form": "acinmudrikāḍhyaiḥ",
+              "parts": [
+                "a",
+                "cit",
+                "mudrikā",
+                "āḍhyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n",
+                "ā + ā becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who do not hold the sign of knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "abhaktāñjaneyāditattvaprakāśaiḥ",
+              "parts": [
+                "a",
+                "bhakta",
+                "āñjaneya",
+                "ādi",
+                "tattva",
+                "prakāśaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + ā becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who do not make truth clear to devoted Hanumān and others",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "amandāramūlairamandāramālairarāmābhidheyairalaṃ daivatairnaḥ",
+          "easy": "amandāra-mūlai-ramandāra-mālai-rarāmābhi-dheyai-ralaṃ daivatairnaḥ",
+          "words": [
+            {
+              "form": "amandāramūlaiḥ",
+              "parts": [
+                "a",
+                "mandāra",
+                "mūlaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who are not under the mandāra tree",
+              "confidence": "high"
+            },
+            {
+              "form": "amandāramālaiḥ",
+              "parts": [
+                "a",
+                "mandāra",
+                "mālaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who wear no mandāra garland",
+              "confidence": "high"
+            },
+            {
+              "form": "arāmābhidheyaiḥ",
+              "parts": [
+                "a",
+                "rāma",
+                "abhidheyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whose name is not Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "alam",
+              "parts": [
+                "alam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "enough",
+              "confidence": "high"
+            },
+            {
+              "form": "daivataiḥ",
+              "parts": [
+                "daivataiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "for us",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Gods who do not sit in the hero's posture, who do not hold the sign of knowledge, who do not make truth clear to devoted Hanumān and others, who are not under the mandāra tree and wear no mandāra garland, whose name is not Rāma: we have no need of such gods.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-25",
+      "section": "hymn",
+      "number": 25,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "asindhuprakopairavandyapratāpairabandhuprayāṇairamandasmitāḍhyaiḥ",
+          "easy": "asindhu-prakopai-ravandya-pratāpai-rabandhu-prayāṇai-ramanda-smitāḍhyaiḥ",
+          "words": [
+            {
+              "form": "asindhuprakopaiḥ",
+              "parts": [
+                "a",
+                "sindhu",
+                "prakopaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who were not angry with the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "avandyapratāpaiḥ",
+              "parts": [
+                "a",
+                "vandya",
+                "pratāpaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whose glory is not to be praised",
+              "confidence": "high"
+            },
+            {
+              "form": "abandhuprayāṇaiḥ",
+              "parts": [
+                "a",
+                "bandhu",
+                "prayāṇaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who did not travel with a brother",
+              "confidence": "high"
+            },
+            {
+              "form": "amandasmitāḍhyaiḥ",
+              "parts": [
+                "a",
+                "manda",
+                "smita",
+                "āḍhyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "who are not rich in gentle smiles",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "adaṇḍapravāsairakhaṇḍaprabodhairarāmābhidheyairalaṃ daivatairnaḥ",
+          "easy": "adaṇḍa-pravāsai-rakhaṇḍa-prabodhai-rarāmābhi-dheyai-ralaṃ daivatairnaḥ",
+          "words": [
+            {
+              "form": "adaṇḍapravāsaiḥ",
+              "parts": [
+                "a",
+                "daṇḍa",
+                "pravāsaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who did not live in exile in the Daṇḍaka forest",
+              "confidence": "high"
+            },
+            {
+              "form": "akhaṇḍaprabodhaiḥ",
+              "parts": [
+                "a",
+                "khaṇḍa",
+                "prabodhaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whose knowledge is only in pieces",
+              "confidence": "medium",
+              "note": "The word alone means \"of unbroken knowledge\". In this list of what the other gods lack, it must be read the other way."
+            },
+            {
+              "form": "arāmābhidheyaiḥ",
+              "parts": [
+                "a",
+                "rāma",
+                "abhidheyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "whose name is not Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "alam",
+              "parts": [
+                "alam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "enough",
+              "confidence": "high"
+            },
+            {
+              "form": "daivataiḥ",
+              "parts": [
+                "daivataiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "for us",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Gods who were not angry with the ocean, whose glory is not to be praised, who did not travel with a brother, who are not rich in gentle smiles, who did not live in exile in the Daṇḍaka forest, whose knowledge is not unbroken, whose name is not Rāma: we have no need of such gods.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-26",
+      "section": "hymn",
+      "number": 26,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "hare rāma sītāpate rāvaṇāre kharāre murāre’surāre pareti",
+          "easy": "hare rāma sītā-pate rāvaṇāre kharāre murāre-’surāre pareti",
+          "words": [
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāpate",
+              "parts": [
+                "sītā",
+                "pate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O lord of Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāvaṇāre",
+              "parts": [
+                "rāvaṇa",
+                "are"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O enemy of Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "kharāre",
+              "parts": [
+                "khara",
+                "are"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O enemy of Khara",
+              "confidence": "high"
+            },
+            {
+              "form": "murāre",
+              "parts": [
+                "mura",
+                "are"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O enemy of Mura",
+              "confidence": "high"
+            },
+            {
+              "form": "asurāre",
+              "parts": [
+                "asura",
+                "are"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "O enemy of the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "para",
+              "parts": [
+                "para"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O highest one",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                6
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lapantaṃ nayantaṃ sadākālamevaṃ samālokayālokayāśeṣabandho",
+          "easy": "lapantaṃ nayantaṃ sadā-kāla-mevaṃ samā-loka-yāloka-yāśeṣa-bandho",
+          "words": [
+            {
+              "form": "lapantam",
+              "parts": [
+                "lapantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "calling",
+              "confidence": "high"
+            },
+            {
+              "form": "nayantam",
+              "parts": [
+                "nayantam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "spending",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "kālam",
+              "parts": [
+                "kālam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "time",
+              "confidence": "high"
+            },
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "samālokaya",
+              "parts": [
+                "samālokaya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "look at",
+              "confidence": "high"
+            },
+            {
+              "form": "ālokaya",
+              "parts": [
+                "ālokaya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "look at",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣabandho",
+              "parts": [
+                "aśeṣa",
+                "bandho"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "O friend of all",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "\"Hari, Rāma, lord of Sītā, enemy of Rāvaṇa, enemy of Khara, enemy of Mura, enemy of the demons, O highest one!\" I spend all my time calling like this. Look at me, look at me, friend of all.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-27",
+      "section": "hymn",
+      "number": 27,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "namaste sumitrāsuputrābhivandya namaste sadā kaikayīnandaneḍya",
+          "easy": "namaste sumitrā-suputrābhi-vandya namaste sadā kaikayī-nandaneḍya",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "sumitrāsuputrābhivandya",
+              "parts": [
+                "sumitrā",
+                "su",
+                "putra",
+                "abhivandya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to whom Sumitrā's good son bows",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "kaikayīnandaneḍya",
+              "parts": [
+                "kaikayī",
+                "nandana",
+                "īḍya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "praised by Kaikeyī's son",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namaste sadā vānarādhīśavandya namaste namaste sadā rāmacandra",
+          "easy": "namaste sadā vānarā-dhīśa-vandya namaste namaste sadā rāma-candra",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vānarādhīśavandya",
+              "parts": [
+                "vānara",
+                "adhīśa",
+                "vandya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to whom the king of the monkeys bows",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to you, to whom Sumitrā's good son bows. I bow to you always, praised by Kaikeyī's son. I bow to you always, to whom the king of the monkeys bows. I bow to you, I bow to you always, Rāmacandra.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-28",
+      "section": "hymn",
+      "number": 28,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "prasīda prasīda pracaṇḍapratāpa prasīda prasīda pracaṇḍārikāla",
+          "easy": "prasīda prasīda pracaṇḍa-pratāpa prasīda prasīda pracaṇḍāri-kāla",
+          "words": [
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "pracaṇḍapratāpa",
+              "parts": [
+                "pracaṇḍa",
+                "pratāpa"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "you of fierce glory",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "pracaṇḍārikāla",
+              "parts": [
+                "pracaṇḍa",
+                "ari",
+                "kāla"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "death to fierce enemies",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prasīda prasīda prapannānukampinprasīda prasīda prabho rāmacandra",
+          "easy": "prasīda prasīda prapannānu-kampin-prasīda prasīda prabho rāma-candra",
+          "words": [
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prapannānukampin",
+              "parts": [
+                "prapanna",
+                "anukampin"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "you who pity those who come to you",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Be gracious, be gracious, you of fierce glory. Be gracious, be gracious, death to fierce enemies. Be gracious, be gracious, you who pity those who come to you. Be gracious, be gracious, Lord Rāmacandra.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-bhujangam-29",
+      "section": "hymn",
+      "number": 29,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "bhujaṅgaprayātaṃ paraṃ vedasāraṃ mudā rāmacandrasya bhaktyā ca nityam",
+          "easy": "bhujaṅga-prayātaṃ paraṃ veda-sāraṃ mudā rāma-candrasya bhaktyā ca nityam",
+          "words": [
+            {
+              "form": "bhujaṅgaprayātam",
+              "parts": [
+                "bhujaṅga",
+                "prayātam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn in the snake-step metre",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "vedasāram",
+              "parts": [
+                "veda",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the essence of the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "mudā",
+              "parts": [
+                "mudā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with joy",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandrasya",
+              "parts": [
+                "rāmacandrasya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktyā",
+              "parts": [
+                "bhaktyā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṭhansantataṃ cintayansvāntaraṅge sa eva svayaṃ rāmacandraḥ sa dhanyaḥ",
+          "easy": "paṭhan-santataṃ cintayan-svānta-raṅge sa eva svayaṃ rāma-candraḥ sa dhanyaḥ",
+          "words": [
+            {
+              "form": "paṭhan",
+              "parts": [
+                "paṭhan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reciting",
+              "confidence": "high"
+            },
+            {
+              "form": "santatam",
+              "parts": [
+                "santatam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "cintayan",
+              "parts": [
+                "cintayan"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "thinking",
+              "confidence": "high"
+            },
+            {
+              "form": "svāntaraṅge",
+              "parts": [
+                "sva",
+                "antaraṅge"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "in one's heart",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "svayam",
+              "parts": [
+                "svayam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "himself",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandraḥ",
+              "parts": [
+                "rāmacandraḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanyaḥ",
+              "parts": [
+                "dhanyaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "blessed",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This hymn to Rāmacandra in the snake-step metre is the highest, the essence of the Vedas. Whoever recites it always, with joy and devotion, thinking of it in the heart, becomes Rāmacandra himself and is blessed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

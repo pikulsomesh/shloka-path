@@ -37,6 +37,22 @@ test('a text is printed in the reader’s script, with its meanings and the unre
   await expect(page.locator('.pages .line').first()).toHaveCSS('color', 'rgb(51, 32, 26)')
 })
 
+test('a long text is drawn whole only for the printer', async ({ page }) => {
+  await page.goto('./#/print/gita')
+  await expect(page.getByText('Only the first 150 verses are shown here. The copy has all 701.')).toBeVisible()
+  await expect(page.locator('.pages article')).toHaveCount(150)
+  // The browser's own Print command draws the rest before it returns.
+  const printed = () => page.evaluate(() => {
+    dispatchEvent(new Event('beforeprint'))
+    const verses = [...document.querySelectorAll('.pages article')]
+    dispatchEvent(new Event('afterprint'))
+    return { count: verses.length, last: verses.at(-1)?.textContent ?? '' }
+  })
+  await expect.poll(async () => (await printed()).last).toContain('yogeśvaraḥ')
+  expect((await printed()).count).toBe(701)
+  await expect(page.locator('.pages article')).toHaveCount(150)
+})
+
 test('meanings that cannot be loaded are announced, and can be tried again', async ({ browser, baseURL }) => {
   const page = await (await browser.newContext({ baseURL, serviceWorkers: 'block' })).newPage()
   let broken = true

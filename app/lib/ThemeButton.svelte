@@ -8,7 +8,7 @@
   const word = $derived(dark ? t('Light') : t('Dark'))
 </script>
 
-<button type="button" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
+<button type="button" class="theme" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
   <svg viewBox="0 0 24 24" aria-hidden="true">
     {#if dark}
       <circle cx="12" cy="12" r="4" />
@@ -37,7 +37,7 @@
   }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the word only on a wide screen. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     /* The area to tap is wider than the picture, so it reaches into the gaps beside it. */
     button { margin: 0 -0.75rem; }
     span { display: none; }

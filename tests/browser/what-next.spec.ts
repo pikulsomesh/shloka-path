@@ -60,14 +60,14 @@ test('another text can be chosen, and Back returns to the one before', async ({ 
   await page.goto('./#/what-next')
   await page.getByLabel('Text', { exact: true }).selectOption('gita')
   await expect(page).toHaveURL(/#\/what-next\/text\/gita$/)
-  await expect(page.getByRole('link', { name: /^Start: after/ })).toHaveAttribute('href', '#/what-next/gita-12-1')
+  await expect(page.getByRole('link', { name: /^Start: after/ })).toHaveAttribute('href', '#/what-next/gita-1-1')
   await page.goBack()
   await expect(page.getByLabel('Text', { exact: true })).toHaveValue('vsn')
 })
 
 test('a verse whose number says little names the chapter', async ({ page }) => {
   await page.goto('./#/what-next/gita-15-1')
-  await expect(heading(page, 'After Verse 1')).toBeVisible()
+  await expect(heading(page, 'After Verse 15.1')).toBeVisible()
   await expect(page.getByText('Chapter 15: Puruṣottama Yoga')).toBeVisible()
 })
 

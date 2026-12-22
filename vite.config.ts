@@ -1,7 +1,10 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vitest/config'
-import { lookUpLabels } from './tools/labels/plugin.ts'
 import { packBooks } from './tools/books/pack.ts'
+import { lateWords } from './tools/late-words.ts'
+import { lookUpLabels } from './tools/labels/plugin.ts'
+import { outlines } from './tools/outlines.ts'
+import { clipLists } from './tools/clips.ts'
 import { splitNames } from './tools/split-names.ts'
 
 packBooks()
@@ -11,7 +14,7 @@ const base = '/shloka-path/'
 
 export default defineConfig({
   base,
-  plugins: [splitNames(), lookUpLabels(), svelte()],
+  plugins: [splitNames(), lateWords(), outlines(), clipLists(), lookUpLabels(), svelte()],
   define: {
     __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
   },
@@ -33,5 +36,6 @@ export default defineConfig({
       },
     },
   },
-  test: { include: ['tests/unit/**/*.test.ts'] },
+  // Some tests go through every line of every text. The time says nothing about the app, and a busy computer needs longer.
+  test: { testTimeout: 60_000, include: ['tests/unit/**/*.test.ts'], setupFiles: ['tests/unit/setup.ts'] },
 })

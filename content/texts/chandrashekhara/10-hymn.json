@@ -1,0 +1,2235 @@
+{
+  "section": "hymn",
+  "title": "Candraśekharāṣṭakam",
+  "verses": [
+    {
+      "id": "chandrashekhara-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "candraśekhara candraśekhara candraśekhara pāhi mām",
+          "easy": "candra-śekhara candra-śekhara candra-śekhara pāhi mām",
+          "words": [
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "pāhi",
+              "parts": [
+                "pāhi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "guard",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekhara candraśekhara candraśekhara rakṣa mām",
+          "easy": "candra-śekhara candra-śekhara candra-śekhara rakṣa mām",
+          "words": [
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "candraśekhara",
+              "parts": [
+                "candraśekhara"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Moon-crowned one, moon-crowned one, moon-crowned one, guard me. Moon-crowned one, moon-crowned one, moon-crowned one, protect me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "ratnasānuśarāsanaṃ rajatādriśṛṅganiketanam",
+          "easy": "ratna-sānu-śarāsanaṃ rajatādri-śṛṅga-niketanam",
+          "words": [
+            {
+              "form": "ratnasānuśarāsanam",
+              "parts": [
+                "ratna",
+                "sānu",
+                "śarāsanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose bow is the jewelled mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "rajatādriśṛṅganiketanam",
+              "parts": [
+                "rajata",
+                "adri",
+                "śṛṅga",
+                "niketanam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "whose home is the peak of the silver mountain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "siñjinīkṛtapannageśvaramacyutānanasāyakam",
+          "easy": "siñji-nīkṛta-panna-geśvara-macyu-tānana-sāyakam",
+          "words": [
+            {
+              "form": "siñjinīkṛtapannageśvaram",
+              "parts": [
+                "siñjinīkṛta",
+                "pannaga",
+                "īśvaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "who made the king of snakes his bowstring",
+              "confidence": "high"
+            },
+            {
+              "form": "acyutānanasāyakam",
+              "parts": [
+                "acyuta",
+                "ānana",
+                "sāyakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose arrow has Acyuta as its tip",
+              "confidence": "medium",
+              "note": "Word for word \"whose arrow has Acyuta as its face\", which we take as its tip. Another common wording is acyutānalasāyakam, \"whose arrow is Acyuta and fire\"."
+            }
+          ]
+        },
+        {
+          "printed": "kṣipradagdhapuratrayaṃ tridivālayairabhivanditam",
+          "easy": "kṣipra-dagdha-pura-trayaṃ tridivā-layaira-bhivanditam",
+          "words": [
+            {
+              "form": "kṣipradagdhapuratrayam",
+              "parts": [
+                "kṣipra",
+                "dagdha",
+                "pura",
+                "trayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who quickly burnt the three cities",
+              "confidence": "high"
+            },
+            {
+              "form": "tridivālayaiḥ",
+              "parts": [
+                "tri",
+                "diva",
+                "ālayaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "by those who live in heaven",
+              "confidence": "high"
+            },
+            {
+              "form": "abhivanditam",
+              "parts": [
+                "abhivanditam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "praised",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high",
+              "note": "The printed book has \"vai namaḥ\" here, a slip. The other copy has yamaḥ."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His bow is the jewelled mountain, and his home is the peak of the silver mountain. He made the king of snakes his bowstring and an arrow with Acyuta as its tip. Quickly he burnt the three cities, and those who live in heaven praise him. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "pañcapādapapuṣpagandhapadāmbujadvayaśobhitam",
+          "easy": "pañca-pādapa-puṣpa-gandha-padāmbuja-dvaya-śobhitam",
+          "words": [
+            {
+              "form": "pañcapādapapuṣpagandhapadāmbujadvayaśobhitam",
+              "parts": [
+                "pañca",
+                "pādapa",
+                "puṣpa",
+                "gandha",
+                "pada",
+                "ambuja",
+                "dvaya",
+                "śobhitam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lovely with two lotus feet that smell of the flowers of the five trees",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhālalocanajātapāvakadagdhamanmathavigraham",
+          "easy": "bhāla-locana-jāta-pāvaka-dagdha-manmatha-vigraham",
+          "words": [
+            {
+              "form": "bhālalocanajātapāvakadagdhamanmathavigraham",
+              "parts": [
+                "bhāla",
+                "locana",
+                "jāta",
+                "pāvaka",
+                "dagdha",
+                "manmatha",
+                "vigraham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who burnt the body of the love god with fire from the eye on his brow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhasmadigdhakalevaraṃ bhavanāśanaṃ bhavamavyayam",
+          "easy": "bhasma-digdha-kalevaraṃ bhava-nāśanaṃ bhava-mavyayam",
+          "words": [
+            {
+              "form": "bhasmadigdhakalevaram",
+              "parts": [
+                "bhasma",
+                "digdha",
+                "kalevaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose body is smeared with ash",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavanāśanam",
+              "parts": [
+                "bhava",
+                "nāśanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who ends existence",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavam",
+              "parts": [
+                "bhavam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who is existence",
+              "confidence": "high"
+            },
+            {
+              "form": "avyayam",
+              "parts": [
+                "avyayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who never perishes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His two lotus feet are lovely with the scent of flowers from the five trees of heaven. The fire from the eye on his brow burnt the body of the god who stirs the mind. His body is smeared with ash. He ends existence, he is existence, and he never perishes. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "mattavāraṇamukhyacarmakṛtottarīyamanoharam",
+          "easy": "matta-vāraṇa-mukhya-carma-kṛtot-tarīya-manoharam",
+          "words": [
+            {
+              "form": "mattavāraṇamukhyacarmakṛtottarīyamanoharam",
+              "parts": [
+                "matta",
+                "vāraṇa",
+                "mukhya",
+                "carma",
+                "kṛta",
+                "uttarīya",
+                "manoharam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "striking in an upper garment made from the skin of a great rutting elephant",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṅkajāsanapadmalocanapūjitāṅghrisaroruham",
+          "easy": "paṅka-jāsana-padma-locana-pūjitāṅghri-saroruham",
+          "words": [
+            {
+              "form": "paṅkajāsanapadmalocanapūjitāṅghrisaroruham",
+              "parts": [
+                "paṅkaja",
+                "āsana",
+                "padma",
+                "locana",
+                "pūjita",
+                "aṅghri",
+                "saroruham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus feet the one on the lotus and the lotus-eyed one worship",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "devasindhutaraṅgaśīkarasiktaśubhrajaṭādharam",
+          "easy": "deva-sindhu-taraṅga-śīkara-sikta-śubhra-jaṭā-dharam",
+          "words": [
+            {
+              "form": "devasindhutaraṅgaśīkarasiktaśubhrajaṭādharam",
+              "parts": [
+                "deva",
+                "sindhu",
+                "taraṅga",
+                "śīkara",
+                "sikta",
+                "śubhra",
+                "jaṭā",
+                "dharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose bright matted hair is wet with spray from the waves of the river of the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His upper garment, made from the skin of a great rutting elephant, is striking. The one on the lotus seat and the lotus-eyed one worship his lotus feet. His bright matted hair is wet with spray from the waves of the river of the gods. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "yakṣarājasakhaṃ bhagākṣaharaṃ bhujaṅgavibhūṣaṇam",
+          "easy": "yakṣa-rāja-sakhaṃ bhagākṣa-haraṃ bhujaṅga-vibhūṣaṇam",
+          "words": [
+            {
+              "form": "yakṣarājasakham",
+              "parts": [
+                "yakṣa",
+                "rāja",
+                "sakham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the friend of the king of the Yakṣas",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagākṣaharam",
+              "parts": [
+                "bhaga",
+                "akṣa",
+                "haram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who took the eyes of Bhaga",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujaṅgavibhūṣaṇam",
+              "parts": [
+                "bhujaṅga",
+                "vibhūṣaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "whose ornaments are snakes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śailarājasutāpariṣkṛtacāruvāmakalevaram",
+          "easy": "śaila-rāja-sutā-pariṣkṛta-cāru-vāma-kalevaram",
+          "words": [
+            {
+              "form": "śailarājasutāpariṣkṛtacāruvāmakalevaram",
+              "parts": [
+                "śaila",
+                "rāja",
+                "sutā",
+                "pariṣkṛta",
+                "cāru",
+                "vāma",
+                "kalevaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lovely left side of whose body the daughter of the king of mountains adorns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṣveḍanīlagalaṃ paraśvadhadhāriṇaṃ mṛgadhāriṇam",
+          "easy": "kṣveḍa-nīla-galaṃ paraśvadha-dhāriṇaṃ mṛga-dhāriṇam",
+          "words": [
+            {
+              "form": "kṣveḍanīlagalam",
+              "parts": [
+                "kṣveḍa",
+                "nīla",
+                "galam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose throat is dark with poison",
+              "confidence": "high"
+            },
+            {
+              "form": "paraśvadhadhāriṇam",
+              "parts": [
+                "paraśvadha",
+                "dhāriṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who holds an axe",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛgadhāriṇam",
+              "parts": [
+                "mṛga",
+                "dhāriṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who holds a deer",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the friend of the king of the Yakṣas. He took the eyes of Bhaga, and snakes are his ornaments. The daughter of the king of mountains adorns the lovely left side of his body. His throat is dark with poison, and he holds an axe and a deer. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "kuṇḍalīkṛtakuṇḍaleśvarakuṇḍalaṃ vṛṣavāhanam",
+          "easy": "kuṇḍa-līkṛta-kuṇḍa-leśvara-kuṇḍalaṃ vṛṣa-vāhanam",
+          "words": [
+            {
+              "form": "kuṇḍalīkṛtakuṇḍaleśvarakuṇḍalam",
+              "parts": [
+                "kuṇḍalīkṛta",
+                "kuṇḍala",
+                "īśvara",
+                "kuṇḍalam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "whose earring is the coiled-up king of snakes",
+              "confidence": "medium",
+              "note": "Kuṇḍalīśvara, \"lord of the coiled ones\", would be the expected word for the king of snakes."
+            },
+            {
+              "form": "vṛṣavāhanam",
+              "parts": [
+                "vṛṣa",
+                "vāhanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who rides a bull",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāradādimunīśvarastutavaibhavaṃ bhuvaneśvaram",
+          "easy": "nāradādi-munīśvara-stuta-vaibhavaṃ bhuva-neśvaram",
+          "words": [
+            {
+              "form": "nāradādimunīśvarastutavaibhavam",
+              "parts": [
+                "nārada",
+                "ādi",
+                "muni",
+                "īśvara",
+                "stuta",
+                "vaibhavam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "i + ī becomes ī"
+              ],
+              "meaning": "whose glory Nārada and the lords of sages sing",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvaneśvaram",
+              "parts": [
+                "bhuvana",
+                "īśvaram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "lord of the worlds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "andhakāndhakamāśritāmarapādapaṃ śamanāntakam",
+          "easy": "andha-kāndhaka-māśri-tāmara-pādapaṃ śama-nāntakam",
+          "words": [
+            {
+              "form": "andhakāndhakam",
+              "parts": [
+                "andhaka",
+                "andhakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who is darkness to Andhaka",
+              "confidence": "medium",
+              "note": "Many people sing andhakāntaka, \"who put an end to Andhaka\". Both copies that we used have andhakāndhaka."
+            },
+            {
+              "form": "āśritāmarapādapam",
+              "parts": [
+                "āśrita",
+                "amara",
+                "pādapam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the wishing tree of those who come to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śamanāntakam",
+              "parts": [
+                "śamana",
+                "antakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the end of Death",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The king of snakes, coiled up, is his earring, and he rides a bull. Nārada and the lords of sages sing his glory. He is lord of the worlds. He is darkness to Andhaka, the wishing tree of those who come to him, and he is the end of Death. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "bheṣajaṃ bhavarogiṇāmakhilāpadāmapahāriṇam",
+          "easy": "bheṣajaṃ bhava-rogiṇā-makhilā-padāma-pahāriṇam",
+          "words": [
+            {
+              "form": "bheṣajam",
+              "parts": [
+                "bheṣajam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the medicine",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavarogiṇām",
+              "parts": [
+                "bhava",
+                "rogiṇām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "for those ill with existence",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilāpadām",
+              "parts": [
+                "akhila",
+                "āpadām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "of all misfortunes",
+              "confidence": "high"
+            },
+            {
+              "form": "apahāriṇam",
+              "parts": [
+                "apahāriṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who takes away",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dakṣayajñavināśanaṃ triguṇātmakaṃ trivilocanam",
+          "easy": "dakṣa-yajña-vināśanaṃ tri-guṇātmakaṃ tri-vilocanam",
+          "words": [
+            {
+              "form": "dakṣayajñavināśanam",
+              "parts": [
+                "dakṣa",
+                "yajña",
+                "vināśanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who destroyed Dakṣa's sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "triguṇātmakam",
+              "parts": [
+                "tri",
+                "guṇa",
+                "ātmakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "whose nature is the three qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "trivilocanam",
+              "parts": [
+                "tri",
+                "vilocanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "three-eyed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaktimuktiphalapradaṃ sakalāghasaṅghanibarhaṇam",
+          "easy": "bhakti-mukti-phala-pradaṃ sakalāgha-saṅgha-nibarhaṇam",
+          "words": [
+            {
+              "form": "bhaktimuktiphalapradam",
+              "parts": [
+                "bhakti",
+                "mukti",
+                "phala",
+                "pradam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who gives the fruit of devotion and freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalāghasaṅghanibarhaṇam",
+              "parts": [
+                "sakala",
+                "agha",
+                "saṅgha",
+                "nibarhaṇam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who crushes all the heaps of wrongs",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "bhaktimuktiphalapradaṃ sakalāyasaṅghanibarhaṇaṃ",
+              "source": "Bṛhat Stotra Ratnākara, first part",
+              "note": "A slip of one letter, ya for gha. The other copy has agha, and also bhukti, \"enjoyment\", in place of bhakti."
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the medicine for those who are ill with existence and takes away every misfortune. He destroyed Dakṣa's sacrifice. The three qualities are his nature, and he has three eyes. He gives the fruits of devotion and freedom, and he crushes all the heaps of wrongs. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "bhaktavatsalamarcitaṃ nidhimakṣayaṃ haridambaram",
+          "easy": "bhakta-vatsala-marcitaṃ nidhi-makṣayaṃ hari-dambaram",
+          "words": [
+            {
+              "form": "bhaktavatsalam",
+              "parts": [
+                "bhakta",
+                "vatsalam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "tender to his devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "arcitam",
+              "parts": [
+                "arcitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worshipped",
+              "confidence": "high"
+            },
+            {
+              "form": "nidhim",
+              "parts": [
+                "nidhim"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "a treasure",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣayam",
+              "parts": [
+                "akṣayam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "that never runs out",
+              "confidence": "high"
+            },
+            {
+              "form": "haridambaram",
+              "parts": [
+                "harit",
+                "ambaram"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "clothed in the directions",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvabhūtapatiṃ parātparamaprameyamanuttamam",
+          "easy": "sarva-bhūta-patiṃ parāt-para-maprameya-manuttamam",
+          "words": [
+            {
+              "form": "sarvabhūtapatim",
+              "parts": [
+                "sarva",
+                "bhūta",
+                "patim"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lord of all beings",
+              "confidence": "high"
+            },
+            {
+              "form": "parātparam",
+              "parts": [
+                "parāt",
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "higher than the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "aprameyam",
+              "parts": [
+                "aprameyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "beyond measure",
+              "confidence": "high"
+            },
+            {
+              "form": "anuttamam",
+              "parts": [
+                "anuttamam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "without equal",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "somavārinabhohutāśanasomapānilakhākṛtim",
+          "easy": "soma-vāri-nabho-hutāśana-soma-pānila-khākṛtim",
+          "words": [
+            {
+              "form": "somavārinabhohutāśanasomapānilakhākṛtim",
+              "parts": [
+                "soma",
+                "vāri",
+                "nabhas",
+                "hutāśana",
+                "soma",
+                "pa",
+                "anila",
+                "kha",
+                "ākṛtim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before h becomes o",
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose form is moon, water, sky, fire, the drinker of Soma, air and space",
+              "confidence": "medium",
+              "note": "The list names the sky twice and leaves out earth and sun. The other copy has bhū, earth, in place of nabhas: somavārijabhūhutāśana. Both copies look damaged here."
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is tender to his devotees and worshipped by them. He is a treasure that never runs out, and the directions are his clothing. He is lord of all beings, higher than the highest, beyond measure and without equal. Moon, water, sky, fire, the one who drinks Soma, air and space are his form. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "viśvasṛṣṭividhāyinaṃ punareva pālanatatparam",
+          "easy": "viśva-sṛṣṭi-vidhāyinaṃ punareva pālana-tatparam",
+          "words": [
+            {
+              "form": "viśvasṛṣṭividhāyinam",
+              "parts": [
+                "viśva",
+                "sṛṣṭi",
+                "vidhāyinam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who brings forth the creation of all",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": [
+                "punaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before e becomes r",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "pālanatatparam",
+              "parts": [
+                "pālana",
+                "tatparam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "devoted to guarding",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃharantamapi prapañcamaśeṣalokanivāsinam",
+          "easy": "saṃharanta-mapi prapañca-maśeṣa-loka-nivāsinam",
+          "words": [
+            {
+              "form": "saṃharantam",
+              "parts": [
+                "saṃharantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "drawing in",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "prapañcam",
+              "parts": [
+                "prapañcam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the spread of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣalokanivāsinam",
+              "parts": [
+                "aśeṣa",
+                "loka",
+                "nivāsinam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who lives in every world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "krīḍayantamaharniśaṃ gaṇanāthayūthasamanvitam",
+          "easy": "krīḍayanta-maharniśaṃ gaṇa-nātha-yūtha-samanvitam",
+          "words": [
+            {
+              "form": "krīḍayantam",
+              "parts": [
+                "krīḍayantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "making it play",
+              "confidence": "high"
+            },
+            {
+              "form": "aharniśam",
+              "parts": [
+                "aharniśam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "day and night",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇanāthayūthasamanvitam",
+              "parts": [
+                "gaṇa",
+                "nātha",
+                "yūtha",
+                "samanvitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "with the troops of the lords of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekharamāśraye mama kiṃ kariṣyati vai yamaḥ",
+          "easy": "candra-śekhara-māśraye mama kiṃ kariṣyati vai yamaḥ",
+          "words": [
+            {
+              "form": "candraśekharam",
+              "parts": [
+                "candraśekharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "āśraye",
+              "parts": [
+                "āśraye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I take shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyati",
+              "parts": [
+                "kariṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "will do",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Yama, death",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He brings forth the creation of all, and then again is devoted to guarding it. He also draws in the whole spread of the world, and he lives in every world. Day and night he makes it play, with the troops of the lords of the Gaṇas around him. I take shelter in the moon-crowned one. What can Yama do to me?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "chandrashekhara-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "charchari",
+      "lines": [
+        {
+          "printed": "mṛtyubhītamṛkaṇḍasūnukṛtastavaṃ śivasannidhau",
+          "easy": "mṛtyu-bhīta-mṛkaṇḍa-sūnu-kṛta-stavaṃ śiva-sannidhau",
+          "words": [
+            {
+              "form": "mṛtyubhītamṛkaṇḍasūnukṛtastavam",
+              "parts": [
+                "mṛtyu",
+                "bhīta",
+                "mṛkaṇḍa",
+                "sūnu",
+                "kṛta",
+                "stavam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn made by the son of Mṛkaṇḍa, afraid of death",
+              "confidence": "high"
+            },
+            {
+              "form": "śivasannidhau",
+              "parts": [
+                "śiva",
+                "sannidhau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "in the presence of Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yatrakutra ca yaḥ paṭhenna hi tasya mṛtyubhayaṃ bhavet",
+          "easy": "yatra-kutra ca yaḥ paṭhenna hi tasya mṛtyu-bhayaṃ bhavet",
+          "words": [
+            {
+              "form": "yatrakutra",
+              "parts": [
+                "yatra",
+                "kutra"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "anywhere",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may recite",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "of that person",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtyubhayam",
+              "parts": [
+                "mṛtyu",
+                "bhayam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "fear of death",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "may be",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pūrṇamāyurarogitāmakhilārthasampadamādaram",
+          "easy": "pūrṇamāyu-rarogitā-makhilārtha-sampada-mādaram",
+          "words": [
+            {
+              "form": "pūrṇam",
+              "parts": [
+                "pūrṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "full",
+              "confidence": "high"
+            },
+            {
+              "form": "āyuḥ",
+              "parts": [
+                "āyuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "life",
+              "confidence": "high"
+            },
+            {
+              "form": "arogitām",
+              "parts": [
+                "arogitām"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "good health",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilārthasampadam",
+              "parts": [
+                "akhila",
+                "artha",
+                "sampadam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "every kind of wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "ādaram",
+              "parts": [
+                "ādaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "respect",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "candraśekhara eva tasya dadāti muktimayatnataḥ",
+          "easy": "candra-śekhara eva tasya dadāti muktima-yatnataḥ",
+          "words": [
+            {
+              "form": "candraśekharaḥ",
+              "parts": [
+                "candraśekharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to that person",
+              "confidence": "high"
+            },
+            {
+              "form": "dadāti",
+              "parts": [
+                "dadāti"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "gives",
+              "confidence": "high"
+            },
+            {
+              "form": "muktim",
+              "parts": [
+                "muktim"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "ayatnataḥ",
+              "parts": [
+                "ayatnataḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "without effort",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The son of Mṛkaṇḍa, afraid of death, made this hymn in the presence of Śiva. Whoever recites it anywhere has no fear of death. The moon-crowned one gives that person a full life, good health, every kind of wealth, respect, and freedom without effort.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

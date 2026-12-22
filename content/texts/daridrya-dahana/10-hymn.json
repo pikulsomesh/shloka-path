@@ -1,0 +1,1501 @@
+{
+  "section": "hymn",
+  "title": "Dāridrya Dahana Śiva Stotram",
+  "verses": [
+    {
+      "id": "daridrya-dahana-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "viśveśvarāya narakārṇavatāraṇāya",
+          "easy": "viśve-śvarāya nara-kārṇava-tāraṇāya",
+          "words": [
+            {
+              "form": "viśveśvarāya",
+              "parts": [
+                "viśva",
+                "īśvarāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "to the lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "narakārṇavatāraṇāya",
+              "parts": [
+                "naraka",
+                "arṇava",
+                "tāraṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who carries over the sea of hell",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "karṇāmṛtāya śaśiśekharadhāraṇāya",
+          "easy": "karṇā-mṛtāya śaśi-śekhara-dhāraṇāya",
+          "words": [
+            {
+              "form": "karṇāmṛtāya",
+              "parts": [
+                "karṇa",
+                "amṛtāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "nectar to the ears",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśiśekharadhāraṇāya",
+              "parts": [
+                "śaśi",
+                "śekhara",
+                "dhāraṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who wears the moon as his crown",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "karpūrakāntidhavalāya jaṭādharāya",
+          "easy": "karpūra-kānti-dhavalāya jaṭā-dharāya",
+          "words": [
+            {
+              "form": "karpūrakāntidhavalāya",
+              "parts": [
+                "karpūra",
+                "kānti",
+                "dhavalāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "white with the glow of camphor",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭādharāya",
+              "parts": [
+                "jaṭā",
+                "dharāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who has matted locks",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To the lord of all, who carries us over the sea of hell, who is nectar to the ears, who wears the moon as his crown, who is white with the glow of camphor and has matted locks, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "gaurīpriyāya rajanīśakalādharāya",
+          "easy": "gaurī-priyāya rajanīśa-kalā-dharāya",
+          "words": [
+            {
+              "form": "gaurīpriyāya",
+              "parts": [
+                "gaurī",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear to Gaurī",
+              "confidence": "high"
+            },
+            {
+              "form": "rajanīśakalādharāya",
+              "parts": [
+                "rajanī",
+                "īśa",
+                "kalā",
+                "dharāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "meaning": "who wears a slice of the lord of night",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālāntakāya bhujagādhipakaṅkaṇāya",
+          "easy": "kālān-takāya bhuja-gādhipa-kaṅkaṇāya",
+          "words": [
+            {
+              "form": "kālāntakāya",
+              "parts": [
+                "kāla",
+                "antakāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who ends Death",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujagādhipakaṅkaṇāya",
+              "parts": [
+                "bhujaga",
+                "adhipa",
+                "kaṅkaṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose bracelet is the king of snakes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gaṅgādharāya gajarājavimardanāya",
+          "easy": "gaṅgā-dharāya gaja-rāja-vimar-danāya",
+          "words": [
+            {
+              "form": "gaṅgādharāya",
+              "parts": [
+                "gaṅgā",
+                "dharāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who holds Gaṅgā",
+              "confidence": "high"
+            },
+            {
+              "form": "gajarājavimardanāya",
+              "parts": [
+                "gaja",
+                "rāja",
+                "vimardanāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who crushed the king of elephants",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who is dear to Gaurī, who wears a slice of the lord of night, who ends Death, whose bracelet is the king of snakes, who holds Gaṅgā and crushed the king of elephants, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "bhaktipriyāya bhavarogabhayāpahāya",
+          "easy": "bhakti-priyāya bhava-roga-bhayā-pahāya",
+          "words": [
+            {
+              "form": "bhaktipriyāya",
+              "parts": [
+                "bhakti",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who loves devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavarogabhayāpahāya",
+              "parts": [
+                "bhava",
+                "roga",
+                "bhaya",
+                "apahāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who takes away the fear and illness of existence",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ugrāya durgabhavasāgaratāraṇāya",
+          "easy": "ugrāya durga-bhava-sāgara-tāraṇāya",
+          "words": [
+            {
+              "form": "ugrāya",
+              "parts": [
+                "ugrāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fierce",
+              "confidence": "high"
+            },
+            {
+              "form": "durgabhavasāgaratāraṇāya",
+              "parts": [
+                "durga",
+                "bhava",
+                "sāgara",
+                "tāraṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who carries over the hard sea of existence",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jyotirmayāya guṇanāmasunṛtyakāya",
+          "easy": "jyotir-mayāya guṇa-nāmasu-nṛtyakāya",
+          "words": [
+            {
+              "form": "jyotirmayāya",
+              "parts": [
+                "jyotirmayāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "made of light",
+              "confidence": "high"
+            },
+            {
+              "form": "guṇanāmasunṛtyakāya",
+              "parts": [
+                "guṇa",
+                "nāma",
+                "su",
+                "nṛtyakāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who dances well to his qualities and names",
+              "confidence": "medium",
+              "note": "The compound can be read in more than one way. We take \"who dances while his qualities and names are sung\"."
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who loves devotion and takes away the fear and illness of existence, who is fierce and carries us over the hard sea of existence, who is made of light and dances to the sound of his qualities and names, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "carmāmbarāya śavabhasmavilepanāya",
+          "easy": "carmām-barāya śava-bhasma-vile-panāya",
+          "words": [
+            {
+              "form": "carmāmbarāya",
+              "parts": [
+                "carma",
+                "ambarāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who wears a skin",
+              "confidence": "high"
+            },
+            {
+              "form": "śavabhasmavilepanāya",
+              "parts": [
+                "śava",
+                "bhasma",
+                "vilepanāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "smeared with ash of the dead",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhālekṣaṇāya maṇikuṇḍalamaṇḍitāya",
+          "easy": "bhālek-ṣaṇāya maṇi-kuṇḍala-maṇḍitāya",
+          "words": [
+            {
+              "form": "bhālekṣaṇāya",
+              "parts": [
+                "bhāla",
+                "īkṣaṇāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "who has an eye on his brow",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇikuṇḍalamaṇḍitāya",
+              "parts": [
+                "maṇi",
+                "kuṇḍala",
+                "maṇḍitāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "adorned with jewelled earrings",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mañjīrapādayugalāya jaṭādharāya",
+          "easy": "mañjīra-pāda-yugalāya jaṭā-dharāya",
+          "words": [
+            {
+              "form": "mañjīrapādayugalāya",
+              "parts": [
+                "mañjīra",
+                "pāda",
+                "yugalāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose two feet have anklets",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭādharāya",
+              "parts": [
+                "jaṭā",
+                "dharāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who has matted locks",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who wears a skin and smears himself with ash of the dead, who has an eye on his brow and is adorned with jewelled earrings, whose two feet have anklets, and who has matted locks, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "pañcānanāya phaṇirājavibhūṣaṇāya",
+          "easy": "pañcā-nanāya phaṇi-rāja-vibhū-ṣaṇāya",
+          "words": [
+            {
+              "form": "pañcānanāya",
+              "parts": [
+                "pañca",
+                "ānanāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who has five faces",
+              "confidence": "high"
+            },
+            {
+              "form": "phaṇirājavibhūṣaṇāya",
+              "parts": [
+                "phaṇi",
+                "rāja",
+                "vibhūṣaṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose ornament is the king of snakes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hemāṃśukāya bhuvanatrayamaṇḍitāya",
+          "easy": "hemāṃ-śukāya bhuvana-traya-maṇḍitāya",
+          "words": [
+            {
+              "form": "hemāṃśukāya",
+              "parts": [
+                "hema",
+                "aṃśukāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who wears golden cloth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvanatrayamaṇḍitāya",
+              "parts": [
+                "bhuvana",
+                "traya",
+                "maṇḍitāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who is adorned by the three worlds",
+              "confidence": "medium",
+              "note": "It can also be taken as \"the adornment of the three worlds\"."
+            }
+          ]
+        },
+        {
+          "printed": "ānandabhūmivaradāya tamomayāya",
+          "easy": "ānanda-bhūmi-vara-dāya tamo-mayāya",
+          "words": [
+            {
+              "form": "ānandabhūmivaradāya",
+              "parts": [
+                "ānanda",
+                "bhūmi",
+                "vara",
+                "dāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who gives gifts on the ground of joy",
+              "confidence": "medium",
+              "note": "It can also mean \"who gives the gift of the ground of joy\"."
+            },
+            {
+              "form": "tamomayāya",
+              "parts": [
+                "tamas",
+                "mayāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "as before m becomes o"
+              ],
+              "meaning": "made of darkness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who has five faces and the king of snakes as an ornament, who wears golden cloth and is adorned by the three worlds, who gives gifts on the ground of joy and is made of darkness, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "bhānupriyāya bhavasāgaratāraṇāya",
+          "easy": "bhānu-priyāya bhava-sāgara-tāraṇāya",
+          "words": [
+            {
+              "form": "bhānupriyāya",
+              "parts": [
+                "bhānu",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear to the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavasāgaratāraṇāya",
+              "parts": [
+                "bhava",
+                "sāgara",
+                "tāraṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who carries over the sea of existence",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kālāntakāya kamalāsanapūjitāya",
+          "easy": "kālān-takāya kama-lāsana-pūjitāya",
+          "words": [
+            {
+              "form": "kālāntakāya",
+              "parts": [
+                "kāla",
+                "antakāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who ends Death",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalāsanapūjitāya",
+              "parts": [
+                "kamala",
+                "āsana",
+                "pūjitāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "worshipped by the one on the lotus seat",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "netratrayāya śubhalakṣaṇalakṣitāya",
+          "easy": "netra-trayāya śubha-lakṣaṇa-lakṣitāya",
+          "words": [
+            {
+              "form": "netratrayāya",
+              "parts": [
+                "netra",
+                "trayāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has three eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhalakṣaṇalakṣitāya",
+              "parts": [
+                "śubha",
+                "lakṣaṇa",
+                "lakṣitāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "marked with lucky signs",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who is dear to the sun, who carries us over the sea of existence, who ends Death, whom the one on the lotus seat worships, who has three eyes and is marked with lucky signs, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "rāmapriyāya raghunāthavarapradāya",
+          "easy": "rāma-priyāya raghu-nātha-vara-pradāya",
+          "words": [
+            {
+              "form": "rāmapriyāya",
+              "parts": [
+                "rāma",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthavarapradāya",
+              "parts": [
+                "raghu",
+                "nātha",
+                "vara",
+                "pradāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who gave gifts to the lord of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāgapriyāya narakārṇavatāraṇāya",
+          "easy": "nāga-priyāya nara-kārṇava-tāraṇāya",
+          "words": [
+            {
+              "form": "nāgapriyāya",
+              "parts": [
+                "nāga",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear to the snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "narakārṇavatāraṇāya",
+              "parts": [
+                "naraka",
+                "arṇava",
+                "tāraṇāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who carries over the sea of hell",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "puṇyeṣu puṇyabharitāya surārcitāya",
+          "easy": "puṇyeṣu puṇya-bharitāya surār-citāya",
+          "words": [
+            {
+              "form": "puṇyeṣu",
+              "parts": [
+                "puṇyeṣu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "among merits",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyabharitāya",
+              "parts": [
+                "puṇya",
+                "bharitāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "full of merit",
+              "confidence": "high"
+            },
+            {
+              "form": "surārcitāya",
+              "parts": [
+                "sura",
+                "arcitāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "worshipped by the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To him who is dear to Rāma and gave gifts to the lord of the Raghus, who is dear to the snakes and carries us over the sea of hell, who is the fullest merit among merits, whom the gods worship, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "mukteśvarāya phaladāya gaṇeśvarāya",
+          "easy": "mukte-śvarāya phala-dāya gaṇe-śvarāya",
+          "words": [
+            {
+              "form": "mukteśvarāya",
+              "parts": [
+                "mukta",
+                "īśvarāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "to the lord of the freed",
+              "confidence": "high"
+            },
+            {
+              "form": "phaladāya",
+              "parts": [
+                "phala",
+                "dāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who gives the fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśvarāya",
+              "parts": [
+                "gaṇa",
+                "īśvarāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the lord of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gītapriyāya vṛṣabheśvaravāhanāya",
+          "easy": "gīta-priyāya vṛṣa-bheśvara-vāhanāya",
+          "words": [
+            {
+              "form": "gītapriyāya",
+              "parts": [
+                "gīta",
+                "priyāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who loves song",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣabheśvaravāhanāya",
+              "parts": [
+                "vṛṣabha",
+                "īśvara",
+                "vāhanāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "who rides the lord of bulls",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mātaṅgacarmavasanāya maheśvarāya",
+          "easy": "mātaṅga-carma-vasanāya mahe-śvarāya",
+          "words": [
+            {
+              "form": "mātaṅgacarmavasanāya",
+              "parts": [
+                "mātaṅga",
+                "carma",
+                "vasanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who wears an elephant skin",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvarāya",
+              "parts": [
+                "mahā",
+                "īśvarāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "the great lord",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To the lord of the freed, who gives the fruit, the lord of the Gaṇas, who loves song and rides the lord of bulls, who wears an elephant skin, the great lord, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "daridrya-dahana-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vasiṣṭhena kṛtaṃ stotraṃ sarvaroganivāraṇam",
+          "easy": "vasiṣṭhena kṛtaṃ stotraṃ sarva-roga-nivāraṇam",
+          "words": [
+            {
+              "form": "vasiṣṭhena",
+              "parts": [
+                "vasiṣṭhena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by Vasiṣṭha",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "made",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaroganivāraṇam",
+              "parts": [
+                "sarva",
+                "roga",
+                "nivāraṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "keeping away every illness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvasampatkaraṃ śīghraṃ putrapautrādivardhanam",
+          "easy": "sarva-sampat-karaṃ śīghraṃ putra-pautrādi-vardhanam",
+          "words": [
+            {
+              "form": "sarvasampatkaram",
+              "parts": [
+                "sarva",
+                "sampat",
+                "karam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bringing all wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "śīghram",
+              "parts": [
+                "śīghram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "putrapautrādivardhanam",
+              "parts": [
+                "putra",
+                "pautra",
+                "ādi",
+                "vardhanam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "making children, grandchildren and others grow",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "sarvasampatkaraṃ śīghraṃ putrapautrābhivardhanam",
+              "source": "Bṛhat Stotra Ratnākara, first part",
+              "note": "\"making children and grandchildren grow\""
+            }
+          ]
+        },
+        {
+          "printed": "trisandhyaṃ yaḥ paṭhennityaṃ sa hi svargamavāpnuyāt",
+          "easy": "trisandhyaṃ yaḥ paṭhen-nityaṃ sa hi svargama-vāpnuyāt",
+          "words": [
+            {
+              "form": "trisandhyam",
+              "parts": [
+                "tri",
+                "sandhyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the three meeting times of the day",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may recite",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "svargam",
+              "parts": [
+                "svargam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "heaven",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnuyāt",
+              "parts": [
+                "avāpnuyāt"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may reach",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This hymn, made by Vasiṣṭha, keeps away every illness. It quickly brings all wealth and makes children and grandchildren grow. Whoever recites it always at the three meeting times of the day reaches heaven.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

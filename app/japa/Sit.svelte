@@ -61,7 +61,7 @@
   </p>
   <TranslationNote of={meanings} />
   <p class="quiet">
-    <a href="#/read/{verses[0]?.id}">See the verse</a>
+    <a class="go" href="#/read/{verses[0]?.id}">See the verse</a>
     {#if view === 'easy' && verses.some(({ review }) => review.breaks === 'unreviewed')}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   </p>
 </section>
@@ -81,7 +81,7 @@
   <summary>Choose another verse</summary>
   <ul>
     {#each others as [first] (first!.id)}
-      <li><button type="button" lang={scripts[settings.script].lang} onclick={() => choose(first!.id)}>{show(first!.lines[0]!.printed)}</button></li>
+      <li><button type="button" class="opens" lang={scripts[settings.script].lang} onclick={() => choose(first!.id)}>{show(first!.lines[0]!.printed)}</button></li>
     {/each}
   </ul>
 </details>
@@ -89,7 +89,6 @@
 <style>
   .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
-  .back a { display: inline-block; line-height: 2.75rem; }
   section { outline: none; --line-size: 1.45rem; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }

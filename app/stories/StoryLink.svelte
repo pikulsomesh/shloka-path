@@ -12,10 +12,9 @@
 </script>
 
 {#each own as story (story.id)}
-  <p>Story: <a href="#/stories/{story.id}">{titleOf(story)}</a></p>
+  <p>Story: <a class="go" href="#/stories/{story.id}">{titleOf(story)}</a></p>
 {/each}
 
 <style>
   p { margin: 0.35rem 0; }
-  a { display: inline-block; line-height: 2.75rem; }
 </style>

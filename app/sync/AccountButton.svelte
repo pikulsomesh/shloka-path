@@ -33,8 +33,8 @@
       <h2 id="account-title">{syncing.signedIn ? 'Your account' : 'Sign in or sign up'}</h2>
       <Account />
       <p class="last">
-        <a href="#/settings" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>What syncs, and more</a>
-        <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
+        <a class="chip" href="#/settings" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>What syncs, and more</a>
+        <button type="button" class="chip" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
       </p>
     </div>
   </dialog>
@@ -60,7 +60,7 @@
   .tick { stroke: var(--accent); }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the words only on a wide screen. Screen readers still say them. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     .in { width: 2.75rem; margin: 0 -0.75rem; }
     .in span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   }
@@ -84,6 +84,5 @@
   }
   .body { padding: 1.25rem 1.25rem max(1rem, env(safe-area-inset-bottom)); }
   h2 { margin: 0; }
-  .last { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; }
-  .last a, .last button { padding: 0; border: 0; background: none; color: var(--accent); line-height: 2.75rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+  .last { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0 0; }
 </style>

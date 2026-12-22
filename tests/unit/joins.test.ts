@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import type { Verse } from '../../content/types'
-import { BEGINNING_MISSING, joinAfter, joinLevels, nextJoin, textInUse } from '../../app/by-heart/joins'
+import { BEGINNING_MISSING, joinAfter, joinLevels, nextJoin, SAME_ENDING, textInUse } from '../../app/by-heart/joins'
 import { findVerse, texts } from '../../app/lib/text'
 import type { SavedEvent } from '../../app/progress/format'
 import { joinStates } from '../../app/progress/schedule'
@@ -13,11 +13,11 @@ const tried = (...after: string[]) => joinStates(said(...after))
 const nobody = () => false
 
 describe('the joins between verses', () => {
-  test('every text has some, and every last line belongs to one verse only', () => {
+  test('every text of more than one verse has some, and the lines shown end one verse only, also with a refrain', () => {
     for (const text of texts) {
       const joins = joinsOf(text.id)
-      expect(joins.length, text.id).toBeGreaterThan(0)
-      const ends = joins.map(({ from }) => from.lines.at(-1)!.printed)
+      if (text.verses.length > 1) expect(joins.length, text.id).toBeGreaterThan(0)
+      const ends = joins.map(({ from, start }) => from.lines.slice(start).map(({ printed }) => printed).join(' '))
       expect(new Set(ends).size, text.id).toBe(ends.length)
     }
   })

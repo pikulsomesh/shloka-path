@@ -78,7 +78,7 @@
       {const where = $derived(describe(verses, text))}
       <li>
         <div class="row">
-          <div><strong>{t`Part ${i + 1} of ${parts.length}`}</strong><br /><a href={partAddress(verses)}>{where}</a></div>
+          <div><strong>{t`Part ${i + 1} of ${parts.length}`}</strong><br /><a class="go" href={partAddress(verses)}>{where}</a></div>
           <button type="button" class="progress-button" aria-label={t`Share part ${i + 1}`} onclick={() => send(i)}>Share</button>
         </div>
         <div role="status">
@@ -103,7 +103,6 @@
   li { padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
   .row { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem 1rem; }
   .row > div { min-width: 0; overflow-wrap: anywhere; }
-  .row a { display: inline-block; padding: 0.35rem 0; }
   .row button { flex: none; }
   .quiet { color: var(--muted); }
 </style>

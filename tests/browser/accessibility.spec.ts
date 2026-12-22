@@ -102,6 +102,30 @@ for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text
   }
 })
 
+test('only a link inside a sentence is underlined', async ({ page }) => {
+  for (const name of pages) {
+    await page.goto(`./#/${name}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    const underlined = await page.locator('a, button, summary').evaluateAll((all) => all.filter((one) => {
+      const styles = [one, ...one.querySelectorAll(':not(.long)')].map((part) => getComputedStyle(part).textDecorationLine)
+      if (!styles.includes('underline')) return false
+      const around = one.parentElement!.cloneNode(true) as HTMLElement
+      around.querySelectorAll('a, button').forEach((link) => link.remove())
+      return !/\p{L}/u.test(around.textContent ?? '')
+    }).map((one) => one.textContent?.trim()))
+    expect(underlined, name).toEqual([])
+  }
+})
+
+test('all of a card or row opens its page', async ({ page }) => {
+  await page.goto('./#/status')
+  const row = page.locator('li.opens').first()
+  const address = await row.getByRole('link').getAttribute('href')
+  const box = (await row.boundingBox())!
+  await row.click({ position: { x: box.width - 4, y: box.height - 4 } })
+  await expect.poll(() => page.evaluate(() => location.hash)).toBe(address)
+})
+
 longPage('the reading marks can be turned off', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const changed = page.locator('#vsn-names-1 .changed').first()

@@ -1,27 +1,32 @@
 # Status
 
-Updated 2026-12-22, from the live site (version 76eface).
+Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31. Pull request 34 has merged since.
 
 ## Live
 
-- **Reading (M2):** the whole Viṣṇu Sahasranāma with its opening and closing verses, and three closing stotrams. Three views, Roman or Devanagari, marks for long vowels and joined sounds, and search by name, verse or meaning.
-- **Ekadashi (M2):** the next date and countdown for Dallas, and the full reading on one page.
-- **Review (M2):** a page for approving or correcting breaks and audio, under Settings.
-- **Practise (M4):** four steps for each verse, with reviews.
-- **Sync (M6):** optional, with a Google sign-in. Not yet tried with a real Google account.
+- **Reading (M2):** the whole Viṣṇu Sahasranāma with its opening and closing verses. Three views, reading marks, search, names by theme, favourites and notes, and a page on the story behind each text.
+- **Scripts:** Roman, Devanagari, Bengali, Gujarati, Kannada, Malayalam, Odia, Tamil and Telugu. No reader of the seven newer scripts has checked them.
+- **Meanings:** English, and translations into 8 Indian languages.
+- **More texts (M7):** three closing stotrams, Lalitā Sahasranāma, Bhagavad Gītā chapters 12 and 15, Veṅkaṭeśa Suprabhātam, a Padma Purāṇa chapter on Saphalā Ekādaśī, and daily prayers.
+- **Ekadashi (M2):** dates and fast-breaking times for any city, a guide for the day, and the full reading on one page.
+- **Practise (M4):** four steps for each verse, reviews, learning by heart, sounds and rhythm, and a japa counter.
+- **Review (M2):** a page for approving or correcting breaks and audio. It lists 2,279 word breaks in 540 verses, and none is answered yet.
+- **Audio (M3), since pull request 34:** a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over, and the other texts have no chanting yet.
+- **Also since pull request 34:** a sign-in button on every page, and the birth star.
+- **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
-## Not finished
+## Next
 
-- **Audio (M3):** the player and drive mode play a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over, and the other texts have no chanting yet.
-- **More texts (M7) and more scripts:** in pull request 31.
-- **Speech checking (M5):** a hidden trial page only. It goes no further until the accuracy is measured and Prof. Prathosh agrees.
+- **This release:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
+- **The release after that:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
+- **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
 
 ## Unreviewed
 
-Every word break, and the commentary, which comes from a scan. No person has approved any of it yet. Uncertain splits are marked in the app.
+Every word break, meaning, explanation and story page. No person has approved any of them yet. Uncertain splits are marked in the app.
 
 ## Checks on the live site
 
-Version 3aa06b3 passed the automatic live test, including offline use. Later versions were opened by hand on a computer, but their live tests were cancelled when a newer version came out before they could start.
+Version 5d9cfb4 passed the automatic live test, including offline use. Its main screens were also opened by hand on a computer, with no errors from the pages.
 
 What only Somesh can do is in [needs-somesh.md](needs-somesh.md).

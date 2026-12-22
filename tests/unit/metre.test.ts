@@ -15,4 +15,5 @@ test('puts daṇḍas at half verses, however the lines are set', () => {
   const quarter = METRES.sragdhara!
   expect(marks(verse('sragdhara', quarter, quarter, quarter, quarter))).toEqual(['', '।', '', '॥'])
   expect(marks(verse('prose', 30))).toEqual(['।'])
+  expect(marks(verse('names', 7, 16, 9))).toEqual(['।', '।', '॥'])
 })

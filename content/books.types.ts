@@ -38,8 +38,12 @@ export interface Division {
 }
 
 export interface Chapter {
+  /** The name of the smaller book that begins with this chapter, such as "Āstīka". The list of chapters gets a heading there. */
+  section?: string
   /** The name of the file, and part of every address. */
   id: string
+  /** What it is called where "Chapter 7" would be wrong, such as "Dohas 1 to 10". */
+  name?: string
   title?: string
   /** Something the reader should know about this chapter, such as verses that are missing in the source. */
   note?: string
@@ -47,4 +51,6 @@ export interface Chapter {
   detailed?: string
   /** Which part of the chapter that text holds, where it is not the whole chapter, such as "the Daśāvatāra hymn". */
   detailedPart?: string
+  /** Set when every verse of this chapter has its meaning in English, in a book where most chapters have none. */
+  meanings?: true
 }

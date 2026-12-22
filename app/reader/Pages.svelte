@@ -46,8 +46,9 @@
   /** More than any screen holds. */
   const MOST = 24
 
-  let from = $state(0)
-  let to = $state(1)
+  // Not at the first item, which would then be drawn, and its chapter fetched, for nothing.
+  let from = $state(untrack(() => start))
+  let to = $state(untrack(() => start + 1))
   let head: HTMLElement
   let foot: HTMLElement
   let page: HTMLElement
@@ -68,11 +69,16 @@
     to = anchor === 'start' ? Math.min(items.length, index + MOST) : index + 1
     await tick()
     if (!page) return
-    const heights = [...page.children].slice(0, to - from).map((child) => child.getBoundingClientRect().height)
+    const all = [...page.children].map((child) => child.getBoundingClientRect().height)
+    const heights = all.slice(0, to - from)
+    /** What stands below the last verse of all. */
+    const below = to >= items.length ? all.slice(to - from).reduce((sum, height) => sum + height, 0) : 0
     // Unlike the height of the window, this one stays the same while a phone's address bar slides away.
     const style = getComputedStyle(page)
     const room = document.documentElement.clientHeight - head.offsetHeight - foot.offsetHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)
-    const count = howManyFit(heights, room, anchor)
+    let count = howManyFit(heights, anchor === 'end' ? room - below : room, anchor)
+    // The last verse goes onto a page of its own if what stands below it would not fit here.
+    if (anchor === 'start' && below && count === heights.length && count > 1) count = Math.min(count, Math.max(howManyFit(heights, room - below, anchor), 1))
     if (anchor === 'start') to = from + count
     else if (to - count <= 0) await lay(0)
     else from = to - count

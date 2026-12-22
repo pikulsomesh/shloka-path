@@ -1,0 +1,411 @@
+{
+  "section": "opening",
+  "title": "Before the 108 names of Lakṣmī",
+  "verses": [
+    {
+      "id": "lakshmi-108-opening-1",
+      "section": "opening",
+      "number": 1,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "vande padmakarāṃ prasannavadanāṃ saubhāgyadāṃ bhāgyadāṃ",
+          "easy": "vande padmakarāṃ prasanna-vadanāṃ saubhāgyadāṃ bhāgyadāṃ",
+          "words": [
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I salute",
+              "confidence": "high"
+            },
+            {
+              "form": "padmakarām",
+              "parts": [
+                "padma",
+                "karām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "her who holds lotuses in her hands",
+              "confidence": "high"
+            },
+            {
+              "form": "prasannavadanām",
+              "parts": [
+                "prasanna",
+                "vadanām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "of serene face",
+              "confidence": "high"
+            },
+            {
+              "form": "saubhāgyadām",
+              "parts": [
+                "saubhāgya",
+                "dām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "giver of good fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāgyadām",
+              "parts": [
+                "bhāgya",
+                "dām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "giver of prosperity",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hastābhyām abhayapradāṃ maṇigaṇair nānāvidhair bhūṣitām",
+          "easy": "hastābhyām abhaya-pradāṃ maṇigaṇair nānāvidhair bhūṣitām",
+          "words": [
+            {
+              "form": "hastābhyām",
+              "parts": [
+                "hastābhyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with two hands",
+              "confidence": "high"
+            },
+            {
+              "form": "abhayapradām",
+              "parts": [
+                "abhaya",
+                "pradām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "giving freedom from fear",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇigaṇaiḥ",
+              "parts": [
+                "maṇi",
+                "gaṇaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with heaps of jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "nānāvidhaiḥ",
+              "parts": [
+                "nānā",
+                "vidhaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "of many kinds",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūṣitām",
+              "parts": [
+                "bhūṣitām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "adorned",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaktābhīṣṭavarapradāṃ hariharabrahmādibhiḥ sevitāṃ",
+          "easy": "bhaktābhīṣṭa-vara-pradāṃ harihara-brahmā-dibhiḥ sevitāṃ",
+          "words": [
+            {
+              "form": "bhaktābhīṣṭavarapradām",
+              "parts": [
+                "bhakta",
+                "abhīṣṭa",
+                "vara",
+                "pradām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "giving devotees the boons they wish",
+              "confidence": "high"
+            },
+            {
+              "form": "hariharabrahmādibhiḥ",
+              "parts": [
+                "hari",
+                "hara",
+                "brahma",
+                "ādibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "by Viṣṇu, Śiva, Brahmā and others",
+              "confidence": "high"
+            },
+            {
+              "form": "sevitām",
+              "parts": [
+                "sevitām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "served",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pārśve paṅkajaśaṅkhapadmanidhibhir yuktāṃ sadā śaktibhiḥ",
+          "easy": "pārśve paṅkaja-śaṅkha-padma-nidhibhir yuktāṃ sadā śaktibhiḥ",
+          "words": [
+            {
+              "form": "pārśve",
+              "parts": [
+                "pārśve"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at her side",
+              "confidence": "high"
+            },
+            {
+              "form": "paṅkajaśaṅkhapadmanidhibhiḥ",
+              "parts": [
+                "paṅkaja",
+                "śaṅkha",
+                "padma",
+                "nidhibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the treasures Lotus, Conch and Padma",
+              "confidence": "medium",
+              "note": "Two of the nine treasures are Śaṅkha and Padma. How paṅkaja, “lotus”, belongs with them is not clear."
+            },
+            {
+              "form": "yuktām",
+              "parts": [
+                "yuktām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before y becomes r",
+              "meaning": "joined",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktibhiḥ",
+              "parts": [
+                "śaktibhiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with powers",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I salute her who holds lotuses, whose face is serene, who gives good fortune and prosperity; whose two hands give freedom from fear; who is adorned with many kinds of jewels; who gives devotees the boons they wish; whom Viṣṇu, Śiva, Brahmā and others serve; at whose side are the treasures, and always her powers.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lakshmi-108-opening-2",
+      "section": "opening",
+      "number": 2,
+      "metre": "pushpitagra",
+      "lines": [
+        {
+          "printed": "sarasijanilaye sarojahaste dhavalatarāṃśukagandhamālyaśobhe",
+          "easy": "sarasija-nilaye saroja-haste dhavala-tarāṃśuka-gandha-mālya-śobhe",
+          "words": [
+            {
+              "form": "sarasijanilaye",
+              "parts": [
+                "sarasija",
+                "nilaye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who live in the lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "sarojahaste",
+              "parts": [
+                "saroja",
+                "haste"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with a lotus in your hand",
+              "confidence": "high"
+            },
+            {
+              "form": "dhavalatarāṃśukagandhamālyaśobhe",
+              "parts": [
+                "dhavalatara",
+                "aṃśuka",
+                "gandha",
+                "mālya",
+                "śobhe"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "shining with the whitest cloth, perfume and garlands",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhagavati harivallabhe manojñe tribhuvanabhūtikari prasīda mahyam",
+          "easy": "bhagavati hari-vallabhe manojñe tribhuvana-bhūti-kari prasīda mahyam",
+          "words": [
+            {
+              "form": "bhagavati",
+              "parts": [
+                "bhagavati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O blessed lady",
+              "confidence": "high"
+            },
+            {
+              "form": "harivallabhe",
+              "parts": [
+                "hari",
+                "vallabhe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "beloved of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "manojñe",
+              "parts": [
+                "manojñe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanabhūtikari",
+              "parts": [
+                "tribhuvana",
+                "bhūti",
+                "kari"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "giver of prosperity to the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "mahyam",
+              "parts": [
+                "mahyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You live in the lotus and hold a lotus in your hand. You shine in the whitest cloth, with perfume and garlands. Blessed lady, beloved of Viṣṇu, lovely one, you make the three worlds prosper. Be gracious to me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

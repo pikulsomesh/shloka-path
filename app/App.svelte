@@ -3,6 +3,7 @@
   import Lotus from './lib/Lotus.svelte'
   import ThemeButton from './lib/ThemeButton.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
+  import { fetchVerses } from './lib/chapters'
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
@@ -15,6 +16,7 @@
   import { syncEnabled } from './sync/config'
   import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
+  import { versesFor } from './reader/chapter'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
   import Status from './pages/Status.svelte'
@@ -27,7 +29,12 @@
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
 
-  let route = $state(parseRoute(location.hash, pages))
+  const first = parseRoute(location.hash, pages)
+  let route = $state(first)
+  /** What to say while the chapter of a long text is on its way. The page before it stays in sight. */
+  let fetching = $state<'slow' | 'failed' | ''>('')
+  const firstChapter = fetchVerses(versesFor(first))
+  let open = $state(!firstChapter)
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
@@ -35,9 +42,21 @@
   const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
+  /** Waits for a chapter. False when it did not come, or when the reader has gone elsewhere in the meantime. */
+  async function arrival(chapter: Promise<unknown>): Promise<boolean> {
+    const { hash } = location
+    const patience = setTimeout(() => (fetching = 'slow'), 400)
+    const arrived = await chapter.then(() => true, () => false)
+    clearTimeout(patience)
+    if (location.hash !== hash) return false
+    fetching = arrived ? '' : 'failed'
+    return (open = arrived)
+  }
+
   onMount(() => {
     history.scrollRestoration = 'manual'
-    nameWindow()
+    if (firstChapter) void arrival(firstChapter).then(tick).then(nameWindow)
+    else nameWindow()
     followLaunches()
     prepareOffline((state) => (offline = state))
   })
@@ -75,8 +94,14 @@
   }
 
   async function follow() {
+    const next = parseRoute(location.hash, pages)
+    const chapter = fetchVerses(versesFor(next))
+    // Without a chapter to wait for there is no pause at all, because pages count on that.
+    if (chapter && !(await arrival(chapter))) return
+    open = true
+    fetching = ''
     const before = route.page
-    route = parseRoute(location.hash, pages)
+    route = next
     if (route.page === before) {
       // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
       if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
@@ -116,7 +141,7 @@
       <span>Settings</span>
     </a>
     {#if syncEnabled}<AccountButton />{/if}
-    <nav aria-label="Main">
+    <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={link.icon} /></svg>
@@ -130,7 +155,13 @@
 <div hidden={quiet}><UpdateNotice /></div>
 
 <main bind:this={main} tabindex="-1" class={{ quiet }}>
-  {#if Plugin}
+  {#if fetching === 'slow'}<p role="status">Fetching the chapter…</p>{/if}
+  {#if fetching === 'failed'}
+    <!-- Some browsers remember that a file failed until the page is loaded again. -->
+    <p role="alert">This chapter could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
+  {:else if !open}
+    <!-- Nothing yet: the chapter is on its way. -->
+  {:else if Plugin}
     <Plugin rest={route.rest} />
   {:else if route.page === 'read'}
     <Read rest={route.rest} />
@@ -163,18 +194,18 @@
     margin: 0 auto;
     padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
-  header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
+  header a { line-height: 2.75rem; color: var(--muted); }
   header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
   .name :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
   header a[aria-current] { color: var(--accent); }
-  nav { display: flex; gap: 0 1.5rem; }
-  nav a { display: flex; align-items: center; gap: 0.4rem; border-bottom: 2px solid transparent; }
-  nav a[aria-current] { border-color: var(--accent); }
+  nav { display: flex; gap: 0 0.25rem; }
+  nav a { display: flex; align-items: center; gap: 0.4rem; padding: 0 0.7rem; border-radius: 1.4rem; }
+  nav a[aria-current] { background: var(--accent-wash); }
   nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
   .settings svg { display: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the word only on a wide screen. Screen readers still say it. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: 0 -0.75rem; }
     .settings svg { display: block; }
     .settings span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
@@ -188,12 +219,20 @@
   main.quiet { padding-top: max(0.75rem, var(--above)); }
   .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
+  /* On a phone the row keeps room to spare, or it would take a second row, and push the page down, until our own
+     letters arrive: the device's letters can be a quarter wider. */
+  @media (max-width: 26.99rem) {
+    header { column-gap: 1rem; padding-inline: 1rem; }
+  }
   /* On the smallest phones the name needs the room of the flower. */
   @media (max-width: 23.99rem) {
-    header { column-gap: 1rem; padding-inline: 1rem; }
     .settings { width: 2.25rem; margin: 0 -0.5rem; }
-    header :global(button[aria-label$='colours']) { min-width: 2.25rem; margin: 0 -0.5rem; }
+    header :global(button.theme) { min-width: 2.25rem; margin: 0 -0.5rem; }
     .name :global(svg) { display: none; }
+  }
+  @media (max-width: 21.99rem) {
+    header { column-gap: 0.5rem; }
+    header .name { font-size: 1.1rem; }
   }
   @media print {
     header, .bar { display: none; }
@@ -218,12 +257,12 @@
       gap: 0.15rem;
       min-height: 3.5rem;
       padding: 0 0.25rem;
-      border-bottom: 0;
+     
       font-size: 0.8rem;
       line-height: 1.2;
     }
     nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     main:not(.quiet) { padding-bottom: calc(6rem + var(--below)); }
     .bar {
@@ -239,17 +278,19 @@
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
   /* Keeps everything on one row of a narrow window. The words of the menu are enough there. */
-  @media (min-width: 48rem) and (max-width: 56rem) {
-    header, nav { column-gap: 1rem; }
+  @media (min-width: 48rem) and (max-width: 62rem) {
+    header { column-gap: 1rem; }
+    nav { column-gap: 0; }
+    nav a { padding: 0 0.5rem; }
     nav svg { display: none; }
   }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
      docs/devices/tablets.md says why these widths. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
-    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }
+    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; font-size: 1rem; }
     nav svg { display: block; padding: 0; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: none; }
     main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
     .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
@@ -257,12 +298,12 @@
   }
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
     nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
-    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; border-bottom: 0; font-size: 0.85rem; line-height: 1.2; }
+    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; font-size: 0.85rem; line-height: 1.2; }
     nav svg { display: block; box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
     /* The full reading and Drive have no menu, so they keep the whole width. */
-    :global(body:has(nav[aria-label='Main'])) { padding-left: var(--menu-side); }
+    :global(body:has(nav.menu)) { padding-left: var(--menu-side); }
   }
 </style>

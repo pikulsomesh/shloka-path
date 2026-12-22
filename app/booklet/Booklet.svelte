@@ -1,10 +1,12 @@
 <script lang="ts">
   import TextOptions from '../lib/TextOptions.svelte'
+  import { fetchVerses } from '../lib/chapters'
   import { t } from '../lib/labels'
-  import { tick } from 'svelte'
+  import { flushSync, tick } from 'svelte'
   import type { Meanings } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import ScriptChoice from '../lib/ScriptChoice.svelte'
+  import { loadWords } from '../lib/late-words'
   import { meaningsOf } from '../lib/meanings'
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
@@ -33,7 +35,8 @@
   // Most verses keep their meaning in a file of its own, which is fetched only when it is wanted.
   let tries = $state(0)
   const none: Promise<Meanings> = Promise.resolve({ verses: {} })
-  const meanings = $derived((void tries, extra === 'none' ? none : meaningsOf(text.id)))
+  const everyMeaning = async (id: string) => (await loadWords(), meaningsOf(id))
+  const meanings = $derived((void tries, extra === 'none' ? none : everyMeaning(text.id)))
 
   const title = $derived(sections.length < text.sections.length ? `${text.title}: ${sections[0]!.title}` : text.title)
 
@@ -47,13 +50,22 @@
     @bottom-right { content: counter(page); font: 9pt system-ui, sans-serif; color: #555; }
   }`)
 
+  /** A long text is only drawn whole for the printer. On the screen that would hold up a phone for seconds. */
+  const ON_SCREEN = 150
+  let whole = $state(false)
+  const ids = $derived(sections.flatMap(({ verses }) => verses.map(({ id }) => id)))
+  // The browser's own Print command cannot wait for chapters that are still to be fetched.
+  $effect(() => void fetchVerses(ids)?.catch(() => {}))
+
   /** The browser offers the page's title as the name of the PDF. */
   let before = ''
   function name() {
+    flushSync(() => (whole = true))
     before ||= document.title
     document.title = `${title} (${t(scripts[settings.script].name)})`
   }
   function unname() {
+    whole = false
     if (before) document.title = before
     before = ''
   }
@@ -63,6 +75,8 @@
     working = true
     try {
       await meanings.catch(() => {})
+      await fetchVerses(ids)
+      whole = true
       await tick()
       await document.fonts.ready // Otherwise the first copy could come out in another typeface.
     } finally {
@@ -118,18 +132,19 @@
     <p class="quiet">For a folded booklet, download the small pages as a PDF, then print that file with your printer’s “Booklet” setting.</p>
   {/if}
   {#await meanings catch}
-    <p role="alert">The meanings could not be loaded, so some would be missing. <button class="again" type="button" onclick={() => tries++}>Try again</button></p>
+    <p role="alert">The meanings could not be loaded, so some would be missing. <button class="chip" type="button" onclick={() => tries++}>Try again</button></p>
   {/await}
   {#if canPrint}<p><button class="progress-button" type="button" disabled={working} onclick={print}>Print</button></p>{/if}
   <h2>What it will hold</h2>
+  {#if ids.length > ON_SCREEN}<p class="quiet">Only the first {ON_SCREEN} verses are shown here. The copy has all {ids.length}.</p>{/if}
 </div>
 
 {#await meanings}
-  <Pages {text} {sections} {title} {reading} {letters} {extra} meanings={{ verses: {} }} />
+  <Pages {text} {sections} {title} {reading} {letters} {extra} limit={whole ? Infinity : ON_SCREEN} meanings={{ verses: {} }} />
 {:then more}
-  <Pages {text} {sections} {title} {reading} {letters} {extra} meanings={more} />
+  <Pages {text} {sections} {title} {reading} {letters} {extra} limit={whole ? Infinity : ON_SCREEN} meanings={more} />
 {:catch}
-  <Pages {text} {sections} {title} {reading} {letters} {extra} meanings={{ verses: {} }} />
+  <Pages {text} {sections} {title} {reading} {letters} {extra} limit={whole ? Infinity : ON_SCREEN} meanings={{ verses: {} }} />
 {/await}
 
 <style>
@@ -137,7 +152,6 @@
   label { display: grid; gap: 0.4rem; }
   select { width: 100%; min-height: 2.75rem; padding: 0 0.9rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); }
   .quiet { color: var(--muted); }
-  .again { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; }
   @media print {
     .choose { display: none; }
   }

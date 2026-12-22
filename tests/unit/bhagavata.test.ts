@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { chapterName } from '../../app/books/place'
+import { chapterName } from '../../app/books/names'
 import { CHAPTERS, keepStudy, readCorrections, readPage } from '../../tools/books/bhagavata'
 import { readChapter } from '../../tools/books/format'
 import { addStudy, breakRow, readDraft } from '../../tools/books/study'
@@ -29,8 +29,10 @@ test('two verses under one number are taken apart, and a word broken after "dr" 
 })
 
 test('a chapter of a numbered part is named so that the two numbers stay apart', () => {
-  expect(chapterName('Book 10', '29')).toBe('Book 10, chapter 29')
-  expect(chapterName('Bāla Kāṇḍa', '5')).toBe('Bāla Kāṇḍa 5')
+  const chapters = ['5', '29'].map((id) => ({ id }))
+  const named = (title: string, id: string) => chapterName({ id }, { id: '1', title, chapters })
+  expect(named('Book 10', '29')).toBe('Book 10, chapter 29')
+  expect(named('Bāla Kāṇḍa', '5')).toBe('Bāla Kāṇḍa 5')
 })
 
 const root = new URL('../../content/books/bhagavata/', import.meta.url)

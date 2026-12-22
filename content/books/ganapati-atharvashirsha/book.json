@@ -1,0 +1,27 @@
+{
+  "id": "ganapati-atharvashirsha",
+  "title": "Gaṇapati Atharvaśīrṣa",
+  "about": "The Upaniṣad in praise of Gaṇeśa as Brahman, also called the Gaṇapati Upaniṣad",
+  "order": 56,
+  "source": "Sanskrit Wikisource, revisions 142396 and 81377",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The text follows the collection of 120 Upaniṣads on Wikisource, which counts it with the Atharvaveda. Its page numbers show that it was typed from a printed book, but the page does not name the edition.",
+  "gaps": [
+    "There are no tone marks in this copy, though the text is often recited with them.",
+    "The numbers of the passages are this app’s own, and other books divide the text differently.",
+    "Other copies differ in small ways. Many people recite a wording with a few more sentences.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "text",
+      "title": "The whole text",
+      "note": "Counted with the Atharvaveda. This copy has no tone marks: a line below a letter shows a long vowel.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

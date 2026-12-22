@@ -1,0 +1,134 @@
+{
+  "section": "closing",
+  "title": "After the 108 names of Rāma",
+  "verses": [
+    {
+      "id": "rama-108-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmāya rāmabhadrāya rāmacandrāya vedhase",
+          "easy": "rāmāya rāma-bhadrāya rāma-candrāya vedhase",
+          "words": [
+            {
+              "form": "rāmāya",
+              "parts": [
+                "rāmāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmabhadrāya",
+              "parts": [
+                "rāma",
+                "bhadrāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to Rāma the blessed",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandrāya",
+              "parts": [
+                "rāma",
+                "candrāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Rāma, lovely as the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "vedhase",
+              "parts": [
+                "vedhase"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the creator",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+          "easy": "raghu-nāthāya nāthāya sītāyāḥ pataye namaḥ",
+          "words": [
+            {
+              "form": "raghunāthāya",
+              "parts": [
+                "raghu",
+                "nāthāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "nāthāya",
+              "parts": [
+                "nāthāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāyāḥ",
+              "parts": [
+                "sītāyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "pataye",
+              "parts": [
+                "pataye"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the husband",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to Rāma, the blessed, lovely as the moon; to the creator, lord of the Raghus, the lord, the husband of Sītā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

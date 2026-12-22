@@ -1,0 +1,235 @@
+{
+  "section": "hymn",
+  "title": "Ekaślokī Rāmāyaṇa",
+  "verses": [
+    {
+      "id": "ekashloki-ramayana-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "ādau rāmatapovanādigamanaṃ hatvā mṛgaṃ kāñcanaṃ vaidehīharaṇaṃ jaṭāyumaraṇaṃ sugrīvasambhāṣaṇam",
+          "easy": "ādau rāma-tapo-vanādi-gamanaṃ hatvā mṛgaṃ kāñcanaṃ vaidehī-haraṇaṃ jaṭāyu-maraṇaṃ sugrīva-sambhāṣaṇam",
+          "words": [
+            {
+              "form": "ādau",
+              "parts": [
+                "ādau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "first",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmatapovanādigamanam",
+              "parts": [
+                "rāma",
+                "tapas",
+                "vana",
+                "ādi",
+                "gamanam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "as before v becomes o",
+                "a + ā becomes ā"
+              ],
+              "meaning": "Rāma's going to the forest of penance and what followed",
+              "confidence": "high"
+            },
+            {
+              "form": "hatvā",
+              "parts": [
+                "hatvā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "having killed",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛgam",
+              "parts": [
+                "mṛgam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "deer",
+              "confidence": "high"
+            },
+            {
+              "form": "kāñcanam",
+              "parts": [
+                "kāñcanam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "golden",
+              "confidence": "high"
+            },
+            {
+              "form": "vaidehīharaṇam",
+              "parts": [
+                "vaidehī",
+                "haraṇam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the carrying off of Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭāyumaraṇam",
+              "parts": [
+                "jaṭāyu",
+                "maraṇam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the death of Jaṭāyu",
+              "confidence": "high"
+            },
+            {
+              "form": "sugrīvasambhāṣaṇam",
+              "parts": [
+                "sugrīva",
+                "sambhāṣaṇam"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the talk with Sugrīva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vālīnirdalanaṃ samudrataraṇaṃ laṅkāpurīdāhanaṃ paścādrāvaṇakumbhakarṇahananametaddhi rāmāyaṇam",
+          "easy": "vālī-nirdalanaṃ samudra-taraṇaṃ laṅkā-purī-dāhanaṃ paścād-rāvaṇa-kumbhakarṇa-hanana-metaddhi rāmāyaṇam",
+          "words": [
+            {
+              "form": "vālīnirdalanam",
+              "parts": [
+                "vālī",
+                "nirdalanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the striking down of Vālī",
+              "confidence": "high"
+            },
+            {
+              "form": "samudrataraṇam",
+              "parts": [
+                "samudra",
+                "taraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the crossing of the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "laṅkāpurīdāhanam",
+              "parts": [
+                "laṅkā",
+                "purī",
+                "dāhanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "the burning of the city of Laṅkā",
+              "confidence": "high"
+            },
+            {
+              "form": "paścāt",
+              "parts": [
+                "paścāt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "rāvaṇakumbhakarṇahananam",
+              "parts": [
+                "rāvaṇa",
+                "kumbhakarṇa",
+                "hananam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before r becomes d",
+              "meaning": "the killing of Rāvaṇa and Kumbhakarṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + h becomes ddh",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmāyaṇam",
+              "parts": [
+                "rāmāyaṇam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the Rāmāyaṇa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "First Rāma goes to the forest of penance, and the golden deer is killed. Sītā is carried off, Jaṭāyu dies, and Rāma speaks with Sugrīva. Vālī is struck down, the ocean is crossed, and the city of Laṅkā is burned. Then Rāvaṇa and Kumbhakarṇa are killed. This is the Rāmāyaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

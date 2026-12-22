@@ -1,5 +1,7 @@
 import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
+import { versesOf, type Outline } from './chapters'
 import { t } from './labels'
+import { findWords } from './late-words'
 
 export interface Section {
   id: string
@@ -19,17 +21,22 @@ export interface Text extends TextInfo {
 
 const infos = import.meta.glob<TextInfo>('../../content/texts/*/text.json', { eager: true, import: 'default' })
 const parts = import.meta.glob<Part>(
-  ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json'],
-  { eager: true, import: 'default' },
+  ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json', '!../../content/texts/*/*-chapter.json'],
+  { eager: true, import: 'default', query: '?opening' },
 )
+
+const outlines = import.meta.glob<Outline>('../../content/texts/*/*-chapter.json', { eager: true, import: 'default', query: '?outline' })
+const chapters = import.meta.glob<Part>('../../content/texts/*/*-chapter.json', { import: 'default' })
 
 /** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
 export const texts: Text[] = Object.entries(infos)
   .map(([path, info]) => {
     const folder = path.slice(0, path.lastIndexOf('/') + 1)
     const sections: Section[] = []
-    for (const file of Object.keys(parts).filter((name) => name.startsWith(folder)).sort()) {
-      const part = parts[file]!
+    for (const file of [...Object.keys(parts), ...Object.keys(outlines)].filter((name) => name.startsWith(folder)).sort()) {
+      const outline = outlines[file]
+      const part = outline ? { ...outline, verses: versesOf(outline, chapters[file]!) } : parts[file]!
+      if (!outline) part.verses.forEach(findWords)
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
       else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })
@@ -37,6 +44,10 @@ export const texts: Text[] = Object.entries(infos)
     return { ...info, name: info.title, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
   })
   .sort((a, b) => a.order - b.order)
+
+/** The number of the song that starts with this verse. */
+export const songStarting = ({ verses }: Section, verse: Verse): number | undefined =>
+  verse.song !== verses[verses.indexOf(verse) - 1]?.song ? verse.song : undefined
 
 export const findText = (id: string | undefined): Text | undefined => texts.find((text) => text.id === id)
 
@@ -62,6 +73,7 @@ const nameOfWord = new Map<Word, Name>()
 const textOfName = new Map<Name, string>()
 for (const text of texts) {
   const list = namesOf(text.id)
+  if (!list.length) continue // Also keeps the words that come late from being fetched before the first page is drawn.
   for (const name of list) textOfName.set(name, text.id)
   for (const verse of text.verses)
     for (const line of verse.lines)
@@ -93,8 +105,14 @@ export async function commentaryOn(name: Name): Promise<Commentary> {
   }
 }
 
+/** The number of a verse. In a book of chapters it is "2.47", because each chapter counts from 1. */
+const numberIn = (verse: Verse, section: Section): string => {
+  const chapter = /^chapter-(\d+)$/.exec(section.id)?.[1]
+  return chapter ? `${chapter}.${verse.number}` : `${verse.number}`
+}
+
 /** "Verse 7", or the section title for a verse with no number. */
-export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${verse.number}` : section.title)
+export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${numberIn(verse, section)}` : section.title)
 
 const ISSUES = 'https://github.com/pikulsomesh/shloka-path/issues/new'
 

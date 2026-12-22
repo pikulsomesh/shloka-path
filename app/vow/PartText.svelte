@@ -34,7 +34,7 @@
 </script>
 
 <div class="page">
-  <div class="bar"><a href={close}>Close</a><span>{heading}</span><span class="tools"><ScriptButton /><DisplayButton /></span></div>
+  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><ScriptButton /><DisplayButton /></span></div>
   <h1>{text.title}</h1>
   {#if unreviewed}<p class="quiet"><a class="unreviewed" href="#/help/unreviewed">Unreviewed</a> The word breaks are not checked by a person yet.</p>{/if}
   {#each sections as { section, verses: these } (section.id)}
@@ -56,7 +56,7 @@
 <style>
   .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); text-align: center; color: var(--muted); }
-  .bar a { min-width: 2.75rem; line-height: 2.75rem; }
+  .bar a { padding: 0 0.8rem; }
   .tools { display: flex; }
   h2 { margin: 2.5rem 0 0.5rem; }
   article { padding: 0.75rem 0; }

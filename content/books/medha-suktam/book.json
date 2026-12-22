@@ -1,0 +1,28 @@
+{
+  "id": "medha-suktam",
+  "title": "Medhā Sūkta",
+  "about": "The Vedic prayer for understanding and a good memory",
+  "order": 63,
+  "source": "The Taittirīya Āraṇyaka, edited by Rājendralāla Mitra, Calcutta 1872, scan on the Internet Archive",
+  "licence": "Public domain",
+  "edition": "Taittirīya Āraṇyaka 10.39 to 10.42, of the Kṛṣṇa Yajurveda. The text and its tone marks are from the edition by Rājendralāla Mitra, with Sāyaṇa’s commentary, Bibliotheca Indica, Calcutta 1872.",
+  "gaps": [
+    "The words and the tone marks were read by Claude from a scan of the printed book. No person has checked them.",
+    "The prayer “mayi medhām”, which many people recite at the end, is not in this part of the edition and is not here.",
+    "Some words differ from what many people recite, for example “juṣamāṇā duruktān” in verse 1, where others say “nudamānā duruktān”.",
+    "The numbers are this app’s own.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "text",
+      "title": "The whole hymn",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda, five verses, with tone marks.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "section": "aranya",
+  "title": "Araṇyakāṇḍa",
+  "verses": [
+    {
+      "id": "nama-ramayanam-aranya-1",
+      "section": "aranya",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "daṇḍakāvanajanapāvana rāma duṣṭavirādhavināśana rāma",
+          "easy": "daṇḍakā-vana-jana-pāvana rāma duṣṭa-virādha-vināśana rāma",
+          "words": [
+            {
+              "form": "daṇḍakāvanajanapāvana",
+              "parts": [
+                "daṇḍakā",
+                "vana",
+                "jana",
+                "pāvana"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who made the people of the Daṇḍaka forest pure",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣṭavirādhavināśana",
+              "parts": [
+                "duṣṭa",
+                "virādha",
+                "vināśana"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who destroyed the wicked Virādha",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śarabhaṅgasutīkṣṇārcita rāma agastyānugrahavardhita rāma",
+          "easy": "śarabhaṅga-sutīkṣ-ṇārcita rāma agastyā-nugraha-vardhita rāma",
+          "words": [
+            {
+              "form": "śarabhaṅgasutīkṣṇārcita",
+              "parts": [
+                "śarabhaṅga",
+                "sutīkṣṇa",
+                "arcita"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "worshipped by Śarabhaṅga and Sutīkṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "agastyānugrahavardhita",
+              "parts": [
+                "agastya",
+                "anugraha",
+                "vardhita"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "made stronger by Agastya's favour",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who made the people of the Daṇḍaka forest pure. O Rāma, who destroyed the wicked Virādha. O Rāma, worshipped by Śarabhaṅga and Sutīkṣṇa. O Rāma, made stronger by Agastya's favour.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-aranya-2",
+      "section": "aranya",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "gṛdhrādhipasaṃsevita rāma pañcavaṭītaṭasusthita rāma",
+          "easy": "gṛdhrādhipa-saṃsevita rāma pañcavaṭī-taṭa-susthita rāma",
+          "words": [
+            {
+              "form": "gṛdhrādhipasaṃsevita",
+              "parts": [
+                "gṛdhra",
+                "adhipa",
+                "saṃsevita"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "served by the king of the vultures",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcavaṭītaṭasusthita",
+              "parts": [
+                "pañcavaṭī",
+                "taṭa",
+                "su",
+                "sthita"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who settled on the bank at Pañcavaṭī",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śūrpaṇakhārtividhāyaka rāma kharadūṣaṇamukhasūdaka rāma",
+          "easy": "śūrpa-ṇakhārti-vidhāyaka rāma khara-dūṣaṇa-mukha-sūdaka rāma",
+          "words": [
+            {
+              "form": "śūrpaṇakhārtividhāyaka",
+              "parts": [
+                "śūrpaṇakhā",
+                "ārti",
+                "vidhāyaka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "who brought pain to Śūrpaṇakhā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kharadūṣaṇamukhasūdaka",
+              "parts": [
+                "khara",
+                "dūṣaṇa",
+                "mukha",
+                "sūdaka"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who killed Khara, Dūṣaṇa and the others",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, served by the king of the vultures. O Rāma, who settled on the bank at Pañcavaṭī. O Rāma, who brought pain to Śūrpaṇakhā. O Rāma, who killed Khara, Dūṣaṇa and the others.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-aranya-3",
+      "section": "aranya",
+      "number": 3,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "sītāpriyahariṇānuga rāma mārīcārtikṛtāśuga rāma",
+          "easy": "sītā-priya-hariṇā-nuga rāma mārīcārti-kṛtāśuga rāma",
+          "words": [
+            {
+              "form": "sītāpriyahariṇānuga",
+              "parts": [
+                "sītā",
+                "priya",
+                "hariṇa",
+                "anuga"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who followed the deer that Sītā loved",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "mārīcārtikṛtāśuga",
+              "parts": [
+                "mārīca",
+                "ārti",
+                "kṛta",
+                "āśuga"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose arrow brought pain to Mārīca",
+              "confidence": "medium",
+              "note": "The middle of the word can also be divided as ārti+kṛt, \"that causes pain\"."
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vinaṣṭasītānveṣaka rāma gṛdhrādhipagatidāyaka rāma",
+          "easy": "vinaṣṭa-sītān-veṣaka rāma gṛdhrādhipa-gati-dāyaka rāma",
+          "words": [
+            {
+              "form": "vinaṣṭasītānveṣaka",
+              "parts": [
+                "vinaṣṭa",
+                "sītā",
+                "anveṣaka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "who searched for the lost Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "gṛdhrādhipagatidāyaka",
+              "parts": [
+                "gṛdhra",
+                "adhipa",
+                "gati",
+                "dāyaka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who gave the king of the vultures the good way",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who followed the deer that Sītā loved. O Rāma, whose arrow brought pain to Mārīca. O Rāma, who searched for the lost Sītā. O Rāma, who gave the king of the vultures the good way.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-aranya-4",
+      "section": "aranya",
+      "number": 4,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "śabarīdattaphalāśana rāma kabandhabāhucchedana rāma",
+          "easy": "śabarī-datta-phalāśana rāma kabandha-bāhuc-chedana rāma",
+          "words": [
+            {
+              "form": "śabarīdattaphalāśana",
+              "parts": [
+                "śabarī",
+                "datta",
+                "phala",
+                "aśana"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who ate the fruit that Śabarī gave",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kabandhabāhucchedana",
+              "parts": [
+                "kabandha",
+                "bāhu",
+                "chedana"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "who cut off Kabandha's arms",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": [
+                "rājā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "king",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "sītā",
+              "parts": [
+                "sītā"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who ate the fruit that Śabarī gave. O Rāma, who cut off Kabandha's arms. Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

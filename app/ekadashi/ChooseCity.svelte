@@ -24,6 +24,5 @@
 </p>
 
 <style>
-  .back { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
 </style>

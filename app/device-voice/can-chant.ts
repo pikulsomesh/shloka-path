@@ -1,0 +1,11 @@
+import filed from '../../content/library.json'
+import type { TextLanguage } from '../../content/types'
+
+/** Vedic texts are sung with tones, which the voice does not know. Chanting without them would teach a mistake. */
+const VEDIC = ['suktams', 'upanishads']
+
+/** Whether the voice may chant a book. The id is the one that the Library uses, such as "book/mahabharata". */
+export function canChant(id: string, language: TextLanguage | undefined): boolean {
+  const entry = (filed as Record<string, { kind?: string }>)[id]
+  return language === 'sa' && !VEDIC.includes(entry?.kind ?? '')
+}

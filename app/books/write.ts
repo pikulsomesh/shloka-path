@@ -1,9 +1,10 @@
 import { showIn } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
+import { writeAwadhi } from '../lib/awadhi'
 
 /** Converters for languages other than Sanskrit: from the letters of the book's files to a script the reader chose. */
 type Converter = (line: string, script: Script) => string
-const converters: Record<string, Converter> = {}
+const converters: Record<string, Converter> = { awa: writeAwadhi }
 
 /** Lets a language bring its own rules, such as Odia from app/lib/odia.ts. Without one, its lines stay as written. */
 export function addLanguage(language: string, convert: Converter): void {
