@@ -85,3 +85,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
 | 2026-12-21 | Seven more Indian scripts are written from the Roman text by rule, following ordinary print in each. Tamil uses raised numbers for missing sounds | One stored text cannot disagree with itself, and learners read what they know from books. The rules and what is lost are in `docs/scripts.md` |
 | 2026-12-21 | The font of a script is downloaded and saved only when the script is chosen | Nobody needs more than one of the seven |
+| 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
+| 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
+| 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |

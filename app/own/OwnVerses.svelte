@@ -3,6 +3,7 @@
   import type { Word } from '../../content/types'
   import type { Scheme } from '../../tools/newtext/script'
   import Choice from '../lib/Choice.svelte'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -97,6 +98,7 @@
       {#each reading.notes as note, i (i)}<p class="note">{note}</p>{/each}
       <div class="view">
         <Choice label="View" hideLabel options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} bind:value={view} />
+        <ScriptButton />
       </div>
       {#if view === 'easy'}<MarksKey />{/if}
       {#each reading.verses as own (own.verse.id)}
@@ -144,7 +146,7 @@
   }
   .private { color: var(--muted); }
   .note { padding-left: 0.75rem; border-left: 3px solid var(--accent); }
-  .view { margin-top: 1rem; }
+  .view { display: flex; align-items: center; justify-content: space-between; margin-top: 1rem; }
   button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   ul { list-style: none; margin: 0.5rem 0; padding: 0; }
   li a { display: block; padding: 0.5rem 0; font: 1.2rem/1.5 var(--script), var(--verse), var(--deva); overflow-wrap: anywhere; }
