@@ -10,6 +10,8 @@
   import { chapterName } from './names'
   import { placeIn } from './place'
   import type { BookIndex, IndexedChapter } from './types'
+  import { sayAbout, sayName, sayNote } from './words'
+  import { language, t } from '../lib/labels'
 
   let { book, opened }: { book: BookEntry; opened?: string } = $props()
 
@@ -55,13 +57,13 @@
   }
 
   /** Verses added up for a division, such as "82 chapters". */
-  const count = (n: number) => (n === 1 ? '1 chapter' : `${n} chapters`)
+  const count = (n: number) => (n === 1 ? t('1 chapter') : t`${n} chapters`)
 </script>
 
-{#if book.division}<p class="back"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
-<h1>{book.title}</h1>
+{#if book.division}<p class="back"><a href="#/book/{book.id}">{index ? sayName(index.title) : 'The whole book'}</a></p>{/if}
+<h1>{sayName(book.title)}</h1>
 <LanguageTag language={book.language} />
-<p>{book.about}.</p>
+<p>{book.about}{language() === 'en' ? '.' : '।'}</p>
 
 {#if failed}
   <p role="alert">The book could not be loaded. Check your connection. <button type="button" onclick={open}>Try again</button></p>
@@ -76,21 +78,21 @@
     {/if}
     <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
   </p>
-  <p class="quiet">{#if book.chapters > 1}{count(book.chapters)},{' '}{/if}{verses.toLocaleString('en')} verses. {index.state ?? (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise. No person has checked the text or the meanings yet.' : `The ${textLanguages[book.language]} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.`)}</p>
+  <p class="quiet">{#if book.chapters > 1}{count(book.chapters)},{' '}{/if}{verses.toLocaleString('en')} verses. {index.state ? sayAbout(index.state) : (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise. No person has checked the text or the meanings yet.' : `The ${t(textLanguages[book.language])} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.`)}</p>
 
   {#each book.chapters > 1 ? divisions : [] as division (division.id)}
     <details bind:open={shown[division.id]}>
-      <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
+      <summary><h2>{sayName(division.title)}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
-      {#if division.note}<p class="quiet">{division.note}</p>{/if}
+      {#if division.note}<p class="quiet">{sayNote(division.note)}</p>{/if}
       {#each sections(division.chapters) as { name, chapters } (chapters[0]!.id)}
-      {#if name}<h3>{name}</h3>{/if}
+      {#if name}<h3>{sayName(name)}</h3>{/if}
       <ol class={{ numbers: chapters.every((chapter) => !chapter.name && !chapter.title && !detailedAt(chapter) && !chapter.meanings) }}>
         {#each chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
-              {#if chapter.name}<span>{chapter.name}</span>{:else}<span class="n">{chapter.id}</span>{/if}{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
-              {#if detailedAt(chapter) || chapter.meanings}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
+              {#if chapter.name}<span>{sayName(chapter.name)}</span>{:else}<span class="n">{chapter.id}</span>{/if}{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : undefined}>{sayName(chapter.title)}</span>{/if}
+              {#if detailedAt(chapter) || chapter.meanings}<span class="tag">{chapter.detailedPart ? `Word breaks: ${t(chapter.detailedPart)}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>
@@ -107,12 +109,12 @@
   <Keep book={book.id} division={book.division} bytes={book.bytes} bind:changes />
 
   <h2>About this text</h2>
-  <p>{index.edition}</p>
+  <p>{sayAbout(index.edition)}</p>
   {#if index.gaps.length > 0}
-    <ul class="gaps">{#each index.gaps as gap (gap)}<li>{gap}</li>{/each}</ul>
+    <ul class="gaps">{#each index.gaps as gap (gap)}<li>{sayAbout(gap)}</li>{/each}</ul>
   {/if}
   {#if missing > 0}<p>Chapters marked “Note” say at the top what is missing or uncertain.</p>{/if}
-  <p>Source: {index.source}. Licence: {index.licence}.</p>
+  <p>Source: {sayAbout(index.source)}. Licence: {sayAbout(index.licence)}.</p>
 {/if}
 
 <style>
