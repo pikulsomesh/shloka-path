@@ -65,7 +65,8 @@ test('Back returns to the place the learner had reached', async ({ page }) => {
     await page.locator('#vsn-names-6').evaluate((verse) => window.scrollBy(0, verse.getBoundingClientRect().top - 100))
     await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-6')
     const before = await topOf(page, 'vsn-names-6') // Safari scrolls by whole pixels, so this can be 101.
-    await page.getByRole('link', { name: 'Settings' }).click()
+    // Pressed without scrolling up to it first: on a slow machine the top of the page would become the place reached.
+    await page.getByRole('link', { name: 'Settings' }).evaluate((link: HTMLElement) => link.click())
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
     await page.goBack()
     // Verses above are measured again, and their fractions of a pixel can round the other way.

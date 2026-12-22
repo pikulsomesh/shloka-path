@@ -174,6 +174,7 @@ for (const anchoring of ['auto', 'none']) {
 }
 
 test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {
+  test.slow() // Sixty presses took 21 to 25 seconds in Safari's engine on GitHub, close to the limit of 30.
   await open(page, 'read/vsn-names-1', upright[2])
   await page.locator('#vsn-names-1 .word').first().focus()
   for (let i = 0; i < 60; i++) {
