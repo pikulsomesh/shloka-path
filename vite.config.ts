@@ -23,6 +23,14 @@ export default defineConfig({
     assetsInlineLimit: 0,
     rolldownOptions: {
       output: {
+        codeSplitting: {
+          groups: [
+            // What every visit starts with is one file. Dozens of small ones would hold up the first page.
+            { name: 'app', tags: ['$initial'] },
+            // A text is fetched whole, but for the chapters of a long one, which are files of their own.
+            { name: (id) => /content\/texts\/([\w-]+)\/\d[\w-]*(?<!-chapter)\.json$/.exec(id)?.[1]?.replace(/^/, 'text-') ?? null },
+          ],
+        },
         // tools/build-sw.mjs knows the translations and the long books by these names.
         assetFileNames: ({ originalFileNames: [file = ''] }) => {
           const [, own] = /content\/labels\/(\w+)\.json$/.exec(file) ?? []

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { tick, type Snippet } from 'svelte'
+  import { PAGE_SHOWN } from './route'
   import { t } from './labels'
   import LanguageTag from './LanguageTag.svelte'
   import { shelves, usedLast } from './shelves.svelte'
@@ -34,7 +35,7 @@
       title?.focus({ preventScroll: true })
     }
     if (event.currentTarget.hash === location.hash) void begin()
-    else addEventListener('hashchange', begin, { once: true })
+    else addEventListener(PAGE_SHOWN, begin, { once: true }) // Its words may have to be fetched first.
   }
 </script>
 

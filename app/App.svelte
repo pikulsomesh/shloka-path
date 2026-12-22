@@ -9,7 +9,7 @@
   import { bars, fetchPage, fetchPages, pageAt, pluginPages } from './lib/plugins'
   import { findText, textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
-  import { parseRoute } from './lib/route'
+  import { PAGE_SHOWN, parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
   import AccountButton from './sync/AccountButton.svelte'
@@ -113,12 +113,15 @@
     if (route.page === before) {
       // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
       if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
-      return tick().then(nameWindow)
+      await tick()
+      nameWindow()
+      return void dispatchEvent(new Event(PAGE_SHOWN))
     }
     window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
     nameWindow()
     main.focus({ preventScroll: true })
+    dispatchEvent(new Event(PAGE_SHOWN))
   }
 
   /** Goes to the search field from any page that shows the menu. */
