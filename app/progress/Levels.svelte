@@ -19,7 +19,7 @@
 {#if next}
   <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {shortTitleOf(next.verse)}</a></p>
 {/if}
-<Shelf fold="All texts" open={text} href={({ id }) => `#/practise/text/${id}`} />
+<Shelf folded open={text} href={({ id }) => `#/practise/text/${id}`} />
 
 {#key text}
   <section aria-label={text.title}>

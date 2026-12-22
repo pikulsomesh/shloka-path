@@ -147,7 +147,7 @@
     </section>
 
     <section class="choices" aria-label="Choices">
-      <Shelf fold="All texts" open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
+      <Shelf folded open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
       <div>
         <label class="tick">
           <input type="checkbox" checked={choices.meanings} onchange={(event) => session.showMeanings(event.currentTarget.checked)} />

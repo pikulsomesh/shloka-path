@@ -41,7 +41,7 @@
 {/if}
 
 {#if text}
-<Shelf fold="All texts" open={text} href={({ id }) => `#/by-heart/text/${id}`} />
+<Shelf folded open={text} href={({ id }) => `#/by-heart/text/${id}`} />
 {#key text}
 <section aria-label={text.title}>
 {#each levels as level (level.id)}

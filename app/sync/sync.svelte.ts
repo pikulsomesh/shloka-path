@@ -60,7 +60,7 @@ function explain(error: unknown): string {
 /** Before anyone is signed in, nothing is synced or tried again later. */
 function explainSignIn(error: unknown): string {
   if (codeOf(error) === 'auth/popup-blocked') return explain(error)
-  return 'Signing in did not work. Your progress is saved on this device. Check the connection, and any blocker of ads or trackers, then try again.'
+  return t('Signing in did not work. Your progress is saved on this device. Check the connection, and any blocker of ads or trackers, then try again.')
 }
 
 /** Signing in worked, but the first sync did not. */

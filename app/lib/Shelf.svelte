@@ -7,8 +7,8 @@
 
   interface Props {
     href: (text: Text) => string
-    /** Folds the shelves away under these words. Without them, the shelves lie open. */
-    fold?: string
+    /** Folds the shelves away under “All texts”. Otherwise they lie open. */
+    folded?: boolean
     /** The text on the page now. */
     open?: Text
     /** A few words beside a text, such as how much of it was learned. */
@@ -16,7 +16,7 @@
     /** Something after the last shelf. */
     children?: Snippet
   }
-  let { href, fold, open, note, children }: Props = $props()
+  let { href, folded, open, note, children }: Props = $props()
 
   const id = $props.id()
   const last = $derived(usedLast(open))
@@ -62,9 +62,9 @@
   {@render children?.()}
 {/snippet}
 
-{#if fold}
+{#if folded}
   <details bind:open={unfolded}>
-    <summary>{fold}</summary>
+    <summary>All texts</summary>
     {#if unfolded}{@render all()}{/if}
   </details>
 {:else}
