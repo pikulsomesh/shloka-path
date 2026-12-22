@@ -3,9 +3,10 @@
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
-  import { nameOf } from '../lib/text'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
+  import SecondLine from './SecondLine.svelte'
+  import WordList from './WordList.svelte'
 
   interface Props {
     verse: Verse
@@ -20,31 +21,21 @@
 
 <article id={verse.id} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
-    <h3 id="{verse.id}-title">{title}</h3>
+    <h3 id="{verse.id}-title"><a href="#/verse/{verse.id}">{title}</a></h3>
     {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 
-  <div>
-  {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
-  {#if settings.view === 'meaning'}
-    <ul class="names">
+  <div class="text">
+    {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
+    {#if settings.view === 'meaning'}
+      <WordList {verse} {onpick} />
+    {:else}
       {#each verse.lines as line, i (i)}
-        {#each line.words as word, k (k)}
-          <li>
-            <button type="button" onclick={() => onpick(i, [word])}>
-              <span class="sanskrit" lang="sa">{word.parts.map((part) => show(part)).join(' + ')}</span>
-              <span class="meaning">{nameOf(word)?.meaning ?? word.meaning ?? ''}</span>
-            </button>
-          </li>
-        {/each}
+        <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
+        <SecondLine {line} view={settings.view} />
       {/each}
-    </ul>
-  {:else}
-    {#each verse.lines as line, i (i)}
-      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
-    {/each}
-  {/if}
+    {/if}
   </div>
   {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
   {#if verse.commentary}
@@ -58,21 +49,17 @@
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   .beside { display: inline-flex; align-self: center; margin-left: auto; }
   h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
+  h3 a { position: relative; color: inherit; }
+  /* The number is small, so the area around it can be tapped too. */
+  h3 a::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
   .sanskrit { font-family: var(--script); }
-  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
-  @media (hover: hover) {
-    .names button:hover { background: var(--accent-wash); }
-  }
   .speaker { color: var(--muted); }
-  .names { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
-  .names button { display: block; width: 100%; padding: 0.5rem 0; }
-  .names .sanskrit { display: block; font-size: calc(1.25rem * var(--scale)); line-height: 1.45; }
   .meaning { display: block; color: var(--muted); }
   /* A tablet held upright shows the meaning beside the verse, whose quarters then each have a row of their own. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) and (max-width: 67.99rem) {
-    article:has(> .meaning):has(> div > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
+    article:has(> .meaning):has(> .text > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
     article > :global(*) { grid-column: 1 / -1; }
-    article > div:not(:last-child) { grid-column: 1; }
+    article > .text { grid-column: 1; }
     article > .meaning { grid-column: 2; margin: 0.6rem 0 0; }
   }
 </style>

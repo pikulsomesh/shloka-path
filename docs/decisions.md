@@ -83,3 +83,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
+| 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
+| 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
+| 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
+| 2026-12-22 | A tablet layout applies to touch windows at least 46rem wide and 30rem high, in CSS only | An iPad sharing its screen should look like a phone, whatever the device is called. Sizes are in docs/devices/tablets.md |
+| 2026-12-22 | On a tablet the menu is at the bottom when upright and at the left edge when sideways, and Play on Listen stays at the bottom | Two hands hold a tablet by its lower corners and sides, and the top is out of reach |
+| 2026-12-22 | Listen shows meanings at first on tablets and computers, and hides them at first on phones | There is room beside the verse, and a choice already saved is kept |

@@ -47,9 +47,10 @@
   })
 
   // Before the page is drawn, so that whoever waits for the typefaces waits for this one too.
-  $effect.pre(() => useScriptFont(settings.script))
+  const inUse = $derived([settings.script, settings.second].filter((script) => script !== 'none'))
+  $effect.pre(() => inUse.forEach(useScriptFont))
   $effect(() => {
-    if (offline === 'ready') saveScriptFont(settings.script)
+    if (offline === 'ready') inUse.forEach(saveScriptFont)
   })
 
   const appTitle = document.title
@@ -181,7 +182,7 @@
     .bar { inset: auto 0 0; }
   }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
-     docs/tablets.md says why these widths. */
+     docs/devices/tablets.md says why these widths. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
     nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }

@@ -120,7 +120,7 @@ test('a word opens from the keyboard', async ({ page }) => {
 test('contents lead to a section and to every tenth verse', async ({ page }) => {
   await page.goto('./#/read')
   await page.getByText('Contents', { exact: true }).click()
-  await page.getByRole('link', { name: 'Verse 41', exact: true }).click()
+  await page.getByRole('link', { name: 'Go to verse 41', exact: true }).click()
   await expect(page.locator('#vsn-names-41')).toBeInViewport()
 })
 

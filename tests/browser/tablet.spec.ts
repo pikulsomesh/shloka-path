@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 
-// The layout follows the window, not the name of the device, so a few sizes stand for all tablets. docs/tablets.md lists them.
+// The layout follows the window, not the name of the device, so a few sizes stand for all tablets. docs/devices/tablets.md lists them.
 test.use({ viewport: { width: 820, height: 1180 }, hasTouch: true })
 test.beforeEach(({ browserName }, { project }) => {
   test.skip(browserName === 'firefox' || !project.use.isMobile, 'Only the browsers that can play the part of a touch screen')
@@ -8,7 +8,7 @@ test.beforeEach(({ browserName }, { project }) => {
 
 const upright = [[744, 1133], [800, 1280], [820, 1180], [1032, 1376]] as const
 const sideways = [[1133, 744], [1180, 700], [1280, 670], [1480, 800]] as const
-const pages = ['today', 'read', 'listen', 'practise', 'practise/vsn-names-7', 'ekadashi', 'ekadashi/read', 'settings']
+const pages = ['today', 'read', 'listen', 'verse/vsn-names-7', 'practise', 'practise/vsn-names-7', 'ekadashi', 'ekadashi/read', 'settings']
 
 async function open(page: Page, name: string, [width, height]: readonly [number, number]) {
   await page.setViewportSize({ width, height })
@@ -51,6 +51,14 @@ test('the meaning is beside the verse on an upright tablet', async ({ page }) =>
     const meaning = await boxOf(page, 'article > .meaning')
     expect(meaning.x, `${size}`).toBeGreaterThanOrEqual(verse.x + verse.width)
     expect(Math.abs(meaning.y - verse.y)).toBeLessThan(30)
+  }
+})
+
+test('one verse has its words and meanings beside it', async ({ page }) => {
+  for (const size of [...upright, ...sideways]) {
+    await open(page, 'verse/vsn-names-7', size)
+    const verse = await boxOf(page, '.verse')
+    expect((await page.getByRole('heading', { name: 'Word by word' }).boundingBox())!.x, `${size}`).toBeGreaterThan(verse.x + verse.width)
   }
 })
 
