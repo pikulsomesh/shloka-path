@@ -7,7 +7,7 @@ the Firebase emulator by itself.
 
 | Syncs | Stays on the device |
 |---|---|
-| Lessons, reviews, full readings, reciting by heart, finished japa rounds | Unfinished japa rounds and the chosen name |
+| Lessons, reviews, full readings, reciting by heart, finished japa rounds | Unfinished japa rounds and the chosen name, and the verse and minutes chosen for quiet sitting |
 | Favourites, and finished lessons on sounds and letters | Private notes on verses |
 | Playlists, and where listening stopped in each text | Speed, repeats, pauses and what was last chosen in Listen |
 | Reading place, Ekadashi reading place and view, Smarta or Vaishnava | Verses the learner pasted |

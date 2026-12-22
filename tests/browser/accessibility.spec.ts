@@ -17,6 +17,7 @@ const pages = [
   'my-verses',
   'japa',
   'japa/count',
+  'japa/sit',
   'saved',
   'settings',
   'status',
