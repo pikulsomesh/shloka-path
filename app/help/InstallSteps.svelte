@@ -28,7 +28,6 @@
       steps: [
         'In Chrome or Edge, click the install button at the right end of the address bar.',
         'In Safari on a Mac, open the File menu and choose Add to Dock.',
-        'In Firefox on Windows, click the web apps button in the address bar. Firefox on a Mac or Linux cannot install apps yet, so use Chrome or Edge there, or keep a bookmark.',
       ],
     },
   ]

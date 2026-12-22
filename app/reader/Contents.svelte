@@ -24,7 +24,7 @@
         {#if jumps(section).length > 0}
           <ul class="jumps" aria-label="Verses in {section.title}">
             {#each jumps(section) as verse (verse.id)}
-              <li><a href="#/read/{verse.id}" aria-label="Verse {verse.number}">{verse.number}</a></li>
+              <li><a href="#/read/{verse.id}" aria-label="Go to verse {verse.number}">{verse.number}</a></li>
             {/each}
           </ul>
         {/if}

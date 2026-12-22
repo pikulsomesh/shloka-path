@@ -67,6 +67,15 @@ for (const address of ['read/vsn-names-7', 'ekadashi/read']) {
   })
 }
 
+test('the arrow keys open the next and previous verse on the page for one verse', async ({ page }) => {
+  await page.goto('./#/verse/vsn-names-7')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 7')
+  await page.keyboard.press('ArrowRight')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 8')
+  await page.keyboard.press('ArrowLeft')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 7')
+})
+
 test('the arrow keys still choose the view when the choice has the focus', async ({ page }) => {
   await page.goto('./#/read/vsn-names-7')
   await page.getByRole('radio', { name: 'Easy to say' }).focus()

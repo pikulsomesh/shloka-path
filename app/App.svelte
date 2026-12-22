@@ -56,9 +56,10 @@
   })
 
   // Before the page is drawn, so that whoever waits for the typefaces waits for this one too.
-  $effect.pre(() => useScriptFont(settings.script))
+  const inUse = $derived([settings.script, settings.second].filter((script) => script !== 'none'))
+  $effect.pre(() => inUse.forEach(useScriptFont))
   $effect(() => {
-    if (offline === 'ready') saveScriptFont(settings.script)
+    if (offline === 'ready') inUse.forEach(saveScriptFont)
   })
 
   const appTitle = document.title

@@ -28,15 +28,16 @@
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
 
-:root[data-script='devanagari'] { --script: var(--deva); }
-:root[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Nirmala UI', 'Noto Serif Bengali', serif; }
-:root[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
-:root[data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
-:root[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
-:root[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+[data-script='roman'] { --script: var(--verse); }
+[data-script='devanagari'] { --script: var(--deva); }
+[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Nirmala UI', 'Noto Serif Bengali', serif; }
+[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
+[data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
+[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
+[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
-:root[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
-:root[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }
+[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
+[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }
 
 @media (min-width: 68rem) {
   :root { --page: 72rem; }
