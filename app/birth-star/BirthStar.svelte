@@ -224,7 +224,7 @@
   <p>
     27 stars with four quarters make 108, one for each of the 107 verses of names and the vanamālī verse after them. This is a popular
     custom. It is not in the Mahābhārata, and nothing about your life is predicted here.
-    <a href="https://hindutone.com/pooja-slokas-and-mantras/vishnu-sahasranama-the-sacred-thousand-names-of-lord-vishnu-and-nakshatra-based-chanting/">Where we found it</a>.
+    <a class="within" href="https://hindutone.com/pooja-slokas-and-mantras/vishnu-sahasranama-the-sacred-thousand-names-of-lord-vishnu-and-nakshatra-based-chanting/">Where we found it</a>.
     Some books number the verses differently.
   </p>
 </details>

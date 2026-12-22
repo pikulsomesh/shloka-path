@@ -98,7 +98,7 @@
     <button type="button" class="progress-button main" onclick={() => show('say')}>Try again</button>
     <a class="progress-button" href={nextPage}>Go on</a>
   </div>
-  <p><a href="#/verse/{to.id}">Open {titleOf(to)}</a></p>
+  <p><a class="go" href="#/verse/{to.id}">Open {titleOf(to)}</a></p>
 {/if}
 {#if view === 'easy'}<Unreviewed verse={from.review.breaks === 'unreviewed' ? from : to} />{/if}
 

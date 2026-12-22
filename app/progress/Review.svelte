@@ -26,7 +26,7 @@
   {#if now.easy.includes('-')}<Unreviewed verse={now.verse} />{/if}
   <p class="muted">Say it aloud in pieces, then whole, then in its line.</p>
   <div class="line"><SanskritLine line={now.text} view="printed" metre={now.verse.metre} point={now.at} /></div>
-  <p><a href="#/practise/{now.verse.id}">{titleOf(now.verse)}</a></p>
+  <p><a class="go" href="#/practise/{now.verse.id}">{titleOf(now.verse)}</a></p>
   {#key now.key}<Rate save={(rating) => rate(now.key, rating)} />{/key}
 {:else}
   <p role="status">{reviewed > 0 ? 'That is every word due today.' : 'No words are due today.'}</p>

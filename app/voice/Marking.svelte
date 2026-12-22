@@ -140,8 +140,8 @@
   </div>
 {/if}
 <p class="message" role="status">{message}</p>
-{#if saved}<p><a href="#/listen/{verse.id}">Hear it in Listen</a></p>{/if}
-<p><a href="#/voice">Your voices</a></p>
+{#if saved}<p><a class="go" href="#/listen/{verse.id}">Hear it in Listen</a></p>{/if}
+<p><a class="go" href="#/voice">Your voices</a></p>
 
 <style>
   .back { margin: 0; }

@@ -14,7 +14,7 @@
 </script>
 
 {#if text && items.length}
-  <section class="card" aria-labelledby="listen-card">
+  <section class="card opens" aria-labelledby="listen-card">
     <h2 id="listen-card"><a href="#/listen">Listen</a></h2>
     <p>
       {#if at}{at.verse.section}, {at.verse.label}{:else}{text.title}, from beginning to end{/if}
@@ -26,7 +26,9 @@
 <style>
   h2 { margin: 0; }
   a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; color: inherit; }
+  /* The card opens Listen. This button lies on top of it. */
   button {
+    position: relative;
     min-width: 7rem;
     min-height: 2.75rem;
     padding: 0 1.25rem;

@@ -45,7 +45,7 @@
 
 <p><a class="back" href="#/ekadashi">Ekadashi days</a></p>
 <h1>Festival days</h1>
-<p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="city">Dates for {city.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
   <p class="quiet">The clock on this device is not on {city.name} time. If you are in another city, choose it to get the right days.</p>
 {/if}
@@ -92,13 +92,11 @@
     from 2020 to 2030. We do not give Śrī Jayantī by the star Rohiṇī, because temples follow different rules for it.
   </p>
   <p>The descriptions and the choice of readings were written by Claude and are not checked by a person yet.</p>
-  <p><a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
+  <p><a class="go" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
 </details>
 
 <style>
-  .back { line-height: 2.75rem; }
   .quiet { color: var(--muted); }
-  .city a { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   .when { margin: 0.25rem 0; font-weight: 600; }
   h3 { margin: 0.75rem 0 0; font-size: 1.1rem; }

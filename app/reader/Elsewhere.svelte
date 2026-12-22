@@ -60,8 +60,8 @@
   {#if title}
     <p>
       <span>On another device: {title}</span>
-      <button type="button" onclick={go}>Go there</button>
-      <button type="button" onclick={() => offer('')}>Stay here</button>
+      <button type="button" class="chip" onclick={go}>Go there</button>
+      <button type="button" class="chip" onclick={() => offer('')}>Stay here</button>
     </p>
   {/if}
 </div>
@@ -69,5 +69,4 @@
 <style>
   p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0.25rem 0 0; padding: 0 0.75rem; background: var(--accent-wash); border-radius: 0.5rem; }
   span { flex: 1 1 auto; }
-  button { min-height: 2.75rem; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
 </style>

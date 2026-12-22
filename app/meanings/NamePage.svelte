@@ -22,15 +22,15 @@
     <ScriptButton />
   </header>
   {#if textId !== 'vsn'}<p class="place">{text?.title}</p>{/if}
-  <p class="place">Name {name.n} of {names.length}, in <a href="#/read/{verse.id}/{name.n}">verse {name.verse}</a></p>
+  <p class="place">Name {name.n} of {names.length}, in <a class="within" href="#/read/{verse.id}/{name.n}">verse {name.verse}</a></p>
   {#key name.n}<WordEntry {word} page />{/key}
   <nav aria-label="Other names">
-    {#if name.n > 1}<a href={pageOfName(names[name.n - 2]!)}>Previous name</a>{/if}
-    {#if name.n < names.length}<a class="next" href={pageOfName(names[name.n]!)}>Next name</a>{/if}
+    {#if name.n > 1}<a class="back" href={pageOfName(names[name.n - 2]!)}>Previous name</a>{/if}
+    {#if name.n < names.length}<a class="next go" href={pageOfName(names[name.n]!)}>Next name</a>{/if}
   </nav>
 {:else}
   <h1>Name not found</h1>
-  <p>The names are numbered from 1 to {names.length || 1000}. <a href="#/read/text/{text?.id ?? 'vsn'}">Go to the text</a></p>
+  <p>The names are numbered from 1 to {names.length || 1000}. <a class="go" href="#/read/text/{text?.id ?? 'vsn'}">Go to the text</a></p>
 {/if}
 
 <style>
@@ -40,6 +40,5 @@
   .place:has(+ :not(.place)) { margin-bottom: 1rem; }
   .place { color: var(--muted); }
   nav { display: flex; margin-top: 1.5rem; border-top: 1px solid var(--line); }
-  nav a { line-height: 2.75rem; padding: 0.35rem 0; }
   .next { margin-left: auto; }
 </style>

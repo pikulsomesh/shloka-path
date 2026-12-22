@@ -74,7 +74,7 @@
 
 <p><a class="back" href="#/ekadashi">Back to Ekadashi</a></p>
 <h1>Guide for the day</h1>
-<p class="quiet">Dates for {chosen.place.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="quiet">Dates for {chosen.place.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>
 <p class="quiet" role="status">
   {#if ekadashiDays.state === 'working'}
     Working out the dates for {chosen.place.name} on this device…
@@ -96,7 +96,7 @@
 
   <p class="actions">
     <StartReading />
-    <a href="#/listen/text/vsn">Listen instead</a>
+    <a class="go" href="#/listen/text/vsn">Listen instead</a>
   </p>
 
   <Choice
@@ -140,7 +140,7 @@
         {:else}
           <p>{t(story.custom ?? '')}</p>
         {/if}
-        {#if chapter}<p><a href="#/read/{chapter}">Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
+        {#if chapter}<p><a class="go" href="#/read/{chapter}">Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
       </details>
     {/if}
   </div>
@@ -155,7 +155,6 @@
 {/if}
 
 <style>
-  .back { line-height: 2.75rem; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin: 1.25rem 0; }
   .actions a { line-height: 3rem; }
   .parts { margin: 1.5rem 0; border-top: 1px solid var(--line); }

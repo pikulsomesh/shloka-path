@@ -34,7 +34,7 @@
           {#each level.verses as verse (verse.id)}
             {const done = $derived(nextStep(progress.done, verse.id) === null)}
             <li>
-              <a href="#/practise/{verse.id}" class={{ next: verse.id === next?.verse.id }}>
+              <a href="#/practise/{verse.id}" class={['opens', { next: verse.id === next?.verse.id }]}>
                 <span>{shortTitleOf(verse)}</span>
                 <span class="count">{done ? 'Done' : `${progress.done.get(verse.id)?.size ?? 0} of 4 steps`}</span>
               </a>
@@ -55,7 +55,7 @@
   h2 { margin: 0; font-size: 1.15rem; }
   .count { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
-  li a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
+  li a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); }
   .next span:first-child { font-weight: 600; color: var(--accent); }
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
     details { max-width: none; }
