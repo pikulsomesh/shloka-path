@@ -6,8 +6,9 @@
   import BreakFast from '../ekadashi/BreakFast.svelte'
   import { daysBetween, endingsOf, iskconReason, whenIs, writeDate } from '../ekadashi/calendar'
   import Days from '../ekadashi/Days.svelte'
+  import StartReading from '../ekadashi/StartReading.svelte'
   import { ekadashiDays } from '../ekadashi/city-days.svelte'
-  import { KEEPS, PLACE, savedKeeps, savedPlace, saveKeeps, type Keeps } from '../ekadashi/saved'
+  import { KEEPS, savedKeeps, saveKeeps, type Keeps } from '../ekadashi/saved'
   import { onArrival } from '../lib/local'
   import { currentDay } from '../ekadashi/today.svelte'
   import Choice from '../lib/Choice.svelte'
@@ -45,10 +46,8 @@
   const day = currentDay()
   let keeps = $state<Keeps>(savedKeeps())
   $effect(() => saveKeeps(keeps))
-  let started = $state(!!savedPlace())
-  $effect(() => onArrival([KEEPS, PLACE], () => {
+  $effect(() => onArrival([KEEPS], () => {
     keeps = savedKeeps()
-    started = !!savedPlace()
   }))
 
   const date = $derived(fastToGuide(day.value, keeps))
@@ -72,6 +71,7 @@
   const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(' or ')
 </script>
 
+<p><a class="back" href="#/ekadashi">Back to Ekadashi</a></p>
 <h1>Guide for the day</h1>
 <p class="quiet">Dates for {chosen.place.name}. <a href="#/ekadashi/city">Change city</a></p>
 <p class="quiet" role="status">
@@ -94,7 +94,7 @@
   <p>Families, teachers and temples differ in how they keep it. Follow yours first. Each custom here says where it comes from.</p>
 
   <p class="actions">
-    <a class="filled" href="#/ekadashi/read">{started ? 'Continue' : 'Start'} the full reading</a>
+    <StartReading />
     <a href="#/listen">Listen instead</a>
   </p>
 
@@ -154,6 +154,7 @@
 {/if}
 
 <style>
+  .back { line-height: 2.75rem; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin: 1.25rem 0; }
   .actions a { line-height: 3rem; }
   .parts { margin: 1.5rem 0; border-top: 1px solid var(--line); }
