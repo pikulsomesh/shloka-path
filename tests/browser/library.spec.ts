@@ -9,6 +9,7 @@ const title = (page: Page) => page.getByRole('heading', { level: 1 })
 const row = (page: Page, name: string) => shelf(page, 'Books').locator('li', { has: page.getByRole('heading', { name, exact: true }) })
 /** The filters stand beside the books on a wide screen, and behind a button on a narrow one. */
 async function filter(page: Page, ...names: string[]) {
+  await expect(title(page)).toHaveText('Library')
   const button = page.getByRole('button', { name: /^Filter/ })
   const narrow = await button.isVisible()
   if (narrow) await button.click()

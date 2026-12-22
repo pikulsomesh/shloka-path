@@ -105,11 +105,12 @@ test('the silence opened by itself leads back to the verse', async ({ page }) =>
 
 test('chanting that plays is paused, and its lock-screen buttons come back afterwards', async ({ page }) => {
   await page.addInitScript(() => {
-    const own = navigator.mediaSession.setActionHandler.bind(navigator.mediaSession)
+    const own = MediaSession.prototype.setActionHandler
     const now = ((window as unknown as { buttons: Record<string, (() => void) | null> }).buttons = {})
-    navigator.mediaSession.setActionHandler = (action, handler) => {
+    // Not on the object itself: Safari's engine may make it anew when nothing holds it.
+    MediaSession.prototype.setActionHandler = function (action, handler) {
       Object.assign(now, { [action]: handler })
-      own(action, handler)
+      own.call(this, action, handler)
     }
   })
   await page.goto('./#/listen/now')

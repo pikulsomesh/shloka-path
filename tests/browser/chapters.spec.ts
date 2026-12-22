@@ -95,6 +95,7 @@ test('pages turn from one chapter into the next and back, and the book opens whe
 
 test('a full screen of verses still fits when a chapter arrives late', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit', withMeaning: 'off' })))
+  await page.setViewportSize({ width: 412, height: 839 }) // On a lower screen the next chapter begins on a page of its own.
   await page.route('**/06-chapter-*', async (route) => {
     await new Promise((later) => setTimeout(later, 800))
     await route.continue()

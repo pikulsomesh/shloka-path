@@ -42,10 +42,11 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
   await page.addInitScript(() => {
     const handlers: Record<string, () => void> = {}
     Object.assign(window, { lockScreen: handlers })
-    const original = navigator.mediaSession.setActionHandler.bind(navigator.mediaSession)
-    navigator.mediaSession.setActionHandler = (action, handler) => {
+    const original = MediaSession.prototype.setActionHandler
+    // Not on the object itself: Safari's engine may make it anew when nothing holds it.
+    MediaSession.prototype.setActionHandler = function (action, handler) {
       handlers[action] = handler as () => void
-      original(action, handler)
+      original.call(this, action, handler)
     }
   })
   const press = (action: string) =>

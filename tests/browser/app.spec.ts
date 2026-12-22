@@ -110,26 +110,29 @@ test('the top of the page keeps to one row on a phone before our own letters arr
   }
 })
 
-test('nothing in Settings moves under a finger while the page finds out what is saved', async ({ page }) => {
-  // Where each link and button first appears, and any that later stands somewhere else.
-  await page.addInitScript(() => {
-    const first = new Map<Element, number>()
-    const moved = new Set<string>()
-    Object.assign(globalThis, { moved })
-    const look = () => {
-      for (const each of document.querySelectorAll('main a, main button, main select')) {
-        const top = Math.round(each.getBoundingClientRect().top + scrollY)
-        const before = first.get(each)
-        if (before === undefined) first.set(each, top)
-        else if (Math.abs(top - before) > 2) moved.add(each.textContent!.trim().slice(0, 40))
+for (const narrow of [false, true]) {
+  test(`nothing in Settings moves under a finger while the page finds out what is saved${narrow ? ', on a narrow phone' : ''}`, async ({ page }) => {
+    if (narrow) await page.setViewportSize({ width: 330, height: 640 }) // Here the count of the saved clips needs two rows.
+    // Where each link and button first appears, and any that later stands somewhere else.
+    await page.addInitScript(() => {
+      const first = new Map<Element, number>()
+      const moved = new Set<string>()
+      Object.assign(globalThis, { moved })
+      const look = () => {
+        for (const each of document.querySelectorAll('main a, main button, main select')) {
+          const top = Math.round(each.getBoundingClientRect().top + scrollY)
+          const before = first.get(each)
+          if (before === undefined) first.set(each, top)
+          else if (Math.abs(top - before) > 2) moved.add(each.textContent!.trim().slice(0, 40))
+        }
+        requestAnimationFrame(look)
       }
       requestAnimationFrame(look)
-    }
-    requestAnimationFrame(look)
+    })
+    await page.goto('./#/settings')
+    await expect(page.getByText('Checking what is saved')).toBeHidden()
+    await expect(page.getByRole('heading', { name: 'Keeping your data' })).toBeVisible()
+    await page.waitForTimeout(500)
+    expect(await page.evaluate(() => [...(globalThis as unknown as { moved: Set<string> }).moved])).toEqual([])
   })
-  await page.goto('./#/settings')
-  await expect(page.getByText('Checking what is saved')).toBeHidden()
-  await expect(page.getByRole('heading', { name: 'Keeping your data' })).toBeVisible()
-  await page.waitForTimeout(500)
-  expect(await page.evaluate(() => [...(globalThis as unknown as { moved: Set<string> }).moved])).toEqual([])
-})
+}

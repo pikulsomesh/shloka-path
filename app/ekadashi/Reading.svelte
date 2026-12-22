@@ -61,7 +61,16 @@
     place = describe(verse)
   }
 
+  /** Where the reader has gone before the typefaces are here, and how far down the screen that verse stands. */
+  let early: { verse: HTMLElement; top: number } | undefined
+  function noteEarly() {
+    const id = verseOnScreen()
+    const verse = id && document.getElementById(id)
+    early = verse ? { verse, top: verse.getBoundingClientRect().top } : undefined
+  }
+
   function onscroll() {
+    if (!ready) noteEarly()
     if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
@@ -129,7 +138,11 @@
         hands.abort()
         const verse = saved && page && document.getElementById(saved)
         const moved = touched && window.scrollY > 0
-        if (moved) await tick()
+        if (moved) {
+          await tick()
+          // Safari does not keep the verse in place when the lines above it take another height.
+          if (early) await holdInView(early.verse, early.top)
+        }
         else if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
         if (!page) return

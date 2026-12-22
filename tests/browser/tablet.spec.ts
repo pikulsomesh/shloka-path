@@ -156,18 +156,22 @@ test('a place noted before the browser reports the new size is not taken for whe
   await expect(page.locator('#vsn-names-40')).toBeInViewport()
 })
 
-test('somebody who starts scrolling before the letters have arrived is not taken back to the top', async ({ page }) => {
-  await page.route('**/*.woff2', async (route) => {
-    await new Promise((done) => setTimeout(done, 1500))
-    await route.continue()
+for (const anchoring of ['auto', 'none']) {
+  // Safari has no scroll anchoring before version 27.
+  test(`somebody who starts scrolling before the letters have arrived stays there (overflow-anchor: ${anchoring})`, async ({ page }) => {
+    await page.addInitScript((value) => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('overflow-anchor', value)), anchoring)
+    await page.route('**/*.woff2', async (route) => {
+      await new Promise((done) => setTimeout(done, 1500))
+      await route.continue()
+    })
+    await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await page.keyboard.press('ArrowRight')
+    await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+    await page.evaluate(() => document.fonts.ready.then(() => {}))
+    await expect(page.locator('.place')).toContainText('Verse 40')
   })
-  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
-  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.keyboard.press('ArrowRight')
-  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
-  await page.evaluate(() => document.fonts.ready.then(() => {}))
-  await expect(page.locator('.place')).toContainText('Verse 40')
-})
+}
 
 test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {
   await open(page, 'read/vsn-names-1', upright[2])

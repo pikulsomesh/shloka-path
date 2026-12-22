@@ -45,7 +45,7 @@ test('a verse of a text that is still being fetched opens as soon as it is here'
     await wait
     await route.continue()
   })
-  await page.goto('./#/verse/shiva-tandava-2')
+  await page.goto('./#/verse/shiva-tandava-2', { waitUntil: 'commit' }) // Safari's engine says that a page has loaded only when its texts are here.
   await expect(page.getByText('Opening…')).toBeVisible()
   const main = page.getByRole('main')
   await expect(main).not.toContainText('Every moment my delight is in him')
