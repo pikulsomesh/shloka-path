@@ -1,0 +1,480 @@
+{
+  "section": "hymn",
+  "title": "Hanumat Pañcaratnam",
+  "verses": [
+    {
+      "id": "hanumat-pancharatnam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "vītākhilaviṣayecchaṃ jātānandāśrupulakamatyaccham",
+          "easy": "vītā-khila-viṣa-yecchaṃ jātā-nandāśru-pulaka-matyaccham",
+          "words": [
+            {
+              "form": "vītākhilaviṣayecchaṃ",
+              "parts": [
+                "vītākhilaviṣayecchaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "jātānandāśrupulakamatyaccham",
+              "parts": [
+                "jātānandāśrupulakamatyaccham"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam",
+          "easy": "sītā-pati-dūtādyaṃ vātāt-maja-madya bhāvaye hṛdyam",
+          "words": [
+            {
+              "form": "sītāpatidūtādyaṃ",
+              "parts": [
+                "sītāpatidūtādyaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "vātātmajamadya",
+              "parts": [
+                "vātātmajamadya"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "bhāvaye",
+              "parts": [
+                "bhāvaye"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "hṛdyam",
+              "parts": [
+                "hṛdyam"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "hanumat-pancharatnam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam",
+          "easy": "taruṇā-ruṇa-mukha-kamalaṃ karuṇā-rasa-pūra-pūri-tāpāṅgam",
+          "words": [
+            {
+              "form": "taruṇāruṇamukhakamalaṃ",
+              "parts": [
+                "taruṇāruṇamukhakamalaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "karuṇārasapūrapūritāpāṅgam",
+              "parts": [
+                "karuṇārasapūrapūritāpāṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "sañjīvanamāśāse mañjulamahimānamañjanābhāgyam",
+          "easy": "sañjī-vana-māśāse mañjula-mahi-māna-mañjanā-bhāgyam",
+          "words": [
+            {
+              "form": "sañjīvanamāśāse",
+              "parts": [
+                "sañjīvanamāśāse"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "mañjulamahimānamañjanābhāgyam",
+              "parts": [
+                "mañjulamahimānamañjanābhāgyam"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "hanumat-pancharatnam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "śambaravairiśarātigamambujadalavipulalocanodāram",
+          "easy": "śambara-vairi-śarātiga-mambuja-dala-vipula-loca-nodāram",
+          "words": [
+            {
+              "form": "śambaravairiśarātigamambujadalavipulalocanodāram",
+              "parts": [
+                "śambaravairiśarātigamambujadalavipulalocanodāram"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambe",
+          "easy": "kambu-gala-manila-diṣṭaṃ bimba-jvali-toṣṭha-meka-mava-lambe",
+          "words": [
+            {
+              "form": "kambugalamaniladiṣṭaṃ",
+              "parts": [
+                "kambugalamaniladiṣṭaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "bimbajvalitoṣṭhamekamavalambe",
+              "parts": [
+                "bimbajvalitoṣṭhamekamavalambe"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "hanumat-pancharatnam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+          "easy": "dūrī-kṛta-sītārtiḥ prakaṭī-kṛta-rāma-vaibhava-sphūrtiḥ",
+          "words": [
+            {
+              "form": "dūrīkṛtasītārtiḥ",
+              "parts": [
+                "dūrīkṛtasītārtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+              "parts": [
+                "prakaṭīkṛtarāmavaibhavasphūrtiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+          "easy": "dārita-daśamukha-kīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+          "words": [
+            {
+              "form": "dāritadaśamukhakīrtiḥ",
+              "parts": [
+                "dāritadaśamukhakīrtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "purato",
+              "parts": [
+                "purato"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "bhātu",
+              "parts": [
+                "bhātu"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "hanumato",
+              "parts": [
+                "hanumato"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "mūrtiḥ",
+              "parts": [
+                "mūrtiḥ"
+              ],
+              "at": [
+                5
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "hanumat-pancharatnam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam",
+          "easy": "vānara-nikarā-dhyakṣaṃ dānava-kula-kumuda-ravi-kara-sadṛkṣam",
+          "words": [
+            {
+              "form": "vānaranikarādhyakṣaṃ",
+              "parts": [
+                "vānaranikarādhyakṣaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "dānavakulakumudaravikarasadṛkṣam",
+              "parts": [
+                "dānavakulakumudaravikarasadṛkṣam"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "dīnajanāvanadīkṣaṃ pavanatapaḥpākapuñjamadrākṣam",
+          "easy": "dīna-janāvana-dīkṣaṃ pavana-tapaḥpāka-puñja-madrākṣam",
+          "words": [
+            {
+              "form": "dīnajanāvanadīkṣaṃ",
+              "parts": [
+                "dīnajanāvanadīkṣaṃ"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "pavanatapaḥpākapuñjamadrākṣam",
+              "parts": [
+                "pavanatapaḥpākapuñjamadrākṣam"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "hanumat-pancharatnam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam",
+          "easy": "etat-pavana-sutasya stotraṃ yaḥ paṭhati pañca-ratnākhyam",
+          "words": [
+            {
+              "form": "etatpavanasutasya",
+              "parts": [
+                "etatpavanasutasya"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "stotraṃ",
+              "parts": [
+                "stotraṃ"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "paṭhati",
+              "parts": [
+                "paṭhati"
+              ],
+              "at": [
+                3
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "pañcaratnākhyam",
+              "parts": [
+                "pañcaratnākhyam"
+              ],
+              "at": [
+                4
+              ],
+              "confidence": "low"
+            }
+          ]
+        },
+        {
+          "printed": "ciramiha nikhilānbhogānbhuktvā śrīrāmabhaktibhāgbhavati",
+          "easy": "ciramiha nikhilān-bhogān-bhuktvā śrī-rāma-bhakti-bhāg-bhavati",
+          "words": [
+            {
+              "form": "ciramiha",
+              "parts": [
+                "ciramiha"
+              ],
+              "at": [
+                0
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "nikhilānbhogānbhuktvā",
+              "parts": [
+                "nikhilānbhogānbhuktvā"
+              ],
+              "at": [
+                1
+              ],
+              "confidence": "low"
+            },
+            {
+              "form": "śrīrāmabhaktibhāgbhavati",
+              "parts": [
+                "śrīrāmabhaktibhāgbhavati"
+              ],
+              "at": [
+                2
+              ],
+              "confidence": "low"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}
