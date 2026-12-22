@@ -10,7 +10,7 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 test.beforeEach(async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByRole('link', { name: 'Check breaks and audio' }).click()
-  await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible({ timeout: 20_000 }) // It fetches every text first.
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')
 })
 
@@ -21,7 +21,7 @@ async function openFirstLine(page: Page) {
   const answers = words.map(({ id, seen }) => ({ id, seen, verdict: 'approve' as const, at: new Date().toISOString() }))
   await page.evaluate((saved) => localStorage.setItem('shloka-path-review', saved), JSON.stringify(reviewFile(answers)))
   await page.reload()
-  await expect(card(page)).toHaveAttribute('data-item', /\/line$/, { timeout: 20_000 }) // It fetches every text first.
+  await expect(card(page)).toHaveAttribute('data-item', /\/line$/, { timeout: 20_000 })
 }
 
 async function exported(page: Page) {

@@ -28,11 +28,12 @@ test('two scripts stand together on a narrow phone', async ({ page }) => {
   await page.keyboard.press('Escape')
   for (const name of ['verse/vsn-names-1', 'read/vsn-names-1', 'ekadashi/read']) {
     await page.goto(`./#/${name}`)
+    await page.reload() // The page before it stays in sight until this one is fetched.
     const main = page.getByRole('main')
     await expect(main.locator('[lang=sa-Orya]').filter({ hasText: 'ବିଶ୍ୱଂ' }).first(), name).toBeVisible()
     const second = main.locator('p[lang=sa-Latn]').filter({ hasText: 'viśvaṃ viṣṇur' }).first()
     await expect(second, name).toBeVisible()
-    expect(await second.evaluate((line) => getComputedStyle(line).fontFamily), name).toContain('Gentium')
+    await expect(second, name).toHaveCSS('font-family', /Gentium/)
     expect(await extra(page), name).toBeLessThanOrEqual(0)
   }
 })
