@@ -80,13 +80,14 @@ export function versesOf(outline: Outline, load: () => Promise<Part>): Verse[] {
         get variants() { return real()?.variants },
       }
     }
+    let made: Line[] | undefined // Not made until they are asked for: there are thousands, and the first page needs a few.
     return {
       ...known,
       section: outline.section,
       ...(speaker && { speaker: line((verse) => verse.speaker) }),
       get meaning() { return whole()?.meaning },
       get meaningSource() { return whole()?.meaningSource },
-      lines: Array.from({ length: lines }, (_, i) => line((verse) => verse.lines[i])),
+      get lines() { return (made ??= Array.from({ length: lines }, (_, i) => line((verse) => verse.lines[i]))) },
     }
   })
 }
