@@ -18,7 +18,7 @@ test('a text is printed in the reader’s script, with its meanings and the unre
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'devanagari', theme: 'dark' })))
   await page.goto('./#/read/text/vsn')
   if (await page.locator('summary', { hasText: 'Contents' }).isVisible()) await page.getByText('Contents', { exact: true }).click()
-  await page.getByRole('link', { name: 'Print or save as PDF' }).click()
+  await page.getByRole('link', { name: 'Download or print' }).click()
   await page.getByLabel('Part').selectOption({ label: 'The thousand names' })
   await choose(page, 'Meanings', 'Each word')
   await expect(page.locator('.pages')).toContainText('विष्णुर्-वषट्-कारो')
@@ -27,7 +27,7 @@ test('a text is printed in the reader’s script, with its meanings and the unre
   await expect(page.locator('.pages .note').first()).toContainText('Unreviewed.')
 
   const title = await page.title()
-  await page.getByRole('main').getByRole('button', { name: 'Print or save as PDF' }).click()
+  await page.getByRole('main').getByRole('button', { name: 'Print', exact: true }).click()
   await expect(page.locator('html')).toHaveAttribute('data-printed', 'Viṣṇu Sahasranāma: The thousand names (Devanagari)')
   expect(await page.title()).toBe(title)
 
