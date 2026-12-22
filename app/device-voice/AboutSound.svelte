@@ -8,7 +8,6 @@
 
   const clips = $derived(item.lines.flatMap(({ source }) => (source.kind === 'clip' ? [source.clip] : [])))
   const made = $derived(item.lines.filter(({ source }) => source.kind === 'made').length)
-  const passed = $derived(clips.filter(({ screen }) => screen?.result === 'pass').length)
   const pace = $derived(deviceVoice.pace)
 </script>
 
@@ -20,7 +19,7 @@
       <dt>Voice</dt><dd>Vāgdhenu by Prof. Prathosh A P, weights of 17 June 2026, at full size</dd>
       <dt>Made</dt><dd>In Google Colab, and downloaded as MP3</dd>
       <dt>Licence</dt><dd>Apache 2.0</dd>
-      <dt>Checked</dt><dd>By a listening program: {passed} of {clips.length} passed. By a person: {item.verse.audioReview === 'approved' ? 'yes' : 'not yet'}.</dd>
+      <dt>Checked</dt><dd>By a listening program. Lines that failed are left out. By a person: {item.verse.audioReview === 'approved' ? 'yes' : 'not yet'}.</dd>
     </dl>
   {/if}
   {#if made}
