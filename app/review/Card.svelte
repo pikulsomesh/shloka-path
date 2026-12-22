@@ -108,7 +108,7 @@
     <span class="form" lang="sa">{word.parts.join(' + ')}</span>
     {#if word.parts.length > 1 || word.form !== word.parts[0]}<span lang="sa" class="whole">{word.form}</span>{/if}
     {#if nameOf(word)?.meaning ?? word.meaning}<span>{word.name ? `Name ${word.name}: ` : ''}{nameOf(word)?.meaning ?? word.meaning}</span>{/if}
-    {#each [...(word.inside ?? []), ...(word.join ? [`Where it meets the word before: ${word.join}`] : [])] as change (change)}<span class="quiet">{change}</span>{/each}
+    {#each new Set([...(word.inside ?? []), ...(word.join ? [`Where it meets the word before: ${word.join}`] : [])]) as change (change)}<span class="quiet">{change}</span>{/each}
     {#if word.confidence !== 'high'}<span class="quiet">Confidence: {word.confidence}</span>{/if}
     {#if word.note}<span>{word.note}</span>{/if}
     {#each word.alternatives ?? [] as other (other)}<span>Other view: {other}</span>{/each}
