@@ -21,7 +21,7 @@ export const stars: Star[] = [
 const QUARTERS = ['first quarter', 'second quarter', 'third quarter', 'fourth quarter']
 
 export const starOf = (quarter: number): number => Math.floor(quarter / 4)
-export const starName = (quarter: number): string => stars[starOf(quarter)]!.name
+export const starName = (quarter: number): string => t(stars[starOf(quarter)]!.name)
 export const quarterName = (quarter: number): string => t(QUARTERS[quarter % 4]!)
 export const fullName = (quarter: number): string => `${starName(quarter)}, ${quarterName(quarter)}`
 

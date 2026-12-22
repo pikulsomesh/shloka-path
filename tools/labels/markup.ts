@@ -97,7 +97,10 @@ export function markWords(code: string, filename?: string): Marked {
     if (value === true) return
     if (!Array.isArray(value)) {
       const inside = value.expression as Node
-      if (WORDS.has(node.name as string)) edits.push(...wordsIn(inside))
+      if (!WORDS.has(node.name as string)) return
+      // {title} is short for title={title}.
+      const short = code[node.start] === '{'
+      edits.push(...wordsIn(inside).map((edit) => (short ? { start: node.start, end: node.end, text: `${node.name as string}={${edit.text}}` } : edit)))
       return
     }
     if (!WORDS.has(node.name as string)) return
@@ -215,3 +218,15 @@ const plain = (node: Node): string[] =>
 
 /** The same for a .ts file, which is read as the script of a component. */
 export const markedInScript = (code: string): string[] => markWords(`<script lang="ts">${code}</script>`).messages
+
+/** Every sentence and capitalised word in a file of texts, such as the steps of a guide, that is shown with t(). */
+export function sentencesIn(code: string): string[] {
+  const root = parse(`<script lang="ts">${code}</script>`, { modern: true }) as AST.Root
+  const found = (node: Node, inside: string | undefined): string[] => {
+    if (node.type.startsWith('Import') || node.type.startsWith('TS') && !node.expression) return []
+    if (node.type === 'Literal') return typeof node.value === 'string' && inside !== 'href' && hasWords(node.value) && /^[^#]*( |^\p{Lu})/u.test(node.value) ? [node.value] : []
+    if (node.type === 'Property') return found(node.value as Node, String((node.key as Node).name ?? (node.key as Node).value))
+    return childrenOf(node).flatMap((child) => found(child, inside))
+  }
+  return found(root.instance!.content as unknown as Node, undefined)
+}

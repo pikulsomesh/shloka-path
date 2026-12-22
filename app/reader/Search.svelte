@@ -1,12 +1,24 @@
 <script lang="ts" module>
   import { findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { menuLanguage } from '../lib/language.svelte'
+  import { sourceOf, verseSource, type Source } from '../meanings/sources'
+  import { translate, translationsOf } from '../meanings/translations.svelte'
+  import { settings, show } from '../lib/settings.svelte'
   import { buildIndex, type SearchIndex } from './search'
 
-  let saved: SearchIndex | undefined
+  let saved: { index: SearchIndex; made: unknown[] } | undefined
 
-  /** Built once, the first time somebody searches. */
-  const everything = () =>
-    (saved ??= buildIndex(
+  /** Built the first time somebody searches, and again after a change of language. */
+  function everything(): SearchIndex {
+    const made = [menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
+    if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
+    return saved.index
+  }
+
+  const translated = (source: Source, english: string | undefined) => (english ? translate(source, english) : undefined)
+
+  const build = () =>
+    buildIndex(
       texts.flatMap((text) =>
         text.sections.flatMap((section) =>
           section.verses.map((verse) => ({
@@ -15,21 +27,24 @@
             title: [text.title, section.id !== 'names' && section.title !== text.title && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
             number: verse.number,
             meaning: verse.meaning,
+            translated: translated(verseSource(verse), verse.meaning),
             lines: verse.lines.map((line) => ({
               printed: line.printed,
-              words: line.words.map((word) => ({ name: word.name, form: word.form, meaning: nameOf(word)?.meaning ?? word.meaning })),
+              words: line.words.map((word) => {
+                const meaning = nameOf(word)?.meaning ?? word.meaning
+                return { name: word.name, form: word.form, meaning, ...(word.name && { translated: translated(sourceOf(word), meaning) }) }
+              }),
             })),
           })),
         ),
       ),
-    ))
+    )
 
   /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
   const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
 </script>
 
 <script lang="ts">
-  import { settings, show } from '../lib/settings.svelte'
   import { search, type Hit } from './search'
   import { t } from '../lib/labels'
 
@@ -98,7 +113,7 @@
         <li>
           <a href={address(hit)} onclick={(event) => follow(event, hit)}>
             <span class="sanskrit" lang="sa">{show(hit.kind === 'name' ? hit.form : hit.line)}</span>
-            {#if hit.kind === 'name' && hit.meaning}<span>{hit.meaning}</span>{/if}
+            {#if hit.kind === 'name' && hit.meaning}<span lang={hit.translated ? settings.meanings : 'en'}>{hit.translated ?? hit.meaning}</span>{/if}
             <span class="place">{hit.kind === 'name' ? `Name ${hit.name} · ` : ''}{hit.title}</span>
           </a>
         </li>

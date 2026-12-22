@@ -24,6 +24,7 @@ export interface Ekadashi {
 /** Every Ekadashi we have for the reader's city. Empty while they are being worked out. */
 export const cityDates = (): Ekadashi[] => ekadashiDays.list
 
+// labels
 export const reasons: Record<Reason, string> = {
   'no-sunrise': 'The eleventh lunar day begins after one sunrise and ends before the next.',
   'two-sunrises': 'The eleventh lunar day covers two sunrises, and the twelfth is over before a third.',

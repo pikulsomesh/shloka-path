@@ -56,6 +56,7 @@
     return minutes === 0 ? t('the same as UTC') : minutes > 0 ? t`${parts} ahead of UTC` : t`${parts} behind UTC`
   }
 
+  // labels
   const doubts: Record<ClockDoubt, string> = {
     kolkata: 'Kolkata kept its own clock until 1948. If your time was read from it',
     mumbai: 'Mumbai kept its own clock until 1955. If your time was read from it',
@@ -102,7 +103,7 @@
     <li>This quarter lasted from {when(reading.from, zone)} to {when(reading.to, zone)}. Any time of birth between those gives the same verse.</li>
     <li>{starName(reading.quarter)} lasted from {when(reading.star.from, zone)} to {when(reading.star.to, zone)}.</li>
     <li>We took the clocks there to be {offset(reading.ahead)} on that date, with any summer time.</li>
-    {#each reading.clocks.filter(({ why }) => region.startsWith(clockOf[why] ?? '')) as { why, quarter } (why)}<li>{doubts[why]}, it would be {fullName(quarter)}.</li>{/each}
+    {#each reading.clocks.filter(({ why }) => region.startsWith(clockOf[why] ?? '')) as { why, quarter } (why)}<li>{t(doubts[why])}, it would be {fullName(quarter)}.</li>{/each}
     {#each reading.others as { name, quarter } (name)}<li>A calendar that uses the {name} ayanamsa gives {fullName(quarter)}.</li>{/each}
   </ul>
 {/snippet}
@@ -160,7 +161,7 @@
       <p>The clocks in {city.name} were moved forward past this time, so it never showed there on that date.</p>
     {:else}
       {const names = $derived([...new Set(answer.stays.map(({ quarter }) => starName(quarter)))])}
-      <h2 id="star-result" tabindex="-1" bind:this={heading}>{names.join(' or ')}</h2>
+      <h2 id="star-result" tabindex="-1" bind:this={heading}>{names.join(t(' or '))}</h2>
       <p>
         {names.length === 1
           ? 'The star was the same all day. The quarter depends on the time of birth.'
@@ -193,7 +194,7 @@
   <label for="known-star">Star</label>
   <select id="known-star" bind:value={knownStar}>
     <option value="">Choose a star</option>
-    {#each stars as { name, also }, i (name)}<option value={String(i)}>{name} ({also})</option>{/each}
+    {#each stars as { name, also }, i (name)}<option value={String(i)}>{t(name)} ({also})</option>{/each}
   </select>
   <label for="known-quarter">Quarter (pada)</label>
   <select id="known-quarter" bind:value={knownQuarter}>

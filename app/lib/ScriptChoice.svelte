@@ -7,6 +7,7 @@
   const names = Object.entries(scripts) as [Script, (typeof scripts)[Script]][]
 
   /** What a reader of these scripts should know before trusting the spelling. */
+  // labels
   const notes: Partial<Record<Script, string>> = {
     bengali: 'Bengali has one letter for v and b, so check with Roman when you are unsure.',
     odia: 'Odia prints most v sounds with the letter for b, so check with Roman when you are unsure.',

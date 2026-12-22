@@ -52,8 +52,8 @@
     <h2 id={festival.id}>{about[festival.id].title}</h2>
     <p class="when">This {whenFestival(festival, day.value)}.</p>
     <Observed {festival} style="short" />
-    <p>{about[festival.id].marks}</p>
-    {#if about[festival.id].differs}<p class="quiet">{about[festival.id].differs}</p>{/if}
+    <p>{t(about[festival.id].marks)}</p>
+    {#if about[festival.id].differs}<p class="quiet">{t(about[festival.id].differs!)}</p>{/if}
     <h3>To read</h3>
     <ToRead id={festival.id} />
   </section>

@@ -10,7 +10,11 @@ export interface DeviceGuide {
 }
 
 const touch = 'Tap a word to see what it means and how it is divided. Tap a verse number to open that verse in large letters.'
-const keys = 'The right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen.'
+// Whole sentences, because each is translated as one.
+const keysWithCtrl = 'The right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen. Ctrl and K opens search.'
+const keysWithCommand = 'The right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen. Command and K opens search.'
+const addedKeys = 'With a keyboard: the right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen.'
+const addedKeysWithCommand = 'With a keyboard: the right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen. Command and K opens search.'
 const window = 'The layout follows the width of the window. A narrow window beside another program gets the layout of a phone.'
 const tablet = [
   'Held upright, the menu is at the bottom. Held sideways, it is at the left edge. Turning the tablet keeps your verse.',
@@ -44,7 +48,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Android tablet, such as Galaxy Tab',
     title: 'On an Android tablet',
     parts: [
-      { title: 'Reading', points: [...tablet, 'Beside another app, a narrow window gets the layout of a phone.', `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)}`] },
+      { title: 'Reading', points: [...tablet, 'Beside another app, a narrow window gets the layout of a phone.', addedKeys] },
       { title: 'Listening', points: [tabletSound, 'Listen is made to go on with the screen off, with play and skip on the lock screen.', 'The full reading keeps the screen on.'] },
       { title: 'Keeping your progress', points: [oneBrowser, 'If you use both Chrome and Samsung Internet, choose one of them for practice, or turn on sync.'] },
       { title: 'If the app takes your tablet for a computer', points: ['Large tablets often ask for the desktop version of a website, and then look like a Linux computer. Choose Android tablet in Settings, under “This device”.'] },
@@ -64,7 +68,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     title: 'On an iPad',
     parts: [
       { title: 'Keeping your progress', points: appleSaving },
-      { title: 'Reading', points: [...tablet, 'In a split screen, a narrow window gets the layout of a phone.', `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)} Command and K opens search.`] },
+      { title: 'Reading', points: [...tablet, 'In a split screen, a narrow window gets the layout of a phone.', addedKeysWithCommand] },
       { title: 'Listening', points: [tabletSound, ...appleSound] },
     ],
   },
@@ -72,7 +76,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Windows computer',
     title: 'On a Windows computer',
     parts: [
-      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Ctrl and K opens search.`, 'If the letters are too small, choose a larger verse size, or press Ctrl and + to enlarge everything.'] },
+      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', keysWithCtrl, 'If the letters are too small, choose a larger verse size, or press Ctrl and + to enlarge everything.'] },
       { title: 'Listening', points: [mediaKeys] },
       { title: 'Keeping your progress', points: [oneBrowser, 'Chrome and Edge do not share progress. Choose one of them, or turn on sync.'] },
     ],
@@ -81,7 +85,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Mac',
     title: 'On a Mac',
     parts: [
-      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Command and K opens search.`] },
+      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', keysWithCommand] },
       { title: 'Listening', points: [mediaKeys] },
       { title: 'Keeping your progress', points: ['In Chrome or Edge, the installed app shares its progress with the browser.', 'In Safari, the app in the Dock keeps its own progress, apart from Safari.', 'Safari may delete what a website has saved after seven days of use without a visit. Turn on sync, or use Chrome.'] },
     ],
@@ -90,7 +94,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Linux computer',
     title: 'On a Linux computer',
     parts: [
-      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Ctrl and K opens search.`] },
+      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', keysWithCtrl] },
       { title: 'Listening', points: [mediaKeys] },
       { title: 'Keeping your progress', points: [oneBrowser, 'Firefox on Linux cannot install the app. It still works there as a page, also without a connection.'] },
     ],
@@ -99,7 +103,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Chromebook',
     title: 'On a Chromebook',
     parts: [
-      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Ctrl and K opens search.`, touch] },
+      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', keysWithCtrl, touch] },
       { title: 'Listening', points: [mediaKeys] },
       { title: 'Keeping your progress', points: [oneBrowser] },
     ],

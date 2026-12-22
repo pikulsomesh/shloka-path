@@ -4,19 +4,19 @@
   const isMac = ['mac', 'ipad'].includes(install.device.system)
 
   const shortcuts = [
-    { keys: ['→', '←'], names: 'Right and left arrow', does: 'The next or previous verse in Read, on the page for one verse, in the full reading and in Listen.' },
-    { keys: ['Space'], names: 'Space', does: 'Play or pause, in Listen.' },
-    { keys: [isMac ? '⌘ K' : 'Ctrl K'], names: isMac ? 'Command and K' : 'Control and K', does: 'Search for a verse, a name or a meaning.' },
-    { keys: ['Enter'], names: 'Enter', does: 'Open the word you have reached with Tab.' },
-    { keys: ['Esc'], names: 'Escape', does: 'Close a word or the display choices.' },
+    { keys: ['→', '←'], label: 'Right and left arrow', about: 'The next or previous verse in Read, on the page for one verse, in the full reading and in Listen.' },
+    { keys: ['Space'], label: 'Space', about: 'Play or pause, in Listen.' },
+    { keys: [isMac ? '⌘ K' : 'Ctrl K'], label: isMac ? 'Command and K' : 'Control and K', about: 'Search for a verse, a name or a meaning.' },
+    { keys: ['Enter'], label: 'Enter', about: 'Open the word you have reached with Tab.' },
+    { keys: ['Esc'], label: 'Escape', about: 'Close a word or the display choices.' },
   ]
 </script>
 
 <dl>
-  {#each shortcuts as { keys, names, does } (names)}
+  {#each shortcuts as { keys, label, about } (label)}
     <div>
-      <dt>{#each keys as key (key)}<kbd aria-hidden="true">{key}</kbd> {/each}<span class="hidden">{names}</span></dt>
-      <dd>{does}</dd>
+      <dt>{#each keys as key (key)}<kbd aria-hidden="true">{key}</kbd> {/each}<span class="hidden">{label}</span></dt>
+      <dd>{about}</dd>
     </div>
   {/each}
 </dl>

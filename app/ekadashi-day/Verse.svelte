@@ -4,6 +4,7 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { Source } from './customs'
   import Sources from './Sources.svelte'
+  import { t } from '../lib/labels'
 
   interface Props {
     title: string
@@ -18,7 +19,7 @@
   {#each verse.lines as line, i (i)}
     <SanskritLine {line} view="easy" metre={verse.metre} end={i === verse.lines.length - 1 ? '॥' : '।'} />
   {/each}
-  <p>{verse.meaning}</p>
+  <p>{t(verse.meaning)}</p>
   <Sources {from} />
 </div>
 

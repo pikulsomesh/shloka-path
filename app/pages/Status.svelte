@@ -2,7 +2,10 @@
   import roadmap from '../../content/roadmap.json'
   import { t } from '../lib/labels'
 
-  const words: Record<string, string> = { live: 'Live', next: 'Next', later: 'Later' }
+  // labels
+  const words: Record<string, string> = {
+    live: 'Live', next: 'Next', later: 'Later',
+  }
 </script>
 
 <h1>What is new and next</h1>

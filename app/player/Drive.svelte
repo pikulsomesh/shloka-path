@@ -1,12 +1,16 @@
 <script lang="ts">
   import { playerKeys } from './keys'
-  import { pauses } from './preferences'
   import { playerSession } from './session.svelte'
   import { catalog } from './source'
   import { t } from '../lib/labels'
 
   // Every page is given what follows its address. This one has no use for it.
   let _: { rest: string[] } = $props()
+
+  // labels
+  const rests = {
+    none: 'no pause', half: 'a pause after each line', shloka: 'a pause after each verse',
+  }
 
   const session = playerSession()
   const { player } = session
@@ -19,7 +23,7 @@
       choices.repeats === 1 ? t('each once') : t`each ${choices.repeats} times`,
       choices.pause === 'ear'
         ? t('learning by ear')
-        : pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
+        : t(rests[choices.pause]),
       choices.loop ? t('starting again at the end') : '',
     ].filter(Boolean).join(', '),
   )
@@ -43,7 +47,7 @@
   {#if session.playable.length === 0}
     <p>The chosen verses have no sound yet.</p>
   {:else}
-    <p class="what">{session.title}{from ? `, continuing from ${from.number ? `verse ${from.number}` : from.label}` : ''}</p>
+    <p class="what">{session.title}{from ? (from.number ? `, continuing from verse ${from.number}` : `, continuing from ${from.label}`) : ''}</p>
     <p class="how">{how[0]!.toUpperCase() + how.slice(1)}.</p>
     <button class="start filled" onclick={() => session.start()}>Start</button>
     <p role="status">

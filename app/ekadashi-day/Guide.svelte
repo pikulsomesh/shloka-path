@@ -84,10 +84,10 @@
 </p>
 
 {#if date}
-  <h2>{date.name} Ekadashi {heading}</h2>
+  <h2>{t(date.name)} Ekadashi {heading}</h2>
   {#if keeps === 'both'}<Days {date} />{:else}<p>{writeDate(days[0]!)}</p>{/if}
   {#if date.iskcon && keeps !== 'smarta'}
-    <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {iskconReason} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
+    <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {t(iskconReason)} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
   {/if}
   <p>
     Ekadashi is the eleventh day of the waxing and the waning moon. It is kept for Viṣṇu, with a fast, reading and prayer.
@@ -116,10 +116,10 @@
         {/if}
         <ul>
           {#each customs[id] as { text, from: sources } (text)}
-            <li>{text}<Sources from={sources} /></li>
+            <li>{t(text)}<Sources from={sources} /></li>
           {/each}
           {#if id === 'day' && story?.story && story.custom}
-            <li>For {date.name}: {story.custom}<Sources from={[story.source ?? padma(story.chapter)]} /></li>
+            <li>For {t(date.name)}: {t(story.custom)}<Sources from={[story.source ?? padma(story.chapter)]} /></li>
           {/if}
         </ul>
         {#if id === 'morning'}
@@ -133,12 +133,12 @@
     {/each}
     {#if story}
       <details>
-        <summary><h2>The story of {date.name}</h2></summary>
+        <summary><h2>The story of {t(date.name)}</h2></summary>
         {#if story.story}
-          <p>{story.story}</p>
+          <p>{t(story.story)}</p>
           <Sources from={[story.source ?? padma(story.chapter)]} />
         {:else}
-          <p>{story.custom}</p>
+          <p>{t(story.custom ?? '')}</p>
         {/if}
         {#if chapter}<p><a href="#/read/{chapter}">Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
       </details>

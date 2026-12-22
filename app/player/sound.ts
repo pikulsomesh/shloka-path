@@ -1,3 +1,4 @@
+import { t } from '../lib/labels'
 import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000

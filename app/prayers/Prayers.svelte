@@ -9,6 +9,7 @@
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
   import { origins } from './origins'
+  import { t } from '../lib/labels'
 
   /** A moment of the day to open at, such as "sleep". */
   let { rest }: { rest: string[] } = $props()
@@ -47,10 +48,10 @@
   <section aria-labelledby="moment-{section.id}">
     <h2 id="moment-{section.id}">{section.title}</h2>
     {#each section.verses as verse (verse.id)}
-      <VerseView {verse} title={verseTitle(verse, section).replace('Verse', 'Prayer')} onpick={(line, words) => (picked = { verse, line, words })} />
+      <VerseView {verse} title={verse.number ? `Prayer ${verse.number}` : verseTitle(verse, section)} onpick={(line, words) => (picked = { verse, line, words })} />
       <details>
         <summary>About prayer {verse.number}</summary>
-        <p>{origins[verse.id]}</p>
+        <p>{t(origins[verse.id]!)}</p>
         {#if otherWordings(verse).length > 0}
           <p>Some people say a line differently. If your family does, keep to theirs.</p>
           <ul>

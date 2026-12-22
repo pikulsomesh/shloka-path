@@ -11,6 +11,7 @@
   import WordMeaning from '../meanings/WordMeaning.svelte'
   import MeaningLabel from '../review/MeaningLabel.svelte'
   import Commentary from './Commentary.svelte'
+  import { t } from '../lib/labels'
 
   /** On a name's own page the heading stands above, and the link to that page is not needed. */
   let { word, page = false }: { word: Word; page?: boolean } = $props()
@@ -18,6 +19,7 @@
   const english = $derived(name?.meaning ?? word.meaning ?? '')
   const translated = $derived(translate(sourceOf(word), english))
 
+  // labels
   const sure = {
     high: 'The sources agree on this split.',
     medium: 'This split is likely, but not certain.',
@@ -45,7 +47,7 @@
     <p class="meaning"><WordMeaning {word} /></p>
   {/if}
   {#if translated}
-    <p class="english">In English: {english}. The {languages[settings.meanings].name} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
+    <p class="english">In English: {english}. The {t(languages[settings.meanings].name)} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
   {/if}
   {#if word.parts.length > 1}
     <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>
@@ -58,7 +60,7 @@
   {/if}
   {#if word.note}<p>{word.note}</p>{/if}
   {#if word.confidence !== 'high' || word.alternatives}
-    <p class="doubt">{word.confidence === 'high' ? 'The commentary also gives another reading.' : sure[word.confidence]}</p>
+    <p class="doubt">{word.confidence === 'high' ? 'The commentary also gives another reading.' : t(sure[word.confidence])}</p>
   {/if}
   {#if word.alternatives}
     <p>Also explained as:</p>

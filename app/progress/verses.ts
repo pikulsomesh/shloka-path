@@ -19,25 +19,32 @@ const range = (level: Level<Verse>): string => {
   return first === last ? t`Verse ${first}` : t`Verses ${first} to ${last}`
 }
 
-const titles = new Map<string, string>()
+const titles = new Map<string, () => string>()
 
 /** Every level of every text, in the order they are learned. Prose lines are read, not practised. */
 export const path: TitledLevel[] = texts.flatMap((text) => {
   for (const section of text.sections) {
     const verses = section.verses.filter((verse) => verse.metre !== 'prose')
     verses.forEach((verse, index) => {
-      const place = verses.length > 1 ? t`, ${index + 1} of ${verses.length}` : ''
-      titles.set(verse.id, inText(text, verseTitle(verse, section) + (verse.number ? '' : place)))
+      const place = () => (verses.length > 1 && !verse.number ? t`, ${index + 1} of ${verses.length}` : '')
+      titles.set(verse.id, () => inText(text, verseTitle(verse, section) + place()))
     })
   }
   return levels(text.verses.filter((verse) => verse.metre !== 'prose')).map((level) => {
     const section = text.sections.find((each) => each.id === level.section)!
-    const short = level.number ? t`Level ${level.number}: ${range(level)}` : section.title
-    return { ...level, text: text.title, id: `${text.id}-${level.id}`, short, title: level.number ? inText(text, short) : short }
+    const short = () => (level.number ? t`Level ${level.number}: ${range(level)}` : section.title)
+    // Read each time, so that they follow the reader's language.
+    return {
+      ...level,
+      id: `${text.id}-${level.id}`,
+      get text() { return text.title },
+      get short() { return short() },
+      get title() { return level.number ? inText(text, short()) : short() },
+    }
   })
 })
 
-export const titleOf = (verse: Verse): string => titles.get(verse.id) ?? verse.id
+export const titleOf = (verse: Verse): string => titles.get(verse.id)?.() ?? verse.id
 
 const inOrder = path.flatMap((level) => level.verses)
 const byId = new Map(inOrder.map((verse) => [verse.id, verse]))

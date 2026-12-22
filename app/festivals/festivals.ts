@@ -33,11 +33,14 @@ export const upcomingFestivals = (day: string, list = cityFestivals()): Festival
 export const festivalsNear = (day: string, list = cityFestivals()): Festival[] =>
   upcomingFestivals(day, list).filter((festival) => daysBetween(day, firstDay(festival)) <= 1)
 
-const traditions = { all: '', smarta: 'Smarta: ', vaishnava: 'Vaishnava: ' }
+// labels
+const traditions = {
+  smarta: 'Smarta', vaishnava: 'Vaishnava',
+}
 
 /** "Smarta: Tue, Sep 22, 2026 or Wed, Sep 23, 2026". */
 export const writeObserved = ({ by, on }: Observed, style: 'long' | 'short' = 'long'): string =>
-  traditions[by] + on.map((day) => writeDate(day, style)).join(t(' or '))
+  (by === 'all' ? '' : `${t(traditions[by])}: `) + on.map((day) => writeDate(day, style)).join(t(' or '))
 
 export const isUnsettled = (festival: Festival): boolean => festival.days.some(({ on }) => on.length > 1)
 

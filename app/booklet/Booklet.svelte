@@ -8,7 +8,7 @@
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
   import { texts } from '../lib/text'
-  import MeaningChoice from '../meanings/MeaningChoice.svelte'
+  import LanguageChoice from '../meanings/LanguageChoice.svelte'
   import Pages, { type Reading, type Extra } from './Pages.svelte'
 
   /** #/print/gita opens with that text chosen. */
@@ -96,7 +96,7 @@
     <Choice label="Lines" bind:value={reading} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
     <Choice label="Letters on paper" bind:value={letters} options={[{ value: '14', label: 'Medium' }, { value: '18', label: 'Large' }, { value: '24', label: 'Huge' }]} />
     <Choice label="Meanings" bind:value={extra} options={[{ value: 'none', label: 'None' }, { value: 'verse', label: 'Each verse' }, { value: 'word', label: 'Each word' }]} />
-    {#if extra !== 'none'}<MeaningChoice />{/if}
+    {#if extra !== 'none'}<LanguageChoice />{/if}
     <Choice label="Page" bind:value={paper} options={[{ value: 'full', label: 'Full sheet' }, { value: 'small', label: 'Small (A5)' }]} />
   </div>
   {#if paper === 'small'}

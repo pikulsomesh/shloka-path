@@ -93,7 +93,7 @@ export function describe<V extends VowVerse>(verses: readonly V[], text: VowText
   // Headings and refrains have no number, so the numbers are those of the verses beside them.
   const numbers = verses.flatMap(({ number }) => number ?? [])
   const [low, high] = [numbers[0], numbers.at(-1)]
-  const range = low === undefined ? '' : low === high ? t`verse ${low}` : t`verses ${low} to ${high}`
-  if (!range) return from.title
-  return text.sections.length > 1 ? `${from.title}, ${range}` : range.replace('v', 'V')
+  if (low === undefined) return from.title
+  if (text.sections.length > 1) return `${from.title}, ${low === high ? t`verse ${low}` : t`verses ${low} to ${high}`}`
+  return low === high ? t`Verse ${low}` : t`Verses ${low} to ${high}`
 }

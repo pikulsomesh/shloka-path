@@ -178,7 +178,7 @@
                   {/if}
                   {#if ready.length}
                     <optgroup label="Ready-made">
-                      {#each ready as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                      {#each ready as list (list.id)}<option value={list.id}>{t(list.name)}</option>{/each}
                     </optgroup>
                   {/if}
                 </select>

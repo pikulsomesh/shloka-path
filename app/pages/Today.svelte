@@ -7,6 +7,7 @@
 
   let { offline }: { offline: OfflineState } = $props()
 
+  // labels
   const messages: Record<OfflineState, string> = {
     preparing: 'Saving the app on this device…',
     ready: 'Saved on this device, so it opens without a connection.',

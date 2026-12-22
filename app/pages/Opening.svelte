@@ -16,6 +16,7 @@
   import { path, titleOf } from '../progress/verses'
   import { KEY as PLACE, lastPlace } from '../reader/place'
 
+  // labels
   const doing: Record<Step, string> = {
     hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
   }
@@ -37,7 +38,7 @@
   <div class="flower"><Lotus /></div>
   <p class="words" lang="sa">{words}</p>
   {#if ekadashi && soon}
-    <h2>{ekadashi.name} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
+    <h2>{t(ekadashi.name)} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
     <Days date={ekadashi} />
     <a class="filled" href="#/ekadashi/read">Start the full reading</a>
     <span class="more">{#each linksOn('ekadashi') as { href, label } (href)}<a {href}>{label}</a>{/each}</span>

@@ -3,6 +3,7 @@
   import { kinds, type Kind } from '../lib/device'
   import { thisDevice } from '../lib/this-device.svelte'
   import { guides, mayForget } from './guides'
+  import { t } from '../lib/labels'
 
   const { found } = thisDevice
   const kind = $derived(thisDevice.now.kind)
@@ -13,15 +14,15 @@
   <label>
     Show help for
     <select bind:value={() => thisDevice.chosen, (chosen: Kind | 'auto') => thisDevice.choose(chosen)}>
-      <option value="auto">Automatic: {found.kind === 'unknown' ? 'not recognised' : guides[found.kind].name}</option>
-      {#each kinds as each (each)}<option value={each}>{guides[each].name}</option>{/each}
+      <option value="auto">Automatic: {found.kind === 'unknown' ? 'not recognised' : t(guides[found.kind].name)}</option>
+      {#each kinds as each (each)}<option value={each}>{t(guides[each].name)}</option>{/each}
     </select>
   </label>
   <p>This decides which install steps and advice you see. It is kept on this device and sent nowhere.</p>
   {#if mayForget(kind, thisDevice.now.browser, install.installed)}
     <p><strong>Safari may delete your progress after seven days without a visit.</strong> To keep it, {#if kind === 'mac'}turn on sync or use Chrome.{:else}<a href="#/help/install">install the app</a> or turn on sync.{/if}</p>
   {/if}
-  <p><a href="#/devices/{kind === 'unknown' ? '' : kind}">{kind === 'unknown' ? 'Using the app on each device' : `Using the app ${guides[kind].title.replace('On', 'on')}`}</a></p>
+  <p><a href="#/devices/{kind === 'unknown' ? '' : kind}">{kind === 'unknown' ? 'Using the app on each device' : `Using the app: ${t(guides[kind].name)}`}</a></p>
 </section>
 
 <style>
