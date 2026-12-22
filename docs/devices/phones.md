@@ -79,6 +79,8 @@ With the long books and the whole Gītā in, the same first visit had grown to 4
 | First visit straight to a chapter of the Mahābhārata | 7.2 s | 5.1 s |
 | First search | 3.6 s | 2.4 s |
 
+With 114 short texts, the Library and the voice on the device in, the same measurement gave 6.0 s with the texts at the start and 3.2 s with them fetched when needed. The first search went from 9.8 s to 3.5 s.
+
 Later visits need no network: the short texts and all pages are saved on the device after the first one. Search needs the words of every text, so a search made at once after a first visit has to wait for them, and shows what it finds meanwhile.
 
 An iPhone gets the quicker opening of long texts from Safari 27. Older versions lay out the whole text at once, because they would otherwise jump while scrolling ([release notes](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes)).
