@@ -59,11 +59,14 @@ test('every verse of the Sundara Kāṇḍa has a meaning, and the breaks fit th
 })
 
 test('the corrected spelling stands in the stored text, and the printed one is gone', () => {
-  for (const [place, [printed, corrected]] of Object.entries(CORRECTIONS)) {
-    const [, chapter, number] = /^5\/(\d+)\.(\d+)$/.exec(place)!
-    const text = verse(Number(chapter), number!).lines.join('\n')
-    expect(text, place).toContain(corrected)
-    if (!corrected.includes(printed)) expect(text, place).not.toContain(printed)
+  for (const [place, corrections] of Object.entries(CORRECTIONS)) {
+    const [, chapter, number] = /^5\/(\d+)\.(\d+|end)$/.exec(place)!
+    const lines = number === 'end' ? readChapter(readFileSync(`content/books/ramayana/5/${chapter}.txt`, 'utf8')).at(-1)!.lines : verse(Number(chapter), number!).lines
+    const text = lines.join('\n')
+    for (const [printed, corrected] of corrections) {
+      expect(text, place).toContain(corrected)
+      if (!corrected.includes(printed)) expect(text, place).not.toContain(printed)
+    }
   }
 })
 
@@ -103,6 +106,10 @@ test('the corrected divisions stand in the stored breaks, and no word keeps a ch
     const [, book, division, chapter, number] = /^(.+)\/(\d+)\/(\d+)\.(\d+)$/.exec(place)!
     const block = rows(book!, division!, chapter!).split('\n\n').find((one) => one.trimStart().startsWith(`${number}\n`))!
     const words = ` ${block.split('\n').filter((row) => row.startsWith('+ ')).map((row) => row.split(' | ')[1]).join(' ')} `
+    if (corrected === null) {
+      expect(words, place).not.toContain(` ${given} `)
+      continue
+    }
     expect(words, place).toContain(corrected)
     if (!corrected.includes(given)) expect(words.replaceAll(corrected, ''), place).not.toContain(` ${given} `)
   }

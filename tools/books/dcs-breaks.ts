@@ -138,12 +138,18 @@ export function divide(printed: string, words: CorpusWord[]): string[][] | undef
   return states[0]!.parts
 }
 
-/** nānā belongs to the word it is printed with, and a number stands apart from the word it is printed apart from. */
+/** Words that make one compound with the word they are printed with, as in sahalakṣmaṇaḥ, atidāruṇam and yathābalam. */
+const FIRST_MEMBERS = new Set(['nānā', 'saha', 'ati', 'yathā', 'go', 'mithyā', 'halahalā', 'purā'])
+
+/** Such a word belongs to the word it is printed with, and a number stands apart from the word it is printed apart from. */
 function followPrint(printed: string, words: string[][]): string[][] {
   const out: string[][] = []
   for (const parts of words) {
     const [first, second] = parts
-    if (out.at(-1)?.join() === 'nānā' && !/nānā( |$)/.test(printed)) out.push(['nānā', ...(out.pop(), parts)])
+    const before = out.at(-1)?.join('+') ?? ''
+    // Before a vowel the last sound has changed, so only nānā is sure enough there.
+    const printedWith = before === 'nānā' ? !/nānā( |$)/.test(printed) : printed.includes(before + first!.slice(0, 2))
+    if (FIRST_MEMBERS.has(before) && printedWith) out.push([before, ...(out.pop(), parts)])
     else if (NUMBERS.has(first!) && second && ` ${printed}`.includes(` ${first} ${second.slice(0, 2)}`)) out.push([first!], parts.slice(1))
     else out.push(parts)
   }
@@ -152,12 +158,14 @@ function followPrint(printed: string, words: string[][]): string[][] {
 const NUMBERS = new Set(['pañca', 'sapta', 'aṣṭa', 'nava', 'daśa', 'caturdaśa', 'aṣṭādaśa'])
 
 /** The division with the correction for its verse, if this is the line that needs it. */
-function corrected(place: string, printed: string, words: string[][]): string[][] {
+function corrected(place: string, printed: string, words: string[][]): string[][] | undefined {
   const correction = BREAK_CORRECTIONS[place]
   const text = words.map((parts) => parts.join('+')).join(' ')
   if (!correction || !text.includes(correction[0])) return words
   corrections.add(place)
-  const fixed = text.replace(...correction).split(' ').map((word) => word.split('+'))
+  const [given, wanted] = correction
+  if (wanted === null) return undefined
+  const fixed = text.replace(given, wanted).split(' ').map((word) => word.split('+'))
   const joined = fixed.map((parts) => joinAll(parts).text).reduce((line, word) => join(line, word).text)
   if (comparable(joined) !== comparable(printed)) throw new Error(`${place}: "${joined}" is not the printed line`)
   return fixed
@@ -239,6 +247,7 @@ if (process.argv[1]?.endsWith('dcs-breaks.ts')) {
           return [row]
         }
         const parts = corrected(`${basename(book!)}/${division}/${file.replace('.txt', '')}.${verse}`, row, followPrint(row, found))
+        if (!parts) return (count.unjoined++, [row])
         const easy = easyLine(row, parts)
         buildLine(easy, parts.map((one) => ({ parts: one, confidence: 'high' })), at)
         if (easy.split(' ').some((word) => pieceProblem(word.split('-')))) {
