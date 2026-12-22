@@ -8,7 +8,7 @@
   color: var(--ink);
   line-height: 1.5;
   text-align: center;
-  text-decoration: none;
+ 
   cursor: pointer;
 }
 .progress-button[aria-pressed='true'] { border-color: var(--accent); background: var(--accent-wash); color: var(--accent); }

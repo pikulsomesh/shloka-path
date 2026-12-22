@@ -151,7 +151,7 @@
 <div bind:this={page} class="page">
   <div class="bar">
     <div class="row">
-      <a href={from}>Close</a>
+      <a class="chip" href={from}>Close</a>
       <span class="place">{place}</span>
       <span class="tools">
         <ScriptButton />
@@ -208,7 +208,7 @@
   {#if closing.length > 0}
     <p>Closing stotrams:</p>
     <ul>
-      {#each closing as stotram (stotram.id)}<li><a href="#/read/{stotram.verses[0]?.id}">{stotram.title}</a></li>{/each}
+      {#each closing as stotram (stotram.id)}<li><a class="go" href="#/read/{stotram.verses[0]?.id}">{stotram.title}</a></li>{/each}
     </ul>
   {/if}
 </div>

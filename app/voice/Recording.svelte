@@ -143,8 +143,8 @@
     </div>
   {/if}
   <ul>
-    <li><a href="#/voice/{verse.id}/file">Use one long recording instead</a></li>
-    <li><a href="#/voice">Your voices</a></li>
+    <li><a class="go" href="#/voice/{verse.id}/file">Use one long recording instead</a></li>
+    <li><a class="go" href="#/voice">Your voices</a></li>
   </ul>
 {/if}
 
@@ -155,8 +155,6 @@
   .verse .now { background: var(--raised); box-shadow: inset 4px 0 var(--accent); }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1rem 0; }
   .big { flex: 1 1 12rem; max-width: 24rem; min-height: 4rem; font-size: 1.15rem; }
-  .actions a { text-decoration: none; }
   .message { min-height: 1.55em; font-weight: 600; }
   ul { margin: 1.5rem 0 0; padding: 0; list-style: none; }
-  li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 </style>

@@ -48,7 +48,7 @@
     {#each clips as clip (clip.id)}<WordSound {clip} />{/each}
     {#each words as word, i (i)}<WordEntry {word} />{/each}
     <footer>
-      {#if verse}<a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}
+      {#if verse}<a class="chip" href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}
       <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
     </footer>
   </div>
@@ -90,6 +90,5 @@
     background: var(--raised);
     border-top: 1px solid var(--line);
   }
-  footer a { line-height: 2.75rem; }
   button { min-height: 2.75rem; margin-left: auto; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); cursor: pointer; }
 </style>

@@ -25,7 +25,7 @@
 </script>
 
 <h1>Ekadashi</h1>
-<p class="city">Dates for {city.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="city">Dates for {city.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>
 {#if isElsewhere(city.timeZone)}
   <p class="quiet">The clock on this device is not on {city.name} time. If you are in another city, choose it to get the right days and times.</p>
 {/if}
@@ -55,7 +55,7 @@
 <p class="actions">
   <StartReading />
   {#if place}
-    <a class="again" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
+    <a class="again go" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>
@@ -63,7 +63,7 @@
 
 {#if dates.length > 0}
 <h2>Dates for {city.name}</h2>
-<p><a class="add" href="#/ekadashi/calendar">Add to my calendar</a></p>
+<p><a class="add go" href="#/ekadashi/calendar">Add to my calendar</a></p>
 <p>
   These are calculated from the positions of the sun and moon, not copied from a calendar. If your temple gives another
   day or time, follow your temple.
@@ -96,7 +96,7 @@
   minutes before sunrise, and otherwise fast a day later.
 </p>
 <p>
-  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/ekadashi.md">How the dates are worked out and checked</a>
+  <a class="go" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/ekadashi.md">How the dates are worked out and checked</a>
 </p>
 </details>
 
@@ -108,7 +108,6 @@
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   li { display: grid; grid-template-columns: minmax(8.5rem, 1fr) 3fr; gap: 0 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   strong { padding-top: 0.25rem; font: 700 1.1rem/1.4 var(--verse); }
-  .city a, .add { line-height: 2.75rem; }
   button { padding: 0 1rem; line-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); cursor: pointer; }
   details { margin-top: 1.5rem; }
   summary { line-height: 2.75rem; cursor: pointer; color: var(--accent); }

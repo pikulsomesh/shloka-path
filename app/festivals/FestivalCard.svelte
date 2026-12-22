@@ -19,6 +19,6 @@
       <p>{t(about[festival.id].marks)}</p>
       <ToRead id={festival.id} />
     {/each}
-    <p><a href="#/festivals">All festival days</a></p>
+    <p><a class="go" href="#/festivals">All festival days</a></p>
   </section>
 {/if}

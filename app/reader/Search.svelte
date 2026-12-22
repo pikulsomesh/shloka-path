@@ -157,7 +157,7 @@
     <ul>
       {#each found.hits as hit, i (i)}
         <li>
-          <a href={goesTo(hit)} onclick={(event) => follow(event, hit)}>
+          <a class="opens" href={goesTo(hit)} onclick={(event) => follow(event, hit)}>
             {#if hit.kind === 'place'}
               {@render place(hit)}
             {:else}
@@ -191,7 +191,7 @@
   .count:empty { display: none; }
   ul { list-style: none; margin: 0.5rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
+  a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }
   .sanskrit { font: 1.35rem/1.5 var(--script); overflow-wrap: anywhere; }
   .title { font: 700 1.1rem/1.5 var(--verse); overflow-wrap: anywhere; }
   .place { font-size: 0.9rem; }

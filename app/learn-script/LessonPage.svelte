@@ -45,7 +45,7 @@
     <li>
       <details>
         <summary data-script={course} {lang}>{toScript(roman, course)}</summary>
-        <p><b lang="sa-Latn">{showIn('roman', roman)}</b> <Meaning source={nameSource(names[n - 1]!)} english={meaning} /> <a href="#/read/vsn-names-{verse}/{n}">Name {n}</a></p>
+        <p><b lang="sa-Latn">{showIn('roman', roman)}</b> <Meaning source={nameSource(names[n - 1]!)} english={meaning} /> <a class="go" href="#/read/vsn-names-{verse}/{n}">Name {n}</a></p>
       </details>
     </li>
   {/each}

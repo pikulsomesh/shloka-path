@@ -44,7 +44,7 @@
     <ul aria-labelledby="{id}-{name}">
       {#each texts as text (text.id)}
         {const said = $derived(note?.(text))}
-        <li>
+        <li class="opens">
           <a href={href(text)} aria-current={text === open ? 'true' : undefined} onclick={choose}>{text.title}</a>
           <LanguageTag language={text.language} />
           {#if said}<span class="note">{said}</span>{/if}
@@ -83,6 +83,6 @@
   ul { list-style: none; margin: 0; padding: 0; }
   li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
   a, details > :global(a), .page > :global(a) { display: inline-block; padding: 0.6rem 0; line-height: 1.55; }
-  a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+  a[aria-current] { color: var(--ink); font-weight: 600; }
   .note { margin-left: auto; color: var(--muted); font-size: 0.9rem; }
 </style>
