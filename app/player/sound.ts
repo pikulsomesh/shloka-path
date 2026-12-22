@@ -98,7 +98,7 @@ export function playingSeconds(
     const lengths = lines.map(({ line, source, words, half }) => ({
       line,
       cut: half && words ? { word: half, at: words[half]! } : undefined,
-      seconds: source.kind === 'clip' ? source.clip.seconds : source.syllables * TONE,
+      seconds: source.kind === 'clip' ? source.clip.seconds : source.kind === 'own' ? source.seconds : source.syllables * TONE,
     }))
     if (lengths.some(({ seconds }) => seconds === undefined)) return undefined
     total += layOut(lengths as SungLine[], pause).at(-1)!.end
@@ -205,6 +205,7 @@ class MissingSound extends Error {}
 
 async function lineSamples({ source }: PlayerLine): Promise<Float32Array> {
   if (source.kind === 'tones') return placeholderTones(source.syllables)
+  if (source.kind === 'own') return source.load()
   const file = await download(clipUrl(source.clip))
   const decoded = await new OfflineAudioContext(1, 1, SAMPLE_RATE).decodeAudioData(file)
   return decoded.getChannelData(0)

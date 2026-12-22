@@ -29,3 +29,7 @@ On 2026-12-21 all 3,295 different lines and words were compared once with [Aksha
 ## Fonts
 
 Tiro Bangla, Kannada, Tamil and Telugu, Noto Serif Gujarati and Oriya, and Gayathri for Malayalam, because it joins letters such as ഷ്ണ that Noto Serif Malayalam leaves apart. All have the SIL Open Font License. Each is 28 to 100 KB, is downloaded only when its script is chosen, and then works offline.
+
+## Learning to read
+
+`app/learn-script/` teaches Devanagari and Odia in twenty lessons at `#/learn-script`. The letters come in the order the thousand names need them, and the shapes come from the same rules as above. The short notes on shapes and the pairs that are easy to mix up are in `scripts.ts` there. No reader of either script has checked them. Another script needs its own notes and pairs in that file.

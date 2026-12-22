@@ -1,22 +1,28 @@
 <script lang="ts">
-  import { isElsewhere } from '../almanac/clock'
+  import { isElsewhere, localTimeAt } from '../almanac/clock'
   import { chosen } from '../almanac/place.svelte'
+  import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
-  import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
+  import { breaksOn, endingsOf, iskconReason, isOver, reasons, upcoming, whenIs, writeDate } from './calendar'
   import Days from './Days.svelte'
   import { ekadashiDays } from './city-days.svelte'
-  import { savedPlace, savePlace } from './saved'
-  import { currentDay } from './today.svelte'
+  import { PLACE, savedPlace, savePlace } from './saved'
+  import StartReading from './StartReading.svelte'
+  import { currentDay, currentTime } from './today.svelte'
 
   const day = currentDay()
   let shown = $state(6)
   const dates = $derived(upcoming(day.value))
   const next = $derived(dates[0])
   const endings = $derived(breaksOn(day.value))
+  const time = currentTime()
+  const now = $derived(localTimeAt(time.value, chosen.place.timeZone))
   const city = $derived(chosen.place)
-  const place = findVerse(savedPlace() ?? '')?.verse
+  let placeId = $state(savedPlace())
+  $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
+  const place = $derived(findVerse(placeId ?? '')?.verse)
 </script>
 
 <h1>Ekadashi</h1>
@@ -33,8 +39,8 @@
 </p>
 
 {#if endings.length > 0}
-  <h2>Break the fast today</h2>
-  <BreakFast {endings} />
+  <h2>{endings.every((ending) => isOver(ending, now)) ? 'Today’s time to break the fast has passed' : 'Break the fast today'}</h2>
+  <BreakFast {endings} {now} />
 {/if}
 
 {#if next}
@@ -48,11 +54,9 @@
 {/if}
 
 <p class="actions">
+  <StartReading />
   {#if place}
-    <a class="filled" href="#/ekadashi/read">Continue the full reading{place.section === 'names' ? ` from verse ${place.number}` : ''}</a>
     <a class="again" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
-  {:else}
-    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>

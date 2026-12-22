@@ -18,7 +18,8 @@
 3. **An old copy cannot get stuck.** The browser looks for a new `sw.js` at each visit, whatever state the app is in, and a new release takes over as soon as it is saved. A release that cannot even start is still replaced.
 4. **Nobody is interrupted.** An open page keeps running and offers a Reload button. Two earlier releases are kept so that such a page can still load its files.
 5. **Unchanged files are not downloaded again.**
-6. **Lost files are replaced.** At each start the page asks the worker whether everything is still saved. Missing files are saved again, and only then does the app say that it works offline.
+6. **Lost files are replaced.** At each start the page checks that a saved release is there. If it is gone, the worker saves it again, and only then does the app say that it works offline.
+7. **No visit hangs during an update.** While Chrome replaces one worker with the next, it can stop the old one without answering a page that is just opening. The worker therefore registers routes (`addRoutes`) with which the browser takes the page and its files from the cache by itself. Browsers without `addRoutes` still ask the worker.
 
 The practical effect: after a release, the first visit shows the previous version with the Reload button, and the next one shows the new version.
 

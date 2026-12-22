@@ -23,7 +23,7 @@ export class ReviewStore {
 
   outcome = $derived.by(() => applyDecisions(this.#content, this.answers))
   /** The content with this device's corrections in place. */
-  content = $derived.by((): Content => ({ ...this.#content, verses: this.outcome.verses }))
+  content = $derived.by((): Content => ({ ...this.#content, verses: this.outcome.verses, meanings: this.outcome.meanings }))
   #all = $derived.by(() => [...this.#record, ...this.outcome.accepted])
   queue = $derived.by(() => queue(this.content, this.#all))
   approvedVerses = $derived.by(() => [...labels(this.content, this.#all).values()].filter((label) => label.breaks === 'approved').length)

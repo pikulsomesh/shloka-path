@@ -47,7 +47,7 @@ test('an address opens a verse and a name', async ({ page }) => {
 test('settings change the text and are remembered', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
-  await page.getByRole('radio', { name: 'Night' }).check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.getByRole('link', { name: 'Read', exact: true }).click()
@@ -99,6 +99,25 @@ test('the display choices open over the text and keep the verse where it is', as
   await page.keyboard.press('Escape')
   await expect(page.getByRole('radio', { name: 'Huge' })).toBeHidden()
   await expect(display).toBeFocused()
+})
+
+test('the verse does not creep when the display is changed many times and the browser scrolls by whole pixels', async ({ page }) => {
+  // As Safari does: no part of a pixel, and nothing kept in place by the browser itself.
+  await page.addInitScript(() => {
+    const to = window.scrollTo.bind(window)
+    window.scrollBy = ((by: ScrollToOptions) => to({ top: Math.trunc(scrollY + (by.top ?? 0)), behavior: 'instant' })) as typeof window.scrollBy
+    addEventListener('DOMContentLoaded', () => document.head.insertAdjacentHTML('beforeend', '<style>html { overflow-anchor: none !important }</style>'))
+  })
+  await page.goto('./#/read/vsn-names-6')
+  await expect(page.locator('#vsn-names-6')).toBeInViewport()
+  await page.waitForTimeout(500)
+  const before = await topOf(page, 'vsn-names-6')
+  await page.getByRole('button', { name: 'Display' }).click()
+  for (const size of ['Huge', 'Large', 'Huge', 'Large', 'Huge', 'Large']) {
+    await page.getByRole('radio', { name: size, exact: true }).check()
+    await page.waitForTimeout(300)
+    await expect.poll(() => topOf(page, 'vsn-names-6').then((top) => Math.abs(top - before)), size).toBeLessThanOrEqual(1)
+  }
 })
 
 test('a verse opened by its address is not hidden behind the bar on a small phone', async ({ page }) => {

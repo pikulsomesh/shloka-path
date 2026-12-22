@@ -274,6 +274,8 @@ def main():
     for path in sorted(glob.glob(f"{a.clips}/**/*.json", recursive=True)):
         with open(path, encoding="utf-8") as f:
             record = json.load(f)
+        if "verse" not in record.get("extra", {}):
+            continue  # a single word, made to compare voices
         # A clip that failed its check may lack a word, and is never played.
         if not re.fullmatch(r"[a-z0-9-]+", record.get("id", "")) or record["screen"]["result"] != "pass":
             continue

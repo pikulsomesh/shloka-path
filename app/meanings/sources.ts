@@ -5,7 +5,9 @@ import { findVerse, nameOf, namesOf, texts } from '../lib/text'
 export type Source =
   | { kind: 'verses' | 'names'; text: string; key: string; field: Field }
   | { kind: 'words'; form: string }
-type Field = 'meaning' | 'explanation' | 'uncertain'
+/** A string to translate, with its English. */
+export type Piece = [source: Source, english: string]
+type Field = 'simple' | 'meaning' | 'explanation' | 'uncertain'
 
 export const verseSource = (verse: Verse, field: Field = 'meaning'): Source =>
   ({ kind: 'verses', text: findVerse(verse.id)?.text.id ?? '', key: verse.id, field })
@@ -23,3 +25,12 @@ export const sourceOf = (word: Word): Source => {
   const name = nameOf(word)
   return name ? nameSource(name) : { kind: 'words', form: word.form }
 }
+
+/** The meaning of a verse and of its words, as far as there are any. */
+export const piecesOf = (verse: Verse): Piece[] => [
+  ...(verse.meaning ? [[verseSource(verse), verse.meaning] satisfies Piece] : []),
+  ...verse.lines.flatMap(({ words }) => words.flatMap((word): Piece[] => {
+    const english = nameOf(word)?.meaning ?? word.meaning
+    return english ? [[sourceOf(word), english]] : []
+  })),
+]

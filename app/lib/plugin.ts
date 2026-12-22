@@ -8,7 +8,7 @@ import type { Text } from './text'
  *   export default { pages: [{ route: 'listen', component: Listen, nav: { label: 'Listen', order: 30 } }] } satisfies Plugin
  *
  * Nothing else has to change. Lower orders come first: Today 10, Read 20, Listen 30, Practise 40,
- * Ekadashi 50. The menu is full at five, so link a new page from Settings or from the page it belongs to.
+ * and nothing more. The menu is full, so link a new page from Settings or from the page it belongs to.
  */
 export interface Plugin {
   pages?: PluginPage[]
@@ -72,7 +72,7 @@ export interface PluginPage {
 
 export interface Panel {
   component: Component
-  /** Lowest first. A function can move a block, such as Ekadashi to the top of Today on the day itself. */
+  /** Lowest first. A function can move a block, such as to the top of Today on a certain day. */
   order: number | (() => number)
 }
 

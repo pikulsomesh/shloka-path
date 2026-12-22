@@ -1,4 +1,6 @@
-/** Which lessons of the course are finished. It is kept on this device only, and Delete my data removes it. */
+import { noteChange } from '../lib/local'
+
+/** Which lessons of the course are finished. `app/carry` takes it to the learner's other devices. */
 const KEY = 'shloka-path-sounds'
 
 export function readFinished(text: string | null): string[] {
@@ -36,6 +38,7 @@ class Finished {
     this.#ids = [...this.#ids, id]
     try {
       localStorage.setItem(KEY, JSON.stringify(this.#ids))
+      noteChange()
     } catch {
       // As above.
     }

@@ -1,5 +1,5 @@
 import { untrack } from 'svelte'
-import { choices, readSettings, settings } from '../lib/settings.svelte'
+import { choices, readSettings, remembered, settings } from '../lib/settings.svelte'
 import type { Setting } from './format'
 import type { ProgressStore } from './store'
 
@@ -20,9 +20,11 @@ export function resetSettings(): void {
 /**
  * Keeps the choices on the Settings page and the saved progress in step, so that export and sync
  * carry them. The page itself keeps reading its own copy, which is ready before the first paint.
+ * That copy is saved at once and the store a moment later, so when the page opens and they differ, the page's is newer.
  */
 export function linkSettings(store: ProgressStore, saved: () => Record<string, Setting>): void {
   const applied: Record<string, number> = {}
+  let own = remembered
   $effect.root(() => {
     $effect(() => {
       const values = saved()
@@ -33,8 +35,9 @@ export function linkSettings(store: ProgressStore, saved: () => Record<string, S
           if (!setting || setting.at <= (applied[key] ?? 0) || !usable(key, setting.value)) continue
           applied[key] = setting.at
           known[key] = setting.value
-          Object.assign(settings, { [key]: setting.value })
+          if (!own.has(key)) Object.assign(settings, { [key]: setting.value })
         }
+        own = new Set()
       })
     })
     $effect(() => {

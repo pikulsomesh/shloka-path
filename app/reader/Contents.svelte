@@ -38,6 +38,7 @@
     {/each}
     <li><a href="#/my-verses">Read your own verse</a></li>
   </ul>
+  <p><a href="#/print/{text.id}">Print or save as PDF</a></p>
 {/snippet}
 
 {#if beside}

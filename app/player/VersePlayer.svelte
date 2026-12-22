@@ -42,7 +42,9 @@
     />
     <EarTick pause={session.preferences.lesson.pause} onchange={(pause) => session.adjustLesson({ pause })} />
     {#if mine && player.cue?.kind === 'turn'}<p role="status">{turnText(player.cue)}</p>{/if}
-    {#if item.verse.audioReview !== 'approved'}
+    {#if item.voice}
+      <p>In the voice “{item.voice}”, recorded on this device.</p>
+    {:else if item.verse.audioReview !== 'approved'}
       <p>Unreviewed. A computer voice made this chanting, and no person has checked it yet.</p>
     {/if}
   </div>

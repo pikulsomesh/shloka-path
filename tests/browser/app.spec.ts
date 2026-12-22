@@ -42,10 +42,10 @@ test('can be installed from its subfolder', async ({ page, request }) => {
   }
 })
 
-test('the menu has five entries that stay on one row, and names each page', async ({ page }) => {
+test('the menu has four entries that stay on one row, and names each page', async ({ page }) => {
   await page.goto('./')
   const entries = page.getByRole('navigation', { name: 'Main' }).getByRole('link')
-  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise', 'Ekadashi'])
+  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise'])
   const { width, height } = page.viewportSize()!
   for (const size of [320, 360, 412, width]) {
     await page.setViewportSize({ width: size, height })
@@ -97,6 +97,16 @@ test('the script changes in one step wherever a verse is shown', async ({ page }
     await page.getByLabel('Change script').selectOption(script)
     await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(letters)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
+  }
+})
+
+test('the top of the page keeps to one row on a phone before our own letters arrive', async ({ page }) => {
+  // One of the widest typefaces a device may show in the meantime.
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('--verse', "'DejaVu Serif'")))
+  await page.goto('./#/settings')
+  for (const width of [320, 360, 375, 384, 390, 393, 402, 412, 440]) {
+    await page.setViewportSize({ width, height: 660 })
+    expect(await page.getByRole('banner').evaluate((header) => header.getBoundingClientRect().height), `${width}`).toBeLessThan(60)
   }
 })
 
