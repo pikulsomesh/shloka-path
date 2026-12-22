@@ -12,7 +12,7 @@
     { id: 'marks', title: 'Reading the marks' },
     { id: 'letters', title: 'Saying the letters' },
     { id: 'scripts', title: 'Reading in other scripts' },
-    { id: 'install', title: 'Putting it on your phone' },
+    { id: 'install', title: 'Installing the app' },
     { id: 'unreviewed', title: 'What “unreviewed” means' },
   ]
 
