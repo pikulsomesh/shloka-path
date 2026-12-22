@@ -85,12 +85,12 @@
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
       {#each sections(division.chapters) as { name, chapters } (chapters[0]!.id)}
       {#if name}<h3>{name}</h3>{/if}
-      <ol class={{ numbers: chapters.every((chapter) => !chapter.name && !chapter.title && !detailedAt(chapter)) }}>
+      <ol class={{ numbers: chapters.every((chapter) => !chapter.name && !chapter.title && !detailedAt(chapter) && !chapter.meanings) }}>
         {#each chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               {#if chapter.name}<span>{chapter.name}</span>{:else}<span class="n">{chapter.id}</span>{/if}{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
-              {#if detailedAt(chapter)}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
+              {#if detailedAt(chapter) || chapter.meanings}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>

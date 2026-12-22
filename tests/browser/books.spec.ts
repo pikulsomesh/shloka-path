@@ -105,3 +105,9 @@ test('the Mahābhārata lists its chapters under the smaller books, and leads to
   await expect(page).toHaveURL(/#\/read\/vsn-names-1$/)
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Viṣṇu')
 })
+
+test('a chapter with English meanings shows them under its verses, marked as unreviewed', async ({ page }) => {
+  await page.goto('#/book/padma-purana/6/41')
+  await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
+  await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+})

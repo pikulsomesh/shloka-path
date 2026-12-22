@@ -6,6 +6,7 @@ import type { BookInfo } from '../../content/books.types'
 import { readChapter } from '../../tools/books/format'
 import { books } from '../../app/books/list'
 import { packBook } from '../../tools/books/pack'
+import { addMeanings } from '../../tools/books/padma-purana'
 
 const root = new URL('../../content/books/', import.meta.url)
 const read = (path: string) => readFileSync(new URL(path, root), 'utf8')
@@ -69,4 +70,11 @@ test.for(ids.filter(isSanskrit))('%s holds clean text that survives a change of 
             wrong.push(`${where}, verse ${number ?? '?'}: ${line}`)
     }
   expect(wrong.slice(0, 20)).toEqual([])
+})
+
+test('the meanings of a Padma Purāṇa chapter stay with their verses', () => {
+  const verses = [{ number: '1', lines: ['a'] }, { lines: ['b'] }, { number: '2', lines: ['c'] }, { prose: true as const, lines: ['iti'] }]
+  expect(addMeanings(verses, '1 = One.\n1+ = Between.\n2 = Two.\n', '6-1').map(({ meaning }) => meaning)).toEqual(['One.', 'Between.', 'Two.', undefined])
+  expect(() => addMeanings(verses, '1 = One.\n2 = Two.\n', '6-1')).toThrow('verse 1+')
+  expect(() => addMeanings(verses, '1 = One.\n1+ = Between.\n2 = Two.\n3 = Three.\n', '6-1')).toThrow('left over')
 })
