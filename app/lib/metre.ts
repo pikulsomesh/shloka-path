@@ -1,5 +1,5 @@
-import type { Verse } from '../../content/types'
-import { countSyllables } from './sanskrit'
+import type { Verse } from '../../content/types.ts'
+import { countSyllables } from './sanskrit.ts'
 
 /** Syllables in a quarter verse. A printed line holds one quarter or two. */
 export const METRES: Record<string, number> = {
@@ -18,6 +18,7 @@ export const METRES: Record<string, number> = {
   drutavilambita: 12,
   sragvini: 12,
   praharshini: 13,
+  manjubhashini: 13,
   vasantatilaka: 14,
   malini: 15,
   panchachamara: 16,

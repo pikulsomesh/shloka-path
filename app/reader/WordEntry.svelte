@@ -6,8 +6,9 @@
   import { commentaryOn, nameOf, names } from '../lib/text'
   import { languages } from '../meanings/languages'
   import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource, otherSource, sourceOf } from '../meanings/sources'
   import { translate } from '../meanings/translations.svelte'
-  import WordMeaning, { sourceOf } from '../meanings/WordMeaning.svelte'
+  import WordMeaning from '../meanings/WordMeaning.svelte'
   import Commentary from './Commentary.svelte'
 
   /** On a name's own page the heading stands above, and the link to that page is not needed. */
@@ -29,11 +30,11 @@
     {#if !page}<p class="number">Name {name.n}</p>{/if}
     <p class="meaning"><WordMeaning {word} /></p>
     {#if name.other}
-      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: <Meaning source={{ kind: 'names', text: 'vsn', key: `${name.n}-other`, field: 'meaning' }} english={name.other.meaning} /></p>
+      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: <Meaning source={otherSource(name)} english={name.other.meaning} /></p>
     {/if}
     {#await meaningOfName(name) then more}
-      {#if more?.explanation}<p><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'explanation' }} english={more.explanation} /></p>{/if}
-      {#if more?.uncertain}<p class="doubt"><Meaning source={{ kind: 'names', text: 'vsn', key: String(name.n), field: 'uncertain' }} english={more.uncertain} /></p>{/if}
+      {#if more?.explanation}<p><Meaning source={nameSource(name, 'explanation')} english={more.explanation} /></p>{/if}
+      {#if more?.uncertain}<p class="doubt"><Meaning source={nameSource(name, 'uncertain')} english={more.uncertain} /></p>{/if}
       {#if more?.explanation}<p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then open the name again.</p>

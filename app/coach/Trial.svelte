@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
+  import { deviceOf } from '../lib/device.ts'
   import { findVerse } from '../lib/text'
   import Choice from '../lib/Choice.svelte'
   import { checkTake, padSilence, SAMPLE_RATE, toWav, type TakeProblem } from './audio.ts'
@@ -7,7 +8,8 @@
   import { modelFiles } from './model-files.ts'
   import { Recorder } from './recorder.ts'
   import { scoreLine, SETTINGS } from './score.ts'
-  import { forgetSpeed, isolate, knownSpeed, leaveIsolation, measureSpeed, type Speed } from './speed.ts'
+  import { diedWhileStarting, fitOf, forgetDeath, markStart } from './fit.ts'
+  import { canMeasure, forgetSpeed, isolate, keepSingle, knownSpeed, leaveIsolation, measureSpeed, time, type Speed } from './speed.ts'
   import { deleteAllTakes, readTake, saveTake } from './takes.ts'
   import { buildTasks, LIMITS, summarise, type TakeResult, type TrialSet } from './trial.ts'
 
@@ -46,6 +48,12 @@
   let message = $state('')
   let playback = $state('')
   let confirming = $state(false)
+
+  // Chrome says roughly how much memory a device has. Others say nothing.
+  const memory = (navigator as { deviceMemory?: number }).deviceMemory
+  const here = deviceOf(navigator.userAgent, navigator.maxTouchPoints)
+  let died = $state(diedWhileStarting())
+  const fit = $derived(fitOf(here, memory, died))
 
   const listener = new Listener()
   const recorder = new Recorder()
@@ -87,7 +95,7 @@
 
   onMount(async () => {
     if ((await Listener.isSaved()) && model === 'none') model = 'saved'
-    await isolate(() => model === 'loading' || model === 'measuring' || model === 'ready')
+    if (fit.threads === 'measure') await isolate(() => model === 'loading' || model === 'measuring' || model === 'ready')
   })
   onDestroy(() => {
     recorder.cancel()
@@ -101,32 +109,36 @@
   async function loadModel() {
     message = ''
     model = 'loading'
+    const finished = markStart()
     try {
-      if (!speed && (await Listener.isSaved())) await measure()
-      model = 'loading'
-      await listener.load((fraction) => (progress = fraction), speed?.threads)
-      if (!speed && listener.saved) {
-        // Just downloaded. Now that it is on the device, find out how it runs best.
-        listener.close()
-        await measure()
-        model = 'loading'
-        await listener.load((fraction) => (progress = fraction), speed!.threads)
+      const load = () => listener.load((fraction) => (progress = fraction), speed?.threads)
+      await load()
+      if (!speed) {
+        model = 'measuring'
+        const single = await time(listener)
+        if (fit.threads === 'one' || !listener.saved || !canMeasure()) speed = keepSingle(single)
+        else {
+          listener.close()
+          speed = await measureSpeed(single, (done, total) => (step = `Test ${done + 1} of ${total}`))
+          model = 'loading'
+          await load()
+        }
       }
       model = 'ready'
       if (!listener.saved) message = 'The listening model works, but this device could not keep it. It will download again next time.'
     } catch (error) {
       model = (await Listener.isSaved()) ? 'saved' : 'none'
       explain(error)
+    } finally {
+      finished()
     }
   }
 
-  async function measure() {
-    model = 'measuring'
-    speed = await measureSpeed((done, total) => (step = `Test ${done + 1} of ${total}`))
+  function tryAnyway() {
+    forgetDeath()
+    died = false
   }
 
-  // Chrome says roughly how much memory a device has, up to 8 GB. Others say nothing.
-  const memory = (navigator as { deviceMemory?: number }).deviceMemory
   let copied = $state(false)
 
   async function copySpeed() {
@@ -245,7 +257,7 @@
           if (pcm) sounds[id] = await asText(toWav(pcm))
         }
       }
-      const file = { made: new Date().toISOString(), app: __COMMIT__, model: modelFiles.revision, browser: navigator.userAgent, cores: navigator.hardwareConcurrency, isolated: crossOriginIsolated, speed, settings: SETTINGS, summary, takes, sounds }
+      const file = { made: new Date().toISOString(), app: __COMMIT__, model: modelFiles.revision, browser: navigator.userAgent, device: here, memory, cores: navigator.hardwareConcurrency, isolated: crossOriginIsolated, speed, settings: SETTINGS, summary, takes, sounds }
       const link = document.createElement('a')
       link.href = URL.createObjectURL(new Blob([JSON.stringify(file)], { type: 'application/json' }))
       link.download = `speech-trial-${file.made.slice(0, 10)}.json`
@@ -272,6 +284,7 @@
       await deleteAllTakes()
       await Listener.forget()
       forgetSpeed()
+      tryAnyway()
       if (model === 'saved') model = 'none'
       message = 'Results, recordings and the saved listening model are deleted from this device.'
     } catch (error) {
@@ -294,13 +307,16 @@
       <progress max="1" value={progress} aria-label="Getting the model ready"></progress>
       <p>{Math.round(progress * 100)}%. Keep this page open.</p>
     {:else if model === 'measuring'}
-      <p>Finding the fastest way to run it on this device. This is needed once and can take a minute. {step}.</p>
+      <p>Finding the fastest way to run it on this device. This is needed once and can take a minute. {step}</p>
+    {:else if fit.level === 'no'}
+      <p><strong>Not on this device.</strong> {fit.advice}</p>
+      {#if died}<button onclick={tryAnyway}>Try again anyway</button>{/if}
     {:else if model === 'saved'}
       <p>The model is already on this device.</p>
       <button class="main" onclick={loadModel}>Start the model</button>
     {:else}
       <p>It is a download of about 200 MB, needed once. Use Wi-Fi.</p>
-      {#if memory && memory < 4}<p>This device has little memory, so the model may not start.</p>{/if}
+      {#if fit.advice}<p>{fit.advice}</p>{/if}
       <button class="main" onclick={loadModel}>Download the model</button>
     {/if}
   </section>
@@ -389,7 +405,7 @@
 {#if speed}
   <section>
     <h2>Speed on this device</h2>
-    <p>Time to work through 8 seconds of chanting, which is about one line. The fastest setting is in use.</p>
+    <p>Time to work through 8 seconds of chanting, which is about one line. {speed.tried.length > 1 ? 'The fastest setting is in use.' : ''}</p>
     <table class="speed">
       <thead><tr><th>Processor threads</th><th>Time</th></tr></thead>
       <tbody>
@@ -398,7 +414,6 @@
         {/each}
       </tbody>
     </table>
-    {#if speed.tried.length === 1}<p class="quiet">This browser allows only one thread here.</p>{/if}
     <div class="row">
       <button disabled={model !== 'ready' || phase !== 'idle'} onclick={measureAgain}>Measure again</button>
       <button onclick={copySpeed}>{copied ? 'Copied' : 'Copy the timings'}</button>

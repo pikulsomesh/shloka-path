@@ -1,5 +1,5 @@
 // Drafts the content files for a new text. See docs/adding-a-text.md.
-//   node tools/newtext/cli.ts texts/narayana-kavacha.txt [--redo] [--report report.md]
+//   node tools/newtext/cli.ts texts/narayana-kavacha.txt [--redo] [--report report.md] [--dry-run] [--id name]
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -8,13 +8,13 @@ import type { Name, Part, TextInfo, Word } from '../../content/types.ts'
 import { buildLexicon } from './breaks.ts'
 import { draftText } from './draft.ts'
 
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { redo: { type: 'boolean' }, report: { type: 'string' } } })
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { redo: { type: 'boolean' }, report: { type: 'string' }, 'dry-run': { type: 'boolean' }, id: { type: 'string' } } })
 const file = positionals[0]
 if (!file) throw new Error('Give the file to read, such as texts/narayana-kavacha.txt')
 
 const root = fileURLToPath(new URL('../../content/texts/', import.meta.url))
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8'))
-const id = basename(file, '.txt')
+const id = values.id ?? basename(file, '.txt')
 const folder = join(root, id)
 
 const save = (path: string, data: unknown) => writeFileSync(path, JSON.stringify(data, null, 2) + '\n')
@@ -40,10 +40,12 @@ try {
   const names = read<Name[]>(join(root, 'vsn', 'names.data.json')).map((name) => name.roman)
 
   const { info, parts, report } = draftText(id, readFileSync(file, 'utf8'), buildLexicon(words, names), ownOrder ?? lastOrder + 1)
-  rmSync(folder, { recursive: true, force: true })
-  mkdirSync(folder, { recursive: true })
-  save(join(folder, 'text.json'), info)
-  for (const { file, part } of parts) save(join(folder, file), part)
+  if (!values['dry-run']) {
+    rmSync(folder, { recursive: true, force: true })
+    mkdirSync(folder, { recursive: true })
+    save(join(folder, 'text.json'), info)
+    for (const { file, part } of parts) save(join(folder, file), part)
+  }
   if (values.report) writeFileSync(values.report, report)
   else console.log(report)
 } catch (error) {

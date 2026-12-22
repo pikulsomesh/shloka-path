@@ -1,7 +1,8 @@
 <script lang="ts">
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
-  import { reasons, upcoming, whenIs } from './calendar'
+  import BreakFast from './BreakFast.svelte'
+  import { breaksOn, endingsOf, reasons, upcoming, whenIs } from './calendar'
   import Days from './Days.svelte'
   import { savedPlace, savePlace } from './saved'
   import { currentDay } from './today.svelte'
@@ -10,16 +11,24 @@
   let shown = $state(6)
   const dates = $derived(upcoming(day.value))
   const next = $derived(dates[0])
+  const endings = $derived(breaksOn(day.value))
   const place = findVerse(savedPlace() ?? '')?.verse
 </script>
 
 <h1>Ekadashi</h1>
+
+{#if endings.length > 0}
+  <h2>Break the fast today</h2>
+  <BreakFast {endings} />
+{/if}
 
 {#if next}
   <h2>{next.name} Ekadashi is {whenIs(next, day.value)}</h2>
   <Days date={next} />
   {#if next.reason}<p class="quiet">{reasons[next.reason]}</p>{/if}
   {#if next.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
+  <h3>When to break the fast</h3>
+  <BreakFast endings={endingsOf(next)} dated />
 {/if}
 
 <p class="actions">
@@ -36,7 +45,7 @@
 <h2>Dates for Dallas</h2>
 <p>
   These are calculated from the positions of the sun and moon, not copied from a calendar. If your temple gives another
-  day, follow your temple.
+  day or time, follow your temple.
 </p>
 <ul>
   {#each dates.slice(1, shown + 1) as date (date.smarta)}
@@ -72,6 +81,7 @@
   .quiet { color: var(--muted); }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin-top: 1.25rem; }
   .actions a { line-height: 3rem; }
+  h3 { margin-top: 1rem; font-size: 1.1rem; }
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   li { display: grid; grid-template-columns: minmax(8.5rem, 1fr) 3fr; gap: 0 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   strong { padding-top: 0.25rem; font: 700 1.1rem/1.4 var(--verse); }

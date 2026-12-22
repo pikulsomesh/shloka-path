@@ -3,6 +3,8 @@
   import { dayOf } from './days'
   import { FormatError, parseProgress } from './format'
   import { noteExport, progress } from './progress.svelte'
+  import { keptInFile } from '../saved/format'
+  import { saved } from '../saved/saved.svelte'
   import { resetSettings } from './settings-link.svelte'
 
   let message = $state('')
@@ -11,7 +13,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. They read it again when they open. */
-  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses']
+  const placesAndChoices = ['shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa']
 
   function clearDevice() {
     try {
@@ -42,7 +44,7 @@
     attempt(async () => {
       const now = Date.now()
       const name = `shloka-path-progress-${dayOf(now)}.json`
-      const url = URL.createObjectURL(new Blob([JSON.stringify(await saving().read())], { type: 'application/json' }))
+      const url = URL.createObjectURL(new Blob([JSON.stringify({ ...(await saving().read()), kept: saved.all })], { type: 'application/json' }))
       const link = document.createElement('a')
       link.href = url
       link.download = name
@@ -63,9 +65,15 @@
       } catch {
         throw new FormatError('This is not a Shloka Path progress file.')
       }
-      const added = await saving().importFile(parseProgress(data))
-      if (added === 0) return 'Imported. Everything in your practice history was already here.'
-      return `Imported. ${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
+      const progressInFile = parseProgress(data)
+      const kept = keptInFile(data)
+      const added = await saving().importFile(progressInFile)
+      const keptAdded = saved.add(kept)
+      const history = added === 0
+        ? 'Everything in your practice history was already here.'
+        : `${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
+      if (keptAdded === 0) return `Imported. ${history}`
+      return `Imported. ${history} ${keptAdded} ${keptAdded === 1 ? 'favourite or note was' : 'favourites and notes were'} added.`
     }, 'The file could not be imported. Nothing was changed.')
     // Lets the same file be chosen again.
     picker.value = ''
@@ -76,6 +84,7 @@
       await saving().clear()
       resetSettings()
       clearDevice()
+      saved.clear()
       asking = false
       return 'Your progress was deleted.'
     }, 'Your progress could not be deleted. Try again.')
@@ -85,7 +94,8 @@
   <h2 id="backup-heading">Your progress</h2>
   <p>
     Your progress is saved in this browser, which may clear it if space runs low. Export a file to keep a copy, or to
-    import on another device. Importing adds to what is there and never removes anything.
+    import on another device. Importing adds to what is there and never removes anything. The file holds your favourites and
+    notes too, so anyone who opens it can read them.
   </p>
   <div class="actions">
     <button type="button" class="progress-button" onclick={exportFile} disabled={busy}>Export my progress</button>
@@ -96,8 +106,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak, settings, reading places and the verses you pasted. Export a file first
-        if you might want your history and settings back. The file does not hold your pasted verses. Saved audio and any answers from review mode stay on this device.
+        This deletes your practice history, streak, settings, reading places, favourites, notes, unfinished japa rounds and the verses you pasted.
+        Export a file first if you might want your history, settings, favourites and notes back. The file does not hold your pasted verses or unfinished rounds. Saved audio and any answers from review mode stay on this device.
       </p>
       <div class="actions">
         <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>
