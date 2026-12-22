@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Lotus from './lib/Lotus.svelte'
+  import ThemeButton from './lib/ThemeButton.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
@@ -102,6 +103,7 @@
 {#if !quiet}
   <header>
     <a class="name" href="#/today"><Lotus />Shloka Path</a>
+    <ThemeButton />
     <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>Settings</a>
     <nav aria-label="Main">
       {#each links as link (link.page)}
@@ -210,6 +212,10 @@
     nav { position: static; width: 100%; padding-bottom: 0; }
     main:not(.quiet) { padding-bottom: 2.5rem; }
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
+  }
+  /* Keeps the menu, the light and dark button and Settings on one row of a narrow window. */
+  @media (min-width: 48rem) and (max-width: 56rem) {
+    header, nav { column-gap: 1rem; }
   }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
      docs/devices/tablets.md says why these widths. */
