@@ -67,9 +67,9 @@
 </p>
 <p>
   The 30 hymns to Viṣṇu, Kṛṣṇa and Rāma, such as the Rāma Rakṣā and the Gopī Gītā, are from Sanskrit Wikisource, shared under
-  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word breaks and
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word breaks and
   meanings.
-  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-vishnu-hymns.md">Every page and every difference is listed</a>.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-vishnu-hymns.md">Every page and every difference is listed</a>.
 </p>
 <p>
   The Lalitā Sahasranāma is from
