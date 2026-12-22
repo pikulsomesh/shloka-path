@@ -26,6 +26,8 @@ One block for each verse, with a blank line between blocks:
 
 `tools/books/pack.ts` packs the chapters into files of about 200 KB when the app is built. Nothing else has to change for a new book.
 
-A book in another language names it in `book.json` with `language` and `script`. Its lines are then kept exactly as written, in its own letters, and shown without the Sanskrit reading marks.
+A book in another language names it in `book.json` with `language` and `script`. Its lines are then kept exactly as written, in its own letters, and shown without the Sanskrit reading marks. Odia has its own choice of letters (`app/lib/odia.ts`). A Sanskrit verse printed inside an Odia book stays in Odia letters: name it with `~ Sanskrit` and give it no language.
+
+`tools/books/odia-wikisource.ts` makes the two Odia books from the pages saved in `content/sources/odia`. Run it again after a change there; do not edit their chapters by hand.
 
 Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.
