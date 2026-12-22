@@ -25,9 +25,12 @@ const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gu
 /** The meanings in other languages, saved only when their language is chosen. */
 const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
 
-/** Opens the site again until it shows the title, as someone would over a few visits. */
+/**
+ * Opens the site again until it shows the title, as someone would over a few visits. Chrome looks for a new release only
+ * after a page has been left alone for a moment, so each visit lasts a little.
+ */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toMatch(new RegExp(`${title}$`))
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 25_000, intervals: [1_500] }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
@@ -269,6 +272,7 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
 })
 
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
+  test.slow()
   const kept = () =>
     page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
   const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
