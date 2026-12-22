@@ -199,7 +199,7 @@
 </p>
 <p>
   Typefaces: Gentium Plus by SIL International; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro
-  Typeworks; Noto Serif Gujarati and Oriya by the Noto Project; and Gayathri by Swathanthra Malayalam Computing. All are under
+  Typeworks; Noto Serif Gujarati by the Noto Project; Odia OT Jagannatha by Sujata Patel; and Gayathri by Swathanthra Malayalam Computing. All are under
   the SIL Open Font License.
 </p>
 

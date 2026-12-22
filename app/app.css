@@ -42,7 +42,7 @@
 
 /* The app's own words in Hindi and Odia. app/lib/language.svelte.ts sets the language of the page. */
 :root:lang(hi) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Sans Devanagari', var(--deva); --verse: 'Gentium Plus', var(--deva); }
-:root:lang(or) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', 'Noto Serif Oriya', sans-serif; --verse: 'Gentium Plus', 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+:root:lang(or) { --ui: 'Jagannatha', system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', sans-serif; --verse: 'Gentium Plus', 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* Their vowel signs stand above and below the letters. */
 :root:is(:lang(hi), :lang(or)) :is(h1, h2, h3) { line-height: 1.35; }
 
@@ -52,7 +52,7 @@
 [data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
 [data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
 [data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
-[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+[data-script='odia'] { --script: 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
 [data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
 [data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }

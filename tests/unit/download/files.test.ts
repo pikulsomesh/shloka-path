@@ -50,7 +50,7 @@ test('a PDF is well formed, holds its typefaces and says what was written', asyn
   const rows = [...text.slice(start).matchAll(/^(\d{10}) 00000 n/gm)].map(([, offset]) => Number(offset))
   expect(rows.length).toBeGreaterThan(10)
   rows.forEach((offset, i) => expect(text.slice(offset, offset + 12)).toMatch(new RegExp(`^${i + 1} 0 obj`)))
-  expect(text).toContain('SHLOKA+NotoSerifOriya')
+  expect(text).toContain('SHLOKA+Jagannatha')
   expect(text).toContain('/MediaBox [0 0 419.53 595.28]')
   const pages = [...text.matchAll(/\/Contents (\d+) 0 R/g)].map(([, id]) => {
     const from = data.indexOf('stream\n', rows[Number(id) - 1]) + 7

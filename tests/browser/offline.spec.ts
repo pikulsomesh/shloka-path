@@ -23,7 +23,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 }
 
 /** The fonts that are saved only when their script is chosen. */
-const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
+const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-gujarati|jagannatha|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
 const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
 /** The long books, saved a part at a time when the reader opens a chapter or asks for the whole book. */
