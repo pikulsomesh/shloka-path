@@ -114,7 +114,7 @@ export function join(first: string, second: string, word = first): Join {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
     if (next === 'c' || next === 'j' || next === 'l') return make(next, next, `t before ${next} becomes ${next}`)
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
-    if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'h') return make('d', 'dh', 't + h becomes ddh')
   }
   if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)

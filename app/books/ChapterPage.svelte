@@ -7,7 +7,7 @@
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
-  import { settings } from '../lib/settings.svelte'
+  import { settings, show } from '../lib/settings.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
@@ -46,6 +46,9 @@
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
+  /** How many lines have word breaks, and how many could. */
+  const divided = $derived(blocks?.reduce((sum, { breaks }) => sum + Object.keys(breaks ?? {}).length, 0) ?? 0)
+  const verseLines = $derived(blocks?.reduce((sum, { prose, lines }) => sum + (prose ? 0 : lines.length), 0) ?? 0)
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
   /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
   const isSong = (kind?: string) => !!kind?.startsWith('Song ')
@@ -116,6 +119,9 @@
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
   {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
+  {#if divided}
+    <p class="note">{divided} of the {verseLines} lines here have word breaks. <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{#if index?.breaks}{' '}{index.breaks}{/if}</p>
+  {/if}
 {/snippet}
 
 {#snippet one(block: BookVerse, i: number)}
@@ -127,8 +133,10 @@
       {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
       {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
       {#each block.lines as line, l (l)}
-      {#if sanskrit}
-          <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+        {#if sanskrit}
+          {const breaks = $derived(block.breaks?.[l])}
+          <SanskritLine line={{ printed: line, easy: breaks?.easy ?? line, words: [] }} view={settings.view === 'easy' ? 'easy' : 'printed'} metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+          {#if breaks && settings.view === 'meaning'}<p class="words" lang="sa">{breaks.words.split(' ').map((word) => word.split('+').map((part) => show(part)).join(' + ')).join(' · ')}</p>{/if}
         {:else if language === 'or'}
           <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
         {:else}
@@ -186,6 +194,7 @@
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
   .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }
   /* Both halves of a short couplet share a row where they fit, as they are printed. */
   .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .prose { color: var(--muted); }

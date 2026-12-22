@@ -64,6 +64,15 @@
   word breaks and meanings.
 </p>
 <p>
+  The <a href="#/book/ramayana">Rāmāyaṇa</a> is from
+  <a href="https://sa.wikisource.org/wiki/वाल्मीकिरामायणम्">Sanskrit Wikisource</a>, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
+  we also joined words that the source prints apart, with help from the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The word breaks of the Rāmāyaṇa come from the same
+  corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
+</p>
+<p>
   The complete Padma Purāṇa was typed by the volunteers of
   <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.

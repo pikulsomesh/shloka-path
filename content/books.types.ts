@@ -15,6 +15,8 @@ export interface BookInfo {
   edition: string
   /** Set when every verse has its meaning in English. */
   meanings?: true
+  /** Where the word breaks come from, and why some lines have none, in sentences for the reader. */
+  breaks?: string
   /** What the reader gets now and what has been checked, where the usual sentence on the book's page does not fit. */
   state?: string
   /** What is missing or damaged, in sentences for the reader. */
@@ -28,10 +30,10 @@ export interface Division {
   /** The name of the folder, and part of every address. */
   id: string
   title: string
-  /** One line about this division, such as which version of the text it holds. */
-  note?: string
   /** For a part that many people read by itself. It gets its own place on the shelf and its own page, #/book/<book>/<division>. */
   alone?: { title: string; about: string; order: number }
+  /** One line about this division, such as which version of the text it holds. */
+  note?: string
   chapters: Chapter[]
 }
 

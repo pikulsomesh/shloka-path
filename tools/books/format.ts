@@ -13,6 +13,15 @@ export interface BookVerse {
   /** What the verse means, in English. Always shown as unreviewed. */
   meaning?: string
   lines: string[]
+  /** Word breaks for the lines that have them, by the line's place from 0. Always shown as unreviewed. */
+  breaks?: Record<number, LineBreaks>
+}
+
+export interface LineBreaks {
+  /** The line with hyphens added, for reading aloud. */
+  easy: string
+  /** Every word by itself, with + between the parts of a compound. */
+  words: string
 }
 
 export function readChapter(source: string): BookVerse[] {
@@ -25,7 +34,12 @@ export function readChapter(source: string): BookVerse[] {
       for (const row of block.split('\n').map((row) => row.trim())) {
         if (/^\d+[a-z]?(-\d+[a-z]?)?$/.test(row)) verse.number = row
         else if (row.startsWith('@ ')) verse.speaker = row.slice(2)
-        else if (row.startsWith('= ')) verse.meaning = row.slice(2)
+        else if (row.startsWith('+ ')) {
+          const [easy, words] = row.slice(2).split(' | ')
+          const at = verse.lines.length - 1
+          if (!words || easy!.replaceAll('-', '') !== verse.lines[at]) throw new Error(`These breaks do not fit the line above them: ${row}`)
+          verse.breaks = { ...verse.breaks, [at]: { easy: easy!, words } }
+        } else if (row.startsWith('= ')) verse.meaning = row.slice(2)
         else if (row.startsWith('~ ')) {
           const [, kind, language] = row.slice(2).match(/^(.*?)(?: (sa|or|awa))?$/)!
           verse.kind = kind!
