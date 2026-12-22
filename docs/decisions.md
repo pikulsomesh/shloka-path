@@ -131,3 +131,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The guide shows both Smarta and Vaishnava dates and times until the reader picks one | We do not know which tradition a reader follows |
 | 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
 | 2026-12-22 | Install steps are chosen from the reader's device and browser, with a list to look up another device | One long page for all devices hid the steps that mattered. The table and its sources are in `docs/installing.md` |
+| 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
+| 2026-12-22 | Eight festival days are given for Dallas, each with what to read. Where the rule leaves two days open, both are shown, and Varāha and Hanumān Jayantī are left out | A guess would look like a fact. The rules, checks and doubts are in `docs/festivals.md` |
