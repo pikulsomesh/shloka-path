@@ -1,0 +1,304 @@
+{
+  "section": "closing",
+  "title": "After the 108 names of Sūrya",
+  "verses": [
+    {
+      "id": "surya-108-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etad vai kīrtanīyasya sūryasyāmitatejasaḥ",
+          "easy": "etad vai kīrta-nīyasya sūryasyā-mita-tejasaḥ",
+          "words": [
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before v becomes d",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "kīrtanīyasya",
+              "parts": [
+                "kīrtanīyasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of him who should be sung",
+              "confidence": "high"
+            },
+            {
+              "form": "sūryasya",
+              "parts": [
+                "sūryasya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "amitatejasaḥ",
+              "parts": [
+                "amita",
+                "tejasaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "of boundless brilliance",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāmnām aṣṭaśataṃ puṇyaṃ śakreṇoktaṃ mahātmanā",
+          "easy": "nāmnām aṣṭaśataṃ puṇyaṃ śakreṇoktaṃ mahātmanā",
+          "words": [
+            {
+              "form": "nāmnām",
+              "parts": [
+                "nāmnām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of names",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭaśatam",
+              "parts": [
+                "aṣṭa",
+                "śatam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "hundred and eight",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "śakreṇa",
+              "parts": [
+                "śakreṇa"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "by Indra",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + u becomes o",
+              "meaning": "was told",
+              "confidence": "high"
+            },
+            {
+              "form": "mahātmanā",
+              "parts": [
+                "mahā",
+                "ātmanā"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "by the great soul",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "These are the holy hundred and eight names of the sun, who should be sung and whose brilliance has no bounds. Indra, the great soul, told them.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "surya-108-closing-2",
+      "section": "closing",
+      "number": 2,
+      "metre": "aparavaktra",
+      "lines": [
+        {
+          "printed": "suragaṇapitṛyakṣasevitaṃ hyasuraniśācarasiddhavanditam",
+          "easy": "sura-gaṇa-pitṛ-yakṣa-sevitaṃ hyasura-niśācara-siddha-vanditam",
+          "words": [
+            {
+              "form": "suragaṇapitṛyakṣasevitam",
+              "parts": [
+                "sura",
+                "gaṇa",
+                "pitṛ",
+                "yakṣa",
+                "sevitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "served by gods, ancestors and Yakṣas",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "asuraniśācarasiddhavanditam",
+              "parts": [
+                "asura",
+                "niśācara",
+                "siddha",
+                "vanditam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "saluted by demons, night-wanderers and Siddhas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "varakanakahutāśanaprabhaṃ tvam api manasy abhidhehi bhāskaram",
+          "easy": "vara-kanaka-hutāśana-prabhaṃ tvam api manasy abhidhehi bhāskaram",
+          "words": [
+            {
+              "form": "varakanakahutāśanaprabham",
+              "parts": [
+                "vara",
+                "kanaka",
+                "hutāśana",
+                "prabham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bright as fine gold and fire",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "too",
+              "confidence": "high"
+            },
+            {
+              "form": "manasi",
+              "parts": [
+                "manasi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "abhidhehi",
+              "parts": [
+                "abhidhehi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "place",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāskaram",
+              "parts": [
+                "bhāskaram"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the maker of light",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Gods, ancestors and Yakṣas serve him; demons, night-wanderers and Siddhas salute him. He is bright as fine gold and fire. Place this sun, the maker of light, in your mind too.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -134,6 +134,11 @@ describe('identifyMetre', () => {
     expect(identifyMetre([...SHUKLAM, SHUKLAM[0]])).toMatchObject({ id: 'anushtubh', perLine: 16, issues: [], confidence: 'high' })
   })
 
+  test('names aparavaktra, with 11 and 12 syllables in a half verse', () => {
+    const half = ['suragaṇapitṛyakṣasevitaṃ hyasuraniśācarasiddhavanditam', 'varakanakahutāśanaprabhaṃ tvam api manasy abhidhehi bhāskaram']
+    expect(identifyMetre(half)).toMatchObject({ id: 'aparavaktra', perLine: 23, issues: [] })
+  })
+
   test('gives up on prose and on nothing', () => {
     expect(identifyMetre([])).toBeNull()
     expect(identifyMetre(['|| 1 ||'])).toBeNull()

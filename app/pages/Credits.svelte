@@ -72,6 +72,12 @@
   damaged words, and added the word breaks and meanings.
 </p>
 <p>
+  The lists of 108 names are traditional. Eight are from Sanskrit Wikisource and three from Telugu Wikisource, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected misprints, and added the word
+  breaks and meanings.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-108-names.md">Sources and differences</a>.
+</p>
+<p>
   The Padma Purāṇa chapter is from
   <a class="within" href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the

@@ -101,9 +101,14 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'namanti ṛṣayaḥ': '',
   'pāhi āpanna': '',
   'apekṣante indram': '',
+  // Hymn of the names of Durgā.
+  'jayā ādyā': '',
+  'ca anekāstrasya': '',
+  'ca anantā': '',
 }
-/** Words whose ḥ stands for an older r, which returns before a soft sound. */
-const HIDDEN_R = /(punaḥ|mātaḥ|prātaḥ)$/
+/** Words whose ḥ stands for an older r, which returns before a soft sound. The second kind are only whole words. */
+const HIDDEN_R = /punaḥ$/
+const HIDDEN_R_WORDS = new Set(['prātaḥ', 'mātaḥ'])
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 
@@ -160,7 +165,7 @@ export function join(first: string, second: string, word = first): Join {
     }
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
-    if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
+    if (HIDDEN_R.test(first) || HIDDEN_R_WORDS.has(word)) return make('r', next, `ḥ before ${next} becomes r`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
@@ -215,6 +220,7 @@ export function join(first: string, second: string, word = first): Join {
 const SPECIAL: Record<string, Join> = {
   'parame sthī': { text: 'parameṣṭhī', change: 's after e becomes ṣ, and the th after it becomes ṭh' },
   'su senaḥ': { text: 'suṣeṇaḥ', change: 's after u becomes ṣ, and the n after it becomes ṇ' },
+  'dviṣaṭ netraḥ': { text: 'dviṣaṇṇetraḥ', change: 'ṭ before n becomes ṇ, and turns the n after it into ṇ too' },
   'para ayanam': { text: 'parāyaṇam', change: 'a + a becomes ā, and the r turns n into ṇ' },
   'mahā oṣṭhaḥ': { text: 'mahoṣṭhaḥ', change: 'ā + o becomes o before oṣṭha, lip, which is allowed' },
   'lambita oṣṭhaḥ': { text: 'lambitoṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },

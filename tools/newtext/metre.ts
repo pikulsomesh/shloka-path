@@ -351,6 +351,7 @@ const UNEVEN = [
   { id: 'pushpitagra', name: 'puṣpitāgrā', quarters: ['n n r y', 'n j j r g'] },
   { id: 'malabharini', name: 'mālabhāriṇī', quarters: ['s s j g g', 's bh r y'] },
   { id: 'viyogini', name: 'viyoginī', quarters: ['s s j g', 's bh r l g'] },
+  { id: 'aparavaktra', name: 'aparavaktra', quarters: ['n n r l g', 'n j j r'] },
 ]
 
 function fitUneven(lines: Line[]): Metre | null {

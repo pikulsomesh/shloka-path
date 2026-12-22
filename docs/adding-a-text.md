@@ -44,7 +44,7 @@ After that:
 | `> line` | Prose, such as a heading or closing line. It is not checked for metre |
 | `अर्जुन उवाच` | A speaker, on its own line above the verse |
 | `meaning: ...` | Under a verse: what it means, on one line |
-| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre |
+| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre, and `names` for a list with one name on each line |
 | `metre note: ...` | Under a verse: why a line really has too many or too few syllables |
 | `// ...` | A note to yourself, which the job skips |
 

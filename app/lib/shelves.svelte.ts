@@ -4,7 +4,7 @@ import { texts, type Text } from './text'
 /** The texts in groups, for choosing one from a <select>. The Library has finer kinds, in app/library/filing.ts. */
 // labels
 const kinds: Record<Kind, string> = {
-  names: 'Thousand names',
+  names: 'Lists of names',
   scripture: 'Gītā and Purāṇas',
   venkatesha: 'Veṅkaṭeśa, for the morning',
   hymns: 'Hymns',
