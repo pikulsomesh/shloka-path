@@ -12,7 +12,7 @@
   import type { Step } from '../progress/format'
   import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
-  import { account } from '../sync/account.svelte'
+  import { account } from '../sync/account-panel.svelte'
   import { syncEnabled } from '../sync/config'
   import { syncing } from '../sync/sync.svelte'
   import { path, titleOf } from '../progress/verses'
