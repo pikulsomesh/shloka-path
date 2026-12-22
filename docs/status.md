@@ -25,7 +25,7 @@ Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is
 
 ## Unreviewed
 
-Every word break, meaning, explanation and story page. No person has approved any of them yet. Uncertain splits are marked in the app.
+Every word break, meaning, explanation, translation, story page and recording. No person has approved any of them yet. This is recorded here and in `content/`, and the app does not show it (see docs/review.md).
 
 ## Checks on the live site
 

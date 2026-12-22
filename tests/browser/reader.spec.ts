@@ -1,10 +1,9 @@
 import { expect, type Page } from '@playwright/test'
 import { test } from './scroll'
 
-test('shows a verse in three views, with its label', async ({ page }) => {
+test('shows a verse in three views', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const verse = page.locator('#vsn-names-1')
-  await expect(verse.getByText('Unreviewed')).toBeVisible()
   await expect(verse).toContainText('viṣṇur-vaṣaṭ-kāro')
   await page.getByRole('radio', { name: 'As printed' }).check()
   await expect(verse).toContainText('viṣṇurvaṣaṭkāro')

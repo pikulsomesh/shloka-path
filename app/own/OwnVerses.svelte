@@ -42,7 +42,6 @@
     section: t('Your own verses'),
     metre: metre.name ? verse.metre : undefined,
     lines: verse.lines,
-    audioReview: 'unreviewed',
     page: `#/my-verses/${open}`,
   })))
   /** None of them is recorded. */
@@ -108,7 +107,7 @@
     {#if typeof reading === 'string'}
       <p role="alert">{reading}</p>
     {:else}
-      <p><span class="unreviewed">Unreviewed</span> These word breaks were made automatically and may be wrong.</p>
+      <p>These word breaks were made automatically.</p>
       {#if reading.scheme === 'itrans' || reading.scheme === 'hk'}
         <Choice
           label="Roman spelling it was typed in"

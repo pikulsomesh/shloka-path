@@ -1,6 +1,6 @@
 # The lists of 108 names: sources and differences
 
-**No person has checked these lists yet.** The Sanskrit was typed from Wikisource, whose text is under CC BY-SA 4.0. Word breaks, meanings and explanations were drafted by Claude.
+The Sanskrit was typed from Wikisource, whose text is under CC BY-SA 4.0. Word breaks, meanings and explanations were written for this app.
 
 Spelling was made regular everywhere: ḥ stays before s, ś and ṣ (śivaḥ śāntaḥ, not śivaśśāntaḥ), and the southern ḷ is written l. Such changes are not listed.
 

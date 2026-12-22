@@ -79,7 +79,7 @@ No ISKCON Dallas calendar was found, and Drik Panchang's Dallas pages could not 
 `app/ekadashi-day/` holds the guide. `customs.ts` lists each custom with its source, `content/ekadashi/stories.json` has a short retelling for each Ekadashi, and `content/ekadashi/day-verses.json` has the two verses to recite.
 
 - It follows the city the reader chose. Where ISKCON keeps a later day, the guide names it and leaves its own days as they are.
-- Claude wrote it on 2026-12-22 and no person has checked it. The page says so.
+- It was written for this app on 2026-12-22, from the sources named.
 - The sources were read online through a tool that summarises pages, not as whole books. Page numbers in Kane come from that reading, so check one before quoting it elsewhere.
 - The stories follow the Padma Purāṇa, Uttara Khaṇḍa 38 to 63, in N. A. Deshpande's translation. They are retold in new words, because that translation is under copyright. Chapter 41 was read on another site than the one linked.
 - The chapter for Pāpamocanī could not be opened. Its story comes from a retelling that the page names, and versions differ on the dancer's name.

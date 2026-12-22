@@ -32,9 +32,9 @@
     item.kind === 'line' ? 'Whole line'
     : item.kind === 'clip' ? (item.reason === 'mismatch' ? 'Recording that may not match the text' : 'Recording')
     : item.kind === 'voice' ? 'Choose a voice'
-    : item.kind === 'sense' ? (item.reason === 'low' ? 'Uncertain meaning' : 'Meaning')
+    : item.kind === 'sense' ? (item.reason === 'low' ? 'Meaning with a note' : 'Meaning')
     : item.reason === 'long' ? 'Long word'
-    : item.reason === 'low' ? 'Uncertain word'
+    : item.reason === 'low' ? 'Word with a note'
     : 'Less certain word',
   )
 

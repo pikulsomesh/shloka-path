@@ -65,8 +65,6 @@
   </section>
 {/each}
 
-<p class="source">Claude chose these prayers and wrote the word breaks and meanings. No person has checked them yet.</p>
-
 {#if picked}
   {#key picked}<WordDetails {...picked} onclose={() => (picked = null)} />{/key}
 {/if}

@@ -16,7 +16,6 @@ The file is made on the reader's device. Nothing is sent anywhere, and nothing i
 
 ## Rules
 
-- Every file says at the start, and a PDF at the foot of every page, what is unreviewed. This cannot be turned off.
 - Every file ends with its source, its licence and, for a long book, its edition and what is missing.
 - A book in Odia or Awadhi keeps its language. Only the letters change, and the language is named under the title.
 - Full pages are Letter size in the United States, Canada, Mexico and the Philippines, and A4 elsewhere.

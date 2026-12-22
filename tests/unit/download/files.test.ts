@@ -74,11 +74,9 @@ test('a file can be cancelled', async () => {
   await expect(makePdf(copy, { letters: 14, paper: 'a4' }, { signal: work.signal }, fetcher)).rejects.toThrow()
 })
 
-test('every file says what is unreviewed, and names its source and licence', async () => {
+test('every file names its source and licence', async () => {
   for (const text of texts) {
     const copy = await copyOf(text.id, { reading: 'easy', extra: 'verse' })
-    expect(copy.unreviewed).toBe('Unreviewed')
-    expect(copy.notes[0]).toMatch(/^Unreviewed\. /)
     expect(copy.credits[0]).toContain(text.source)
     expect(copy.credits[0]).toContain(text.licence)
   }

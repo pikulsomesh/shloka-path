@@ -24,7 +24,6 @@
   const from = cameFrom()
   const text = texts.find(({ id }) => id === 'vsn')!
   const closing = texts.filter(({ id }) => CLOSING.includes(id))
-  const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
   const namesHere = new Set(text.verses.flatMap(({ lines }) => lines.flatMap(({ words }) => words.flatMap(({ name }) => name ?? [])))).size
 
   let view = $state<ReadingView>(savedView())
@@ -216,9 +215,6 @@
     <p class="quiet">The text is still being added. {namesHere} of the 1,000 names are here so far.</p>
   {/if}
   <p class="quiet">
-    {#if text.verses.some(({ review }) => review.breaks === 'unreviewed')}
-      “Unreviewed” means that the word breaks are not checked by a person yet.
-    {/if}
     {#if screen === 'unavailable'}
       This browser will not keep the screen on, so you may want a longer screen timeout on your device.
     {/if}
@@ -226,15 +222,10 @@
   <MarksKey />
 
   {#each text.sections as section (section.id)}
-    <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
+    <h2>{section.title}</h2>
     {#each section.verses as verse (verse.id)}
       <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
-        {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
-          <p class="note">
-            {verse.number ?? ''}
-            {#if verse.review.breaks === 'unreviewed' && !isUnreviewed(section)}<span class="unreviewed">Unreviewed</span>{/if}
-          </p>
-        {/if}
+        {#if verse.number}<p class="note">{verse.number}</p>{/if}
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
@@ -279,7 +270,6 @@
     article { --rows: 1.15; } /* The letters are larger there. */
   }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
-  h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
   /* A tablet often stands an arm's length away, so the lines fill its width. */

@@ -52,8 +52,7 @@
   {/each}
 
   <p class="quiet">
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    Claude wrote these lessons, and no Sanskrit teacher has checked them yet. Where your teacher or family says a sound differently, follow them.
+    Where your teacher or family says a sound differently, follow them.
   </p>
 {/if}
 
@@ -65,7 +64,6 @@
   .quiet { color: var(--muted); }
   li .quiet { font-size: 0.9rem; }
   .done { color: var(--accent); font-weight: 600; }
-  .unreviewed { margin-right: 0.35rem; }
   @media (hover: hover) {
     li a:hover { background: var(--accent-wash); }
   }

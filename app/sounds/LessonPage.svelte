@@ -35,7 +35,7 @@
 
 <p class="back"><a href="#/sounds">All lessons</a></p>
 <div class="head"><h1 lang="en">{lesson.title}</h1><ScriptButton /></div>
-<p class="quiet">Lesson {number} of {lessons.length} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+<p class="quiet">Lesson {number} of {lessons.length}</p>
 
 {#each lesson.parts as part, p (p)}
   <section>
@@ -99,7 +99,6 @@
   .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .quiet { color: var(--muted); }
   .head + .quiet { margin-top: 0.25rem; }
-  .unreviewed { margin-left: 0.5rem; }
   ul { max-width: 40rem; margin: 0.75rem 0; padding: 0; list-style: none; }
   .points { padding-left: 1.2rem; list-style: disc; }
   .points li { margin: 0.35rem 0; }

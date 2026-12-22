@@ -90,9 +90,6 @@
   {#if item.meaning && item.source}<p><Meaning source={item.source} english={item.meaning} /></p><TranslationNote of={[[item.source, item.meaning]]} />{/if}
   <p class="quiet">
     <a class="go" href="#/read/{item.verse.id}{item.name ? `/${item.name}` : ''}">{item.name ? `Name ${item.name} in its verse` : 'See the verse'}</a>
-    {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    {/if}
   </p>
   <p><a class="filled" href="#/japa/count">{count > 0 ? `Continue from ${count}` : 'Start counting'}</a></p>
   {#if done.all > 0}<p data-testid="rounds">{inRounds(done.today)} today, {done.all} in all.</p>{/if}
@@ -137,7 +134,6 @@
   section { outline: none; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }
-  .unreviewed { margin-left: 0.6rem; }
   ul { max-width: 40rem; margin: 0.5rem 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }

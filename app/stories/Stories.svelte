@@ -27,12 +27,6 @@
   })
 </script>
 
-{#snippet label()}
-  {#if file?.review === 'unreviewed'}
-    <p class="quiet"><a class="unreviewed" href="#/help/unreviewed">Unreviewed</a> Retold by Claude.</p>
-  {/if}
-{/snippet}
-
 <p class="back">{#if rest[0]}<a href="#/stories">All stories</a>{:else}<a href="#/names">Names by theme</a>{/if}</p>
 {#if failed}
   <h1>Stories behind the names</h1>
@@ -40,7 +34,6 @@
 {:else if story}
   <article>
     <h1><Meaning source={storySource(story.id, 'title')} english={story.title} /></h1>
-    {@render label()}
     {#each story.text as paragraph, i (i)}<p><Meaning source={storySource(story.id, i + 1)} english={paragraph} /></p>{/each}
     <TranslationNote of={story.text.map((paragraph, i) => [storySource(story.id, i + 1), paragraph])} />
     {#if story.note}<p class="note"><Meaning source={storySource(story.id, 'note')} english={story.note} /></p>{/if}
@@ -61,7 +54,6 @@
     <p>There is no story at this address.</p>
   {:else if file}
     <p>{file.stories.length} stories about names in the Vishnu Sahasranama. Each one takes a minute or two and says which old book it follows.</p>
-    {@render label()}
     <ul>
       {#each file.stories as { id, title, names: own } (id)}
         <li>

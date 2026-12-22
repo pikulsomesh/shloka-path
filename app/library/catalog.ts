@@ -122,6 +122,3 @@ export function helpOf({ text, meanings }: Book): string {
   if (meanings === 'all') return t('With meanings')
   return meanings === 'some' ? t('Meanings for some chapters') : t('The text only')
 }
-
-/** True while no person has approved the word breaks of any book. */
-export const allUnreviewed = texts.every(({ verses }) => verses.some(({ review }) => review.breaks !== 'approved'))

@@ -40,7 +40,7 @@
 
 <p class="back"><a href="#/book/{book.id}">{sayName(book.title)}</a></p>
 <h1>Download</h1>
-<p>The file is made on your device, and says what no person has checked yet.</p>
+<p>The file is made on your device.</p>
 
 {#if failed}
   <p role="alert">The book could not be loaded. Check your connection. <button class="again" type="button" onclick={open}>Try again</button></p>

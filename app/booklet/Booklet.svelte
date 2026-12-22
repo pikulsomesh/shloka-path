@@ -38,13 +38,10 @@
 
   const title = $derived(sections.length < text.sections.length ? `${text.title}: ${sections[0]!.title}` : text.title)
 
-  const unreviewed = $derived(extra !== 'none' || sections.some(({ verses }) => verses.some(({ review }) => review.breaks === 'unreviewed')))
-
-  // Margins with page numbers, where the browser can draw them. Paper cannot be corrected, so each page says what is unchecked.
+  // Margins with page numbers, where the browser can draw them.
   const pageStyle = $derived(`@page {
     ${paper === 'small' ? 'size: A5;' : ''}
     margin: ${paper === 'small' ? '14mm 12mm 16mm' : '18mm 18mm 20mm'};
-    ${unreviewed ? '@bottom-left { content: "Unreviewed"; font: 8pt system-ui, sans-serif; color: #555; }' : ''}
     @bottom-right { content: counter(page); font: 9pt system-ui, sans-serif; color: #555; }
   }`)
 
@@ -100,7 +97,7 @@
 
 <div class="choose">
   <h1>Download or print</h1>
-  <p>The copy is made on your device. Paper cannot be corrected later, so every copy says what no person has checked yet.</p>
+  <p>The copy is made on your device.</p>
 
   <div class="choices">
     <label>

@@ -29,7 +29,6 @@
   }
   let { text, sections, title, reading, letters, extra, meanings, limit }: Props = $props()
 
-  const verses = $derived(sections.flatMap(({ verses }) => verses))
   const drawn = $derived.by(() => {
     let left = limit
     return sections.flatMap((section) => {
@@ -38,23 +37,18 @@
       return some.length > 0 ? { ...section, verses: some } : []
     })
   })
-  const isUnreviewed = ({ review }: Verse) => review.breaks === 'unreviewed'
-  const every = $derived(verses.every(isUnreviewed))
-  const some = $derived(verses.some(isUnreviewed))
   const meaningOf = (verse: Verse) => verse.meaning ?? meanings.verses[verse.id]?.meaning
 </script>
 
 <div class="pages" style:--line-size="{letters}pt">
   <h2 class="title">{title}</h2>
-  {#each notesOn(verses, { reading, extra }) as note (note)}<p class="note">{note}</p>{/each}
+  {#each notesOn({ reading, extra }) as note (note)}<p class="note">{note}</p>{/each}
 
   {#each drawn as section (section.id)}
     {#if text.sections.length > 1 && sections.length > 1}<h3>{section.title}</h3>{/if}
     {#each section.verses as verse (verse.id)}
       <article>
-        {#if verse.number || (some && !every && isUnreviewed(verse))}
-          <p class="number">{verse.number ?? ''} {#if !every && isUnreviewed(verse)}<span class="unreviewed">Unreviewed</span>{/if}</p>
-        {/if}
+        {#if verse.number}<p class="number">{verse.number}</p>{/if}
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} view={reading} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} view={reading} metre={verse.metre} end={dandaAfter(verse, i)} />
@@ -78,7 +72,7 @@
 
   <footer>
     <p>{sourceOfText(text)}</p>
-    {#if extra !== 'none'}<p>The app names the source of each meaning. Those without a source of their own were written by Claude, an AI model.</p>{/if}
+    {#if extra !== 'none'}<p>The app names the source of each meaning. Those without a source of their own were written for this app with Claude, an AI model.</p>{/if}
     <p>{madeOn()}</p>
   </footer>
 </div>

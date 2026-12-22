@@ -67,7 +67,6 @@
 </div>
 <div class="about">
   {#if verse.song}<span class="song">Song {verse.song}</span>{/if}
-  {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
 

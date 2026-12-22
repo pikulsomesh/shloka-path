@@ -4,7 +4,7 @@ Each item has exact steps. Nothing here stops other work unless it says so.
 
 ## Check breaks and audio (step D4)
 
-Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
+Whenever it suits you. It holds nothing up.
 
 1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
 2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.

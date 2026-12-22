@@ -25,7 +25,6 @@
 <article id={verse.id} style:--lines={verse.lines.length} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
     <h3 id="{verse.id}-title"><a class="go" href="#/verse/{verse.id}">{title}</a></h3>
-    {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 

@@ -20,7 +20,7 @@
 
 <p>
   <button type="button" onclick={play}><span aria-hidden="true">▶</span> Hear {show(clip.text)}</button>
-  <small role="status">{failed ? 'This recording could not be played. Check the connection.' : 'Unreviewed recording'}</small>
+  <small role="status">{#if failed}This recording could not be played. Check the connection.{/if}</small>
 </p>
 
 <style>

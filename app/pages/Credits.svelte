@@ -10,13 +10,13 @@
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
 </p>
 <p>
-  Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
-  that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
-  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons into Hindi and Odia. No reader
-  of those languages has checked them yet.
+  The explanations, the meanings of whole name verses, and the meanings of the texts that have no open translation were
+  written for this app with Claude, an AI model by Anthropic. For the thousand names they follow the commentary below.
+  The translations into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons in
+  Hindi and Odia, were made in the same way.
 </p>
 <p>
-  Claude also wrote the simple meanings and retold the stories behind the names. The stories follow H. H. Wilson’s Viṣṇu Purāṇa
+  So were the simple meanings and the stories behind the names. The stories follow H. H. Wilson’s Viṣṇu Purāṇa
   (1840), K. M. Ganguli’s Mahābhārata (1883–1896), R. T. H. Griffith’s Rāmāyaṇa (1870–1874) and the Bhāgavata Purāṇa. Each one
   names its chapter.
 </p>
@@ -37,7 +37,7 @@
   The Sanskrit of the Bhagavad Gītā comes from <a class="within" href="https://github.com/gita/gita">gita/gita</a>, which is in the public
   domain. The word breaks of sixteen chapters were worked out with the help of the
   <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
-  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app by Claude and have not been checked by a person yet.
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app.
 </p>
 <p>
   The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
@@ -145,8 +145,8 @@
   Rāmcharitmānas is from <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. The closing
   verses of three sections are from <a class="within" href="https://hi.wikisource.org/wiki/विषयसूची:रामचरितमानस.pdf">Hindi Wikisource</a>
   (<a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Our copy of the poem is shared under the
-  same licence, the <a class="within" href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Claude wrote the
-  meanings of the Chālīsā and the missing ones of the Rāmcharitmānas. No person has checked them yet.
+  same licence, the <a class="within" href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The meanings
+  of the Chālīsā and the missing ones of the Rāmcharitmānas were written for this app.
 </p>
 <p>
   The songs of Sālabega, also in Odia, were typed by the volunteers of
@@ -165,8 +165,8 @@
 <p>
   The Nārāyaṇa, Durgā and Medhā Sūktas, and the tone marks of the Mantra Puṣpam and of the Taittirīya Puruṣa Sūkta, are from the
   <a class="within" href="https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis">Taittirīya
-  Āraṇyaka printed in Calcutta in 1872</a>, edited by Rājendralāla Mitra and in the public domain. Claude read them from the
-  scan, and no person has checked them.
+  Āraṇyaka printed in Calcutta in 1872</a>, edited by Rājendralāla Mitra and in the public domain. They were read from
+  the scan.
 </p>
 <p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page

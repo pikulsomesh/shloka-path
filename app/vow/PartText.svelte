@@ -28,7 +28,6 @@
       .map((section) => ({ section, verses: section.verses.filter((verse) => verses.includes(verse)) }))
       .filter((each) => each.verses.length > 0),
   )
-  const unreviewed = $derived(verses.some(({ review }) => review.breaks === 'unreviewed'))
 
   onMount(() => keepScreenOn(() => {}))
 </script>
@@ -36,7 +35,6 @@
 <div class="page">
   <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><ScriptButton /><DisplayButton /></span></div>
   <h1>{text.title}</h1>
-  {#if unreviewed}<p class="quiet"><a class="unreviewed" href="#/help/unreviewed">Unreviewed</a> The word breaks are not checked by a person yet.</p>{/if}
   {#each sections as { section, verses: these } (section.id)}
     {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
     {#each these as verse (verse.id)}

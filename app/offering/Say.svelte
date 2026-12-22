@@ -92,7 +92,6 @@
         <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
       </div>
       <p class="count"><strong data-testid="place">{now}</strong> of {LAST}</p>
-      {#if file.review === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
       {#if offering.failed}<p role="alert">This could not be saved. Tap to try again.</p>{/if}
     </div>
     <progress max={LAST} value={now} aria-label="Names said"></progress>
