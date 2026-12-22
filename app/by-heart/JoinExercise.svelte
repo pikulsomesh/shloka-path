@@ -76,8 +76,8 @@
 <p class="message" role="status">
   {#if stage === 'missed'}Say the two lines together a few times, without stopping between them. They come back tomorrow.
   {:else if stage === 'compare'}Compare it with what you said.
-  {:else if saved}Saved. Now this one: say the line aloud, and go straight on into the next verse.
-  {:else}Say this line aloud, and go straight on into the next verse.{/if}
+  {:else if saved}Saved. Now this one: say it aloud, and go straight on into the next verse.
+  {:else}Say this aloud, and go straight on into the next verse.{/if}
 </p>
 
 <div class="lines" data-testid="what-next" tabindex="-1" bind:this={shownLines}>
