@@ -1,0 +1,28 @@
+{
+  "id": "narayana-suktam",
+  "title": "Nārāyaṇa Sūkta",
+  "about": "The Vedic hymn to Nārāyaṇa, the self that lives in the heart",
+  "order": 61,
+  "source": "The Taittirīya Āraṇyaka, ed. Rājendralāla Mitra, Calcutta 1872, scan on the Internet Archive",
+  "licence": "Public domain",
+  "edition": "Taittirīya Āraṇyaka 10.11, with 10.12 and one line of 10.1 at the end, of the Kṛṣṇa Yajurveda. The text and its tone marks are from the edition by Rājendralāla Mitra, with Sāyaṇa’s commentary, Bibliotheca Indica, Calcutta 1872.",
+  "gaps": [
+    "The words and the tone marks were read by Claude from a scan of the printed book. No person has checked them.",
+    "This edition ends the first verse with “paramaṃ prabhum”. Many people recite “paramaṃ padam”. Other words differ between copies too.",
+    "The opening peace chant is among the Śānti Mantras. Verses 13 and 14 are the prayers often recited after the hymn.",
+    "The numbers are this app’s own.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "text",
+      "title": "The whole hymn",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda, 12 verses and two closing prayers, with tone marks.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

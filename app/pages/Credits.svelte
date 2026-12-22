@@ -162,6 +162,12 @@
   <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>.
 </p>
 <p>
+  The Nārāyaṇa, Durgā and Medhā Sūktas, and the tone marks of the Mantra Puṣpam and of the Taittirīya Puruṣa Sūkta, are from the
+  <a class="within" href="https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis">Taittirīya
+  Āraṇyaka printed in Calcutta in 1872</a>, edited by Rājendralāla Mitra and in the public domain. Claude read them from the
+  scan, and no person has checked them.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
