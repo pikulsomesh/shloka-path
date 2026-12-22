@@ -3,6 +3,7 @@
   import Lotus from './lib/Lotus.svelte'
   import ThemeButton from './lib/ThemeButton.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
+  import { fetchVerses } from './lib/chapters'
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
@@ -15,6 +16,7 @@
   import { syncEnabled } from './sync/config'
   import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
+  import { versesFor } from './reader/chapter'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
   import Status from './pages/Status.svelte'
@@ -27,7 +29,12 @@
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
 
-  let route = $state(parseRoute(location.hash, pages))
+  const first = parseRoute(location.hash, pages)
+  let route = $state(first)
+  /** What to say while the chapter of a long text is on its way. The page before it stays in sight. */
+  let fetching = $state<'slow' | 'failed' | ''>('')
+  const firstChapter = fetchVerses(versesFor(first))
+  let open = $state(!firstChapter)
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
@@ -35,9 +42,21 @@
   const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
+  /** Waits for a chapter. False when it did not come, or when the reader has gone elsewhere in the meantime. */
+  async function arrival(chapter: Promise<unknown>): Promise<boolean> {
+    const { hash } = location
+    const patience = setTimeout(() => (fetching = 'slow'), 400)
+    const arrived = await chapter.then(() => true, () => false)
+    clearTimeout(patience)
+    if (location.hash !== hash) return false
+    fetching = arrived ? '' : 'failed'
+    return (open = arrived)
+  }
+
   onMount(() => {
     history.scrollRestoration = 'manual'
-    nameWindow()
+    if (firstChapter) void arrival(firstChapter).then(tick).then(nameWindow)
+    else nameWindow()
     followLaunches()
     prepareOffline((state) => (offline = state))
   })
@@ -75,8 +94,14 @@
   }
 
   async function follow() {
+    const next = parseRoute(location.hash, pages)
+    const chapter = fetchVerses(versesFor(next))
+    // Without a chapter to wait for there is no pause at all, because pages count on that.
+    if (chapter && !(await arrival(chapter))) return
+    open = true
+    fetching = ''
     const before = route.page
-    route = parseRoute(location.hash, pages)
+    route = next
     if (route.page === before) {
       // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
       if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
@@ -130,7 +155,13 @@
 <div hidden={quiet}><UpdateNotice /></div>
 
 <main bind:this={main} tabindex="-1" class={{ quiet }}>
-  {#if Plugin}
+  {#if fetching === 'slow'}<p role="status">Fetching the chapter…</p>{/if}
+  {#if fetching === 'failed'}
+    <!-- Some browsers remember that a file failed until the page is loaded again. -->
+    <p role="alert">This chapter could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
+  {:else if !open}
+    <!-- Nothing yet: the chapter is on its way. -->
+  {:else if Plugin}
     <Plugin rest={route.rest} />
   {:else if route.page === 'read'}
     <Read rest={route.rest} />

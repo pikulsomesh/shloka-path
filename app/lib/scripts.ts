@@ -1,4 +1,5 @@
 /** Writes Roman text in the Indian scripts, and reads them back. The choices made for each script are in docs/scripts.md. */
+import { plainNasal, settleTones } from './tones.ts'
 import { isConsonant, isVowel, toDevanagari, toRoman, toSounds } from './sanskrit.ts'
 
 /** `lang` tells browsers and screen readers that this is Sanskrit in that script. */
@@ -22,17 +23,17 @@ const DEVANAGARI = 0x900
 type Block = keyof typeof BLOCKS
 
 const move = (text: string, from: number, to: number): string =>
-  text.replace(/[^।॥]/gu, (letter) => {
+  text.replace(/[^।॥\u0951\u0952]/gu, (letter) => {
     const place = letter.codePointAt(0)! - from
     return place >= 0 && place < 0x80 ? String.fromCodePoint(to + place) : letter
   })
 
 /** A y between vowels has a letter of its own in Bengali and Odia. A hyphen we added does not count as a gap. */
-const Y_AFTER_VOWEL = /(?<=[\u0905-\u0914\u0915-\u0939\u0960\u093e-\u094c\u0962]-?)य(?!्)/g
+const Y_AFTER_VOWEL = /(?<=[\u0905-\u0914\u0915-\u0939\u0960\u093e-\u094c\u0962][\u0951\u0952\u1cda]?-?)य(?!्)/g
 
 /** Changes that a script needs before its letters are looked up. */
 const ADJUST: Partial<Record<Block, (devanagari: string) => string>> = {
-  bengali: (text) => text.replace(Y_AFTER_VOWEL, '\u095f').replace(/व/g, 'ब'),
+  bengali: (text) => text.replace(Y_AFTER_VOWEL, '\u095f').replace(/व/g, 'ब').replace(/ळ/g, 'ल'),
   odia: (text) =>
     text
       .replace(Y_AFTER_VOWEL, '\u095f')
@@ -76,7 +77,7 @@ const TAMIL_CONSONANTS: Record<string, [letter: string, number: string]> = {
   ṭ: ['ட', ''], ṭh: ['ட', '²'], ḍ: ['ட', '³'], ḍh: ['ட', '⁴'], ṇ: ['ண', ''],
   t: ['த', ''], th: ['த', '²'], d: ['த', '³'], dh: ['த', '⁴'], n: ['ன', ''],
   p: ['ப', ''], ph: ['ப', '²'], b: ['ப', '³'], bh: ['ப', '⁴'], m: ['ம', ''],
-  y: ['ய', ''], r: ['ர', ''], l: ['ல', ''], v: ['வ', ''], ś: ['ஶ', ''], ṣ: ['ஷ', ''], s: ['ஸ', ''], h: ['ஹ', ''],
+  y: ['ய', ''], r: ['ர', ''], l: ['ல', ''], v: ['வ', ''], ś: ['ஶ', ''], ṣ: ['ஷ', ''], s: ['ஸ', ''], h: ['ஹ', ''], ḻ: ['ள', ''],
 }
 const TAMIL_MARKS: Record<string, string> = { ṃ: 'ம்ʼ', 'm̐': 'ம்ʼ', ḥ: '꞉', '’': 'ऽ' }
 const PULLI = '்'
@@ -106,11 +107,12 @@ function toTamil(roman: string): string {
 }
 
 function convert(roman: string, script: Exclude<Script, 'roman'>): string {
-  if (script === 'tamil') return toTamil(roman)
+  if (script === 'tamil') return settleTones(toTamil(plainNasal(roman)))
+  if (script !== 'devanagari') roman = plainNasal(roman)
   const devanagari = toDevanagari(respell(toSounds(roman), script).join(''))
-  if (script === 'devanagari') return devanagari
+  if (script === 'devanagari') return settleTones(devanagari)
   const text = move(ADJUST[script]?.(devanagari) ?? devanagari, DEVANAGARI, BLOCKS[script])
-  return (FINISH[script]?.(text) ?? text).normalize('NFC')
+  return settleTones(FINISH[script]?.(text) ?? text).normalize('NFC')
 }
 
 /**

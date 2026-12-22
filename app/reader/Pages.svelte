@@ -28,6 +28,10 @@
     list: string
     /** More choices for the "Aa" panel. */
     choices?: Snippet
+    /** In place of the choice of script, for a book that has its own. */
+    letters?: Snippet
+    /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
+    sanskrit?: boolean
     /** Below the row at the top. */
     notice?: Snippet
     /** In place of Next on the last page. */
@@ -37,7 +41,7 @@
     /** Anything that changes the height of an item once it is drawn, besides the display choices. */
     redraw?: unknown
   }
-  let { title, items, start, item, place, onturn, close, list, choices, notice, finish, after, redraw }: Props = $props()
+  let { title, items, start, item, place, onturn, close, list, choices, letters, sanskrit = true, notice, finish, after, redraw }: Props = $props()
 
   /** More than any screen holds. */
   const MOST = 24
@@ -64,11 +68,16 @@
     to = anchor === 'start' ? Math.min(items.length, index + MOST) : index + 1
     await tick()
     if (!page) return
-    const heights = [...page.children].slice(0, to - from).map((child) => child.getBoundingClientRect().height)
+    const all = [...page.children].map((child) => child.getBoundingClientRect().height)
+    const heights = all.slice(0, to - from)
+    /** What stands below the last verse of all. */
+    const below = to >= items.length ? all.slice(to - from).reduce((sum, height) => sum + height, 0) : 0
     // Unlike the height of the window, this one stays the same while a phone's address bar slides away.
     const style = getComputedStyle(page)
     const room = document.documentElement.clientHeight - head.offsetHeight - foot.offsetHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)
-    const count = howManyFit(heights, room, anchor)
+    let count = howManyFit(heights, anchor === 'end' ? room - below : room, anchor)
+    // The last verse goes onto a page of its own if what stands below it would not fit here.
+    if (anchor === 'start' && below && count === heights.length && count > 1) count = Math.min(count, Math.max(howManyFit(heights, room - below, anchor), 1))
     if (anchor === 'start') to = from + count
     else if (to - count <= 0) await lay(0)
     else from = to - count
@@ -137,7 +146,7 @@
         <h1>{title}</h1>
         <p role="status">{shown.length ? place(shown[0]!, shown.at(-1)!) : ''}</p>
       </div>
-      <span class="tools"><ScriptButton /><DisplayButton><PageChoice />{@render choices?.()}</DisplayButton></span>
+      <span class="tools">{#if letters}{@render letters()}{:else}<ScriptButton />{/if}<DisplayButton {sanskrit}><PageChoice />{@render choices?.()}</DisplayButton></span>
     </div>
     {@render notice?.()}
   </div>

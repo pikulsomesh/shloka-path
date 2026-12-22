@@ -4,13 +4,11 @@
 </script>
 
 <script lang="ts">
-  import { writeTime } from '../lib/dates'
-  import { t } from '../lib/labels'
+  import { madeOn, notesOn, sourceOfText } from '../download/from-text'
   import type { Meanings, Verse } from '../../content/types'
   import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
   import type { Section, Text } from '../lib/text'
-  import { languages } from '../meanings/languages'
   import Meaning from '../meanings/Meaning.svelte'
   import { verseSource } from '../meanings/sources'
   import WordMeaning from '../meanings/WordMeaning.svelte'
@@ -26,35 +24,31 @@
     letters: string
     extra: Extra
     meanings: Meanings
+    /** How many verses to draw. */
+    limit: number
   }
-  let { text, sections, title, reading, letters, extra, meanings }: Props = $props()
+  let { text, sections, title, reading, letters, extra, meanings, limit }: Props = $props()
 
   const verses = $derived(sections.flatMap(({ verses }) => verses))
+  const drawn = $derived.by(() => {
+    let left = limit
+    return sections.flatMap((section) => {
+      const some = section.verses.slice(0, Math.max(left, 0))
+      left -= some.length
+      return some.length > 0 ? { ...section, verses: some } : []
+    })
+  })
   const isUnreviewed = ({ review }: Verse) => review.breaks === 'unreviewed'
   const every = $derived(verses.every(isUnreviewed))
   const some = $derived(verses.some(isUnreviewed))
   const meaningOf = (verse: Verse) => verse.meaning ?? meanings.verses[verse.id]?.meaning
-  const today = $derived(writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' }))
 </script>
 
 <div class="pages" style:--line-size="{letters}pt">
   <h2 class="title">{title}</h2>
-  {#if some || extra !== 'none'}
-    <p class="note">
-      <strong>Unreviewed.</strong>
-      {#if some}{every ? 'The word breaks' : 'The word breaks of the verses marked “Unreviewed”'} have not been checked by a person yet.{/if}
-      {#if extra !== 'none'}The meanings have not been checked by a person yet either.{/if}
-      {#if extra !== 'none' && settings.meanings !== 'en'}Claude translated them into {t(languages[settings.meanings].name)}, and what is not translated is in English.{/if}
-    </p>
-  {/if}
-  {#if reading === 'easy'}
-    <p class="note">
-      A hyphen is a place to split a long word. Do not pause there.
-      {#if settings.marks === 'on'}A line under a letter means a long vowel, held for two beats. A shaded letter is a sound that changed because two words meet.{/if}
-    </p>
-  {/if}
+  {#each notesOn(verses, { reading, extra }) as note (note)}<p class="note">{note}</p>{/each}
 
-  {#each sections as section (section.id)}
+  {#each drawn as section (section.id)}
     {#if text.sections.length > 1 && sections.length > 1}<h3>{section.title}</h3>{/if}
     {#each section.verses as verse (verse.id)}
       <article>
@@ -83,9 +77,9 @@
   {/each}
 
   <footer>
-    <p>Sanskrit text: {text.source}. {text.licence}.</p>
+    <p>{sourceOfText(text)}</p>
     {#if extra !== 'none'}<p>The app names the source of each meaning. Those without a source of their own were written by Claude, an AI model.</p>{/if}
-    <p>Made with Shloka Path on {today}. Corrections appear at pikulsomesh.github.io/shloka-path.</p>
+    <p>{madeOn()}</p>
   </footer>
 </div>
 

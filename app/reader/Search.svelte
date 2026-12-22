@@ -1,5 +1,6 @@
 <script lang="ts" module>
   import { findText, findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { fetchAll } from '../lib/chapters'
   import { menuLanguage } from '../lib/language.svelte'
   import { sourceOf, verseSource, type Source } from '../meanings/sources'
   import { translate, translationsOf } from '../meanings/translations.svelte'
@@ -8,6 +9,9 @@
   import { lastPlace } from './place'
   import { loadLibrary, placesToFind, type Library } from './places'
   import { buildIndex, type SearchIndex } from './search'
+
+  /** The chapters that are fetched when needed are all here, or some could not be fetched. */
+  let whole = $state(false)
 
   let saved: { index: SearchIndex; made: unknown[] } | undefined
   let savedPlaces: { index: PlaceIndex; made: unknown[] } | undefined
@@ -36,7 +40,7 @@
 
   /** Built the first time somebody searches, and again after a change of language. */
   function everything(): SearchIndex {
-    const made = [menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
+    const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
     if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
     return saved.index
   }
@@ -96,6 +100,12 @@
   $effect(() => {
     // Only typing asks for it. Otherwise a failure would ask again at once, without end.
     if (typed && !address) untrack(() => void fetchLibrary())
+  })
+  $effect(() => {
+    if (!typed || whole) return
+    const rest = fetchAll()
+    if (rest) rest.then(() => (whole = true), () => {}) // Without a connection it finds what is here.
+    else whole = true
   })
 
   const message = $derived.by(() => {

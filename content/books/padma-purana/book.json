@@ -1,0 +1,2583 @@
+{
+ "id": "padma-purana",
+ "title": "Padma Purāṇa",
+ "about": "One of the eighteen great Purāṇas, in seven parts",
+ "order": 1,
+ "source": "Sanskrit Wikisource, where above all the user Puranastudy added it",
+ "licence": "CC BY-SA 4.0",
+ "edition": "The text as it stands on Sanskrit Wikisource, in seven parts with 693 chapters. Its pages were last changed between 2015 and 2025, and were read on 22 December 2026. Notes at the end of the first and the last part say that the text was typed from an edition by Khemraj Shri Krishna Das, 1984, for the Vedic Literature Collection of Maharishi University of Management. We have not compared it with that book. Other versions of the Purāṇa have five or six parts, in another order, so a chapter number from another book may not match.",
+ "state": "The whole text is here in Sanskrit. The chapters on the 26 Ekādaśīs of the year, 38 to 63 of the Uttara Khaṇḍa, also have English meanings, written by Claude. The other chapters have none yet, and word breaks are only in chapter 40. No person has checked the text or the meanings yet.",
+ "gaps": [
+  "The end of 3 chapters is missing in the source: Pātāla Khaṇḍa 104, Uttara Khaṇḍa 135 and Kriyā Khaṇḍa 6.",
+  "The text was compared with the number of verses in the source’s own table of contents. 503 of the 536 chapters that could be compared agree, and most of the others differ by a few verses or by a slip in the table.",
+  "Typing slips of the source are still in the text. Only signs, spacing, doubled letters such as rtt, and mistyped verse numbers were made regular.",
+  "The names of the chapters come from their closing lines. Chapters without a name have none there."
+ ],
+ "divisionName": "part",
+ "divisions": [
+  {
+   "id": "1",
+   "title": "Sṛṣṭi Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    },
+    {
+     "id": "4",
+     "title": "Lakṣmyutpattiḥ"
+    },
+    {
+     "id": "5",
+     "title": "Dakṣayajñavidhvaṃsaḥ"
+    },
+    {
+     "id": "6"
+    },
+    {
+     "id": "7",
+     "title": "Manvantaravarṇanam",
+     "note": "The verse numbers in the source go from 46 to 48, so lines may be missing there."
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9",
+     "title": "Sādhāraṇābhyudayakīrtanam"
+    },
+    {
+     "id": "10",
+     "title": "Pitṛmāhātmyakathanam"
+    },
+    {
+     "id": "11",
+     "title": "Śrāddhaprakaraṇam"
+    },
+    {
+     "id": "12",
+     "title": "Yaduvaṃśakīrtanam"
+    },
+    {
+     "id": "13",
+     "title": "Avatāracaritam"
+    },
+    {
+     "id": "14"
+    },
+    {
+     "id": "15",
+     "title": "Kṣetravāsamāhātmyam"
+    },
+    {
+     "id": "16",
+     "title": "Gāyatrīsaṅgrahaḥ",
+     "note": "The verse numbers in the source go from 117 to 119, so lines may be missing there."
+    },
+    {
+     "id": "17",
+     "title": "Sāvitrī vivādagāyatrī varapradānam",
+     "note": "A sign in the source could not be read and was left out."
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19",
+     "title": "Saptarṣisaṃvādaḥ"
+    },
+    {
+     "id": "20",
+     "title": "Snānavidhiḥ"
+    },
+    {
+     "id": "21"
+    },
+    {
+     "id": "22"
+    },
+    {
+     "id": "23",
+     "title": "Veśyāvratakathanam"
+    },
+    {
+     "id": "24",
+     "title": "Aṅgārakacaturthīvratam"
+    },
+    {
+     "id": "25",
+     "title": "Ādityaśayanavratam"
+    },
+    {
+     "id": "26",
+     "title": "Rohiṇīcandraśayanavratam",
+     "note": "The verse numbers in the source go from 5 to 8, so lines may be missing there. The table of contents of the source counts 31 verses here, and the text has 30."
+    },
+    {
+     "id": "27",
+     "title": "Taṭākapratiṣṭhāvidhiḥ"
+    },
+    {
+     "id": "28",
+     "title": "Vṛkṣāropaṇavidhiḥ"
+    },
+    {
+     "id": "29"
+    },
+    {
+     "id": "30",
+     "title": "Viṣṇupadotpattiḥ"
+    },
+    {
+     "id": "31",
+     "title": "Śivadūtīcaritam"
+    },
+    {
+     "id": "32",
+     "title": "Tīrthāvatāraḥ"
+    },
+    {
+     "id": "33",
+     "title": "Mārkaṇḍeyāśramadarśanam"
+    },
+    {
+     "id": "34",
+     "title": "Brahmāṇḍadānam"
+    },
+    {
+     "id": "35",
+     "title": "Śūdratāpasavadhaḥ"
+    },
+    {
+     "id": "36",
+     "title": "Rāmāgastyasaṃvādaḥ",
+     "note": "The verse numbers in the source go from 123 to 127, so lines may be missing there."
+    },
+    {
+     "id": "37",
+     "title": "Yajñanivāraṇam"
+    },
+    {
+     "id": "38"
+    },
+    {
+     "id": "39",
+     "title": "Padmaprādurbhāvaḥ",
+     "note": "A sign in the source could not be read and was left out."
+    },
+    {
+     "id": "40",
+     "title": "Daityasenāvarṇanam"
+    },
+    {
+     "id": "41"
+    },
+    {
+     "id": "42",
+     "title": "Devāsurasaṅgrāme tārakajayaḥ"
+    },
+    {
+     "id": "43",
+     "title": "Gaurīvivāhavarṇanam"
+    },
+    {
+     "id": "44",
+     "title": "Kumārasambhavatārakavadhaḥ"
+    },
+    {
+     "id": "45",
+     "title": "Narasiṃhaprādurbhāvaḥ"
+    },
+    {
+     "id": "46",
+     "title": "Brāhmaṇasaṃskāraḥ"
+    },
+    {
+     "id": "47",
+     "title": "Garuḍotpattiḥ"
+    },
+    {
+     "id": "48"
+    },
+    {
+     "id": "49",
+     "title": "Sadācāravarṇanam"
+    },
+    {
+     "id": "50",
+     "title": "Pañcākhyānaḥ"
+    },
+    {
+     "id": "51",
+     "title": "Pativratopākhyānam"
+    },
+    {
+     "id": "52",
+     "title": "Strīṇāmākhyānam"
+    },
+    {
+     "id": "53",
+     "title": "Śūdrasyālobhākhyānam"
+    },
+    {
+     "id": "54",
+     "title": "Ahalyāharaṇam"
+    },
+    {
+     "id": "55",
+     "title": "Lauhityotpattiḥ"
+    },
+    {
+     "id": "56",
+     "title": "Pañcākhyānam"
+    },
+    {
+     "id": "57",
+     "title": "Khātādikīrtanam"
+    },
+    {
+     "id": "58"
+    },
+    {
+     "id": "59",
+     "title": "Rudrākṣamāhātmyam"
+    },
+    {
+     "id": "60",
+     "title": "Tulasīmāhātmyam"
+    },
+    {
+     "id": "61",
+     "title": "Tulasīstavamāhātmyam"
+    },
+    {
+     "id": "62",
+     "title": "Gaṅgāmāhātmyam"
+    },
+    {
+     "id": "63",
+     "title": "Gaṇapatistotram"
+    },
+    {
+     "id": "64",
+     "title": "Gaṇapatistotram"
+    },
+    {
+     "id": "65",
+     "title": "Kālakeyavadhaḥ"
+    },
+    {
+     "id": "66",
+     "title": "Kāleyavadhaḥ"
+    },
+    {
+     "id": "67",
+     "title": "Balanamucivadhaḥ"
+    },
+    {
+     "id": "68"
+    },
+    {
+     "id": "69",
+     "title": "Tāreyavadhaḥ"
+    },
+    {
+     "id": "70",
+     "title": "Devāntakardurdharṣadurmukhavadhaḥ"
+    },
+    {
+     "id": "71",
+     "title": "Dvitīya namucivadhaḥ"
+    },
+    {
+     "id": "72",
+     "title": "Madhuvadhaḥ"
+    },
+    {
+     "id": "73",
+     "title": "Vṛtrāsuravadhaḥ"
+    },
+    {
+     "id": "74",
+     "title": "Traipurivimardaḥ"
+    },
+    {
+     "id": "75",
+     "title": "Devāsurasaṅgrāmasamāptau vijayastotram"
+    },
+    {
+     "id": "76",
+     "title": "Puṇyavyaktiḥ"
+    },
+    {
+     "id": "77",
+     "title": "Arkāṅgasaptamīvratam"
+    },
+    {
+     "id": "78"
+    },
+    {
+     "id": "79",
+     "title": "Bhadreśvarākhyānam"
+    },
+    {
+     "id": "80"
+    },
+    {
+     "id": "81",
+     "title": "Bhaumotpattipūjanam"
+    },
+    {
+     "id": "82",
+     "title": "Purāṇāvatāre grahārcanavarṇanam"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Bhūmi Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    },
+    {
+     "id": "4"
+    },
+    {
+     "id": "5",
+     "title": "Devāsure indrābhiṣekaḥ"
+    },
+    {
+     "id": "6",
+     "title": "Devāsure ditivilāpaḥ"
+    },
+    {
+     "id": "7",
+     "title": "Devāsureśarīrakathanam"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9",
+     "title": "Devāsure ditisambodhanam"
+    },
+    {
+     "id": "10",
+     "title": "Daityatapaścaryāvarṇanam"
+    },
+    {
+     "id": "11"
+    },
+    {
+     "id": "12"
+    },
+    {
+     "id": "13"
+    },
+    {
+     "id": "14"
+    },
+    {
+     "id": "15",
+     "title": "Pāpamaraṇavivakṣā"
+    },
+    {
+     "id": "16",
+     "title": "Pāpapuṇyavivakṣā"
+    },
+    {
+     "id": "17"
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19"
+    },
+    {
+     "id": "20",
+     "title": "Suvratotpattiḥ"
+    },
+    {
+     "id": "21"
+    },
+    {
+     "id": "22",
+     "title": "Aindre suvratopākhyānam"
+    },
+    {
+     "id": "23",
+     "title": "Baladaityavadhaḥ"
+    },
+    {
+     "id": "24",
+     "title": "Vṛtravañcanam"
+    },
+    {
+     "id": "25",
+     "title": "Vṛtrāsuravadhaḥ"
+    },
+    {
+     "id": "26",
+     "title": "Marudutpattiḥ"
+    },
+    {
+     "id": "27",
+     "title": "Rājyābhiṣekaḥ"
+    },
+    {
+     "id": "28"
+    },
+    {
+     "id": "29"
+    },
+    {
+     "id": "30"
+    },
+    {
+     "id": "31"
+    },
+    {
+     "id": "32",
+     "title": "Aṅgavarapradānam"
+    },
+    {
+     "id": "33",
+     "title": "Sunīthācaritam"
+    },
+    {
+     "id": "34"
+    },
+    {
+     "id": "35"
+    },
+    {
+     "id": "36"
+    },
+    {
+     "id": "37"
+    },
+    {
+     "id": "38"
+    },
+    {
+     "id": "39"
+    },
+    {
+     "id": "40"
+    },
+    {
+     "id": "41"
+    },
+    {
+     "id": "42"
+    },
+    {
+     "id": "43"
+    },
+    {
+     "id": "44"
+    },
+    {
+     "id": "45"
+    },
+    {
+     "id": "46"
+    },
+    {
+     "id": "47"
+    },
+    {
+     "id": "48"
+    },
+    {
+     "id": "49"
+    },
+    {
+     "id": "50"
+    },
+    {
+     "id": "51"
+    },
+    {
+     "id": "52",
+     "title": "Sukalācaritre sudevāsvargārohaṇam"
+    },
+    {
+     "id": "53"
+    },
+    {
+     "id": "54"
+    },
+    {
+     "id": "55"
+    },
+    {
+     "id": "56"
+    },
+    {
+     "id": "57"
+    },
+    {
+     "id": "58"
+    },
+    {
+     "id": "59"
+    },
+    {
+     "id": "60"
+    },
+    {
+     "id": "61"
+    },
+    {
+     "id": "62"
+    },
+    {
+     "id": "63"
+    },
+    {
+     "id": "64"
+    },
+    {
+     "id": "65"
+    },
+    {
+     "id": "66"
+    },
+    {
+     "id": "67"
+    },
+    {
+     "id": "68"
+    },
+    {
+     "id": "69"
+    },
+    {
+     "id": "70"
+    },
+    {
+     "id": "71"
+    },
+    {
+     "id": "72"
+    },
+    {
+     "id": "73"
+    },
+    {
+     "id": "74"
+    },
+    {
+     "id": "75"
+    },
+    {
+     "id": "76"
+    },
+    {
+     "id": "77"
+    },
+    {
+     "id": "78"
+    },
+    {
+     "id": "79"
+    },
+    {
+     "id": "80"
+    },
+    {
+     "id": "81"
+    },
+    {
+     "id": "82"
+    },
+    {
+     "id": "83",
+     "title": "Pitṛtīrthavarṇane yayāticaritre yayāteḥ svargārohaṇam"
+    },
+    {
+     "id": "84",
+     "title": "Mātāpitṛtīrthamāhātmyavarṇanam"
+    },
+    {
+     "id": "85"
+    },
+    {
+     "id": "86"
+    },
+    {
+     "id": "87"
+    },
+    {
+     "id": "88"
+    },
+    {
+     "id": "89"
+    },
+    {
+     "id": "90"
+    },
+    {
+     "id": "91"
+    },
+    {
+     "id": "92"
+    },
+    {
+     "id": "93"
+    },
+    {
+     "id": "94"
+    },
+    {
+     "id": "95"
+    },
+    {
+     "id": "96"
+    },
+    {
+     "id": "97"
+    },
+    {
+     "id": "98"
+    },
+    {
+     "id": "99"
+    },
+    {
+     "id": "100"
+    },
+    {
+     "id": "101"
+    },
+    {
+     "id": "102",
+     "note": "A sign in the source could not be read and was left out."
+    },
+    {
+     "id": "103",
+     "note": "A sign in the source could not be read and was left out."
+    },
+    {
+     "id": "104"
+    },
+    {
+     "id": "105"
+    },
+    {
+     "id": "106"
+    },
+    {
+     "id": "107"
+    },
+    {
+     "id": "108"
+    },
+    {
+     "id": "109"
+    },
+    {
+     "id": "110"
+    },
+    {
+     "id": "111"
+    },
+    {
+     "id": "112"
+    },
+    {
+     "id": "113"
+    },
+    {
+     "id": "114"
+    },
+    {
+     "id": "115"
+    },
+    {
+     "id": "116"
+    },
+    {
+     "id": "117"
+    },
+    {
+     "id": "118"
+    },
+    {
+     "id": "119"
+    },
+    {
+     "id": "120"
+    },
+    {
+     "id": "121"
+    },
+    {
+     "id": "122"
+    },
+    {
+     "id": "123"
+    },
+    {
+     "id": "124"
+    },
+    {
+     "id": "125"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Svarga Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    },
+    {
+     "id": "4"
+    },
+    {
+     "id": "5"
+    },
+    {
+     "id": "6"
+    },
+    {
+     "id": "7"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9"
+    },
+    {
+     "id": "10"
+    },
+    {
+     "id": "11",
+     "title": "Puṣkaratīrthamāhātmya varṇanam"
+    },
+    {
+     "id": "12"
+    },
+    {
+     "id": "13",
+     "note": "The closing line of this chapter is missing in the source."
+    },
+    {
+     "id": "14"
+    },
+    {
+     "id": "15"
+    },
+    {
+     "id": "16"
+    },
+    {
+     "id": "17"
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19"
+    },
+    {
+     "id": "20"
+    },
+    {
+     "id": "21"
+    },
+    {
+     "id": "22"
+    },
+    {
+     "id": "23"
+    },
+    {
+     "id": "24"
+    },
+    {
+     "id": "25"
+    },
+    {
+     "id": "26"
+    },
+    {
+     "id": "27"
+    },
+    {
+     "id": "28",
+     "note": "The closing line of this chapter is missing in the source."
+    },
+    {
+     "id": "29"
+    },
+    {
+     "id": "30"
+    },
+    {
+     "id": "31"
+    },
+    {
+     "id": "32",
+     "note": "The closing line of this chapter is missing in the source."
+    },
+    {
+     "id": "33"
+    },
+    {
+     "id": "34"
+    },
+    {
+     "id": "35"
+    },
+    {
+     "id": "36"
+    },
+    {
+     "id": "37"
+    },
+    {
+     "id": "38",
+     "title": "Gayāditīrthamāhātmyakathanam"
+    },
+    {
+     "id": "39",
+     "title": "Nānāvidhatīrthakathanam"
+    },
+    {
+     "id": "40"
+    },
+    {
+     "id": "41"
+    },
+    {
+     "id": "42"
+    },
+    {
+     "id": "43"
+    },
+    {
+     "id": "44"
+    },
+    {
+     "id": "45"
+    },
+    {
+     "id": "46"
+    },
+    {
+     "id": "47"
+    },
+    {
+     "id": "48"
+    },
+    {
+     "id": "49",
+     "title": "Prayāgamāhātmyam"
+    },
+    {
+     "id": "50",
+     "title": "Viṣṇubhaktipraśaṃsanam"
+    },
+    {
+     "id": "51",
+     "title": "Karmayogakathanam"
+    },
+    {
+     "id": "52"
+    },
+    {
+     "id": "53",
+     "title": "Karmayogakathanam"
+    },
+    {
+     "id": "54"
+    },
+    {
+     "id": "55"
+    },
+    {
+     "id": "56",
+     "title": "Bhakṣyābhakṣyaniyamaḥ"
+    },
+    {
+     "id": "57",
+     "title": "Gṛhasthadharmanirṇayaḥ"
+    },
+    {
+     "id": "58"
+    },
+    {
+     "id": "59",
+     "title": "Yatidharmanirūpaṇam"
+    },
+    {
+     "id": "60"
+    },
+    {
+     "id": "61"
+    },
+    {
+     "id": "62"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Brahma Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2",
+     "title": "Harimandiralepanamāhātmyam"
+    },
+    {
+     "id": "3",
+     "title": "Dīpadānamāhātmyam"
+    },
+    {
+     "id": "4",
+     "title": "Jayantīvratamāhātmyam"
+    },
+    {
+     "id": "5",
+     "title": "Karmavipākakathanam"
+    },
+    {
+     "id": "6"
+    },
+    {
+     "id": "7",
+     "title": "Śrīrādhāṣṭamīmāhātmyam"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9",
+     "title": "Samudramathanam"
+    },
+    {
+     "id": "10",
+     "title": "Samudramathanam"
+    },
+    {
+     "id": "11"
+    },
+    {
+     "id": "12",
+     "title": "Brāhmaṇapālanam"
+    },
+    {
+     "id": "13",
+     "title": "Harijanmāṣṭamīvratamāhātmyam"
+    },
+    {
+     "id": "14",
+     "title": "Brāhmaṇamāhātmyam"
+    },
+    {
+     "id": "15",
+     "title": "Harivāsaramāhātmyakathanam"
+    },
+    {
+     "id": "16"
+    },
+    {
+     "id": "17"
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19"
+    },
+    {
+     "id": "20",
+     "title": "Rādhādāmodarapūjāmāhātmyakathanam"
+    },
+    {
+     "id": "21"
+    },
+    {
+     "id": "22",
+     "title": "Tulasyā māhātmyam"
+    },
+    {
+     "id": "23",
+     "title": "Viṣṇupañcakamāhātmyam"
+    },
+    {
+     "id": "24"
+    },
+    {
+     "id": "25"
+    },
+    {
+     "id": "26"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Pātāla Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "title": "Rāmāśvamedhe raghunāthasya bharatāvāsanandigrāmadarśanaḥ",
+     "note": "The table of contents of the source counts 45 verses here, and the text has 42."
+    },
+    {
+     "id": "2",
+     "title": "Rāmarājadhānīdarśanaḥ"
+    },
+    {
+     "id": "3",
+     "title": "Rāmāśvamedhe raghunāthasya purapraveśanam"
+    },
+    {
+     "id": "4",
+     "title": "Rāmāśvamedhe raghuvarasya rājyābhiṣekaḥ"
+    },
+    {
+     "id": "5",
+     "title": "Rāmāśvamedhe agastyasamāgamaḥ"
+    },
+    {
+     "id": "6",
+     "title": "Rāmāśvamedhe rāvaṇotpattiḥ"
+    },
+    {
+     "id": "7",
+     "title": "Rāmāśvamedhe rāvaṇotpattivipattikathanam"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9",
+     "title": "Rāmāśvamedhe sarvadharmopadeśaḥ",
+     "note": "The table of contents of the source counts 67 verses here, and the text has 63."
+    },
+    {
+     "id": "10",
+     "title": "Rāmāśvamedhe śatrughnaśikṣākathanam"
+    },
+    {
+     "id": "11",
+     "title": "Rāmāśvamedhe hayamocana puṣkalabhāryāsamāgamaḥ"
+    },
+    {
+     "id": "12",
+     "title": "Rāmāśvamedhe kāmākṣopākhyānam"
+    },
+    {
+     "id": "13",
+     "title": "Rāmāśvamedhe śatrughnāhicchatrāpurīpraveśaḥ"
+    },
+    {
+     "id": "14",
+     "title": "Rāmāśvamedhe cyavanopākhyānam"
+    },
+    {
+     "id": "15",
+     "title": "Rāmāśvamedhe cyavanasya tapobhogavarṇanam"
+    },
+    {
+     "id": "16",
+     "title": "Rāmāśvamedhe cyavanāśrame hayagamanaḥ"
+    },
+    {
+     "id": "17",
+     "title": "Rāmāśvamedhe brāhmaṇasamāgamaḥ"
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19",
+     "title": "Rāmāśvamedhe ratnagrīvasya tīrthaprayāṇam"
+    },
+    {
+     "id": "20",
+     "title": "Gaṇḍakīmāhātmyam"
+    },
+    {
+     "id": "21",
+     "title": "Rāmāśvamedhe saṃnyāsidarśanam"
+    },
+    {
+     "id": "22",
+     "title": "Rāmāśvamedhe nīlagirimahimavarṇanam"
+    },
+    {
+     "id": "23",
+     "title": "Rāmāśvamedhe rājaputrayuddhakathanam"
+    },
+    {
+     "id": "24",
+     "title": "Rāmāśvamedhe puṣkalavijayaḥ"
+    },
+    {
+     "id": "25",
+     "title": "Rāmāśvamedhe subāhusainyasamāgamaḥ"
+    },
+    {
+     "id": "26",
+     "title": "Rāmāśvamedhe gadāyuddham"
+    },
+    {
+     "id": "27",
+     "title": "Rāmāśvamedhe citrāṅgavadhaḥ"
+    },
+    {
+     "id": "28",
+     "title": "Rāmāśvamedhe subāhuparājayaḥ"
+    },
+    {
+     "id": "29",
+     "title": "Rāmāśvamedhe śatrughnasya subāhunā saha niryāṇam"
+    },
+    {
+     "id": "30",
+     "title": "Janakena narakasthaprāṇimocanam"
+    },
+    {
+     "id": "31",
+     "title": "Dhenuvratavarṇanam"
+    },
+    {
+     "id": "32",
+     "title": "Rāmāśvamedhe satyavatsamāgamaḥ"
+    },
+    {
+     "id": "33",
+     "title": "Rāmāśvamedhe vīrapratijñākathanam"
+    },
+    {
+     "id": "34",
+     "title": "Rāmāśvamedhe vidyunmāli"
+    },
+    {
+     "id": "35",
+     "title": "Lomaśāraṇyakasaṃvādaḥ"
+    },
+    {
+     "id": "36",
+     "title": "Rāmacaritrakathanam"
+    },
+    {
+     "id": "37",
+     "title": "Rāmāśvamedhe āraṇyakamunerviṣṇulokagamanam"
+    },
+    {
+     "id": "38",
+     "title": "Rāmāśvamedhe śatrughnasya yoginīdarśanajalamadhyādvāhaprāptiḥ"
+    },
+    {
+     "id": "39",
+     "title": "Rāmāśvamedhe vīramaṇiputreṇa hayagrahaṇam",
+     "note": "The table of contents of the source counts 57 verses here, and the text has 56."
+    },
+    {
+     "id": "40",
+     "title": "Rāmāśvamedhe vīra maṇinā saha yuddhaniścayaḥ"
+    },
+    {
+     "id": "41",
+     "title": "Rāmāśvamedhe rukmāṅgadaparājaya puṣkalavijayaḥ"
+    },
+    {
+     "id": "42",
+     "title": "Rāmāśvamedhe vīramaṇeḥ parābhavaḥ"
+    },
+    {
+     "id": "43",
+     "title": "Rāmāśvamedhe puṣkalaśatrughnaparājayaḥ"
+    },
+    {
+     "id": "44",
+     "title": "Rāmāśvamedhe droṇagirau devānāṃ parājayaḥ"
+    },
+    {
+     "id": "45",
+     "title": "Rāmāśvamedhe śrīrāmasamāgamaḥ"
+    },
+    {
+     "id": "46",
+     "title": "Rāmāśvamedhe hayaprasthānam"
+    },
+    {
+     "id": "47",
+     "title": "Rāmāśvamedhe śāpakīrtanam"
+    },
+    {
+     "id": "48"
+    },
+    {
+     "id": "49",
+     "title": "Rāmāśvamedhe suratharājñā hayagrahaṇam"
+    },
+    {
+     "id": "50",
+     "title": "Rāmāśvamedhe surathadūtayoḥ saṃvādaḥ"
+    },
+    {
+     "id": "51",
+     "title": "Rāmāśvamedhepuṣkalamocanam"
+    },
+    {
+     "id": "52",
+     "title": "Rāmāśvamedhe surathavijayaḥ"
+    },
+    {
+     "id": "53",
+     "title": "Rāmāśvamedhe raghunāthasamāgamaḥ"
+    },
+    {
+     "id": "54",
+     "title": "Rāmāśvamedhe lavena hayabandhanam"
+    },
+    {
+     "id": "55",
+     "title": "Rāmāśvamedhe cāranirīkṣaṇam"
+    },
+    {
+     "id": "56",
+     "title": "Rāmāśvamedhe bharatavākyam"
+    },
+    {
+     "id": "57",
+     "title": "Rāmāśvamedhe rajakaprāgjanmakathanam"
+    },
+    {
+     "id": "58",
+     "title": "Rāmāśvamedhe jānakyā gaṅgādarśanam"
+    },
+    {
+     "id": "59",
+     "title": "Rāmāśvamedhe kuśalavotpattikathānakam"
+    },
+    {
+     "id": "60",
+     "title": "Rāmāśvamedhe kuśalavayuddhe sainyaparājaya kālajitsenānīmaraṇam"
+    },
+    {
+     "id": "61",
+     "title": "Rāmāśvamedhe hanumatpatanam"
+    },
+    {
+     "id": "62",
+     "title": "Rāmāśvamedhe lavamūrcchā"
+    },
+    {
+     "id": "63",
+     "title": "Rāmāśvamedhe śatrughnamūrcchane kuśajayaḥ"
+    },
+    {
+     "id": "64",
+     "title": "Rāmāśvamedhe sainyajīvanam"
+    },
+    {
+     "id": "65",
+     "title": "Rāmāśvamedhe sumatinivedanam"
+    },
+    {
+     "id": "66",
+     "title": "Rāmāśvamedhe rāmāyaṇagānam"
+    },
+    {
+     "id": "67",
+     "title": "Rāmāśvamedhe yajñaprārambhaḥ"
+    },
+    {
+     "id": "68"
+    },
+    {
+     "id": "69"
+    },
+    {
+     "id": "70"
+    },
+    {
+     "id": "71"
+    },
+    {
+     "id": "72"
+    },
+    {
+     "id": "73",
+     "title": "Vṛndāvanādimathurāmāhātmyakathanam"
+    },
+    {
+     "id": "74",
+     "title": "Arjunyanunayaḥ"
+    },
+    {
+     "id": "75"
+    },
+    {
+     "id": "76"
+    },
+    {
+     "id": "77",
+     "title": "Śrīkṛṣṇarūpavarṇanam"
+    },
+    {
+     "id": "78"
+    },
+    {
+     "id": "79",
+     "title": "Tilakādinirṇayaḥ"
+    },
+    {
+     "id": "80"
+    },
+    {
+     "id": "81"
+    },
+    {
+     "id": "82"
+    },
+    {
+     "id": "83"
+    },
+    {
+     "id": "84",
+     "title": "Bhagavaddhynāvarṇanam"
+    },
+    {
+     "id": "85"
+    },
+    {
+     "id": "86"
+    },
+    {
+     "id": "87"
+    },
+    {
+     "id": "88",
+     "note": "The verse numbers in the source go from 4 to 7, so lines may be missing there."
+    },
+    {
+     "id": "89"
+    },
+    {
+     "id": "90"
+    },
+    {
+     "id": "91"
+    },
+    {
+     "id": "92"
+    },
+    {
+     "id": "93"
+    },
+    {
+     "id": "94",
+     "title": "Pāpapraśamanam"
+    },
+    {
+     "id": "95"
+    },
+    {
+     "id": "96"
+    },
+    {
+     "id": "97"
+    },
+    {
+     "id": "98",
+     "note": "The verse numbers in the source go from 117 to 119, so lines may be missing there."
+    },
+    {
+     "id": "99"
+    },
+    {
+     "id": "100"
+    },
+    {
+     "id": "101"
+    },
+    {
+     "id": "102"
+    },
+    {
+     "id": "103"
+    },
+    {
+     "id": "104",
+     "note": "The source breaks off at verse 100. Its table of contents counts 170 verses, so the end of the chapter is missing."
+    },
+    {
+     "id": "105"
+    },
+    {
+     "id": "106"
+    },
+    {
+     "id": "107"
+    },
+    {
+     "id": "108"
+    },
+    {
+     "id": "109"
+    },
+    {
+     "id": "110",
+     "title": "Śivapūjāmāhātmyakathanam"
+    },
+    {
+     "id": "111",
+     "note": "The verse numbers in the source go from 37 to 39, so lines may be missing there."
+    },
+    {
+     "id": "112",
+     "title": "Śivam"
+    },
+    {
+     "id": "113"
+    },
+    {
+     "id": "114",
+     "note": "The verse numbers in the source go from 477 to 480, so lines may be missing there."
+    },
+    {
+     "id": "115",
+     "title": "Purāṇamāhātmyakathanam"
+    },
+    {
+     "id": "116",
+     "title": "Purākalpīyarāmāyaṇakathanam",
+     "note": "The verse numbers in the source go from 76 to 78, 79 to 81, 81 to 83, 106 to 108, 154 to 156 and 234 to 236, so lines may be missing there."
+    },
+    {
+     "id": "117",
+     "title": "Uparibhāge rāmamokṣaḥ",
+     "note": "The verse numbers in the source go from 219 to 221, so lines may be missing there."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Uttara Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "title": "Bījasamuccayaḥ"
+    },
+    {
+     "id": "2",
+     "title": "Rudraprasādaḥ"
+    },
+    {
+     "id": "3",
+     "title": "Jālandharotpatti brahmāgamaḥ"
+    },
+    {
+     "id": "4",
+     "title": "Vṛndāvivāho jālandharābhiṣekaḥ"
+    },
+    {
+     "id": "5",
+     "title": "Devadānavayuddham"
+    },
+    {
+     "id": "6",
+     "title": "Baladaitya svargārohaṇam"
+    },
+    {
+     "id": "7"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9",
+     "title": "Sarva devatejomayacakrotpattiḥ"
+    },
+    {
+     "id": "10",
+     "title": "Kailāsādrāhupratyāgamanam"
+    },
+    {
+     "id": "11",
+     "title": "Daityasainyaparājayaḥ"
+    },
+    {
+     "id": "12",
+     "title": "Śrīmahādevaraṇamāgamanam"
+    },
+    {
+     "id": "13",
+     "title": "Jālandharamāyāmaheśāgamanam"
+    },
+    {
+     "id": "14",
+     "title": "Śrīmanmādhavamāyākathanam"
+    },
+    {
+     "id": "15",
+     "title": "Vṛndāyā brahmapadaprāptiḥ"
+    },
+    {
+     "id": "16",
+     "title": "Jālandharasya māyārūpaparityāgaḥ"
+    },
+    {
+     "id": "17",
+     "title": "Śukrayonipraveśaḥ"
+    },
+    {
+     "id": "18"
+    },
+    {
+     "id": "19"
+    },
+    {
+     "id": "20"
+    },
+    {
+     "id": "21",
+     "title": "Gaṅgotpattipūrvakaṃ haridvāramāhātmyam"
+    },
+    {
+     "id": "22",
+     "title": "Gaṅgāprayāgayamunāstutiḥ"
+    },
+    {
+     "id": "23",
+     "title": "Tulasīśālagrāmamāhātmyam"
+    },
+    {
+     "id": "24"
+    },
+    {
+     "id": "25",
+     "title": "Tulasītrirātravratavarṇanam"
+    },
+    {
+     "id": "26",
+     "title": "Annadānapraśaṃsā"
+    },
+    {
+     "id": "27",
+     "title": "Vṛkṣaprapāsarovaratapo’dhyayana dharmavyākhyāna māhātmyam"
+    },
+    {
+     "id": "28"
+    },
+    {
+     "id": "29",
+     "title": "Gopīcandanamāhātmyam"
+    },
+    {
+     "id": "30",
+     "title": "Dīpavratamāhātmyam",
+     "note": "The verse numbers in the source go from 52 to 54, so lines may be missing there."
+    },
+    {
+     "id": "31",
+     "title": "Janmāṣṭamīvratam"
+    },
+    {
+     "id": "32"
+    },
+    {
+     "id": "33",
+     "title": "Daśarathakṛtaśanistotram"
+    },
+    {
+     "id": "34",
+     "title": "Trispṛśākhyānam"
+    },
+    {
+     "id": "35",
+     "title": "Unmīlanīvratam"
+    },
+    {
+     "id": "36",
+     "title": "Pakṣavarddhanī ekādaśīmāhātmyam"
+    },
+    {
+     "id": "37",
+     "title": "Dvādaśīekādaśījāgaraṇamahimā"
+    },
+    {
+     "id": "38",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "title": "Mārgaśīrṣaśukla mokṣadā ekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "title": "Pauṣakṛṣṇāsaphalaikādaśī",
+     "detailed": "padma-purana-6-40"
+    },
+    {
+     "id": "41",
+     "title": "Pauṣaśuklaputradaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "title": "Māghakṛṣṇāṣaṭtilaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "title": "Māghaśuklajayaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "title": "Phālgunakṛṣṇāvijayāmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "title": "Phālgunaśuklāmalakyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "title": "Caitrakṛṣṇaikādaśī pāpamocanī",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "title": "Caitraśuklā kāmadā",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "title": "Vaiśākhakṛṣṇavarūthinī ekādaśī",
+     "note": "The table of contents of the source counts 27 verses here, and the text has 25.",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "title": "Vaiśākhaśukle mohanyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "title": "Jyeṣṭhakṛṣṇāparaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "title": "Jyeṣṭhaśuklā nirjalaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "title": "Āṣāḍhakṛṣṇayoginyekādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "title": "Devaśayanyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "title": "Śrāvaṇakṛṣṇaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "title": "Śrāvaṇaśuklāpavitrāropaṇī putradaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "title": "Bhādrapadakṛṣṇājaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "title": "Bhādrapadaśuklā padmaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "title": "Āśvinaśuklapāpāṅkuśaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "title": "Kārtika kṛṣṇā ramaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "title": "Kārttike śuklaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "title": "Puruṣottamamāsasya kṛṣṇā kamalā",
+     "meanings": true
+    },
+    {
+     "id": "63",
+     "title": "Puruṣottamamāsasya śuklā kāmadā",
+     "meanings": true
+    },
+    {
+     "id": "64",
+     "title": "Cāturmāsyamahimā"
+    },
+    {
+     "id": "65",
+     "title": "Cāturmāsyodyāpanam"
+    },
+    {
+     "id": "66",
+     "title": "Yamārādhanam"
+    },
+    {
+     "id": "67"
+    },
+    {
+     "id": "68",
+     "title": "Vaiṣṇavamāhātmyam"
+    },
+    {
+     "id": "69",
+     "title": "Śravaṇadvādaśīvratam"
+    },
+    {
+     "id": "70",
+     "title": "Nadītrirātravratam"
+    },
+    {
+     "id": "71",
+     "title": "Viṣṇoḥ"
+    },
+    {
+     "id": "72",
+     "title": "Sahasram"
+    },
+    {
+     "id": "73",
+     "title": "Rāmakṣāstotram"
+    },
+    {
+     "id": "74",
+     "title": "Dānadharmaḥ"
+    },
+    {
+     "id": "75",
+     "title": "Gaṇḍikātīrthamāhātmyam"
+    },
+    {
+     "id": "76",
+     "title": "Ābhyudayikamūrdhvadaihikastotram"
+    },
+    {
+     "id": "77",
+     "title": "Ṛṣipañcamīvratam"
+    },
+    {
+     "id": "78",
+     "title": "Apāmārjanastotram"
+    },
+    {
+     "id": "79",
+     "title": "Apāmārjanamahimā"
+    },
+    {
+     "id": "80"
+    },
+    {
+     "id": "81",
+     "title": "Gaṅgāmāhātmyam"
+    },
+    {
+     "id": "82",
+     "title": "Dāsavaiṣṇavānāṃ mahimā"
+    },
+    {
+     "id": "83",
+     "title": "Dolāmahotsavaḥ"
+    },
+    {
+     "id": "84",
+     "title": "Damanakamahotsavaḥ"
+    },
+    {
+     "id": "85",
+     "title": "Śayanamahotsavaḥ"
+    },
+    {
+     "id": "86",
+     "title": "Pavitrāropaṇam"
+    },
+    {
+     "id": "87",
+     "title": "Māsikapuṣpaḥ"
+    },
+    {
+     "id": "88"
+    },
+    {
+     "id": "89",
+     "title": "Satyāpūrvajanmavarṇanam"
+    },
+    {
+     "id": "90",
+     "title": "Śaṅkhāsuravadhaudyamaḥ"
+    },
+    {
+     "id": "91",
+     "title": "Śaṅkhāsuravadho vedāgame prayāgamāhātmyam"
+    },
+    {
+     "id": "92",
+     "title": "Niyamavarṇanam",
+     "note": "The table of contents of the source counts 32 verses here, and the text has 30."
+    },
+    {
+     "id": "93",
+     "title": "Snānavidhivarṇanaḥ"
+    },
+    {
+     "id": "94",
+     "title": "Niyamavarṇanaḥ"
+    },
+    {
+     "id": "95",
+     "title": "Udyāpanavarṇanaḥ"
+    },
+    {
+     "id": "96",
+     "title": "Jālandharotpattivarṇanam"
+    },
+    {
+     "id": "97",
+     "title": "Amarāvatīvijayaḥ"
+    },
+    {
+     "id": "98",
+     "title": "Jalandharapraveśaḥ"
+    },
+    {
+     "id": "99",
+     "title": "Dūtasaṃvādo jālandharopākhyānam"
+    },
+    {
+     "id": "100",
+     "title": "Daityasenāvadhaḥ"
+    },
+    {
+     "id": "101",
+     "title": "Daityasenāparābhavaḥ"
+    },
+    {
+     "id": "102",
+     "title": "Daityakapaṭavarṇanaḥ"
+    },
+    {
+     "id": "103",
+     "title": "Vṛndācitāgnipraveśaḥ"
+    },
+    {
+     "id": "104",
+     "title": "Jālandharavadhaḥ"
+    },
+    {
+     "id": "105",
+     "title": "Dhātrītulasyormāhātmyam"
+    },
+    {
+     "id": "106",
+     "title": "Kalahopākhyānam"
+    },
+    {
+     "id": "107",
+     "title": "Kalahopākhyānaḥ"
+    },
+    {
+     "id": "108"
+    },
+    {
+     "id": "109",
+     "title": "Kalahopākhyānam"
+    },
+    {
+     "id": "110",
+     "title": "Gaṇapūrvapuṇyavarṇanaḥ"
+    },
+    {
+     "id": "111",
+     "title": "Kṛṣṇāveṇyāmāhātmyavarṇanaḥ"
+    },
+    {
+     "id": "112",
+     "title": "Puṇyapāpāṃśakathanam"
+    },
+    {
+     "id": "113"
+    },
+    {
+     "id": "114"
+    },
+    {
+     "id": "115",
+     "title": "Aśvatthavaṭapraśaṃsanam"
+    },
+    {
+     "id": "116",
+     "title": "Alakṣmyupākhyānam"
+    },
+    {
+     "id": "117"
+    },
+    {
+     "id": "118",
+     "title": "Praśnottaraḥ"
+    },
+    {
+     "id": "119",
+     "title": "Māso pavāsakathanam"
+    },
+    {
+     "id": "120",
+     "title": "Śāligrāmamāhātmyam"
+    },
+    {
+     "id": "121",
+     "title": "Dīpa gandha dhātrī māhātmyavarṇanaḥ"
+    },
+    {
+     "id": "122"
+    },
+    {
+     "id": "123",
+     "title": "Māsopavāsakathanam"
+    },
+    {
+     "id": "124"
+    },
+    {
+     "id": "125"
+    },
+    {
+     "id": "126",
+     "title": "Māghasnānapraśaṃsāyāṃ sundopasundadaityavadhaḥ"
+    },
+    {
+     "id": "127",
+     "title": "Rākṣasamokṣaḥ"
+    },
+    {
+     "id": "128",
+     "title": "Yogasārastotrakathanam"
+    },
+    {
+     "id": "129",
+     "title": "Gandharvakanyāpariṇayaḥ"
+    },
+    {
+     "id": "130",
+     "title": "Viṣṇu bhaktimahimāvarṇanam"
+    },
+    {
+     "id": "131",
+     "title": "Śālagrāmaśilāpūjanamāhātmyam"
+    },
+    {
+     "id": "132",
+     "title": "Viṣṇusmaraṇam"
+    },
+    {
+     "id": "133",
+     "title": "Jambūdvīpatīrthavarṇanam"
+    },
+    {
+     "id": "134"
+    },
+    {
+     "id": "135",
+     "note": "The source breaks off at verse 101. Its table of contents counts 135 verses, so the end of the chapter is missing."
+    },
+    {
+     "id": "136",
+     "title": "Nanditīrthamahimā"
+    },
+    {
+     "id": "137",
+     "title": "Śvetātīrtham"
+    },
+    {
+     "id": "138"
+    },
+    {
+     "id": "139",
+     "title": "Agnipāleśvaramahimā"
+    },
+    {
+     "id": "140",
+     "title": "Hiraṇyāsaṅgamaṃ tīrtham"
+    },
+    {
+     "id": "141",
+     "title": "Madhurādityamāhātmyam"
+    },
+    {
+     "id": "142",
+     "title": "Kapitīrthamāhātmyam"
+    },
+    {
+     "id": "143",
+     "title": "Saptadhāratīrthamahimā"
+    },
+    {
+     "id": "144",
+     "title": "Khaṇḍatīrtham"
+    },
+    {
+     "id": "145",
+     "title": "Someśvaratīrthamahimā"
+    },
+    {
+     "id": "146",
+     "title": "Rudra mahālayatīrtham"
+    },
+    {
+     "id": "147",
+     "title": "Khaḍgatīrtham"
+    },
+    {
+     "id": "148",
+     "title": "Mālārkatīrtham"
+    },
+    {
+     "id": "149",
+     "title": "Candaneśvaramāhātmyam"
+    },
+    {
+     "id": "150",
+     "title": "Jāmbavatatīrthamāhātmyam"
+    },
+    {
+     "id": "151",
+     "title": "Dhavaleśvaramāhātmyam"
+    },
+    {
+     "id": "152",
+     "title": "Bālāpendraṃ tīrtham"
+    },
+    {
+     "id": "153",
+     "title": "Durddharṣeśvaramāhātmyam"
+    },
+    {
+     "id": "154",
+     "title": "Dhāreśvaramāhātmyam"
+    },
+    {
+     "id": "155",
+     "title": "Dugdheśvaramāhātmyam"
+    },
+    {
+     "id": "156",
+     "title": "Umā candreśvara candrabhāgā mahimā"
+    },
+    {
+     "id": "157",
+     "title": "Pippalādatīrtham"
+    },
+    {
+     "id": "158"
+    },
+    {
+     "id": "159",
+     "title": "Koṭarātīrtham"
+    },
+    {
+     "id": "160",
+     "title": "Vāmanatīrtham"
+    },
+    {
+     "id": "161",
+     "title": "Somatīrthavarṇanam"
+    },
+    {
+     "id": "162",
+     "title": "Kapotatīrtham"
+    },
+    {
+     "id": "163",
+     "title": "Gotīrtham"
+    },
+    {
+     "id": "164",
+     "title": "Kaśyapahradamāhātmyam"
+    },
+    {
+     "id": "165",
+     "title": "Vijayītīrthamāhātmyam"
+    },
+    {
+     "id": "166",
+     "title": "Pāṇḍurāryātīrtham"
+    },
+    {
+     "id": "167",
+     "title": "Gaṇatīrtham"
+    },
+    {
+     "id": "168"
+    },
+    {
+     "id": "169",
+     "title": "Vārāhatīrtham"
+    },
+    {
+     "id": "170",
+     "title": "Saṅgamatīrtham"
+    },
+    {
+     "id": "171",
+     "title": "Sattīrthamāhātmyam"
+    },
+    {
+     "id": "172",
+     "title": "Nīlakaṇṭhamāhātmyam"
+    },
+    {
+     "id": "173",
+     "title": "Sābhramatīmāhātmyam"
+    },
+    {
+     "id": "174",
+     "title": "Nṛsiṃhotpattiḥ"
+    },
+    {
+     "id": "175"
+    },
+    {
+     "id": "176"
+    },
+    {
+     "id": "177"
+    },
+    {
+     "id": "178"
+    },
+    {
+     "id": "179"
+    },
+    {
+     "id": "180"
+    },
+    {
+     "id": "181"
+    },
+    {
+     "id": "182"
+    },
+    {
+     "id": "183"
+    },
+    {
+     "id": "184"
+    },
+    {
+     "id": "185"
+    },
+    {
+     "id": "186"
+    },
+    {
+     "id": "187"
+    },
+    {
+     "id": "188"
+    },
+    {
+     "id": "189"
+    },
+    {
+     "id": "190"
+    },
+    {
+     "id": "191"
+    },
+    {
+     "id": "192"
+    },
+    {
+     "id": "193"
+    },
+    {
+     "id": "194"
+    },
+    {
+     "id": "195"
+    },
+    {
+     "id": "196"
+    },
+    {
+     "id": "197"
+    },
+    {
+     "id": "198"
+    },
+    {
+     "id": "199",
+     "title": "Indrayāgavidhinaḥ"
+    },
+    {
+     "id": "200",
+     "title": "Bhillasiṃhavaikuṇṭhārohaṇam"
+    },
+    {
+     "id": "201"
+    },
+    {
+     "id": "202"
+    },
+    {
+     "id": "203"
+    },
+    {
+     "id": "204"
+    },
+    {
+     "id": "205",
+     "title": "Nigamabodhopākhyānam"
+    },
+    {
+     "id": "206",
+     "title": "Dvārakāvarṇaṃnam"
+    },
+    {
+     "id": "207"
+    },
+    {
+     "id": "208",
+     "title": "Dvārakāyākhyānam"
+    },
+    {
+     "id": "209"
+    },
+    {
+     "id": "210"
+    },
+    {
+     "id": "211",
+     "title": "Mukundopākhyānam"
+    },
+    {
+     "id": "212",
+     "title": "Kośalāmahimāvarṇanam"
+    },
+    {
+     "id": "213"
+    },
+    {
+     "id": "214",
+     "title": "Madhuvanamāhātmyam"
+    },
+    {
+     "id": "215",
+     "title": "Madhuvanavarṇanaḥ"
+    },
+    {
+     "id": "216",
+     "title": "Badarikāśramavarṇanam"
+    },
+    {
+     "id": "217",
+     "title": "Indraprasthamāhāmtye haridvāravarṇanam"
+    },
+    {
+     "id": "218"
+    },
+    {
+     "id": "219",
+     "title": "Puṣkaramahimāvarṇanaḥ"
+    },
+    {
+     "id": "220",
+     "title": "Indraprasthavarṇanaḥ"
+    },
+    {
+     "id": "221",
+     "title": "Prayāgavarṇanam"
+    },
+    {
+     "id": "222",
+     "title": "Indraprasthagata kāśīgokarṇaśivakāñcītīrthasaptaka bhīmakuṇḍavarṇanaḥ"
+    },
+    {
+     "id": "223",
+     "title": "Vidyopadeśaḥ"
+    },
+    {
+     "id": "224",
+     "title": "Sudarśanādimāhātmyam"
+    },
+    {
+     "id": "225",
+     "title": "Ūrddhvapuṇḍramāhātmyam"
+    },
+    {
+     "id": "226",
+     "title": "Mantrārthopadeśaḥ"
+    },
+    {
+     "id": "227",
+     "title": "Tripādvibhūtikathanam"
+    },
+    {
+     "id": "228",
+     "title": "Paramavyomādivarṇanam"
+    },
+    {
+     "id": "229",
+     "title": "Viṣṇuvyūhabhedavarṇanam"
+    },
+    {
+     "id": "230",
+     "title": "Matsyāvatāravarṇanam"
+    },
+    {
+     "id": "231",
+     "title": "Durvāsasaḥśāpakathanam"
+    },
+    {
+     "id": "232",
+     "title": "Lakṣmyutpattiḥ"
+    },
+    {
+     "id": "233",
+     "title": "Ekādaśyupavāsakathanam"
+    },
+    {
+     "id": "234",
+     "title": "Dvādaśīmāhātmyam"
+    },
+    {
+     "id": "235",
+     "title": "Pāṣaṇḍotpattivarṇanam"
+    },
+    {
+     "id": "236",
+     "title": "Tāmasaśāstrakathanam"
+    },
+    {
+     "id": "237",
+     "title": "Varāhāvatārakathanam"
+    },
+    {
+     "id": "238"
+    },
+    {
+     "id": "239",
+     "title": "Vāmanaprādurbhāvaḥ"
+    },
+    {
+     "id": "240",
+     "title": "Vāmanaprādurbhāvaḥ"
+    },
+    {
+     "id": "241",
+     "title": "Paraśurāmacaritam"
+    },
+    {
+     "id": "242",
+     "title": "Rāmasyāyodhyāpraveśaḥ"
+    },
+    {
+     "id": "243",
+     "title": "Viśvadarśanam"
+    },
+    {
+     "id": "244",
+     "title": "Śrīrāmacaritakathanam"
+    },
+    {
+     "id": "245",
+     "title": "Kaṃsavadhaḥ"
+    },
+    {
+     "id": "246",
+     "title": "Mucukundamokṣaḥ"
+    },
+    {
+     "id": "247",
+     "title": "Vidarbhasenāvidhvaṃsanam"
+    },
+    {
+     "id": "248",
+     "title": "Rukmiṇīvivāhakathanam"
+    },
+    {
+     "id": "249",
+     "title": "Śrīvāsudevavivāhakathanam"
+    },
+    {
+     "id": "250",
+     "title": "Bāṇāsurasaṅgrāmakathanam"
+    },
+    {
+     "id": "251",
+     "title": "Pauṇḍrakaputrakṛtyāvidhvaṃsanam"
+    },
+    {
+     "id": "252",
+     "title": "Śrīkṛṣṇasvadhāmagamananirūpaṇam"
+    },
+    {
+     "id": "253",
+     "title": "Viṣṇupūjāvidhānavaiṣṇavācārakathanam"
+    },
+    {
+     "id": "254",
+     "title": "Rāmacandrāṣṭottaraśatam"
+    },
+    {
+     "id": "255",
+     "title": "Bhṛguparīkṣākathanam"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Kriyā Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    },
+    {
+     "id": "4",
+     "title": "Prayāgavarṇanam"
+    },
+    {
+     "id": "5",
+     "title": "Kriyāyogasāre vīravarapradarśaḥ"
+    },
+    {
+     "id": "6",
+     "note": "The source breaks off at verse 100. Its table of contents counts 204 verses, so the end of the chapter is missing."
+    },
+    {
+     "id": "7"
+    },
+    {
+     "id": "8"
+    },
+    {
+     "id": "9"
+    },
+    {
+     "id": "10",
+     "title": "Kriyāyogasāre campakapuṣpamahimā"
+    },
+    {
+     "id": "11",
+     "title": "Kriyāyogasāre haripūjāvidhiḥ"
+    },
+    {
+     "id": "12"
+    },
+    {
+     "id": "13"
+    },
+    {
+     "id": "14",
+     "title": "Kriyāyogasāre bhagavatpūjāmāhātmyam"
+    },
+    {
+     "id": "15"
+    },
+    {
+     "id": "16"
+    },
+    {
+     "id": "17",
+     "title": "Kriyāyogasāre puruṣottamakṣetre bhadratanuvarapradānam"
+    },
+    {
+     "id": "18",
+     "title": "Kriyāyogasāre puruṣottamamāhatmyam"
+    },
+    {
+     "id": "19"
+    },
+    {
+     "id": "20",
+     "title": "Kriyāyogasāre sarvadānamāhātmyam"
+    },
+    {
+     "id": "21",
+     "title": "Kriyāyogasāre annadānajaladānamāhātmyam"
+    },
+    {
+     "id": "22",
+     "note": "The verse numbers in the source go from 53 to 55, so lines may be missing there."
+    },
+    {
+     "id": "23"
+    },
+    {
+     "id": "24",
+     "title": "Kriyāyogasāre tulasīmāhātmyam"
+    },
+    {
+     "id": "25"
+    },
+    {
+     "id": "26",
+     "title": "Yugadharmanirūpaṇa pūrvakaṃ purāṇamāhātmyavarṇanam"
+    }
+   ]
+  }
+ ]
+}

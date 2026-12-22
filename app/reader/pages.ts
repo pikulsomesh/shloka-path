@@ -28,7 +28,7 @@ export const pages: PageEntry[] = [
   { href: '#/stories', title: 'Stories behind the names', words: 'story, stories, tales, katha, kahani, children, kids' },
   { href: '#/saved', title: 'Favourites and notes', about: 'The verses and names you kept', words: 'favorites, saved, bookmarks, hearts, my notes' },
   { href: '#/my-verses', title: 'Your own verses', words: 'read your own verse, paste a verse, add a text, my verse, type a verse' },
-  { href: '#/print', title: 'Print or save as PDF', words: 'booklet, paper, printing, download pdf' },
+  { href: '#/download', title: 'Download or print', words: 'booklet, paper, printing, save, pdf, epub, e-book, ebook, kindle' },
   { href: '#/list', title: 'All verses', about: 'Every verse of a text on one line each, to find the one you want', words: 'list of verses, contents, index, go to a verse' },
   { href: '#/listen', title: 'Listen', about: 'Hear the chanting', words: 'audio, play, sound, chanting, recording, music, mp3, speed, repeat' },
   { href: '#/drive', title: 'Drive mode', about: 'Sound only, with one large button', words: 'driving, car' },
@@ -60,6 +60,34 @@ export const pages: PageEntry[] = [
 ]
 
 /** Other names of the texts. */
+/** Words for the long books. The title and the line on what a book is are found without them. */
+export const bookWords: Record<string, string> = {
+  mahabharata: 'mahabharat, mahabharatam, mahabharatha, vyasa, epic, pandava, kaurava, kurukshetra, bhishma, arjuna, krishna, complete',
+  bhagavata: 'srimad bhagavatam, shrimad bhagavata, bhagavatam, bhagwat, bhagavata mahapurana, krishna, shuka, parikshit, purana, complete',
+  'padma-purana': 'padma puran, purana, complete',
+  ramayana: 'ramayan, valmiki, rama, sita, hanuman, epic, complete',
+  'ramcharitmanas/sundara': 'sundara kanda, sundar kand, sunderkand, sundarkand path, hanuman, lanka, ramcharitmanas, tulsidas, awadhi, hindi',
+  'ramayana/5': 'sundarakanda, sundara kand, sundar kand, hanuman, lanka, ramayana, ramayan, valmiki',
+  ramcharitmanas: 'ramcharitamanas, ramacharitamanasa, ramayan, tulsidas, tulasidasa, manas, sundar kand, chaupai, awadhi, hindi',
+  'hanuman-chalisa': 'chalisa, hanuman chalisa, tulsidas, tulasidasa, bajrangbali, anjaneya, awadhi, hindi',
+  'devi-mahatmyam': 'chandi, chandi path, durga saptashati, saptasati, durga, devi, markandeya purana, navaratri',
+  'gita-govinda': 'geeta govinda, gita govindam, ashtapadi, jayadeva, jayadev, radha, krishna, dashavatara, dasavatara, ten avatars, pralaya payodhi jale, jagannath, odisha',
+  'odia-bhagabata': 'bhagavata, bhagavatam, bhagwat, bhagabat, jagannatha dasa, jagannath das, bhagabata tungi, krishna, odisha',
+  'lakshmi-purana': 'laxmi purana, lakshmi puran, mahalakshmi, manabasa gurubar, balarama dasa, jagannath, odisha',
+  salabega: 'salabega, salbeg, bhajan, songs, jagannath, ahe nila saila, odisha',
+  'purusha-suktam': 'purusha sukta, purusha suktam, veda, vedic hymn, rigveda, yajurveda',
+  'sri-suktam': 'sri sukta, shree suktam, sri suktam, lakshmi, veda, vedic hymn',
+  'bhagya-suktam': 'bhagya sukta, bhagya suktam, bhaga, morning, veda, vedic hymn, rigveda',
+  'devi-suktam': 'devi sukta, devi suktam, ratri suktam, ratri sukta, durga, goddess, night, veda, vedic hymn, rigveda',
+  'mantra-pushpam': 'mantra pushpam, mantrapushpam, yopam pushpam veda, puja, arati, flowers, veda, vedic hymn',
+  'sri-rudram': 'rudram, rudra, namakam, chamakam, shatarudriya, shiva, veda, vedic hymn, yajurveda',
+  'shanti-mantras': 'shanti mantra, peace chants, peace mantra, sahana vavatu, om purnamadah, asato ma, veda, upanishad',
+  'isha-upanishad': 'isavasya, ishavasya, isha upanishad, isopanishad, upanishads, veda, vedanta',
+  'kena-upanishad': 'kena upanishad, kenopanishad, upanishads, veda, vedanta',
+  'katha-upanishad': 'katha upanishad, kathopanishad, nachiketa, nachiketas, yama, upanishads, veda, vedanta',
+  'ganapati-atharvashirsha': 'ganapati atharvashirsha, ganesha, ganesh, atharvasirsa, upanishad, veda',
+}
+
 export const textWords: Record<string, string> = {
   vsn: 'sahasranamam, thousand names of vishnu, 1000 names, vishnu sahasranamam, mahabharata, bhishma',
   lsn: 'sahasranamam, thousand names of lalita, 1000 names, lalitha, devi, tripurasundari, brahmanda purana',

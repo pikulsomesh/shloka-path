@@ -89,10 +89,10 @@ test('a division known from another text is copied as likely, not sure', () => {
   expect(draftWords('padmanābho hariḥ', divided).words[0]).toMatchObject({ parts: ['padma', 'nābhaḥ'], confidence: 'medium', note: expect.stringContaining('vsn-names-6') })
 })
 
-// The published texts double as a test: pasted in Devanagari, each must come back as it was printed.
+// The published texts double as a test (a song has no metre to find, so its file has to say that it is one): pasted in Devanagari, each must come back as it was printed.
 test.for(texts)('$id: drafting it again gives the same lines and metres', ({ verses }) => {
   const source = verses
-    .map(({ metre, lines }, i) => (metre === 'prose' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥`))
+    .map(({ metre, lines }, i) => (metre === 'prose' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥${metre === 'song' ? '\nmetre: song' : ''}`))
     .join('\n\n')
   const again = versesOf(source)
   expect(again.flatMap((verse) => verse.lines.map((line) => line.printed))).toEqual(verses.flatMap((verse) => verse.lines.map((line) => line.printed)))
@@ -101,7 +101,7 @@ test.for(texts)('$id: drafting it again gives the same lines and metres', ({ ver
 })
 
 test('verses in a timed metre have the right length', () => {
-  for (const verse of texts.flatMap((text) => text.verses).filter((verse) => TIMED_METRES.has(verse.metre) && !verse.metreNote))
+  for (const verse of texts.flatMap((text) => text.verses).filter((verse) => TIMED_METRES.has(verse.metre) && verse.metre !== 'song' && !verse.metreNote))
     expect(identifyMetre(verse.lines.map((line) => line.printed)), verse.id).toMatchObject({ id: verse.metre, issues: [] })
 })
 

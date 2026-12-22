@@ -6,6 +6,7 @@
   import Shelf from '../lib/Shelf.svelte'
   import { findVerse, textAt, texts, verseTitle } from '../lib/text'
   import { KEY as PLACE, lastPlace } from '../reader/place'
+  import LongBooks from '../books/LongBooks.svelte'
   import Search from '../reader/Search.svelte'
   import { settings } from '../lib/settings.svelte'
   import ReadPages from '../reader/ReadPages.svelte'
@@ -42,7 +43,7 @@
   <p class="reading"><StartReading outlined /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>
   <Search />
   <MoreLinks on="read" title="More to read" brief />
-  <Shelf href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
+  <Shelf href={({ id }) => `#/read/text/${id}`}><LongBooks /><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
 {/if}
 
 <style>

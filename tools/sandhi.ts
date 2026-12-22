@@ -69,6 +69,7 @@ export function join(first: string, second: string, word = first): Join {
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
     if (!isVowel(next)) return same
+    if (word === 'no' && next !== 'a') return same // na + u, whose o never changes
     if ((last === 'e' || last === 'o') && next === 'a') return make(`${last}’`, '', `after ${last}, the a falls silent`)
     if (last === 'e' && next !== 'a') return make('a', next, `e before ${next} becomes a`)
     if (last === 'au') return make('āv', next, `au before ${next} becomes āv`)
@@ -78,6 +79,7 @@ export function join(first: string, second: string, word = first): Join {
 
   if (last === 'ḥ') {
     if (word === 'saḥ' && isConsonant(next)) return { text: `${first.slice(0, -1)}${second}`, change: 'saḥ loses its ḥ before a consonant' }
+    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (HARD.has(next)) {
       const hiss = next === 't' || next === 'th' ? 's' : next === 'c' || next === 'ch' ? 'ś' : null
       return hiss ? make(hiss, next, `ḥ before ${next} becomes ${hiss}`) : same
@@ -85,7 +87,6 @@ export function join(first: string, second: string, word = first): Join {
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
     if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
-    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
@@ -114,9 +115,9 @@ export function join(first: string, second: string, word = first): Join {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
     if (next === 'c' || next === 'j' || next === 'l') return make(next, next, `t before ${next} becomes ${next}`)
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
-    if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'h') return make('d', 'dh', 't + h becomes ddh')
   }
-  if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
+  if (last === 'k' && NASAL.has(next)) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
   // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
   if (first.endsWith('śrīman') && isVowel(next)) return make('nn', next, `n after a short vowel doubles before ${next}`)
@@ -128,6 +129,8 @@ export function join(first: string, second: string, word = first): Join {
   // Not in compounds such as an + ādi, where the first part is no word of its own.
   if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
   if (last === 'n' && (next === 't' || next === 'th')) return make('ṃs', next, `n before ${next} becomes ṃs`)
+  if (last === 'n' && (next === 'j' || next === 'jh')) return make('ñ', next, `n before ${next} becomes ñ`)
+  if (last === 'n' && next === 'l') return make('ṃl', next, 'n before l becomes a nasal l, written ṃl')
   return same
 }
 

@@ -12,7 +12,7 @@ test('Read, Listen and Practise each open on all the texts, and a chosen one ope
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
     await expect(shelf(page, 'Thousand names').getByRole('listitem')).toContainText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
-    if (name === 'Listen') await expect(shelf(page, 'Thousand names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*No chanting yet/)
+    if (name === 'Listen') await expect(shelf(page, 'Thousand names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*Ready/)
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
     if (name === 'Listen') await expect(shelf(page, 'Hymns').getByRole('listitem').filter({ hasText: 'Madhurāṣṭakam' })).toContainText('No chanting yet')
     const text = name === 'Listen' ? 'Śrī Pañcāyudha Stotram' : 'Madhurāṣṭakam'
@@ -37,7 +37,7 @@ test('texts are switched from inside one, and the ones used last come first', as
   await expect(title(page)).toBeFocused()
   await expect(shelf(page, 'Hymns')).toHaveCount(0)
   await menu(page, 'Read').click()
-  await expect(shelf(page, 'Used last').getByRole('listitem')).toHaveText(['Bhagavad Gītā, chapters 12 and 15', 'Madhurāṣṭakam'])
+  await expect(shelf(page, 'Used last').getByRole('listitem')).toHaveText(['Bhagavad Gītā', 'Madhurāṣṭakam'])
 })
 
 test('Read goes on at the verse that was left', async ({ page }) => {
