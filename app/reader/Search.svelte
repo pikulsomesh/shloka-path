@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { nameOf, texts, verseTitle } from '../lib/text'
+  import { findVerse, nameOf, texts, verseTitle } from '../lib/text'
   import { buildIndex, type SearchIndex } from './search'
 
   let saved: SearchIndex | undefined
@@ -11,7 +11,8 @@
         text.sections.flatMap((section) =>
           section.verses.map((verse) => ({
             id: verse.id,
-            title: section.id === 'names' || !verse.number ? verseTitle(verse, section) : `${section.title}, verse ${verse.number}`,
+            text: text.id,
+            title: [text.title, section.id !== 'names' && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
             number: verse.number,
             meaning: verse.meaning,
             lines: verse.lines.map((line) => ({
@@ -22,6 +23,9 @@
         ),
       ),
     ))
+
+  /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
+  const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
 </script>
 
 <script lang="ts">
@@ -30,7 +34,7 @@
 
   let query = $state('')
   const typed = $derived(query.trim())
-  const found = $derived(typed ? search(everything(), typed) : { hits: [], total: 0 })
+  const found = $derived(typed ? search(everything(), typed, 40, reading()) : { hits: [], total: 0 })
 
   const message = $derived.by(() => {
     if (!typed) return ''
