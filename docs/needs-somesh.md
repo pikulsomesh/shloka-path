@@ -74,13 +74,3 @@ Nothing waits for this. The open copy lacks one closing verse and two half verse
 2. Photograph those pages and drop the photos in the project chat, with the name of the book and its publisher.
 
 The photos are only for comparison. They never go into the repository.
-
-## Save one old book, for the Nārāyaṇa, Durgā and Medhā Sūktas
-
-Only these three hymns wait for this. The free copies online either have another wording or come from a site that does not allow reuse. This book was printed in 1872, so anyone may use it. The cloud machine cannot reach archive.org.
-
-1. On your Mac, open [the scan of the Taittirīya Āraṇyaka](https://ia800200.us.archive.org/34/items/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis_text.pdf). It is a large file and can take a few minutes.
-2. Save it to **Downloads** and leave its name as it is.
-3. In the project chat, say that it is there.
-
-Claude then reads the three hymns from the scan. The file does not go into the repository.
