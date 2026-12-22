@@ -1,0 +1,25 @@
+import { readdirSync } from 'node:fs'
+import { expect, test } from 'vitest'
+import { fingerprint } from '../../app/meanings/fingerprint'
+import { bookTranslations, englishOfBook } from '../../tools/book-translations'
+
+const LETTERS: Record<string, RegExp> = { hi: /\p{Script=Devanagari}/u, or: /\p{Script=Oriya}/u }
+const root = new URL('../../content/book-meanings/', import.meta.url)
+const files = readdirSync(root).flatMap((language) => readdirSync(new URL(`${language}/`, root)).map((file) => [language, file.replace('.json', '')] as const))
+
+test.for(files)('the meanings in %s of %s fit the book and are in one script', ([language, book]) => {
+  const all = bookTranslations(language, book)
+  const english = new Map(englishOfBook(book).map((verse) => [verse.address, verse.english]))
+  for (const [address, [of, text]] of Object.entries(all)) {
+    expect(english.has(address), `${book}/${address}`).toBe(true)
+    expect(of, address).toMatch(/^[0-9a-z]+$/)
+    expect(text.trim(), address).toBe(text)
+    for (const letter of text.match(/\p{L}/gu) ?? []) expect(LETTERS[language]!.test(letter), `${address}: ${letter}`).toBe(true)
+  }
+})
+
+test.for(['hi', 'or'])('every meaning of the Devi Mahatmyam is translated in %s', (language) => {
+  const all = bookTranslations(language, 'devi-mahatmyam')
+  const missing = englishOfBook('devi-mahatmyam').filter(({ address, english }) => all[address]?.[0] !== fingerprint(english))
+  expect(missing.map(({ address }) => address)).toEqual([])
+})

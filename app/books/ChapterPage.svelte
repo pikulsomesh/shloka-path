@@ -8,6 +8,7 @@
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings, show } from '../lib/settings.svelte'
+  import Translated from '../meanings/Translated.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { detailedAt } from './detailed'
@@ -15,6 +16,7 @@
   import { loadChapter, loadIndex } from './load'
   import OdiaLettersButton from './OdiaLettersButton.svelte'
   import { odia, odiaLetters } from './odia-letters.svelte'
+  import { bookMeaning, loadBookMeanings, meaningsOf, nameOfBlock } from './meanings.svelte'
   import { keepPlaceIn } from './place'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
@@ -37,7 +39,7 @@
   const items = $derived(blocks?.map((block, i) => ({ id: String(i), block, i })) ?? [])
   type Item = (typeof items)[number]
   /** The last part of the address: the verse's number, or its place where it has none. */
-  const nameOf = ({ block, i }: Item) => block.number ?? `x${i}`
+  const nameOf = ({ block, i }: Item) => nameOfBlock(block, i)
   const start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
   const toned = $derived(blocks?.some(({ lines }) => lines.some(hasTones)) ?? false)
   const bookLanguage = $derived(index?.language ?? 'sa')
@@ -48,6 +50,10 @@
   })
   $effect(() => {
     if (inOdia && odia.letters === 'odia') saveScriptFont('odia')
+  })
+
+  $effect(() => {
+    void loadBookMeanings(book.id)
   })
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
@@ -170,13 +176,16 @@
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
-      {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
+      {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
+        {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
+        <p class="meaning"><Translated {...meaning} /> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+      {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
     </div>
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
