@@ -106,6 +106,8 @@ export function soundNote(book: Book): string {
   if (canBeMade(book) && heard === 0) return deviceVoice.on ? t('Made on this device') : t('Can be made on this device')
   if (catalog.placeholder || heard === 0) return t('No chanting yet')
   if (heard === all) return t('Chanting ready')
+  // A book of which only some chapters can be heard is not ready.
+  if (heard < all * 0.9) return t`Chanting for ${heard} of ${all} lines`
   return all - heard === 1 ? t('Chanting ready, 1 line missing') : t`Chanting ready, ${all - heard} lines missing`
 }
 
