@@ -1,4 +1,4 @@
-import { encodeWav } from '../player/sound'
+import { toPcm, wavHeader, wavOf } from '../lib/wav'
 
 /** Enough for a bell, whose highest part here is below 2,500 hertz, and small enough for half an hour in one track. */
 export const RATE = 8000
@@ -29,20 +29,8 @@ export function bell(rate = RATE): Float32Array {
   return samples
 }
 
-const HEADER = 44
-const BYTES = 2
-
-/** The start of a WAV file that holds this many bytes of sound. */
-function header(bytes: number): ArrayBuffer {
-  const start = encodeWav(new Float32Array(0), RATE)
-  const view = new DataView(start)
-  view.setUint32(4, HEADER - 8 + bytes, true)
-  view.setUint32(40, bytes, true)
-  return start
-}
-
 /** The bell alone. */
-export const bellTrack = (): Blob => new Blob([encodeWav(bell(), RATE)], { type: 'audio/wav' })
+export const bellTrack = (): Blob => wavOf([toPcm(bell())], RATE)
 
 /**
  * A bell, silence, and a bell when the minutes are over. It is a single track, silence and all, as in the player: a timer
@@ -50,9 +38,10 @@ export const bellTrack = (): Blob => new Blob([encodeWav(bell(), RATE)], { type:
  * again, so that a long sitting takes little memory to make.
  */
 export function sittingTrack(minutes: number): Blob {
-  const ring = encodeWav(bell(), RATE).slice(HEADER)
-  const minute = new Blob([new Uint8Array(60 * RATE * BYTES)])
+  const ring = toPcm(bell())
+  const each = 60 * RATE
+  const minute = new Blob([new Int16Array(each)])
   const first = minute.slice(ring.byteLength)
   const parts = [ring, first, ...Array<Blob>(minutes - 1).fill(minute), ring]
-  return new Blob([header(minutes * minute.size + ring.byteLength), ...parts], { type: 'audio/wav' })
+  return new Blob([wavHeader(minutes * each + ring.length, RATE), ...parts], { type: 'audio/wav' })
 }

@@ -4,7 +4,8 @@ import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, joinVerses, layOut, makeLongTrack, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wavOf, wordAt, type Track } from '../../app/player/sound'
+import { cueAt, joinVerses, layOut, makeLongTrack, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wordAt, type Track } from '../../app/player/sound'
+import { wavOf } from '../../app/lib/wav'
 
 vi.mock('../../app/lib/this-device.svelte', () => ({ thisDevice: { now: { system: 'android' } } }))
 
@@ -161,7 +162,7 @@ describe('track layout', () => {
   test('writes a valid sound file', async () => {
     const samples = placeholderTones(16)
     const pcm = Int16Array.from(samples, (sample) => sample * 32767)
-    const view = new DataView(await wavOf([pcm.slice(0, 1000), pcm.slice(1000)]).arrayBuffer())
+    const view = new DataView(await wavOf([pcm.slice(0, 1000), pcm.slice(1000)], 24000).arrayBuffer())
     expect(view.byteLength).toBe(44 + samples.length * 2)
     expect(view.getUint32(40, true)).toBe(samples.length * 2)
     expect(view.getInt16(44 + 2 * 1500, true)).toBe(pcm[1500])

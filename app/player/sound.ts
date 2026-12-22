@@ -1,4 +1,5 @@
 import { t } from '../lib/labels'
+import { toPcm, wavOf } from '../lib/wav'
 import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000
@@ -145,36 +146,6 @@ function soften(piece: Float32Array, rate = SAMPLE_RATE): Float32Array {
   return piece
 }
 
-/** The start of a sound file that holds this many samples. */
-function wavHeader(length: number, rate: number): ArrayBuffer {
-  const buffer = new ArrayBuffer(44)
-  const view = new DataView(buffer)
-  const text = (at: number, value: string) => [...value].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)))
-  text(0, 'RIFF')
-  view.setUint32(4, 36 + length * 2, true)
-  text(8, 'WAVEfmt ')
-  view.setUint32(16, 16, true)
-  view.setUint16(20, 1, true)
-  view.setUint16(22, 1, true)
-  view.setUint32(24, rate, true)
-  view.setUint32(28, rate * 2, true)
-  view.setUint16(32, 2, true)
-  view.setUint16(34, 16, true)
-  text(36, 'data')
-  view.setUint32(40, length * 2, true)
-  return buffer
-}
-
-function toPcm(samples: Float32Array): Int16Array<ArrayBuffer> {
-  const out = new Int16Array(samples.length)
-  for (let i = 0; i < samples.length; i++) out[i] = Math.max(-1, Math.min(1, samples[i]!)) * 32767
-  return out
-}
-
-/** One sound file from pieces that follow each other without a gap. */
-export const wavOf = (pieces: Int16Array<ArrayBuffer>[], rate = SAMPLE_RATE): Blob =>
-  new Blob([wavHeader(pieces.reduce((sum, { length }) => sum + length, 0), rate), ...pieces], { type: 'audio/wav' })
-
 /** Soft notes, one for each syllable. They stand in for chanting that has not been made and cannot be mistaken for it. */
 export function placeholderTones(syllables: number, rate = SAMPLE_RATE): Float32Array {
   const step = Math.round(rate * TONE)
@@ -262,7 +233,7 @@ async function render(item: PlayerItem, pause: PauseMode): Promise<{ samples: Fl
 /** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
 export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
   const { samples, cues } = await render(item, pause)
-  return { url: URL.createObjectURL(wavOf([toPcm(samples)])), cues }
+  return { url: URL.createObjectURL(wavOf([toPcm(samples)], SAMPLE_RATE)), cues }
 }
 
 /** Verses made at the same time. More would hold too much unpacked sound in memory. */
@@ -307,7 +278,7 @@ export async function makeLongTrack(items: PlayerItem[], pause: PauseMode): Prom
   await Promise.all(Array.from({ length: TOGETHER }, work))
   if (made.length === 0) throw reason
   made.sort((a, b) => a.index - b.index)
-  return { url: URL.createObjectURL(wavOf(made.map(({ pcm }) => pcm))), ...joinVerses(made) }
+  return { url: URL.createObjectURL(wavOf(made.map(({ pcm }) => pcm), SAMPLE_RATE)), ...joinVerses(made) }
 }
 
 /** Ten seconds of nothing. It keeps the phone's sound going while a verse is still loading. */
