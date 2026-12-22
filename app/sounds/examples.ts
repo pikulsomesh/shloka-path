@@ -1,4 +1,5 @@
 import type { Line, Verse, Word } from '../../content/types'
+import { t } from '../lib/labels'
 import { findVerse, nameOf } from '../lib/text'
 
 /** A word of a verse, named by its form on its own. */
@@ -45,7 +46,7 @@ export interface Example {
 export function wordExample(ref: WordRef): Example {
   const { verse, line, index } = place(ref)
   const word = line.words[index]!
-  return { form: word.form, meaning: meaningOf(word), where: `Verse ${verse.number}`, href: addressOf(ref.verse, word) }
+  return { form: word.form, meaning: meaningOf(word), where: t`Verse ${verse.number}`, href: addressOf(ref.verse, word) }
 }
 
 export interface Change {
@@ -67,7 +68,7 @@ export function meeting({ verse, first, result }: MeetingRef): Change {
     parts: [one.form, two.form],
     result,
     ...(two.join && { rule: two.join }),
-    where: `Verse ${whole.number}`,
+    where: t`Verse ${whole.number}`,
     href: addressOf(verse, two),
   }
 }
@@ -80,7 +81,7 @@ export function inside(ref: WordRef): Change {
     parts: word.parts,
     result: word.form,
     ...(word.inside && { rule: word.inside.join('; ') }),
-    where: `Verse ${verse.number}`,
+    where: t`Verse ${verse.number}`,
     href: addressOf(ref.verse, word),
   }
 }

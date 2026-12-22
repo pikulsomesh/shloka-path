@@ -1,3 +1,5 @@
+import { t } from '../lib/labels'
+
 /**
  * What is saved about a learner. It is an append-only history: nothing in it is ever edited, and
  * lessons done, reviews due and streaks are all worked out from it. Two devices can therefore be
@@ -40,6 +42,14 @@ export interface StepEvent extends EventBase {
   rating?: Rating
   /** Words the learner marked as difficult. They come back for review. */
   words?: WordKey[]
+}
+
+/** One try at going on from the end of a verse into the next one. */
+export interface JoinEvent extends EventBase {
+  kind: 'join'
+  /** The verse that ends. */
+  after: string
+  rating: Rating
 }
 
 /** One try at a word that was due for review. */
@@ -105,13 +115,21 @@ export interface PartEvent extends EventBase {
   to: string
 }
 
+/** One person's part of a reading that a family or a group shared out. */
+export interface SharedPartEvent extends EventBase {
+  kind: 'shared-part'
+  /** The first and the last verse. */
+  from: string
+  to: string
+}
+
 /** The learner stopped a vow before its end. */
 export interface VowEndEvent extends EventBase {
   kind: 'vow-end'
   vow: string
 }
 
-export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | VowEndEvent
+export type ProgressEvent = StepEvent | JoinEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | SharedPartEvent | VowEndEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */
 export interface UnknownEvent extends EventBase {
@@ -168,6 +186,8 @@ function isSavedEvent(event: unknown): event is SavedEvent {
         (event.step === 'hear' ? event.rating === undefined : isRating(event.rating)) &&
         (event.words === undefined || isTexts(event.words))
       )
+    case 'join':
+      return isText(event.after) && isRating(event.rating)
     case 'review':
       return isText(event.word) && isRating(event.rating)
     case 'reading':
@@ -185,6 +205,8 @@ function isSavedEvent(event: unknown): event is SavedEvent {
       )
     case 'part':
       return isText(event.vow) && isText(event.to)
+    case 'shared-part':
+      return isText(event.from) && isText(event.to)
     case 'vow-end':
       return isText(event.vow)
     default:
@@ -202,16 +224,16 @@ export class FormatError extends Error {}
 
 /** Checks data from a file or another device. It refuses the whole of it rather than dropping parts silently. */
 export function parseProgress(data: unknown): SavedProgress {
-  if (!isObject(data) || data.format !== FORMAT) throw new FormatError('This is not a Shloka Path progress file.')
-  if (typeof data.version !== 'number' || data.version < 1) throw new FormatError('This progress file is damaged.')
+  if (!isObject(data) || data.format !== FORMAT) throw new FormatError(t('This is not a Shloka Path progress file.'))
+  if (typeof data.version !== 'number' || data.version < 1) throw new FormatError(t('This progress file is damaged.'))
   if (data.version > VERSION) {
-    throw new FormatError('This progress file was made by a newer version of the app. Reload the app, then try again.')
+    throw new FormatError(t('This progress file was made by a newer version of the app. Reload the app, then try again.'))
   }
   if (!isTime(data.clearedAt) || !Array.isArray(data.events) || !data.events.every(isSavedEvent) || !isObject(data.settings)) {
-    throw new FormatError('This progress file is damaged.')
+    throw new FormatError(t('This progress file is damaged.'))
   }
   const settings: [string, Setting][] = Object.entries(data.settings).map(([key, setting]) => {
-    if (!isSetting(setting)) throw new FormatError('This progress file is damaged.')
+    if (!isSetting(setting)) throw new FormatError(t('This progress file is damaged.'))
     return [key, { value: setting.value, at: setting.at }]
   })
   return { ...emptyProgress(), clearedAt: data.clearedAt, events: data.events, settings: Object.fromEntries(settings) }
@@ -270,7 +292,7 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
 const isKeepEvent = (event: SavedEvent): event is UnknownEvent & { name: string } => event.kind === 'keep' && isText(event.name)
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
-  return ['step', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'vow-end'].includes(event.kind)
+  return ['step', 'join', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'shared-part', 'vow-end'].includes(event.kind)
 }
 
 /** Whether an event is practice, and not only a plan. */

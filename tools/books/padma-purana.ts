@@ -26,7 +26,7 @@ const KHANDAS = [
 ] as const
 
 const arabic = (text: string) => text.replace(/[०-९]/g, (digit) => String(digit.charCodeAt(0) - 0x966))
-const SPEAKER = /(^|\s)\S*(uvāca|ūcuḥ|ūcatuḥ|ūcuśca|uvācuḥ)$/
+const SPEAKER = /(^|\s)\S*([uo]vāca|ūcuḥ|ūcatuḥ|ūcuśca|uvācuḥ)$/
 /** The closing words of a chapter, which name the book. */
 const COLOPHON = /^(oṃ )?(tatsad)?i?tiṃ?\s?(śrī|pādme|padma|mahāpurāṇe|uttarakhaṇḍe|śrīmad)/
 
@@ -238,7 +238,7 @@ if (import.meta.main) {
     divisions,
   }
   // Which revision of which page was used, so that anyone can look up a doubtful line.
-  writeFileSync(new URL('../../sources/padma-purana/pages.tsv', OUT), used.map(({ title, rev, time, user }) => [title, rev, time, user].join('\t')).join('\n') + '\n')
+  writeFileSync(new URL('../../sources/padma-purana/pages.tsv', OUT), used.map(({ title, rev, time, user }) => [title, rev, time, /^[\d.]+$|:/.test(user) ? 'an editor without a name' : user].join('\t')).join('\n') + '\n')
   writeFileSync(new URL('book.json', OUT), `${JSON.stringify(info, null, 1)}\n`)
   console.log(chapters.length, 'chapters,', total, 'verses,', slips, 'numbers mended,', words, 'signs left out,', agree, 'of', counted, 'agree; without a name:', chapters.filter(({ title }) => !title).length)
 }

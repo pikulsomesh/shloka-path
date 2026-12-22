@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('a name leads to its story, which names its source', async ({ page }) => {
   await page.goto('./#/name/367')
@@ -38,4 +39,15 @@ test('a verse can be explained in short, in full or simply, and the choice is re
   await page.goto('./#/name/1')
   await expect(page.getByRole('main')).toContainText('The universe')
   await expect(page.getByRole('main')).not.toContainText('Written by Claude')
+})
+
+test('a story follows the chosen language', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByLabel('Language').selectOption('ta')
+  await page.goto('./#/stories')
+  await expect(page.locator('main li strong [lang=ta]')).toHaveCount(45)
+  await page.goto('./#/stories/fish')
+  await expect(page.locator('h1 [lang=ta]')).toBeVisible()
+  await expect(page.locator('article > p > [lang=en]')).toHaveCount(0)
+  await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
 })

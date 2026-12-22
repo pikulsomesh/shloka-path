@@ -13,6 +13,7 @@
   import { BEADS, japa, repeated, rounds } from './count.svelte'
   import { findItem, keyOf, suggestions, type Item } from './item'
   import ItemText from './ItemText.svelte'
+  import { t } from '../lib/labels'
 
   /** What the address names, or nothing. */
   let { key }: { key: string } = $props()
@@ -34,16 +35,16 @@
   let chosen: HTMLElement
   let opened = false
 
-  const inRounds = (number: number) => (number === 1 ? '1 round' : `${number} rounds`)
+  const inRounds = (number: number) => (number === 1 ? t('1 round') : t`${number} rounds`)
 
   function about(other: Item): string {
     const beads = japa.beads(other.key)
     const { all } = rounds(other.key)
     return [
-      other.name ? `Name ${other.name}` : '',
-      other.key === nameOfDay(progress.today).key ? 'Name of the day' : '',
+      other.name ? t`Name ${other.name}` : '',
+      other.key === nameOfDay(progress.today).key ? t('Name of the day') : '',
       all > 0 ? inRounds(all) : '',
-      beads > 0 ? `${beads} of ${BEADS} counted` : '',
+      beads > 0 ? t`${beads} of ${BEADS} counted` : '',
     ].filter(Boolean).join(' · ')
   }
 
@@ -114,7 +115,7 @@
   />
 {/if}
 
-<p><a class="other" href="#/offering">Say the thousand names, one by one</a></p>
+<p><a class="other" href="#/offering">Say the thousand names, one by one</a><br /><a class="other" href="#/japa/sit">Sit in silence with a meditation verse</a></p>
 
 <h2>Repeat something else</h2>
 <Search label="Find a name or a line" address={(hit) => `#/japa/${keyOf(hit)}`} />

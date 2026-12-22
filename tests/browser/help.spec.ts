@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('a new learner starts reading in one tap and is not asked again', async ({ page }) => {
   await page.goto('./')
@@ -44,7 +45,7 @@ test('the help page fits the screen and follows the script setting', async ({ pa
 })
 
 test('an “Unreviewed” label explains itself', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.locator('#vsn-names-1').getByRole('link', { name: 'Unreviewed' }).click()
   await expect(page.getByText('not been checked by a person yet')).toBeInViewport()
 })

@@ -1,5 +1,6 @@
 import type { Stretch } from './shape'
 import type { Sound } from './store'
+import { t } from '../lib/labels'
 
 /** One voice in one file, so that it survives a browser that clears its storage, and can move to another device. */
 export interface VoiceFile {
@@ -28,7 +29,7 @@ const isStretch = (value: unknown): value is Stretch => {
 }
 
 export async function readVoice(file: Blob): Promise<VoiceFile> {
-  const wrong = (cause?: unknown) => new VoiceFileError('This is not a voice file from Shloka Path, or it is damaged.', { cause })
+  const wrong = (cause?: unknown) => new VoiceFileError(t('This is not a voice file from Shloka Path, or it is damaged.'), { cause })
   const start = await file.slice(0, 12).arrayBuffer()
   if (start.byteLength < 12 || new TextDecoder().decode(start.slice(0, 8)) !== MARK) throw wrong()
   let at = 12 + new DataView(start).getUint32(8, true)

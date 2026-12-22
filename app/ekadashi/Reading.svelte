@@ -10,12 +10,14 @@
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
   import Elsewhere from '../reader/Elsewhere.svelte'
+  import PageChoice from '../reader/PageChoice.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
   import { cameFrom } from './came-from'
   import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
+  import { t } from '../lib/labels'
 
   let { onfinish }: { onfinish: () => void } = $props()
 
@@ -40,7 +42,7 @@
     const section = text.sections.find(({ verses }) => verses.some((verse) => verse.id === id))
     const verse = section?.verses.find((item) => item.id === id)
     if (!section || !verse) return ''
-    return section.id === 'names' ? `Verse ${verse.number} of ${section.verses.at(-1)?.number}` : section.title
+    return section.id === 'names' ? t`Verse ${verse.number} of ${section.verses.at(-1)?.number}` : section.title
   }
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
@@ -161,6 +163,7 @@
     </div>
     <Elsewhere key={PLACE} there={savedPlace} here={verseOnScreen} />
     <div id="display" hidden={!displayOpen}>
+      <PageChoice />
       <Choice
         label="View"
         options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]}

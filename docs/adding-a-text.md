@@ -4,7 +4,7 @@ You write one plain text file. The app needs no code change.
 
 ## Steps
 
-1. [Start a new file from the template](https://github.com/pikulsomesh/shloka-path/new/main?filename=texts/new-text.txt&value=title%3A%20Name%20of%20the%20text%0Asource%3A%20Where%20you%20took%20it%20from%2C%20such%20as%20a%20book%2C%20its%20edition%20and%20page%0Alicence%3A%20Public%20domain%0A%0A%23%20Title%20of%20the%20first%20part%0A%0A%2F%2F%20A%20heading%2C%20or%20any%20Sanskrit%20line%20that%20is%20not%20verse%2C%20starts%20with%20an%20arrow.%0A%3E%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%83%0A%0A%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%B0%E0%A4%A7%E0%A4%B0%E0%A4%82%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%82%20%E0%A4%B6%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%82%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%8D%20%E0%A5%A4%0A%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%B5%E0%A4%A6%E0%A4%A8%E0%A4%82%20%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A5%87%E0%A4%A4%E0%A5%8D%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%98%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%AF%E0%A5%87%20%E0%A5%A5%20%E0%A5%A7%20%E0%A5%A5%0Ameaning%3A%20What%20the%20verse%20means%2C%20on%20one%20line.%20You%20can%20leave%20this%20out.%0A). GitHub opens it with an example filled in.
+1. [Start a new file from the template](https://github.com/pikulsomesh/shloka-path/new/main?filename=texts/new-text.txt&value=title%3A%20Name%20of%20the%20text%0Asource%3A%20Where%20you%20took%20it%20from%2C%20such%20as%20a%20book%2C%20its%20edition%20and%20page%0Alicence%3A%20Public%20domain%0Alanguage%3A%20sa%0A%0A%23%20Title%20of%20the%20first%20part%0A%0A%2F%2F%20A%20heading%2C%20or%20any%20Sanskrit%20line%20that%20is%20not%20verse%2C%20starts%20with%20an%20arrow.%0A%3E%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%83%0A%0A%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%B0%E0%A4%A7%E0%A4%B0%E0%A4%82%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%82%20%E0%A4%B6%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%82%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%8D%20%E0%A5%A4%0A%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%B5%E0%A4%A6%E0%A4%A8%E0%A4%82%20%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A5%87%E0%A4%A4%E0%A5%8D%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%98%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%AF%E0%A5%87%20%E0%A5%A5%20%E0%A5%A7%20%E0%A5%A5%0Ameaning%3A%20What%20the%20verse%20means%2C%20on%20one%20line.%20You%20can%20leave%20this%20out.%0A). GitHub opens it with an example filled in.
 2. Rename the file, such as `narayana-kavacha.txt`. Use small letters, digits and hyphens. The name becomes part of every verse's address, so it cannot change later.
 3. Replace the example with your text, then press **Commit changes** and choose **Create a new branch and start a pull request**.
 4. Wait about a minute. A job drafts the text and leaves a comment on the pull request that says what to check.
@@ -19,15 +19,17 @@ The source must allow it. Old and traditional verses are free to use, but a mode
 
 ## The file
 
-The top has three lines that must be there, then an empty line.
+The top has four lines that must be there, then an empty line.
 
 | Line | Meaning |
 |---|---|
 | `title:` | Name shown in the app |
 | `source:` | Where the text came from |
 | `licence:` | Such as `Public domain` or `CC BY-SA 4.0` |
+| `language:` | `sa` for Sanskrit, `or` for Odia or `awa` for Awadhi. The app names every language but Sanskrit beside the title |
 | `script:` | Optional: `devanagari`, `iast`, `itrans` or `hk` (Harvard-Kyoto). Without it, the job works it out |
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
+| `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
 
 After that:
 

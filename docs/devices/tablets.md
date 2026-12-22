@@ -52,7 +52,7 @@ Turning the tablet, or resizing its window, keeps the same verse on the screen.
 - **Keyboard and trackpad.** Tab moves through the page, and what is chosen is never behind the menu. WebKit's source has a separate state for a mouse being the *main* pointer. If iPadOS sets it when a trackpad is attached, the page changes to the computer layout, which also works. Not checked on a real one.
 - **Pencil.** Works as a finger. Nothing in the app is drawn or written by hand.
 - **Screen staying on.** The full reading asks for it. In an app on the Home Screen this needs [iPadOS 18.4 or later](https://bugs.webkit.org/show_bug.cgi?id=254545). Where it is refused, the reading page says so.
-- **Sound with the screen locked.** Not checked.
+- **Sound with the screen locked.** Not checked. The app joins several verses into one track to prevent a fault in Safari: see [phones.md](phones.md).
 - **Saved data.** See [devices.md](../devices.md) for when Safari deletes what a site saved. Adding the app to the Home Screen is the better choice for anyone who keeps progress there: WebKit takes it into account when a site asks to keep its data ([WebKit](https://webkit.org/?p=14403)).
 
 ## Samsung Galaxy Tab
@@ -78,7 +78,7 @@ Turning the tablet, or resizing its window, keeps the same verse on the screen.
 1. Open the full reading, scroll to a verse, turn the tablet. The same verse should be on the screen.
 2. Attach a keyboard with a trackpad. Note whether the menu moves to the top.
 3. Split the screen with another app, and drag the divider.
-4. Start Listen, lock the screen, and wait for the next verse.
+4. Start Listen, wait for the chanting, and lock the screen. Let it go on for more than five minutes.
 5. Leave the full reading open for longer than the screen's usual timeout.
 6. Hold the tablet in both hands. Can both thumbs reach the menu and Play?
 7. On a Galaxy Tab, try it in DeX.

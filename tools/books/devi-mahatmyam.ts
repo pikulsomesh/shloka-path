@@ -37,7 +37,7 @@ chapters.forEach((rows, c) => {
     .replace(/(?<![।॥\d]\s*|उवाच|वाच|ऊचुः)\n(?!इति श्रीमार्क)/g, ' ')
     .replace(/-/g, '')
     // The page leaves a space after the visarga inside a word.
-    .replace(/(दुः|निः) (?=ख|श्वास|सह|स्व[नप]|सृत)|(उच्चैः) (?=श्रव)|(कौशाम्भः) (?=क्षरिके)|(न्तः) (?=स्मिता)/g, '$1$2$3$4')
+    .replace(/(दुः|निः) (?=ख|श्वास|शेष|सह|स्व[नप]|सृत)|(उच्चैः) (?=श्रव)|(कौशाम्भः) (?=क्षरिके)|(न्तः) (?=स्मिता)/g, '$1$2$3$4')
   const vowels: Record<string, string> = { अ: '', आ: 'ा', इ: 'ि', ई: 'ी', उ: 'ु', ऊ: 'ू', ऋ: 'ृ', ए: 'े', ऐ: 'ै', ओ: 'ो', औ: 'ौ' }
   text = text.replace(/्\u0001([अ-औ])/g, (_, vowel: string) => vowels[vowel]!)
   // Each verse ends with its number, so a correction is looked for between the number before it and its own.
