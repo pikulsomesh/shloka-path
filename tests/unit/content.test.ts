@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest'
 import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
+import { languageName, textLanguages } from '../../app/lib/text-language'
 import { shelves } from '../../app/lib/shelves.svelte'
 import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
@@ -29,6 +30,11 @@ test('every verse has its own id, and the id starts with the text', () => {
 
 test('every text names its source and licence', () => {
   for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+test('every text says which language it is in, and only Sanskrit goes unnamed', () => {
+  for (const text of texts) expect(Object.keys(textLanguages), text.id).toContain(text.language)
+  expect([languageName('sa'), languageName('or'), languageName('awa')]).toEqual(['', 'Odia', 'Awadhi'])
 })
 
 test('every text stands on one shelf', () => {

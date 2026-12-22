@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t } from '../lib/labels'
+  import LanguageTag from '../lib/LanguageTag.svelte'
   import Shelf from '../lib/Shelf.svelte'
   import { findText, type Text } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
@@ -22,6 +23,7 @@
 {#if text}
   <p class="back"><a href="#/by-heart">Learn by heart</a></p>
   <h1>{text.title}</h1>
+<LanguageTag language={text.language} />
 {:else}
   <p class="back"><a href="#/practise">Practise</a></p>
   <h1>Learn by heart</h1>

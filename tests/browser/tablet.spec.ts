@@ -87,7 +87,7 @@ test('Play stays near the thumbs and covers nothing at the end of the page', asy
     const play = page.getByRole('button', { name: 'Play', exact: true })
     expect((await play.boundingBox())!.y).toBeGreaterThan(size[1] * 0.75)
     await expect(page.getByRole('checkbox', { name: 'Show meanings' })).toBeChecked()
-    await page.locator('.choices details').evaluate((details: HTMLDetailsElement) => (details.open = true))
+    await page.locator('.choices details', { hasText: 'Choose what and how it plays' }).evaluate((details: HTMLDetailsElement) => (details.open = true))
     await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))
     const timer = (await page.getByLabel('Sleep timer').boundingBox())!
     expect(timer.y + timer.height, `${size}`).toBeLessThan((await boxOf(page, '.play')).y)

@@ -32,7 +32,7 @@ test('text keeps clear of the camera when the phone is on its side', async ({ pa
   await keepEdges(page, { left: 62, right: 62, bottom: 20 })
   for (const place of pages) {
     await page.goto(`./#/${place}`)
-    await expect(page.locator('main').getByRole('button').first()).toBeVisible()
+    await expect(page.locator('main').locator('a, button').first()).toBeVisible()
     expect(await outside(page, 62, 62), place).toEqual([])
   }
 })
@@ -72,7 +72,7 @@ for (const [phone, width, height] of [['the outer screen of a folding phone', 32
     await page.setViewportSize({ width, height })
     for (const place of pages) {
       await page.goto(`./#/${place}`)
-      await expect(page.locator('main').getByRole('button').first()).toBeVisible()
+      await expect(page.locator('main').locator('a, button').first()).toBeVisible()
       expect(await page.evaluate(() => document.documentElement.scrollWidth), place).toBeLessThanOrEqual(width)
     }
     await page.goto('./#/read/text/vsn')

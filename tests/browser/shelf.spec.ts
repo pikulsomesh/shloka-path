@@ -47,10 +47,10 @@ test('Read goes on at the verse that was left', async ({ page }) => {
 })
 
 test('Listen goes on with one tap, and can be paused beside the texts', async ({ page }) => {
-  await page.goto('./#/listen/text/madhurashtakam')
+  await page.goto('./#/listen/text/pancayudha')
   await menu(page, 'Listen').click()
-  await page.getByRole('link', { name: 'Play: Madhurāṣṭakam' }).click()
-  await expect(page.getByRole('region', { name: 'Now playing' })).toContainText('Madhurāṣṭakam')
+  await page.getByRole('link', { name: 'Play: Śrī Pañcāyudha Stotram' }).click()
+  await expect(page.getByRole('region', { name: 'Now playing' })).toContainText('Śrī Pañcāyudha Stotram')
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
   await menu(page, 'Listen').click()
   await page.getByRole('button', { name: 'Pause' }).click()
