@@ -209,3 +209,26 @@ test('the closing mark of a verse never stands alone on a row', async ({ page })
     expect(alone, `${width}`).toEqual([])
   }
 })
+
+test('letters that arrive between a scroll and the news of it do not change the verse', async ({ page }) => {
+  // Safari has no scroll anchoring before version 27.
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('overflow-anchor', 'none')))
+  let arrive = () => {}
+  const arrived = new Promise<void>((done) => (arrive = done))
+  await page.route('**/*.woff2', async (route) => {
+    await arrived
+    await route.continue()
+  })
+  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+  await expect(page.locator('#vsn-names-40')).toBeAttached()
+  await page.keyboard.press('ArrowRight')
+  setTimeout(arrive, 100)
+  // The page is busy while the letters come, so it hears of them and of the scroll at the same time.
+  await page.locator('#vsn-names-40').evaluate((verse) => {
+    verse.scrollIntoView()
+    const end = performance.now() + 600
+    while (performance.now() < end);
+  })
+  await page.evaluate(() => document.fonts.ready.then(() => {}))
+  await expect(page.locator('.place')).toContainText('Verse 40')
+})
