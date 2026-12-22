@@ -2,10 +2,11 @@
 
     python tools/audio/lines.py plan --index index.json --out batches.json
     python tools/audio/lines.py merge --index index.json --clips clips
-    python tools/audio/lines.py manifest --index index.json --assets assets --zip clips-1.zip
+    python tools/audio/lines.py manifest --index index.json --assets assets --zip clips-2.zip
 
-index.json holds the last result for every clip. It travels inside the zip, so that later runs can start from it.
-The zip goes in the audio-v1 release, and content/audio/release.json names it with its checksum.
+index.json holds the last result for every clip. It travels inside each zip, so that later runs can start from it.
+The zip holds only the clips that the zips in content/audio/release.json don't have yet. It goes in the audio-v1
+release, and release.json then names it with its checksum. A clip in a later zip takes the place of an earlier one.
 """
 import argparse
 import glob
@@ -20,6 +21,8 @@ from screen import rescreen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENT = os.path.join(ROOT, "content")
+# The parts of the long books that are chanted. The others are too long for it.
+BOOKS = {"devi-mahatmyam": ["1"]}
 FIELDS = ["id", "verse", "line", "src", "voice", "seconds", "bytes", "sha256", "text", "screen"]
 
 
@@ -51,13 +54,38 @@ def verses(node):
                 yield from verses(item)
 
 
+def book_verses(content, book, divisions):
+    """The verses of a long book, with the names that namesOf in app/books/clips.ts gives them."""
+    info = read(f"{content}/books/{book}/book.json", None)
+    for division in info["divisions"] if info else []:
+        if division["id"] not in divisions:
+            continue
+        for chapter in division["chapters"]:
+            start = [book, *([division["id"]] if len(info["divisions"]) > 1 else []), chapter["id"]]
+            with open(f"{content}/books/{book}/{division['id']}/{chapter['id']}.txt", encoding="utf-8") as f:
+                blocks = [[row.strip() for row in b.split("\n")] for b in re.split(r"\n\s*\n", f.read().strip())]
+            before, closing = "start", max((i for i, b in enumerate(blocks) if any(r.startswith("> ") for r in b)), default=-1)
+            for i, block in enumerate(blocks):
+                number = next((row for row in block if re.fullmatch(r"\d+[a-z]?(-\d+[a-z]?)?", row)), None)
+                prose = any(row.startswith("> ") for row in block)
+                lines = [row.removeprefix("> ") for row in block if row and row != number and row[:2] not in ("@ ", "= ", "~ ", "+ ")]
+                if number:
+                    name = before = number
+                elif prose:
+                    name = "end" if i == closing else None
+                else:
+                    name = f"{before}-after"
+                if name and lines:
+                    yield {"id": "-".join([*start, name]), "lines": [{"printed": line} for line in lines]}
+
+
 def wanted(content=CONTENT):
     """One job for each printed line, keyed by clip id."""
     jobs = {}
-    for path in sorted(glob.glob(f"{content}/**/*.json", recursive=True)):
-        if os.path.relpath(path, content).startswith("audio" + os.sep):
-            continue
-        for verse in verses(read(path, None)):
+    chanted = [verse for book, divisions in BOOKS.items() for verse in book_verses(content, book, divisions)]
+    paths = [p for p in sorted(glob.glob(f"{content}/**/*.json", recursive=True)) if not os.path.relpath(p, content).startswith("audio" + os.sep)]
+    for found in [*(verses(read(path, None)) for path in paths), chanted]:
+        for verse in found:
             whole = " । ".join(line["printed"] for line in verse["lines"])
             for n, line in enumerate(verse["lines"]):
                 clip = f"{verse['id']}-{n + 1}"
@@ -120,24 +148,26 @@ def merge(a):
 def manifest(a):
     """Lists the finished clips that still match the printed text, in reading order."""
     index, clips = read(a.index, {}), []
+    listed = os.path.join(CONTENT, "audio", "clips.json")
+    published = {c["id"]: c["sha256"] for c in read(listed, {"clips": []})["clips"]}
     for clip, job in wanted().items():
         made = index.get(clip)
         if made and made["text"] == job["text"]:
             entry = {**made, **job["extra"], "src": f"audio/{clip}.mp3"}
             clips.append({k: entry[k] for k in FIELDS})
-    write(os.path.join(CONTENT, "audio", "clips.json"), {"clips": clips})
-    names = [c["id"] + ".mp3" for c in clips]
-    words = read(os.path.join(CONTENT, "audio", "words.json"), {"words": []})["words"]
-    names += [os.path.basename(w["src"]) for w in words]
+    write(listed, {"clips": clips})
+    names = [c["id"] + ".mp3" for c in clips if published.get(c["id"]) != c["sha256"]]
     with zipfile.ZipFile(a.zip, "w") as z:  # MP3s are already compressed
         z.write(a.index, "index.json")
         for name in names:
             z.write(os.path.join(a.assets, name), name)
     with open(a.zip, "rb") as f:
         digest = hashlib.sha256(f.read()).hexdigest()
-    write(os.path.join(CONTENT, "audio", "release.json"), {"files": [{"name": os.path.basename(a.zip), "sha256": digest}]})
+    release = os.path.join(CONTENT, "audio", "release.json")
+    files = [f for f in read(release, {"files": []})["files"] if f["name"] != os.path.basename(a.zip)]
+    write(release, {"files": [*files, {"name": os.path.basename(a.zip), "sha256": digest}]})
     failing = [c["id"] for c in clips if c["screen"]["result"] != "pass"]
-    print(f"{len(clips)} clips listed, {len(failing)} failed screening: {', '.join(failing)}")
+    print(f"{len(clips)} clips listed, {len(names)} in the new zip, {len(failing)} failed screening: {', '.join(failing)}")
 
 
 if __name__ == "__main__":

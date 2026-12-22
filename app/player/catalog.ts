@@ -1,5 +1,6 @@
 import { countSyllables } from '../lib/sanskrit'
 import { t } from '../lib/labels'
+import { halfWord, type ClipList } from './clips'
 
 /** Length of one test tone, in seconds. */
 export const TONE = 0.28
@@ -20,22 +21,23 @@ export interface PlayerVerse {
   quarter?: number
   lines: { printed: string; easy: string }[]
   audioReview: string
+  /** Where the verse is read, when that is not in Listen: the verses of the long books are not in its lists. */
+  href?: string
 }
 
-/** One entry of content/audio/clips.json. There is one clip for each line of a verse. */
+/** The chanting of one line. */
 export interface Clip {
   id: string
   verse: string
   line: number
   src: string
   seconds?: number
-  text?: string
+  /** Changes when the clip is made again. */
   sha256?: string
-  screen?: { result: string }
 }
 
-/** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
-export type Timings = Record<string, { sha256: string; words: number[] }>
+/** When the words of a clip start, and which of them begins the second half. */
+export type FindTimes = (clip: string) => { words: number[]; half?: number } | undefined
 
 export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number } | OwnSound
 
@@ -70,18 +72,6 @@ export interface Catalog {
   placeholder: boolean
 }
 
-/** A clip that failed its check, or was made from a line that has since been corrected, would teach a mistake. */
-export function isPlayable(clip: Clip, printed: string): boolean {
-  return clip.screen?.result !== 'mismatch' && (clip.text === undefined || clip.text === printed)
-}
-
-/** Times that belong to this very clip. A clip that was made again has other times, and its line lights up whole. */
-function wordTimes(clip: Clip, printed: string, timings: Timings): number[] | undefined {
-  const known = timings[clip.id]
-  if (!known || !clip.sha256?.startsWith(known.sha256) || known.words.length !== printed.split(' ').length) return undefined
-  return known.words
-}
-
 function toneTimes(printed: string): number[] {
   let syllables = 0
   return printed.split(' ').map((word) => {
@@ -91,31 +81,25 @@ function toneTimes(printed: string): number[] {
   })
 }
 
-/** The word that begins the second quarter of a line, if the line holds two and a word begins there. */
-export function halfWord(printed: string, quarter: number | undefined): number | undefined {
-  if (!quarter || countSyllables(printed) !== 2 * quarter) return undefined
-  let syllables = 0
-  const word = printed.split(' ').findIndex((each) => {
-    if (syllables === quarter) return true
-    syllables += countSyllables(each)
-    return false
-  })
-  return word > 0 ? word : undefined
-}
+/** A line that can be heard. Its times are looked up when they are needed, because they come later than the clips. */
+const sung = (clip: Clip, find?: FindTimes): PlayerLine => ({
+  line: clip.line,
+  source: { kind: 'clip', clip },
+  get words() { return find?.(clip.id)?.words },
+  get half() { return find?.(clip.id)?.half },
+})
 
-export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timings = {}): Catalog {
-  const byLine = new Map(clips.map((clip) => [`${clip.verse}/${clip.line}`, clip]))
+export const clipsOf = (list: ClipList): Clip[] =>
+  Object.entries(list).flatMap(([verse, lines]) =>
+    lines.map(([line, seconds, sha256]) => ({ id: `${verse}-${line + 1}`, verse, line, src: `audio/${verse}-${line + 1}.mp3`, seconds, sha256 })))
+
+/** The clips must match the text and have passed their check. tools/clips.ts sees to that when the app is built. */
+export function buildCatalog(verses: PlayerVerse[], clips: Clip[], find?: FindTimes): Catalog {
+  const byVerse = new Map<string, Clip[]>()
+  for (const clip of clips) byVerse.set(clip.verse, [...(byVerse.get(clip.verse) ?? []), clip])
   let found = 0
   const items = verses.map((verse) => {
-    const lines: PlayerLine[] = []
-    verse.lines.forEach((own, line) => {
-      const clip = byLine.get(`${verse.id}/${line}`)
-      if (!clip) return // Before its words are read, which would fetch the chapter.
-      const { printed } = own
-      if (!isPlayable(clip, printed)) return
-      const words = wordTimes(clip, printed, timings)
-      lines.push({ line, source: { kind: 'clip', clip }, words, half: words && halfWord(printed, verse.quarter) })
-    })
+    const lines = (byVerse.get(verse.id) ?? []).toSorted((a, b) => a.line - b.line).map((clip) => sung(clip, find))
     found += lines.length
     return { verse, lines }
   })

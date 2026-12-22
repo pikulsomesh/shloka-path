@@ -99,7 +99,7 @@ test('every file of the build is saved, apart from those left out on purpose', a
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx|woff)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !file.startsWith('assets/book-'))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx|woff)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !/^assets\/book-.*\.json$/.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
@@ -310,6 +310,19 @@ test('all the chanting can be saved, and then plays without a connection', async
   await page.reload()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page.locator('.heard')).toHaveCount(1)
+})
+
+test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
+  page.on('dialog', (dialog) => dialog.accept())
+  await page.goto('./#/settings')
+  await page.getByText('Choose by book').click()
+  const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
+  await book.getByRole('button', { name: /^Save/ }).click()
+  await expect(page.getByText('Done. It is saved on this device.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByRole('button', { name: /^Save the rest/ })).toBeVisible()
+  await book.getByRole('button', { name: /^Remove/ }).click()
+  await expect(page.getByText('Saved audio removed.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Save all audio/ })).toBeVisible()
 })
 
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
