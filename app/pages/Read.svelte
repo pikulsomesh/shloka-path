@@ -10,7 +10,8 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
-  import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
+  import { currentPlace, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
+  import Elsewhere from '../reader/Elsewhere.svelte'
   import Contents from '../reader/Contents.svelte'
   import Search from '../reader/Search.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
@@ -130,6 +131,7 @@
       <DisplayButton />
     </span>
   </div>
+  <Elsewhere key={PLACE} there={() => lastPlace()?.id} here={() => currentPlace(bar)?.id} />
 </div>
 
 <div style:--bar="{bar}px">

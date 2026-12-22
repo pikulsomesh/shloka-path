@@ -1,13 +1,14 @@
 <script lang="ts">
   import { isElsewhere } from '../almanac/clock'
   import { chosen } from '../almanac/place.svelte'
+  import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
   import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
   import Days from './Days.svelte'
   import { ekadashiDays } from './city-days.svelte'
-  import { savedPlace, savePlace } from './saved'
+  import { PLACE, savedPlace, savePlace } from './saved'
   import { currentDay } from './today.svelte'
 
   const day = currentDay()
@@ -16,7 +17,9 @@
   const next = $derived(dates[0])
   const endings = $derived(breaksOn(day.value))
   const city = $derived(chosen.place)
-  const place = findVerse(savedPlace() ?? '')?.verse
+  let placeId = $state(savedPlace())
+  $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
+  const place = $derived(findVerse(placeId ?? '')?.verse)
 </script>
 
 <h1>Ekadashi</h1>

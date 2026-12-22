@@ -33,7 +33,7 @@
   <p>Nothing here yet. Tap the heart beside a verse. To write a note, open a verse by its number, or tap a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
 {:else}
-  <p class="quiet">Kept only on this device. To move them, export your progress in <a href="#/settings">Settings</a> and import the file on the other device.</p>
+  <p class="quiet">Favourites follow you to your other devices if you turn on sync in <a href="#/settings">Settings</a>. Notes are private and stay only on this device. To move notes, export your progress and import the file on the other device.</p>
   <ul>
     {#each listed as id (id)}
       {const subject = $derived(findSubject(id))}

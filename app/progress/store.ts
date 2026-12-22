@@ -4,6 +4,7 @@ import {
   importProgress,
   mergeProgress,
   type JapaEvent,
+  type KeepEvent,
   type ProgressEvent,
   type ReadingEvent,
   type ReviewEvent,
@@ -23,11 +24,13 @@ export interface ProgressStore {
   read(): Promise<SavedProgress>
   addEvent(event: NewEvent): Promise<ProgressEvent>
   setSetting(key: string, value: SettingValue): Promise<void>
+  /** Records that something is kept, or with null that it no longer is. It counts as newer than anything at `after`. */
+  keep(name: string, value: string | null, after?: number): Promise<void>
   /** Combines progress from another device with what is here. */
   merge(other: SavedProgress): Promise<void>
   /** Replaces what is saved, for sync when a learner signs in. Everything else should use the methods above. */
   update(change: (saved: SavedProgress) => SavedProgress): Promise<void>
-  /** Adds a file the learner chose, and says how many new entries it held. */
+  /** Adds a file the learner chose, and says how many new entries of practice it held. */
   importFile(file: SavedProgress): Promise<number>
   /** Deletes everything saved so far, on this device and on any that sync with it. */
   clear(): Promise<void>
@@ -185,6 +188,15 @@ export async function openStore(name = 'shloka-path'): Promise<ProgressStore> {
         await finished(settings.put({ value, at } satisfies Setting, key))
       }),
 
+    keep: (name, value, after = 0) =>
+      write(async (transaction) => {
+        const clearedAt = await finished<number | undefined>(transaction.objectStore('meta').get('clearedAt'))
+        const now = Date.now()
+        const at = Math.max(now, (clearedAt ?? 0) + 1, after + 1)
+        const event: KeepEvent = { kind: 'keep', name, value, id: crypto.randomUUID(), at, day: dayOf(now) }
+        await finished(transaction.objectStore('events').add(event))
+      }),
+
     merge: async (other) => {
       await change((before) => mergeProgress(before, other))
     },
@@ -196,7 +208,7 @@ export async function openStore(name = 'shloka-path'): Promise<ProgressStore> {
     importFile: async (file) => {
       const { before, after } = await change((current) => importProgress(current, file))
       const known = new Set(before.events.map((event) => event.id))
-      return after.events.filter((event) => !known.has(event.id)).length
+      return after.events.filter((event) => event.kind !== 'keep' && !known.has(event.id)).length
     },
 
     clear: async () => {

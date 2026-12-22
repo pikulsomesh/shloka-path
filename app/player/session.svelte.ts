@@ -1,7 +1,7 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
 import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
-import { loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
+import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
 import { playingSeconds } from './sound'
 import { catalog, firstVerse } from './source'
 
@@ -26,6 +26,12 @@ class Session {
 
   constructor() {
     this.player.configure(this.how)
+    // Another tab or another device changed the lists or the places, or everything was deleted.
+    addEventListener('storage', ({ key }) => {
+      if (key !== KEY && key !== null) return
+      const { lists, places } = loadPreferences()
+      this.preferences = this.repair({ ...this.preferences, lists, places })
+    })
   }
 
   // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.

@@ -1,9 +1,8 @@
+import { noteChange } from '../lib/local'
 import { requestPersistence } from '../progress/store'
-import { addKept, change, readKept, type AllKept, type Kept } from './format'
+import { addKept, change, KEY, readKept, type AllKept, type Kept } from './format'
 
-const KEY = 'shloka-path-saved'
-
-/** Favourites and notes. They stay in this browser: they are not part of sync. */
+/** Favourites and notes. Favourites are part of sync. Notes are private and stay in this browser. */
 class Saved {
   all = $state.raw<AllKept>({})
   /** False when this browser refused to save, so that what is here lasts only until the page closes. */
@@ -52,6 +51,7 @@ class Saved {
       if (Object.keys(all).length) localStorage.setItem(KEY, JSON.stringify(all))
       else localStorage.removeItem(KEY)
       this.works = true
+      noteChange()
       if (first) void requestPersistence()
     } catch {
       this.works = false
