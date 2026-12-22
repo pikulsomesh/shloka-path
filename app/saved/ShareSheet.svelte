@@ -24,7 +24,7 @@
     picture = undefined
     const canvas = document.createElement('canvas')
     drawPicture(canvas, now)
-      .then(() => toFile(canvas, `${id.replace('/', '-')}.png`))
+      .then(() => toFile(canvas, `${id.replaceAll('/', '-')}.png`))
       .then((file) => {
         if (old) return
         if (address) URL.revokeObjectURL(address)

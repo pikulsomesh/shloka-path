@@ -2,7 +2,8 @@ import AxeBuilder from '@axe-core/playwright'
 import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 
-const verse = (page: Page) => page.locator('#vsn-names-7')
+/** The full row of buttons is on the verse's own page. */
+const verse = (page: Page) => page.getByRole('main')
 
 /** Stands in for the device's own share sheet, and notes what it was given. */
 const withShareSheet = (page: Page) =>
@@ -17,7 +18,7 @@ const withShareSheet = (page: Page) =>
 const given = (page: Page) => page.evaluate(() => (window as unknown as { given: { text?: string; files?: { name: string; type: string; size: number }[] }[] }).given)
 
 test('a favourite and a note are kept, listed, and taken off again', async ({ page }) => {
-  await page.goto('./#/read/vsn-names-7')
+  await page.goto('./#/verse/vsn-names-7')
   await verse(page).getByRole('button', { name: 'Favourite' }).click()
   await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
   await expect(verse(page).getByLabel('Your note on this verse')).toBeFocused()
@@ -48,11 +49,45 @@ test('a favourite and a note are kept, listed, and taken off again', async ({ pa
   await page.reload()
   await expect(items).toHaveCount(1)
   await items.getByRole('link').click()
-  await expect(verse(page)).toBeInViewport()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 7')
+})
+
+test('in Read each verse has one heart, and shows its note', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('./#/read/vsn-names-107')
+  const article = page.locator('#vsn-names-107')
+  const heart = article.getByRole('button', { name: 'Favourite, Verse 107' })
+  await expect(article.getByRole('button', { name: 'Share', exact: true })).toHaveCount(0)
+  await heart.click()
+  await expect(heart).toHaveAttribute('aria-pressed', 'true')
+  const box = (await heart.boundingBox())!
+  expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44)
+  const label = (await article.getByRole('link', { name: 'Unreviewed', exact: true }).boundingBox())!
+  expect(label.x + label.width).toBeLessThanOrEqual(box.x)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
+
+  await article.getByRole('link', { name: 'Verse 107' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 107')
+  await expect(verse(page).getByRole('button', { name: 'Favourite' })).toHaveAttribute('aria-pressed', 'true')
+  await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
+  await page.keyboard.type('the last one')
+  await page.goto('./#/read/vsn-names-107')
+  await expect(article).toContainText('the last one')
+})
+
+test('names with the same number in two texts are kept apart', async ({ page }) => {
+  await page.goto('./#/read/lsn-names-22/58')
+  await page.getByRole('dialog').getByRole('button', { name: 'Favourite' }).click()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+  await page.goto('./#/name/58')
+  await expect(page.getByRole('main').getByRole('button', { name: 'Favourite', exact: true })).toHaveAttribute('aria-pressed', 'false')
+  await page.goto('./#/saved')
+  await expect(page.getByRole('main').getByRole('listitem')).toContainText('pañcabrahmāsanasthitā')
 })
 
 test('favourites and notes survive export, deletion and import', async ({ page }, info) => {
-  await page.goto('./#/read/vsn-names-7')
+  await page.goto('./#/verse/vsn-names-7')
   await verse(page).getByRole('button', { name: 'Favourite' }).click()
   await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
   await page.keyboard.type('dawn')
@@ -82,7 +117,7 @@ test('a verse is shared as a picture and as text, in the chosen script', async (
   await withShareSheet(page)
   const sent: string[] = []
   page.on('request', (request) => { if (request.method() !== 'GET') sent.push(request.url()) })
-  await page.goto('./#/read/vsn-names-7')
+  await page.goto('./#/verse/vsn-names-7')
   await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
   await page.keyboard.type('private words')
   await verse(page).getByRole('button', { name: 'Share', exact: true }).click()
@@ -104,7 +139,7 @@ test('a verse is shared as a picture and as text, in the chosen script', async (
 
 test('a newly chosen script is drawn in its own typeface', async ({ page }) => {
   await withShareSheet(page)
-  await page.goto('./#/read/vsn-names-7')
+  await page.goto('./#/verse/vsn-names-7')
   const share = verse(page).getByRole('button', { name: 'Share', exact: true })
   const picture = page.getByRole('button', { name: 'Share picture' })
   await share.click()
@@ -125,8 +160,8 @@ for (const [language, name, universe] of [['hi', 'Hindi', 'यह सारा �
   test(`meanings are shared in ${name} when that is the chosen language`, async ({ page }) => {
     await withShareSheet(page)
     await page.addInitScript((meanings) => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings })), language)
-    await page.goto('./#/read/vsn-names-1')
-    const first = page.locator('#vsn-names-1')
+    await page.goto('./#/verse/vsn-names-1')
+    const first = page.getByRole('main')
     await first.getByRole('button', { name: 'Share', exact: true }).click()
     const shareText = page.getByRole('button', { name: 'Share text' })
     await expect(async () => {
@@ -149,7 +184,7 @@ test('without a share sheet, the picture is saved as a file', async ({ page }) =
 for (const theme of ['light', 'dark']) test(`the share sheet can be used by everyone, in ${theme} colours`, async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
   await page.addInitScript((theme) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge', theme })), theme)
-  await page.goto('./#/read/vsn-names-7')
+  await page.goto('./#/verse/vsn-names-7')
   await verse(page).getByRole('button', { name: 'Share', exact: true }).click()
   const sheet = page.getByRole('dialog', { name: 'Share this verse' })
   await expect(sheet.getByRole('img')).toBeVisible()

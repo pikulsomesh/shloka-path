@@ -2,10 +2,10 @@ import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
 import { settings, show } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
-import { findVerse, nameOf, names, verseTitle } from '../lib/text'
+import { findVerse, nameOf, namesOf, texts, verseTitle } from '../lib/text'
 import { languages } from '../meanings/languages'
-import { translate, type Source } from '../meanings/translations.svelte'
-import { sourceOf } from '../meanings/WordMeaning.svelte'
+import { sourceOf, verseSource, type Source } from '../meanings/sources'
+import { translate } from '../meanings/translations.svelte'
 import { markLine, soundsBefore } from '../reader/marks'
 
 /** The public address of the app. A shared verse links to it, wherever it was shared from. */
@@ -27,23 +27,33 @@ export interface Subject {
 
 /** Finds what an entry is about, or nothing if the text no longer has it. */
 export function findSubject(id: string): Subject | undefined {
-  const about = id.startsWith('name/') ? names[Number(id.slice(5)) - 1] : undefined
-  const found = findVerse(about ? `vsn-names-${about.verse}` : id)
+  if (id.startsWith('name/')) return findName(id)
+  const found = findVerse(id)
   if (!found) return
   const { verse, text } = found
   const section = text.sections.find(({ id }) => id === verse.section)!
-  const base = { id, verse, licence: text.licence }
-  if (about) {
-    const word = verse.lines.flatMap(({ words }) => words).find((word) => word.name === about.n)
-    if (!word) return
-    return { ...base, title: `${text.title}, name ${about.n}`, href: `#/read/${verse.id}/${about.n}`, opening: word.form, name: { about, word } }
-  }
   const place = verseTitle(verse, section)
   return {
-    ...base,
+    id,
+    verse,
+    licence: text.licence,
     title: `${text.title}, ${verse.number ? place.toLowerCase() : place}`,
-    href: `#/read/${verse.id}`,
+    href: `#/verse/${verse.id}`,
     opening: verse.lines[0]!.printed,
+  }
+}
+
+function findName(id: string): Subject | undefined {
+  const [number, textId = 'vsn'] = id.split('/').slice(1).reverse()
+  const about = namesOf(textId)[Number(number) - 1]
+  const text = texts.find(({ id }) => id === textId)
+  if (!about || !text) return
+  for (const verse of text.verses) {
+    const word = verse.lines.flatMap(({ words }) => words).find((word) => nameOf(word) === about)
+    if (!word) continue
+    // Only the names of the Viṣṇu Sahasranāma have pages of their own.
+    const href = textId === 'vsn' ? `#/name/${about.n}` : `#/read/${verse.id}/${about.n}`
+    return { id, verse, licence: text.licence, title: `${text.title}, name ${about.n}`, href, opening: word.form, name: { about, word } }
   }
 }
 
@@ -78,17 +88,17 @@ const OPEN_DATA = 'the Śrī Viṣṇu Sahasranāma library'
 const OURS = 'Claude (AI)'
 const SHORTENED = `${OURS}, from ${SASTRY}`
 
-function nameSource({ meaningSource }: Name): string {
+function nameBy({ meaningSource }: Name): string {
   if (!meaningSource || meaningSource === 'sastry-commentary-first-sentence') return SASTRY
   return meaningSource === 'editorial-from-sastry' ? SHORTENED : OURS
 }
-const verseSource = ({ meaningSource }: Verse) => (meaningSource === 'open data' ? OPEN_DATA : OURS)
+const verseBy = ({ meaningSource }: Verse) => (meaningSource === 'open data' ? OPEN_DATA : OURS)
 
 export function toShare({ title, href, verse, licence, name }: Subject, { breaks, meaning, script }: Options): Share {
   const view = breaks ? 'easy' : 'printed'
   const words = name ? [name.word] : verse.lines.flatMap((line) => line.words)
   const listed = !name && !verse.meaning
-  const sources = !meaning ? [] : name ? [nameSource(name.about)] : verse.meaning ? [verseSource(verse)] : words.map((word) => (word.name ? nameSource(nameOf(word)!) : OURS))
+  const sources = !meaning ? [] : name ? [nameBy(name.about)] : verse.meaning ? [verseBy(verse)] : words.map((word) => { const about = nameOf(word); return about ? nameBy(about) : OURS })
   const parts = name && breaks && name.word.parts.length > 1 ? name.word.parts.map((part) => show(part)).join(' + ') : undefined
 
   let translated = false
@@ -100,7 +110,7 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
   }
   const about = name
     ? inLanguage(sourceOf(name.word), name.about.meaning)
-    : verse.meaning && inLanguage({ kind: 'verses', text: findVerse(verse.id)!.text.id, key: verse.id, field: 'meaning' }, verse.meaning)
+    : verse.meaning && inLanguage(verseSource(verse), verse.meaning)
   const list = listed ? words.flatMap((word) => {
     const english = nameOf(word)?.meaning ?? word.meaning
     return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []

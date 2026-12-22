@@ -65,7 +65,7 @@
 </div>
 <div class="about">
   {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
-  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
 
 <div class="verse">
@@ -93,7 +93,7 @@
 {#if verse.commentary}
   <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
 {/if}
-{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 
 {#if picked}
   {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}

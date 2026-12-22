@@ -1,8 +1,9 @@
 <script lang="ts">
   import { tick } from 'svelte'
+  import Note from './Note.svelte'
   import { saved } from './saved.svelte'
 
-  /** A verse id, or "name/58" for a name. `what` completes the labels, such as "verse". */
+  /** What it is kept under: see AllKept. `what` completes the labels, such as "verse". */
   let { id, what }: { id: string; what: 'verse' | 'name' } = $props()
 
   const kept = $derived(saved.all[id])
@@ -26,7 +27,7 @@
 </script>
 
 <div class="keep">
-  {#if kept?.note && !writing}<p class="note"><span>Your note</span>{kept.note}</p>{/if}
+  {#if !writing}<Note {id} />{/if}
   {#if writing}
     <div class="editor">
       <label for={field}>Your note on this {what}</label>
@@ -71,8 +72,6 @@
   @media (hover: hover) {
     button:hover { color: var(--accent); }
   }
-  .note { margin: 0.6rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--line); white-space: pre-wrap; overflow-wrap: anywhere; }
-  .note span { display: block; color: var(--muted); font-size: 0.85rem; }
   .editor { max-width: 40rem; margin-top: 0.75rem; }
   .editor p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
   textarea { display: block; width: 100%; margin-top: 0.35rem; padding: 0.6rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: 1rem/1.5 var(--ui); resize: vertical; }
