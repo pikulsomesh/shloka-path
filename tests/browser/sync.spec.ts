@@ -31,12 +31,12 @@ test('the first visit offers an account once, and a failed connection is explain
 })
 
 for (const signedIn of [false, true]) test(`the top of the page stays on one row when signed ${signedIn ? 'in' : 'out'}`, async ({ page }) => {
-  // Without the sign-in code the app still shows that this browser signed in earlier.
+  // Without the sign-in code the app still knows that this browser signed in earlier, and says that it cannot sync.
   await page.route(/assets\/firebase/, (route) => route.abort())
   if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
   await page.goto('./#/credits')
   const header = page.getByRole('banner')
-  const parts = [header.getByRole('link', { name: 'Shloka Path' }), header.getByRole('link', { name: 'Settings' }), header.getByRole('button', { name: signedIn ? 'Signed in' : 'Sign in' })]
+  const parts = [header.getByRole('link', { name: 'Shloka Path' }), header.getByRole('link', { name: 'Settings' }), header.getByRole('button', { name: signedIn ? 'Not synced' : 'Sign in' })]
   for (const width of [320, 360, 412, 700, 768, 800, 1000, 1100]) {
     await page.setViewportSize({ width, height: 800 })
     const middles = await Promise.all(parts.map(async (part) => { const box = (await part.boundingBox())!; return Math.round(box.y + box.height / 2) }))

@@ -325,6 +325,8 @@ class Sync {
       update: async (change) => { check(); return saved.update(change) },
     }
     try {
+      // Google's code would try again for a long time before it says so.
+      if (navigator.onLine === false) throw new Error('No connection.')
       const memory = await sync(store, this.#firebase!.openCloud(user.uid), check().memory ?? newMemory())
       check()
       await this.#finished(user.uid, memory)
