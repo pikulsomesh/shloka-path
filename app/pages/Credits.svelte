@@ -71,6 +71,12 @@
   the Lakṣmī Purāṇa into six parts and wrote its English meanings.
 </p>
 <p>
+  The songs of Sālabega, also in Odia, were typed by the volunteers of
+  <a href="https://or.wikisource.org/wiki/ଲେଖକ:ସାଲବେଗ">Odia Wikisource</a> and are shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular and wrote
+  the English meanings.
+</p>
+<p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
