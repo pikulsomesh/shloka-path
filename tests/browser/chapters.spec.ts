@@ -84,10 +84,10 @@ test('pages turn from one chapter into the next and back, and the book opens whe
   await expect(page).toHaveURL(/#\/read\/gita-2-1$/)
   await page.goto('./#/read/gita-4-1')
   await back(page).click()
-  await expect(page.locator('#gita-3-43')).toContainText('kāmarūpaṃ')
+  await expect(page.locator('#gita-3-43')).toContainText('durāsadam')
   await page.goto('./#/read')
   await page.goto('./#/read/text/gita')
-  await expect(page.locator('#gita-3-43')).toContainText('kāmarūpaṃ')
+  await expect(page.locator('#gita-3-43')).toContainText('durāsadam')
 })
 
 test('a full screen of verses still fits when a chapter arrives late', async ({ page }) => {
