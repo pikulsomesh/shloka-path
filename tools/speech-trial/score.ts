@@ -29,12 +29,14 @@ for (const clip of clips) {
     score.status === 'scored' ? score.syllables.map((s) => s.verdict) : Array(16).fill('unclear')
   verdicts.set(clip.id, marks)
 
-  const planted = new Map(clip.mistakes.flatMap((m) => m.syllables.map((s) => [s, m.type] as const)))
+  const missed = clip.mistakes.filter((m) => m.syllables.every((n) => marks[n] === 'good'))
+  const planted = new Set(clip.mistakes.flatMap((m) => m.syllables))
   const near = (i: number) => planted.has(i - 1) || planted.has(i + 1)
   marks.forEach((mark, i) => {
     const s = score.syllables[i]
     const what = `${clip.set} ${clip.id} syllable ${i} ${s?.text ?? ''} heard ${s?.heard ?? '-'} margin ${s?.margin?.toFixed(1) ?? '-'}`
-    if (planted.has(i) && mark === 'good') wrong.push(`missed   ${what} (${planted.get(i)})`)
+    const slip = missed.find((m) => m.syllables[0] === i)
+    if (slip) wrong.push(`missed   ${what} (${slip.type})`)
     if (!planted.has(i) && !near(i) && mark === 'practise') wrong.push(`too hard ${what}`)
   })
 }
