@@ -3,10 +3,16 @@
   import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import { commentaryOn, nameOf } from '../lib/text'
+  import { languages } from '../meanings/languages'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { translate } from '../meanings/translations.svelte'
+  import WordMeaning, { sourceOf } from '../meanings/WordMeaning.svelte'
   import Commentary from './Commentary.svelte'
 
   let { word }: { word: Word } = $props()
   const name = $derived(nameOf(word))
+  const english = $derived(name?.meaning ?? word.meaning ?? '')
+  const translated = $derived(translate(sourceOf(word), english))
 
   const sure = {
     high: 'The sources agree on this split.',
@@ -19,12 +25,15 @@
   <h2 class="sanskrit">{show(word.form)}</h2>
   {#if name}
     <p class="number">Name {name.n}</p>
-    <p class="meaning">{name.meaning}</p>
+    <p class="meaning"><WordMeaning {word} /></p>
     {#if name.other}
-      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: {name.other.meaning}</p>
+      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: <Meaning source={{ kind: 'names', text: 'vsn', key: `${name.n}-other`, field: 'meaning' }} english={name.other.meaning} /></p>
     {/if}
   {:else if word.meaning}
-    <p class="meaning">{word.meaning}</p>
+    <p class="meaning"><WordMeaning {word} /></p>
+  {/if}
+  {#if translated}
+    <p class="english">In English: {english}. The {languages[settings.meanings].name} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
   {/if}
   {#if word.parts.length > 1}
     <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>
@@ -68,6 +77,7 @@
   .sanskrit { font-family: var(--script); }
   section:not([data-script='roman']) .sanskrit { font-weight: 400; }
   p { margin: 0.35rem 0; }
+  .english { color: var(--muted); }
   .number { color: var(--muted); font-size: 0.9rem; }
   .meaning { font-size: 1.1rem; }
   .parts { font-size: 1.25rem; }

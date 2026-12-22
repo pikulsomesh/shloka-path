@@ -1,12 +1,12 @@
 import type { Meanings } from '../../content/types'
 
-// One file for each language and text, fetched the first time it is needed.
-const files = import.meta.glob<Meanings>('../../content/meanings/*/*.json', { import: 'default' })
+// One file for each text, fetched the first time it is needed.
+const files = import.meta.glob<Meanings>('../../content/meanings/en/*.json', { import: 'default' })
 const loaded = new Map<string, Promise<Meanings>>()
 
-/** The longer meanings of a text in a language. Empty when there are none. */
-export async function meaningsOf(textId: string, language = 'en'): Promise<Meanings> {
-  const path = `../../content/meanings/${language}/${textId}.json`
+/** The longer meanings of a text in English. Empty when there are none. app/meanings/Meaning.svelte shows them in the chosen language. */
+export async function meaningsOf(textId: string): Promise<Meanings> {
+  const path = `../../content/meanings/en/${textId}.json`
   const load = files[path]
   if (!load) return { verses: {} }
   if (!loaded.has(path)) loaded.set(path, load())

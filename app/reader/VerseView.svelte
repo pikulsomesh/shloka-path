@@ -3,7 +3,9 @@
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
-  import { nameOf } from '../lib/text'
+  import { findVerse } from '../lib/text'
+  import Meaning from '../meanings/Meaning.svelte'
+  import WordMeaning from '../meanings/WordMeaning.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
 
@@ -13,6 +15,7 @@
     onpick: (line: number, words: Word[]) => void
   }
   let { verse, title, onpick }: Props = $props()
+  const text = $derived(findVerse(verse.id)?.text.id ?? '')
 
   const beside = versePanels.filter(({ place }) => place === 'title')
   const below = versePanels.filter(({ place }) => place === 'below')
@@ -33,7 +36,7 @@
           <li>
             <button type="button" onclick={() => onpick(i, [word])}>
               <span class="sanskrit" lang="sa">{word.parts.map((part) => show(part)).join(' + ')}</span>
-              <span class="meaning">{nameOf(word)?.meaning ?? word.meaning ?? ''}</span>
+              <span class="meaning"><WordMeaning {word} /></span>
             </button>
           </li>
         {/each}
@@ -44,7 +47,10 @@
       <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
     {/each}
   {/if}
-  {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
+  {#if verse.meaning}<p class="meaning"><Meaning source={{ kind: 'verses', text, key: verse.id, field: 'meaning' }} english={verse.meaning} /></p>{/if}
+  {#if settings.meanings !== 'en' && (verse.meaning || settings.view === 'meaning')}
+    <p class="translation"><a href="#/help/unreviewed">Unreviewed translation</a></p>
+  {/if}
   {#if verse.commentary}
     <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
   {/if}
@@ -77,4 +83,5 @@
   .names button { display: block; width: 100%; padding: 0.5rem 0; }
   .names .sanskrit { display: block; font-size: calc(1.25rem * var(--scale)); line-height: 1.45; }
   .meaning { display: block; color: var(--muted); }
+  .translation { margin: 0.35rem 0 0; font-size: 0.9rem; }
 </style>

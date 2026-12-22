@@ -94,7 +94,7 @@ export interface Commentary {
 }
 
 /**
- * content/meanings/<language>/<text id>.json. In English it adds to the meanings above: whatever is already in a verse
+ * content/meanings/en/<text id>.json. It adds to the meanings above: whatever is already in a verse
  * or a name stays there. It is loaded when somebody asks for it, so it does not slow the first visit.
  */
 export interface Meanings {
@@ -109,4 +109,18 @@ export interface Meaning {
   explanation?: string
   /** What is uncertain or disputed about this reading. */
   uncertain?: string
+}
+
+/** content/meanings/<language>/<text id>.json for languages other than English. Written by tools/translations.ts. */
+export interface Translations {
+  verses: Record<string, Translation>
+  /** By the number of the name. "65-other" is the other reading of name 65. */
+  names: Record<string, Translation>
+  /** By form and English meaning, such as "ca | and". */
+  words: Record<string, string>
+}
+
+export interface Translation extends Meaning {
+  /** The fingerprint of the English that each field was translated from. */
+  of: { [K in keyof Meaning]?: string }
 }
