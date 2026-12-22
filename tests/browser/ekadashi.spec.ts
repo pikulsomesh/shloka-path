@@ -24,6 +24,16 @@ test('both days are shown when they differ', async ({ page }) => {
   await expect(page.getByText('Smarta: Saturday, December 19')).toBeVisible()
 })
 
+test('the day after a fast, the time to break it comes first', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 0, 19, 6))
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: 'Break the Ekadashi fast today' })).toBeVisible()
+  await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'When to break the fast' })).toBeVisible()
+})
+
 test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.goto('./#/ekadashi')
   await page.getByRole('link', { name: 'Start the full reading' }).click()
