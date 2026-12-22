@@ -49,6 +49,5 @@
   tbody th { width: 6rem; font-weight: 400; white-space: nowrap; }
   .roman { display: inline-block; min-width: 2.2rem; font: 700 1.35rem var(--verse); color: var(--accent); }
   .deva { font: 1.2rem var(--deva); color: var(--muted); }
-  .example { display: block; font: 1.15rem var(--verse); }
-  [data-script='devanagari'] .example { font-family: var(--deva); }
+  .example { display: block; font: 1.15rem var(--script); }
 </style>
