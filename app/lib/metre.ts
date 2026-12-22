@@ -17,6 +17,8 @@ export const METRES: Record<string, number> = {
   totaka: 12,
   // Its quarters have 12 and 13 syllables by turns, so this is the average. A line holds two of them.
   pushpitagra: 12.5,
+  // Its quarters have 11 and 12 syllables by turns.
+  aparavaktra: 11.5,
   drutavilambita: 12,
   sragvini: 12,
   praharshini: 13,
