@@ -45,9 +45,12 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
+  /** Less than one row, in pixels. */
+  const NEAR = 24
+
   function lineBelowBar(): number {
     const first = page.querySelector('article')
-    return first ? parseFloat(getComputedStyle(first).scrollMarginTop) + 24 : 0
+    return first ? parseFloat(getComputedStyle(first).scrollMarginTop) + NEAR : 0
   }
 
   /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
@@ -79,7 +82,11 @@
       // A browser that keeps the verse in place by itself has scrolled for the new lines too, so there the new places count.
       const anchored = getComputedStyle(document.documentElement).overflowAnchor === 'auto'
       const line = window.scrollY + lineBelowBar()
-      const verse = (anchored ? now : stood).findLast(({ top }) => top <= line)
+      const [seen, other] = anchored ? [now, stood] : [stood, now]
+      // A jump, such as with the arrow keys, brings a verse exactly below the bar. If one stands there with only one of the
+      // two layouts, the reader went to it.
+      const reached = ({ top }: { top: number }) => Math.abs(top - (line - NEAR)) < 2
+      const verse = seen.find(reached) ?? other.find(reached) ?? seen.findLast(({ top }) => top <= line)
       early = verse && { verse: verse.verse, top: verse.top - window.scrollY }
     }
     stood = now

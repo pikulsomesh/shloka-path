@@ -233,3 +233,21 @@ test('letters that arrive between a scroll and the news of it do not change the 
   await page.evaluate(() => document.fonts.ready.then(() => {}))
   await expect(page.locator('.place')).toContainText('Verse 40')
 })
+
+test('a jump to a verse just after letters have arrived counts for the verse it went to', async ({ page }) => {
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('overflow-anchor', 'none')))
+  await page.route('**/*.woff2', async (route) => {
+    await new Promise((done) => setTimeout(done, 1500))
+    await route.continue()
+  })
+  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await page.keyboard.press('ArrowRight')
+  await page.locator('#vsn-names-40').evaluate((verse) => {
+    // The lines above get shorter, as with new letters, and the jump follows before the app has looked at the page again.
+    document.querySelector<HTMLElement>('article')!.style.marginTop = '-42px'
+    verse.scrollIntoView()
+  })
+  await page.evaluate(() => document.fonts.ready.then(() => {}))
+  await expect(page.locator('.place')).toContainText('Verse 40')
+})
