@@ -67,7 +67,9 @@
   The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
   Rāmcharitmānas and most of its English meanings are from the package
   <a href="https://www.npmjs.com/package/hindu-devotional-texts">hindu-devotional-texts</a> (MIT). The rest of the
-  Rāmcharitmānas is from <a href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. Our copy of it is shared under the
+  Rāmcharitmānas is from <a href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. The closing
+  verses of three sections are from <a href="https://hi.wikisource.org/wiki/विषयसूची:रामचरितमानस.pdf">Hindi Wikisource</a>
+  (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Our copy of the poem is shared under the
   same licence, the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Claude wrote the
   meanings of the Chālīsā and the missing ones of the Rāmcharitmānas. No person has checked them yet.
 </p>

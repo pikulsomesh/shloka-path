@@ -5,15 +5,15 @@
   "order": 31,
   "language": "awa",
   "script": "devanagari",
-  "source": "The open collection DharmicData by Bhavy Khatri, taken from the Ramcharitmanas site of IIT Kanpur. The last section of each of the books 2 to 7, which it lacks, comes from the open package hindu-devotional-texts 0.8.0. That package also has most of the English meanings",
-  "licence": "The poem is old and free to use. DharmicData: Open Database License (ODbL) 1.0, which also covers this copy of the text. hindu-devotional-texts: MIT",
+  "source": "The open collection DharmicData by Bhavy Khatri, taken from the Ramcharitmanas site of IIT Kanpur. The last section of each of the books 2 to 7, which it lacks, comes from the open package hindu-devotional-texts 0.8.0, which also has most of the English meanings. The closing verses of Ayodhyā 326, Araṇya 46 and Laṅkā 121, which neither has, come from Hindi Wikisource, pages 738, 807, 1069 and 1070 of the edition printed by the Belvedere Press, Prayag, in 1925",
+  "licence": "The poem is old and free to use. DharmicData: Open Database License (ODbL) 1.0, which also covers this copy of the text. hindu-devotional-texts: MIT. Hindi Wikisource: CC BY-SA 4.0",
   "edition": "The sources do not name the printed edition. The dohas are numbered as in the copies commonly read today: 361, 326, 46, 30, 60, 121 and 130 in the seven books.",
   "gaps": [
-    "The closing verses of three sections are missing: Ayodhyā 326, Araṇya 46 and Laṅkā 121. Neither open copy has them.",
-    "The two Sanskrit verses at the very end of the poem are misspelled in the source.",
-    "Clear slips of typing were corrected, such as मुददित for मुदित. Two lines seem to lack a word: Bāl 206, “जहँ जप जग्य मुनि करही”, and Sundar 32, “सुनु सुत उरिन मैं नाहीं”."
+    "The closing verses of Ayodhyā 326 and Araṇya 46 come from scanned pages that nobody has proofread. Slips of the scan were corrected with the help of the explanation printed below each verse.",
+    "The two Sanskrit verses at the very end of the poem were misspelled in the source. Their spelling was corrected with the 1925 print.",
+    "Clear slips of typing were corrected, such as मुददित for मुदित. A missing word was filled in from the 1925 print in two lines: जोग in Bāl 206 and तोहि in Sundar 32."
   ],
-  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. The English meanings are drafts: 1,073 come from an open package, and Claude wrote the other 474. Each one covers the lines above it, back to the meaning before. No person has checked the text or the meanings yet.",
+  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. The English meanings are drafts: 1,073 come from an open package, and Claude wrote the other 483. Each one covers the lines above it, back to the meaning before. No person has checked the text or the meanings yet.",
   "divisions": [
     {
       "id": "bala",
@@ -299,8 +299,7 @@
         },
         {
           "id": "321-326",
-          "name": "Dohas 321 to 326",
-          "note": "The chhand and soraṭhā that close section 326 are missing in both copies used here."
+          "name": "Dohas 321 to 326"
         }
       ]
     },
@@ -326,8 +325,7 @@
         },
         {
           "id": "41-46",
-          "name": "Dohas 41 to 46",
-          "note": "The chhand and the two dohās that close section 46 are missing in both copies used here."
+          "name": "Dohas 41 to 46"
         }
       ]
     },
@@ -434,8 +432,7 @@
         },
         {
           "id": "111-121",
-          "name": "Dohas 111 to 121",
-          "note": "The chhand and the two dohās that close section 121 are missing in both copies used here."
+          "name": "Dohas 111 to 121"
         }
       ]
     },
@@ -493,8 +490,7 @@
         },
         {
           "id": "121-130",
-          "name": "Dohas 121 to 130",
-          "note": "The two Sanskrit verses at the very end have misspellings in the copy used here. They are shown as they are until a better copy is compared."
+          "name": "Dohas 121 to 130"
         }
       ]
     }
