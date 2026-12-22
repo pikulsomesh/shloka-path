@@ -102,6 +102,25 @@ test('a verse is shared as a picture and as text, in the chosen script', async (
   await expect(sheet).toBeHidden()
 })
 
+test('a newly chosen script is drawn in its own typeface', async ({ page }) => {
+  await withShareSheet(page)
+  await page.goto('./#/read/vsn-names-7')
+  const share = verse(page).getByRole('button', { name: 'Share', exact: true })
+  const picture = page.getByRole('button', { name: 'Share picture' })
+  await share.click()
+  await expect(picture).toBeEnabled()
+  await page.getByRole('dialog').getByLabel('Change script').selectOption('telugu')
+  await picture.click()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+  await share.click()
+  await picture.click()
+  await expect.poll(async () => (await given(page)).length).toBe(2)
+  // The second picture was opened with the script and its typeface long in place.
+  const [first, second] = await given(page)
+  expect(first!.files![0]!.size).toBe(second!.files![0]!.size)
+})
+
 test('without a share sheet, the picture is saved as a file', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'share', { value: undefined }))
   await page.goto('./#/read/vsn-names-7/58')

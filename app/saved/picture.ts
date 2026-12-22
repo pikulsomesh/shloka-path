@@ -1,3 +1,4 @@
+import { tick } from 'svelte'
 import type { Share } from './subject'
 
 const WIDTH = 1080
@@ -64,6 +65,7 @@ function wrap(context: CanvasRenderingContext2D, text: string, room: number, atH
 
 /** Draws the verse on a canvas, on this device. It is as tall as the text needs, and at least square. */
 export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Promise<void> {
+  await tick() // The page takes on a newly chosen script, and its typeface, a moment after this is called.
   const look = readLook()
   const sanskrit = [share.speaker, ...share.lines.flat(), share.parts, ...share.words.map(({ word }) => word)].join(' ')
   const plain = [share.title, share.meaning, ...share.words.map(({ meaning }) => meaning), share.unreviewed, share.by].join(' ')
