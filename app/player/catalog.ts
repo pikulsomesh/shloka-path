@@ -7,6 +7,8 @@ export interface PlayerVerse {
   label: string
   /** The printed verse number, if it has one. */
   number?: number
+  /** The text it belongs to. */
+  text: { id: string; title: string }
   /** Title of the section it belongs to. */
   section: string
   lines: { printed: string; easy: string }[]
@@ -19,6 +21,7 @@ export interface Clip {
   verse: string
   line: number
   src: string
+  seconds?: number
   text?: string
   sha256?: string
   screen?: { result: string }

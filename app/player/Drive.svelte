@@ -1,5 +1,4 @@
 <script lang="ts">
-  import { describeRange } from './catalog'
   import { pauses } from './preferences'
   import { playerSession } from './session.svelte'
   import { catalog } from './source'
@@ -11,10 +10,7 @@
   const { player } = session
 
   const choices = $derived(session.preferences)
-  const what = $derived.by(() => {
-    const first = session.chosen[0]
-    return first ? describeRange(first.verse, session.chosen.at(-1)!.verse) : ''
-  })
+  const from = $derived(session.place > 0 ? session.playable[session.place]?.verse : undefined)
   const how = $derived(
     [
       `${choices.speed}× speed`,
@@ -41,11 +37,11 @@
   {#if session.playable.length === 0}
     <p>The chosen verses have no sound yet.</p>
   {:else}
-    <p class="what">{what}</p>
+    <p class="what">{session.title}{from ? `, continuing from ${from.number ? `verse ${from.number}` : from.label}` : ''}</p>
     <p class="how">{how[0]!.toUpperCase() + how.slice(1)}.</p>
     <button class="start filled" onclick={() => session.start()}>Start</button>
     <p role="status">
-      {#if player.state === 'finished'}Finished.{:else if player.state === 'failed'}The sound could not be loaded. Check your
+      {#if player.state === 'finished'}Finished.{:else if player.state === 'asleep'}Stopped by the sleep timer.{:else if player.state === 'failed'}The sound could not be loaded. Check your
         connection, then press Start.{/if}
     </p>
     <p>Press Start before you set off. Everything after that is sound only, so you can lock the phone and leave it alone.</p>

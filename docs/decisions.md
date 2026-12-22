@@ -87,3 +87,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The Lalitā Sahasranāma follows the page on Sanskrit Wikisource, with its typing slips corrected. Another Wikisource copy was left out because it seems to come from sanskritdocuments.org | The licence allows it, and every change is listed in `docs/variants-lsn.md` |
 | 2026-12-21 | Its names are divided and numbered as Bhāskararāya does, so tat, tvam and ayī are three names | His is the commentary that the usual count of 1,000 follows |
 | 2026-12-21 | Its meanings are our own short ones | No translation with a clear licence was found |
+| 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
+| 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |

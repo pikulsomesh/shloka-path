@@ -1,13 +1,19 @@
 import type { PlayerOptions } from './player.svelte'
 import type { PauseMode } from './sound'
 
-export type ChoiceKind = 'one' | 'ten' | 'range'
+export type ChoiceKind = 'whole' | 'one' | 'ten' | 'range'
 
 export interface Preferences extends PlayerOptions {
   kind: ChoiceKind
-  /** Verse ids. For one shloka they are the same. */
+  /** Id of the text to play when kind is "whole". */
+  text: string
+  /** Verse ids, for the other kinds. For one verse they are the same. */
   from: string
   to: string
+  /** Where the listener stopped in each text, as text id and verse id. */
+  places: Record<string, string>
+  /** Whether to list the meanings of the verse being heard. */
+  meanings: boolean
 }
 
 export const speeds = [0.6, 0.75, 0.9, 1, 1.2]
@@ -19,10 +25,18 @@ export const pauses: { value: PauseMode; label: string }[] = [
 ]
 
 const KEY = 'shloka-path.player'
-const defaults: Preferences = { kind: 'ten', from: '', to: '', speed: 1, repeats: 1, pause: 'none', loop: false }
+const defaults: Preferences = { kind: 'whole', text: '', from: '', to: '', places: {}, meanings: false, speed: 1, repeats: 1, pause: 'none', loop: false }
+
+/** Minutes. Zero is off. */
+export const sleepTimes = [0, 15, 30, 45, 60]
 
 const oneOf = <T>(allowed: readonly T[], value: unknown, fallback: T): T =>
   allowed.includes(value as T) ? (value as T) : fallback
+
+const placesIn = (value: unknown): Record<string, string> =>
+  value && typeof value === 'object'
+    ? Object.fromEntries(Object.entries(value).filter((entry): entry is [string, string] => typeof entry[1] === 'string'))
+    : {}
 
 /** Reads what was saved, replacing anything an older or newer version wrote that this one does not know. */
 export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences {
@@ -33,9 +47,12 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
     // Private windows may refuse storage, and a damaged entry is not worth an error.
   }
   return {
-    kind: oneOf(['one', 'ten', 'range'], saved.kind, defaults.kind),
+    kind: oneOf(['whole', 'one', 'ten', 'range'], saved.kind, defaults.kind),
+    text: typeof saved.text === 'string' ? saved.text : '',
     from: typeof saved.from === 'string' ? saved.from : '',
     to: typeof saved.to === 'string' ? saved.to : '',
+    places: placesIn(saved.places),
+    meanings: saved.meanings === true,
     speed: oneOf(speeds, saved.speed, defaults.speed),
     repeats: oneOf(repeatCounts, saved.repeats, defaults.repeats),
     pause: oneOf(pauses.map(({ value }) => value), saved.pause, defaults.pause),
