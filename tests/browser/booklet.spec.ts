@@ -15,7 +15,7 @@ async function watchPrinting(page: Page) {
 
 test('a text is printed in the reader’s script, with its meanings and the unreviewed note', async ({ page }) => {
   await watchPrinting(page)
-  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'devanagari', theme: 'dark' })))
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'devanagari', theme: 'dark', pages: 'scroll' })))
   await page.goto('./#/read/text/vsn')
   if (await page.locator('summary', { hasText: 'Contents' }).isVisible()) await page.getByText('Contents', { exact: true }).click()
   await page.getByRole('link', { name: 'Download or print' }).click()

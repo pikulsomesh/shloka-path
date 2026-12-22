@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 // Each test crosses screens that were built apart. What happens inside one screen is tested in its own file.
 

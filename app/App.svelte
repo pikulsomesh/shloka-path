@@ -6,6 +6,7 @@
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
+  import { textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
@@ -31,7 +32,7 @@
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
   const Plugin = $derived(plugin?.component)
-  const quiet = $derived(plugin?.quiet?.(route.rest) ?? false)
+  const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
   onMount(() => {
@@ -115,7 +116,7 @@
       <span>Settings</span>
     </a>
     {#if syncEnabled}<AccountButton />{/if}
-    <nav aria-label="Main">
+    <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={link.icon} /></svg>
@@ -162,13 +163,13 @@
     margin: 0 auto;
     padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
-  header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
+  header a { line-height: 2.75rem; color: var(--muted); }
   header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
   .name :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
   header a[aria-current] { color: var(--accent); }
-  nav { display: flex; gap: 0 1.5rem; }
-  nav a { display: flex; align-items: center; gap: 0.4rem; border-bottom: 2px solid transparent; }
-  nav a[aria-current] { border-color: var(--accent); }
+  nav { display: flex; gap: 0 0.25rem; }
+  nav a { display: flex; align-items: center; gap: 0.4rem; padding: 0 0.7rem; border-radius: 1.4rem; }
+  nav a[aria-current] { background: var(--accent-wash); }
   nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
   .settings svg { display: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
@@ -187,12 +188,20 @@
   main.quiet { padding-top: max(0.75rem, var(--above)); }
   .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
+  /* On a phone the row keeps room to spare, or it would take a second row, and push the page down, until our own
+     letters arrive: the device's letters can be a quarter wider. */
+  @media (max-width: 26.99rem) {
+    header { column-gap: 1rem; padding-inline: 1rem; }
+  }
   /* On the smallest phones the name needs the room of the flower. */
   @media (max-width: 23.99rem) {
-    header { column-gap: 1rem; padding-inline: 1rem; }
     .settings { width: 2.25rem; margin: 0 -0.5rem; }
-    header :global(button[aria-label$='colours']) { min-width: 2.25rem; margin: 0 -0.5rem; }
+    header :global(button.theme) { min-width: 2.25rem; margin: 0 -0.5rem; }
     .name :global(svg) { display: none; }
+  }
+  @media (max-width: 21.99rem) {
+    header { column-gap: 0.5rem; }
+    header .name { font-size: 1.1rem; }
   }
   @media print {
     header, .bar { display: none; }
@@ -217,12 +226,12 @@
       gap: 0.15rem;
       min-height: 3.5rem;
       padding: 0 0.25rem;
-      border-bottom: 0;
+     
       font-size: 0.8rem;
       line-height: 1.2;
     }
     nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     main:not(.quiet) { padding-bottom: calc(6rem + var(--below)); }
     .bar {
@@ -246,9 +255,9 @@
      docs/devices/tablets.md says why these widths. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
-    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }
+    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; font-size: 1rem; }
     nav svg { display: block; padding: 0; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: none; }
     main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
     .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
@@ -256,12 +265,12 @@
   }
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
     nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
-    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; border-bottom: 0; font-size: 0.85rem; line-height: 1.2; }
+    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; font-size: 0.85rem; line-height: 1.2; }
     nav svg { display: block; box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
     /* The full reading and Drive have no menu, so they keep the whole width. */
-    :global(body:has(nav[aria-label='Main'])) { padding-left: var(--menu-side); }
+    :global(body:has(nav.menu)) { padding-left: var(--menu-side); }
   }
 </style>

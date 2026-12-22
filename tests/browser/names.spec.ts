@@ -141,3 +141,9 @@ test('the questions can be asked in Hindi', async ({ page }) => {
   await expect(page.locator('.round .translated[lang="hi"]').first()).toBeVisible()
   await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
 })
+
+test('a word with the same sound change twice opens, and the change is said once', async ({ page }) => {
+  await page.goto('./#/name/lsn/249')
+  await expect(page.getByRole('heading', { level: 1, name: 'pañcapretāsanāsīnā' })).toBeVisible()
+  await expect(page.getByRole('main').getByText('Inside the word:')).toHaveCount(1)
+})

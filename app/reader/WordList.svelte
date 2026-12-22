@@ -11,7 +11,7 @@
   {#each verse.lines as line, i (i)}
     {#each line.words as word, k (k)}
       <li>
-        <button type="button" onclick={() => onpick(i, [word])}>
+        <button type="button" class="opens" onclick={() => onpick(i, [word])}>
           <span class="sanskrit" lang="sa">{word.parts.map((part) => show(part)).join(' + ')}</span>
           <span class="meaning"><WordMeaning {word} /></span>
         </button>

@@ -29,6 +29,7 @@ export const pages: PageEntry[] = [
   { href: '#/saved', title: 'Favourites and notes', about: 'The verses and names you kept', words: 'favorites, saved, bookmarks, hearts, my notes' },
   { href: '#/my-verses', title: 'Your own verses', words: 'read your own verse, paste a verse, add a text, my verse, type a verse' },
   { href: '#/download', title: 'Download or print', words: 'booklet, paper, printing, save, pdf, epub, e-book, ebook, kindle' },
+  { href: '#/list', title: 'All verses', about: 'Every verse of a text on one line each, to find the one you want', words: 'list of verses, contents, index, go to a verse' },
   { href: '#/listen', title: 'Listen', about: 'Hear the chanting', words: 'audio, play, sound, chanting, recording, music, mp3, speed, repeat' },
   { href: '#/drive', title: 'Drive mode', about: 'Sound only, with one large button', words: 'driving, car' },
   { href: '#/voice', title: 'A voice you know', about: 'Record or bring in a voice, and hear it in Listen', words: 'record my voice, recording, microphone, family voice, own recording' },

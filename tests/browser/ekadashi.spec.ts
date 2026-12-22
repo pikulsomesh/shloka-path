@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => verse.getBoundingClientRect().top)
 
@@ -38,6 +39,19 @@ test('the day after a fast, the time to break it comes first', async ({ page }) 
   await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
   await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM').first()).toBeVisible()
   await expect(page.getByRole('heading', { name: 'When to break the fast' })).toBeVisible()
+})
+
+test('a time to break the fast is not offered once it has passed', async ({ page }) => {
+  // Between the end of the Smarta and the Vaishnava time in Dallas, and then in the evening.
+  await page.clock.setFixedTime(new Date('2027-01-19T10:20:00-06:00'))
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
+  await expect(page.getByText(/Smarta: .+ \(passed\)/)).toBeVisible()
+  await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM (passed)')).toBeHidden()
+  await page.clock.setFixedTime(new Date('2027-01-19T17:44:00-06:00'))
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'time to break the fast has passed' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeHidden()
 })
 
 test('the reading keeps its place until it is finished', async ({ page }) => {

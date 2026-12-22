@@ -120,7 +120,7 @@
     <p class="quiet">For a folded booklet, download the small pages as a PDF, then print that file with your printer’s “Booklet” setting.</p>
   {/if}
   {#await meanings catch}
-    <p role="alert">The meanings could not be loaded, so some would be missing. <button class="again" type="button" onclick={() => tries++}>Try again</button></p>
+    <p role="alert">The meanings could not be loaded, so some would be missing. <button class="chip" type="button" onclick={() => tries++}>Try again</button></p>
   {/await}
   {#if canPrint}<p><button class="progress-button" type="button" disabled={working} onclick={print}>Print</button></p>{/if}
   <h2>What it will hold</h2>
@@ -139,7 +139,6 @@
   label { display: grid; gap: 0.4rem; }
   select { width: 100%; min-height: 2.75rem; padding: 0 0.9rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); }
   .quiet { color: var(--muted); }
-  .again { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; }
   @media print {
     .choose { display: none; }
   }

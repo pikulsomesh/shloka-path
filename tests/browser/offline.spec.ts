@@ -1,4 +1,5 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test as base } from './scroll'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Part, Verse } from '../../content/types'

@@ -25,8 +25,8 @@
     {/if}
   </p>
   <p class="links">
-    <a href="#/read/{today.key}">Name {name.n}, in verse {name.verse}</a>
-    <a href="#/japa/{today.key}">Repeat it 108 times</a>
+    <a class="go" href="#/read/{today.key}">Name {name.n}, in verse {name.verse}</a>
+    <a class="go" href="#/japa/{today.key}">Repeat it 108 times</a>
   </p>
 </section>
 
@@ -37,5 +37,4 @@
   .meaning { font-size: 1.1rem; }
   .source { color: var(--muted); font-size: 0.9rem; }
   .links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
-  .links a { line-height: 2.75rem; }
 </style>

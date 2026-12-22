@@ -8,7 +8,7 @@
   const word = $derived(dark ? t('Light') : t('Dark'))
 </script>
 
-<button type="button" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
+<button type="button" class="theme" aria-label="{word} colours" title="{word} colours" onclick={() => (settings.theme = dark ? 'light' : 'dark')}>
   <svg viewBox="0 0 24 24" aria-hidden="true">
     {#if dark}
       <circle cx="12" cy="12" r="4" />

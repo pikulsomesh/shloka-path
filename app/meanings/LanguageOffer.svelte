@@ -37,11 +37,11 @@
   <section class="card" lang={language}>
     <p>{offers[language].ask}</p>
     <button type="button" class="filled" onclick={() => answer(true)}>{offers[language].yes}</button>
-    <button type="button" class="plain" lang="en" onclick={() => answer(false)}>Keep English</button>
+    <button type="button" class="chip" lang="en" onclick={() => answer(false)}>Keep English</button>
   </section>
 {/if}
 
 <style>
   .card { margin-top: 1.25rem; }
-  .plain { min-height: 2.75rem; margin-left: 0.75rem; border: 0; background: none; color: var(--accent); cursor: pointer; }
+  .chip { margin-left: 0.5rem; }
 </style>

@@ -6,6 +6,7 @@
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
+import { MESSAGES } from '../app/coach/messages.ts'
 import { lessons as lettersLessons } from '../app/learn-script/lessons.ts'
 import { courses } from '../app/learn-script/scripts.ts'
 import { scripts } from '../app/lib/scripts.ts'
@@ -37,6 +38,8 @@ export function englishLabels(): Map<string, string> {
     add(file, loose(code))
     if (TABLES.includes(file)) add(file, sentencesIn(code))
   }
+  // Recording your own voice shows these too. The rest of app/coach stays in English.
+  add('app/coach/messages.ts', Object.values(MESSAGES))
   add('app/ekadashi-day/customs.ts', [
     ...Object.values(customs).flat().flatMap(({ text, from }) => [text, ...from.map(({ label }) => label)]),
     ...[...intentionSources, ...prayerSources].map(({ label }) => label),

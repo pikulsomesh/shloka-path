@@ -32,16 +32,16 @@
 {#if next}
   <p><a class="progress-button main" href="#/by-heart/{next.id}">{again.length > 0 ? 'Say again' : known > 0 ? 'Continue' : 'Start'}: {text ? shortTitleOf(next) : titleOf(next)}</a></p>
 {/if}
-{#if last.kind !== 'prayers'}<p><a href="#/what-next/text/{last.id}">What comes next?</a></p>{/if}
+{#if last.kind !== 'prayers'}<p><a class="go" href="#/what-next/text/{last.id}">What comes next?</a></p>{/if}
 {#if again.length > 1}
   <h2>Say again today</h2>
   <ul>
-    {#each again as verse (verse.id)}<li><a class="row" href="#/by-heart/{verse.id}">{titleOf(verse)}</a></li>{/each}
+    {#each again as verse (verse.id)}<li><a class="row opens" href="#/by-heart/{verse.id}">{titleOf(verse)}</a></li>{/each}
   </ul>
 {/if}
 
 {#if text}
-<Shelf fold="All texts" open={text} href={({ id }) => `#/by-heart/text/${id}`} />
+<Shelf folded open={text} href={({ id }) => `#/by-heart/text/${id}`} />
 {#key text}
 <section aria-label={text.title}>
 {#each levels as level (level.id)}
@@ -54,7 +54,7 @@
     <ul>
       {#each level.verses as verse (verse.id)}
         <li>
-          <a class="row" href="#/by-heart/{verse.id}">
+          <a class="row opens" href="#/by-heart/{verse.id}">
             <span>{shortTitleOf(verse)}</span>
             {#if isKnown(progress.done, verse)}<span class="count">By heart</span>{/if}
           </a>
@@ -79,5 +79,5 @@
   summary h2 { margin: 0; font-size: 1.15rem; }
   .count { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; max-width: 40rem; }
-  .row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); }
 </style>

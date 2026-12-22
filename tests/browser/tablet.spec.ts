@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 // The layout follows the window, not the name of the device, so a few sizes stand for all tablets. docs/devices/tablets.md lists them.
 test.use({ viewport: { width: 820, height: 1180 }, hasTouch: true })

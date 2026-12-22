@@ -85,7 +85,7 @@
 </script>
 
 {#if current && reading}
-  <p><a href="#/my-verses">Add or choose another</a></p>
+  <p><a class="back" href="#/my-verses">Add or choose another</a></p>
   <section bind:this={result} tabindex="-1" aria-label="Your verse">
     {#if typeof reading === 'string'}
       <p role="alert">{reading}</p>
@@ -109,7 +109,7 @@
       {/each}
     {/if}
   </section>
-  <p class="private">Kept only on this device. <button type="button" onclick={() => remove(current)}>Delete this text</button></p>
+  <p class="private">Kept only on this device. <button type="button" class="chip" onclick={() => remove(current)}>Delete this text</button></p>
 {:else}
   <form onsubmit={add}>
     <label for="own-text">Paste a verse in Devanagari or Roman letters</label>
@@ -118,11 +118,11 @@
     {#if problem}<p role="alert" class="note">{problem}</p>{/if}
     <button class="filled">Show the verse</button>
   </form>
-  {#if removed}<p role="status">Deleted. <button type="button" onclick={putBack}>Put it back</button></p>{/if}
+  {#if removed}<p role="status">Deleted. <button type="button" class="chip" onclick={putBack}>Put it back</button></p>{/if}
   {#if saved.length}
     <h2>Saved on this device</h2>
     <ul>
-      {#each saved as one (one.id)}<li><a href="#/my-verses/{one.id}" lang="sa">{opening(one)}</a></li>{/each}
+      {#each saved as one (one.id)}<li><a class="opens" href="#/my-verses/{one.id}" lang="sa">{opening(one)}</a></li>{/each}
     </ul>
   {/if}
 {/if}
@@ -150,7 +150,7 @@
   .private { color: var(--muted); }
   .note { padding-left: 0.75rem; border-left: 3px solid var(--accent); }
   .view { display: flex; align-items: center; justify-content: space-between; margin-top: 1rem; }
-  button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   ul { list-style: none; margin: 0.5rem 0; padding: 0; }
+  li { border-bottom: 1px solid var(--line); }
   li a { display: block; padding: 0.5rem 0; font: 1.2rem/1.5 var(--script), var(--verse), var(--deva); overflow-wrap: anywhere; }
 </style>

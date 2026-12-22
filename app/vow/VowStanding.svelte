@@ -50,23 +50,21 @@
         </div>
       </div>
     {:else}
-      <button type="button" class="link" onclick={() => (asking = true)}>Stop this vow</button>
+      <button type="button" class="chip" onclick={() => (asking = true)}>Stop this vow</button>
     {/if}
     {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
   {:else}
     <p role="status"><strong>Your vow is complete.</strong> {now.total} of {now.total} {vow.way === 'parts' ? 'parts' : 'readings'}, finished on {writeDate(now.lastDay, 'short')}.</p>
     <p><button type="button" class="progress-button main" onclick={() => (again = true)}>Make another vow</button></p>
   {/if}
-  <p><a class="family" href="#/vow/family">Share out a reading in your family</a></p>
+  <p><a class="family go" href="#/vow/family">Share out a reading in your family</a></p>
 {/if}
 
 <style>
-  .family { line-height: 2.75rem; }
   .back { margin: 0 0 0.25rem; }
   h2 { margin: 0.75rem 0; }
   blockquote { max-width: 40rem; margin: 1rem 0; padding: 0 0 0 1rem; border-left: 3px solid var(--accent); white-space: pre-line; overflow-wrap: anywhere; }
   progress { width: 100%; max-width: 30rem; height: 0.6rem; accent-color: var(--action); }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .quiet { color: var(--muted); }
-  .link { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--muted); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>

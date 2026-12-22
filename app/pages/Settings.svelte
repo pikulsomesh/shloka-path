@@ -18,9 +18,9 @@
 
 <h2>About</h2>
 <ul>
-  <li><a href="#/help">Help</a></li>
-  <li><a href="#/credits">Credits</a></li>
-  <li><a href="#/status">What is new and next</a></li>
+  <li><a class="opens" href="#/help">Help</a></li>
+  <li><a class="opens" href="#/credits">Credits</a></li>
+  <li><a class="opens" href="#/status">What is new and next</a></li>
 </ul>
 
 {#each growing as { component: Panel }, i (i)}
@@ -28,6 +28,7 @@
 {/each}
 
 <style>
-  ul { list-style: none; margin: 0.5rem 0; padding: 0; }
-  li a { line-height: 2.75rem; }
+  ul { max-width: 40rem; list-style: none; margin: 0.5rem 0; padding: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); }
+  li a { display: block; font-weight: 600; line-height: 2.75rem; }
 </style>

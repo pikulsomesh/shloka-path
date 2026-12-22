@@ -30,15 +30,16 @@
 <h1>Add to my calendar</h1>
 <p>
   This puts the next 12 months of Ekadashis in {city.name} into your calendar: a note at 6 PM the evening before, the
-  day itself, and the time to break the fast. <a href="#/ekadashi/city">Change city</a>
+  day itself, and the time to break the fast.
 </p>
+<p><a class="go" href="#/ekadashi/city">Change city</a></p>
 <Choice
   label="Which days"
   bind:value={keeps}
   options={[{ value: 'both', label: 'Both' }, { value: 'smarta', label: 'Smarta' }, { value: 'vaishnava', label: 'Vaishnava' }]}
 />
 {#if dates.length > 0}
-  <p class="go"><button class="filled" type="button" onclick={add}>Add to my calendar</button></p>
+  <p class="save"><button class="filled" type="button" onclick={add}>Add to my calendar</button></p>
 {:else if ekadashiDays.state === 'working'}
   <p role="status">Working out the dates for {city.name} on this device…</p>
 {:else}
@@ -56,15 +57,13 @@
     and Vaishnava days.
   </p>
   <ul>
-    <li><a href="https://calendar.google.com/calendar/r?cid={encodeURIComponent(webcal)}" target="_blank" rel="noreferrer">Follow in Google Calendar</a>. Do this on a computer, and the dates also appear on your phone.</li>
-    <li><a href={webcal}>Follow in Apple Calendar</a></li>
+    <li><a class="go" href="https://calendar.google.com/calendar/r?cid={encodeURIComponent(webcal)}" target="_blank" rel="noreferrer">Follow in Google Calendar</a><br />Do this on a computer, and the dates also appear on your phone.</li>
+    <li><a class="go" href={webcal}>Follow in Apple Calendar</a></li>
   </ul>
 {/if}
 
 <style>
-  .back { line-height: 2.75rem; }
-  li { padding: 0.6rem 0; }
-  .go { margin: 1.25rem 0; }
+  .save { margin: 1.25rem 0; }
   .quiet { color: var(--muted); }
   ul { margin: 0; padding: 0; list-style: none; }
 </style>

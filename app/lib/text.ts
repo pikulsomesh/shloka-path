@@ -46,6 +46,9 @@ const byId = new Map(texts.flatMap((text) => text.verses.map((verse) => [verse.i
 
 export const findVerse = (id: string): { verse: Verse; text: Text } | undefined => byId.get(id)
 
+/** The text that an address on Read opens: "text" and its id, or one of its verses. */
+export const textAt = ([first = '', id]: string[]): Text | undefined => (first === 'text' ? findText(id) : findVerse(first)?.text)
+
 const nameLists = import.meta.glob<Name[]>('../../content/texts/*/names.data.json', { eager: true, import: 'default', query: '?short' })
 const commentaryFiles = import.meta.glob<Commentary[]>('../../content/texts/*/names.data.json', { import: 'default', query: '?commentary' })
 const nameFile = (textId: string) => `../../content/texts/${textId}/names.data.json`

@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 const menu = (page: Page, name: string) => page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name })
 const shelf = (page: Page, name: string) => page.getByRole('list', { name, exact: true })
@@ -10,13 +11,16 @@ test('Read, Listen and Practise each open on all the texts, and a chosen one ope
   for (const name of ['Read', 'Listen', 'Practise']) {
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
-    await expect(shelf(page, 'Thousand names').getByRole('listitem')).toHaveText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
+    await expect(shelf(page, 'Thousand names').getByRole('listitem')).toContainText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
+    if (name === 'Listen') await expect(shelf(page, 'Thousand names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*No chanting yet/)
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
-    await shelf(page, 'Hymns').getByRole('link', { name: 'Madhurāṣṭakam' }).click()
-    await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : 'Madhurāṣṭakam')
+    if (name === 'Listen') await expect(shelf(page, 'Hymns').getByRole('listitem').filter({ hasText: 'Madhurāṣṭakam' })).toContainText('No chanting yet')
+    const text = name === 'Listen' ? 'Śrī Pañcāyudha Stotram' : 'Madhurāṣṭakam'
+    await shelf(page, 'Hymns').getByRole('link', { name: text }).click()
+    await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : text)
     await expect(title(page)).toBeFocused()
     await expect(title(page)).toBeInViewport()
-    if (name === 'Listen') await expect(page.getByRole('region', { name: 'Now playing' })).toContainText('Madhurāṣṭakam')
+    if (name === 'Listen') await expect(page.getByRole('region', { name: 'Now playing' })).toContainText(text)
     await page.goBack()
     await expect(title(page)).toHaveText(name)
   }

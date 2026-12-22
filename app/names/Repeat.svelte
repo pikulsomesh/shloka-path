@@ -23,7 +23,7 @@
     <ol>
       {#each same as name (name.n)}
         <li>
-          <h3>Name {name.n} <a href="#/read/vsn-names-{name.verse}/{name.n}">Verse {name.verse}</a></h3>
+          <h3>Name {name.n} <a class="go" href="#/read/vsn-names-{name.verse}/{name.n}">Verse {name.verse}</a></h3>
           <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
           {#await commentaryOn(name) then { commentary }}
             {#if commentary}
