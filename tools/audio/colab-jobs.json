@@ -44902,7 +44902,7 @@
 {
 "id": "soundarya-lahari-84-1",
 "text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā",
-"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ padyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
+"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
 "metre": "shikharini",
 "extra": {
 "verse": "soundarya-lahari-84",
@@ -44913,7 +44913,7 @@
 {
 "id": "soundarya-lahari-84-2",
 "text": "mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau",
-"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ padyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
+"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
 "metre": "shikharini",
 "extra": {
 "verse": "soundarya-lahari-84",
@@ -44924,7 +44924,7 @@
 {
 "id": "soundarya-lahari-84-4",
 "text": "yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
-"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ padyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
+"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
 "metre": "shikharini",
 "extra": {
 "verse": "soundarya-lahari-84",
@@ -45622,6 +45622,17 @@
 "extra": {
 "verse": "soundarya-lahari-100",
 "line": 3
+},
+"tries": 3
+},
+{
+"id": "soundarya-lahari-84-3",
+"text": "yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī",
+"verse_text": "śrutīnāṃ mūrdhāno dadhati tava yau śekharatayā । mamāpyetau mātaḥ śirasi dayayā dhehi caraṇau । yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī । yayorlākṣālakṣmīraruṇaharicūḍāmaṇiruciḥ",
+"metre": "shikharini",
+"extra": {
+"verse": "soundarya-lahari-84",
+"line": 2
 },
 "tries": 3
 }
@@ -48008,7 +48019,7 @@
 {
 "id": "lalita-trishati-closing-21-1",
 "text": "iti śrutirapāhaitānavidyopāsakānpunaḥ",
-"verse_text": "iti śrutirapāhaitānavidyopāsakānpunaḥ । vidyānyopāsakāneva nindatyāraṇikī śrutiḥ",
+"verse_text": "iti śrutirapāhaitānavidyopāsakānpunaḥ । vidyānyopāsakāneva nindatyāruṇikī śrutiḥ",
 "metre": "anushtubh",
 "extra": {
 "verse": "lalita-trishati-closing-21",
@@ -48034,6 +48045,17 @@
 "metre": "anushtubh",
 "extra": {
 "verse": "lalita-trishati-closing-22",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "lalita-trishati-closing-21-2",
+"text": "vidyānyopāsakāneva nindatyāruṇikī śrutiḥ",
+"verse_text": "iti śrutirapāhaitānavidyopāsakānpunaḥ । vidyānyopāsakāneva nindatyāruṇikī śrutiḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "lalita-trishati-closing-21",
 "line": 1
 },
 "tries": 3
@@ -48197,7 +48219,7 @@
 {
 "id": "lalita-trishati-closing-30-2",
 "text": "rahasyanāmasāhasrapāṭhe yatphalamīritam",
-"verse_text": "tasya puṇyamahaṃ vakṣye śṛṇutvaṃ kumbhasambhava । rahasyanāmasāhasrapāṭhe yatphalamīritam",
+"verse_text": "tasya puṇyamahaṃ vakṣye śṛṇu tvaṃ kumbhasambhava । rahasyanāmasāhasrapāṭhe yatphalamīritam",
 "metre": "anushtubh",
 "extra": {
 "verse": "lalita-trishati-closing-30",
@@ -48472,7 +48494,7 @@
 {
 "id": "lalita-trishati-closing-43-2",
 "text": "vāgdevīracite nāmasāhasre yadyadīritam",
-"verse_text": "saśīkarāṇuratraikanāmno mahimavāridheḥ । vāgdevīracite nāmasāhasre yadyadīritam",
+"verse_text": "sa śīkarāṇuratraikanāmno mahimavāridheḥ । vāgdevīracite nāmasāhasre yadyadīritam",
 "metre": "anushtubh",
 "extra": {
 "verse": "lalita-trishati-closing-43",
@@ -49213,6 +49235,39 @@
 "metre": "anushtubh",
 "extra": {
 "verse": "shiva-sahasranama-19",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "lalita-trishati-closing-30-1",
+"text": "tasya puṇyamahaṃ vakṣye śṛṇu tvaṃ kumbhasambhava",
+"verse_text": "tasya puṇyamahaṃ vakṣye śṛṇu tvaṃ kumbhasambhava । rahasyanāmasāhasrapāṭhe yatphalamīritam",
+"metre": "anushtubh",
+"extra": {
+"verse": "lalita-trishati-closing-30",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "lalita-trishati-closing-43-1",
+"text": "sa śīkarāṇuratraikanāmno mahimavāridheḥ",
+"verse_text": "sa śīkarāṇuratraikanāmno mahimavāridheḥ । vāgdevīracite nāmasāhasre yadyadīritam",
+"metre": "anushtubh",
+"extra": {
+"verse": "lalita-trishati-closing-43",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "lalita-trishati-closing-47-1",
+"text": "bhaveccittasya paryāptirnyūnamanyānapekṣiṇī",
+"verse_text": "bhaveccittasya paryāptirnyūnamanyānapekṣiṇī । na jñātavyamito’pyanyanna japtavyaṃ ca kumbhaja",
+"metre": "anushtubh",
+"extra": {
+"verse": "lalita-trishati-closing-47",
 "line": 0
 },
 "tries": 3
