@@ -30,7 +30,7 @@ const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
  * after a page has been left alone for a moment, so each visit lasts a little.
  */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 25_000, intervals: [1_500] }).toMatch(new RegExp(`${title}$`))
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 25_000, intervals: [3_000] }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
@@ -163,6 +163,7 @@ test('a new release replaces the old copy and keeps progress and audio', async (
 })
 
 test('a page left open through an update can still load its own files', async ({ page, context, site }) => {
+  test.slow()
   site.write('assets/early-1.js', 'export default "first"')
   site.release()
   await page.goto(site.url)

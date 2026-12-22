@@ -2,7 +2,7 @@ import type { Link, Panel, Plugin } from './plugin'
 
 const found = import.meta.glob<Plugin>(['../*/plugin.ts', '!./plugin.ts'], { eager: true, import: 'default' })
 const plugins = Object.values(found)
-const orderOf = ({ order }: Pick<Panel, 'order'>) => (typeof order === 'function' ? order() : order)
+export const orderOf = ({ order }: Pick<Panel, 'order'>) => (typeof order === 'function' ? order() : order)
 
 /** Lowest first. Call it while drawing, because an order can change with the day. */
 export const inOrder = <T extends Pick<Panel, 'order'>>(panels: T[]): T[] => panels.toSorted((a, b) => orderOf(a) - orderOf(b))

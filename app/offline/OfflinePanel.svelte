@@ -110,7 +110,7 @@
 
 <section aria-labelledby="offline-title">
   <h2 id="offline-title">Offline use</h2>
-  <p>
+  <p class="app">
     {#if app === 'saved'}
       The app and its text are saved on this device. They open without a connection.
     {:else if app === 'not-saved'}
@@ -180,5 +180,6 @@
   }
   progress { display: block; width: 100%; max-width: 40rem; accent-color: var(--accent); }
   [role='status']:empty { margin: 0; }
+  .app { min-height: 3.4em; } /* Room for two rows, so that what is below stays in place when the answer comes. */
   .note { color: var(--muted); }
 </style>
