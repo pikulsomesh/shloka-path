@@ -86,8 +86,14 @@ export async function commentaryOn(name: Name): Promise<Commentary> {
   }
 }
 
+/** The number of a verse. In a book of chapters it is "2.47", because each chapter counts from 1. */
+const numberIn = (verse: Verse, section: Section): string => {
+  const chapter = /^chapter-(\d+)$/.exec(section.id)?.[1]
+  return chapter ? `${chapter}.${verse.number}` : `${verse.number}`
+}
+
 /** "Verse 7", or the section title for a verse with no number. */
-export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${verse.number}` : section.title)
+export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${numberIn(verse, section)}` : section.title)
 
 const ISSUES = 'https://github.com/pikulsomesh/shloka-path/issues/new'
 

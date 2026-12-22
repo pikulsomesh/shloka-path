@@ -75,6 +75,7 @@ test('search looks through every chapter', async ({ page }) => {
 
 test('pages that show one verse draw it when its chapter arrives', async ({ page }) => {
   await page.goto('./#/verse/gita-4-7')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 4.7')
   await expect(page.locator('main')).toContainText('yadā')
   await page.goto('./#/practise/gita-6-5')
   await expect(page.locator('main')).toContainText('ātman')

@@ -170,7 +170,7 @@
 {#if chapter}
   <nav class="chapters" aria-label="Chapters">
     {#each beside as { way, section } (way)}
-      {#if section}<a href="#/read/{section.verses[0]!.id}">{#if way === '←'}<span aria-hidden="true">← </span>{/if}{section.title}{#if way === '→'}<span aria-hidden="true"> →</span>{/if}</a>{/if}
+      {#if section}<a href="#/read/{section.verses[0]!.id}">{#if way === '←'}<span aria-hidden="true">←</span>{/if}{section.title}{#if way === '→'}<span aria-hidden="true">→</span>{/if}</a>{/if}
     {/each}
   </nav>
 {/if}
@@ -182,6 +182,7 @@
   .start { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin: 0.5rem 0; line-height: 3rem; }
   .review { color: var(--muted); }
   .chapters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: 1rem 0; border-top: 1px solid var(--line); line-height: 3rem; }
+  .chapters a { display: inline-flex; gap: 0.4rem; }
   .chapters a:only-child:last-child { margin-inline: auto 0; }
   h2 { margin-bottom: 0.75rem; }
   .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
