@@ -13,7 +13,8 @@ const test = base.extend<{ site: Awaited<ReturnType<typeof serveCopy>> }>({
   },
 })
 
-const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible()
+/** A first visit saves more than 500 files, which takes a busy machine some seconds. */
+const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
 const appCopies = (page: Page) =>
   page.evaluate(async () => (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-')))
 

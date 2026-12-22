@@ -87,7 +87,7 @@ test('the script chosen in Settings is used on every screen', async ({ page }) =
 test('a day of practice without a connection is still there afterwards', async ({ page, context, browserName }) => {
   test.skip(browserName === 'webkit', 'The test version of Safari cannot open a saved page offline.')
   await page.goto('./')
-  await expect(page.locator('[data-offline=ready]')).toBeVisible()
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
   await context.setOffline(true)
   await page.reload()
   await page.goto('./#/practise/vsn-names-1')

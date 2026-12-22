@@ -21,7 +21,7 @@ test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline'
     await page.reload()
   }
   await page.goto(site.url)
-  await expect(page.locator('[data-offline=ready]')).toBeVisible()
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
   expect(translations()).toEqual([])
   await page.goto(`${site.url}#/settings`)
   await page.getByLabel('Language', { exact: true }).selectOption({ label: 'ଓଡ଼ିଆ · Odia' })
