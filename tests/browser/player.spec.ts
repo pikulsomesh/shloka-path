@@ -273,3 +273,85 @@ test('on an iPhone ten verses share one sound that never ends, and the words sti
   expect(seen.sources).toHaveLength(2)
   expect(seen.ends).toBe(0)
 })
+
+test('a drone sounds under the chanting only when it is asked for, and stops with it', async ({ page }) => {
+  await page.addInitScript(() => {
+    const sounds = new Set<HTMLMediaElement>()
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      sounds.add(this)
+      return play.call(this)
+    }
+    Object.assign(window, { sounding: () => [...sounds].filter((sound) => !sound.paused && sound.currentTime > 0).length })
+  })
+  const sounding = () => page.evaluate(() => (window as unknown as { sounding: () => number }).sounding())
+  await page.goto('./#/listen/vsn-names-1')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(1)
+  await openChoices(page)
+  const drone = page.getByRole('checkbox', { name: 'Soft drone under the chanting' })
+  await expect(drone).not.toBeChecked()
+  await drone.check()
+  await expect.poll(sounding).toBe(2)
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await expect.poll(sounding).toBe(0)
+  await page.getByRole('button', { name: 'Resume' }).click()
+  await expect.poll(sounding).toBe(2)
+  await page.reload()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(2)
+  await openDrive(page)
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText(/with a soft drone/)).toBeVisible()
+  expect(await sounding()).toBe(0)
+})
+
+test('the meaning is read after each verse only when it is asked for, and then the next verse follows', async ({ page }) => {
+  await page.addInitScript(() => {
+    const said: string[] = []
+    class Utterance {
+      volume = 1
+      lang = ''
+      onstart?: () => void
+      onend?: () => void
+      constructor(public text: string) {}
+    }
+    const speech = {
+      getVoices: () => [{ lang: 'en-IN', default: true, localService: true }],
+      cancel: () => {},
+      speak: (words: Utterance) => {
+        if (words.volume) said.push(words.text)
+        setTimeout(() => words.onstart?.(), 20)
+        setTimeout(() => words.onend?.(), 200)
+      },
+    }
+    Object.defineProperty(window, 'speechSynthesis', { value: speech })
+    Object.assign(window, { SpeechSynthesisUtterance: Utterance, said })
+  })
+  const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said)
+  await hurry(page)
+  await chooseTen(page)
+  const tick = page.getByRole('checkbox', { name: 'Read the meaning aloud after each verse' })
+  await expect(tick).not.toBeChecked()
+  await tick.check()
+  await expect(page.getByText('On a phone or tablet this voice stops when the screen is off.')).toBeVisible()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('3 of 10', { timeout: 30_000 })
+  const heard = await said()
+  expect(heard.length).toBeGreaterThanOrEqual(2)
+  expect(heard.join(' ')).toMatch(/[a-z]{3}.*\./)
+  await tick.uncheck()
+  const before = (await said()).length
+  await expect(place(page)).toHaveText('5 of 10', { timeout: 30_000 })
+  expect(await said()).toHaveLength(before)
+})
+
+test('says so when the device has no voice for the chosen language', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or' }))
+    Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [{ lang: 'en-US', default: true, localService: true }], cancel: () => {}, speak: () => {} } })
+  })
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await expect(page.getByText('This device has no voice for ଓଡ଼ିଆ')).toBeVisible()
+})

@@ -22,6 +22,10 @@ export interface Preferences extends PlayerOptions {
   lesson: PlayerOptions
   /** Whether to list the meanings of the verse being heard. */
   meanings: boolean
+  /** Whether a drone sounds under the chanting. */
+  drone: boolean
+  /** Whether the device reads the meaning aloud after each verse. */
+  spoken: boolean
 }
 
 export const speeds = [0.6, 0.75, 0.9, 1, 1.2]
@@ -34,7 +38,7 @@ export const pauses: { value: PauseMode; label: string }[] = [
 
 export const KEY = 'shloka-path.player'
 export const plain: PlayerOptions = { speed: 1, repeats: 1, pause: 'none', loop: false }
-const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, ...plain }
+const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, drone: false, spoken: false, ...plain }
 
 /** On a tablet or laptop the meanings have a place of their own, so they are shown until someone turns them off. */
 const hasRoom = () => typeof matchMedia === 'function' && matchMedia('(min-width: 46rem) and (min-height: 30rem)').matches
@@ -86,6 +90,8 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
     to: typeof saved.to === 'string' ? saved.to : '',
     places: placesIn(saved.places),
     meanings: typeof saved.meanings === 'boolean' ? saved.meanings : hasRoom(),
+    drone: saved.drone === true,
+    spoken: saved.spoken === true,
     list: typeof saved.list === 'string' ? saved.list : '',
     lists: listsIn(saved.lists),
     lesson: optionsIn(saved.lesson),

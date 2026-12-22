@@ -25,6 +25,8 @@
         ? t('learning by ear')
         : t(rests[choices.pause]),
       choices.loop ? t('starting again at the end') : '',
+      session.preferences.spoken ? t('with the meaning read after each verse') : '',
+      session.preferences.drone ? t('with a soft drone') : '',
     ].filter(Boolean).join(', '),
   )
 </script>
