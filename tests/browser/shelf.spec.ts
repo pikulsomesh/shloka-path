@@ -33,7 +33,7 @@ test('texts are switched from inside one, and the ones used last come first', as
   await expect(title(page)).toBeFocused()
   await expect(shelf(page, 'Hymns')).toHaveCount(0)
   await menu(page, 'Read').click()
-  await expect(shelf(page, 'Used last').getByRole('listitem')).toHaveText(['Bhagavad Gītā, chapters 12 and 15', 'Madhurāṣṭakam'])
+  await expect(shelf(page, 'Used last').getByRole('listitem')).toHaveText(['Bhagavad Gītā', 'Madhurāṣṭakam'])
 })
 
 test('Read goes on at the verse that was left', async ({ page }) => {

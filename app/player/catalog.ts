@@ -108,9 +108,11 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timi
   let found = 0
   const items = verses.map((verse) => {
     const lines: PlayerLine[] = []
-    verse.lines.forEach(({ printed }, line) => {
+    verse.lines.forEach((own, line) => {
       const clip = byLine.get(`${verse.id}/${line}`)
-      if (!clip || !isPlayable(clip, printed)) return
+      if (!clip) return // Before its words are read, which would fetch the chapter.
+      const { printed } = own
+      if (!isPlayable(clip, printed)) return
       const words = wordTimes(clip, printed, timings)
       lines.push({ line, source: { kind: 'clip', clip }, words, half: words && halfWord(printed, verse.quarter) })
     })

@@ -112,6 +112,6 @@ test('says which verses are next', () => {
   const names = vsn.verses.filter(({ section }) => section === 'names')
   expect(describe(names.slice(42, 57), vsn)).toBe('The thousand names, verses 43 to 57')
   expect(describe(names.slice(42, 43), vsn)).toBe('The thousand names, verse 43')
-  expect(describe(gita.verses.slice(18, 22), gita)).toBe('Chapter 12: Bhakti Yoga, verse 19, to Chapter 15: Puruṣottama Yoga, verse 2')
+  expect(describe(gita.verses.slice(45, 49), gita)).toBe('Chapter 1: Arjuna Viṣāda Yoga, verse 46, to Chapter 2: Sāṃkhya Yoga, verse 2')
   expect(describe(book.slice(0, 4), { sections: [{ title: 'One', verses: book }], verses: book })).toBe('Verses 1 to 4')
 })
