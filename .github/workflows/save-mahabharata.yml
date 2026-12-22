@@ -1,0 +1,34 @@
+# Temporary: saves SARIT's text of the Mahabharata (CC BY-SA 3.0) to this branch, as Somesh approved. Removed afterwards.
+name: Save the Mahabharata
+on:
+  push:
+    branches: [claude/project-thread-thzo4s]
+    paths: [.github/workflows/save-mahabharata.yml]
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          out=content/sources/books/mahabharata
+          mkdir -p "$out"
+          for url in \
+            "https://sarit.indology.info/exist/rest/db/apps/sarit-pm/sarit-data/mahabharata-devanagari.xml" \
+            "https://sarit.indology.info/exist/rest/db/apps/sarit-data/mahabharata-devanagari.xml" \
+            "https://sarit.indology.info/exist/apps/sarit-data/mahabharata-devanagari.xml"; do
+            curl -sSL --retry 2 -m 200 -o "$RUNNER_TEMP/text.xml" -w "%{http_code} %{size_download} $url\n" "$url" | tee -a "$out/log.txt"
+            head -c 300 "$RUNNER_TEMP/text.xml"; echo
+            if [ "$(stat -c %s "$RUNNER_TEMP/text.xml")" -gt 10000000 ] && grep -q '</TEI>' "$RUNNER_TEMP/text.xml"; then
+              gzip -9 -c "$RUNNER_TEMP/text.xml" > "$out/sarit.xml.gz"; break
+            fi
+            head -c 3000 "$RUNNER_TEMP/text.xml" >> "$out/log.txt"
+          done
+          ls -l "$out"
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add "$out"
+          git commit -m "Save the Mahabharata from SARIT"
+          git push
