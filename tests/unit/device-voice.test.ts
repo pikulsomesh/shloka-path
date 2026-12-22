@@ -126,7 +126,7 @@ describe('the sound', () => {
   })
 })
 
-test('the voice leaves out Vedic texts, whichever shelf they stand on, and other languages', () => {
+it('the voice leaves out Vedic texts, whichever shelf they stand on, and other languages', () => {
   for (const id of ['purusha-suktam', 'narayana-suktam', 'medha-suktam', 'sri-rudram', 'isha-upanishad', 'ganapati-atharvashirsha', 'shanti-mantras', 'mantra-pushpam']) {
     expect(canChant(`book/${id}`, 'sa'), id).toBe(false)
   }
