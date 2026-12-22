@@ -1,12 +1,11 @@
 """Finds the half verses that need a clip, and turns finished clips into content/audio/clips.json.
 
-    python tools/audio/lines.py plan --index index.json --out jobs --shards 20
+    python tools/audio/lines.py plan --index index.json --out batches.json
     python tools/audio/lines.py merge --index index.json --clips clips
     python tools/audio/lines.py manifest --index index.json --assets assets --zip clips-1.zip
 
 index.json holds the last result for every clip. It travels inside the zip, so that later runs can start from it.
 The zip goes in the audio-v1 release, and content/audio/release.json names it with its checksum.
-content/audio/hold.json lists lines not to make yet, because their wording is not settled.
 """
 import argparse
 import glob
@@ -21,7 +20,7 @@ from screen import rescreen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENT = os.path.join(ROOT, "content")
-FIELDS = ["id", "verse", "line", "src", "voice", "seconds", "bytes", "sha256", "text", "metre", "seed", "steps", "screen"]
+FIELDS = ["id", "verse", "line", "src", "voice", "seconds", "bytes", "sha256", "text", "screen"]
 
 
 def read(path, default):
@@ -76,12 +75,10 @@ def wanted(content=CONTENT):
     return jobs
 
 
-def todo(jobs, index, hold=(), retry=False):
+def todo(jobs, index, retry=False):
     """Lines with no clip, or whose wording changed. With retry, also clips that failed screening."""
     out = []
     for clip, job in jobs.items():
-        if clip in hold or job["extra"]["verse"] in hold:
-            continue
         old = index.get(clip)
         if old and old["text"] == job["text"]:
             if not retry or old["screen"]["result"] == "pass":
@@ -92,15 +89,9 @@ def todo(jobs, index, hold=(), retry=False):
 
 
 def plan(a):
-    index = read(a.index, {})
-    hold = read(os.path.join(CONTENT, "audio", "hold.json"), {"hold": []})["hold"]
-    jobs = todo(wanted(), index, {h["id"] for h in hold}, a.retry)
-    if a.limit:
-        jobs = jobs[: a.limit]
-    count = min(a.shards, len(jobs))
-    for n in range(count):
-        write(os.path.join(a.out, f"{n}.json"), jobs[n::count])
-    print(json.dumps(list(range(count))))
+    jobs = todo(wanted(), read(a.index, {}), a.retry)
+    write(a.out, [jobs[n : n + a.size] for n in range(0, len(jobs), a.size)])
+    print(f"{len(jobs)} clips to make")
 
 
 def merge(a):
@@ -153,12 +144,11 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["plan", "merge", "manifest"])
     ap.add_argument("--index", required=True)
-    ap.add_argument("--out", default="jobs")
+    ap.add_argument("--out", default="batches.json")
     ap.add_argument("--clips", default="clips")
     ap.add_argument("--assets", default="assets")
     ap.add_argument("--zip", default="clips.zip")
-    ap.add_argument("--shards", type=int, default=20)
-    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--size", type=int, default=48, help="clips in each batch")
     ap.add_argument("--retry", action="store_true")
     a = ap.parse_args()
     {"plan": plan, "merge": merge, "manifest": manifest}[a.command](a)

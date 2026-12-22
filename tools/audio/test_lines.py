@@ -31,10 +31,6 @@ class Lines(unittest.TestCase):
     def test_finished_lines_are_skipped_and_changed_ones_are_not(self):
         self.assertEqual(self.ids({"v-1-1": made("ka"), "v-1-2": made("old")}), ["v-1-2"])
 
-    def test_held_lines_wait(self):
-        self.assertEqual(self.ids({}, {"v-1-1"}), ["v-1-2"])
-        self.assertEqual(self.ids({}, {"v-1"}), [])
-
     def test_failed_clips_are_remade_only_when_asked(self):
         index = {"v-1-1": made("ka", "mismatch"), "v-1-2": made("kha")}
         self.assertEqual(self.ids(index), [])

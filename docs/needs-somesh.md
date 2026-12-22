@@ -2,6 +2,17 @@
 
 Each item has exact steps. Nothing here stops other work unless it says so.
 
+## Add the chanting clips to a release
+
+This puts the chanting on the site. Claude may not create releases, so it needs you once.
+
+1. Download `clips-1.zip` (about 20 MB) from the thread "Make chanting audio for every verse". Do not unpack it. On a Mac, Safari may unpack it by itself, so use Chrome.
+2. Open <https://github.com/pikulsomesh/shloka-path/releases/new?tag=audio-v1&title=Chanting%20clips>.
+3. If the tag `audio-v1` is not chosen already, open the tag menu, type `audio-v1` and choose **Create new tag**.
+4. Drag `clips-1.zip` into the box marked **Attach binaries**, and wait until it has finished uploading.
+5. Untick **Set as the latest release** if it is shown, then choose **Publish release**.
+6. Say so in the thread. Claude then checks the file and publishes the site. You can delete the zip from your computer.
+
 ## Check breaks and audio (step D4)
 
 Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.

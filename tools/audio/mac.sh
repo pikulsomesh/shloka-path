@@ -30,11 +30,9 @@ if [ ! -f "$VOICE_HOME/ready" ]; then
   touch "$VOICE_HOME/ready"
 fi
 
-[ -f "$VOICE_HOME/index.json" ] || echo '{}' > "$VOICE_HOME/index.json"
-rm -rf "$VOICE_HOME/jobs"
-python tools/audio/lines.py plan --index "$VOICE_HOME/index.json" --out "$VOICE_HOME/jobs" --shards 1
-if [ -f "$VOICE_HOME/jobs/0.json" ]; then
-  caffeinate -i python tools/audio/render.py --backend mlx --jobs "$VOICE_HOME/jobs/0.json" --out "$VOICE_HOME/clips"
-fi
+python tools/audio/published.py "$VOICE_HOME/index.json"
+python tools/audio/lines.py plan --index "$VOICE_HOME/index.json" --out "$VOICE_HOME/batches.json" --size 100000
+python -c 'import json, sys; b = json.load(open(sys.argv[1])); json.dump(b[0] if b else [], open(sys.argv[2], "w"))' "$VOICE_HOME/batches.json" "$VOICE_HOME/jobs.json"
+caffeinate -i python tools/audio/render.py --backend mlx --jobs "$VOICE_HOME/jobs.json" --out "$VOICE_HOME/clips"
 ( cd "$VOICE_HOME" && zip -qr "$HOME/Desktop/shloka-clips.zip" clips )
 echo "Done. Send ~/Desktop/shloka-clips.zip to the project."
