@@ -14,7 +14,7 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
   await page.goBack()
   await page.getByRole('link', { name: 'What is new and next' }).click()
-  await expect(page.getByText('Live empty site')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'The whole Viṣṇu Sahasranāma' })).toBeVisible()
   await page.goBack()
   await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
