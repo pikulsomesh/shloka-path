@@ -66,13 +66,13 @@
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
-      <ol class={{ numbers: !division.chapters.some(({ title, detailed, note }) => title || detailed || note) }}>
+      <ol class={{ numbers: division.chapters.every(({ title, detailed }) => !title && !detailed) }}>
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
               {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
-              {#if chapter.note}<span class="tag">Incomplete</span>{/if}
+              {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>
         {/each}
@@ -91,7 +91,7 @@
   {#if index.gaps.length > 0}
     <ul class="gaps">{#each index.gaps as gap (gap)}<li>{gap}</li>{/each}</ul>
   {/if}
-  {#if missing > 0}<p>Chapters marked “Incomplete” say at the top what is missing.</p>{/if}
+  {#if missing > 0}<p>Chapters marked “Note” say at the top what is missing or uncertain.</p>{/if}
   <p>Source: {index.source}. Licence: {index.licence}.</p>
 {/if}
 
@@ -107,6 +107,7 @@
   ol { list-style: none; margin: 0 0 1rem; padding: 0; columns: 20rem 2; column-gap: 2rem; }
   li { break-inside: avoid; }
   ol.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); columns: auto; }
+  .numbers li:has(.tag) { grid-column: span 2; }
   .numbers a { justify-content: center; }
   .numbers .n { min-width: 0; }
   ol a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; padding: 0.55rem 0; line-height: 1.6rem; }

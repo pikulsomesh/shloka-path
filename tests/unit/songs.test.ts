@@ -17,7 +17,7 @@ test('every stanza of a song keeps the same beat, line by line', () => {
 /** Three lines are a beat longer in every copy that was compared. */
 const LONGER = [
   'śrījayadevakaveridaṃ kurute mudame',
-  'vapuranuharati tava smarasaṅgarakharanakharakṣatarekham',
+  'caraṇakamalagaladalaktakasiktamidaṃ tava hṛdayamudāram',
   'sajalanalinīdalaśītalaśayane',
 ]
 
