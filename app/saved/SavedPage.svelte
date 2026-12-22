@@ -2,7 +2,6 @@
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import { isBookId } from '../library/mine.svelte'
   import KeepButtons from './KeepButtons.svelte'
@@ -26,10 +25,7 @@
   })
 </script>
 
-<div class="top">
-  <h1>Saved verses and notes</h1>
-  {#if listed.length > 0}<ScriptButton />{/if}
-</div>
+<h1>Saved verses and notes</h1>
 {#if listed.length === 0}
   <p>Nothing here yet. Tap the heart beside a verse. To write a note, open a verse by its number, or tap a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
@@ -56,7 +52,6 @@
 {/if}
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   ul { list-style: none; margin: 1rem 0; padding: 0; }
   li { padding: 1rem 0 0.5rem; border-top: 1px solid var(--line); }
   li > a { display: block; color: var(--ink); }

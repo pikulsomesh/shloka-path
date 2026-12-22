@@ -3,7 +3,6 @@
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { holdInView } from '../lib/scroll'
   import { textPanels } from '../lib/plugins'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings, show } from '../lib/settings.svelte'
   import { findVerse, textAt, texts, verseTitle, type Section } from '../lib/text'
   import { lastPlace, placeIn } from './place'
@@ -33,7 +32,7 @@
   })
 </script>
 
-<div class="head"><h1>{text.title}</h1><ScriptButton /></div>
+<h1>{text.title}</h1>
 <LanguageTag language={text.language} />
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 <p>
@@ -61,7 +60,6 @@
 <p class="end"><a class="back" href="#/read">All books</a> <a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
 
 <style>
-  .head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
   h2 { margin-bottom: 0.25rem; }
   ol { list-style: none; margin: 0; padding: 0; }
   li { border-bottom: 1px solid var(--line); }

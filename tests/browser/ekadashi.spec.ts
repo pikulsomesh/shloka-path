@@ -59,9 +59,9 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.goto('./#/ekadashi')
   await page.getByRole('link', { name: 'Start the full reading' }).click()
   await expect(page.locator('#vsn-names-1')).toContainText('viśvaṃ')
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect(page.getByRole('radio', { name: 'Easy to say' })).toBeChecked()
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect(page.getByText('Unreviewed').first()).toBeVisible()
 
   const place = () => page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))
@@ -72,9 +72,9 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
 
   await expect(page.getByText('Verse 5 of')).toBeVisible()
 
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await page.getByRole('radio', { name: 'Huge' }).check()
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
   expect(await place()).toBe('vsn-names-5')
 

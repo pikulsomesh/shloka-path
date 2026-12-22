@@ -1,7 +1,6 @@
 <script lang="ts">
   import { t as translate } from '../lib/labels'
   import { letterGroups } from '../help/letters'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { dandaAfter } from '../lib/metre'
   import { isVowel } from '../lib/sanskrit'
   import { scripts } from '../lib/scripts'
@@ -34,7 +33,7 @@
 </script>
 
 <p class="back"><a href="#/sounds">All lessons</a></p>
-<div class="head"><h1 lang="en">{lesson.title}</h1><ScriptButton /></div>
+<h1 lang="en">{lesson.title}</h1>
 <p class="quiet">Lesson {number} of {lessons.length} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
 
 {#each lesson.parts as part, p (p)}
@@ -96,9 +95,8 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .quiet { color: var(--muted); }
-  .head + .quiet { margin-top: 0.25rem; }
+  h1 + .quiet { margin-top: 0.25rem; }
   .unreviewed { margin-left: 0.5rem; }
   ul { max-width: 40rem; margin: 0.75rem 0; padding: 0; list-style: none; }
   .points { padding-left: 1.2rem; list-style: disc; }

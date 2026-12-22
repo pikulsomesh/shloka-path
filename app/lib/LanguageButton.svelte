@@ -26,7 +26,8 @@
   svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
   .name { margin-left: 0.4rem; white-space: nowrap; }
   .arrow { width: 0.3rem; height: 0.3rem; margin-left: 0.3rem; border: solid; border-width: 0 1.5px 1.5px 0; rotate: 45deg; translate: 0 -0.1rem; }
-  select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+  /* Without the room that other boxes keep for their arrow, or it would lie over the button beside it. */
+  select { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; opacity: 0; }
   .language:has(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   @media (max-width: 59.99rem) {
     .name { display: none; }

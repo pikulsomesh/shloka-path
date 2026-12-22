@@ -97,7 +97,7 @@
   redraw={[longer, simple, view, isLoaded(), arrived]}
 >
   {#snippet choices()}
-    <div class="view"><Choice label="View" bind:value={view} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} /></div>
+    <Choice label="View" bind:value={view} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
   {/snippet}
   {#snippet item(verse, alone)}
     {#if failed && !verse.lines[0]!.printed}
@@ -110,7 +110,3 @@
 {#if picked}
   {#key picked}<WordDetails {...picked} onclose={() => (picked = undefined)} />{/key}
 {/if}
-
-<style>
-  .view { margin: 1.25rem 0; }
-</style>

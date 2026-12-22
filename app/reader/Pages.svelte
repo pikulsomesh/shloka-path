@@ -1,6 +1,7 @@
 <script lang="ts" generics="T extends { id: string }">
   import { onMount, tick, untrack, type Snippet } from 'svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
+  import LanguageButton from '../lib/LanguageButton.svelte'
   import { arrow } from '../lib/keys'
   import { bars } from '../lib/plugins'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -26,7 +27,7 @@
     close: string
     /** The page where any verse can be chosen. */
     list: string
-    /** More choices for the "Aa" panel. */
+    /** More choices for the panel behind the gear. */
     choices?: Snippet
     /** In place of the choice of script, for a book that has its own. */
     letters?: Snippet
@@ -147,7 +148,11 @@
         <h1>{title}</h1>
         <p role="status">{shown.length ? place(shown[0]!, shown.at(-1)!) : ''}</p>
       </div>
-      <span class="tools">{#if letters}{@render letters()}{:else}<ScriptButton />{/if}<DisplayButton {sanskrit}><PageChoice />{@render choices?.()}</DisplayButton></span>
+      <span class="tools">
+        <LanguageButton named />
+        {#if letters}{@render letters()}{:else}<ScriptButton />{/if}
+        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}{/snippet}</DisplayButton>
+      </span>
     </div>
     {@render notice?.()}
   </div>
@@ -186,6 +191,15 @@
   h1 { font-size: 1.05rem; line-height: 1.4; letter-spacing: 0; }
   .where p { margin: 0; color: var(--muted); font-size: 0.85rem; line-height: 1.4; }
   .tools { display: flex; justify-content: flex-end; }
+  @media (min-width: 60rem) {
+    .tools { gap: 0.75rem; }
+  }
+  /* A phone has no room to centre the title between a cross and three buttons. */
+  @media (max-width: 39.99rem) {
+    .row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.25rem; padding-inline: 0.5rem; }
+    .where { text-align: start; }
+    .tools > :global(*:not(.panel)) { min-width: 2.4rem; }
+  }
   .page { flex: 1; width: 100%; max-width: calc(46rem * max(1, var(--scale))); margin: 0 auto; padding: 1rem 1.25rem; }
   .alone { padding-bottom: 2rem; }
   .item { display: flow-root; }

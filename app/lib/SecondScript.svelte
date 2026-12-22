@@ -12,7 +12,7 @@
   <select {id} bind:value={settings.second}>
     <option value="none">None</option>
     {#each names as [script, { name, own }] (script)}
-      <option value={script} disabled={script === settings.script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
+      <option value={script} disabled={script === settings.script}>{own ? `${own} · ${t(name)}` : t(name)}</option>
     {/each}
   </select>
 </div>

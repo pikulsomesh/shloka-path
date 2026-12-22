@@ -16,7 +16,7 @@
   <span class="arrow" aria-hidden="true"></span>
   <select aria-label="Change script" title="Change script" bind:value={() => settings.script, chooseScript}>
     {#each names as [script, { name, own }] (script)}
-      <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
+      <option value={script}>{own ? `${own} · ${t(name)}` : t(name)}</option>
     {/each}
   </select>
 </span>
@@ -26,7 +26,8 @@
   .letter { font: 400 1.35rem/1 var(--script); }
   .name { margin-left: 0.4rem; white-space: nowrap; }
   .arrow { width: 0.3rem; height: 0.3rem; margin-left: 0.3rem; border: solid; border-width: 0 1.5px 1.5px 0; rotate: 45deg; translate: 0 -0.1rem; }
-  select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+  /* Without the room that other boxes keep for their arrow, or it would lie over the button beside it. */
+  select { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; opacity: 0; }
   .script:has(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   @media (max-width: 59.99rem) {
     .name { display: none; }

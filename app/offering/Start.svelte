@@ -1,6 +1,5 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { t } from '../lib/labels'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
@@ -26,7 +25,7 @@
 </script>
 
 <p class="back"><a href="#/japa">Japa</a></p>
-<div class="top"><h1>The names, one by one</h1><ScriptButton /></div>
+<h1>The names, one by one</h1>
 <p>Say each of the thousand names with “oṃ” before it and “namaḥ”, a bow, after it. You can offer a flower or a tulasī leaf with each one.</p>
 
 <section class="card" aria-label="Where you are">
@@ -70,7 +69,6 @@
 <p class="quiet">Your place is part of your progress, so it follows you to your other devices when you are signed in. Saying the names to the end counts as a day of practice.</p>
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
   .line { margin: 0 0 0.35em; font: calc(1.6rem * var(--scale)) / 1.6 var(--script); overflow-wrap: anywhere; }
   form { margin: 1.25rem 0; }

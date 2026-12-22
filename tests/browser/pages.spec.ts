@@ -27,7 +27,7 @@ test('a book opens on one verse with its meaning in view, and turns page by page
   await page.goto('./#/read/vsn-names-43')
   await expect(page.getByText('Verse 43 of 107')).toBeVisible()
   await expect(page.getByText('in whom yogis delight').first()).toBeInViewport()
-  await expect(page.locator('details:not(#display *)')).toHaveCount(0) // Nothing is folded away.
+  await expect(page.locator('details:not(.panel *)')).toHaveCount(0) // Nothing is folded away.
   await next(page).click()
   await expect(page.locator('#vsn-names-44')).toBeInViewport()
   expect(await shown(page)).toEqual(['vsn-names-44'])
@@ -77,16 +77,16 @@ test('a full screen of verses never needs scrolling, and no verse is passed over
 
 test('the page size and the meanings are chosen in one place and remembered', async ({ page }) => {
   await page.goto('./#/read/vsn-names-43')
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await page.getByRole('radio', { name: 'Full screen' }).check()
-  await page.getByRole('group', { name: 'Meaning below the verse' }).getByRole('radio', { name: 'Off' }).check()
+  await page.getByRole('group', { name: 'Meaning', exact: true }).getByRole('radio', { name: 'Off' }).check()
   await page.keyboard.press('Escape')
   await expect(page.locator('#vsn-names-43')).toBeVisible()
   await expect(page.getByText('in whom yogis delight')).toHaveCount(0)
   await page.reload()
   await expect(page.locator('#vsn-names-44')).toBeVisible()
   await expect(page.getByText('in whom yogis delight')).toHaveCount(0)
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await page.getByRole('radio', { name: 'Scroll' }).click()
   await expect(page.locator('#vsn-names-43')).toBeInViewport()
   await expect(page.locator('article')).toHaveCount(196)
