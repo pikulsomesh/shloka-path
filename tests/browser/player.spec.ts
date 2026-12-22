@@ -17,7 +17,7 @@ const openChoices = (page: Page) => page.getByText('Choose what and how it plays
 async function chooseTen(page: Page) {
   await page.goto('./#/listen')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'A set of ten' }).check()
+  await page.getByLabel('What to hear').selectOption('A set of ten')
 }
 
 test('driving mode plays ten shlokas to the end after one tap', async ({ page }) => {
@@ -66,7 +66,7 @@ test('choices are remembered, and a pause gives the learner a turn', async ({ pa
   await hurry(page)
   await page.goto('./#/listen')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'One verse' }).check()
+  await page.getByLabel('What to hear').selectOption('One verse')
   await page.getByRole('radio', { name: '0.75×' }).check()
   await page.getByRole('radio', { name: 'After each line' }).check()
   await page.getByRole('radio', { name: '2', exact: true }).check()
@@ -98,7 +98,7 @@ test('player screens fit the width', async ({ page }) => {
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     if (name === 'listen') {
       await openChoices(page)
-      await page.getByRole('radio', { name: 'Any range' }).check()
+      await page.getByLabel('What to hear').selectOption('Any range')
       await page.getByRole('checkbox', { name: 'Show meanings' }).check()
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
@@ -114,7 +114,7 @@ test('a new choice counts after leaving the screen and coming back', async ({ pa
   await page.goto('./#/listen/vsn-names-9')
   await expect(heading).toContainText('verse 9')
   await openChoices(page)
-  await page.getByRole('radio', { name: 'A set of ten' }).check()
+  await page.getByLabel('What to hear').selectOption('A set of ten')
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(place(page)).toHaveText('1 of 10')
   await page.getByRole('button', { name: 'Pause' }).click()
@@ -159,4 +159,54 @@ test('meanings follow the verse being heard', async ({ page }) => {
   await expect(page.getByRole('term')).toHaveCount(9)
   await page.goto('./#/listen/vsn-names-2')
   await expect(page.getByRole('term').first()).toHaveText('pūtātmā')
+})
+
+test('a list of my own mixes texts, keeps its order and plays to the end', async ({ page }) => {
+  await hurry(page)
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await page.getByLabel('What to hear').selectOption('A list')
+  await page.getByRole('button', { name: 'Make a new list' }).click()
+  const list = page.getByRole('region', { name: 'Your list' })
+  await list.getByLabel('Name of the list').fill('Friday evening')
+  await list.getByLabel('First verse').selectOption({ value: 'vsn-names-4' })
+  await list.getByLabel('Last verse').selectOption({ value: 'vsn-names-5' })
+  await list.getByRole('button', { name: 'Add to the list' }).click()
+  await list.getByLabel('Add from').selectOption({ value: 'pancayudha' })
+  await list.getByLabel('Last verse').selectOption({ index: 0 })
+  await list.getByRole('button', { name: 'Add to the list' }).click()
+  await expect(list.getByRole('listitem')).toHaveCount(2)
+  await list.getByRole('button', { name: /^Move up: Śrī Pañcāyudha/ }).click()
+  await expect(list.getByRole('listitem').first()).toContainText('Pañcāyudha')
+  await page.getByRole('radio', { name: '1.2×' }).check()
+
+  await page.reload()
+  const stage = page.getByRole('region', { name: 'Now playing' })
+  await expect(stage.locator('strong')).toContainText('Pañcāyudha')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('3 of 3')
+  await expect(stage.locator('strong')).toContainText('verse 5')
+  await expect(page.getByText('Finished.')).toBeVisible()
+
+  // The speed belongs to the list, not to everything else.
+  await openChoices(page)
+  await expect(page.getByRole('radio', { name: '1.2×' })).toBeChecked()
+  await page.getByLabel('What to hear').selectOption('Whole text')
+  await expect(page.getByRole('radio', { name: '1×', exact: true })).toBeChecked()
+  await page.getByLabel('What to hear').selectOption('A list')
+  await page.getByRole('button', { name: 'Delete this list' }).click()
+  await page.getByRole('button', { name: 'Delete', exact: true }).click()
+  await expect(page.getByRole('combobox', { name: 'List', exact: true })).toHaveValue('ready-names')
+})
+
+test('learning by ear asks for each line twice, then the lines together, also in Drive mode', async ({ page }) => {
+  await page.goto('./#/listen/vsn-names-1')
+  await openChoices(page)
+  await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
+  await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.getByText('Your turn. Say it twice.')).toBeVisible({ timeout: 10_000 })
+  await page.goto('./#/drive')
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText(/learning by ear/i)).toBeVisible()
 })

@@ -1,20 +1,22 @@
-import type { Clip, PlayerItem, PlayerLine } from './catalog'
+import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000
 
 /** Where the learner gets time to repeat aloud. */
-export type PauseMode = 'none' | 'half' | 'shloka'
+export type PauseMode = 'none' | 'half' | 'shloka' | 'ear'
 
 export interface Cue {
   kind: 'line' | 'turn' | 'gap'
-  /** Index in the verse's lines. A turn after the whole shloka has none. */
+  /** Index in the verse's lines. A turn after several lines has none. One line can have several cues. */
   line?: number
+  /** How many times a turn has room for, when it is more than once. */
+  times?: number
   start: number
   end: number
+  /** When each printed word of the line starts, on the same clock as start and end. */
+  words?: number[]
 }
 
-/** Length of one test tone. */
-const TONE = 0.28
 const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
@@ -23,17 +25,37 @@ const SHORTEST_TRACK = 6
 /** Time to repeat something aloud: as long as it took to hear, plus a breath. */
 export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
 
-/** Lays out one verse as a single track, so that the phone never has a silent moment in which to stop the app. */
-export function layOut(lines: { line: number; seconds: number }[], pause: PauseMode): Cue[] {
+/**
+ * Lays out one verse. "ear" is the traditional way of learning: each line is heard once and said twice, and then all the
+ * lines so far are heard and said together.
+ * The verse is a single track, so that the phone never has a silent moment in which to stop the app.
+ */
+export function layOut(lines: { line: number; seconds: number; words?: number[] }[], pause: PauseMode): Cue[] {
   const cues: Cue[] = []
   let at = 0
-  const add = (kind: Cue['kind'], seconds: number, line?: number) => {
-    cues.push({ kind, line, start: at, end: at + seconds })
+  const add = (kind: Cue['kind'], seconds: number, line?: number, times?: number) => {
+    cues.push({ kind, line, start: at, end: at + seconds, ...(times && { times }) })
     at += seconds
   }
-  lines.forEach(({ line, seconds }, index) => {
-    if (index > 0) add('gap', LINE_GAP)
+  const sing = ({ line, seconds, words }: (typeof lines)[number]) => {
+    const start = at
     add('line', seconds, line)
+    if (words) cues.at(-1)!.words = words.map((time) => start + time)
+  }
+  lines.forEach((sung, index) => {
+    const { line, seconds } = sung
+    if (index > 0) add('gap', LINE_GAP)
+    sing(sung)
+    if (pause === 'ear') {
+      add('turn', 2 * turnSeconds(seconds), line, 2)
+      if (index === 0) return
+      const began = at
+      for (const earlier of lines.slice(0, index + 1)) {
+        add('gap', LINE_GAP)
+        sing(earlier)
+      }
+      add('turn', turnSeconds(at - began))
+    }
     if (pause === 'half') add('turn', turnSeconds(seconds), line)
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
@@ -59,6 +81,12 @@ export function playingSeconds(
 }
 
 export const cueAt = (cues: Cue[], time: number) => cues.find((cue) => time < cue.end) ?? cues.at(-1)
+
+/** The printed word heard at this moment, counted from 0. The first one lights up with its line. */
+export function wordAt(cue: Cue | undefined, time: number): number | undefined {
+  if (cue?.kind !== 'line' || !cue.words) return undefined
+  return Math.max(0, cue.words.findLastIndex((start) => start <= time))
+}
 
 export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
   const buffer = new ArrayBuffer(44 + samples.length * 2)
@@ -135,13 +163,15 @@ export interface Track {
 export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
-    item.lines.map(({ line }, index) => ({ line, seconds: sounds[index]!.length / SAMPLE_RATE })),
+    item.lines.map(({ line, words }, index) => ({ line, words, seconds: sounds[index]!.length / SAMPLE_RATE })),
     pause,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
-  cues.filter((cue) => cue.kind === 'line').forEach((cue, index) => {
-    samples.set(sounds[index]!, Math.round(cue.start * SAMPLE_RATE))
-  })
+  // By line and not by position, because learning by ear plays a line more than once.
+  const soundOf = new Map(item.lines.map(({ line }, index) => [line, sounds[index]!]))
+  for (const cue of cues) {
+    if (cue.kind === 'line') samples.set(soundOf.get(cue.line!)!, Math.round(cue.start * SAMPLE_RATE))
+  }
   return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
 }
 
