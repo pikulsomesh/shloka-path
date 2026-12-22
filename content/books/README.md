@@ -30,4 +30,6 @@ A book in another language names it in `book.json` with `language` and `script`.
 
 `tools/books/odia-wikisource.ts` makes the two Odia books from the pages saved in `content/sources/odia`. Run it again after a change there; do not edit their chapters by hand.
 
+A part that many people read by itself, such as the Sundara Kāṇḍa, gets `alone` in `book.json`, with a title, a line about it and an order. It then has its own place on the shelf, its own page and its own saving, and its text is stored once.
+
 Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.

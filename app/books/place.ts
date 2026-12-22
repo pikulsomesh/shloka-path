@@ -10,14 +10,15 @@ function all(): Record<string, string> {
   }
 }
 
-export const placeIn = (book: string): string | undefined => {
-  const place = all()[book]
+/** The last place in a book, or in one part of it. */
+export const placeIn = (book: string, division?: string): string | undefined => {
+  const place = all()[division ? `${book}/${division}` : book]
   return typeof place === 'string' ? place : undefined
 }
 
 export function keepPlaceIn(book: string, place: string): void {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ ...all(), [book]: place }))
+    localStorage.setItem(KEY, JSON.stringify({ ...all(), [book]: place, [`${book}/${place.split('/')[0]}`]: place }))
   } catch {
     // Storage is blocked, so the place lasts only as long as the address.
   }

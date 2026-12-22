@@ -5,7 +5,7 @@
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
-  import { settings, show } from '../lib/settings.svelte'
+  import { settings } from '../lib/settings.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
@@ -14,6 +14,7 @@
   import { odia, odiaLetters } from './odia-letters.svelte'
   import { keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
+  import { writeLine } from './write'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
 
@@ -104,18 +105,18 @@
       {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
         {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
-        {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{sanskrit ? show(block.speaker) : language === 'or' ? letters.show(block.speaker) : block.speaker}</p>{/if}
+        {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
             <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {:else if language === 'or'}
             <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
           {:else}
-            <p class="plain" lang={language}>{line}</p>
+            <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
           {/if}
         {/each}
         {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
-        {#if block.number}<span class="number"><span class="sr-only">Verse </span>{block.number}</span>{/if}
+        {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
       </div>
     {/each}
   </div>

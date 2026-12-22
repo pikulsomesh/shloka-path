@@ -3,13 +3,15 @@
 
   /** A book id, or a book id with a division, a chapter and perhaps a verse number. */
   let { rest }: { rest: string[] } = $props()
-  const book = $derived(books.find(({ id }) => id === rest[0]))
+  /** A part that is offered by itself, when its own page is asked for. */
+  const alone = $derived(books.find(({ id, division }) => id === rest[0] && division !== undefined && division === rest[1]))
+  const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
 </script>
 
 {#if !book}
   <h1>Long books</h1>
   <ul>
-    {#each books as { id, title, about, href } (id)}<li><a {href}>{title}</a> <span>{about}</span></li>{/each}
+    {#each books as { title, about, href } (href)}<li><a {href}>{title}</a> <span>{about}</span></li>{/each}
   </ul>
 {:else if rest[2]}
   {#await import('./ChapterPage.svelte') then { default: ChapterPage }}
@@ -17,7 +19,7 @@
   {:catch}<p role="alert">This page could not be loaded. Check your connection and try again.</p>{/await}
 {:else}
   {#await import('./BookPage.svelte') then { default: BookPage }}
-    {#key book.id}<BookPage {book} opened={rest[1]} />{/key}
+    {#key (alone ?? book).href}<BookPage book={alone ?? book} opened={rest[1]} />{/key}
   {:catch}<p role="alert">This page could not be loaded. Check your connection and try again.</p>{/await}
 {/if}
 
