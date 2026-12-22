@@ -37,12 +37,12 @@ Sizes in CSS pixels, upright. The iPad sizes are from [a published list](https:/
 | Screen | Upright | Sideways |
 |---|---|---|
 | Menu | Along the bottom, icon beside word | A narrow column at the left edge, icon above word |
-| Read | The meaning of the verse, where there is one, beside it. A quarter verse on each row there | As on a computer |
+| Read | The meaning of the verse, where there is one, beside it. A quarter verse on each row there | From 68rem wide, two columns: the text, and beside it search, the contents and the word that was tapped |
 | One verse | The verse on the left, its words and meanings on the right. The verse stays in view while the meanings scroll | The same |
 | Full reading | Larger letters that fill the width, for a tablet on a stand. No menu | The same |
 | Listen | Previous, Play and Next stay at the bottom edge. Meanings are shown until turned off | The same, with the meanings to the right |
 | Practise | Verses of a level in two columns, and large Easy, Shaky and Missed buttons | In a lesson, the buttons are to the right of the verse |
-| A tapped word | Opens from the bottom edge | Opens in the middle, as on a computer |
+| A tapped word | Opens from the bottom edge | On Read, beside the text. Elsewhere, in the middle |
 
 Turning the tablet, or resizing its window, keeps the same verse on the screen.
 
