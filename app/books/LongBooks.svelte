@@ -1,13 +1,14 @@
 <script lang="ts">
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { books } from './list'
+  import { sayName } from './words'
 </script>
 
 <h2 id="long-books">Long books</h2>
 <ul aria-labelledby="long-books">
   {#each books as { title, href, chapters, language } (href)}
     <li class="opens">
-      <a {href}>{title}</a>
+      <a {href}>{sayName(title)}</a>
       <LanguageTag {language} />
       {#if chapters > 1}<span>{chapters} chapters</span>{/if}
     </li>

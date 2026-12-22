@@ -5,11 +5,12 @@
 // A line gets its breaks only when the corpus has the same line and its words, joined again by the rules in
 // tools/sandhi.ts, give the printed line sound for sound. Every other line stays without them.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join as path } from 'node:path'
+import { basename, join as path } from 'node:path'
 import { countSyllables, isVowel, pieceProblem, toSounds } from '../../app/lib/sanskrit.ts'
 import { buildLine } from '../draft-line.ts'
 import { easyWord } from '../newtext/breaks.ts'
 import { comparable, join, joinAll } from '../sandhi.ts'
+import { BREAK_CORRECTIONS } from './break-corrections.ts'
 
 /** One word of the corpus: its parts, each with the spellings it may have by itself, the likeliest first. */
 type CorpusWord = string[][]
@@ -18,7 +19,17 @@ const WORDS = new Map<string, CorpusWord[]>()
 /** Every first part of a compound in the corpus, such as kāma in kāmarūpin. */
 const MEMBERS = new Set<string>()
 
-const alone = (form: string) => form.replace(/[sr]$/, 'ḥ').replace(/ṃ$/, 'm')
+/** A word's spelling before a pause. The corpus often leaves the last sound as the next word changed it, as in kiṃcid or hanumato. */
+export function alone(form: string, features = ''): string {
+  if (form.endsWith('o') && /Case=(Nom|Gen|Abl)/.test(features) && form !== 'go') return form.replace(/o$/, 'aḥ')
+  return form
+    .replace(/(ṃś|ṃl|ñ)$/, 'n')
+    .replace(/[srś]$/, 'ḥ')
+    .replace(/ṃ$/, 'm')
+    .replace(/[dcjl]$/, 't')
+    .replace(/g$/, 'k')
+    .replace(/ḍ$/, 'ṭ')
+}
 
 /** Prefixes that the corpus writes as words of their own. */
 const PREFIXES = new Set(['a', 'an', 'su', 'sa', 'duḥ', 'niḥ'])
@@ -60,7 +71,10 @@ function alsoTry(form: string): string[] {
   return more
 }
 
-function readCorpus(folder: string): void {
+/** The rules in tools/sandhi.ts do not know every change, such as n before j, so a changed last sound can still be left. */
+const pausa = (word: string) => (/[dgḍcjñśl]$/.test(word) ? alone(word) : word)
+
+export function readCorpus(folder: string): void {
   for (const file of readdirSync(folder).filter((name) => name.endsWith('.conllu'))) {
     for (const block of readFileSync(path(folder, file), 'utf8').normalize('NFC').split(/\n(?=# text = )/)) {
       const rows = block.split('\n')
@@ -73,7 +87,7 @@ function readCorpus(folder: string): void {
         if (!/^\d+$/.test(number ?? '') || !misc) continue
         const unjoined = /Unsandhied=([^|]*)/.exec(misc)?.[1]
         const inCompound = /Case=Cpd/.test(features!)
-        const spellings = inCompound ? [form!, unjoined, lemma] : [unjoined && alone(unjoined), alone(form!), form, unjoined, lemma]
+        const spellings = inCompound ? [form!, unjoined, lemma] : [unjoined && alone(unjoined, features), alone(form!, features), form, unjoined, lemma]
         const known = [...new Set(spellings.filter((one): one is string => !!one && one !== '_').map((one) => one.replaceAll("'", '’').replaceAll('\uffb1', 'ḷ')))]
         open.push([...new Set([...known, ...known.flatMap(alsoTry)])])
         if (inCompound) MEMBERS.add(known[0]!)
@@ -98,7 +112,7 @@ function mayStandIn(goal: string, parts: string[]): boolean {
 }
 
 /** The spellings of each word that join into the printed line, or nothing. */
-function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
+export function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
   const goal = comparable(printed)
   // Each state is a stretch of the line that the words so far give. Its last sounds can still change.
   let states: { line: string; parts: string[][] }[] = [{ line: '', parts: [] }]
@@ -123,6 +137,32 @@ function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
   }
   return states[0]!.parts
 }
+
+/** nānā belongs to the word it is printed with, and a number stands apart from the word it is printed apart from. */
+function followPrint(printed: string, words: string[][]): string[][] {
+  const out: string[][] = []
+  for (const parts of words) {
+    const [first, second] = parts
+    if (out.at(-1)?.join() === 'nānā' && !/nānā( |$)/.test(printed)) out.push(['nānā', ...(out.pop(), parts)])
+    else if (NUMBERS.has(first!) && second && ` ${printed}`.includes(` ${first} ${second.slice(0, 2)}`)) out.push([first!], parts.slice(1))
+    else out.push(parts)
+  }
+  return out
+}
+const NUMBERS = new Set(['pañca', 'sapta', 'aṣṭa', 'nava', 'daśa', 'caturdaśa', 'aṣṭādaśa'])
+
+/** The division with the correction for its verse, if this is the line that needs it. */
+function corrected(place: string, printed: string, words: string[][]): string[][] {
+  const correction = BREAK_CORRECTIONS[place]
+  const text = words.map((parts) => parts.join('+')).join(' ')
+  if (!correction || !text.includes(correction[0])) return words
+  corrections.add(place)
+  const fixed = text.replace(...correction).split(' ').map((word) => word.split('+'))
+  const joined = fixed.map((parts) => joinAll(parts).text).reduce((line, word) => join(line, word).text)
+  if (comparable(joined) !== comparable(printed)) throw new Error(`${place}: "${joined}" is not the printed line`)
+  return fixed
+}
+const corrections = new Set<string>()
 
 const LONG: Record<string, string> = { a: 'ā', ā: 'ā', i: 'ī', ī: 'ī', u: 'ū', ū: 'ū' }
 
@@ -184,18 +224,21 @@ if (process.argv[1]?.endsWith('dcs-breaks.ts')) {
     const samples: string[] = []
     for (const file of readdirSync(path(book!, division))) {
       const at = path(book!, division, file)
+      let verse = ''
       const rows = readFileSync(at, 'utf8').split('\n').filter((row) => !row.startsWith('+ '))
       const out = rows.flatMap((row) => {
+        if (/^\d/.test(row)) verse = row
         if (!row || /^([>@=~] |\d+[a-z]?(-\d+[a-z]?)?$)/.test(row)) return [row]
         count.lines++
         const words = WORDS.get(comparable(row))
         if (!words) return (count.absent++, [row])
-        const parts = divide(row, words)
-        if (!parts) {
+        const found = divide(row, words)
+        if (!found) {
           count.unjoined++
           samples.push(`${division}/${file} ${row} <= ${words.map((word) => word.map((one) => one[0]).join('+')).join(' ')}`)
           return [row]
         }
+        const parts = corrected(`${basename(book!)}/${division}/${file.replace('.txt', '')}.${verse}`, row, followPrint(row, found))
         const easy = easyLine(row, parts)
         buildLine(easy, parts.map((one) => ({ parts: one, confidence: 'high' })), at)
         if (easy.split(' ').some((word) => pieceProblem(word.split('-')))) {
@@ -203,11 +246,13 @@ if (process.argv[1]?.endsWith('dcs-breaks.ts')) {
           return [row]
         }
         count.done++
-        return [row, `+ ${easy} | ${parts.map((one) => one.join('+')).join(' ')}`]
+        return [row, `+ ${easy} | ${parts.map((one) => [...one.slice(0, -1), pausa(one.at(-1)!)].join('+')).join(' ')}`]
       })
       writeFileSync(at, out.join('\n'))
     }
     console.log(division, JSON.stringify(count))
     if (process.env.SAMPLES) console.log(samples.slice(0, Number(process.env.SAMPLES)).join('\n'))
+    const unused = Object.keys(BREAK_CORRECTIONS).filter((place) => place.startsWith(`${basename(book!)}/${division}/`) && !corrections.has(place))
+    if (unused.length) throw new Error(`These corrections found nothing to correct: ${unused.join(', ')}`)
   }
 }

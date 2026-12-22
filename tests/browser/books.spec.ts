@@ -100,6 +100,10 @@ test('the Mahābhārata lists its chapters under the smaller books, and leads to
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bhīṣma Parva 36')
   await page.getByRole('link', { name: 'Read this chapter with word breaks and meanings' }).click()
   await expect(page).toHaveURL(/#\/read\/gita-12-1$/)
+  await page.goto('#/book/mahabharata/3/314/47')
+  const question = page.locator('.meaning', { hasText: 'What makes the sun rise?' })
+  await expect(question).toBeVisible()
+  await expect(question.locator('xpath=ancestor::*[starts-with(@id, "block-")]').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await page.goto('#/book/mahabharata/13/254')
   await page.getByRole('link', { name: 'Read the thousand names with word breaks and meanings' }).click()
   await expect(page).toHaveURL(/#\/read\/vsn-names-1$/)
@@ -110,4 +114,30 @@ test('a chapter with English meanings shows them under its verses, marked as unr
   await page.goto('#/book/padma-purana/6/41')
   await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
   await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+})
+
+pages('a full screen of a long book fits the screen and then stays as it is', async ({ page }) => {
+  await page.setViewportSize({ width: 900, height: 1000 })
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit' })))
+  for (const address of ['gita-govinda/canto/1', 'devi-mahatmyam/1/7']) {
+    await page.goto(`#/book/${address}`)
+    await expect(page.locator('.page .block').first()).toBeVisible()
+    await page.evaluate(() => document.fonts.ready)
+    for (let i = 0; i < 40; i++) {
+      // Let the page settle, and then watch whether it is drawn again.
+      await page.waitForTimeout(150)
+      const drawn = await page.locator('.page').evaluate((node) => new Promise<number>((done) => {
+        let changes = 0
+        const watch = new MutationObserver((all) => (changes += all.length))
+        watch.observe(node, { childList: true, subtree: true })
+        setTimeout(() => { watch.disconnect(); done(changes) }, 200)
+      }))
+      const where = `${address}, page ${i + 1}`
+      expect(drawn, where).toBe(0)
+      expect(await page.evaluate(() => document.documentElement.scrollHeight - innerHeight), where).toBeLessThanOrEqual(1)
+      const next = page.getByRole('button', { name: 'Next', exact: true })
+      if (!(await next.isVisible())) break
+      await next.click()
+    }
+  }
 })
