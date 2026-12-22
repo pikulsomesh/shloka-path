@@ -2,92 +2,115 @@
   "review": "unreviewed",
   "text": [
     {
-      "title": "Who speaks, and to whom",
+      "title": "What it is about",
       "claims": [
         {
-          "text": "Three voices tell the story: Rādhā, Kṛṣṇa and Rādhā’s friend, who carries their words from one to the other.",
+          "text": "It is a poem of love in spring. Rādhā searches for Kṛṣṇa and learns that he is playing with many other women. Hurt and jealous, she goes away.",
           "from": [
             {
-              "label": "verse 1.27",
+              "label": "canto 1, verses 27 and 28",
               "href": "#/read/gita-govinda-1-27"
             },
             {
-              "label": "verse 5.1",
+              "label": "canto 2, verse 1",
+              "href": "#/read/gita-govinda-2-1"
+            }
+          ]
+        },
+        {
+          "text": "Kṛṣṇa is sorry and leaves the other women. Each suffers without the other, and Rādhā’s friend carries word between them.",
+          "from": [
+            {
+              "label": "canto 3, verses 1 and 2",
+              "href": "#/read/gita-govinda-3-1"
+            },
+            {
+              "label": "canto 4, verse 1",
+              "href": "#/read/gita-govinda-4-1"
+            },
+            {
+              "label": "canto 5, verse 1",
               "href": "#/read/gita-govinda-5-1"
             }
           ]
         },
         {
-          "text": "The poet gives his name, Jayadeva, at the end of every song. In the last canto he names his parents, Bhojadeva and Rāmādevī.",
+          "text": "He fails to come one night, and at dawn she sends him away in anger. Then he begs her to give up her pride and to set her foot on his head.",
           "from": [
             {
-              "label": "verse 1.25",
-              "href": "#/read/gita-govinda-1-25"
+              "label": "canto 8, verses 1 and 2",
+              "href": "#/read/gita-govinda-8-1"
             },
             {
-              "label": "verse 12.27",
-              "href": "#/read/gita-govinda-12-27"
+              "label": "canto 10, verses 2 and 8",
+              "href": "#/read/gita-govinda-10-2"
+            }
+          ]
+        },
+        {
+          "text": "In the last two cantos they meet and spend the night together. The poem describes their love openly. At the end Rādhā asks him to dress her hair and put on her ornaments, and he does so gladly.",
+          "from": [
+            {
+              "label": "canto 11, verse 23",
+              "href": "#/read/gita-govinda-11-23"
+            },
+            {
+              "label": "canto 12, verses 10 to 25",
+              "href": "#/read/gita-govinda-12-10"
             }
           ]
         }
       ]
     },
     {
-      "title": "How it moves",
+      "title": "Who speaks, and why",
       "claims": [
         {
-          "text": "It opens with two songs of praise. The first is the hymn of the ten forms of Viṣṇu, which also has a page of its own.",
+          "text": "Rādhā, Kṛṣṇa and her friend sing most of the 24 songs, with verses between them. The first two songs praise Viṣṇu instead, and the first of them names his ten forms.",
           "from": [
             {
-              "label": "verse 1.5",
+              "label": "canto 1, verses 5 to 25",
               "href": "#/read/gita-govinda-1-5"
             },
             {
-              "label": "Daśāvatāra Stotram",
-              "href": "#/read/dashavatara-1"
-            }
-          ]
-        },
-        {
-          "text": "In spring Rādhā sees Kṛṣṇa dance with all the women of the village, and she leaves in her hurt.",
-          "from": [
-            {
-              "label": "verse 1.39",
-              "href": "#/read/gita-govinda-1-39"
-            },
-            {
-              "label": "verse 2.1",
+              "label": "canto 2, verse 1",
               "href": "#/read/gita-govinda-2-1"
+            },
+            {
+              "label": "canto 3, verse 2",
+              "href": "#/read/gita-govinda-3-2"
             }
           ]
         },
         {
-          "text": "Then he misses her too. Her friend goes between them, and one night he does not come.",
+          "text": "The poet offers his words to anyone who is glad to remember Hari and curious about the arts of love.",
           "from": [
             {
-              "label": "verse 3.1",
-              "href": "#/read/gita-govinda-3-1"
-            },
+              "label": "canto 1, verse 3",
+              "href": "#/read/gita-govinda-1-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What the closing verses promise",
+      "claims": [
+        {
+          "text": "The last song says that Jayadeva’s words destroy the fever of the Kali age, with the nectar of remembering Hari’s feet.",
+          "from": [
             {
-              "label": "verse 7.2",
-              "href": "#/read/gita-govinda-7-2"
+              "label": "canto 12, verse 24",
+              "href": "#/read/gita-govinda-12-24"
             }
           ]
         },
         {
-          "text": "She sends him away at dawn and is sorry. He asks her to forgive him, and in the last canto they are together.",
+          "text": "The wise are invited to find in the poem music, meditation on Viṣṇu, the truth about love and the grace of poetry.",
           "from": [
             {
-              "label": "verse 8.2",
-              "href": "#/read/gita-govinda-8-2"
-            },
-            {
-              "label": "verse 10.2",
-              "href": "#/read/gita-govinda-10-2"
-            },
-            {
-              "label": "verse 12.1",
-              "href": "#/read/gita-govinda-12-1"
+              "label": "canto 12, verse 26",
+              "href": "#/read/gita-govinda-12-26"
             }
           ]
         }
@@ -118,6 +141,65 @@
     }
   ],
   "later": [
+    {
+      "title": "Who composed it",
+      "claims": [
+        {
+          "text": "Jayadeva names himself, his parents Bhojadeva and Rāmādevī, and his home, Kindubilva.",
+          "from": [
+            {
+              "label": "canto 12, verse 27",
+              "href": "#/read/gita-govinda-12-27"
+            },
+            {
+              "label": "canto 3, verse 10",
+              "href": "#/read/gita-govinda-3-10"
+            }
+          ]
+        },
+        {
+          "text": "He lived in the twelfth century. Where Kindubilva was is disputed, and scholars from different regions have each found it in their own.",
+          "from": [
+            {
+              "label": "Wikipedia on Jayadeva",
+              "href": "https://en.wikipedia.org/wiki/Jayadeva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "When people sing it",
+      "claims": [
+        {
+          "text": "At the Jagannātha temple in Puri it is sung every night, during the last ritual of the day.",
+          "from": [
+            {
+              "label": "Wikipedia on Odissi music",
+              "href": "https://en.wikipedia.org/wiki/Odissi_music"
+            }
+          ]
+        },
+        {
+          "text": "King Pratāparudra had an order engraved at a temple gate. It said that only the original poem, and none of its imitations, was to be sung in the rituals.",
+          "from": [
+            {
+              "label": "Odisha Review, May 2007",
+              "href": "https://magazines.odisha.gov.in/Orissareview/may-2007/engpdf/Page43-45.pdf"
+            }
+          ]
+        },
+        {
+          "text": "In Kerala, temple musicians sing its songs in a style of their own, called sopāna saṅgītam.",
+          "from": [
+            {
+              "label": "Wikipedia on the Gita Govinda",
+              "href": "https://en.wikipedia.org/wiki/Gita_Govinda"
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Which edition this is",
       "claims": [
