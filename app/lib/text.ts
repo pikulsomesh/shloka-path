@@ -25,7 +25,10 @@ const infos = import.meta.glob<TextInfo>('../../content/texts/*/text.json', { ea
 // many there are. See chapters.ts.
 const parts = import.meta.glob<Part>('../../content/texts/vsn/[0-9]*.json', { eager: true, import: 'default' })
 const outlines = import.meta.glob<Outline>(['../../content/texts/*/[0-9]*.json', '!../../content/texts/vsn/*'], { eager: true, import: 'default', query: '?outline' })
-const fetched = import.meta.glob<Part>(['../../content/texts/*/[0-9]*.json', '!../../content/texts/vsn/*'], { import: 'default' })
+// A text is fetched whole, as one file, but for the chapters of a long one.
+const whole = import.meta.glob<Record<string, Part>>(['../../content/texts/*/text.json', '!../../content/texts/vsn/*'], { import: 'default', query: '?parts' })
+const chapters = import.meta.glob<Part>('../../content/texts/*/[0-9]*-chapter.json', { import: 'default' })
+const fetchPart = async (folder: string, file: string): Promise<Part> => chapters[file]?.() ?? (await whole[`${folder}text.json`]!())[file.slice(folder.length)]!
 
 /** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
 export const texts: Text[] = Object.entries(infos)
@@ -34,7 +37,7 @@ export const texts: Text[] = Object.entries(infos)
     const sections: Section[] = []
     for (const file of [...Object.keys(parts), ...Object.keys(outlines)].filter((name) => name.startsWith(folder)).sort()) {
       const outline = outlines[file]
-      const part = outline ? { ...outline, verses: versesOf(outline, () => fetched[file]!().then((part) => (linkNames(info.id, part.verses), part))) } : parts[file]!
+      const part = outline ? { ...outline, verses: versesOf(outline, () => fetchPart(folder, file).then((part) => (linkNames(info.id, part.verses), part))) } : parts[file]!
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
       else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })

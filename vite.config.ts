@@ -27,9 +27,11 @@ export default defineConfig({
           groups: [
             // What every visit starts with is one file. Dozens of small ones would hold up the first page.
             { name: 'app', tags: ['$initial'] },
-            // A text is fetched whole, but for the chapters of a long one, which are files of their own.
-            { name: (id) => /content\/texts\/([\w-]+)\/\d[\w-]*(?<!-chapter)\.json$/.exec(id)?.[1]?.replace(/^/, 'text-') ?? null },
           ],
+        },
+        chunkFileNames: ({ facadeModuleId }) => {
+          const [, text] = /content\/texts\/([\w-]+)\/text\.json\?parts$/.exec(facadeModuleId ?? '') ?? []
+          return text ? `assets/text-${text}-[hash].js` : 'assets/[name]-[hash].js'
         },
         // tools/build-sw.mjs knows the translations and the long books by these names.
         assetFileNames: ({ originalFileNames: [file = ''] }) => {
