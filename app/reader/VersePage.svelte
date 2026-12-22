@@ -7,6 +7,9 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { verseSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import { recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
   import Commentary from './Commentary.svelte'
@@ -62,7 +65,7 @@
 </div>
 <div class="about">
   {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
-  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
 
 <div class="verse">
@@ -82,14 +85,15 @@
 
 {#if verse.meaning}
   <h2>Meaning</h2>
-  <p>{verse.meaning}</p>
+  <p><Meaning source={verseSource(verse)} english={verse.meaning} /></p>
 {/if}
 <h2>Word by word</h2>
 <WordList {verse} onpick={(line, words) => (picked = { line, words })} />
+<TranslationNote />
 {#if verse.commentary}
   <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
 {/if}
-{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 
 {#if picked}
   {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}

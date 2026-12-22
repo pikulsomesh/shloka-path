@@ -5,8 +5,8 @@ import { scripts, toScript, type Script } from './scripts'
 export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
-  second: ['none', ...(Object.keys(scripts) as Script[])],
   meanings: Object.keys(languages) as Language[],
+  second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],

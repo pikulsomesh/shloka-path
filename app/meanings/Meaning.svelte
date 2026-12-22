@@ -1,6 +1,7 @@
 <script lang="ts">
   import { settings } from '../lib/settings.svelte'
-  import { translate, type Source } from './translations.svelte'
+  import type { Source } from './sources'
+  import { translate } from './translations.svelte'
 
   /** Shows a meaning in the chosen language, or in English where there is no translation of it. */
   let { source, english }: { source: Source; english: string } = $props()

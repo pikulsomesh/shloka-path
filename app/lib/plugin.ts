@@ -31,7 +31,8 @@ export interface Plugin {
 }
 
 export interface VersePanel {
-  component: Component<{ verse: Verse }>
+  /** `page` is true on the verse's own page, where there is room for more than in Read. */
+  component: Component<{ verse: Verse; page?: boolean }>
   /** At the right of the title row, or under the text. */
   place: 'title' | 'below'
   order: number

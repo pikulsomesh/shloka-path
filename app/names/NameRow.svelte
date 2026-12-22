@@ -2,6 +2,8 @@
   import type { Name } from '../../content/types'
   import { pluginPages } from '../lib/plugins'
   import { show } from '../lib/settings.svelte'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource } from '../meanings/sources'
 
   let { name, note }: { name: Name; note?: string } = $props()
 
@@ -13,7 +15,7 @@
 <li>
   <a class="name" href={page}>
     <span class="sanskrit" lang="sa">{show(name.roman)}</span>
-    <span>{name.meaning}</span>
+    <span><Meaning source={nameSource(name)} english={name.meaning} /></span>
     {#if note}<span class="quiet">{note}</span>{/if}
   </a>
   <a class="verse" href={verse} aria-label="Name {name.n}, in verse {name.verse}">Verse {name.verse}</a>

@@ -3,8 +3,9 @@
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
-  import { findVerse } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
+  import { verseSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
   import SecondLine from './SecondLine.svelte'
@@ -16,7 +17,6 @@
     onpick: (line: number, words: Word[]) => void
   }
   let { verse, title, onpick }: Props = $props()
-  const text = $derived(findVerse(verse.id)?.text.id ?? '')
 
   const beside = versePanels.filter(({ place }) => place === 'title')
   const below = versePanels.filter(({ place }) => place === 'below')
@@ -38,10 +38,8 @@
       <SecondLine {line} view={settings.view} />
     {/each}
   {/if}
-  {#if verse.meaning}<p class="meaning"><Meaning source={{ kind: 'verses', text, key: verse.id, field: 'meaning' }} english={verse.meaning} /></p>{/if}
-  {#if settings.meanings !== 'en' && (verse.meaning || settings.view === 'meaning')}
-    <p class="translation"><a href="#/help/unreviewed">Unreviewed translation</a></p>
-  {/if}
+  {#if verse.meaning}<p class="meaning"><Meaning source={verseSource(verse)} english={verse.meaning} /></p>{/if}
+  {#if verse.meaning || settings.view === 'meaning'}<TranslationNote />{/if}
   {#if verse.commentary}
     <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
   {/if}
@@ -51,8 +49,8 @@
 <style>
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    /* A close guess at the height until then: the heading, the row of buttons, the closed "Meaning and explanation" row, and its lines, which take two rows each on a phone. */
-    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(7.65rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+    /* A close guess at the height until then: the heading, the closed "Meaning and explanation" row, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(4.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
     article { --rows: 2; }
@@ -70,5 +68,4 @@
   .sanskrit { font-family: var(--script); }
   .speaker { color: var(--muted); }
   .meaning { display: block; color: var(--muted); }
-  .translation { margin: 0.35rem 0 0; font-size: 0.9rem; }
 </style>

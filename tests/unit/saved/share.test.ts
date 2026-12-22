@@ -3,7 +3,8 @@ import { describe, expect, test, vi } from 'vitest'
 vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => {} })
 vi.stubGlobal('$state', <T>(value: T) => value)
 const { asText, findSubject, toShare } = await import('../../../app/saved/subject')
-const { names, texts } = await import('../../../app/lib/text')
+const { nameId } = await import('../../../app/saved/format')
+const { names, namesOf, texts } = await import('../../../app/lib/text')
 
 const options = { breaks: true, meaning: true, script: 'roman' } as const
 const verses = texts.flatMap((text) => text.verses)
@@ -15,7 +16,7 @@ describe('a shared verse', () => {
     expect(text).toContain('Unreviewed: word breaks and meanings not checked by a person yet.')
     expect(text).toContain('R. A. Sastry, 1927')
     expect(text).toContain('Licence: CC BY-SA 4.0')
-    expect(text).toContain('https://pikulsomesh.github.io/shloka-path/#/read/vsn-names-7')
+    expect(text).toContain('https://pikulsomesh.github.io/shloka-path/#/verse/vsn-names-7')
   })
 
   test('as printed has no added breaks, and the label covers only what is there', () => {
@@ -45,14 +46,23 @@ describe('a shared verse', () => {
   })
 })
 
-test('every one of the thousand names can be shared', () => {
-  for (const name of names) {
-    const subject = findSubject(`name/${name.n}`)
-    expect(subject, name.roman).toBeDefined()
-    const share = toShare(subject!, options)
-    expect(share.meaning).toBe(name.meaning)
-    expect(share.unreviewed).toBeDefined()
+test('every numbered name of every text can be shared, and none is mistaken for one in another text', () => {
+  const ids = new Set<string>()
+  const lists = texts.filter(({ id }) => namesOf(id).length > 0)
+  expect(lists.length).toBeGreaterThan(1)
+  for (const text of lists) {
+    for (const name of namesOf(text.id)) {
+      const id = nameId(text.id, name.n)
+      ids.add(id)
+      const subject = findSubject(id)
+      expect(subject, `${text.id} ${name.roman}`).toBeDefined()
+      const share = toShare(subject!, options)
+      expect(share.title).toBe(`${text.title}, name ${name.n}`)
+      expect(share.meaning).toBe(name.meaning)
+      expect(share.unreviewed).toBeDefined()
+    }
   }
+  expect(ids.size).toBe(lists.flatMap(({ id }) => namesOf(id)).length)
 })
 
 test('a meaning says who wrote it', () => {
@@ -65,5 +75,5 @@ test('a meaning says who wrote it', () => {
 })
 
 test('an address the texts no longer have is not found', () => {
-  for (const id of ['vsn-names-999', 'name/0', 'name/1001', 'name/x', '']) expect(findSubject(id)).toBeUndefined()
+  for (const id of ['vsn-names-999', 'name/0', 'name/1001', 'name/x', 'name/lsn/0', 'name/none/1', 'name/', '']) expect(findSubject(id)).toBeUndefined()
 })

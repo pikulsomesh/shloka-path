@@ -18,13 +18,13 @@
 
   // The file is made ahead of the tap, because phones only open their share sheet straight after one.
   $effect(() => {
-    void [settings.script, settings.longMarks]
+    void [settings.script, settings.longMarks, settings.meanings]
     const now = share
     let old = false
     picture = undefined
     const canvas = document.createElement('canvas')
     drawPicture(canvas, now)
-      .then(() => toFile(canvas, `${id.replace('/', '-')}.png`))
+      .then(() => toFile(canvas, `${id.replaceAll('/', '-')}.png`))
       .then((file) => {
         if (old) return
         if (address) URL.revokeObjectURL(address)
