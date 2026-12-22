@@ -1,0 +1,1112 @@
+{
+  "section": "hymn",
+  "title": "Liṅgāṣṭakam",
+  "verses": [
+    {
+      "id": "lingashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "dodhaka",
+      "lines": [
+        {
+          "printed": "brahmamurārisurārcitaliṅgaṃ nirmalabhāsitaśobhitaliṅgam",
+          "easy": "brahma-murāri-surārcita-liṅgaṃ nirmala-bhāsita-śobhita-liṅgam",
+          "words": [
+            {
+              "form": "brahmamurārisurārcitaliṅgam",
+              "parts": [
+                "brahma",
+                "murāri",
+                "sura",
+                "arcita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the liṅga worshipped by Brahmā, Viṣṇu and the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "nirmalabhāsitaśobhitaliṅgam",
+              "parts": [
+                "nirmala",
+                "bhāsita",
+                "śobhita",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the liṅga that shines and is lovely with pure light",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "janmajaduḥkhavināśakaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "janmaja-duḥkha-vināśaka-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "janmajaduḥkhavināśakaliṅgam",
+              "parts": [
+                "janmaja",
+                "duḥkha",
+                "vināśaka",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that ends the sorrow born with birth",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which Brahmā, Viṣṇu and the gods worship, which shines with a pure light, and which ends the sorrow that comes with birth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "matrasamaka",
+      "lines": [
+        {
+          "printed": "devamunipravarārcitaliṅgaṃ kāmadahanakaruṇākaraliṅgam",
+          "easy": "deva-muni-prava-rārcita-liṅgaṃ kāma-dahana-karuṇā-kara-liṅgam",
+          "words": [
+            {
+              "form": "devamunipravarārcitaliṅgam",
+              "parts": [
+                "deva",
+                "muni",
+                "pravara",
+                "arcita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the liṅga worshipped by gods and the best of sages",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmadahanakaruṇākaraliṅgam",
+              "parts": [
+                "kāma",
+                "dahana",
+                "karuṇā",
+                "kara",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the liṅga that burned desire and gives compassion",
+              "confidence": "medium",
+              "note": "The last part can also be read as karuṇā + ākara, a mine of compassion."
+            }
+          ]
+        },
+        {
+          "printed": "rāvaṇadarpavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "rāvaṇa-darpa-vināśana-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "rāvaṇadarpavināśanaliṅgam",
+              "parts": [
+                "rāvaṇa",
+                "darpa",
+                "vināśana",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that destroyed Rāvaṇa's pride",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "rāvaṇadarpavināśakaliṅgaṃ",
+              "source": "Wikisource, revision 229442",
+              "note": "The same meaning."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which the gods and the best of sages worship, which burned up desire and is full of compassion, and which broke the pride of Rāvaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "dodhaka",
+      "lines": [
+        {
+          "printed": "sarvasugandhasulepitaliṅgaṃ buddhivivardhanakāraṇaliṅgam",
+          "easy": "sarva-sugandha-sulepita-liṅgaṃ buddhi-vivardhana-kāraṇa-liṅgam",
+          "words": [
+            {
+              "form": "sarvasugandhasulepitaliṅgam",
+              "parts": [
+                "sarva",
+                "sugandha",
+                "sulepita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga well smeared with everything fragrant",
+              "confidence": "high"
+            },
+            {
+              "form": "buddhivivardhanakāraṇaliṅgam",
+              "parts": [
+                "buddhi",
+                "vivardhana",
+                "kāraṇa",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the liṅga that makes understanding grow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "siddhasurāsuravanditaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "siddha-surāsura-vandita-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "siddhasurāsuravanditaliṅgam",
+              "parts": [
+                "siddha",
+                "sura",
+                "asura",
+                "vandita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the liṅga honoured by perfected beings, gods and demons",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which is well smeared with every fragrance, which makes understanding grow, and which perfected beings, gods and demons honour.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "matrasamaka",
+      "lines": [
+        {
+          "printed": "kanakamahāmaṇibhūṣitaliṅgaṃ phaṇipativeṣṭitaśobhitaliṅgam",
+          "easy": "kanaka-mahā-maṇi-bhūṣita-liṅgaṃ phaṇi-pati-veṣṭita-śobhita-liṅgam",
+          "words": [
+            {
+              "form": "kanakamahāmaṇibhūṣitaliṅgam",
+              "parts": [
+                "kanaka",
+                "mahā",
+                "maṇi",
+                "bhūṣita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga decked with gold and great jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "phaṇipativeṣṭitaśobhitaliṅgam",
+              "parts": [
+                "phaṇi",
+                "pati",
+                "veṣṭita",
+                "śobhita",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ph becomes ṃ",
+              "meaning": "the liṅga lovely with the lord of snakes coiled round it",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dakṣasuyajñavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "dakṣa-suyajña-vināśana-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "dakṣasuyajñavināśanaliṅgam",
+              "parts": [
+                "dakṣa",
+                "suyajña",
+                "vināśana",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that destroyed Dakṣa's fine sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dakṣasuyajñanināśanaliṅgam",
+              "source": "Wikisource, revision 38095",
+              "note": "A typing slip in that copy."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which is decked with gold and great jewels, which is lovely with the lord of snakes coiled round it, and which brought down Dakṣa's sacrifice.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "dodhaka",
+      "lines": [
+        {
+          "printed": "kuṅkumacandanalepitaliṅgaṃ paṅkajahārasuśobhitaliṅgam",
+          "easy": "kuṅkuma-candana-lepita-liṅgaṃ paṅkaja-hāra-suśobhita-liṅgam",
+          "words": [
+            {
+              "form": "kuṅkumacandanalepitaliṅgam",
+              "parts": [
+                "kuṅkuma",
+                "candana",
+                "lepita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga smeared with saffron and sandal",
+              "confidence": "high"
+            },
+            {
+              "form": "paṅkajahārasuśobhitaliṅgam",
+              "parts": [
+                "paṅkaja",
+                "hāra",
+                "suśobhita",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the liṅga made beautiful by garlands of lotuses",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sañcitapāpavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "sañcita-pāpa-vināśana-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "sañcitapāpavināśanaliṅgam",
+              "parts": [
+                "sañcita",
+                "pāpa",
+                "vināśana",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that destroys gathered wrongs",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "sañcitapāpavināśakaliṅgaṃ",
+              "source": "Wikisource, revision 229442",
+              "note": "The same meaning."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which is smeared with saffron and sandal, which is beautiful with garlands of lotuses, and which destroys the wrongs we have gathered.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "matrasamaka",
+      "lines": [
+        {
+          "printed": "devagaṇārcitasevitaliṅgaṃ bhāvairbhaktibhireva ca liṅgam",
+          "easy": "deva-gaṇārcita-sevita-liṅgaṃ bhāvair-bhaktibhi-reva ca liṅgam",
+          "words": [
+            {
+              "form": "devagaṇārcitasevitaliṅgam",
+              "parts": [
+                "deva",
+                "gaṇa",
+                "arcita",
+                "sevita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the liṅga worshipped and served by the hosts of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāvaiḥ",
+              "parts": [
+                "bhāvaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "with loving feelings",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktibhiḥ",
+              "parts": [
+                "bhaktibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "with acts of devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before e becomes r",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "liṅgam",
+              "parts": [
+                "liṅgam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the liṅga",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dinakarakoṭiprabhākaraliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "dinakara-koṭi-prabhākara-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "dinakarakoṭiprabhākaraliṅgam",
+              "parts": [
+                "dinakara",
+                "koṭi",
+                "prabhākara",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that gives light like ten million suns",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "The metre has 16 beats in a quarter. In the third quarter the ṭi of dinakarakoṭi has to stay light before pra, as the hymn is sung.",
+      "meaning": "I bow to that liṅga of Sadāśiva, which the hosts of gods worship and serve with love and devotion, and which shines like ten million suns.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "dodhaka",
+      "lines": [
+        {
+          "printed": "aṣṭadalopariveṣṭitaliṅgaṃ sarvasamudbhavakāraṇaliṅgam",
+          "easy": "aṣṭa-dalopari-veṣṭita-liṅgaṃ sarva-samudbhava-kāraṇa-liṅgam",
+          "words": [
+            {
+              "form": "aṣṭadalopariveṣṭitaliṅgam",
+              "parts": [
+                "aṣṭa",
+                "dala",
+                "upari",
+                "veṣṭita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the liṅga surrounded by eight petals",
+              "confidence": "medium",
+              "note": "It can also be divided as dala + u + pariveṣṭita. Our division reads \"surrounded above the eight petals\"."
+            },
+            {
+              "form": "sarvasamudbhavakāraṇaliṅgam",
+              "parts": [
+                "sarva",
+                "samudbhava",
+                "kāraṇa",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the liṅga that is the cause of everything's coming to be",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "aṣṭadaridravināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "aṣṭa-daridra-vināśana-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "aṣṭadaridravināśanaliṅgam",
+              "parts": [
+                "aṣṭa",
+                "daridra",
+                "vināśana",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga that ends the eight kinds of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, round which lies a lotus of eight petals, which is the cause of all that comes to be, and which ends the eight kinds of poverty.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "matrasamaka",
+      "lines": [
+        {
+          "printed": "suragurusuravarapūjitaliṅgaṃ suravanapuṣpasadārcitaliṅgam",
+          "easy": "sura-guru-sura-vara-pūjita-liṅgaṃ sura-vana-puṣpa-sadārcita-liṅgam",
+          "words": [
+            {
+              "form": "suragurusuravarapūjitaliṅgam",
+              "parts": [
+                "sura",
+                "guru",
+                "sura",
+                "vara",
+                "pūjita",
+                "liṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the liṅga worshipped by the gods' teacher and the best of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "suravanapuṣpasadārcitaliṅgam",
+              "parts": [
+                "sura",
+                "vana",
+                "puṣpa",
+                "sadā",
+                "arcita",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the liṅga always honoured with flowers from the gods' garden",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "parātparaṃ paramātmakaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+          "easy": "parāt-paraṃ para-mātmaka-liṅgaṃ tat-praṇamāmi sadāśiva-liṅgam",
+          "words": [
+            {
+              "form": "parāt",
+              "parts": [
+                "parāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "than the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "higher",
+              "confidence": "high"
+            },
+            {
+              "form": "paramātmakaliṅgam",
+              "parts": [
+                "parama",
+                "ātmaka",
+                "liṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the liṅga that is the supreme self",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaliṅgam",
+              "parts": [
+                "sadāśiva",
+                "liṅgam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the liṅga of the ever-kind Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to that liṅga of Sadāśiva, which the teacher of the gods and the best of gods worship, which is always honoured with flowers from the garden of the gods, and which is higher than the highest, the supreme self.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "lingashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "liṅgāṣṭakamidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau",
+          "easy": "liṅgāṣṭaka-midaṃ puṇyaṃ yaḥ paṭhecchiva-sannidhau",
+          "words": [
+            {
+              "form": "liṅgāṣṭakam",
+              "parts": [
+                "liṅgāṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the eight verses on the liṅga",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "śivasannidhau",
+              "parts": [
+                "śiva",
+                "sannidhau"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + ś becomes cch",
+              "meaning": "near Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śivalokamavāpnoti śivena saha modate",
+          "easy": "śiva-lokama-vāpnoti śivena saha modate",
+          "words": [
+            {
+              "form": "śivalokam",
+              "parts": [
+                "śiva",
+                "lokam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śiva's world",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnoti",
+              "parts": [
+                "avāpnoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "śivena",
+              "parts": [
+                "śivena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "together with",
+              "confidence": "high"
+            },
+            {
+              "form": "modate",
+              "parts": [
+                "modate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "rejoices",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites this holy Liṅgāṣṭakam near Śiva reaches Śiva's world and rejoices together with him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

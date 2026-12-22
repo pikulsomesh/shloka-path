@@ -38,7 +38,7 @@
     return savedPlaces.index
   }
 
-  /** Built the first time somebody searches, and again after a change of language. */
+  /** Built the first time somebody searches, and again after a change of language or when the last words arrive. */
   function everything(): SearchIndex {
     const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
     if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }

@@ -1,0 +1,1910 @@
+{
+  "section": "hymn",
+  "title": "Nirvāṇa Ṣaṭkam",
+  "verses": [
+    {
+      "id": "nirvana-shatkam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "manobuddhyahaṅkāracittāni nāhaṃ na ca śrotrajihve na ca ghrāṇanetre",
+          "easy": "mano-buddhya-haṅkāra-cittāni nāhaṃ na ca śrotra-jihve na ca ghrāṇa-netre",
+          "words": [
+            {
+              "form": "manobuddhyahaṅkāracittāni",
+              "parts": [
+                "manas",
+                "buddhi",
+                "ahaṅkāra",
+                "cittāni"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before b becomes o",
+                "i + a becomes ya"
+              ],
+              "meaning": "mind, understanding, the sense of \"I\" and memory",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śrotrajihve",
+              "parts": [
+                "śrotra",
+                "jihve"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "ear and tongue",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ghrāṇanetre",
+              "parts": [
+                "ghrāṇa",
+                "netre"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "nose and eyes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na ca vyoma bhūmirna tejo na vāyuścidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "na ca vyoma bhūmirna tejo na vāyuś-cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vyoma",
+              "parts": [
+                "vyoma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "sky",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūmiḥ",
+              "parts": [
+                "bhūmiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "earth",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "tejaḥ",
+              "parts": [
+                "tejaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "fire",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vāyuḥ",
+              "parts": [
+                "vāyuḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "wind",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                8
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I am not mind, understanding, the sense of \"I\" or memory. I am not the ear or the tongue, not the nose or the eyes. I am not sky or earth, not fire, not wind. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nirvana-shatkam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "na ca prāṇasaṃjño na vai pañcavāyurna vā saptadhāturna vā pañcakośaḥ",
+          "easy": "na ca prāṇa-saṃjño na vai pañca-vāyurna vā sapta-dhāturna vā pañca-kośaḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇasaṃjñaḥ",
+              "parts": [
+                "prāṇa",
+                "saṃjñaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what is called breath",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcavāyuḥ",
+              "parts": [
+                "pañca",
+                "vāyuḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the five winds",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "saptadhātuḥ",
+              "parts": [
+                "sapta",
+                "dhātuḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "the seven parts of the body",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcakośaḥ",
+              "parts": [
+                "pañca",
+                "kośaḥ"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "the five sheaths",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na vākpāṇipādaṃ na copasthapāyū cidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "na vākpāṇi-pādaṃ na copastha-pāyū cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vākpāṇipādam",
+              "parts": [
+                "vāk",
+                "pāṇi",
+                "pādam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "speech, hand and foot",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "upasthapāyū",
+              "parts": [
+                "upastha",
+                "pāyū"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + u becomes o",
+              "meaning": "the two organs below",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I am not what is called breath, nor the five winds. I am not the seven parts of the body, nor the five sheaths. I am not speech, hand or foot, nor the organs below. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nirvana-shatkam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "na me dveṣarāgau na me lobhamohau mado naiva me naiva mātsaryabhāvaḥ",
+          "easy": "na me dveṣa-rāgau na me lobha-mohau mado naiva me naiva mātsarya-bhāvaḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "dveṣarāgau",
+              "parts": [
+                "dveṣa",
+                "rāgau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "hatred and liking",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "lobhamohau",
+              "parts": [
+                "lobha",
+                "mohau"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "greed and delusion",
+              "confidence": "high"
+            },
+            {
+              "form": "madaḥ",
+              "parts": [
+                "madaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "pride",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                7
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                9
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "mātsaryabhāvaḥ",
+              "parts": [
+                "mātsarya",
+                "bhāvaḥ"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "the feeling of envy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na dharmo na cārtho na kāmo na mokṣaścidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "na dharmo na cārtho na kāmo na mokṣaś-cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "dharmaḥ",
+              "parts": [
+                "dharmaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "duty",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "arthaḥ",
+              "parts": [
+                "arthaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmaḥ",
+              "parts": [
+                "kāmaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "desire",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣaḥ",
+              "parts": [
+                "mokṣaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                8
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                9
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I have no hatred and no liking, no greed and no delusion. I have no pride and no feeling of envy. I have no duty, no wealth, no desire and no freedom to gain. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nirvana-shatkam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "na puṇyaṃ na pāpaṃ na saukhyaṃ na duḥkhaṃ na mantro na tīrthaṃ na vedā na yajñāḥ",
+          "easy": "na puṇyaṃ na pāpaṃ na saukhyaṃ na duḥkhaṃ na mantro na tīrthaṃ na vedā na yajñāḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "merit",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "saukhyam",
+              "parts": [
+                "saukhyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "pleasure",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "duḥkham",
+              "parts": [
+                "duḥkham"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "pain",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "mantraḥ",
+              "parts": [
+                "mantraḥ"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "mantra",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                10
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "tīrtham",
+              "parts": [
+                "tīrtham"
+              ],
+              "at": [
+                11
+              ],
+              "meaning": "holy place",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                12
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vedāḥ",
+              "parts": [
+                "vedāḥ"
+              ],
+              "at": [
+                13
+              ],
+              "meaning": "the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                14
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "yajñāḥ",
+              "parts": [
+                "yajñāḥ"
+              ],
+              "at": [
+                15
+              ],
+              "meaning": "sacrifices",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ahaṃ bhojanaṃ naiva bhojyaṃ na bhoktā cidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "ahaṃ bhojanaṃ naiva bhojyaṃ na bhoktā cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "bhojanam",
+              "parts": [
+                "bhojanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the eating",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "bhojyam",
+              "parts": [
+                "bhojyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the food",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "bhoktā",
+              "parts": [
+                "bhoktā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the eater",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                8
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I am not merit or wrong, not pleasure or pain. I am not mantra or holy place, not the Vedas or sacrifices. I am not the eating, not the food, not the eater. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nirvana-shatkam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "na mṛtyurna śaṅkā na me jātibhedaḥ pitā naiva me naiva mātā ca janma",
+          "easy": "na mṛtyurna śaṅkā na me jāti-bhedaḥ pitā naiva me naiva mātā ca janma",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtyuḥ",
+              "parts": [
+                "mṛtyuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "death",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkā",
+              "parts": [
+                "śaṅkā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "doubt",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "jātibhedaḥ",
+              "parts": [
+                "jāti",
+                "bhedaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "difference of birth",
+              "confidence": "high"
+            },
+            {
+              "form": "pitā",
+              "parts": [
+                "pitā"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "father",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                7
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                9
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "mātā",
+              "parts": [
+                "mātā"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "mother",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                11
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "janma",
+              "parts": [
+                "janma"
+              ],
+              "at": [
+                12
+              ],
+              "meaning": "birth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na bandhurna mitraṃ gururnaiva śiṣyaścidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "na bandhurna mitraṃ gurur-naiva śiṣyaś-cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "bandhuḥ",
+              "parts": [
+                "bandhuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "relative",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "mitram",
+              "parts": [
+                "mitram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "friend",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "śiṣyaḥ",
+              "parts": [
+                "śiṣyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "pupil",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I have no death, no doubt, no difference of birth. I have no father, no mother and no birth. I have no relative, no friend, no teacher and no pupil. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nirvana-shatkam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "ahaṃ nirvikalpo nirākārarūpo vibhutvācca sarvatra sarvendriyāṇām",
+          "easy": "ahaṃ nirvikalpo nirākāra-rūpo vibhutvāc-ca sarvatra sarven-driyāṇām",
+          "words": [
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "nirvikalpaḥ",
+              "parts": [
+                "nirvikalpaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "without divisions",
+              "confidence": "high"
+            },
+            {
+              "form": "nirākārarūpaḥ",
+              "parts": [
+                "nirākāra",
+                "rūpaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "whose form is without form",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhutvāt",
+              "parts": [
+                "vibhutvāt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "because of pervading",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before c becomes c",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvatra",
+              "parts": [
+                "sarvatra"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "everywhere",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvendriyāṇām",
+              "parts": [
+                "sarva",
+                "indriyāṇām"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "of all the senses",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na cāsaṅgataṃ naiva muktirna meyaścidānandarūpaḥ śivo’haṃ śivo’ham",
+          "easy": "na cāsaṅgataṃ naiva muktirna meyaś-cidānanda-rūpaḥ śivo’haṃ śivo’ham",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "asaṅgatam",
+              "parts": [
+                "asaṅgatam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "unattached",
+              "confidence": "medium",
+              "note": "The wording of this line differs from copy to copy. With \"not\" before it, asaṅgatam is hard to explain, and our meaning gives the general sense. The printed copy has āsāṅgataṃ, a slip."
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "muktiḥ",
+              "parts": [
+                "muktiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "meyaḥ",
+              "parts": [
+                "meyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to be measured",
+              "confidence": "high"
+            },
+            {
+              "form": "cidānandarūpaḥ",
+              "parts": [
+                "cit",
+                "ānanda",
+                "rūpaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "whose form is awareness and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I am without divisions, and my form is without form. I am everywhere, for I pervade all the senses. I am not bound to anything, there is no freedom, and I cannot be measured. My form is awareness and joy. I am Śiva, I am Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

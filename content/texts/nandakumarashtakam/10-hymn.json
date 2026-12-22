@@ -1,0 +1,2125 @@
+{
+  "section": "hymn",
+  "title": "Śrī Nandakumārāṣṭakam",
+  "verses": [
+    {
+      "id": "nandakumarashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "sundaragopālamuravanamālaṃ nayanaviśālaṃ duḥkhaharam",
+          "easy": "sundara-gopāla-mura-vana-mālaṃ nayana-viśālaṃ duḥkha-haram",
+          "words": [
+            {
+              "form": "sundaragopālam",
+              "parts": [
+                "sundara",
+                "gopālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the handsome cowherd",
+              "confidence": "high"
+            },
+            {
+              "form": "uravanamālam",
+              "parts": [
+                "ura",
+                "vana",
+                "mālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with a forest garland on his chest",
+              "confidence": "medium",
+              "note": "\"ura\" is the spoken form of \"uras\", \"chest\". It can also be divided as \"uru\", \"great\", so \"with a great forest garland\"."
+            },
+            {
+              "form": "nayanaviśālam",
+              "parts": [
+                "nayana",
+                "viśālam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "wide-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "duḥkhaharam",
+              "parts": [
+                "duḥkha",
+                "haram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "who takes away sorrow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vṛndāvanacandramānandakandaṃ paramānandaṃ dharaṇidharam",
+          "easy": "vṛndāvana-candra-mānanda-kandaṃ paramā-nandaṃ dharaṇi-dharam",
+          "words": [
+            {
+              "form": "vṛndāvanacandram",
+              "parts": [
+                "vṛndāvana",
+                "candram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the moon of Vṛndāvana",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandakandam",
+              "parts": [
+                "ānanda",
+                "kandam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the root of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "paramānandam",
+              "parts": [
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest joy",
+              "confidence": "high"
+            },
+            {
+              "form": "dharaṇidharam",
+              "parts": [
+                "dharaṇi",
+                "dharam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "who holds up the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhaghanaśyāmaṃ pūrṇakāmamatyabhirāmaṃ prītikaram",
+          "easy": "vallabha-ghana-śyāmaṃ pūrṇa-kāma-matyabhi-rāmaṃ prīti-karam",
+          "words": [
+            {
+              "form": "vallabhaghanaśyāmam",
+              "parts": [
+                "vallabha",
+                "ghana",
+                "śyāmam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear and dark as a cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "pūrṇakāmam",
+              "parts": [
+                "pūrṇa",
+                "kāmam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "with every wish fulfilled",
+              "confidence": "high"
+            },
+            {
+              "form": "atyabhirāmam",
+              "parts": [
+                "ati",
+                "abhirāmam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "very lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "prītikaram",
+              "parts": [
+                "prīti",
+                "karam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who makes us glad",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He is the handsome cowherd with a forest garland on his chest and wide eyes, who takes away sorrow. He is the moon of Vṛndāvana, the root of joy, the highest joy, who holds up the earth. He is dear, dark as a cloud, with every wish fulfilled, very lovely, and he makes us glad. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "sundaravārijavadanaṃ nirjitamadanamānandasadanaṃ mukuṭadharam",
+          "easy": "sundara-vārija-vadanaṃ nirjita-madana-mānanda-sadanaṃ mukuṭa-dharam",
+          "words": [
+            {
+              "form": "sundaravārijavadanam",
+              "parts": [
+                "sundara",
+                "vārija",
+                "vadanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose face is a beautiful lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "nirjitamadanam",
+              "parts": [
+                "nirjita",
+                "madanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who has defeated the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandasadanam",
+              "parts": [
+                "ānanda",
+                "sadanam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the home of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "mukuṭadharam",
+              "parts": [
+                "mukuṭa",
+                "dharam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "wearing a crown",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "guñjākṛtihāraṃ vipinavihāraṃ paramodāraṃ cīraharam",
+          "easy": "guñjā-kṛti-hāraṃ vipina-vihāraṃ paramo-dāraṃ cīra-haram",
+          "words": [
+            {
+              "form": "guñjākṛtihāram",
+              "parts": [
+                "guñjā",
+                "kṛti",
+                "hāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose necklace is of guñjā berries",
+              "confidence": "high"
+            },
+            {
+              "form": "vipinavihāram",
+              "parts": [
+                "vipina",
+                "vihāram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who plays in the forest",
+              "confidence": "high"
+            },
+            {
+              "form": "paramodāram",
+              "parts": [
+                "parama",
+                "udāram"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "most generous",
+              "confidence": "high"
+            },
+            {
+              "form": "cīraharam",
+              "parts": [
+                "cīra",
+                "haram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who stole the clothes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhapaṭapītaṃ kṛtaupavītaṃ karanavanītaṃ vibudhavaram",
+          "easy": "vallabha-paṭa-pītaṃ kṛta-upavītaṃ kara-navanītaṃ vibudha-varam",
+          "words": [
+            {
+              "form": "vallabhapaṭapītam",
+              "parts": [
+                "vallabha",
+                "paṭa",
+                "pītam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear, with a yellow cloth",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtaupavītam",
+              "parts": [
+                "kṛtaupavītam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "wearing a sacred thread",
+              "confidence": "high"
+            },
+            {
+              "form": "karanavanītam",
+              "parts": [
+                "kara",
+                "navanītam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "with fresh butter in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "vibudhavaram",
+              "parts": [
+                "vibudha",
+                "varam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the best of the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "His face is a beautiful lotus. He has defeated the god of love, and he is the home of joy, wearing a crown. His necklace is of guñjā berries, he plays in the forest, he is most generous, and he stole the clothes. He is dear, with a yellow cloth, a sacred thread and fresh butter in his hand, the best of the gods. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "śobhitamukhadhūlaṃ yamunākūlaṃ nipaṭaatūlaṃ sukhadataram",
+          "easy": "śobhita-mukha-dhūlaṃ yamunā-kūlaṃ nipaṭa-atūlaṃ sukhada-taram",
+          "words": [
+            {
+              "form": "śobhitamukhadhūlam",
+              "parts": [
+                "śobhita",
+                "mukha",
+                "dhūlam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose face is lovely with dust",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunākūlam",
+              "parts": [
+                "yamunā",
+                "kūlam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "on the bank of the Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "nipaṭaatūlam",
+              "parts": [
+                "nipaṭaatūlam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "quite without equal",
+              "confidence": "medium",
+              "note": "\"nipaṭa\", \"quite\", is a word of the old Hindi of Vraja, not of Sanskrit."
+            },
+            {
+              "form": "sukhadataram",
+              "parts": [
+                "sukha",
+                "dataram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who gives great happiness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mukhamaṇḍitareṇuṃ cāritadhenuṃ vāditaveṇuṃ madhurasuram",
+          "easy": "mukha-maṇḍita-reṇuṃ cārita-dhenuṃ vādita-veṇuṃ madhura-suram",
+          "words": [
+            {
+              "form": "mukhamaṇḍitareṇum",
+              "parts": [
+                "mukha",
+                "maṇḍita",
+                "reṇum"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose face is adorned with dust",
+              "confidence": "high"
+            },
+            {
+              "form": "cāritadhenum",
+              "parts": [
+                "cārita",
+                "dhenum"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who grazes the cows",
+              "confidence": "high"
+            },
+            {
+              "form": "vāditaveṇum",
+              "parts": [
+                "vādita",
+                "veṇum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who plays the flute",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurasuram",
+              "parts": [
+                "madhura",
+                "suram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with sweet notes",
+              "confidence": "medium",
+              "note": "\"sura\" stands for \"svara\", \"note\", as in the spoken language. In Sanskrit it means \"god\"."
+            }
+          ]
+        },
+        {
+          "printed": "vallabhamativimalaṃ śubhapadakamalaṃ nakharuciamalaṃ timiraharam",
+          "easy": "vallabha-mati-vimalaṃ śubha-pada-kamalaṃ nakha-ruci-amalaṃ timira-haram",
+          "words": [
+            {
+              "form": "vallabham",
+              "parts": [
+                "vallabham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear",
+              "confidence": "high"
+            },
+            {
+              "form": "ativimalam",
+              "parts": [
+                "ati",
+                "vimalam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "spotless",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhapadakamalam",
+              "parts": [
+                "śubha",
+                "pada",
+                "kamalam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with lovely lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "nakharuciamalam",
+              "parts": [
+                "nakharuciamalam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "with bright nails",
+              "confidence": "high"
+            },
+            {
+              "form": "timiraharam",
+              "parts": [
+                "timira",
+                "haram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "who takes away darkness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "Dust makes his face lovely. He is on the bank of the Yamunā, quite without equal, and he gives great happiness. Dust adorns his face as he grazes the cows and plays the flute with its sweet notes. He is dear, spotless, with lovely lotus feet and bright nails, and he takes away darkness. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "śiramukuṭasudeśaṃ kuñcitakeśaṃ naṭavaraveśaṃ kāmavaram",
+          "easy": "śira-mukuṭa-sudeśaṃ kuñcita-keśaṃ naṭavara-veśaṃ kāma-varam",
+          "words": [
+            {
+              "form": "śiramukuṭasudeśam",
+              "parts": [
+                "śira",
+                "mukuṭa",
+                "su",
+                "deśam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on whose head a crown sits well",
+              "confidence": "high"
+            },
+            {
+              "form": "kuñcitakeśam",
+              "parts": [
+                "kuñcita",
+                "keśam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "with curling hair",
+              "confidence": "high"
+            },
+            {
+              "form": "naṭavaraveśam",
+              "parts": [
+                "naṭa",
+                "vara",
+                "veśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "dressed like the best of dancers",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmavaram",
+              "parts": [
+                "kāma",
+                "varam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "handsome as the god of love",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māyākṛtamanujaṃ haladharaanujaṃ pratihatadanujaṃ bhāraharam",
+          "easy": "māyā-kṛta-manujaṃ hala-dhara-anujaṃ prati-hata-danujaṃ bhāra-haram",
+          "words": [
+            {
+              "form": "māyākṛtamanujam",
+              "parts": [
+                "māyā",
+                "kṛta",
+                "manujam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who by his power became human",
+              "confidence": "high"
+            },
+            {
+              "form": "haladharaanujam",
+              "parts": [
+                "haladharaanujam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "the younger brother of Balarāma",
+              "confidence": "high"
+            },
+            {
+              "form": "pratihatadanujam",
+              "parts": [
+                "pratihata",
+                "danu",
+                "jam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who beat back the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāraharam",
+              "parts": [
+                "bhāra",
+                "haram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who takes away burdens",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhavrajapālaṃ subhagasucālaṃ hitamanukālaṃ bhāvavaram",
+          "easy": "vallabha-vraja-pālaṃ subhaga-sucālaṃ hita-manu-kālaṃ bhāva-varam",
+          "words": [
+            {
+              "form": "vallabhavrajapālam",
+              "parts": [
+                "vallabha",
+                "vraja",
+                "pālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the dear guardian of Vraja",
+              "confidence": "high"
+            },
+            {
+              "form": "subhagasucālam",
+              "parts": [
+                "subhaga",
+                "su",
+                "cālam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with a graceful walk",
+              "confidence": "high"
+            },
+            {
+              "form": "hitam",
+              "parts": [
+                "hitam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "kind",
+              "confidence": "high"
+            },
+            {
+              "form": "anukālam",
+              "parts": [
+                "anukālam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāvavaram",
+              "parts": [
+                "bhāva",
+                "varam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the best in feeling",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "A crown sits well on his head, his hair curls, and he is dressed like the best of dancers, handsome as the god of love. By his power he became human. He is the younger brother of Balarāma, he beat back the demons, and he takes away burdens. He is dear, the guardian of Vraja, with a graceful walk, always kind, the best in feeling. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "indīvarabhāsaṃ prakaṭasurāsaṃ kusumavikāsaṃ vaṃśidharam",
+          "easy": "indīvara-bhāsaṃ prakaṭa-surāsaṃ kusuma-vikāsaṃ vaṃśi-dharam",
+          "words": [
+            {
+              "form": "indīvarabhāsam",
+              "parts": [
+                "indīvara",
+                "bhāsam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who shines like a blue lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "prakaṭasurāsam",
+              "parts": [
+                "prakaṭa",
+                "su",
+                "rāsam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who showed the great dance",
+              "confidence": "high"
+            },
+            {
+              "form": "kusumavikāsam",
+              "parts": [
+                "kusuma",
+                "vikāsam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "an open flower",
+              "confidence": "high"
+            },
+            {
+              "form": "vaṃśidharam",
+              "parts": [
+                "vaṃśi",
+                "dharam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who holds the flute",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hṛnmanmathamānaṃ rūpanidhānaṃ kṛtakalagānaṃ cittaharam",
+          "easy": "hṛnman-matha-mānaṃ rūpa-nidhānaṃ kṛta-kala-gānaṃ citta-haram",
+          "words": [
+            {
+              "form": "hṛnmanmathamānam",
+              "parts": [
+                "hṛt",
+                "manmatha",
+                "mānam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "who takes away the pride of the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "rūpanidhānam",
+              "parts": [
+                "rūpa",
+                "nidhānam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "a treasure of beauty",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtakalagānam",
+              "parts": [
+                "kṛta",
+                "kala",
+                "gānam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who sings softly",
+              "confidence": "high"
+            },
+            {
+              "form": "cittaharam",
+              "parts": [
+                "citta",
+                "haram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who steals the heart",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhamṛduhāsaṃ kuñjanivāsaṃ vividhavilāsaṃ kelikaram",
+          "easy": "vallabha-mṛdu-hāsaṃ kuñja-nivāsaṃ vividha-vilāsaṃ keli-karam",
+          "words": [
+            {
+              "form": "vallabhamṛduhāsam",
+              "parts": [
+                "vallabha",
+                "mṛdu",
+                "hāsam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear, with a gentle smile",
+              "confidence": "high"
+            },
+            {
+              "form": "kuñjanivāsam",
+              "parts": [
+                "kuñja",
+                "nivāsam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who lives in the bowers",
+              "confidence": "high"
+            },
+            {
+              "form": "vividhavilāsam",
+              "parts": [
+                "vividha",
+                "vilāsam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who enjoys many delights",
+              "confidence": "high"
+            },
+            {
+              "form": "kelikaram",
+              "parts": [
+                "keli",
+                "karam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who plays",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He shines like a blue lotus. He showed the great dance, he is an open flower, and he holds the flute. He takes away the pride of the god of love, he is a treasure of beauty, he sings softly and steals the heart. He is dear, with a gentle smile. He lives in the bowers, enjoys many delights and plays. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "atiparamapravīṇaṃ pālitadīnaṃ bhaktādhīnaṃ karmakaram",
+          "easy": "ati-parama-pravīṇaṃ pālita-dīnaṃ bhaktā-dhīnaṃ karma-karam",
+          "words": [
+            {
+              "form": "atiparamapravīṇam",
+              "parts": [
+                "ati",
+                "parama",
+                "pravīṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "most skilled",
+              "confidence": "high"
+            },
+            {
+              "form": "pālitadīnam",
+              "parts": [
+                "pālita",
+                "dīnam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who protects the poor",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktādhīnam",
+              "parts": [
+                "bhakta",
+                "adhīnam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who obeys his devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "karmakaram",
+              "parts": [
+                "karma",
+                "karam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who does their work",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mohanamatidhīraṃ phaṇibalavīraṃ hataparavīraṃ taralataram",
+          "easy": "mohana-mati-dhīraṃ phaṇi-bala-vīraṃ hata-para-vīraṃ tarala-taram",
+          "words": [
+            {
+              "form": "mohanam",
+              "parts": [
+                "mohanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "charming",
+              "confidence": "high"
+            },
+            {
+              "form": "atidhīram",
+              "parts": [
+                "ati",
+                "dhīram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "very steady",
+              "confidence": "high"
+            },
+            {
+              "form": "phaṇibalavīram",
+              "parts": [
+                "phaṇi",
+                "bala",
+                "vīram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ph becomes ṃ",
+              "meaning": "a hero as strong as the serpent",
+              "confidence": "medium",
+              "note": "It may also name Balarāma, who is the serpent Śeṣa: \"hero with Balarāma\"."
+            },
+            {
+              "form": "hataparavīram",
+              "parts": [
+                "hata",
+                "para",
+                "vīram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "who killed enemy heroes",
+              "confidence": "high"
+            },
+            {
+              "form": "taralataram",
+              "parts": [
+                "tarala",
+                "taram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "who moves like a wave",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhavrajaramaṇaṃ vārijavadanaṃ haladharaśamanaṃ śailadharam",
+          "easy": "vallabha-vraja-ramaṇaṃ vārija-vadanaṃ hala-dhara-śamanaṃ śaila-dharam",
+          "words": [
+            {
+              "form": "vallabhavrajaramaṇam",
+              "parts": [
+                "vallabha",
+                "vraja",
+                "ramaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the dear delight of Vraja",
+              "confidence": "high"
+            },
+            {
+              "form": "vārijavadanam",
+              "parts": [
+                "vārija",
+                "vadanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "lotus-faced",
+              "confidence": "high"
+            },
+            {
+              "form": "haladharaśamanam",
+              "parts": [
+                "hala",
+                "dhara",
+                "śamanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "who calms Balarāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śailadharam",
+              "parts": [
+                "śaila",
+                "dharam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who holds up the mountain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "He is most skilled, he protects the poor, he obeys his devotees and does their work. He is charming and very steady, a hero as strong as the serpent, who killed enemy heroes and moves like a wave. He is dear, the delight of Vraja, with a lotus face. He calms Balarāma, and he holds up the mountain. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "jaladharadyutiaṅgaṃ lalitatribhaṅgaṃ bahukṛtaraṅgaṃ rasikavaram",
+          "easy": "jala-dhara-dyuti-aṅgaṃ lalita-tribhaṅgaṃ bahu-kṛta-raṅgaṃ rasika-varam",
+          "words": [
+            {
+              "form": "jaladharadyutiaṅgam",
+              "parts": [
+                "jaladharadyutiaṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose body gleams like a cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "lalitatribhaṅgam",
+              "parts": [
+                "lalita",
+                "tri",
+                "bhaṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "gracefully bent in three places",
+              "confidence": "high"
+            },
+            {
+              "form": "bahukṛtaraṅgam",
+              "parts": [
+                "bahu",
+                "kṛta",
+                "raṅgam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "who puts on many shows",
+              "confidence": "high"
+            },
+            {
+              "form": "rasikavaram",
+              "parts": [
+                "rasika",
+                "varam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "the best of those who love beauty",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gokulaparivāraṃ madanākāraṃ kuñjavihāraṃ gūḍhataram",
+          "easy": "gokula-pari-vāraṃ madanā-kāraṃ kuñja-vihāraṃ gūḍha-taram",
+          "words": [
+            {
+              "form": "gokulaparivāram",
+              "parts": [
+                "gokula",
+                "parivāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose family is Gokula",
+              "confidence": "high"
+            },
+            {
+              "form": "madanākāram",
+              "parts": [
+                "madana",
+                "ākāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with the form of the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "kuñjavihāram",
+              "parts": [
+                "kuñja",
+                "vihāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who plays in the bowers",
+              "confidence": "high"
+            },
+            {
+              "form": "gūḍhataram",
+              "parts": [
+                "gūḍha",
+                "taram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "most secret",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhavrajacandraṃ subhagasuchandaṃ kṛtaānandaṃ bhrāntiharam",
+          "easy": "vallabha-vraja-candraṃ subhaga-suchandaṃ kṛta-ānandaṃ bhrānti-haram",
+          "words": [
+            {
+              "form": "vallabhavrajacandram",
+              "parts": [
+                "vallabha",
+                "vraja",
+                "candram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the dear moon of Vraja",
+              "confidence": "high"
+            },
+            {
+              "form": "subhagasuchandam",
+              "parts": [
+                "subhaga",
+                "suchandam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "lovely and graceful",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtaānandam",
+              "parts": [
+                "kṛtaānandam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who brings joy",
+              "confidence": "high"
+            },
+            {
+              "form": "bhrāntiharam",
+              "parts": [
+                "bhrānti",
+                "haram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who takes away confusion",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "His body gleams like a cloud. He stands bent in three places, he puts on many shows, and he is the best of those who love beauty. Gokula is his family. He has the form of the god of love, he plays in the bowers, and he is most secret. He is dear, the moon of Vraja, lovely and graceful. He brings joy and takes away confusion. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nandakumarashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "vanditayugacaraṇaṃ pāvanakaraṇaṃ jagaduddharaṇaṃ vimaladharam",
+          "easy": "vandita-yuga-caraṇaṃ pāvana-karaṇaṃ jagaduddha-raṇaṃ vimala-dharam",
+          "words": [
+            {
+              "form": "vanditayugacaraṇam",
+              "parts": [
+                "vandita",
+                "yuga",
+                "caraṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to whose two feet everyone bows",
+              "confidence": "high"
+            },
+            {
+              "form": "pāvanakaraṇam",
+              "parts": [
+                "pāvana",
+                "karaṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who makes pure",
+              "confidence": "high"
+            },
+            {
+              "form": "jagaduddharaṇam",
+              "parts": [
+                "jagat",
+                "uddharaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before u becomes d"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "who lifts up the world",
+              "confidence": "high"
+            },
+            {
+              "form": "vimaladharam",
+              "parts": [
+                "vimala",
+                "dharam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who holds what is spotless",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kāliyaśiragamanaṃ kṛtaphaṇinamanaṃ ghātitayamanaṃ mṛdulataram",
+          "easy": "kāliya-śira-gamanaṃ kṛta-phaṇi-namanaṃ ghātita-yamanaṃ mṛdula-taram",
+          "words": [
+            {
+              "form": "kāliyaśiragamanam",
+              "parts": [
+                "kāliya",
+                "śira",
+                "gamanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who stepped on Kāliya's heads",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtaphaṇinamanam",
+              "parts": [
+                "kṛta",
+                "phaṇi",
+                "namanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who made the serpent bow",
+              "confidence": "high"
+            },
+            {
+              "form": "ghātitayamanam",
+              "parts": [
+                "ghātita",
+                "yamanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before gh becomes ṃ",
+              "meaning": "who struck down Yavana",
+              "confidence": "medium",
+              "note": "\"yamana\" is taken as Yavana, a king whom Kṛṣṇa had destroyed. It could also mean Yama, the god of death."
+            },
+            {
+              "form": "mṛdulataram",
+              "parts": [
+                "mṛdula",
+                "taram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "most gentle",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vallabhaduḥkhaharaṇaṃ nirmalacaraṇamaśaraṇaśaraṇaṃ muktikaram",
+          "easy": "vallabha-duḥkha-haraṇaṃ nirmala-caraṇa-maśaraṇa-śaraṇaṃ mukti-karam",
+          "words": [
+            {
+              "form": "vallabhaduḥkhaharaṇam",
+              "parts": [
+                "vallabha",
+                "duḥkha",
+                "haraṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear, who takes away sorrow",
+              "confidence": "high"
+            },
+            {
+              "form": "nirmalacaraṇam",
+              "parts": [
+                "nirmala",
+                "caraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "whose feet are pure",
+              "confidence": "high"
+            },
+            {
+              "form": "aśaraṇaśaraṇam",
+              "parts": [
+                "a",
+                "śaraṇa",
+                "śaraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the refuge of those who have none",
+              "confidence": "high"
+            },
+            {
+              "form": "muktikaram",
+              "parts": [
+                "mukti",
+                "karam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who gives freedom",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaja nandakumāraṃ sarvasukhasāraṃ tattvavicāraṃ brahmaparam",
+          "easy": "bhaja nanda-kumāraṃ sarva-sukha-sāraṃ tattva-vicāraṃ brahma-param",
+          "words": [
+            {
+              "form": "bhaja",
+              "parts": [
+                "bhaja"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakumāram",
+              "parts": [
+                "nanda",
+                "kumāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Nanda",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasukhasāram",
+              "parts": [
+                "sarva",
+                "sukha",
+                "sāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the essence of all happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvavicāram",
+              "parts": [
+                "tattva",
+                "vicāram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the thought of truth",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaparam",
+              "parts": [
+                "brahma",
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Its lines are measured in beats, not in syllables.",
+      "meaning": "Everyone bows to his two feet. He makes pure, he lifts up the world, and he holds what is spotless. He stepped on Kāliya's heads and made the serpent bow, he struck down Yavana, and he is most gentle. He is dear and takes away sorrow. His feet are pure, he is the refuge of those who have none, and he gives freedom. Worship the son of Nanda, the essence of all happiness, the thought of truth, the highest Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

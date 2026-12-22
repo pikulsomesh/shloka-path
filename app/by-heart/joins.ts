@@ -8,16 +8,16 @@ import { path, type TitledLevel } from '../progress/verses'
 export interface Join {
   from: Verse
   to: Verse
+  /** The first line of the verse that ends which is shown. It is the last line, or an earlier one where the last is a refrain.
+      It is worked out when it is asked for, because the lines of most texts are fetched only then. */
+  start: number
 }
 
 /** Texts whose sections are not recited one after another. */
-const SECTIONS_APART = new Set(['gita', 'prayers'])
+const SECTIONS_APART = new Set(['gita', 'prayers', 'jyotirlinga'])
 
 /** Verses whose first half is missing from the open copy, so how they begin cannot be shown. */
 export const BEGINNING_MISSING = ['lsn-closing-76', 'lsn-closing-77']
-
-/** Verses that end in the same line as another verse of their text. What comes next is only clear with the line before it. */
-export const SAME_ENDING = ['gita-2-58', 'gita-2-68', 'gita-3-23', 'gita-4-11']
 
 function areJoined(text: Text, from: Verse, to: Verse): boolean {
   if (from.metre === 'prose' || to.metre === 'prose' || BEGINNING_MISSING.includes(to.id)) return false
@@ -26,11 +26,19 @@ function areJoined(text: Text, from: Verse, to: Verse): boolean {
   return !from.number || !to.number || to.number === from.number + 1
 }
 
+/** Where to begin, so that what is shown ends one verse of the text only. A verse with nothing of its own is shown whole. */
+function startOf(text: Text, from: Verse): number {
+  const tail = (verse: Verse, count: number) => verse.lines.slice(-count).map(({ printed }) => printed).join(' ')
+  let count = 1
+  while (count < from.lines.length && text.verses.some((verse) => verse !== from && tail(verse, count) === tail(from, count))) count++
+  return from.lines.length - count
+}
+
 const joins = new Map<string, Join>()
 for (const text of texts) {
   for (const [index, to] of text.verses.entries()) {
     const from = text.verses[index - 1]
-    if (from && areJoined(text, from, to)) joins.set(from.id, { from, to })
+    if (from && areJoined(text, from, to)) joins.set(from.id, { from, to, get start() { return startOf(text, from) } })
   }
 }
 

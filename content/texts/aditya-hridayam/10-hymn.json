@@ -1,0 +1,4870 @@
+{
+  "section": "hymn",
+  "title": "Āditya Hṛdayam",
+  "verses": [
+    {
+      "id": "aditya-hridayam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "tato yuddhapariśrāntaṃ samare cintayā sthitam",
+          "easy": "tato yuddha-pariśrāntaṃ samare cintayā sthitam",
+          "words": [
+            {
+              "form": "tataḥ",
+              "parts": [
+                "tataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhapariśrāntam",
+              "parts": [
+                "yuddha",
+                "pariśrāntam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "tired from the fight",
+              "confidence": "high"
+            },
+            {
+              "form": "samare",
+              "parts": [
+                "samare"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "in the battle",
+              "confidence": "high"
+            },
+            {
+              "form": "cintayā",
+              "parts": [
+                "cintayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in thought",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitam",
+              "parts": [
+                "sthitam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "standing",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam",
+          "easy": "rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samu-pasthitam",
+          "words": [
+            {
+              "form": "rāvaṇam",
+              "parts": [
+                "rāvaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "agrataḥ",
+              "parts": [
+                "agrataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛṣṭvā",
+              "parts": [
+                "dṛṣṭvā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "having seen",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhāya",
+              "parts": [
+                "yuddhāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "for battle",
+              "confidence": "high"
+            },
+            {
+              "form": "samupasthitam",
+              "parts": [
+                "samupasthitam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "come close",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma stood on the battlefield, tired from the fight and deep in thought. He saw Rāvaṇa before him, come close and ready for battle.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "daivataiśca samāgamya draṣṭumabhyāgato raṇam",
+          "easy": "daivataiś-ca samāgamya draṣṭuma-bhyāgato raṇam",
+          "words": [
+            {
+              "form": "daivataiḥ",
+              "parts": [
+                "daivataiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "samāgamya",
+              "parts": [
+                "samāgamya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having come together",
+              "confidence": "high"
+            },
+            {
+              "form": "draṣṭum",
+              "parts": [
+                "draṣṭum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to see",
+              "confidence": "high"
+            },
+            {
+              "form": "abhyāgataḥ",
+              "parts": [
+                "abhyāgataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "come",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇam",
+              "parts": [
+                "raṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the battle",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "upāgamyābravīdrāmamagastyo bhagavānṛṣiḥ",
+          "easy": "upāga-myābravīd-rāma-magastyo bhagavā-nṛṣiḥ",
+          "words": [
+            {
+              "form": "upāgamya",
+              "parts": [
+                "upāgamya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having gone up",
+              "confidence": "high"
+            },
+            {
+              "form": "abravīt",
+              "parts": [
+                "abravīt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "he said",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before r becomes d",
+              "meaning": "to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "agastyaḥ",
+              "parts": [
+                "agastyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Agastya",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavān",
+              "parts": [
+                "bhagavān"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the revered",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṣiḥ",
+              "parts": [
+                "ṛṣiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sage",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "upagamyābravīd rāmamagastyo bhagavāṃstadā",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"the revered Agastya then said\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The revered sage Agastya had come with the gods to see the battle. He went up to Rāma and said:",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāma rāma mahābāho śṛṇu guhyaṃ sanātanam",
+          "easy": "rāma rāma mahā-bāho śṛṇu guhyaṃ sanātanam",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābāho",
+              "parts": [
+                "mahā",
+                "bāho"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you of mighty arms",
+              "confidence": "high"
+            },
+            {
+              "form": "śṛṇu",
+              "parts": [
+                "śṛṇu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "hear",
+              "confidence": "high"
+            },
+            {
+              "form": "guhyam",
+              "parts": [
+                "guhyam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the secret",
+              "confidence": "high"
+            },
+            {
+              "form": "sanātanam",
+              "parts": [
+                "sanātanam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "ancient",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yena sarvānarīnvatsa samare vijayiṣyasi",
+          "easy": "yena sarvā-narīn-vatsa samare vija-yiṣyasi",
+          "words": [
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by which",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvān",
+              "parts": [
+                "sarvān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "arīn",
+              "parts": [
+                "arīn"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "vatsa",
+              "parts": [
+                "vatsa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "my child",
+              "confidence": "high"
+            },
+            {
+              "form": "samare",
+              "parts": [
+                "samare"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayiṣyasi",
+              "parts": [
+                "vijayiṣyasi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you will conquer",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma, Rāma of the mighty arms, hear the ancient secret by which you will conquer all your enemies in battle, my child.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ādityahṛdayaṃ puṇyaṃ sarvaśatruvināśanam",
+          "easy": "āditya-hṛdayaṃ puṇyaṃ sarva-śatru-vināśanam",
+          "words": [
+            {
+              "form": "ādityahṛdayam",
+              "parts": [
+                "āditya",
+                "hṛdayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the Heart of the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaśatruvināśanam",
+              "parts": [
+                "sarva",
+                "śatru",
+                "vināśanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the destroyer of all enemies",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jayāvahaṃ japennityamakṣayyaṃ paramaṃ śivam",
+          "easy": "jayā-vahaṃ japen-nitya-makṣayyaṃ paramaṃ śivam",
+          "words": [
+            {
+              "form": "jayāvaham",
+              "parts": [
+                "jaya",
+                "āvaham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "bringing victory",
+              "confidence": "high"
+            },
+            {
+              "form": "japet",
+              "parts": [
+                "japet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "one should repeat",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣayyam",
+              "parts": [
+                "akṣayyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "imperishable",
+              "confidence": "high"
+            },
+            {
+              "form": "paramam",
+              "parts": [
+                "paramam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "supreme",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "blessed",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "jayāvahaṃ japaṃ nityamakṣayaṃ paramaṃ śivam",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"a prayer that brings victory\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It is the Heart of the Sun, holy, the destroyer of all enemies. It brings victory. One should always repeat it. It is imperishable, supreme and blessed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sarvamaṅgalamāṅgalyaṃ sarvapāpapraṇāśanam",
+          "easy": "sarva-maṅgala-māṅgalyaṃ sarva-pāpa-praṇāśanam",
+          "words": [
+            {
+              "form": "sarvamaṅgalamāṅgalyam",
+              "parts": [
+                "sarva",
+                "maṅgala",
+                "māṅgalyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the blessing of all blessings",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvapāpapraṇāśanam",
+              "parts": [
+                "sarva",
+                "pāpa",
+                "praṇāśanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the destroyer of all wrong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cintāśokapraśamanamāyurvardhanamuttamam",
+          "easy": "cintā-śoka-praśamana-māyur-vardhana-muttamam",
+          "words": [
+            {
+              "form": "cintāśokapraśamanam",
+              "parts": [
+                "cintā",
+                "śoka",
+                "praśamanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "calming worry and grief",
+              "confidence": "high"
+            },
+            {
+              "form": "āyurvardhanam",
+              "parts": [
+                "āyuḥ",
+                "vardhanam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before v becomes r"
+              ],
+              "meaning": "lengthening life",
+              "confidence": "high"
+            },
+            {
+              "form": "uttamam",
+              "parts": [
+                "uttamam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the best",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It is the blessing of all blessings and takes away all wrong. It calms worry and grief, lengthens life, and is the best of hymns.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "raśmimantaṃ samudyantaṃ devāsuranamaskṛtam",
+          "easy": "raśmimantaṃ samudyantaṃ devā-sura-namaskṛtam",
+          "words": [
+            {
+              "form": "raśmimantam",
+              "parts": [
+                "raśmimantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "full of rays",
+              "confidence": "high"
+            },
+            {
+              "form": "samudyantam",
+              "parts": [
+                "samudyantam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "rising",
+              "confidence": "high"
+            },
+            {
+              "form": "devāsuranamaskṛtam",
+              "parts": [
+                "deva",
+                "asura",
+                "namaskṛtam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "to whom gods and asuras bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pūjayasva vivasvantaṃ bhāskaraṃ bhuvaneśvaram",
+          "easy": "pūjayasva vivasvantaṃ bhāskaraṃ bhuva-neśvaram",
+          "words": [
+            {
+              "form": "pūjayasva",
+              "parts": [
+                "pūjayasva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "vivasvantam",
+              "parts": [
+                "vivasvantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāskaram",
+              "parts": [
+                "bhāskaram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the maker of light",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvaneśvaram",
+              "parts": [
+                "bhuvana",
+                "īśvaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the lord of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Worship the shining one full of rays as he rises, to whom gods and asuras bow. He is Bhāskara, the maker of light, the lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sarvadevātmako hyeṣa tejasvī raśmibhāvanaḥ",
+          "easy": "sarvade-vātmako hyeṣa tejasvī raśmi-bhāvanaḥ",
+          "words": [
+            {
+              "form": "sarvadevātmakaḥ",
+              "parts": [
+                "sarva",
+                "deva",
+                "ātmakaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose self is all the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "tejasvī",
+              "parts": [
+                "tejasvī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before t",
+              "meaning": "full of splendour",
+              "confidence": "high"
+            },
+            {
+              "form": "raśmibhāvanaḥ",
+              "parts": [
+                "raśmi",
+                "bhāvanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "giving life by his rays",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "eṣa devāsuragaṇānlokānpāti gabhastibhiḥ",
+          "easy": "eṣa devā-sura-gaṇān-lokān-pāti gabhastibhiḥ",
+          "words": [
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "devāsuragaṇān",
+              "parts": [
+                "deva",
+                "asura",
+                "gaṇān"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ drops before d",
+              "meaning": "the hosts of gods and asuras",
+              "confidence": "high"
+            },
+            {
+              "form": "lokān",
+              "parts": [
+                "lokān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "pāti",
+              "parts": [
+                "pāti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protects",
+              "confidence": "high"
+            },
+            {
+              "form": "gabhastibhiḥ",
+              "parts": [
+                "gabhastibhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with his rays",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He has all the gods as his self. He is full of splendour and gives life by his rays. With his rays he protects the worlds and the hosts of gods and asuras.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "eṣa brahmā ca viṣṇuśca śivaḥ skandaḥ prajāpatiḥ",
+          "easy": "eṣa brahmā ca viṣṇuśca śivaḥ skandaḥ prajāpatiḥ",
+          "words": [
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmā",
+              "parts": [
+                "brahmā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before b",
+              "meaning": "Brahmā",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuḥ",
+              "parts": [
+                "viṣṇuḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "skandaḥ",
+              "parts": [
+                "skandaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Skanda",
+              "confidence": "high"
+            },
+            {
+              "form": "prajāpatiḥ",
+              "parts": [
+                "prajāpatiḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Prajāpati, lord of creatures",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahendro dhanadaḥ kālo yamaḥ somo hyapāṃ patiḥ",
+          "easy": "mahendro dhanadaḥ kālo yamaḥ somo hyapāṃ patiḥ",
+          "words": [
+            {
+              "form": "mahendraḥ",
+              "parts": [
+                "mahā",
+                "indraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + i becomes e"
+              ],
+              "meaning": "great Indra",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanadaḥ",
+              "parts": [
+                "dhana",
+                "daḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before dh becomes o",
+              "meaning": "Kubera, the giver of wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "kālaḥ",
+              "parts": [
+                "kālaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Time",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "Yama",
+              "confidence": "high"
+            },
+            {
+              "form": "somaḥ",
+              "parts": [
+                "somaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Soma, the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "apām",
+              "parts": [
+                "apām"
+              ],
+              "at": [
+                5
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "of the waters",
+              "confidence": "high"
+            },
+            {
+              "form": "patiḥ",
+              "parts": [
+                "patiḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the lord, Varuṇa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is Brahmā and Viṣṇu, Śiva, Skanda and Prajāpati. He is great Indra, the giver of wealth, Time, Yama, Soma and the lord of the waters.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "pitaro vasavaḥ sādhyā hyaśvinau maruto manuḥ",
+          "easy": "pitaro vasavaḥ sādhyā hyaśvinau maruto manuḥ",
+          "words": [
+            {
+              "form": "pitaraḥ",
+              "parts": [
+                "pitaraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the ancestors",
+              "confidence": "high"
+            },
+            {
+              "form": "vasavaḥ",
+              "parts": [
+                "vasavaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "the Vasus",
+              "confidence": "high"
+            },
+            {
+              "form": "sādhyāḥ",
+              "parts": [
+                "sādhyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Sādhyas",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before h",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "aśvinau",
+              "parts": [
+                "aśvinau"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two Aśvins",
+              "confidence": "high"
+            },
+            {
+              "form": "marutaḥ",
+              "parts": [
+                "marutaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the Maruts",
+              "confidence": "high"
+            },
+            {
+              "form": "manuḥ",
+              "parts": [
+                "manuḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "Manu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vāyurvahniḥ prajāprāṇa ṛtukartā prabhākaraḥ",
+          "easy": "vāyur-vahniḥ prajā-prāṇa ṛtu-kartā prabhā-karaḥ",
+          "words": [
+            {
+              "form": "vāyuḥ",
+              "parts": [
+                "vāyuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "wind",
+              "confidence": "high"
+            },
+            {
+              "form": "vahniḥ",
+              "parts": [
+                "vahniḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "fire",
+              "confidence": "high"
+            },
+            {
+              "form": "prajāprāṇaḥ",
+              "parts": [
+                "prajā",
+                "prāṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the breath of living beings",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛtukartā",
+              "parts": [
+                "ṛtu",
+                "kartā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before ṛ",
+              "meaning": "the maker of the seasons",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhākaraḥ",
+              "parts": [
+                "prabhā",
+                "karaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the maker of light",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "vāyurvahniḥ prajāḥ prāṇa ṛtukartā prabhākaraḥ",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"living beings, breath\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the ancestors, the Vasus, the Sādhyas, the two Aśvins, the Maruts and Manu. He is wind and fire, the breath of living beings, the maker of the seasons and the maker of light.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ādityaḥ savitā sūryaḥ khagaḥ pūṣā gabhastimān",
+          "easy": "ādityaḥ savitā sūryaḥ khagaḥ pūṣā gabhastimān",
+          "words": [
+            {
+              "form": "ādityaḥ",
+              "parts": [
+                "ādityaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "son of Aditi",
+              "confidence": "high"
+            },
+            {
+              "form": "savitā",
+              "parts": [
+                "savitā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one who sets in motion",
+              "confidence": "high"
+            },
+            {
+              "form": "sūryaḥ",
+              "parts": [
+                "sūryaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Sūrya, the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "khagaḥ",
+              "parts": [
+                "khagaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "moving through the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "pūṣā",
+              "parts": [
+                "pūṣā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the nourisher",
+              "confidence": "high"
+            },
+            {
+              "form": "gabhastimān",
+              "parts": [
+                "gabhastimān"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "full of rays",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "suvarṇasadṛśo bhānurhiraṇyaretā divākaraḥ",
+          "easy": "suvarṇa-sadṛśo bhānur-hiraṇya-retā divā-karaḥ",
+          "words": [
+            {
+              "form": "suvarṇasadṛśaḥ",
+              "parts": [
+                "suvarṇa",
+                "sadṛśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "like gold",
+              "confidence": "high"
+            },
+            {
+              "form": "bhānuḥ",
+              "parts": [
+                "bhānuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "light",
+              "confidence": "high"
+            },
+            {
+              "form": "hiraṇyaretāḥ",
+              "parts": [
+                "hiraṇya",
+                "retāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before h becomes r",
+              "meaning": "whose seed is gold",
+              "confidence": "high"
+            },
+            {
+              "form": "divākaraḥ",
+              "parts": [
+                "divā",
+                "karaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before d",
+              "meaning": "the maker of the day",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "suvarṇasadṛśo bhānuḥ svarṇaretā divākaraḥ",
+              "source": "Rāmāyaṇa, scanned edition on Wikisource, page 938",
+              "note": "The same meaning, and it fits the metre."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the son of Aditi, the one who sets in motion, Sūrya, the one who moves through the sky, the nourisher, full of rays. He is like gold, he is light, his seed is gold, and he makes the day.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "metreNote": "The first half of the second line is regular. The second half has nine syllables instead of eight, in both copies that have this wording."
+    },
+    {
+      "id": "aditya-hridayam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "haridaśvaḥ sahasrārciḥ saptasaptirmarīcimān",
+          "easy": "hari-daśvaḥ saha-srārciḥ sapta-saptir-marīcimān",
+          "words": [
+            {
+              "form": "haridaśvaḥ",
+              "parts": [
+                "harit",
+                "aśvaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "with tawny horses",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasrārciḥ",
+              "parts": [
+                "sahasra",
+                "arciḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with a thousand rays",
+              "confidence": "high"
+            },
+            {
+              "form": "saptasaptiḥ",
+              "parts": [
+                "sapta",
+                "saptiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with seven horses",
+              "confidence": "high"
+            },
+            {
+              "form": "marīcimān",
+              "parts": [
+                "marīcimān"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "full of light",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "timironmathanaḥ śambhustvaṣṭā mārtāṇḍa aṃśumān",
+          "easy": "timi-ronmathanaḥ śambhus-tvaṣṭā mārtāṇḍa aṃśumān",
+          "words": [
+            {
+              "form": "timironmathanaḥ",
+              "parts": [
+                "timira",
+                "unmathanaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "destroyer of darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhuḥ",
+              "parts": [
+                "śambhuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the source of happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "tvaṣṭā",
+              "parts": [
+                "tvaṣṭā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "the shaper",
+              "confidence": "high"
+            },
+            {
+              "form": "mārtāṇḍaḥ",
+              "parts": [
+                "mārtāṇḍaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "born from the lifeless egg",
+              "confidence": "medium",
+              "note": "An old name of the sun. It is usually explained from \"dead egg\" (mṛta + aṇḍa), so we keep it whole."
+            },
+            {
+              "form": "aṃśumān",
+              "parts": [
+                "aṃśumān"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops, and the two vowels stay apart to keep the metre (irregular)",
+              "meaning": "full of rays",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "timironmathanaḥ śambhustvaṣṭā mārtaṇḍakoṃ’śumān",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "The same names in another form."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He has tawny horses, a thousand rays and seven horses, and is full of light. He destroys darkness, brings happiness, shapes all things, gives life to the lifeless egg of the world, and is full of rays.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "hiraṇyagarbhaḥ śiśirastapano bhāskaro raviḥ",
+          "easy": "hiraṇya-garbhaḥ śiśiras-tapano bhāskaro raviḥ",
+          "words": [
+            {
+              "form": "hiraṇyagarbhaḥ",
+              "parts": [
+                "hiraṇya",
+                "garbhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the golden womb",
+              "confidence": "high"
+            },
+            {
+              "form": "śiśiraḥ",
+              "parts": [
+                "śiśiraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the cool one",
+              "confidence": "high"
+            },
+            {
+              "form": "tapanaḥ",
+              "parts": [
+                "tapanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "the one who gives heat",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāskaraḥ",
+              "parts": [
+                "bhāskaraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the maker of light",
+              "confidence": "high"
+            },
+            {
+              "form": "raviḥ",
+              "parts": [
+                "raviḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the sun, who is praised",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "agnigarbho’diteḥ putraḥ śaṅkhaḥ śiśiranāśanaḥ",
+          "easy": "agni-garbho-’diteḥ putraḥ śaṅkhaḥ śiśira-nāśanaḥ",
+          "words": [
+            {
+              "form": "agnigarbhaḥ",
+              "parts": [
+                "agni",
+                "garbhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with fire within",
+              "confidence": "high"
+            },
+            {
+              "form": "aditeḥ",
+              "parts": [
+                "aditeḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "of Aditi",
+              "confidence": "high"
+            },
+            {
+              "form": "putraḥ",
+              "parts": [
+                "putraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhaḥ",
+              "parts": [
+                "śaṅkhaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "peace",
+              "confidence": "medium",
+              "note": "The word usually means \"conch\". The commentators explain it here from śam, \"peace\"."
+            },
+            {
+              "form": "śiśiranāśanaḥ",
+              "parts": [
+                "śiśira",
+                "nāśanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "destroyer of the cold",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "hiraṇyagarbhaḥ śiśirastapano’haskaro raviḥ",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"the maker of the day\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the golden womb, the cool one, the one who gives heat, the maker of light, the one who is praised. Fire is within him. He is the son of Aditi, he is peace, and he destroys the cold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vyomanāthastamobhedī ṛgyajuḥsāmapāragaḥ",
+          "easy": "vyoma-nāthas-tamo-bhedī ṛgyajuḥ-sāma-pāragaḥ",
+          "words": [
+            {
+              "form": "vyomanāthaḥ",
+              "parts": [
+                "vyoma",
+                "nāthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lord of the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "tamobhedī",
+              "parts": [
+                "tamas",
+                "bhedī"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before bh becomes o"
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "breaking through darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛgyajuḥsāmapāragaḥ",
+              "parts": [
+                "ṛk",
+                "yajuḥ",
+                "sāma",
+                "pāragaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "k before y becomes g"
+              ],
+              "join": "ī and ṛ stay apart, because of the pause",
+              "meaning": "who has crossed to the far shore of the Ṛg, Yajur and Sāma Vedas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ghanavṛṣṭirapāṃ mitro vindhyavīthīplavaṅgamaḥ",
+          "easy": "ghana-vṛṣṭi-rapāṃ mitro vindhya-vīthī-plavaṅgamaḥ",
+          "words": [
+            {
+              "form": "ghanavṛṣṭiḥ",
+              "parts": [
+                "ghana",
+                "vṛṣṭiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "giving heavy rain",
+              "confidence": "high"
+            },
+            {
+              "form": "apām",
+              "parts": [
+                "apām"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "of the waters",
+              "confidence": "high"
+            },
+            {
+              "form": "mitraḥ",
+              "parts": [
+                "mitraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the friend",
+              "confidence": "high"
+            },
+            {
+              "form": "vindhyavīthīplavaṅgamaḥ",
+              "parts": [
+                "vindhya",
+                "vīthī",
+                "plavaṅgamaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "leaping along the path of the Vindhyas",
+              "confidence": "medium",
+              "note": "Some explain \"Vindhya path\" as the sun's southern path in the sky."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the lord of the sky, breaks through darkness, and has crossed to the far shore of the Ṛg, Yajur and Sāma Vedas. He gives heavy rain, is the friend of the waters, and leaps along the path of the Vindhya mountains.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ātapī maṇḍalī mṛtyuḥ piṅgalaḥ sarvatāpanaḥ",
+          "easy": "ātapī maṇḍalī mṛtyuḥ piṅgalaḥ sarva-tāpanaḥ",
+          "words": [
+            {
+              "form": "ātapī",
+              "parts": [
+                "ātapī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "giving heat",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇḍalī",
+              "parts": [
+                "maṇḍalī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having a round disc",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtyuḥ",
+              "parts": [
+                "mṛtyuḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "death",
+              "confidence": "high"
+            },
+            {
+              "form": "piṅgalaḥ",
+              "parts": [
+                "piṅgalaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "tawny",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvatāpanaḥ",
+              "parts": [
+                "sarva",
+                "tāpanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "burning all",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kavirviśvo mahātejā raktaḥ sarvabhavodbhavaḥ",
+          "easy": "kavir-viśvo mahā-tejā raktaḥ sarvabha-vodbhavaḥ",
+          "words": [
+            {
+              "form": "kaviḥ",
+              "parts": [
+                "kaviḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the seer",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvaḥ",
+              "parts": [
+                "viśvaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "mahātejāḥ",
+              "parts": [
+                "mahā",
+                "tejāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of great splendour",
+              "confidence": "high"
+            },
+            {
+              "form": "raktaḥ",
+              "parts": [
+                "raktaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before r",
+              "meaning": "red, or loving",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvabhavodbhavaḥ",
+              "parts": [
+                "sarva",
+                "bhava",
+                "udbhavaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the source of all that comes to be",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He gives heat, he has a round disc, he is death, he is tawny, he burns all. He is the seer, he is everything, of great splendour, red, the source of all that comes to be.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-15",
+      "section": "hymn",
+      "number": 15,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "nakṣatragrahatārāṇāmadhipo viśvabhāvanaḥ",
+          "easy": "nakṣatra-graha-tārāṇā-madhipo viśva-bhāvanaḥ",
+          "words": [
+            {
+              "form": "nakṣatragrahatārāṇām",
+              "parts": [
+                "nakṣatra",
+                "graha",
+                "tārāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the lunar mansions, planets and stars",
+              "confidence": "high"
+            },
+            {
+              "form": "adhipaḥ",
+              "parts": [
+                "adhipaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvabhāvanaḥ",
+              "parts": [
+                "viśva",
+                "bhāvanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "sustaining everything",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tejasāmapi tejasvī dvādaśātmannamo’stu te",
+          "easy": "tejasā-mapi tejasvī dvāda-śātman-namo’stu te",
+          "words": [
+            {
+              "form": "tejasām",
+              "parts": [
+                "tejasām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "among the splendid",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "tejasvī",
+              "parts": [
+                "tejasvī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "splendid",
+              "confidence": "high"
+            },
+            {
+              "form": "dvādaśātman",
+              "parts": [
+                "dvādaśa",
+                "ātman"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you of twelve forms",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the ruler of the lunar mansions, planets and stars, the one who sustains everything, the most splendid even of the splendid. You of twelve forms, I bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-16",
+      "section": "hymn",
+      "number": 16,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "namaḥ pūrvāya giraye paścimāyādraye namaḥ",
+          "easy": "namaḥ pūrvāya giraye paścimā-yādraye namaḥ",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "pūrvāya",
+              "parts": [
+                "pūrvāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the eastern",
+              "confidence": "high"
+            },
+            {
+              "form": "giraye",
+              "parts": [
+                "giraye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "paścimāya",
+              "parts": [
+                "paścimāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the western",
+              "confidence": "high"
+            },
+            {
+              "form": "adraye",
+              "parts": [
+                "adraye"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jyotirgaṇānāṃ pataye dinādhipataye namaḥ",
+          "easy": "jyotir-gaṇānāṃ pataye dinā-dhipataye namaḥ",
+          "words": [
+            {
+              "form": "jyotirgaṇānām",
+              "parts": [
+                "jyotiḥ",
+                "gaṇānām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before g becomes r"
+              ],
+              "meaning": "of the hosts of lights",
+              "confidence": "high"
+            },
+            {
+              "form": "pataye",
+              "parts": [
+                "pataye"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "to the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "dinādhipataye",
+              "parts": [
+                "dina",
+                "adhipataye"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to the ruler of the day",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to the eastern mountain, a bow to the western mountain. A bow to the lord of the hosts of lights, to the ruler of the day.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-17",
+      "section": "hymn",
+      "number": 17,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jayāya jayabhadrāya haryaśvāya namo namaḥ",
+          "easy": "jayāya jaya-bhadrāya harya-śvāya namo namaḥ",
+          "words": [
+            {
+              "form": "jayāya",
+              "parts": [
+                "jayāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to victory",
+              "confidence": "high"
+            },
+            {
+              "form": "jayabhadrāya",
+              "parts": [
+                "jaya",
+                "bhadrāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the blessing of victory",
+              "confidence": "high"
+            },
+            {
+              "form": "haryaśvāya",
+              "parts": [
+                "hari",
+                "aśvāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "to the one with tawny horses",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namo namaḥ sahasrāṃśo ādityāya namo namaḥ",
+          "easy": "namo namaḥ saha-srāṃśo ādityāya namo namaḥ",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasrāṃśo",
+              "parts": [
+                "sahasra",
+                "aṃśo"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you of a thousand rays",
+              "confidence": "high",
+              "note": "The final o stays before the next vowel here, although the usual rule would change it."
+            },
+            {
+              "form": "ādityāya",
+              "parts": [
+                "ādityāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "o stays before ā, because of the pause",
+              "meaning": "to the son of Aditi",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow, a bow to victory, to the blessing that comes with victory, to the one with tawny horses. A bow, a bow to you of a thousand rays. A bow, a bow to the son of Aditi.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-18",
+      "section": "hymn",
+      "number": 18,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "nama ugrāya vīrāya sāraṅgāya namo namaḥ",
+          "easy": "nama ugrāya vīrāya sāraṅgāya namo namaḥ",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "ugrāya",
+              "parts": [
+                "ugrāya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before u",
+              "meaning": "to the fierce one",
+              "confidence": "high"
+            },
+            {
+              "form": "vīrāya",
+              "parts": [
+                "vīrāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the hero",
+              "confidence": "high"
+            },
+            {
+              "form": "sāraṅgāya",
+              "parts": [
+                "sāraṅgāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the swift one",
+              "confidence": "medium",
+              "note": "The word also means \"spotted\", \"a deer\" and \"a bee\". The commentators explain it here as \"moving fast\"."
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namaḥ padmaprabodhāya mārtāṇḍāya namo namaḥ",
+          "easy": "namaḥ padma-prabodhāya mārtāṇḍāya namo namaḥ",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "padmaprabodhāya",
+              "parts": [
+                "padma",
+                "prabodhāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the one who wakes the lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "mārtāṇḍāya",
+              "parts": [
+                "mārtāṇḍāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Mārtāṇḍa, the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "namaḥ padmaprabodhāya pracaṇḍāya namo’stu te",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"to the fierce one, a bow to you\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to the fierce one, to the hero, a bow, a bow to the swift one. A bow to the one who wakes the lotus, a bow, a bow to Mārtāṇḍa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-19",
+      "section": "hymn",
+      "number": 19,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "brahmeśānācyuteśāya sūryāyādityavarcase",
+          "easy": "brahme-śānā-cyute-śāya sūryā-yāditya-varcase",
+          "words": [
+            {
+              "form": "brahmeśānācyuteśāya",
+              "parts": [
+                "brahma",
+                "īśāna",
+                "acyuta",
+                "īśāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e",
+                "a + a becomes ā",
+                "a + ī becomes e"
+              ],
+              "meaning": "to the lord of Brahmā, Śiva and Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "sūryāya",
+              "parts": [
+                "sūryāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to Sūrya",
+              "confidence": "high"
+            },
+            {
+              "form": "ādityavarcase",
+              "parts": [
+                "āditya",
+                "varcase"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "whose brightness is that of Āditya",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhāsvate sarvabhakṣāya raudrāya vapuṣe namaḥ",
+          "easy": "bhāsvate sarva-bhakṣāya raudrāya vapuṣe namaḥ",
+          "words": [
+            {
+              "form": "bhāsvate",
+              "parts": [
+                "bhāsvate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvabhakṣāya",
+              "parts": [
+                "sarva",
+                "bhakṣāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who eats everything",
+              "confidence": "high"
+            },
+            {
+              "form": "raudrāya",
+              "parts": [
+                "raudrāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Rudra",
+              "confidence": "high"
+            },
+            {
+              "form": "vapuṣe",
+              "parts": [
+                "vapuṣe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the form",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to the lord of Brahmā, Śiva and Viṣṇu, to Sūrya, whose brightness is that of Āditya, to the shining one who eats everything, whose form is Rudra's.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-20",
+      "section": "hymn",
+      "number": 20,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "tamoghnāya himaghnāya śatrughnāyāmitātmane",
+          "easy": "tamoghnāya himaghnāya śatrughnā-yāmi-tātmane",
+          "words": [
+            {
+              "form": "tamoghnāya",
+              "parts": [
+                "tamas",
+                "ghnāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before gh becomes o"
+              ],
+              "meaning": "to the destroyer of darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "himaghnāya",
+              "parts": [
+                "hima",
+                "ghnāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the destroyer of cold",
+              "confidence": "high"
+            },
+            {
+              "form": "śatrughnāya",
+              "parts": [
+                "śatru",
+                "ghnāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the destroyer of enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "amitātmane",
+              "parts": [
+                "amita",
+                "ātmane"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "whose self has no measure",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛtaghnaghnāya devāya jyotiṣāṃ pataye namaḥ",
+          "easy": "kṛtagh-naghnāya devāya jyotiṣāṃ pataye namaḥ",
+          "words": [
+            {
+              "form": "kṛtaghnaghnāya",
+              "parts": [
+                "kṛtaghna",
+                "ghnāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the destroyer of the ungrateful",
+              "confidence": "high"
+            },
+            {
+              "form": "devāya",
+              "parts": [
+                "devāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the god",
+              "confidence": "high"
+            },
+            {
+              "form": "jyotiṣām",
+              "parts": [
+                "jyotiṣām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of lights",
+              "confidence": "high"
+            },
+            {
+              "form": "pataye",
+              "parts": [
+                "pataye"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "to the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to the destroyer of darkness, of cold and of enemies, to the one whose self has no measure, to the destroyer of the ungrateful, to the god, to the lord of lights.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-21",
+      "section": "hymn",
+      "number": 21,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "taptacāmīkarābhāya vahnaye viśvakarmaṇe",
+          "easy": "tapta-cāmīka-rābhāya vahnaye viśva-karmaṇe",
+          "words": [
+            {
+              "form": "taptacāmīkarābhāya",
+              "parts": [
+                "tapta",
+                "cāmīkara",
+                "ābhāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who shines like refined gold",
+              "confidence": "high"
+            },
+            {
+              "form": "vahnaye",
+              "parts": [
+                "vahnaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to fire",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvakarmaṇe",
+              "parts": [
+                "viśva",
+                "karmaṇe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the maker of all",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "namastamo’bhinighnāya rucaye lokasākṣiṇe",
+          "easy": "namas-tamo-’bhinighnāya rucaye loka-sākṣiṇe",
+          "words": [
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tamo’bhinighnāya",
+              "parts": [
+                "tamaḥ",
+                "abhinighnāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ + a becomes o, and the a falls silent"
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to the one who strikes down darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "rucaye",
+              "parts": [
+                "rucaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to brightness",
+              "confidence": "high"
+            },
+            {
+              "form": "lokasākṣiṇe",
+              "parts": [
+                "loka",
+                "sākṣiṇe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the witness of the world",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "taptacāmīkarābhāya haraye viśvakarmaṇe",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"to the tawny one\" or \"to Hari\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bow to the one who shines like refined gold, to fire, to the maker of all, to the one who strikes down darkness, to brightness, to the witness of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-22",
+      "section": "hymn",
+      "number": 22,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "nāśayatyeṣa vai bhūtaṃ tadeva sṛjati prabhuḥ",
+          "easy": "nāśaya-tyeṣa vai bhūtaṃ tadeva sṛjati prabhuḥ",
+          "words": [
+            {
+              "form": "nāśayati",
+              "parts": [
+                "nāśayati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "destroys",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before v",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtam",
+              "parts": [
+                "bhūtam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "what has come to be",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before e becomes d",
+              "meaning": "same",
+              "confidence": "high"
+            },
+            {
+              "form": "sṛjati",
+              "parts": [
+                "sṛjati"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "creates",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhuḥ",
+              "parts": [
+                "prabhuḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pāyatyeṣa tapatyeṣa varṣatyeṣa gabhastibhiḥ",
+          "easy": "pāya-tyeṣa tapa-tyeṣa varṣa-tyeṣa gabhastibhiḥ",
+          "words": [
+            {
+              "form": "pāyati",
+              "parts": [
+                "pāyati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dries up",
+              "confidence": "medium",
+              "note": "We take it from pai, \"to dry\". Others take it as \"protects\" or \"drinks\"."
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "tapati",
+              "parts": [
+                "tapati"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before t",
+              "meaning": "gives heat",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "varṣati",
+              "parts": [
+                "varṣati"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before v",
+              "meaning": "rains",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "gabhastibhiḥ",
+              "parts": [
+                "gabhastibhiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before g",
+              "meaning": "with his rays",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This lord destroys what has come to be and creates that same thing again. He dries up, he gives heat, and he pours rain with his rays.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-23",
+      "section": "hymn",
+      "number": 23,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "eṣa supteṣu jāgarti bhūteṣu pariniṣṭhitaḥ",
+          "easy": "eṣa supteṣu jāgarti bhūteṣu pari-niṣṭhitaḥ",
+          "words": [
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "supteṣu",
+              "parts": [
+                "supteṣu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before s",
+              "meaning": "while they sleep",
+              "confidence": "high"
+            },
+            {
+              "form": "jāgarti",
+              "parts": [
+                "jāgarti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "is awake",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūteṣu",
+              "parts": [
+                "bhūteṣu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in beings",
+              "confidence": "high"
+            },
+            {
+              "form": "pariniṣṭhitaḥ",
+              "parts": [
+                "pariniṣṭhitaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "firmly settled",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "eṣa evāgnihotraṃ ca phalaṃ caivāgnihotriṇām",
+          "easy": "eṣa evāgni-hotraṃ ca phalaṃ caivāgni-hotriṇām",
+          "words": [
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "agnihotram",
+              "parts": [
+                "agni",
+                "hotram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "the fire offering",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "phalam",
+              "parts": [
+                "phalam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "agnihotriṇām",
+              "parts": [
+                "agni",
+                "hotriṇām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "of those who make the fire offering",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is awake while beings sleep, for he lives within them. He is the fire offering itself, and he is the fruit gained by those who make it.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-24",
+      "section": "hymn",
+      "number": 24,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vedāśca kratavaścaiva kratūnāṃ phalameva ca",
+          "easy": "vedāśca kratavaś-caiva kratūnāṃ phala-meva ca",
+          "words": [
+            {
+              "form": "vedāḥ",
+              "parts": [
+                "vedāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kratavaḥ",
+              "parts": [
+                "kratavaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "kratūnām",
+              "parts": [
+                "kratūnām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of the sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "phalam",
+              "parts": [
+                "phalam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ph becomes ṃ",
+              "meaning": "the fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yāni kṛtyāni lokeṣu sarva eṣa raviḥ prabhuḥ",
+          "easy": "yāni kṛtyāni lokeṣu sarva eṣa raviḥ prabhuḥ",
+          "words": [
+            {
+              "form": "yāni",
+              "parts": [
+                "yāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtyāni",
+              "parts": [
+                "kṛtyāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "acts",
+              "confidence": "high"
+            },
+            {
+              "form": "lokeṣu",
+              "parts": [
+                "lokeṣu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaḥ",
+              "parts": [
+                "sarvaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "raviḥ",
+              "parts": [
+                "raviḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ drops before r",
+              "meaning": "the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhuḥ",
+              "parts": [
+                "prabhuḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "yāni kṛtyāni lokeṣu sarveṣu paramaprabhuḥ",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"of all of them he is the supreme lord\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The Vedas, the sacrifices and the fruit of the sacrifices, and all the acts there are in the worlds: all this is the sun, the lord.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-25",
+      "section": "hymn",
+      "number": 25,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "enamāpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca",
+          "easy": "ena-māpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca",
+          "words": [
+            {
+              "form": "enam",
+              "parts": [
+                "enam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "āpatsu",
+              "parts": [
+                "āpatsu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in misfortunes",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛcchreṣu",
+              "parts": [
+                "kṛcchreṣu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in hardships",
+              "confidence": "high"
+            },
+            {
+              "form": "kāntāreṣu",
+              "parts": [
+                "kāntāreṣu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in wildernesses",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayeṣu",
+              "parts": [
+                "bhayeṣu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in dangers",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kīrtayanpuruṣaḥ kaścinnāvasīdati rāghava",
+          "easy": "kīrtayan-puruṣaḥ kaścinnā-vasīdati rāghava",
+          "words": [
+            {
+              "form": "kīrtayan",
+              "parts": [
+                "kīrtayan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "praising",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣaḥ",
+              "parts": [
+                "puruṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "kaścit",
+              "parts": [
+                "kaścit"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "any",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "avasīdati",
+              "parts": [
+                "avasīdati"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "sinks",
+              "confidence": "high"
+            },
+            {
+              "form": "rāghava",
+              "parts": [
+                "rāghava"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Rāghava",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāghava, anyone who praises him in misfortune, in hardship, in the wilderness or in danger does not sink in despair.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-26",
+      "section": "hymn",
+      "number": 26,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "pūjayasvainamekāgro devadevaṃ jagatpatim",
+          "easy": "pūjayasvai-name-kāgro deva-devaṃ jagat-patim",
+          "words": [
+            {
+              "form": "pūjayasva",
+              "parts": [
+                "pūjayasva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "enam",
+              "parts": [
+                "enam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "ekāgraḥ",
+              "parts": [
+                "eka",
+                "agraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "one-pointed",
+              "confidence": "high"
+            },
+            {
+              "form": "devadevam",
+              "parts": [
+                "deva",
+                "devam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "the god of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatpatim",
+              "parts": [
+                "jagat",
+                "patim"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the lord of the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "etattriguṇitaṃ japtvā yuddheṣu vijayiṣyasi",
+          "easy": "etat-triguṇitaṃ japtvā yuddheṣu vija-yiṣyasi",
+          "words": [
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "triguṇitam",
+              "parts": [
+                "triguṇitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "three times",
+              "confidence": "high"
+            },
+            {
+              "form": "japtvā",
+              "parts": [
+                "japtvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "having repeated",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddheṣu",
+              "parts": [
+                "yuddheṣu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in battles",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayiṣyasi",
+              "parts": [
+                "vijayiṣyasi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you will win",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Worship him with a one-pointed mind, the god of gods, the lord of the world. When you have repeated this three times, you will win in battle.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-27",
+      "section": "hymn",
+      "number": 27,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "asminkṣaṇe mahābāho rāvaṇaṃ tvaṃ vadhiṣyasi",
+          "easy": "asmin-kṣaṇe mahā-bāho rāvaṇaṃ tvaṃ vadhiṣyasi",
+          "words": [
+            {
+              "form": "asmin",
+              "parts": [
+                "asmin"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in this",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣaṇe",
+              "parts": [
+                "kṣaṇe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "moment",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābāho",
+              "parts": [
+                "mahā",
+                "bāho"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you of mighty arms",
+              "confidence": "high"
+            },
+            {
+              "form": "rāvaṇam",
+              "parts": [
+                "rāvaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "vadhiṣyasi",
+              "parts": [
+                "vadhiṣyasi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "will kill",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "evamuktvā tadāgastyo jagāma ca yathāgatam",
+          "easy": "eva-muktvā tadā-gastyo jagāma ca yathā-gatam",
+          "words": [
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "uktvā",
+              "parts": [
+                "uktvā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having said",
+              "confidence": "high"
+            },
+            {
+              "form": "tadā",
+              "parts": [
+                "tadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "agastyaḥ",
+              "parts": [
+                "agastyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "Agastya",
+              "confidence": "high"
+            },
+            {
+              "form": "jagāma",
+              "parts": [
+                "jagāma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "went",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "yathā",
+              "parts": [
+                "yathā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "as",
+              "confidence": "high"
+            },
+            {
+              "form": "āgatam",
+              "parts": [
+                "āgatam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "he had come",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "\"In this very moment, you of mighty arms, you will kill Rāvaṇa.\" When he had said this, Agastya went away as he had come.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-28",
+      "section": "hymn",
+      "number": 28,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etacchrutvā mahātejā naṣṭaśoko’bhavattadā",
+          "easy": "etacch-rutvā mahā-tejā naṣṭa-śoko-’bhavat-tadā",
+          "words": [
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutvā",
+              "parts": [
+                "śrutvā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t + ś becomes cch",
+              "meaning": "having heard",
+              "confidence": "high"
+            },
+            {
+              "form": "mahātejāḥ",
+              "parts": [
+                "mahā",
+                "tejāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of great splendour",
+              "confidence": "high"
+            },
+            {
+              "form": "naṣṭaśokaḥ",
+              "parts": [
+                "naṣṭa",
+                "śokaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "free of grief",
+              "confidence": "high"
+            },
+            {
+              "form": "abhavat",
+              "parts": [
+                "abhavat"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "became",
+              "confidence": "high"
+            },
+            {
+              "form": "tadā",
+              "parts": [
+                "tadā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhārayāmāsa suprīto rāghavaḥ prayatātmavān",
+          "easy": "dhāra-yāmāsa suprīto rāghavaḥ praya-tātmavān",
+          "words": [
+            {
+              "form": "dhārayāmāsa",
+              "parts": [
+                "dhārayāmāsa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kept it in mind",
+              "confidence": "high"
+            },
+            {
+              "form": "suprītaḥ",
+              "parts": [
+                "su",
+                "prītaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "very glad",
+              "confidence": "high"
+            },
+            {
+              "form": "rāghavaḥ",
+              "parts": [
+                "rāghavaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "Rāghava",
+              "confidence": "high"
+            },
+            {
+              "form": "prayatātmavān",
+              "parts": [
+                "prayata",
+                "ātmavān"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "with a steady mind",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "When he heard this, Rāghava of great splendour was free of grief. Glad and with a steady mind, he kept it in his heart.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-29",
+      "section": "hymn",
+      "number": 29,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ādityaṃ prekṣya japtvā tu paraṃ harṣamavāptavān",
+          "easy": "ādityaṃ prekṣya japtvā tu paraṃ harṣama-vāptavān",
+          "words": [
+            {
+              "form": "ādityam",
+              "parts": [
+                "ādityam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "prekṣya",
+              "parts": [
+                "prekṣya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having looked",
+              "confidence": "high"
+            },
+            {
+              "form": "japtvā",
+              "parts": [
+                "japtvā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having repeated",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the greatest",
+              "confidence": "high"
+            },
+            {
+              "form": "harṣam",
+              "parts": [
+                "harṣam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "avāptavān",
+              "parts": [
+                "avāptavān"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "he reached",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "trirācamya śucirbhūtvā dhanurādāya vīryavān",
+          "easy": "trirā-camya śucir-bhūtvā dhanu-rādāya vīryavān",
+          "words": [
+            {
+              "form": "triḥ",
+              "parts": [
+                "triḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "three times",
+              "confidence": "high"
+            },
+            {
+              "form": "ācamya",
+              "parts": [
+                "ācamya"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before ā becomes r",
+              "meaning": "having sipped water",
+              "confidence": "high"
+            },
+            {
+              "form": "śuciḥ",
+              "parts": [
+                "śuciḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "pure",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtvā",
+              "parts": [
+                "bhūtvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "having become",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanuḥ",
+              "parts": [
+                "dhanuḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the bow",
+              "confidence": "high"
+            },
+            {
+              "form": "ādāya",
+              "parts": [
+                "ādāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before ā becomes r",
+              "meaning": "having taken up",
+              "confidence": "high"
+            },
+            {
+              "form": "vīryavān",
+              "parts": [
+                "vīryavān"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the hero",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He looked at the sun, repeated the hymn and felt the greatest joy. He sipped water three times, became pure, and the hero took up his bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-30",
+      "section": "hymn",
+      "number": 30,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāvaṇaṃ prekṣya hṛṣṭātmā yuddhāya samupāgamat",
+          "easy": "rāvaṇaṃ prekṣya hṛṣṭātmā yuddhāya samu-pāgamat",
+          "words": [
+            {
+              "form": "rāvaṇam",
+              "parts": [
+                "rāvaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "prekṣya",
+              "parts": [
+                "prekṣya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having looked",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛṣṭātmā",
+              "parts": [
+                "hṛṣṭa",
+                "ātmā"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "glad at heart",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhāya",
+              "parts": [
+                "yuddhāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to fight",
+              "confidence": "high"
+            },
+            {
+              "form": "samupāgamat",
+              "parts": [
+                "samupāgamat"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "he went forward",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvayatnena mahatā vadhe tasya dhṛto’bhavat",
+          "easy": "sarva-yatnena mahatā vadhe tasya dhṛto-’bhavat",
+          "words": [
+            {
+              "form": "sarvayatnena",
+              "parts": [
+                "sarva",
+                "yatnena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with his whole effort",
+              "confidence": "high"
+            },
+            {
+              "form": "mahatā",
+              "parts": [
+                "mahatā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "vadhe",
+              "parts": [
+                "vadhe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the killing",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of him",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtaḥ",
+              "parts": [
+                "dhṛtaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "set",
+              "confidence": "high"
+            },
+            {
+              "form": "abhavat",
+              "parts": [
+                "abhavat"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "he became",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "sarvayatnena mahatā vṛtastasya vadhe’bhavat",
+              "source": "Rāmāyaṇa 6.105 on Wikisource",
+              "note": "\"chosen for killing him\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He looked at Rāvaṇa with a glad heart and went forward to fight. With his whole great effort he was set on killing him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "aditya-hridayam-31",
+      "section": "hymn",
+      "number": 31,
+      "metre": "pushpitagra",
+      "lines": [
+        {
+          "printed": "atha raviravadannirīkṣya rāmaṃ muditamanāḥ paramaṃ prahṛṣyamāṇaḥ",
+          "easy": "atha ravi-ravadan-nirīkṣya rāmaṃ mudita-manāḥ paramaṃ prahṛṣya-māṇaḥ",
+          "words": [
+            {
+              "form": "atha",
+              "parts": [
+                "atha"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "raviḥ",
+              "parts": [
+                "raviḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "avadat",
+              "parts": [
+                "avadat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "said",
+              "confidence": "high"
+            },
+            {
+              "form": "nirīkṣya",
+              "parts": [
+                "nirīkṣya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "having looked at",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "muditamanāḥ",
+              "parts": [
+                "mudita",
+                "manāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "glad at heart",
+              "confidence": "high"
+            },
+            {
+              "form": "paramam",
+              "parts": [
+                "paramam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "greatly",
+              "confidence": "high"
+            },
+            {
+              "form": "prahṛṣyamāṇaḥ",
+              "parts": [
+                "prahṛṣyamāṇaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "filled with joy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "niśicarapatisaṃkṣayaṃ viditvā suragaṇamadhyagato vacastvareti",
+          "easy": "niśicara-pati-saṃkṣayaṃ viditvā sura-gaṇa-madhya-gato vacas-tvareti",
+          "words": [
+            {
+              "form": "niśicarapatisaṃkṣayam",
+              "parts": [
+                "niśicara",
+                "pati",
+                "saṃkṣayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the destruction of the lord of the night-rovers",
+              "confidence": "high"
+            },
+            {
+              "form": "viditvā",
+              "parts": [
+                "viditvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "knowing",
+              "confidence": "high"
+            },
+            {
+              "form": "suragaṇamadhyagataḥ",
+              "parts": [
+                "sura",
+                "gaṇa",
+                "madhya",
+                "gataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "standing among the hosts of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "vacaḥ",
+              "parts": [
+                "vacaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "the word",
+              "confidence": "high"
+            },
+            {
+              "form": "tvara",
+              "parts": [
+                "tvara"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "hurry",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Then the sun, standing among the hosts of gods, looked at Rāma. Knowing that the lord of the night-rovers would be destroyed, he was glad at heart and filled with the greatest joy, and he said: \"Hurry!\"",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
   import Unreviewed from '../progress/Unreviewed.svelte'
   import { levelOf, titleOf } from '../progress/verses'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import { joinAfter, nextJoin, SAME_ENDING, type Join } from './joins'
+  import { joinAfter, nextJoin, type Join } from './joins'
   import { isKnown } from './next'
 
   /** Shows how one verse ends, and asks how the next one begins. */
@@ -22,9 +22,7 @@
     onsave: () => void
   } = $props()
 
-  const { from, to } = $derived(join)
-  const last = $derived(from.lines.length - 1)
-  const ending = $derived(SAME_ENDING.includes(from.id) ? [last - 1, last] : [last])
+  const { from, to, start } = $derived(join)
   const words = $derived(wordsOf(to)[0]!)
   const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
 
@@ -83,7 +81,9 @@
 </p>
 
 <div class="lines" data-testid="what-next" tabindex="-1" bind:this={shownLines}>
-  {#each ending as at (at)}<SanskritLine line={from.lines[at]!} {view} metre={from.metre} end={dandaAfter(from, at)} />{/each}
+  {#each from.lines.slice(start) as line, i (i)}
+    <SanskritLine {line} {view} metre={from.metre} end={dandaAfter(from, start + i)} />
+  {/each}
   <h2>{titleOf(to)}</h2>
   {#if to.speaker}<div class="speaker"><SanskritLine line={to.speaker} {view} metre="prose" /></div>{/if}
   <SanskritLine line={to.lines[0]!} {view} metre={to.metre} end={dandaAfter(to, 0)} {hidden} onreveal={reveal} />

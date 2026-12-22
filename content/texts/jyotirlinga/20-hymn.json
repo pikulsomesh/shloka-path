@@ -1,0 +1,2337 @@
+{
+  "section": "hymn",
+  "title": "The long hymn",
+  "verses": [
+    {
+      "id": "jyotirlinga-hymn-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "saurāṣṭradeśe viśade’tiramye jyotirmayaṃ candrakalāvataṃsam",
+          "easy": "saurāṣṭra-deśe viśade-’tiramye jyotirmayaṃ candra-kalā-vataṃsam",
+          "words": [
+            {
+              "form": "saurāṣṭradeśe",
+              "parts": [
+                "saurāṣṭra",
+                "deśe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the land of Saurāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "viśade",
+              "parts": [
+                "viśade"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bright",
+              "confidence": "medium",
+              "note": "The printed copy has vidaśe, which gives no sense here, so we read viśade. Please check it."
+            },
+            {
+              "form": "atiramye",
+              "parts": [
+                "atiramye"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "very lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "jyotirmayam",
+              "parts": [
+                "jyotirmayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "made of light",
+              "confidence": "high"
+            },
+            {
+              "form": "candrakalāvataṃsam",
+              "parts": [
+                "candra",
+                "kalā",
+                "avataṃsam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "whose crown is the crescent moon",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "saurāṣṭradeśe vasudhāvakāśe jyotirmayaṃ candrakalāvataṃsam",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"on that open place of the earth\""
+            }
+          ]
+        },
+        {
+          "printed": "bhaktipradānāya kṛpāvatīrṇaṃ taṃ somanāthaṃ śaraṇaṃ prapadye",
+          "easy": "bhakti-pradānāya kṛpā-vatīrṇaṃ taṃ somanāthaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "bhaktipradānāya",
+              "parts": [
+                "bhakti",
+                "pradānāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to give devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpāvatīrṇam",
+              "parts": [
+                "kṛpā",
+                "avatīrṇam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "come down in kindness",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "somanātham",
+              "parts": [
+                "somanātham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Somanātha",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "for shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I go",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "bhaktipradānāya kṛtāvatāraṃ taṃ somanāthaṃ śaraṇaṃ prapadye",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"who came down\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the bright and lovely land of Saurāṣṭra he came down in kindness, to give devotion. He is made of light and wears the crescent moon as his crown. To that Somanātha I go for shelter.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "śrīśailasaṅge vibudhātisaṅge tulādrituṅge’pi mudā vasantam",
+          "easy": "śrīśaila-saṅge vibudhā-tisaṅge tulādri-tuṅge’pi mudā vasantam",
+          "words": [
+            {
+              "form": "śrīśailasaṅge",
+              "parts": [
+                "śrī",
+                "śaila",
+                "saṅge"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the meeting place of Śrīśaila",
+              "confidence": "medium",
+              "note": "The other edition has śrīśailaśṛṅge, \"on the peak of Śrīśaila\", which is easier."
+            },
+            {
+              "form": "vibudhātisaṅge",
+              "parts": [
+                "vibudha",
+                "atisaṅge"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "where the wise gather",
+              "confidence": "medium",
+              "note": "Vibudha is a wise one or a god, so it can also mean \"where the gods gather\"."
+            },
+            {
+              "form": "tulādrituṅge",
+              "parts": [
+                "tulā",
+                "adri",
+                "tuṅge"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "on the height of Tulādri",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "mudā",
+              "parts": [
+                "mudā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with joy",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śrīśailaśṛṅge vividhaprasaṅge śeṣādriśṛṅge’pi sadā vasantam",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"on the peak of Śrīśaila, where much happens, and also always on the peak of Śeṣādri\""
+            }
+          ]
+        },
+        {
+          "printed": "tamarjunaṃ mallikapūrvamekaṃ namāmi saṃsārasamudrasetum",
+          "easy": "tamarjunaṃ mallika-pūrvamekaṃ namāmi saṃsāra-samudra-setum",
+          "words": [
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "arjunam",
+              "parts": [
+                "arjunam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Arjuna",
+              "confidence": "high"
+            },
+            {
+              "form": "mallikapūrvam",
+              "parts": [
+                "mallika",
+                "pūrvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with Mallikā before it",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsārasamudrasetum",
+              "parts": [
+                "saṃsāra",
+                "samudra",
+                "setum"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the bridge over the sea of rebirth",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "On Śrīśaila, where the wise love to gather, and on the peak of Tulādri he lives in joy. That one Arjuna with Mallikā before his name, the bridge over the sea of rebirth, I bow to him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "avantikāyāṃ vihitāvatāraṃ muktipradānāya ca sajjanānām",
+          "easy": "avan-tikāyāṃ vihitā-vatāraṃ mukti-pradānāya ca saj-janānām",
+          "words": [
+            {
+              "form": "avantikāyām",
+              "parts": [
+                "avantikāyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Avantikā",
+              "confidence": "high"
+            },
+            {
+              "form": "vihitāvatāram",
+              "parts": [
+                "vihita",
+                "avatāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who came down",
+              "confidence": "high"
+            },
+            {
+              "form": "muktipradānāya",
+              "parts": [
+                "mukti",
+                "pradānāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "to give freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sajjanānām",
+              "parts": [
+                "sat",
+                "janānām"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before j becomes j"
+              ],
+              "meaning": "to good people",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "akālamṛtyoḥ parirakṣaṇārthaṃ vande mahākālamahāsureśam",
+          "easy": "akāla-mṛtyoḥ parirakṣa-ṇārthaṃ vande mahā-kāla-mahā-sureśam",
+          "words": [
+            {
+              "form": "akālamṛtyoḥ",
+              "parts": [
+                "akāla",
+                "mṛtyoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from untimely death",
+              "confidence": "high"
+            },
+            {
+              "form": "parirakṣaṇārtham",
+              "parts": [
+                "parirakṣaṇa",
+                "artham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "for protection",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I honour",
+              "confidence": "high"
+            },
+            {
+              "form": "mahākālamahāsureśam",
+              "parts": [
+                "mahā",
+                "kāla",
+                "mahā",
+                "sura",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "Mahākāla, the great lord of the gods",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In Avantikā he came down to give freedom to good people. To be kept safe from an untimely death I honour Mahākāla, the great lord of the gods.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "kāverikānarmadayoḥ pavitre samāgame sajjanatāraṇāya",
+          "easy": "kāverikā-narmadayoḥ pavitre samāgame sajjana-tāraṇāya",
+          "words": [
+            {
+              "form": "kāverikānarmadayoḥ",
+              "parts": [
+                "kāverikā",
+                "narmadayoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the Kāverikā and the Narmadā",
+              "confidence": "high"
+            },
+            {
+              "form": "pavitre",
+              "parts": [
+                "pavitre"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "at the pure",
+              "confidence": "high"
+            },
+            {
+              "form": "samāgame",
+              "parts": [
+                "samāgame"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "meeting",
+              "confidence": "high"
+            },
+            {
+              "form": "sajjanatāraṇāya",
+              "parts": [
+                "sat",
+                "jana",
+                "tāraṇāya"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before j becomes j"
+              ],
+              "meaning": "to carry good people across",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadaiva māndhātṛpure vasantamoṅkāramīśaṃ śivamekamīḍe",
+          "easy": "sadaiva māndhātṛ-pure vasanta-moṅkāra-mīśaṃ śivame-kamīḍe",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "māndhātṛpure",
+              "parts": [
+                "māndhātṛ",
+                "pure"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the town of Māndhātṛ",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "oṅkāram",
+              "parts": [
+                "oṅkāram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Oṅkāra",
+              "confidence": "high"
+            },
+            {
+              "form": "īśam",
+              "parts": [
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the one",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Where the Kāverikā and the Narmadā purely meet, he always lives in the town of Māndhātṛ, to carry good people across. I praise Oṅkāra, the lord, Śiva, the one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "pūrvottare prajvalikānidhāne sadā vasantaṃ girijāsametam",
+          "easy": "pūrvottare prajvalikā-nidhāne sadā vasantaṃ girijā-sametam",
+          "words": [
+            {
+              "form": "pūrvottare",
+              "parts": [
+                "pūrva",
+                "uttare"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "in the north-east",
+              "confidence": "high"
+            },
+            {
+              "form": "prajvalikānidhāne",
+              "parts": [
+                "prajvalikā",
+                "nidhāne"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the place Prajvalikā",
+              "confidence": "medium",
+              "note": "The place is not certain. It has also been read as \"where the fire is kept\"."
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "girijāsametam",
+              "parts": [
+                "giri",
+                "jā",
+                "sametam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "together with the daughter of the mountain",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "pūrvottare pāralikābhidhāne sadāśivaṃ taṃ girijāsametam",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"in the place called Pāralikā, that Sadāśiva\""
+            }
+          ]
+        },
+        {
+          "printed": "surāsurārādhitapādapadmaṃ śrīvaidyanāthaṃ tamahaṃ namāmi",
+          "easy": "surāsu-rārādhita-pāda-padmaṃ śrīvaidya-nāthaṃ tamahaṃ namāmi",
+          "words": [
+            {
+              "form": "surāsurārādhitapādapadmam",
+              "parts": [
+                "sura",
+                "asura",
+                "ārādhita",
+                "pāda",
+                "padmam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose lotus feet gods and demons serve",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīvaidyanātham",
+              "parts": [
+                "śrī",
+                "vaidya",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śrī Vaidyanātha",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "bow to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the north-east, in the place Prajvalikā, he always lives together with the daughter of the mountain. Gods and demons serve his lotus feet. To that Śrī Vaidyanātha I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "yāmye sadaṅge nagare’tiramye vibhūṣitāṅgaṃ vividhaiśca bhogaiḥ",
+          "easy": "yāmye sadaṅge nagare-’tiramye vibhūṣi-tāṅgaṃ vividhaiś-ca bhogaiḥ",
+          "words": [
+            {
+              "form": "yāmye",
+              "parts": [
+                "yāmye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the south",
+              "confidence": "high"
+            },
+            {
+              "form": "sadaṅge",
+              "parts": [
+                "sadaṅge"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in Sadaṅga",
+              "confidence": "high"
+            },
+            {
+              "form": "nagare",
+              "parts": [
+                "nagare"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the town",
+              "confidence": "high"
+            },
+            {
+              "form": "atiramye",
+              "parts": [
+                "atiramye"
+              ],
+              "at": [
+                2
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "very lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhūṣitāṅgam",
+              "parts": [
+                "vibhūṣita",
+                "aṅgam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose body is adorned",
+              "confidence": "high"
+            },
+            {
+              "form": "vividhaiḥ",
+              "parts": [
+                "vividhaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "with many",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogaiḥ",
+              "parts": [
+                "bhogaiḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "with delights",
+              "confidence": "medium",
+              "note": "Bhoga also means the coils of a snake, which fits Nāganātha."
+            }
+          ],
+          "variants": [
+            {
+              "reading": "āmardasaṃjñe nagare ca ramye vibhūṣitāṅgaṃ vividhaiśca bhogaiḥ",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"in the lovely town named Āmarda\""
+            }
+          ]
+        },
+        {
+          "printed": "sadbhaktimuktipradamīśamekaṃ śrīnāganāthaṃ śaraṇaṃ prapadye",
+          "easy": "sadbhakti-mukti-pradamī-śamekaṃ śrīnāga-nāthaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "sadbhaktimuktipradam",
+              "parts": [
+                "sat",
+                "bhakti",
+                "mukti",
+                "pradam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before bh becomes d"
+              ],
+              "meaning": "who gives true devotion and freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "īśam",
+              "parts": [
+                "īśam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīnāganātham",
+              "parts": [
+                "śrī",
+                "nāga",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śrī Nāganātha",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "for shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I go",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the south, in the very lovely town Sadaṅga, his body is adorned, with many delights around him. He is the one lord who gives true devotion and freedom. To Śrī Nāganātha I go for shelter.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "mahādripārśve ca taṭe ramantaṃ sampūjyamānaṃ satataṃ munīndraiḥ",
+          "easy": "mahādri-pārśve ca taṭe ramantaṃ sampūjya-mānaṃ satataṃ munīndraiḥ",
+          "words": [
+            {
+              "form": "mahādripārśve",
+              "parts": [
+                "mahā",
+                "adri",
+                "pārśve"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "beside the great mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "taṭe",
+              "parts": [
+                "taṭe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the slope",
+              "confidence": "high"
+            },
+            {
+              "form": "ramantam",
+              "parts": [
+                "ramantam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "delighting",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūjyamānam",
+              "parts": [
+                "sampūjyamānam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "worshipped",
+              "confidence": "high"
+            },
+            {
+              "form": "satatam",
+              "parts": [
+                "satatam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "munīndraiḥ",
+              "parts": [
+                "muni",
+                "indraiḥ"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "by the best of sages",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "surāsurairyakṣamahoragādyaiḥ kedāramīśaṃ śivamekamīḍe",
+          "easy": "surāsurair-yakṣa-mahora-gādyaiḥ kedāra-mīśaṃ śivame-kamīḍe",
+          "words": [
+            {
+              "form": "surāsuraiḥ",
+              "parts": [
+                "sura",
+                "asuraiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "by gods and demons",
+              "confidence": "high"
+            },
+            {
+              "form": "yakṣamahoragādyaiḥ",
+              "parts": [
+                "yakṣa",
+                "mahā",
+                "uraga",
+                "ādyaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + u becomes o",
+                "a + ā becomes ā"
+              ],
+              "join": "ḥ before y becomes r",
+              "meaning": "by Yakṣas, great snakes and others",
+              "confidence": "high"
+            },
+            {
+              "form": "kedāram",
+              "parts": [
+                "kedāram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Kedāra",
+              "confidence": "high"
+            },
+            {
+              "form": "īśam",
+              "parts": [
+                "īśam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the one",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He delights in the slope beside the great mountain and is always worshipped by the best of sages, and by gods, demons, Yakṣas, great snakes and others. I praise Kedāra, the lord, Śiva, the one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "sahyādriśīrṣe vimale vasantaṃ godāvarītīrapavitradeśe",
+          "easy": "sahyādri-śīrṣe vimale vasantaṃ godāvarī-tīra-pavitra-deśe",
+          "words": [
+            {
+              "form": "sahyādriśīrṣe",
+              "parts": [
+                "sahya",
+                "adri",
+                "śīrṣe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "on the top of the Sahya mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "vimale",
+              "parts": [
+                "vimale"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "clear",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "godāvarītīrapavitradeśe",
+              "parts": [
+                "godāvarī",
+                "tīra",
+                "pavitra",
+                "deśe"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "in the pure country on the bank of the Godāvarī",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaddarśanātpātakamāśu nāśaṃ prayāti taṃ tryambakamīśamīḍe",
+          "easy": "yad-darśanāt-pātaka-māśu nāśaṃ prayāti taṃ tryambaka-mīśamīḍe",
+          "words": [
+            {
+              "form": "yaddarśanāt",
+              "parts": [
+                "yat",
+                "darśanāt"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before d becomes d"
+              ],
+              "meaning": "from the sight of whom",
+              "confidence": "high"
+            },
+            {
+              "form": "pātakam",
+              "parts": [
+                "pātakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "āśu",
+              "parts": [
+                "āśu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "nāśam",
+              "parts": [
+                "nāśam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to an end",
+              "confidence": "high"
+            },
+            {
+              "form": "prayāti",
+              "parts": [
+                "prayāti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "goes",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "tryambakam",
+              "parts": [
+                "tryambakam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "Tryambaka",
+              "confidence": "high"
+            },
+            {
+              "form": "īśam",
+              "parts": [
+                "īśam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the lord",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He lives on the clear top of the Sahya mountain, in the pure country on the bank of the Godāvarī. Whoever sees him loses wrongs at once. I praise that Tryambaka, the lord.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "sutāmraparṇījalarāśiyoge nibadhya setuṃ viśikhairasaṃkhyaiḥ",
+          "easy": "su-tāmraparṇī-jala-rāśi-yoge nibadhya setuṃ viśikhai-rasaṃkhyaiḥ",
+          "words": [
+            {
+              "form": "sutāmraparṇījalarāśiyoge",
+              "parts": [
+                "su",
+                "tāmraparṇī",
+                "jala",
+                "rāśi",
+                "yoge"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "where the fair Tāmraparṇī meets the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "nibadhya",
+              "parts": [
+                "nibadhya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having built",
+              "confidence": "high"
+            },
+            {
+              "form": "setum",
+              "parts": [
+                "setum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the bridge",
+              "confidence": "high"
+            },
+            {
+              "form": "viśikhaiḥ",
+              "parts": [
+                "viśikhaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "with arrows",
+              "confidence": "high"
+            },
+            {
+              "form": "asaṃkhyaiḥ",
+              "parts": [
+                "asaṃkhyaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "without number",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīrāmacandreṇa samarpitaṃ taṃ rāmeśvarākhyaṃ niyataṃ namāmi",
+          "easy": "śrīrāma-candreṇa samarpitaṃ taṃ rāmeśva-rākhyaṃ niyataṃ namāmi",
+          "words": [
+            {
+              "form": "śrīrāmacandreṇa",
+              "parts": [
+                "śrī",
+                "rāma",
+                "candreṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by Śrī Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "samarpitam",
+              "parts": [
+                "samarpitam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "set up",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmeśvarākhyam",
+              "parts": [
+                "rāma",
+                "īśvara",
+                "ākhyam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e",
+                "a + ā becomes ā"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "called Rāmeśvara",
+              "confidence": "high"
+            },
+            {
+              "form": "niyatam",
+              "parts": [
+                "niyatam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śrīrāmacandreṇa samarcitaṃ taṃ rāmeśvarākhyaṃ satataṃ namāmi",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"worshipped by Śrī Rāmacandra\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Where the fair Tāmraparṇī meets the ocean, Śrī Rāmacandra built the bridge with arrows without number and set him up. To him, called Rāmeśvara, I always bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "yo ḍākinīśākinikāsamājairniṣevyamāṇaḥ piśitāśanaiśca",
+          "easy": "yo ḍākinī-śākinikā-samājair-niṣevya-māṇaḥ piśi-tāśanaiś-ca",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "ḍākinīśākinikāsamājaiḥ",
+              "parts": [
+                "ḍākinī",
+                "śākinikā",
+                "samājaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before ḍ becomes o",
+              "meaning": "by troops of Ḍākinīs and Śākinīs",
+              "confidence": "high"
+            },
+            {
+              "form": "niṣevyamāṇaḥ",
+              "parts": [
+                "niṣevyamāṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "served",
+              "confidence": "high"
+            },
+            {
+              "form": "piśitāśanaiḥ",
+              "parts": [
+                "piśita",
+                "aśanaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "by flesh-eaters",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadaiva bhīmādipadaprasiddhaṃ taṃ śaṅkaraṃ bhaktahitaṃ namāmi",
+          "easy": "sadaiva bhīmādi-pada-prasiddhaṃ taṃ śaṅkaraṃ bhakta-hitaṃ namāmi",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīmādipadaprasiddham",
+              "parts": [
+                "bhīma",
+                "ādi",
+                "pada",
+                "prasiddham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "known by the word that begins with Bhīma",
+              "confidence": "high",
+              "note": "One edition prints prasiddhaḥ, which does not fit \"that Śaṅkara\". We print prasiddhaṃ."
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śaṅkara",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktahitam",
+              "parts": [
+                "bhakta",
+                "hitam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "good to his devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Troops of Ḍākinīs and Śākinīs and flesh-eating spirits serve him. He is always known by the name that begins with Bhīma. To that Śaṅkara, good to his devotees, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "sānandamānandavane vasantamānandakandaṃ hatapāpavṛndam",
+          "easy": "sānanda-mānanda-vane vasanta-mānanda-kandaṃ hata-pāpa-vṛndam",
+          "words": [
+            {
+              "form": "sānandam",
+              "parts": [
+                "sa",
+                "ānandam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "with joy",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandavane",
+              "parts": [
+                "ānanda",
+                "vane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the Forest of Joy",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandakandam",
+              "parts": [
+                "ānanda",
+                "kandam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the root of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "hatapāpavṛndam",
+              "parts": [
+                "hata",
+                "pāpa",
+                "vṛndam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "who has destroyed heaps of wrongs",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vārāṇasīnāthamanāthanāthaṃ śrīviśvanāthaṃ śaraṇaṃ prapadye",
+          "easy": "vārāṇasī-nātha-manātha-nāthaṃ śrīviśva-nāthaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "vārāṇasīnātham",
+              "parts": [
+                "vārāṇasī",
+                "nātham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lord of Vārāṇasī",
+              "confidence": "high"
+            },
+            {
+              "form": "anāthanātham",
+              "parts": [
+                "anātha",
+                "nātham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lord of those who have no lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīviśvanātham",
+              "parts": [
+                "śrī",
+                "viśva",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śrī Viśvanātha",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "for shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I go",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He lives in joy in the Forest of Joy. He is the root of joy, and he has destroyed heaps of wrongs. He is the lord of Vārāṇasī and the lord of those who have no lord. To Śrī Viśvanātha I go for shelter.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "ilāpure ramyaviśālake’sminsamullasantaṃ ca jagadvareṇyam",
+          "easy": "ilā-pure ramya-viśālake-’sminsa-mullasantaṃ ca jagad-vareṇyam",
+          "words": [
+            {
+              "form": "ilāpure",
+              "parts": [
+                "ilā",
+                "pure"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in Ilāpura",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyaviśālake",
+              "parts": [
+                "ramya",
+                "viśālake"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lovely and wide",
+              "confidence": "high"
+            },
+            {
+              "form": "asmin",
+              "parts": [
+                "asmin"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "in this",
+              "confidence": "high"
+            },
+            {
+              "form": "samullasantam",
+              "parts": [
+                "samullasantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "shining",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadvareṇyam",
+              "parts": [
+                "jagat",
+                "vareṇyam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "meaning": "whom the world should choose",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "elāpurīramyaśivālaye’sminsamullasantaṃ trijagadvareṇyam",
+              "source": "Śaṅkara's Works, Vani Vilas edition",
+              "note": "\"in this lovely Śiva temple of Elāpurī, whom the three worlds should choose\""
+            }
+          ]
+        },
+        {
+          "printed": "nityaṃ mahodāratarasvabhāvaṃ ghṛṣṇeśvarākhyaṃ śaraṇaṃ prapadye",
+          "easy": "nityaṃ maho-dāratara-svabhāvaṃ ghṛṣṇeśva-rākhyaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "mahodāratarasvabhāvam",
+              "parts": [
+                "mahā",
+                "udāratara",
+                "svabhāvam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "whose nature is most generous",
+              "confidence": "high"
+            },
+            {
+              "form": "ghṛṣṇeśvarākhyam",
+              "parts": [
+                "ghṛṣṇa",
+                "īśvara",
+                "ākhyam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e",
+                "a + ā becomes ā"
+              ],
+              "join": "m before gh becomes ṃ",
+              "meaning": "called Ghṛṣṇeśvara",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "for shelter",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I go",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He shines in this lovely, wide place Ilāpura, the one whom the world should choose. His nature is always most generous. To him, called Ghṛṣṇeśvara, I go for shelter.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "jyotirlinga-hymn-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "jyotirmayadvādaśaliṅgakānāṃ śivātmanāṃ proktamidaṃ krameṇa",
+          "easy": "jyotirmaya-dvādaśa-liṅgakānāṃ śivātmanāṃ proktamidaṃ krameṇa",
+          "words": [
+            {
+              "form": "jyotirmayadvādaśaliṅgakānām",
+              "parts": [
+                "jyotirmaya",
+                "dvādaśa",
+                "liṅgakānām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the twelve liṅgas made of light",
+              "confidence": "high"
+            },
+            {
+              "form": "śivātmanām",
+              "parts": [
+                "śiva",
+                "ātmanām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "whose self is Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "proktam",
+              "parts": [
+                "proktam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "told",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "krameṇa",
+              "parts": [
+                "krameṇa"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "in order",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "stotraṃ paṭhitvā manujo’tibhaktyā phalaṃ tadālokya nijaṃ bhajecca",
+          "easy": "stotraṃ paṭhitvā manujo-’tibhaktyā phalaṃ tadālokya nijaṃ bhajecca",
+          "words": [
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhitvā",
+              "parts": [
+                "paṭhitvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having recited",
+              "confidence": "high"
+            },
+            {
+              "form": "manujaḥ",
+              "parts": [
+                "manujaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "atibhaktyā",
+              "parts": [
+                "atibhaktyā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "with deep devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "phalam",
+              "parts": [
+                "phalam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "tadālokya",
+              "parts": [
+                "tat",
+                "ālokya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "from seeing them",
+              "confidence": "medium",
+              "note": "The words are hard to divide. We follow the general sense, \"the fruit of seeing them\"."
+            },
+            {
+              "form": "nijam",
+              "parts": [
+                "nijam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "one's own",
+              "confidence": "medium",
+              "note": "The printed copy has \"tadālokyaniśaṃ\". We read tadālokya nijaṃ, as the metre needs. Please check it."
+            },
+            {
+              "form": "bhajet",
+              "parts": [
+                "bhajet"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "may gain",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                6
+              ],
+              "join": "t before c becomes c",
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This hymn of the twelve liṅgas made of light, which are Śiva himself, has been told in order. Whoever recites it with deep devotion gains the fruit of seeing them, and should always worship them.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
