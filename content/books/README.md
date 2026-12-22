@@ -1,0 +1,30 @@
+# Long books
+
+For works of hundreds of chapters. They are not part of the app's first download: a chapter is loaded when it is opened, and kept on the device from then on. A short text belongs in `content/texts`, where every verse can have word breaks and meanings.
+
+## Files
+
+- `<book>/book.json`: title, source, licence, edition, gaps and the list of chapters. The fields are in `content/books.types.ts`.
+- `<book>/<division>/<chapter>.txt`: the text of one chapter. The names of the folder and the file are part of the address, `#/book/<book>/<division>/<chapter>/<verse>`, so they must not change.
+
+## A chapter
+
+One block for each verse, with a blank line between blocks:
+
+    12
+    @ yudhiṣṭhira uvāca
+    pauṣasya kṛṣṇapakṣe tu kiṃ nāmaikādaśī bhavet
+    kiṃ nāma ko vidhistasyā etadvistarato vada
+
+    > iti śrīpādme mahāpurāṇe
+
+- The first row is the printed number, such as `12`, `12-13` or `12a`. Leave it out if there is none.
+- `@` is who speaks. `>` is prose, such as a closing line.
+- `~ doha` names the kind of verse. `~ shloka sa` also gives its language, where it is not the book's own. A Sanskrit block is in Roman spelling in every book.
+- Each other row is a half verse, in the app's Roman spelling (see `app/lib/sanskrit.ts`): no bars and no digits.
+
+`tools/books/pack.ts` packs the chapters into files of about 200 KB when the app is built. Nothing else has to change for a new book.
+
+A book in another language names it in `book.json` with `language` and `script`. Its lines are then kept exactly as written, in its own letters, and shown without the Sanskrit reading marks.
+
+Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.

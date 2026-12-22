@@ -1,6 +1,9 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vitest/config'
+import { packBooks } from './tools/books/pack.ts'
 import { splitNames } from './tools/split-names.ts'
+
+packBooks()
 
 // The site is served from a subfolder on GitHub Pages, so every address depends on this.
 const base = '/shloka-path/'
@@ -16,9 +19,11 @@ export default defineConfig({
     assetsInlineLimit: 0,
     rolldownOptions: {
       output: {
-        // tools/build-sw.mjs knows the translations by this name.
+        // tools/build-sw.mjs knows the translations and the long books by these names.
         assetFileNames: ({ originalFileNames: [file = ''] }) => {
           const [, language, text] = /content\/meanings\/(\w+)\/([\w-]+)\.json$/.exec(file) ?? []
+          const [, book, part] = /app\/books\/packed\/([\w-]+)\/([\w-]+)\.json$/.exec(file) ?? []
+          if (book) return `assets/book-${book}-${part}-[hash][extname]`
           return language ? `assets/meanings-${language}-${text}-[hash][extname]` : 'assets/[name]-[hash][extname]'
         },
       },
