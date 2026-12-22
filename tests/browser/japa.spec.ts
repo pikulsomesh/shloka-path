@@ -31,6 +31,18 @@ test('each tap counts once, and the count is kept when the app closes', async ({
   await expect(page.getByRole('link', { name: 'Continue from 4' })).toBeVisible()
 })
 
+test('a held key counts once, and a click from a screen reader counts', async ({ page }) => {
+  await page.goto('./#/japa/count')
+  await tap(page).focus()
+  for (const key of ['Space', 'Enter']) {
+    for (let i = 0; i < 4; i++) await page.keyboard.down(key) // Repeats, as when it is held.
+    await page.keyboard.up(key)
+  }
+  await expect(count(page)).toHaveText('2')
+  await tap(page).evaluate((button: HTMLButtonElement) => button.click())
+  await expect(count(page)).toHaveText('3')
+})
+
 test('a finished round is saved, shown, and counts as practice', async ({ page }) => {
   await withCounts(page, { 'vsn-names-7/58': 107 })
   await page.goto('./#/japa/count')

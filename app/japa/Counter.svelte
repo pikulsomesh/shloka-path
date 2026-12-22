@@ -28,16 +28,24 @@
     add()
   }
 
-  // From a keyboard or a screen reader.
-  function onclick() {
-    if (!touched) add()
+  /** What is left is a click from a screen reader or another aid, which comes without a touch. */
+  function onclick(event: MouseEvent) {
+    if (event.detail === 0 || !touched) add()
     touched = false
   }
 
-  /** A key that is held down counts once. */
+  const isPress = ({ key }: KeyboardEvent) => key === ' ' || key === 'Enter'
+
+  // Counts as the key goes down, once however long it is held. The browser can drop its own click when a touch comes just before.
   function onkeydown(event: KeyboardEvent) {
-    touched = false
-    if (event.repeat) event.preventDefault()
+    if (!isPress(event)) return
+    event.preventDefault()
+    if (!event.repeat) add()
+  }
+
+  /** Some browsers make a click for the space bar here, even so. */
+  function onkeyup(event: KeyboardEvent) {
+    if (isPress(event)) event.preventDefault()
   }
 
   onMount(() => {
@@ -58,7 +66,7 @@
 
   <div class="area">
     <!-- The whole area counts. The button lies over the text, so there is nothing else to hit. -->
-    <button type="button" class="tap" aria-label="Count one" aria-describedby="japa-count" {onpointerdown} {onclick} {onkeydown} oncontextmenu={(event) => event.preventDefault()}></button>
+    <button type="button" class="tap" aria-label="Count one" aria-describedby="japa-count" {onpointerdown} {onclick} {onkeydown} {onkeyup} oncontextmenu={(event) => event.preventDefault()}></button>
     <div class="text">
       <ItemText {item} />
       {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
