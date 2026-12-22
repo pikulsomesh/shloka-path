@@ -29,6 +29,11 @@
   word breaks and meanings.
 </p>
 
+<p>
+  The customs and stories in the <a href="#/ekadashi-day">Ekadashi guide</a> are retold from the books and pages that it
+  names, above all P. V. Kane’s <cite>History of Dharmaśāstra</cite> and N. A. Deshpande’s translation of the Padma Purāṇa.
+</p>
+
 <h2>This app</h2>
 <p>
   The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0.
