@@ -75,6 +75,7 @@ test('difficult words come back the next day, then three days later', async ({ p
   await page.clock.setFixedTime(new Date('2026-12-22T09:00:00'))
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
   await expect(page.getByTestId('review-word')).toHaveText('viṣṇur-vaṣaṭ-kāro')
+  await expect(page.locator('main strong')).toHaveText('viṣṇurvaṣaṭkāro')
   await noSideways(page)
   await rate(page, 'Easy')
   await expect(page.getByText('That is every word due today.')).toBeVisible()

@@ -18,9 +18,9 @@ def to_slp1(text):
     """Devanagari, Kannada or Roman with marks, to SLP1, where one sound is one letter."""
     if re.search("[\u0900-\u097f]", text):
         # The listening model sometimes writes one vowel sign twice, or leaves ञ or ङ without its stop mark.
-        # Neither can be a sound of its own in Sanskrit, so they are slips in writing, not in the chanting.
+        # Neither is a sound of its own in Sanskrit (ज्ञ is, and is left alone), so they are slips in writing, not in the chanting.
         text = re.sub("([\u093e-\u094d])\\1+", r"\1", text)
-        text = re.sub("([ङञ])(?=\\s|$)", "\\1\u094d", text)
+        text = re.sub("(?<!\u094d)([ङञ])(?![\u093e-\u094d])", "\\1\u094d", text)
         scheme = sanscript.DEVANAGARI
     elif re.search("[\u0c80-\u0cff]", text):
         scheme = sanscript.KANNADA

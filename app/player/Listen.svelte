@@ -161,7 +161,7 @@
 
 <style>
   .page { display: grid; gap: 2rem; margin-top: 1.25rem; }
-  .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: 0.75rem; }
+  .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: var(--edge); }
   .where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0; }
   .where span { color: var(--muted); }
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
@@ -175,7 +175,7 @@
     min-height: 3.25rem;
     margin-top: 0.75rem;
     border: 1px solid var(--accent);
-    border-radius: 0.5rem;
+    border-radius: 1.65rem;
     font-weight: 600;
     text-decoration: none;
   }

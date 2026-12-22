@@ -19,6 +19,7 @@ class Screen(unittest.TestCase):
     def test_slips_in_writing_are_not_mistakes(self):
         self.assertEqual(normalise("धर्म गुब््धर्मकृृद्धर्मी"), normalise("dharmagubdharmakṛddharmī"))
         self.assertEqual(normalise("किञ जपन्"), normalise("kiṃ japan"))
+        self.assertEqual(normalise("क्षेत्रज्ञ एव"), normalise("kṣetrajña eva"))
 
     def test_an_extra_vowel_still_fails(self):
         self.assertEqual(compare("sthāvarasthāṇuḥ pramāṇaṃ", "स्थावर सथाणुः प्रमाणं")["problems"][-1], "syllables")

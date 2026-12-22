@@ -1,0 +1,48 @@
+rules_version = '2';
+
+// Each person can read and write only their own progress. Nothing else exists in this database.
+//   users/{uid}                 settings and the time progress was last cleared
+//   users/{uid}/history/{day}   that day's practice, one entry per attempt
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+
+      allow get, delete: if isOwner();
+      // clearedAt never goes back, so that an old device cannot bring cleared progress back.
+      allow create: if isOwner() && validAccount(request.resource.data);
+      allow update: if isOwner() && validAccount(request.resource.data)
+        && request.resource.data.clearedAt >= resource.data.clearedAt;
+
+      match /history/{day} {
+        allow read, delete: if isOwner();
+        // A device that is still signed in after the account was deleted cannot recreate its data.
+        allow create, update: if isOwner()
+          && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && validDay(request.resource.data)
+          && existsAfter(/databases/$(database)/documents/users/$(uid));
+      }
+    }
+
+    // Only these fields are accepted, so a name or email address cannot be added beside them.
+    function validAccount(data) {
+      return data.keys().hasOnly(['schema', 'clearedAt', 'settings', 'updatedAt'])
+        && data.keys().hasAll(['schema', 'clearedAt', 'settings', 'updatedAt'])
+        && data.schema is int && data.schema >= 1
+        && data.clearedAt is int && data.clearedAt >= 0
+        // A clearing time in the future would throw away everything practised until then.
+        && data.clearedAt <= request.time.toMillis() + 300000
+        && data.settings is map && data.settings.size() <= 100
+        && data.updatedAt == request.time;
+    }
+
+    function validDay(data) {
+      return data.keys().hasOnly(['attempts', 'updatedAt'])
+        && data.keys().hasAll(['attempts', 'updatedAt'])
+        && data.attempts is map && data.attempts.size() <= 5000
+        && data.updatedAt == request.time;
+    }
+  }
+}

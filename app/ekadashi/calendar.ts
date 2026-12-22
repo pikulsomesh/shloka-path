@@ -3,11 +3,16 @@ import dates from '../../content/ekadashi/dallas.json'
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
 
+/** From and to, as local time in Dallas: YYYY-MM-DDTHH:MM. */
+export type Window = [from: string, to: string]
+
 export interface Ekadashi {
   name: string
   /** Days are written YYYY-MM-DD. The Smarta day is never the later one. */
   smarta: string
   vaishnava: string
+  /** When to break the fast, on the day after it. */
+  breakFast: { smarta: Window; vaishnava: Window }
   reason?: Reason
   /** The choice of day rests on a few minutes. */
   close?: boolean
@@ -30,6 +35,19 @@ export function today(now = new Date()): string {
   return `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`
 }
 
+/** One tradition's time to break a fast. */
+export interface Ending {
+  tradition: 'smarta' | 'vaishnava'
+  window: Window
+}
+
+export const endingsOf = ({ breakFast }: Ekadashi): Ending[] =>
+  (['smarta', 'vaishnava'] as const).map((tradition) => ({ tradition, window: breakFast[tradition] }))
+
+/** The fasts that are broken on a day. */
+export const breaksOn = (day: string, dates = allDates): Ending[] =>
+  dates.flatMap(endingsOf).filter(({ window }) => window[0].startsWith(day))
+
 /** Ekadashis that are not over yet, soonest first. */
 export const upcoming = (day: string, dates = allDates): Ekadashi[] => dates.filter((date) => date.vaishnava >= day)
 
@@ -45,6 +63,13 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
     ...(style === 'short' && { year: 'numeric' }),
   })
 
+/** "7:29 AM to 10:54 AM", with "Tue, Jan 19, " in front when asked. */
+export function writeWindow([from, to]: Window, dated = false): string {
+  const time = (at: string) =>
+    new Date(`${at}Z`).toLocaleTimeString('en-US', { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
+  return `${dated ? `${writeDate(from.slice(0, 10), 'short').replace(/, \d+$/, '')}, ` : ''}${time(from)} to ${time(to)}`
+}
+
 /** True from the day before the first day to the end of the last. */
 export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 1
 
@@ -54,4 +79,10 @@ export function whenIs(date: Ekadashi, day: string): string {
   if (away < 0) return 'today for Vaishnavas'
   if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
   return away === 1 ? 'tomorrow' : `in ${away} days`
+}
+
+/** True on an Ekadashi and the day before, when the full reading is the main thing on Today. */
+export function readingLeads(day = today()): boolean {
+  const next = upcoming(day)[0]
+  return next !== undefined && isSoon(next, day)
 }
