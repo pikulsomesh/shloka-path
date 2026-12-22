@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31. Pull request 34 has merged since.
+Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31. Pull requests 34 and 37 have merged since.
 
 ## Live
 
@@ -11,14 +11,15 @@ Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is
 - **Ekadashi (M2):** dates and fast-breaking times for any city, a guide for the day, and the full reading on one page.
 - **Practise (M4):** four steps for each verse, reviews, learning by heart, sounds and rhythm, and a japa counter.
 - **Review (M2):** a page for approving or correcting breaks and audio. It lists 2,279 word breaks in 540 verses, and none is answered yet.
-- **Audio (M3), since pull request 34:** a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over, and the other texts have no chanting yet.
+- **Audio (M3), since pull request 34:** a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over.
 - **Also since pull request 34:** a sign-in button on every page, and the birth star.
+- **Since pull request 37:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
 - **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
 ## Next
 
-- **This release:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
-- **The release after that:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
+- **This release:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, downloads as PDF or e-book, and chanting for Lalitā, two Gītā chapters, the Veṅkaṭeśa hymns and the daily prayers.
+- **The release after that:** a Library page for all books, about 86 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, and a voice that chants on the device.
 - **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
 
 ## Unreviewed

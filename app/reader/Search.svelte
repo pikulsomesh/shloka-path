@@ -80,6 +80,7 @@
 
 <script lang="ts">
   import { takeAsked } from './ask'
+  import { untrack } from 'svelte'
   import { find, type Found, type PlaceHit } from './find'
   import { search, type Hit } from './search'
   import { t } from '../lib/labels'
@@ -99,7 +100,8 @@
   })
 
   $effect(() => {
-    if (typed && !address) void fetchLibrary()
+    // Only typing asks for it. Otherwise a failure would ask again at once, without end.
+    if (typed && !address) untrack(() => void fetchLibrary())
   })
   $effect(() => {
     if (!typed || whole) return
