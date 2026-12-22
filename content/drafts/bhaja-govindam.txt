@@ -1,12 +1,12 @@
-# Bhaja Govindam (Mohamudgara), with the numbers of the common 33-verse text. The format is described in tools/draft-passage.ts.
+# Bhaja Govindam (Mohamudgara), 31 verses as in the scanned second part of Śaṅkara's collected hymns. The format is described in tools/draft-passage.ts.
 bhaja-govindam | hymn | Bhaja Govindam
 
 1
 metre: matrasamaka
-metre note: The line “bhaja govindaṃ” ends with a quarter of 14 beats instead of 16.
+metre note: The first line ends with a quarter of 14 beats instead of 16.
 meaning: Worship Govinda, worship Govinda, worship Govinda, you foolish mind! When the appointed time has come near, the rule of grammar "ḍukṛñ karaṇe" will certainly not save you.
-bhaja govindaṃ bhaja govindaṃ govindaṃ bhaja mūḍha-mate
-bhaja worship ; govindam Govinda ; bhaja worship ; govindam Govinda ; govindam Govinda ; bhaja worship ; mūḍha+mate O you of foolish mind
+bhaja govindaṃ bhaja govindaṃ bhaja govindaṃ mūḍha-mate
+bhaja worship ; govindam Govinda ; bhaja worship ; govindam Govinda ; bhaja worship ; govindam Govinda ; mūḍha+mate O you of foolish mind
 samprāpte sannihite kāle nahi nahi rakṣati ḍukṛñ-karaṇe
 samprāpte when it has come ; sannihite close by ; kāle the time, of death ; nahi not ; nahi not ; rakṣati protects ; ḍukṛñ+karaṇe?? the grammar rule for the root kṛ, to do
 ! ḍukṛñkaraṇe note: These are the words of an entry in Pāṇini's list of roots, "ḍukṛñ, in the sense of doing". They are quoted as a sample of dry grammar, so they are not an ordinary compound.
@@ -37,11 +37,12 @@ viddhi know ; vyādhi+abhimāna+grastam gripped by disease and conceit ; lokam t
 
 5
 metre: matrasamaka
-meaning: As long as you are able to earn money, your own family is attached to you. Later, when you live on in a worn-out body, no one at home even asks for news of you.
+meaning: As long as you are busy earning money, your own family is attached to you. Later, when you live on in a worn-out body, no one at home even asks for news of you.
 yāvad-vitto-pārjana-saktas-tāvan-nija-parivāro raktaḥ
 yāvat as long as ; vitta+upārjana+saktaḥ busy with earning money ; tāvat so long ; nija+parivāraḥ your own family ; raktaḥ attached
 paścāj-jīvati jarjara-dehe vārtāṃ ko’pi na pṛcchati gehe
 paścāt afterwards ; jīvati when one lives ; jarjara+dehe in a worn-out body ; vārtām news ; kaḥ anyone ; api at all ; na not ; pṛcchati asks for ; gehe in the house
+! vārtām note: The printed page has vārtā. The sentence needs the object, vārtām, so we take it as a dot lost in print.
 ! jīvati note: It can be read as "he lives" or as "when he is living", which goes with the body named after it.
 ! jīvati other: He lives on in a worn-out body.
 
@@ -65,11 +66,12 @@ vṛddhaḥ an old person ; tāvat meanwhile ; cintā+saktaḥ attached to worry
 
 8
 metre: matrasamaka
-meaning: Who is your wife? Who is your son? This round of birth and death is very strange. Whose are you, who are you, and where have you come from? Think about that truth here, brother.
+meaning: Who is your wife? Who is your son? This round of birth and death is very strange. Whose are you, who are you, and where have you come from? You have lost your way: think about the truth, about what this is.
 kā te kāntā kaste putraḥ saṃsāro-’yama-tīva vicitraḥ
 kā who ; te your ; kāntā beloved wife ; kaḥ who ; te your ; putraḥ son ; saṃsāraḥ the round of birth and death ; ayam this ; atīva very ; vicitraḥ strange
-kasya tvaṃ kaḥ kuta āyātas-tattvaṃ cintaya tadiha bhrātaḥ
-kasya whose ; tvam you ; kaḥ who ; kutaḥ from where ; āyātaḥ come ; tattvam the truth ; cintaya think over ; tat that ; iha here ; bhrātaḥ O brother
+kasya tvaṃ kaḥ kuta āyātas-tattvaṃ cintaya yadidaṃ bhrāntaḥ
+kasya whose ; tvam you ; kaḥ who ; kutaḥ from where ; āyātaḥ come ; tattvam the truth ; cintaya think over ; yat what ; idam this is ; bhrāntaḥ? you who have lost your way
+! bhrāntaḥ note: Taken with "you" of the line before. Other copies have tadiha bhrātaḥ, "that, here, brother".
 
 9
 metre: matrasamaka
@@ -103,15 +105,6 @@ dina+yāminyau day and night ; sāyam evening ; prātaḥ morning ; śiśira+vas
 kālaḥ krīḍati gaccha-tyāyus-tadapi na muñca-tyāśā-vāyuḥ
 kālaḥ time ; krīḍati plays ; gacchati goes ; āyuḥ life ; tat that ; api even so ; na not ; muñcati lets go ; āśā+vāyuḥ the wind of hope
 
-12a
-metre: matrasamaka
-meaning: Through this bouquet of twelve verses the whole teaching was given to a grammarian by the revered Śaṅkara, full of learning.
-dvādaśa-mañja-rikābhi-raśeṣaḥ kathito vaiyāka-raṇasyaiṣaḥ
-dvādaśa+mañjarikābhiḥ through a bouquet of twelve verses ; aśeṣaḥ the whole ; kathitaḥ told ; vaiyākaraṇasya to a grammarian ; eṣaḥ this
-upadeśo-’bhūdvidyā-nipuṇaiḥ śrīmac-chaṅkara-bhagavac-charaṇaiḥ
-upadeśaḥ teaching ; abhūt was ; vidyā+nipuṇaiḥ skilled in knowledge ; śrīmat+śaṅkara+bhagavat+śaraṇaiḥ? by the revered master Śaṅkara
-! śrīmacchaṅkarabhagavaccharaṇaiḥ note: The ending śaraṇaiḥ, "refuges", is used here as a title of respect. Some copies have caraṇaiḥ, "feet", which is the usual title.
-
 13
 metre: matrasamaka
 meaning: Why this worry about wife and wealth, you restless one? Is there no one who guides you? In the three worlds only the company of good people is the boat for crossing the ocean of becoming.
@@ -125,8 +118,8 @@ metre: matrasamaka
 meaning: One has matted hair, one has a shaven head, one has plucked out the hair, one dresses in many ways in ochre robes. The fool sees and yet does not see. All these costumes are for the sake of the belly.
 jaṭilo muṇḍī luñchita-keśaḥ kāṣā-yāmbara-bahu-kṛta-veṣaḥ
 jaṭilaḥ one with matted hair ; muṇḍī one with a shaven head ; luñchita+keśaḥ one whose hair is plucked out ; kāṣāya+ambara+bahu+kṛta+veṣaḥ one who dresses in many ways in ochre robes
-paśyan-napi ca na paśyati mūḍha udara-nimittaṃ bahu-kṛta-veṣaḥ
-paśyan seeing ; api even ; ca and ; na not ; paśyati sees ; mūḍhaḥ the fool ; udara+nimittam for the sake of the belly ; bahu+kṛta+veṣaḥ one who puts on many costumes
+paśyan-napi ca na paśyati mūḍho hyudara-nimittaṃ bahu-kṛta-veṣaḥ
+paśyan seeing ; api even ; ca and ; na not ; paśyati sees ; mūḍhaḥ the fool ; hi indeed ; udara+nimittam for the sake of the belly ; bahu+kṛta+veṣaḥ one who puts on many costumes
 
 15
 metre: matrasamaka
@@ -189,8 +182,8 @@ iha here ; saṃsāre in the round of birth and death ; bahu+dustāre very hard 
 22
 metre: matrasamaka
 meaning: The yogi wears a patched cloth made of rags from the road, walks a path beyond merit and sin, and has joined the mind to yoga. The yogi delights like a child or like one who is mad.
-rathyā-carpaṭa-viracita-kanthaḥ puṇyā-puṇya-vivarjita-panthaḥ
-rathyā+carpaṭa+viracita+kanthaḥ one whose patched cloth is made of rags from the road ; puṇya+apuṇya+vivarjita+panthaḥ one whose path is free of merit and sin
+rathyā-karpaṭa-viracita-kanthaḥ puṇyā-puṇya-vivarjita-panthaḥ
+rathyā+karpaṭa+viracita+kanthaḥ one whose patched cloth is made of rags from the road ; puṇya+apuṇya+vivarjita+panthaḥ one whose path is free of merit and sin
 yogī yoga-niyojita-citto ramate bālonmatta-vadeva
 yogī the yogi ; yoga+niyojita+cittaḥ one whose mind is joined to yoga ; ramate delights ; bāla+unmatta+vat like a child or a mad person ; eva just
 
@@ -205,19 +198,19 @@ iti like this ; paribhāvaya reflect ; sarvam everything ; asāram without subst
 
 24
 metre: matrasamaka
-meaning: In you, in me and everywhere else there is one Viṣṇu. You are impatient, and your anger at me is useless. Be even-minded everywhere if you wish to reach the state of Viṣṇu soon.
+meaning: In you, in me and everywhere else there is one Viṣṇu. You are impatient, and your anger at me is useless. See the self in everyone, and everywhere let go of the thought that divides.
 tvayi mayi cānyatraiko viṣṇur-vyarthaṃ kupyasi mayya-sahiṣṇuḥ
 tvayi in you ; mayi in me ; ca and ; anyatra elsewhere ; ekaḥ one ; viṣṇuḥ Viṣṇu ; vyartham uselessly ; kupyasi you are angry ; mayi with me ; asahiṣṇuḥ impatient
-bhava sama-cittaḥ sarvatra tvaṃ vāñcha-syacirād-yadi viṣṇutvam
-bhava be ; sama+cittaḥ even-minded ; sarvatra everywhere ; tvam you ; vāñchasi you wish ; acirāt soon ; yadi if ; viṣṇutvam the state of Viṣṇu
+sarvasmin-napi paśyātmānaṃ sarva-trotsṛja bheda-jñānam
+sarvasmin in everyone ; api indeed ; paśya see ; ātmānam the self ; sarvatra everywhere ; utsṛja let go ; bheda+jñānam the knowledge that divides
 
 25
 metre: matrasamaka
-meaning: Do not strive for war or for peace with an enemy, a friend, a son or a kinsman. See the self in everyone, and everywhere let go of the ignorance that divides.
+meaning: Do not strive for war or for peace with an enemy, a friend, a son or a kinsman. Be even-minded everywhere if you wish to reach the state of Viṣṇu soon.
 śatrau mitre putre bandhau mā kuru yatnaṃ vigraha-sandhau
 śatrau with an enemy ; mitre with a friend ; putre with a son ; bandhau with a kinsman ; mā do not ; kuru make ; yatnam an effort ; vigraha+sandhau for war or peace
-sarvasmin-napi paśyātmānaṃ sarva-trotsṛja bhedā-jñānam
-sarvasmin in everyone ; api indeed ; paśya see ; ātmānam the self ; sarvatra everywhere ; utsṛja let go ; bheda+ajñānam the ignorance that divides
+bhava sama-cittaḥ sarvatra tvaṃ vāñcha-syacirād-yadi viṣṇutvam
+bhava be ; sama+cittaḥ even-minded ; sarvatra everywhere ; tvam you ; vāñchasi you wish ; acirāt soon ; yadi if ; viṣṇutvam the state of Viṣṇu
 
 26
 metre: matrasamaka
@@ -261,28 +254,8 @@ jāpya+sameta+samādhi+vidhānam the practice of stillness together with repeate
 
 31
 metre: matrasamaka
-meaning: Wholly devoted to the lotus feet of the teacher, be free soon from the round of birth and death. By restraining the senses and the mind in this way, you will see the God who lives in your own heart.
+meaning: Wholly devoted to the lotus feet of the teacher, be free soon from the round of birth and death. By the very act of restraining the senses and the mind, you will see the God who lives in your own heart.
 guru-cara-ṇāmbuja-nirbhara-bhaktaḥ saṃsārā-dacirād-bhava muktaḥ
 guru+caraṇa+ambuja+nirbhara+bhaktaḥ wholly devoted to the lotus feet of the teacher ; saṃsārāt from the round of birth and death ; acirāt soon ; bhava be ; muktaḥ free
-sendriya-mānasa-niyamā-devaṃ drakṣyasi nija-hṛdaya-sthaṃ devam
-sa+indriya+mānasa+niyamāt by restraining the mind together with the senses ; evam in this way ; drakṣyasi you will see ; nija+hṛdaya+stham who is in your own heart ; devam the God
-
-32
-metre: matrasamaka
-metre note: The first line is one beat short as spelled. It is regular when ḍukṛñ is said as ḍukriñ.
-meaning: So a certain foolish grammarian, busy studying "ḍukṛñ karaṇe", was awakened by the revered students of Śaṅkara, and his understanding was made clean.
-mūḍhaḥ kaścana vaiyā-karaṇo ḍukṛñ-karaṇā-dhyayana-dhurīṇaḥ
-mūḍhaḥ foolish ; kaścana a certain ; vaiyākaraṇaḥ grammarian ; ḍukṛñ+karaṇa+adhyayana+dhurīṇaḥ? burdened with the study of ḍukṛñ karaṇe
-śrīmac-chaṅkara-bhagavac-chiṣyair-bodhita āsīc-chodhita-karaṇaḥ
-śrīmat+śaṅkara+bhagavat+śiṣyaiḥ by the students of the revered Śaṅkara ; bodhitaḥ awakened ; āsīt was ; śodhita+karaṇaḥ? one whose instrument, the mind, was cleaned
-! ḍukṛñkaraṇādhyayanadhurīṇaḥ note: Dhurīṇa means "fit for the yoke", so also "foremost in". The copies differ in how they spell this word.
-! śodhitakaraṇaḥ note: The saved copy is misspelt here (āsicchodhitakaraṇaḥ). We read āsīt and śodhitakaraṇaḥ.
-
-33
-metre: matrasamaka
-metre note: The line “bhaja govindaṃ” ends with a quarter of 14 beats instead of 16.
-meaning: Worship Govinda, worship Govinda, worship Govinda, you foolish mind! Apart from remembering his name we see no other way to cross the ocean of becoming.
-bhaja govindaṃ bhaja govindaṃ govindaṃ bhaja mūḍha-mate
-bhaja worship ; govindam Govinda ; bhaja worship ; govindam Govinda ; govindam Govinda ; bhaja worship ; mūḍha+mate O you of foolish mind
-nāma-smaraṇā-danya-mupāyaṃ nahi paśyāmo bhava-taraṇe
-nāma+smaraṇāt than remembering the name ; anyam other ; upāyam a way ; nahi not ; paśyāmaḥ we see ; bhava+taraṇe for crossing the ocean of becoming
+sendriya-mānasa-niyamā-deva drakṣyasi nija-hṛdaya-sthaṃ devam
+sa+indriya+mānasa+niyamāt by restraining the mind together with the senses ; eva alone ; drakṣyasi you will see ; nija+hṛdaya+stham who is in your own heart ; devam the God

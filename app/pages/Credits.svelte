@@ -51,10 +51,11 @@
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
 </p>
 <p>
-  The Āditya Hṛdayam, Śiva Sahasranāma, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram are from
-  Sanskrit Wikisource, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected
-  misprints, compared the wording with scanned printed books, and added the word breaks and meanings. The Śiva Sahasranāma is
-  the version in the Mahābhārata.
+  The Āditya Hṛdayam, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram are from Sanskrit Wikisource,
+  shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Śiva Sahasranāma is the version in
+  the Mahābhārata, from the <a href="https://github.com/sarit/SARIT-corpus">SARIT</a> text by Shrinivasa Varakhedi, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We corrected misprints, compared the wording with
+  scanned printed books, and added the word breaks and meanings.
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-daily-hymns.md">Every important difference is listed</a>.
 </p>
 <p>
