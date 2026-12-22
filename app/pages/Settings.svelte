@@ -5,11 +5,16 @@
   /** Panels from here on grow after the page has opened, so nothing that can be tapped stands below them. */
   const GROWS = 90
   const panels = inOrder(settingsPanels)
-  const steady = panels.filter((panel) => orderOf(panel) < GROWS)
+  /** For somebody who has just arrived, above the choices. */
+  const first = panels.filter((panel) => orderOf(panel) < 0)
+  const steady = panels.filter((panel) => orderOf(panel) >= 0 && orderOf(panel) < GROWS)
   const growing = panels.filter((panel) => orderOf(panel) >= GROWS)
 </script>
 
 <h1>Settings</h1>
+{#each first as { component: Panel }, i (i)}
+  <Panel />
+{/each}
 <DisplayOptions />
 <p>These choices are kept on this device, and on your other devices if you turn on sync.</p>
 {#each steady as { component: Panel }, i (i)}

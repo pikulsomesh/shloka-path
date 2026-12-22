@@ -4,8 +4,7 @@
   import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
   import LanguageTag from '../lib/LanguageTag.svelte'
-  import Shelf from '../lib/Shelf.svelte'
-  import { noteText } from '../lib/shelves.svelte'
+  import { noteText } from '../library/opened.svelte'
   import TextOptions from '../lib/TextOptions.svelte'
   import { findText, findVerse } from '../lib/text'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -147,7 +146,7 @@
     </section>
 
     <section class="choices" aria-label="Choices">
-      <Shelf folded open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
+      <p><a class="go" href="#/library/for=listen/sound=ready">Choose another book</a></p>
       <div>
         <label class="tick">
           <input type="checkbox" checked={choices.meanings} onchange={(event) => session.showMeanings(event.currentTarget.checked)} />

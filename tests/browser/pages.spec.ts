@@ -106,7 +106,7 @@ test('the list finds a verse, and leads back to the page that was left', async (
 
 test('every book opens where it was left, and Back in the browser leaves the book', async ({ page }) => {
   await page.goto('./#/read')
-  await page.getByRole('list', { name: 'Hymns' }).getByRole('link', { name: 'Madhurāṣṭakam' }).click()
+  await page.getByRole('list', { name: 'Good ones to begin with' }).getByRole('link', { name: 'Madhurāṣṭakam' }).click()
   await next(page).click()
   await next(page).click()
   await expect(page.locator('#madhurashtakam-3')).toBeVisible()

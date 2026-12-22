@@ -3,7 +3,7 @@
   import StartReading from '../ekadashi/StartReading.svelte'
   import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
-  import Shelf from '../lib/Shelf.svelte'
+  import MyBooks from '../library/MyBooks.svelte'
   import { findVerse, textAt, texts, verseTitle } from '../lib/text'
   import { KEY as PLACE, lastPlace } from '../reader/place'
   import Search from '../reader/Search.svelte'
@@ -11,7 +11,7 @@
   import ReadPages from '../reader/ReadPages.svelte'
   import ReadText from './ReadText.svelte'
 
-  /** Nothing for the shelf, "text" and the id of a text, a verse id, or a verse id and a name number. */
+  /** Nothing for the first page, "text" and the id of a text, a verse id, or a verse id and a name number. */
   let { rest }: { rest: string[] } = $props()
 
   const chosen = $derived(textAt(rest))
@@ -40,9 +40,10 @@
     {/if}
   </p>
   <p class="reading"><StartReading outlined /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>
+  <MyBooks mode="read" />
   <Search />
   <MoreLinks on="read" title="More to read" brief />
-  <Shelf href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
+  <p><a class="go" href="#/my-verses">Read your own verse</a></p>
 {/if}
 
 <style>

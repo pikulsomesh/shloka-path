@@ -1,3 +1,4 @@
+import { books as longBooks } from '../books/list'
 import { about as festivals } from '../festivals/about'
 import { hasAbout, loadAbout } from '../about/about'
 import { t } from '../lib/labels'
@@ -48,6 +49,7 @@ export function placesToFind(library?: Library): Place[] {
       ...text, href: own.id === 'prayers' ? '#/prayers' : `#/read/${own.verses[0]!.id}`, text: own.id,
       titles: [...new Set([own.title, own.name])], words: [own.id, own.sections[0]!.name, ...list(textWords[own.id])],
     })),
+    ...longBooks.map(({ id, title, about, href }): Place => ({ ...text, href, titles: both(title), about: t(about), words: [id] })),
     ...pages.map(({ href, title, about, words }): Place => ({ ...page, href, titles: both(title), about: about && t(about), words: list(words) })),
     // The first part of a text opens where the text does.
     ...texts.flatMap((own) =>

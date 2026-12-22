@@ -3,6 +3,7 @@
 //   node tools/labels.ts todo hi > todo.tsv     what is missing: the English, and where it is used
 //   node tools/labels.ts add hi done.tsv        puts translations in, and drops those whose English is gone
 // Columns of the second file: the English, the translation.
+import type { BookInfo } from '../content/books.types.ts'
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
@@ -53,6 +54,11 @@ export function englishLabels(): Map<string, string> {
     const folder = `content/texts/${text}`
     add(`${folder}/text.json`, [json<{ title: string }>(`${folder}/text.json`).title])
     for (const file of readdirSync(folder).filter((name) => name !== 'text.json' && !name.endsWith('.data.json'))) add(folder, [json<{ title: string }>(`${folder}/${file}`).title])
+  }
+  add('content/library.json', Object.values(json<Record<string, { about?: string }>>('content/library.json')).map(({ about }) => about))
+  for (const file of globSync('content/books/*/book.json')) {
+    const { title, about, divisions } = json<BookInfo>(file)
+    add(file, [title, about, ...divisions.flatMap(({ alone }) => [alone?.title, alone?.about])])
   }
   const stories = json<Record<string, { story?: string; custom?: string }>>('content/ekadashi/stories.json')
   add('content/ekadashi/stories.json', Object.entries(stories).flatMap(([name, { story, custom }]) => [name, story, custom]))

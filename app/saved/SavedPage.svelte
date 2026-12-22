@@ -4,6 +4,7 @@
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
+  import { isBookId } from '../library/mine.svelte'
   import KeepButtons from './KeepButtons.svelte'
   import { saved } from './saved.svelte'
   import { findSubject } from './subject'
@@ -15,7 +16,7 @@
   let listed = $state.raw(newestFirst())
 
   function newestFirst() {
-    return Object.entries(saved.all).sort(([, a], [, b]) => b.at - a.at).map(([id]) => id)
+    return Object.entries(saved.all).filter(([id]) => !isBookId(id)).sort(([, a], [, b]) => b.at - a.at).map(([id]) => id)
   }
 
   // Another tab may add to the list while this one is open.
@@ -26,7 +27,7 @@
 </script>
 
 <div class="top">
-  <h1>Favourites and notes</h1>
+  <h1>Saved verses and notes</h1>
   {#if listed.length > 0}<ScriptButton />{/if}
 </div>
 {#if listed.length === 0}
