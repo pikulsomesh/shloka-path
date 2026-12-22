@@ -3,6 +3,7 @@
   import { canChant } from '../device-voice/can-chant'
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
+  import { frame } from '../lib/frame.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
@@ -53,6 +54,10 @@
   const bookLanguage = $derived(index?.language ?? 'sa')
   const inOdia = $derived(bookLanguage === 'or')
   const letters = $derived(odiaLetters[odia.letters])
+  $effect.pre(() => {
+    frame.script = !inOdia
+    return () => (frame.script = true)
+  })
   $effect.pre(() => {
     if (inOdia && odia.letters === 'odia') useScriptFont('odia')
   })

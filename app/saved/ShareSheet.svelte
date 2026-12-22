@@ -2,6 +2,7 @@
   import Choice from '../lib/Choice.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
+  import { isLoaded, loadFailed } from '../meanings/translations.svelte'
   import { drawPicture, toFile } from './picture'
   import { asText, findSubject, toShare } from './subject'
   import { t } from '../lib/labels'
@@ -11,6 +12,8 @@
   const subject = $derived(findSubject(id)!)
   let breaks = $state<'shown' | 'printed'>(settings.view === 'printed' ? 'printed' : 'shown')
   let meaning = $state<'with' | 'without'>('with')
+  /** The meanings in a language just chosen are still on their way. A picture made now would have them in English. */
+  const early = $derived(meaning === 'with' && settings.meanings !== 'en' && !isLoaded() && !loadFailed())
   const share = $derived(toShare(subject, { breaks: breaks === 'shown', meaning: meaning === 'with', script: settings.script }))
 
   let picture = $state.raw<File>()
@@ -23,6 +26,7 @@
     const now = share
     let old = false
     picture = undefined
+    if (early) return
     const canvas = document.createElement('canvas')
     drawPicture(canvas, now)
       .then(() => toFile(canvas, `${id.replaceAll('/', '-')}.png`))

@@ -61,7 +61,7 @@ test('the page fits a narrow phone in Odia', async ({ page }) => {
     { day: '2026-12-01', kind: 'japa', item: 'vsn-dhyana-2-refrain/line-1', beads: 108 },
   ])
   await page.setViewportSize({ width: 320, height: 640 })
-  await page.getByRole('combobox', { name: 'Language', exact: true }).selectOption('or')
+  await page.getByLabel('Change language').selectOption('or')
   await page.goto('./#/progress')
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
   await expect(page.getByRole('heading', { level: 1 })).not.toHaveText('How far you have come')

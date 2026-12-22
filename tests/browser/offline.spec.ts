@@ -344,7 +344,7 @@ test('the font of a chosen script is kept for offline use and through updates, a
   await saved(page)
   expect(fetched()).toEqual([])
   await page.goto(`${site.url}#/settings`)
-  await page.getByLabel('Script', { exact: true }).selectOption({ label: 'Telugu · తెలుగు' })
+  await page.getByLabel('Script', { exact: true }).selectOption({ label: 'తెలుగు · Telugu' })
   await expect.poll(kept).toEqual([expect.stringContaining('tiro-telugu')])
   expect(fetched()).toHaveLength(1)
 

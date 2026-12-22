@@ -56,7 +56,7 @@ test('a lesson waits while the learner looks up a word', async ({ page }) => {
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'trivikramaḥ' })).toBeVisible()
   await page.keyboard.press('Escape')
 
-  await open(page, 'Today')
+  await open(page, 'Home')
   await expect(page.getByText('Next step: say it in pieces.')).toBeVisible()
   await page.getByRole('link', { name: 'Continue: Verse 1' }).click()
   await expect(step).toContainText('In pieces')

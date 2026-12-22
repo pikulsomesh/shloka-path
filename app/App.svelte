@@ -4,6 +4,7 @@
   import LanguageButton from './lib/LanguageButton.svelte'
   import ScriptButton from './lib/ScriptButton.svelte'
   import ThemeButton from './lib/ThemeButton.svelte'
+  import { frame } from './lib/frame.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
   import { fetchVerses } from './lib/chapters'
   import { book, gear } from './lib/icons'
@@ -156,7 +157,7 @@
     </nav>
     <div class="tools">
       <LanguageButton named />
-      <ScriptButton named />
+      {#if frame.script}<ScriptButton named />{/if}
       <ThemeButton />
       <a class="settings" href="#/settings" aria-label="Settings" title="Settings" aria-current={route.page === 'settings' ? 'page' : undefined}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={gear} /></svg>
