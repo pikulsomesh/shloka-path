@@ -1,11 +1,11 @@
 import { dayOf } from './days'
 import { emptyProgress, type Day, type SavedEvent, type SavedProgress } from './format'
-import { dueWords } from './schedule'
+import { dueVerses, dueWords } from './schedule'
 import { linkSettings } from './settings-link.svelte'
 import { openStore, requestPersistence, stamp, type NewEvent, type ProgressStore } from './store'
 import { stepsDone } from './path'
 import { streak } from './streak'
-import { findWord } from './verses'
+import { findWord, lessonFor } from './verses'
 
 const BACKUP_KEY = 'shloka-path-exported'
 
@@ -20,6 +20,8 @@ class Progress {
   done = $derived(stepsDone(this.saved.events))
   /** Words the text no longer has are left out. */
   due = $derived(dueWords(this.saved.events, this.today).filter(findWord))
+  /** Verses to recite from memory again. They are listed on the page for learning by heart, not counted in `due`. */
+  dueVerses = $derived(dueVerses(this.saved.events, this.today).filter(lessonFor))
   streak = $derived(streak(this.saved.events, this.today))
   readings = $derived(this.saved.events.filter((event) => event.kind === 'reading').length)
 
