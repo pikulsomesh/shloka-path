@@ -127,18 +127,28 @@
               "confidence": "high"
             },
             {
-              "form": "stutimahaḥ",
+              "form": "stutim",
               "parts": [
-                "stuti",
-                "mahaḥ"
+                "stutim"
               ],
               "at": [
                 8
               ],
-              "meaning": "the greatness of praise",
+              "meaning": "a hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "aho",
+              "parts": [
+                "aho"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "alas",
               "confidence": "medium",
               "alternatives": [
-                "stutim aho, \"praise, oh!\""
+                "stuti-mahaḥ, \"the greatness of praise\", as one word"
               ]
             },
             {
@@ -149,7 +159,6 @@
               "at": [
                 9
               ],
-              "join": "aḥ before n becomes o",
               "meaning": "not",
               "confidence": "high"
             },
@@ -446,7 +455,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "I know no mantra and no yantra, and no hymns either. I do not know how to call you, how to meditate, or the stories of your praise. I do not know your hand signs, nor how to weep. But I know this, Mother: to follow you takes away all pain.",
+      "meaning": "I know no mantra and no yantra, and alas, no hymn either. I do not know how to call you, how to meditate, or the stories of your praise. I do not know your hand signs, nor how to weep. But I know this, Mother: to follow you takes away all pain.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -2046,7 +2055,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "One who eats dog meat becomes an eloquent speaker with words like honey, and a beggar lives long and free of fear with millions in gold. This is the fruit, Aparṇā, when a syllable of your mantra enters the ear. Then who, Mother, can know the fruit of saying it by the right rules?",
+      "meaning": "One who cooks dog meat becomes an eloquent speaker with words like honey, and a beggar lives long and free of fear with millions in gold. This is the fruit, Aparṇā, when a syllable of your mantra enters the ear. Then who, Mother, can know the fruit of saying it by the right rules?",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {

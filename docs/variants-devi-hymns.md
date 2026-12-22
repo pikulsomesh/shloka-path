@@ -9,7 +9,7 @@ Claude chose these twelve hymns, compared the copies and wrote the word breaks, 
 | Annapūrṇā | Scanned volume of Śaṅkara’s hymns, pages 87 to 89 (proofread there) | Revision 180872, which gives verse 12 |
 | Kanakadhārā | The scanned volume, pages 82 to 86, with verses 13 to 15 and the order of the first 15 from Bṛhat Stotra Ratnākara, pages 177 to 179 | Each other |
 | Sarasvatī Vandanā | Revision 311441 | None |
-| Devī Kavaca | Revision 310223 | None |
+| Devī Kavaca | Revision 310223 | Revision 207188 of another page, Caṇḍīkavacam, which names its typist but no book. No line follows it |
 | Argalā | Revision 85555 | None |
 | Kīlaka | Revision 305048 | None |
 | Bhavānī Aṣṭakam | Revision 35918 | Revision 54886 |
@@ -59,6 +59,6 @@ Most of the other typed pages name no source, so where they came from is unknown
 - **Gaṅgā 8**: *punarasadaṅge* is hard to understand. **Gaṅgā 5** has one short beat too many. **Gaṅgā 14** rests on Claude’s reading of a slip.
 - **Kīlaka 2, 3 and 6**: the grammar is loose, and commentators explain these verses differently.
 - **Argalā 25**: the second line is hard to construe.
-- **Kavaca 50**: *sahasā* may stand for *sahajā*.
+- **Kavaca 50**: the page prints *sahasā*, "suddenly". The other copy has *sahajāḥ*, "born together with us", which fits the list better. The printed word is kept and the meaning follows the other copy.
 - **Bhavānī Aṣṭakam 2**: *bhīru* lacks its ḥ.
 - **Mahiṣāsura Mardinī**, metre: Claude found no agreed name, so the app calls it by the first word, *ayi giri*.
