@@ -86,7 +86,7 @@ for (const { theme, script, pages } of cases) {
       await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
       await page.goto(`./#/${name}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-      const keys = page.locator('summary')
+      const keys = page.locator('summary').filter({ visible: true })
       if ((await keys.count()) > 0) await keys.first().click()
       // Verses far from the screen only have a guessed height, so their words can seem to overlap the next verse. Lay out
       // all of them, as each one is by the time it can be seen.

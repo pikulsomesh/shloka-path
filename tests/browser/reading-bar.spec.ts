@@ -1,3 +1,4 @@
+import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 
 test.describe('the bar of a reading page', () => {
@@ -53,3 +54,14 @@ test('nothing in the bar of a reading page lies over its neighbour', async ({ pa
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
   }
 })
+
+for (const theme of ['light', 'dark']) {
+  test(`the open settings of a reading page can be read and used, in ${theme} colours`, async ({ page }) => {
+    await page.addInitScript((theme) => localStorage.setItem('shloka-path-settings', JSON.stringify({ theme, script: 'odia' })), theme)
+    await page.goto('./#/read/vsn-prayers-1')
+    await page.getByRole('button', { name: 'Reading settings' }).click()
+    await page.getByText('More choices').click()
+    const { violations } = await new AxeBuilder({ page }).include('.head').withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+    expect(violations.map(({ id, nodes }) => `${id} at ${nodes[0]?.target}`)).toEqual([])
+  })
+}
