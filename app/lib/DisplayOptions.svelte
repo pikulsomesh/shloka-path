@@ -3,6 +3,8 @@
   import ScriptChoice from './ScriptChoice.svelte'
   import { displayPanels } from './plugins'
   import { settings } from './settings.svelte'
+
+  let { sanskrit = true }: { sanskrit?: boolean } = $props()
 </script>
 
 <div class="list">
@@ -16,27 +18,29 @@
       { value: 'huge', label: 'Huge' },
     ]}
   />
-  <ScriptChoice />
-  {#if settings.script === 'roman'}
+  {#if sanskrit}
+    <ScriptChoice />
+    {#if settings.script === 'roman'}
+      <Choice
+        label="Long e and o in Roman"
+        bind:value={settings.longMarks}
+        options={[{ value: 'plain', label: 'e and o' }, { value: 'marked', label: 'ē and ō' }]}
+      />
+    {/if}
     <Choice
-      label="Long e and o in Roman"
-      bind:value={settings.longMarks}
-      options={[{ value: 'plain', label: 'e and o' }, { value: 'marked', label: 'ē and ō' }]}
+      label="Reading marks (long vowels and joined sounds)"
+      bind:value={settings.marks}
+      options={[{ value: 'on', label: 'On' }, { value: 'off', label: 'Off' }]}
     />
+    {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}
   {/if}
   <Choice
-    label="Reading marks (long vowels and joined sounds)"
-    bind:value={settings.marks}
-    options={[{ value: 'on', label: 'On' }, { value: 'off', label: 'Off' }]}
-  />
-  {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}
-  <Choice
-    label="Colours"
+    label="Light or dark"
     bind:value={settings.theme}
     options={[
       { value: 'auto', label: 'Same as device' },
-      { value: 'light', label: 'Day' },
-      { value: 'dark', label: 'Night' },
+      { value: 'light', label: 'Light' },
+      { value: 'dark', label: 'Dark' },
     ]}
   />
 </div>

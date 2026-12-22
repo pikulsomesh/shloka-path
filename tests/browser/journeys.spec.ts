@@ -45,7 +45,7 @@ test('listening follows a choice made after reading something else', async ({ pa
 
 test('a lesson waits while the learner looks up a word', async ({ page }) => {
   await page.goto('./#/practise/vsn-names-1')
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: 'I have heard it' }).click()
   const step = page.locator('[aria-current=step]')
   await expect(step).toContainText('In pieces')
 
@@ -90,7 +90,7 @@ test('a day of practice without a connection is still there afterwards', async (
   await context.setOffline(true)
   await page.reload()
   await page.goto('./#/practise/vsn-names-1')
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: 'I have heard it' }).click()
   await expect(page.locator('[aria-current=step]')).toContainText('In pieces')
   await open(page, 'Read')
   await page.getByRole('searchbox').fill('7')

@@ -1,5 +1,7 @@
 import { FormatError } from '../progress/format'
 
+export const KEY = 'shloka-path-saved'
+
 /** A favourite, a private note, or both. */
 export interface Kept {
   /** Milliseconds since 1970 when it was first kept. */

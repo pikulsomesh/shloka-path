@@ -1,0 +1,1677 @@
+{
+  "section": "hymn",
+  "title": "Madhurāṣṭakam",
+  "verses": [
+    {
+      "id": "madhurashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "totaka",
+      "meaning": "His lips are sweet, his face is sweet, his eyes are sweet, his smile is sweet. His heart is sweet, his walk is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraṃ hasitaṃ madhuram",
+          "easy": "adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraṃ hasitaṃ madhuram",
+          "words": [
+            {
+              "form": "adharam",
+              "parts": [
+                "adharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lips",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "vadanam",
+              "parts": [
+                "vadanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "face",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanam",
+              "parts": [
+                "nayanam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "hasitam",
+              "parts": [
+                "hasitam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "smile",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "hṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "hṛdayam",
+              "parts": [
+                "hṛdayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "heart",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "gamanam",
+              "parts": [
+                "gamanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "walk",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "totaka",
+      "meaning": "His words are sweet, his deeds are sweet, his clothes are sweet, his turning is sweet. His movement is sweet, his wandering is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "vacanaṃ madhuraṃ caritaṃ madhuraṃ vasanaṃ madhuraṃ valitaṃ madhuram",
+          "easy": "vacanaṃ madhuraṃ caritaṃ madhuraṃ vasanaṃ madhuraṃ valitaṃ madhuram",
+          "words": [
+            {
+              "form": "vacanam",
+              "parts": [
+                "vacanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "words",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "caritam",
+              "parts": [
+                "caritam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "vasanam",
+              "parts": [
+                "vasanam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "clothes",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "valitam",
+              "parts": [
+                "valitam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "turning, bending",
+              "confidence": "medium",
+              "note": "It could also be the bend of his body as he stands."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Wikisource",
+              "reading": "vasanaṃ madhuraṃ caritaṃ madhuraṃ vacanaṃ madhuraṃ valitaṃ madhuram"
+            }
+          ]
+        },
+        {
+          "printed": "calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "calitam",
+              "parts": [
+                "calitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "movement",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "bhramitam",
+              "parts": [
+                "bhramitam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "wandering",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "matrasamaka",
+      "meaning": "His flute is sweet, the dust of his feet is sweet, his hands are sweet, his feet are sweet. His dance is sweet, his friendship is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "veṇurmadhuro reṇurmadhuraḥ pāṇirmadhuraḥ pādau madhurau",
+          "easy": "veṇur-madhuro reṇur-madhuraḥ pāṇir-madhuraḥ pādau madhurau",
+          "words": [
+            {
+              "form": "veṇuḥ",
+              "parts": [
+                "veṇuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "flute",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuraḥ",
+              "parts": [
+                "madhuraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "reṇuḥ",
+              "parts": [
+                "reṇuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the dust of his feet",
+              "confidence": "medium",
+              "note": "Literally only \"dust\"."
+            },
+            {
+              "form": "madhuraḥ",
+              "parts": [
+                "madhuraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇiḥ",
+              "parts": [
+                "pāṇiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "hand",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuraḥ",
+              "parts": [
+                "madhuraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "pādau",
+              "parts": [
+                "pādau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "two feet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurau",
+              "parts": [
+                "madhurau"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "nṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "nṛtyam",
+              "parts": [
+                "nṛtyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dance",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhyam",
+              "parts": [
+                "sakhyam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "friendship",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "matrasamaka",
+      "meaning": "His song is sweet, his drinking is sweet, his eating is sweet, his sleep is sweet. His form is sweet, the mark on his brow is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "gītaṃ madhuraṃ pītaṃ madhuraṃ bhuktaṃ madhuraṃ suptaṃ madhuram",
+          "easy": "gītaṃ madhuraṃ pītaṃ madhuraṃ bhuktaṃ madhuraṃ suptaṃ madhuram",
+          "words": [
+            {
+              "form": "gītam",
+              "parts": [
+                "gītam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "song",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "pītam",
+              "parts": [
+                "pītam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "drinking",
+              "confidence": "medium",
+              "note": "It can also mean \"yellow\", for his yellow garment."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuktam",
+              "parts": [
+                "bhuktam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "eating",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "suptam",
+              "parts": [
+                "suptam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "sleep",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rūpaṃ madhuraṃ tilakaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "rūpaṃ madhuraṃ tilakaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "rūpam",
+              "parts": [
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "form",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "tilakam",
+              "parts": [
+                "tilakam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the mark on his brow",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "totaka",
+      "meaning": "His doing is sweet, his carrying across is sweet, his stealing is sweet, his play is sweet. What he gives out is sweet, his calm is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "karaṇaṃ madhuraṃ taraṇaṃ madhuraṃ haraṇaṃ madhuraṃ ramaṇaṃ madhuram",
+          "easy": "karaṇaṃ madhuraṃ taraṇaṃ madhuraṃ haraṇaṃ madhuraṃ ramaṇaṃ madhuram",
+          "words": [
+            {
+              "form": "karaṇam",
+              "parts": [
+                "karaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "doing",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "taraṇam",
+              "parts": [
+                "taraṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "crossing over, carrying across",
+              "confidence": "medium",
+              "note": "It could be swimming, or carrying others across."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "haraṇam",
+              "parts": [
+                "haraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "stealing",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "ramaṇam",
+              "parts": [
+                "ramaṇam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "play, delight",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vamitaṃ madhuraṃ śamitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "vamitaṃ madhuraṃ śamitaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "vamitam",
+              "parts": [
+                "vamitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "what he gives out from his mouth",
+              "confidence": "low",
+              "note": "Literally \"vomited, sent out of the mouth\". What is meant is not certain."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "śamitam",
+              "parts": [
+                "śamitam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "calm",
+              "confidence": "medium",
+              "note": "It could also be \"calming\"."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "matrasamaka",
+      "meaning": "His string of guñjā berries is sweet, his garland is sweet, the Yamunā is sweet, her ripples are sweet. Her water is sweet, her lotuses are sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "guñjā madhurā mālā madhurā yamunā madhurā vīcī madhurā",
+          "easy": "guñjā madhurā mālā madhurā yamunā madhurā vīcī madhurā",
+          "words": [
+            {
+              "form": "guñjā",
+              "parts": [
+                "guñjā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "guñjā berries",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "mālā",
+              "parts": [
+                "mālā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "garland",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunā",
+              "parts": [
+                "yamunā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the river Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "vīcī",
+              "parts": [
+                "vīcī"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "ripple",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "salilaṃ madhuraṃ kamalaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "salilaṃ madhuraṃ kamalaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "salilam",
+              "parts": [
+                "salilam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "water",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalam",
+              "parts": [
+                "kamalam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "matrasamaka",
+      "meaning": "The cowherd women are sweet, his play is sweet, his union is sweet, his setting free is sweet. His glance is sweet, his courtesy is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "gopī madhurā līlā madhurā yuktaṃ madhuraṃ muktaṃ madhuram",
+          "easy": "gopī madhurā līlā madhurā yuktaṃ madhuraṃ muktaṃ madhuram",
+          "words": [
+            {
+              "form": "gopī",
+              "parts": [
+                "gopī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "cowherd woman",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "līlā",
+              "parts": [
+                "līlā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "play",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "yuktam",
+              "parts": [
+                "yuktam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "union, being joined",
+              "confidence": "medium",
+              "note": "It could also be \"what is fitting\"."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "muktam",
+              "parts": [
+                "muktam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "setting free",
+              "confidence": "medium",
+              "note": "It could also be \"what is let go\"."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Wikisource",
+              "reading": "gopī madhurā līlā madhurā rādhā madhurā milanaṃ madhuram"
+            }
+          ]
+        },
+        {
+          "printed": "dṛṣṭaṃ madhuraṃ śiṣṭaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "dṛṣṭaṃ madhuraṃ śiṣṭaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "dṛṣṭam",
+              "parts": [
+                "dṛṣṭam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "glance, what he sees",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "śiṣṭam",
+              "parts": [
+                "śiṣṭam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "courtesy, or what is left",
+              "confidence": "medium",
+              "note": "It can mean \"taught, courteous\" or \"left over\"."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "madhurashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "matrasamaka",
+      "meaning": "The cowherds are sweet, the cows are sweet, his staff is sweet, his creation is sweet. His breaking is sweet, his bearing fruit is sweet. Everything about the Lord of sweetness is sweet.",
+      "lines": [
+        {
+          "printed": "gopā madhurā gāvo madhurā yaṣṭirmadhurā sṛṣṭirmadhurā",
+          "easy": "gopā madhurā gāvo madhurā yaṣṭir-madhurā sṛṣṭir-madhurā",
+          "words": [
+            {
+              "form": "gopāḥ",
+              "parts": [
+                "gopāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "cowherds",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurāḥ",
+              "parts": [
+                "madhurāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before m",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "gāvaḥ",
+              "parts": [
+                "gāvaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before g",
+              "meaning": "cows",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurāḥ",
+              "parts": [
+                "madhurāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "yaṣṭiḥ",
+              "parts": [
+                "yaṣṭiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ drops before y",
+              "meaning": "staff",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "sṛṣṭiḥ",
+              "parts": [
+                "sṛṣṭiḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "creation",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurā",
+              "parts": [
+                "madhurā"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dalitaṃ madhuraṃ phalitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+          "easy": "dalitaṃ madhuraṃ phalitaṃ madhuraṃ madhurā-dhipate-rakhilaṃ madhuram",
+          "words": [
+            {
+              "form": "dalitam",
+              "parts": [
+                "dalitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "breaking, crushing",
+              "confidence": "medium",
+              "note": "It could also be \"bursting open\"."
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "phalitam",
+              "parts": [
+                "phalitam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ph becomes ṃ",
+              "meaning": "bearing fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurādhipateḥ",
+              "parts": [
+                "madhura",
+                "adhipateḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of the Lord of sweetness",
+              "confidence": "medium",
+              "note": "It could also be \"the Lord of Madhurā\", the city of Mathurā."
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

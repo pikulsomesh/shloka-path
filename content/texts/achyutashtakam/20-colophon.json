@@ -1,0 +1,79 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "achyutashtakam-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the Acyutāṣṭakam composed by the holy Śaṅkarācārya.",
+      "lines": [
+        {
+          "printed": "iti śrīśaṅkarācāryaviracitamacyutāṣṭakaṃ sampūrṇam",
+          "easy": "iti śrīśaṅkarā-cārya-viracita-macyutā-ṣṭakaṃ sampūrṇam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśaṅkarācāryaviracitam",
+              "parts": [
+                "śrī",
+                "śaṅkara",
+                "ācārya",
+                "viracitam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "composed by the holy Śaṅkarācārya",
+              "confidence": "high"
+            },
+            {
+              "form": "acyutāṣṭakam",
+              "parts": [
+                "acyuta",
+                "aṣṭakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Acyuta",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūrṇam",
+              "parts": [
+                "sampūrṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

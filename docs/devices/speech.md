@@ -30,8 +30,10 @@ Time to work through 8 seconds of sound, about one chanted half verse, with the 
 | Machine | 1 thread | 2 | 4 | Date |
 |---|---|---|---|---|
 | GitHub Linux machine, 4 cores | 1.69 s | 0.87 s | 0.81 s | 2026-12-22 |
+| GitHub Windows machine, 4 cores | 2.37 s | 1.19 s | 1.22 s | 2026-12-22 |
+| GitHub Mac with an Apple chip, 3 cores | 3.18 s | 1.63 s | not tried | 2026-12-22 |
 
-The model also heard a public 4-second recording there word for word. GitHub's machines are rented servers, so these times say little about a laptop and nothing about a phone.
+The model also heard a public 4-second recording word for word on all three. GitHub's machines are rented servers, so these times say little about a laptop and nothing about a phone.
 
 ## Not measured
 

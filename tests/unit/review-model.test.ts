@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest'
-import { applyDecisions, labels, listItems, piecesProblem, queue, readReviewFile, soundPath, type Content, type Decision, type Item, type Word } from '../../app/review/model'
+import { fromCode, toCode } from '../../app/review/invite'
+import { applyDecisions, labels, listItems, piecesProblem, queue, readCheckFile, readReviewFile, soundPath, type Content, type Decision, type Item, type Word } from '../../app/review/model'
 
 const long = 'rathāṅgapāṇirakṣobhyaḥ'
 
@@ -187,4 +188,49 @@ test('a remade recording has a new address and needs a new answer', () => {
   content.clips[0]!.sha256 = 'bbbbbbbb1'
   expect(soundPath(content.clips[0]!)).toBe('c1.mp3?v=bbbbbbbb')
   expect(applyDecisions(content, [old]).accepted).toEqual([])
+})
+
+const withMeanings = (): Content => ({
+  ...sample(),
+  meanings: { t: { verses: { a: { meaning: 'M', explanation: 'E' } }, names: { 998: { explanation: 'N', uncertain: 'U' } } } },
+})
+
+test('meanings of verses and names are reviewed, and corrections go to where each part is kept', () => {
+  const content = withMeanings()
+  expect(listItems(content).filter(({ kind }) => kind === 'sense').map(({ id }) => id)).toEqual(['sense/t/998', 'sense/t/a'])
+  const fix = (id: string, correction: Decision['correction']) => applyDecisions(content, [answer(content, id, { verdict: 'correct', correction })])
+  const name = fix('sense/t/998', { explanation: 'New' })
+  expect(name.meanings!.t!.names![998]).toEqual({ explanation: 'New', uncertain: 'U' })
+  expect(name.accepted[0]!.seen).toEqual({ explanation: 'New', uncertain: 'U' })
+  for (const bad of [{ explanation: '' }, { meaning: 'x' }, { meaning: 'x', explanation: 'two\nlines' }, 'text', null])
+    expect(fix('sense/t/a', bad as Decision['correction']).rejected, JSON.stringify(bad)).toHaveLength(1)
+
+  delete content.meanings!.t!.verses.a!.meaning
+  content.verses[0]!.meaning = 'In the verse'
+  const verse = fix('sense/t/a', { meaning: 'Better', explanation: 'E' })
+  expect(verse.verses[0]!.meaning).toBe('Better')
+  expect(verse.meanings!.t!.verses.a).toEqual({ explanation: 'E' })
+})
+
+test('approving a meaning does not approve the word breaks', () => {
+  const content = withMeanings()
+  expect(breaks(content, [answer(content, 'sense/t/a')])).toBe('unreviewed')
+})
+
+test('an invitation survives its link, and a cut link is noticed', () => {
+  const ids = ['vsn-names-7/1/meaning/2', 'vsn-names-7/1/meaning/3', 'vsn-names-8/speaker/line', 'vsn-names-9/speaker/line', 'sense/vsn/vsn-names-7', 'sense/vsn/17']
+  const code = toCode(ids)
+  expect(code).toMatch(/^[\w.-]+\w$/)
+  expect(fromCode(code)).toEqual(ids)
+  for (const damaged of ['', code.slice(0, -4), code.slice(0, -1), '1', '<b>_1']) expect(fromCode(damaged), damaged).toBeUndefined()
+})
+
+test('a checker\'s file cannot be read as a review file, or the other way round', () => {
+  const good = answer(sample(), 'a/1/line')
+  const check = (more = {}) => JSON.stringify({ format: 'shloka-path-check', version: 1, by: 'x', decisions: [good], ...more })
+  expect(readCheckFile(check()).decisions).toEqual([good])
+  expect(() => readReviewFile(check())).toThrow(/from a checker/)
+  expect(() => readCheckFile(JSON.stringify({ format: 'shloka-path-review', version: 1, decisions: [good] }))).toThrow()
+  for (const correction of [5, null, { easy: 'x', words: [5] }, { meaning: {} }])
+    expect(() => readCheckFile(check({ decisions: [{ ...good, verdict: 'correct', correction }] })), JSON.stringify(correction)).toThrow(/damaged/)
 })

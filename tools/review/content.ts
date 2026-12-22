@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
-import { readReviewFile, reviewFile, type Clip, type Comparison, type Content, type Decision, type Verse } from '../../app/review/model.ts'
+import { readReviewFile, reviewFile, type Clip, type Comparison, type Content, type Decision, type Meanings, type Verse } from '../../app/review/model.ts'
 
 /** The only file that knows where the content is kept and how it is laid out. */
 
@@ -12,6 +12,7 @@ export interface Loaded {
   content: Content
   record: Decision[]
   files: VerseFile[]
+  meaningFiles: { path: string; text: string; data: Meanings }[]
   recordPath: string
 }
 export interface Change {
@@ -27,6 +28,7 @@ export function loadContent(root: string): Loaded {
     .map((name) => join(folder, name))
     .map((path) => ({ path, data: readPart(path) }))
   const verses = files.flatMap(({ data }) => data.verses)
+  const meaningFiles = readMeanings(join(root, 'content/meanings/en'))
   const clips = readList<Clip>(join(root, 'content/audio/clips.json'), 'clips')
   const comparisons = readList<Comparison>(join(root, 'content/audio/comparisons.json'), 'comparisons')
   // With two of the same id, an answer about one would count for the other.
@@ -37,15 +39,16 @@ export function loadContent(root: string): Loaded {
   }
   const recordPath = join(root, 'content/review/decisions.json')
   return {
-    content: { verses, clips, comparisons },
+    content: { verses, clips, comparisons, meanings: Object.fromEntries(meaningFiles.map(({ text, data }) => [text, data])) },
     record: existsSync(recordPath) ? readReviewFile(readFileSync(recordPath, 'utf8')) : [],
     files,
+    meaningFiles,
     recordPath,
   }
 }
 
 /** The files that would differ, with their new text. The record comes first, so no label is ever written without its answer. */
-export function changes({ files, record, recordPath }: Loaded, verses: Verse[], newRecord: Decision[]): Change[] {
+export function changes({ files, meaningFiles, record, recordPath }: Loaded, verses: Verse[], meanings: Record<string, Meanings>, newRecord: Decision[]): Change[] {
   const byId = new Map(verses.map((verse) => [verse.id, verse]))
   const changed: Change[] = []
   if (JSON.stringify(newRecord) !== JSON.stringify(record)) changed.push({ path: recordPath, text: toText(reviewFile(newRecord)) })
@@ -54,7 +57,20 @@ export function changes({ files, record, recordPath }: Loaded, verses: Verse[], 
     const next = { ...data, verses: data.verses.map(replace) }
     if (JSON.stringify(next) !== JSON.stringify(data)) changed.push({ path, text: toText(next) })
   }
+  for (const { path, text, data } of meaningFiles) {
+    if (JSON.stringify(meanings[text]) !== JSON.stringify(data)) changed.push({ path, text: `${JSON.stringify(meanings[text], null, 1)}\n` })
+  }
   return changed
+}
+
+function readMeanings(folder: string): Loaded['meaningFiles'] {
+  const names = existsSync(folder) ? readdirSync(folder).filter((name) => name.endsWith('.json')).sort() : []
+  return names.map((name) => {
+    const path = join(folder, name)
+    const data = readJson(path) as Meanings | null
+    if (typeof data?.verses !== 'object') throw new Error(`${path} is not a list of meanings.`)
+    return { path, text: basename(name, '.json'), data }
+  })
 }
 
 export function save(changed: Change[]): void {

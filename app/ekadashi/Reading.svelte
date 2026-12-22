@@ -9,14 +9,17 @@
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
+  import Elsewhere from '../reader/Elsewhere.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
-  import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { cameFrom } from './came-from'
+  import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
   let { onfinish }: { onfinish: () => void } = $props()
 
+  const from = cameFrom()
   const text = texts.find(({ id }) => id === 'vsn')!
   const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
   const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
@@ -147,7 +150,7 @@
 <div bind:this={page} class="page">
   <div class="bar">
     <div class="row">
-      <a href="#/ekadashi">Close</a>
+      <a href={from}>Close</a>
       <span class="place">{place}</span>
       <span class="tools">
         <ScriptButton />
@@ -156,6 +159,7 @@
         </button>
       </span>
     </div>
+    <Elsewhere key={PLACE} there={savedPlace} here={verseOnScreen} />
     <div id="display" hidden={!displayOpen}>
       <Choice
         label="View"
