@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 const choose = (page: Page, group: string, option: string) => page.getByRole('group', { name: group }).getByRole('radio', { name: option }).check()
 

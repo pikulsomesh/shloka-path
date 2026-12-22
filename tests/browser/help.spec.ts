@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('a new learner starts reading in one tap and is not asked again', async ({ page }) => {
   await page.goto('./')

@@ -1,11 +1,14 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
+import { test as longPage } from './scroll'
 
 // One on each line, so that features built side by side can each add theirs.
 const pages = [
   'today',
   'read',
   'read/text/vsn',
+  'read/vsn-names-43',
+  'list/text/vsn',
   'listen',
   'practise',
   'practise/text/vsn',
@@ -98,7 +101,7 @@ for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text
   }
 })
 
-test('the reading marks can be turned off', async ({ page }) => {
+longPage('the reading marks can be turned off', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const changed = page.locator('#vsn-names-1 .changed').first()
   const plain = 'rgba(0, 0, 0, 0)'

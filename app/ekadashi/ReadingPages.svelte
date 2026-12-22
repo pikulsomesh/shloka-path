@@ -3,10 +3,13 @@
   import { progress } from '../progress/progress.svelte'
   import Elsewhere from '../reader/Elsewhere.svelte'
   import TextPages from '../reader/TextPages.svelte'
+  import { cameFrom } from './came-from'
   import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
 
   /** The full reading, one page after another. Reading.svelte is the same on one long page. */
   let { onfinish }: { onfinish: () => void } = $props()
+
+  const from = cameFrom()
 
   const text = texts.find(({ id }) => id === 'vsn')!
   const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
@@ -31,7 +34,7 @@
   }
 </script>
 
-<TextPages {text} {at} bind:view onturn={({ id }) => savePlace(id === text.verses[0]!.id ? null : id)} close="#/ekadashi">
+<TextPages {text} {at} bind:view onturn={({ id }) => savePlace(id === text.verses[0]!.id ? null : id)} close={from}>
   {#snippet notice()}<Elsewhere key={PLACE} there={savedPlace} here={savedPlace} show={(id) => (at = id)} />{/snippet}
   {#snippet finish()}<button class="last" type="button" disabled={finishing === 'saving'} onclick={done}>Finish the reading</button>{/snippet}
   {#snippet after()}

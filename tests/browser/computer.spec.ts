@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 // What someone at a laptop or desktop gets. The sizes are common screens after the browser's bars and Windows' own
 // enlarging: 1366 by 768 at 125%, and 1920 by 1080 at 150% and at 100%.

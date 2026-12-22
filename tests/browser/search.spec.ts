@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('finds a name from a loose spelling and opens it in its verse', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
