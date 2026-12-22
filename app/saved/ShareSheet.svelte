@@ -1,6 +1,6 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
-  import ScriptChoice from '../lib/ScriptChoice.svelte'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { drawPicture, toFile } from './picture'
   import { asText, findSubject, toShare } from './subject'
@@ -81,12 +81,14 @@
   aria-labelledby="share-title"
 >
   <div class="body">
-    <h2 id="share-title">Share {subject.name ? 'this name' : 'this verse'}</h2>
+    <header>
+      <h2 id="share-title">Share {subject.name ? 'this name' : 'this verse'}</h2>
+      <ScriptButton />
+    </header>
     <div class="preview" aria-busy={!picture}>
       {#if address}<img src={address} class={{ old: !picture }} alt="{share.title}, as a picture" />{/if}
     </div>
     <div class="choices">
-      <ScriptChoice />
       <Choice label="Word breaks" bind:value={breaks} options={[{ value: 'shown', label: 'Shown' }, { value: 'printed', label: 'As printed' }]} />
       <Choice label="Meaning" bind:value={meaning} options={[{ value: 'with', label: 'Included' }, { value: 'without', label: 'Left out' }]} />
     </div>
@@ -124,7 +126,8 @@
     dialog { margin: auto; border-radius: 1rem; }
   }
   .body { padding: 1.25rem 1.25rem 0; }
-  h2 { margin: 0 0 0.75rem; }
+  header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; }
+  h2 { margin: 0; }
   .preview { display: grid; place-items: center; min-height: 14rem; }
   img { max-width: 100%; max-height: 48dvh; border: 1px solid var(--line); border-radius: 0.5rem; }
   .old { opacity: 0.5; }

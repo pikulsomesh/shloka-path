@@ -1,6 +1,7 @@
 <script lang="ts">
   import Choice from './Choice.svelte'
   import ScriptChoice from './ScriptChoice.svelte'
+  import { displayPanels } from './plugins'
   import { settings } from './settings.svelte'
 </script>
 
@@ -28,6 +29,7 @@
     bind:value={settings.marks}
     options={[{ value: 'on', label: 'On' }, { value: 'off', label: 'Off' }]}
   />
+  {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}
   <Choice
     label="Colours"
     bind:value={settings.theme}

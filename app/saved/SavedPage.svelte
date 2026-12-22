@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import KeepButtons from './KeepButtons.svelte'
   import { saved } from './saved.svelte'
@@ -21,7 +22,10 @@
   })
 </script>
 
-<h1>Favourites and notes</h1>
+<div class="top">
+  <h1>Favourites and notes</h1>
+  {#if listed.length > 0}<ScriptButton />{/if}
+</div>
 {#if listed.length === 0}
   <p>Nothing here yet. Tap “Favourite” or “Note” below any verse, or after tapping a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
@@ -48,6 +52,7 @@
 {/if}
 
 <style>
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   ul { list-style: none; margin: 1rem 0; padding: 0; }
   li { padding: 1rem 0 0.5rem; border-top: 1px solid var(--line); }
   li > a { display: block; color: var(--ink); text-decoration: none; }
