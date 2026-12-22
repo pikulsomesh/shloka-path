@@ -10,6 +10,8 @@ const pages = [
   'ekadashi/read',
   'verse/vsn-names-43',
   'festivals',
+  'by-heart',
+  'by-heart/vsn-names-43',
   'my-verses',
   'japa',
   'japa/count',

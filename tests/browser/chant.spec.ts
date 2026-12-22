@@ -28,6 +28,7 @@ for (const script of ['roman', 'devanagari', 'telugu']) {
     await expect(lit).toHaveText((await words.nth(4).textContent())!)
     await page.getByRole('button', { name: 'Pause' }).click()
     await words.nth(1).press('Enter')
+    await expect(words.nth(1)).toBeFocused()
     await expect(lit).toHaveText((await words.nth(1).textContent())!)
     await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
   })
