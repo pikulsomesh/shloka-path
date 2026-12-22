@@ -6,8 +6,8 @@ import type { Part } from '../content/types'
 export const outlineOf = ({ section, title, verses }: Part): Outline => ({
   section,
   title,
-  verses: verses.map(({ id, number, metre, metreNote, review, speaker, lines }) =>
-    ({ id, number, metre, metreNote, review, ...(speaker && { speaker: true as const }), lines: lines.length })),
+  verses: verses.map(({ id, number, song, metre, metreNote, review, speaker, lines }) =>
+    ({ id, number, song, metre, metreNote, review, ...(speaker && { speaker: true as const }), lines: lines.length })),
 })
 
 /** Lets the app load <nn>-chapter.json?outline: which verses a chapter has, without their words. See app/lib/chapters.ts. */

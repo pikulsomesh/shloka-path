@@ -13,7 +13,7 @@
   import Shelf from '../lib/Shelf.svelte'
   import { noteText } from '../lib/shelves.svelte'
   import { settings } from '../lib/settings.svelte'
-  import { findText, findVerse, texts, verseTitle } from '../lib/text'
+  import { findText, findVerse, songStarting, texts, verseTitle } from '../lib/text'
   import { currentPlace, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
   import Elsewhere from '../reader/Elsewhere.svelte'
   import { chapterToOpen, isByChapter } from '../reader/chapter'
@@ -35,6 +35,12 @@
   // The address of the book opens the chapter read last, which is another one later. Back must return to this one.
   $effect(() => {
     if (chapter && !target) history.replaceState(history.state, '', `#/read/${chapter.verses[0]!.id}`)
+  })
+  /** The address this page is drawn for. While the chapter of a new address is on its way, the old one is still here, and its place must not be kept as the new one's. */
+  let drawnFor = location.hash
+  $effect(() => {
+    void [rest, chapter]
+    drawnFor = location.hash
   })
   const at = $derived(chapter ? text.sections.indexOf(chapter) : -1)
   const beside = $derived(chapter ? [{ way: '←', section: text.sections[at - 1] }, { way: '→', section: text.sections[at + 1] }] : [])
@@ -64,7 +70,7 @@
 
   function noteScroll() {
     clearTimeout(waiting)
-    waiting = setTimeout(() => savePlace(currentPlace(barEnd())), 150)
+    waiting = setTimeout(() => location.hash === drawnFor && savePlace(currentPlace(barEnd())), 150)
   }
 
   /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
@@ -164,6 +170,8 @@
 {#each chapter ? [chapter] : text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
   {#each section.verses as verse (verse.id)}
+    {@const song = songStarting(section, verse)}
+    {#if song}<p class="song">Song {song}</p>{/if}
     <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => pick(verse, line, words)} />
   {/each}
 {/each}
@@ -185,6 +193,7 @@
   .chapters a { display: inline-flex; gap: 0.4rem; }
   .chapters a:only-child:last-child { margin-inline: auto 0; }
   h2 { margin-bottom: 0.75rem; }
+  .song { margin: 1.5rem 0 0.5rem; color: var(--accent); font: 600 1.1rem var(--ui); }
   .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
   .row { display: flex; align-items: center; justify-content: space-between; }
   /* The three choices and the button share one row, down to a small phone with wide letters. */

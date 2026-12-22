@@ -44,7 +44,7 @@ Numbers are canto and verse, as in the app.
 | 7.21 | dyutirayaṃ, vedanām, suhṛdaye | dyutiriyaṃ, cetanām, sahṛdaye |
 | 7.30 | yāsyati | yāsyāmi |
 | 8.10 | aruṇadyoti | aruṇacchāya |
-| 9.1 | uvāca rahaḥ sakhī | uvāca sakhī |
+| 9.1 | uvāca rahasi sakhī | uvāca sakhī |
 | 9.10 | tadyuktaṃ viparītakāriṇi | yuktaṃ tadviparītakāriṇi |
 | 10.1 | roṣavaśāmapāra | roṣavaśāmasīma |
 | 10.7 | caraṇadvayaṃ | padapaṅkajaṃ |
@@ -91,6 +91,7 @@ These verses are in the 1899 edition and not in the DCS: 1.24, 1.49, 2.21, 3.16,
 | 3.9 | darśanaṃ | ramaṇaṃ. Both commentaries ask for darśanaṃ |
 | 6.12 | kṛṣṇabhogibhavane | kṛṣṇa bhogibhavane. As one word it is the home of a black snake |
 | 7.35 | ciraviraheṇa | viraheṇa. The line is two beats short without cira |
+| 9.1 | rahasi | rahaḥ, with the same meaning. The metre, gīti, needs rahasi |
 | 10.13 | na muñca māṃ | The typed words make no sense. The edition gives this as another reading |
 | 11.36 | līlājuṣo | līlāpuṣo. The commentary explains it with juṣati |
 | 12.14 | kāñcīkāntirhatāśā | The typed words are damaged. This fits the metre and the commentary, but it is a guess |

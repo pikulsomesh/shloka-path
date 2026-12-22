@@ -35,6 +35,8 @@ export interface Verse {
   section: string
   /** The printed verse number. Missing for prose and unnumbered verses. */
   number?: number
+  /** The song it is a stanza of, in a text where songs stand between other verses. */
+  song?: number
   /** A key of METRES in app/lib/metre.ts, or "prose". */
   metre: string
   /** Why a line does not have the usual number of syllables. Required when one does not. */

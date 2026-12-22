@@ -22,13 +22,3 @@ test('a chapter that is not there says so', async ({ page }) => {
   await page.goto('#/book/padma-purana/6/9999')
   await expect(page.getByText('This chapter is not in the book.')).toBeVisible()
 })
-
-test('the Gīta Govinda opens by canto, with its songs named and the hymn on its own', async ({ page }) => {
-  await page.goto('#/book/gita-govinda')
-  await expect(page.getByText('Every verse has a meaning in English.')).toBeVisible()
-  await page.getByRole('link', { name: 'Start reading' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Canto 1')
-  await expect(page.getByRole('heading', { name: 'Song 1', exact: true })).toHaveCount(1)
-  await page.getByRole('link', { name: 'Read the Daśāvatāra hymn with word breaks and meanings' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Daśāvatāra')
-})

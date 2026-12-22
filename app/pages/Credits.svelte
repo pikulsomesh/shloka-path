@@ -69,7 +69,7 @@
   the volunteers of <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
   <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
-  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and added the word breaks and meanings.
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
 </p>
 <p>

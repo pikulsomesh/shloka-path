@@ -35,7 +35,7 @@ const IRREGULAR = [
   ['rājan', 'tasya', 'rājantasya', 'n stays before t (irregular; usually ṃs)'],
 ] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
-const HIDDEN_R = /punaḥ$/
+const HIDDEN_R = /(punaḥ|prātaḥ|bhrātaḥ)$/
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 

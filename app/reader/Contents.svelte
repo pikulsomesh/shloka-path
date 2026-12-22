@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Section, Text } from '../lib/text'
+  import { songStarting, type Section, type Text } from '../lib/text'
   import { t } from '../lib/labels'
 
   /** Beside the text the list is always open, under a heading. */
@@ -7,6 +7,9 @@
 
   /** Long sections get a link at every tenth verse. */
   const jumps = ({ verses }: Section) => (verses.length > 20 ? verses.filter((_, i) => i % 10 === 0) : [])
+
+  /** The first verses of its songs, where songs stand between other verses. */
+  const songs = (section: Section) => section.verses.filter((verse) => songStarting(section, verse))
 
   function range({ verses }: Section): string {
     const numbers = verses.flatMap(({ number }) => number ?? [])
@@ -21,7 +24,13 @@
     {#each text.sections as section (section.id)}
       <li>
         <a href="#/read/{section.verses[0]?.id}">{section.title}</a> <span>{range(section)}</span>
-        {#if jumps(section).length > 0}
+        {#if songs(section).length > 0}
+          <ul class="jumps" aria-label="Songs in {section.title}">
+            {#each songs(section) as verse (verse.id)}
+              <li><a class="to-song" href="#/read/{verse.id}">Song {verse.song}</a></li>
+            {/each}
+          </ul>
+        {:else if jumps(section).length > 0}
           <ul class="jumps" aria-label="Verses in {section.title}">
             {#each jumps(section) as verse (verse.id)}
               <li><a href="#/read/{verse.id}" aria-label="Go to verse {verse.number}">{verse.number}</a></li>
@@ -53,4 +62,5 @@
   span { margin-left: 0.5rem; color: var(--muted); }
   .jumps { display: flex; flex-wrap: wrap; margin: 0; }
   .jumps a { min-width: 2.75rem; }
+  .jumps .to-song { margin-right: 1rem; }
 </style>
