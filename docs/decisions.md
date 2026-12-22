@@ -96,3 +96,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
 | 2026-12-21 | Google is contacted only after "Set up sync" is tapped | The app promises no tracking |
 | 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
+| 2026-12-22 | Six short meanings from the 1927 translation are replaced by ours: names 64, 398, 436, 443, 844 and 898 | They do not fit the Sanskrit word, or are misspelt. The book's words are kept in `content/sources/vsn-name-meaning-edits.json` |
+| 2026-12-22 | Verse 7 keeps trikakubdhāma until Somesh says which word they chant. `docs/variants.md` no longer calls the PDF's trikakuddhāma a spelling | It is a different word and sounds different |
