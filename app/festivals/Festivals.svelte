@@ -11,6 +11,7 @@
   import { firstDay, upcomingFestivals, whenFestival } from './festivals'
   import Observed from './Observed.svelte'
   import ToRead from './ToRead.svelte'
+  import { t } from '../lib/labels'
 
   /** Nothing follows this page's address. */
   let {}: { rest: string[] } = $props()
@@ -27,8 +28,8 @@
   function add() {
     const file = `festivals-${plain(city.name).replaceAll(' ', '-')}.ics`
     const year = upcoming.filter((festival) => daysBetween(day.value, firstDay(festival)) <= 365)
-    saveCalendar(calendarFile(festivalEvents(year, city.name), `Festival days in ${city.name}`), file)
-    message = `Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
+    saveCalendar(calendarFile(festivalEvents(year, city.name), t`Festival days in ${city.name}`), file)
+    message = t`Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
   }
 </script>
 
@@ -51,8 +52,8 @@
     <h2 id={festival.id}>{about[festival.id].title}</h2>
     <p class="when">This {whenFestival(festival, day.value)}.</p>
     <Observed {festival} style="short" />
-    <p>{about[festival.id].marks}</p>
-    {#if about[festival.id].differs}<p class="quiet">{about[festival.id].differs}</p>{/if}
+    <p>{t(about[festival.id].marks)}</p>
+    {#if about[festival.id].differs}<p class="quiet">{t(about[festival.id].differs!)}</p>{/if}
     <h3>To read</h3>
     <ToRead id={festival.id} />
   </section>

@@ -16,6 +16,7 @@
   import { catalog } from './source'
   import { turnText } from './sound'
   import { voices } from '../voice/voices.svelte'
+  import { t } from '../lib/labels'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
   let { rest }: { rest: string[] } = $props()
@@ -39,7 +40,7 @@
   const shown = $derived(player.active ? player.item : (session.playable[session.place] ?? session.chosen[0]))
   const verseShown = $derived(shown && findVerse(shown.verse.id)?.verse)
 
-  const label = $derived(session.place > 0 ? 'Continue' : 'Play')
+  const label = $derived(session.place > 0 ? t('Continue') : t('Play'))
   const minutes = $derived(session.length === undefined ? undefined : Math.max(1, Math.round(session.length / 60)))
 
   const kinds: { value: ChoiceKind; label: string }[] = [
@@ -177,7 +178,7 @@
                   {/if}
                   {#if ready.length}
                     <optgroup label="Ready-made">
-                      {#each ready as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                      {#each ready as list (list.id)}<option value={list.id}>{t(list.name)}</option>{/each}
                     </optgroup>
                   {/if}
                 </select>

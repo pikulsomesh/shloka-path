@@ -1,6 +1,7 @@
 <script lang="ts">
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { texts, type Section, type Text } from '../lib/text'
+  import { t } from '../lib/labels'
 
   /** Beside the text the list is always open, under a heading. */
   let { text, beside = false }: { text: Text; beside?: boolean } = $props()
@@ -12,7 +13,7 @@
     const numbers = verses.flatMap(({ number }) => number ?? [])
     const [first, last] = [numbers[0], numbers.at(-1)]
     if (first === undefined) return ''
-    return first === last ? `Verse ${first}` : `Verses ${first} to ${last}`
+    return first === last ? t`Verse ${first}` : t`Verses ${first} to ${last}`
   }
 </script>
 

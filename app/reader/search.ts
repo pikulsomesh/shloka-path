@@ -9,7 +9,9 @@ export interface SearchableVerse {
   title: string
   number?: number
   meaning?: string
-  lines: { printed: string; words: { name?: number; form: string; meaning?: string }[] }[]
+  /** The meaning in the reader's language, where there is one. */
+  translated?: string
+  lines: { printed: string; words: { name?: number; form: string; meaning?: string; translated?: string }[] }[]
 }
 
 interface Place {
@@ -18,7 +20,7 @@ interface Place {
   title: string
   number?: number
 }
-export type Hit = Place & ({ kind: 'verse'; line: string } | { kind: 'name'; name: number; form: string; meaning?: string })
+export type Hit = Place & ({ kind: 'verse'; line: string } | { kind: 'name'; name: number; form: string; meaning?: string; translated?: string })
 
 export interface Result {
   hits: Hit[]
@@ -98,8 +100,9 @@ function trimmedKeys(keys: string[]): string[] {
 
 const STOP_WORDS = new Set('a an and as at by for from he her his in is it its of on or she that the to who whose with'.split(' '))
 
-const englishWords = (text: string): string[] =>
-  text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().split(/[^a-z]+/).filter((word) => word !== '' && !STOP_WORDS.has(word))
+/** The words of a meaning, in English or in an Indian script. Accents on Roman letters do not count. */
+const meaningWords = (text: string): string[] =>
+  text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^\p{L}\p{M}]+/u).filter((word) => word !== '' && !STOP_WORDS.has(word))
 
 const singular = (word: string): string => (word.length > 3 ? word.replace(/s$/, '') : word)
 
@@ -110,7 +113,8 @@ interface Entry {
   tamil?: string[]
   near: string
   exact: string
-  english: string[]
+  /** The words of its meaning, once for each language. */
+  meanings: string[][]
 }
 
 export type SearchIndex = Entry[]
@@ -118,21 +122,21 @@ export type SearchIndex = Entry[]
 export function buildIndex(verses: SearchableVerse[]): SearchIndex {
   const names: Entry[] = []
   const lines: Entry[] = []
-  const entry = (hit: Hit, sanskrit: string, english = ''): Entry => ({
+  const entry = (hit: Hit, sanskrit: string, ...meanings: (string | undefined)[]): Entry => ({
     hit,
     // ṛ is typed as ri, ru or a plain r.
     loose: [...new Set(['ri', 'ru', 'r'].map((r) => looseKey(sanskrit, r)))],
     near: nearKey(sanskrit),
     exact: exactKey(sanskrit),
-    english: englishWords(english),
+    meanings: meanings.flatMap((meaning) => (meaning ? [meaningWords(meaning)] : [])),
   })
-  for (const { id, text, title, number, meaning, lines: own } of verses) {
+  for (const { id, text, title, number, meaning, translated, lines: own } of verses) {
     const place = { verse: id, text, title, number }
     own.forEach(({ printed, words }, i) => {
-      lines.push(entry({ ...place, kind: 'verse', line: printed }, printed, i === 0 ? meaning : ''))
+      lines.push(entry({ ...place, kind: 'verse', line: printed }, printed, ...(i === 0 ? [meaning, translated] : [])))
       for (const word of words) {
         if (word.name === undefined) continue
-        names.push(entry({ ...place, kind: 'name', name: word.name, form: word.form, meaning: word.meaning }, word.form, word.meaning))
+        names.push(entry({ ...place, kind: 'name', name: word.name, form: word.form, meaning: word.meaning, translated: word.translated }, word.form, word.meaning, word.translated))
       }
     })
   }
@@ -194,9 +198,11 @@ function rankPlace(text: string, keys: string[]): number {
   return keys.some((key) => text.includes(key)) ? 4 : Infinity
 }
 
-function rankEnglish(entry: Entry, words: string[]): number {
-  if (words.length === 0 || entry.english.length === 0) return Infinity
-  const own = entry.english.map(singular)
+const rankMeaning = (entry: Entry, words: string[]): number => Math.min(...entry.meanings.map((meaning) => rankWords(meaning, words)))
+
+function rankWords(meaning: string[], words: string[]): number {
+  if (words.length === 0 || meaning.length === 0) return Infinity
+  const own = meaning.map(singular)
   if (words.every((word) => own.includes(singular(word)))) return own.length === words.length ? 2 : 2.5
   return words.every((word) => word.length > 2 && own.some((each) => each.startsWith(singular(word)))) ? 5 : Infinity
 }
@@ -216,7 +222,7 @@ export function search(index: SearchIndex, query: string, limit = 40, reading = 
   if (keys.length === 0) return { hits: [], total: 0 }
   const near = nearKey(query)
   const exact = exactKey(query)
-  const english = englishWords(query)
+  const meant = meaningWords(query)
   const apart = query.trim().split(/[\s-]+/).map((word) => typedKeys(word))
 
   const collect = (rank: (entry: Entry) => number): Result | null => {
@@ -243,7 +249,7 @@ export function search(index: SearchIndex, query: string, limit = 40, reading = 
   }
   const bare = keys.map(skeleton).filter((key) => key.length >= 4)
   return (
-    collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), rankEnglish(entry, english))) ??
+    collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), rankMeaning(entry, meant))) ??
     // Words typed apart may be joined, with changed sounds, in the line.
     (apart.length > 1
       ? collect(({ loose }) => (apart.every((word) => word.some((key) => loose.some((own) => own.includes(key)))) ? 1 : Infinity))

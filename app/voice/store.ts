@@ -1,5 +1,6 @@
 // Recordings of people's voices. They stay in this browser: they are never sent anywhere and never synced.
 import type { Stretch } from './shape'
+import { t } from '../lib/labels'
 
 export interface Voice {
   id: string
@@ -64,8 +65,8 @@ async function run<T extends unknown[]>(mode: IDBTransactionMode, work: (store: 
     const full = error instanceof DOMException && error.name === 'QuotaExceededError'
     throw new VoiceError(
       full
-        ? 'There is no room left on this device for the recording. Nothing was saved.'
-        : 'The recordings on this device could not be opened. Reload the page and try again.',
+        ? t('There is no room left on this device for the recording. Nothing was saved.')
+        : t('The recordings on this device could not be opened. Reload the page and try again.'),
       { cause: error },
     )
   } finally {

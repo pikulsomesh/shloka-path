@@ -1,4 +1,5 @@
 import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
+import { t } from './labels'
 
 export interface Section {
   id: string
@@ -18,7 +19,7 @@ const parts = import.meta.glob<Part>(
   { eager: true, import: 'default' },
 )
 
-/** Every text, found from the files under content/texts. */
+/** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
 export const texts: Text[] = Object.entries(infos)
   .map(([path, info]) => {
     const folder = path.slice(0, path.lastIndexOf('/') + 1)
@@ -27,9 +28,9 @@ export const texts: Text[] = Object.entries(infos)
       const part = parts[file]!
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
-      else sections.push({ id: part.section, title: part.title, verses: [...part.verses] })
+      else sections.push({ id: part.section, get title() { return t(part.title) }, verses: [...part.verses] })
     }
-    return { ...info, sections, verses: sections.flatMap((section) => section.verses) }
+    return { ...info, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
   })
   .sort((a, b) => a.order - b.order)
 
@@ -78,7 +79,7 @@ export async function commentaryOn(name: Name): Promise<Commentary> {
 }
 
 /** "Verse 7", or the section title for a verse with no number. */
-export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? `Verse ${verse.number}` : section.title)
+export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? t`Verse ${verse.number}` : section.title)
 
 const ISSUES = 'https://github.com/pikulsomesh/shloka-path/issues/new'
 

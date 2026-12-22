@@ -1,6 +1,7 @@
 <script lang="ts">
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { scripts, toScript } from '../lib/scripts'
+  import { t } from '../lib/labels'
   import { settings, showIn } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
   import '../progress/buttons.css'
@@ -48,7 +49,7 @@
   <p>Twenty short lessons. The most common letters come first, and every word is one of the thousand names.</p>
   <nav aria-label="Script to learn">
     {#each all as one (one)}
-      <a class={{ 'progress-button': true, chosen: one === course }} aria-current={one === course ? 'true' : undefined} href="#/learn-script/{one}">{scripts[one].name}</a>
+      <a class={{ 'progress-button': true, chosen: one === course }} aria-current={one === course ? 'true' : undefined} href="#/learn-script/{one}">{t(scripts[one].name)}</a>
     {/each}
   </nav>
   <p>
@@ -61,7 +62,7 @@
   {/if}
 
   {#each new Set(lessons.map(({ group }) => group)) as group (group)}
-    <h2>{group}</h2>
+    <h2>{t(group)}</h2>
     <ul>
       {#each lessons as { id, letters, group: own }, i (id)}
         {#if own === group}
@@ -79,7 +80,7 @@
 
   <p class="quiet">
     <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    Claude wrote these lessons, and no reader of {scripts[course].name} has checked them yet. For how each letter is said, see <a href="#/sounds">sounds and rhythm</a>.
+    Claude wrote these lessons, and no reader of {t(scripts[course].name)} has checked them yet. For how each letter is said, see <a href="#/sounds">sounds and rhythm</a>.
   </p>
 {/if}
 

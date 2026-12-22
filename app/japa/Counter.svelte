@@ -6,6 +6,7 @@
   import '../progress/buttons.css'
   import { BEADS, japa, rounds } from './count.svelte'
   import ItemText from './ItemText.svelte'
+  import { t } from '../lib/labels'
 
   const item = $derived(japa.item)
   const count = $derived(japa.beads(item.key))
@@ -17,7 +18,7 @@
 
   function add() {
     const finished = japa.add(item.key)
-    message = finished ? 'Round finished.' : ''
+    message = finished ? t('Round finished.') : ''
     if (japa.vibrate) navigator.vibrate?.(finished ? [250, 120, 250] : 25)
   }
 

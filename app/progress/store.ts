@@ -18,6 +18,7 @@ import {
   type VowEndEvent,
   type VowEvent,
 } from './format'
+import { t } from '../lib/labels'
 
 type Filled = 'id' | 'at' | 'day' | 'restored'
 
@@ -129,7 +130,7 @@ export async function openStore(name = 'shloka-path'): Promise<ProgressStore> {
 
   /** Opens the database again if the browser or an update in another tab closed it. */
   function connect(): Promise<IDBDatabase> {
-    if (closed) return Promise.reject(new Error('The progress store is closed.'))
+    if (closed) return Promise.reject(new Error(t('The progress store is closed.')))
     if (database) return database
     const opening = openDatabase(name).then((db) => {
       const forget = () => { if (database === opening) database = undefined }

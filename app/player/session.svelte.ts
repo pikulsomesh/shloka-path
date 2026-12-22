@@ -5,6 +5,7 @@ import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Pre
 import { playingSeconds } from './sound'
 import { voices } from '../voice/voices.svelte'
 import { catalog, firstVerse, inChosenVoice } from './source'
+import { t } from '../lib/labels'
 
 const { items } = catalog
 /** The texts that can be played whole, in reading order. */
@@ -162,7 +163,7 @@ class Session {
   /** Makes an empty list and chooses it. */
   newList(): void {
     const { lists } = this.preferences
-    const list: PlayList = { id: `own-${Date.now()}`, name: `My list ${lists.length + 1}`, parts: [], how: plain }
+    const list: PlayList = { id: `own-${Date.now()}`, name: t`My list ${lists.length + 1}`, parts: [], how: plain }
     this.player.stop()
     this.save({ ...this.preferences, kind: 'list', list: list.id, lists: [...lists, list] })
   }

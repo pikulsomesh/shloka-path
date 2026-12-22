@@ -4,6 +4,8 @@
 </script>
 
 <script lang="ts">
+  import { writeTime } from '../lib/dates'
+  import { t } from '../lib/labels'
   import type { Meanings, Verse } from '../../content/types'
   import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
@@ -32,7 +34,7 @@
   const every = $derived(verses.every(isUnreviewed))
   const some = $derived(verses.some(isUnreviewed))
   const meaningOf = (verse: Verse) => verse.meaning ?? meanings.verses[verse.id]?.meaning
-  const today = new Intl.DateTimeFormat('en', { dateStyle: 'long' }).format(new Date())
+  const today = $derived(writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' }))
 </script>
 
 <div class="pages" style:--line-size="{letters}pt">
@@ -42,7 +44,7 @@
       <strong>Unreviewed.</strong>
       {#if some}{every ? 'The word breaks' : 'The word breaks of the verses marked “Unreviewed”'} have not been checked by a person yet.{/if}
       {#if extra !== 'none'}The meanings have not been checked by a person yet either.{/if}
-      {#if extra !== 'none' && settings.meanings !== 'en'}Claude translated them into {languages[settings.meanings].name}, and what is not translated is in English.{/if}
+      {#if extra !== 'none' && settings.meanings !== 'en'}Claude translated them into {t(languages[settings.meanings].name)}, and what is not translated is in English.{/if}
     </p>
   {/if}
   {#if reading === 'easy'}
