@@ -27,7 +27,7 @@
 
 <h2>Still to come</h2>
 <ul>
-  {#if catalog.placeholder}<li>The chanting, for every verse. Until then Listen plays soft tones.</li>{/if}
+  <li>{#if catalog.placeholder}The chanting, for every verse. Until then Listen plays soft tones.{:else}The chanting for the other texts.{/if}</li>
   <li>Checking how you say a verse, if it proves accurate enough.</li>
 </ul>
 <p class="build">This copy: <code data-testid="commit">{__COMMIT__}</code></p>
