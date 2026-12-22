@@ -1,9 +1,11 @@
-import { toRoman } from '../lib/sanskrit.ts'
+import { fromIndianScript } from '../lib/scripts.ts'
 
 /** The parts of a verse that search needs. */
 export interface SearchableVerse {
   id: string
-  /** How the verse is labelled, such as "Verse 7". */
+  /** Id of the text it belongs to. */
+  text: string
+  /** How the verse is labelled, such as "Viṣṇu Sahasranāma, verse 7". */
   title: string
   number?: number
   meaning?: string
@@ -12,6 +14,7 @@ export interface SearchableVerse {
 
 interface Place {
   verse: string
+  text: string
   title: string
   number?: number
 }
@@ -25,7 +28,7 @@ export interface Result {
 
 /** One spelling for each sound, in Roman, whichever script or accents were typed. */
 const spell = (text: string): string =>
-  toRoman(text.normalize('NFC').replace(/ॐ/g, 'ओं').replace(/[\u200c\u200d]/g, ''))
+  fromIndianScript(text.normalize('NFC').replace(/ॐ/g, 'ओं').replace(/[\u200c\u200d]/g, ''))
     .toLowerCase()
     .replace(/ṁ/g, 'ṃ')
     .replace(/ē/g, 'e')
@@ -65,11 +68,19 @@ export function looseKey(text: string, vocalicR = 'ri'): string {
 /** Hindi and Bengali often leave out a short a or the s in kṣ: parmatma, lakhmi. Used only when nothing else matches. */
 const skeleton = (key: string): string => key.replace(/ks/g, 'k').replace(/a/g, '')
 
+/**
+ * Tamil writes k, kh, g and gh with one letter, and often uses ச for ś, s and j. People also add vowels between
+ * consonants, as in கிருஷ்ணன். So Tamil is compared in rows of sounds, first with the vowels and then without.
+ */
+const tamilKey = (text: string, vocalicR = 'ri'): string =>
+  looseKey(spell(text).replace(/[cjśṣ]h?/g, 's').replace(/g/g, 'k').replace(/ḍ/g, 'ṭ').replace(/d/g, 't').replace(/b/g, 'p'), vocalicR)
+const consonants = (key: string): string => key.replace(/[aeiou]/g, '')
+const TAMIL = /\p{Script=Tamil}/u
+
 const LEAST = 2
 
 /** Keys to try together. More typing, or the next word, can change how a word ends. */
-function typedKeys(text: string): string[] {
-  const key = looseKey(text)
+function typedKeys(text: string, key = looseKey(text)): string[] {
   const keys = [key]
   if (key.endsWith('m')) keys.push(key.slice(0, -1) + 'n')
   if (key.endsWith('h')) keys.push(key.slice(0, -1))
@@ -95,6 +106,8 @@ const singular = (word: string): string => (word.length > 3 ? word.replace(/s$/,
 interface Entry {
   hit: Hit
   loose: string[]
+  /** Filled in by the first search in Tamil. */
+  tamil?: string[]
   near: string
   exact: string
   english: string[]
@@ -113,8 +126,8 @@ export function buildIndex(verses: SearchableVerse[]): SearchIndex {
     exact: exactKey(sanskrit),
     english: englishWords(english),
   })
-  for (const { id, title, number, meaning, lines: own } of verses) {
-    const place = { verse: id, title, number }
+  for (const { id, text, title, number, meaning, lines: own } of verses) {
+    const place = { verse: id, text, title, number }
     own.forEach(({ printed, words }, i) => {
       lines.push(entry({ ...place, kind: 'verse', line: printed }, printed, i === 0 ? meaning : ''))
       for (const word of words) {
@@ -128,7 +141,11 @@ export function buildIndex(verses: SearchableVerse[]): SearchIndex {
 
 /** Reads "43", "verse 43", "shloka no. 43", "name 998", "#998", and the same in Devanagari. */
 function readNumber(query: string): { number: number; only?: Hit['kind'] } | null {
-  const text = query.trim().toLowerCase().replace(/[०-९]/g, (digit) => String(digit.charCodeAt(0) - 0x966))
+  // The digits of each Indian script stand in the same place in its own block of 128 letters.
+  const text = query.trim().toLowerCase().replace(/[\u0900-\u0d7f]/g, (letter) => {
+    const digit = (letter.charCodeAt(0) % 0x80) - 0x66
+    return digit >= 0 && digit <= 9 ? String(digit) : letter
+  })
   const match = /^(?:(#|[\p{L}\p{M}]+)\.?\s*)?(?:(?:no|number)\b\.?\s*)?(\d{1,4})\.?$/u.exec(text)
   if (!match) return null
   const [, label, digits] = match
@@ -139,7 +156,7 @@ function readNumber(query: string): { number: number; only?: Hit['kind'] } | nul
   return null
 }
 
-function jump(index: SearchIndex, { number, only }: { number: number; only?: Hit['kind'] }): Hit[] {
+function jump(index: SearchIndex, { number, only }: { number: number; only?: Hit['kind'] }, reading: string): Hit[] {
   const withNames = new Set(index.filter(({ hit }) => hit.kind === 'name').map(({ hit }) => hit.verse))
   const verses = new Map<string, Hit>() // the first line of each verse with this number
   const names: Hit[] = []
@@ -148,8 +165,10 @@ function jump(index: SearchIndex, { number, only }: { number: number; only?: Hit
       if (hit.name === number) names.push(hit)
     } else if (hit.number === number && !verses.has(hit.verse)) verses.set(hit.verse, hit)
   }
-  // Prayers and other texts number their verses from 1 again. The verses of names come first.
-  const found = [...verses.values()].sort((a, b) => Number(withNames.has(b.verse)) - Number(withNames.has(a.verse)))
+  // Prayers and other texts number their verses from 1 again. The text being read comes first, then verses of names.
+  const here = (hit: Hit) => Number(hit.text === reading)
+  const found = [...verses.values()].sort((a, b) => here(b) - here(a) || Number(withNames.has(b.verse)) - Number(withNames.has(a.verse)))
+  names.sort((a, b) => here(b) - here(a))
   return [...(only === 'name' ? [] : found), ...(only === 'verse' ? [] : names)]
 }
 
@@ -169,6 +188,12 @@ function rankSanskrit(entry: Entry, keys: string[], near: string, exact: string)
   return best
 }
 
+/** A match at the start is better than one inside. */
+function rankPlace(text: string, keys: string[]): number {
+  if (keys.some((key) => text.startsWith(key))) return 3
+  return keys.some((key) => text.includes(key)) ? 4 : Infinity
+}
+
 function rankEnglish(entry: Entry, words: string[]): number {
   if (words.length === 0 || entry.english.length === 0) return Infinity
   const own = entry.english.map(singular)
@@ -176,11 +201,14 @@ function rankEnglish(entry: Entry, words: string[]): number {
   return words.every((word) => word.length > 2 && own.some((each) => each.startsWith(singular(word)))) ? 5 : Infinity
 }
 
-/** The best matches first. Where a name and a verse line match equally well, the name comes first. */
-export function search(index: SearchIndex, query: string, limit = 40): Result {
+/**
+ * The best matches first. Where two match equally well, the text being read comes before other texts, and a name before
+ * a verse line.
+ */
+export function search(index: SearchIndex, query: string, limit = 40, reading = ''): Result {
   const number = readNumber(query)
   if (number) {
-    const hits = jump(index, number)
+    const hits = jump(index, number, reading)
     return { hits: hits.slice(0, limit), total: hits.length }
   }
 
@@ -189,17 +217,30 @@ export function search(index: SearchIndex, query: string, limit = 40): Result {
   const near = nearKey(query)
   const exact = exactKey(query)
   const english = englishWords(query)
-  const apart = query.trim().split(/[\s-]+/).map(typedKeys)
+  const apart = query.trim().split(/[\s-]+/).map((word) => typedKeys(word))
 
   const collect = (rank: (entry: Entry) => number): Result | null => {
     const found = index
-      .map((entry) => ({ hit: entry.hit, score: rank(entry) + (entry.hit.kind === 'verse' ? 0.1 : 0) }))
+      .map((entry) => ({ hit: entry.hit, score: rank(entry) + (entry.hit.kind === 'verse' ? 0.1 : 0) + (entry.hit.text === reading ? 0 : 0.01) }))
       .filter(({ score }) => score < Infinity)
       .sort((a, b) => a.score - b.score)
     return found.length > 0 ? { hits: found.slice(0, limit).map(({ hit }) => hit), total: found.length } : null
   }
 
   const trimmed = trimmedKeys(keys)
+  if (TAMIL.test(query)) {
+    const own = typedKeys(query, tamilKey(query))
+    const inRows = [...own, ...trimmedKeys(own)]
+    const bones = own.map((key) => consonants(key).replace(/[nm]$/, '')).filter((key) => key.length >= 3)
+    const rows = (entry: Entry) =>
+      (entry.tamil ??= ['ri', 'ru'].map((r) => tamilKey(entry.hit.kind === 'name' ? entry.hit.form : entry.hit.line, r)))
+    const best = (entry: Entry, parts: string[], change = (key: string) => key) =>
+      Math.min(...rows(entry).map((row) => rankPlace(change(row), parts)))
+    return (
+      collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), best(entry, inRows) + 0.5)) ??
+      collect((entry) => best(entry, bones, consonants)) ?? { hits: [], total: 0 }
+    )
+  }
   const bare = keys.map(skeleton).filter((key) => key.length >= 4)
   return (
     collect((entry) => Math.min(rankSanskrit(entry, keys, near, exact), rankEnglish(entry, english))) ??
@@ -208,9 +249,6 @@ export function search(index: SearchIndex, query: string, limit = 40): Result {
       ? collect(({ loose }) => (apart.every((word) => word.some((key) => loose.some((own) => own.includes(key)))) ? 1 : Infinity))
       : null) ??
     collect((entry) => rankSanskrit(entry, trimmed, near, exact)) ??
-    collect(({ loose }) => {
-      const at = Math.min(...loose.flatMap((own) => bare.map((key) => skeleton(own).indexOf(key))).filter((found) => found >= 0))
-      return at === 0 ? 1 : at < Infinity ? 2 : Infinity
-    }) ?? { hits: [], total: 0 }
+    collect(({ loose }) => Math.min(...loose.map((own) => rankPlace(skeleton(own), bare)))) ?? { hits: [], total: 0 }
   )
 }

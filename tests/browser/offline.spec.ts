@@ -20,9 +20,17 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
   site.write('index.html', site.read('index.html').replace(/<title>.*<\/title>/, `<title>${title}</title>`))
 }
 
-/** Opens the site again until it shows the title, as someone would over a few visits. */
+/** The fonts that are saved only when their script is chosen. */
+const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
+/** The meanings in other languages, saved only when their language is chosen. */
+const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
+
+/**
+ * Opens the site again until it shows the title, as someone would over a few visits. Chrome looks for a new release only
+ * after a page has been left alone for a moment, so each visit lasts a little.
+ */
 const eventually = (page: Page, title: string) =>
-  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 15_000 }).toMatch(new RegExp(`${title}$`))
+  expect.poll(async () => { await page.reload(); return page.title() }, { timeout: 25_000, intervals: [3_000] }).toMatch(new RegExp(`${title}$`))
 
 test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
@@ -74,13 +82,23 @@ test('the whole text can be read without a connection', async ({ page, context }
   expect(unread).toEqual([])
 })
 
+test('dates for another city can be worked out without a connection', async ({ page, context }) => {
+  await page.goto('./')
+  await saved(page)
+  await context.setOffline(true)
+  await page.goto('./#/ekadashi/city')
+  await page.getByLabel('City').fill('Bombay')
+  await page.getByRole('button', { name: 'Mumbai' }).click()
+  await expect(page.getByRole('heading', { name: 'Dates for Mumbai' })).toBeVisible({ timeout: 20_000 })
+})
+
 test('every file of the build is saved, apart from those left out on purpose', async ({ page }) => {
   await page.goto('./')
   await saved(page)
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !/\.(map|wasm|onnx)$/.test(file))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
@@ -145,6 +163,7 @@ test('a new release replaces the old copy and keeps progress and audio', async (
 })
 
 test('a page left open through an update can still load its own files', async ({ page, context, site }) => {
+  test.slow()
   site.write('assets/early-1.js', 'export default "first"')
   site.release()
   await page.goto(site.url)
@@ -261,4 +280,42 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
     ended: true,
     two: 'refused',
   })
+})
+
+test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
+  test.slow()
+  const kept = () =>
+    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
+  const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
+  const shown = async () => {
+    await page.goto(`${site.url}#/read/vsn-names-1`)
+    await page.reload()
+    await expect(page.locator('#vsn-names-1')).toContainText('విష్ణు')
+    await expect.poll(() => page.evaluate(() => [...document.fonts].find(({ family }) => family.includes('Tiro Telugu'))?.status)).toBe('loaded')
+  }
+  await page.goto(site.url)
+  await saved(page)
+  expect(fetched()).toEqual([])
+  await page.goto(`${site.url}#/settings`)
+  await page.getByLabel('Script', { exact: true }).selectOption({ label: 'Telugu · తెలుగు' })
+  await expect.poll(kept).toEqual([expect.stringContaining('tiro-telugu')])
+  expect(fetched()).toHaveLength(1)
+
+  await context.setOffline(true)
+  await shown()
+  await context.setOffline(false)
+
+  // A release with a changed font: the new file replaces the old one, although nobody has opened a verse since.
+  const [before] = await kept()
+  const after = before!.replace(/.{8}\.woff2$/, 'NEWfont1.woff2')
+  site.copy(`assets/${before}`, `assets/${after}`)
+  const script = site.list('assets').find((file) => file.endsWith('.js') && site.read(file).includes(before!))!
+  site.write(script, site.read(script).replaceAll(before!, after))
+  site.remove(`assets/${before}`)
+  retitle(site, 'New font')
+  site.release()
+  await eventually(page, 'New font')
+  await expect.poll(kept).toEqual([after])
+  await context.setOffline(true)
+  await shown()
 })

@@ -18,6 +18,7 @@
     <li>Say ḥ at the end of a word as a light breath, not a strong h.</li>
   </ul>
   <p>The English words are only near matches, and customs differ between regions. Follow your teacher or family where they differ from this page.</p>
+  <p>To learn the sounds step by step, take the short course on <a href="#/sounds">sounds and rhythm</a>.</p>
 
   {#each letterGroups as { title, about, letters } (title)}
     <h3>{title}</h3>
@@ -49,6 +50,5 @@
   tbody th { width: 6rem; font-weight: 400; white-space: nowrap; }
   .roman { display: inline-block; min-width: 2.2rem; font: 700 1.35rem var(--verse); color: var(--accent); }
   .deva { font: 1.2rem var(--deva); color: var(--muted); }
-  .example { display: block; font: 1.15rem var(--verse); }
-  [data-script='devanagari'] .example { font-family: var(--deva); }
+  .example { display: block; font: 1.15rem var(--script); }
 </style>

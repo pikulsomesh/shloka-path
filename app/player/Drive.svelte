@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { describeRange } from './catalog'
+  import { playerKeys } from './keys'
   import { pauses } from './preferences'
   import { playerSession } from './session.svelte'
   import { catalog } from './source'
@@ -10,20 +10,21 @@
   const session = playerSession()
   const { player } = session
 
-  const choices = $derived(session.preferences)
-  const what = $derived.by(() => {
-    const first = session.chosen[0]
-    return first ? describeRange(first.verse, session.chosen.at(-1)!.verse) : ''
-  })
+  const choices = $derived(session.how)
+  const from = $derived(session.place > 0 ? session.playable[session.place]?.verse : undefined)
   const how = $derived(
     [
       `${choices.speed}× speed`,
       choices.repeats === 1 ? 'each once' : `each ${choices.repeats} times`,
-      pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
+      choices.pause === 'ear'
+        ? 'learning by ear'
+        : pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
       choices.loop ? 'starting again at the end' : '',
     ].filter(Boolean).join(', '),
   )
 </script>
+
+<svelte:window onkeydown={(event) => playerKeys(event, player, () => session.start())} />
 
 {#if player.active}
   <div class="road">
@@ -41,11 +42,11 @@
   {#if session.playable.length === 0}
     <p>The chosen verses have no sound yet.</p>
   {:else}
-    <p class="what">{what}</p>
+    <p class="what">{session.title}{from ? `, continuing from ${from.number ? `verse ${from.number}` : from.label}` : ''}</p>
     <p class="how">{how[0]!.toUpperCase() + how.slice(1)}.</p>
     <button class="start filled" onclick={() => session.start()}>Start</button>
     <p role="status">
-      {#if player.state === 'finished'}Finished.{:else if player.state === 'failed'}The sound could not be loaded. Check your
+      {#if player.state === 'finished'}Finished.{:else if player.state === 'asleep'}Stopped by the sleep timer.{:else if player.state === 'failed'}The sound could not be loaded. Check your
         connection, then press Start.{/if}
     </p>
     <p>Press Start before you set off. Everything after that is sound only, so you can lock the phone and leave it alone.</p>
@@ -91,7 +92,7 @@
   .end {
     position: absolute;
     top: max(1rem, env(safe-area-inset-top));
-    right: 1rem;
+    right: max(1rem, env(safe-area-inset-right));
     min-width: 5rem;
     height: 3.25rem;
     border: 1px solid #463127;

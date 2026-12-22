@@ -25,7 +25,7 @@ test('links open the right part of the help page', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('link', { name: 'How to read the marks' }).click()
   await expect(page.getByRole('heading', { name: 'Reading the marks' })).toBeInViewport()
-  for (const name of ['What “unreviewed” means', 'Saying the letters', 'Putting it on your phone']) {
+  for (const name of ['What “unreviewed” means', 'Saying the letters', 'Installing the app']) {
     await page.getByRole('navigation', { name: 'On this page' }).getByRole('link', { name }).click()
     await expect(page.getByRole('heading', { name })).toBeInViewport()
   }
@@ -36,7 +36,7 @@ test('links open the right part of the help page', async ({ page }) => {
 
 test('the help page fits the screen and follows the script setting', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('radio', { name: 'Devanagari' }).check()
+  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
   await page.goto('./#/help')
   await expect(page.locator('#help-marks')).toContainText('विष्णुर्-वषट्-कारो')
   await expect(page.locator('#help-letters')).toContainText('केशवः')
@@ -49,10 +49,10 @@ test('an “Unreviewed” label explains itself', async ({ page }) => {
   await expect(page.getByText('not been checked by a person yet')).toBeInViewport()
 })
 
-test('a first visit has one way to start, and lessons follow once the welcome is closed', async ({ page }) => {
+test('a first visit has one way to start, and reading follows once the welcome is closed', async ({ page }) => {
   await page.goto('./')
   await expect(page.getByRole('link', { name: 'Start with verse 1' })).toBeVisible()
-  await expect(page.getByRole('link', { name: /^Start learning/ })).toBeHidden()
+  await expect(page.getByRole('link', { name: /^Start reading/ })).toBeHidden()
   await page.getByRole('button', { name: 'Not now' }).click()
-  await expect(page.getByRole('link', { name: /^Start learning/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Start reading/ })).toBeVisible()
 })

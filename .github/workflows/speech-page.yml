@@ -1,13 +1,12 @@
 name: Speech page
 
+# Started by hand, because it takes three machines and is only needed when the model or its speed changes.
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - app/coach/**
-      - tests/speech/**
-      - playwright.speech.config.ts
-      - .github/workflows/speech-page.yml
+    inputs:
+      systems:
+        description: Systems to test, as a JSON list
+        default: '["ubuntu-latest", "windows-latest", "macos-latest"]'
 
 permissions:
   contents: read
@@ -31,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        system: [ubuntu-latest, windows-latest, macos-latest]
+        system: ${{ fromJSON(inputs.systems) }}
     runs-on: ${{ matrix.system }}
     timeout-minutes: 30
     defaults:

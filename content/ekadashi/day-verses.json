@@ -1,0 +1,292 @@
+{
+ "intention": {
+  "id": "intention",
+  "metre": "anushtubh",
+  "meaning": "I will stay without food on Ekadashi and eat on the next day, lotus-eyed one. Be my refuge, Acyuta.",
+  "lines": [
+   {
+    "printed": "ekādaśyāṃ nirāhāraḥ sthitvāhamapare’hani",
+    "easy": "ekādaśyāṃ nirāhāraḥ sthitvāha-mapare-’hani",
+    "words": [
+     {
+      "form": "ekādaśyām",
+      "parts": [
+       "ekādaśyām"
+      ],
+      "at": [
+       0
+      ],
+      "meaning": "on the eleventh lunar day",
+      "confidence": "high"
+     },
+     {
+      "form": "nirāhāraḥ",
+      "parts": [
+       "nir",
+       "āhāraḥ"
+      ],
+      "at": [
+       1
+      ],
+      "join": "m before n becomes ṃ",
+      "meaning": "without food",
+      "confidence": "high"
+     },
+     {
+      "form": "sthitvā",
+      "parts": [
+       "sthitvā"
+      ],
+      "at": [
+       2
+      ],
+      "meaning": "having stayed",
+      "confidence": "high"
+     },
+     {
+      "form": "aham",
+      "parts": [
+       "aham"
+      ],
+      "at": [
+       2
+      ],
+      "join": "ā + a becomes ā",
+      "meaning": "I",
+      "confidence": "high"
+     },
+     {
+      "form": "apare",
+      "parts": [
+       "apare"
+      ],
+      "at": [
+       2
+      ],
+      "meaning": "on the next",
+      "confidence": "high"
+     },
+     {
+      "form": "ahani",
+      "parts": [
+       "ahani"
+      ],
+      "at": [
+       2
+      ],
+      "join": "e stays, and the a after it falls silent",
+      "meaning": "day",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "printed": "bhokṣyāmi puṇḍarīkākṣa śaraṇaṃ me bhavācyuta",
+    "easy": "bhokṣyāmi puṇḍarī-kākṣa śaraṇaṃ me bhavācyuta",
+    "words": [
+     {
+      "form": "bhokṣyāmi",
+      "parts": [
+       "bhokṣyāmi"
+      ],
+      "at": [
+       0
+      ],
+      "meaning": "I will eat",
+      "confidence": "high"
+     },
+     {
+      "form": "puṇḍarīkākṣa",
+      "parts": [
+       "puṇḍarīka",
+       "akṣa"
+      ],
+      "at": [
+       1
+      ],
+      "inside": [
+       "a + a becomes ā"
+      ],
+      "meaning": "lotus-eyed one",
+      "confidence": "high"
+     },
+     {
+      "form": "śaraṇam",
+      "parts": [
+       "śaraṇam"
+      ],
+      "at": [
+       2
+      ],
+      "meaning": "refuge",
+      "confidence": "high"
+     },
+     {
+      "form": "me",
+      "parts": [
+       "me"
+      ],
+      "at": [
+       3
+      ],
+      "join": "m before m becomes ṃ",
+      "meaning": "my",
+      "confidence": "high"
+     },
+     {
+      "form": "bhava",
+      "parts": [
+       "bhava"
+      ],
+      "at": [
+       4
+      ],
+      "meaning": "be",
+      "confidence": "high"
+     },
+     {
+      "form": "acyuta",
+      "parts": [
+       "acyuta"
+      ],
+      "at": [
+       4
+      ],
+      "join": "a + a becomes ā",
+      "meaning": "Acyuta, the unfailing",
+      "confidence": "high"
+     }
+    ]
+   }
+  ]
+ },
+ "prayer": {
+  "id": "prayer",
+  "metre": "anushtubh",
+  "meaning": "I am blind with the darkness of not knowing. Be pleased by this vow, Keśava. Turn a kind face to me, and give me the sight of knowledge.",
+  "lines": [
+   {
+    "printed": "ajñānatimirāndhasya vratenānena keśava",
+    "easy": "ajñāna-timirān-dhasya vratenā-nena keśava",
+    "words": [
+     {
+      "form": "ajñānatimirāndhasya",
+      "parts": [
+       "ajñāna",
+       "timira",
+       "andhasya"
+      ],
+      "at": [
+       0
+      ],
+      "inside": [
+       "a + a becomes ā"
+      ],
+      "meaning": "of one blind with the darkness of not knowing",
+      "confidence": "high"
+     },
+     {
+      "form": "vratena",
+      "parts": [
+       "vratena"
+      ],
+      "at": [
+       1
+      ],
+      "meaning": "by the vow",
+      "confidence": "high"
+     },
+     {
+      "form": "anena",
+      "parts": [
+       "anena"
+      ],
+      "at": [
+       1
+      ],
+      "join": "a + a becomes ā",
+      "meaning": "this",
+      "confidence": "high"
+     },
+     {
+      "form": "keśava",
+      "parts": [
+       "keśava"
+      ],
+      "at": [
+       2
+      ],
+      "meaning": "Keśava",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "printed": "prasīda sumukho bhūtvā jñānadṛṣṭiprado bhava",
+    "easy": "prasīda sumukho bhūtvā jñāna-dṛṣṭi-prado bhava",
+    "words": [
+     {
+      "form": "prasīda",
+      "parts": [
+       "prasīda"
+      ],
+      "at": [
+       0
+      ],
+      "meaning": "be pleased",
+      "confidence": "high"
+     },
+     {
+      "form": "sumukhaḥ",
+      "parts": [
+       "su",
+       "mukhaḥ"
+      ],
+      "at": [
+       1
+      ],
+      "meaning": "of kind face",
+      "confidence": "high"
+     },
+     {
+      "form": "bhūtvā",
+      "parts": [
+       "bhūtvā"
+      ],
+      "at": [
+       2
+      ],
+      "join": "aḥ before bh becomes o",
+      "meaning": "having become",
+      "confidence": "high"
+     },
+     {
+      "form": "jñānadṛṣṭipradaḥ",
+      "parts": [
+       "jñāna",
+       "dṛṣṭi",
+       "pradaḥ"
+      ],
+      "at": [
+       3
+      ],
+      "meaning": "giver of the sight of knowledge",
+      "confidence": "high"
+     },
+     {
+      "form": "bhava",
+      "parts": [
+       "bhava"
+      ],
+      "at": [
+       4
+      ],
+      "join": "aḥ before bh becomes o",
+      "meaning": "be",
+      "confidence": "high"
+     }
+    ]
+   }
+  ]
+ }
+}
