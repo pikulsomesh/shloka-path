@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
+  import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
   import Commentary from './Commentary.svelte'
@@ -54,6 +55,7 @@
       <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
     </details>
   {/if}
+  {#if name}{#each namePanels as { component: Panel }, i (i)}<Panel {name} />{/each}{/if}
 </section>
 
 <style>

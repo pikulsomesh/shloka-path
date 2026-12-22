@@ -1,4 +1,5 @@
 <script lang="ts">
+  import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import { reasons, upcoming, whenIs } from './calendar'
   import Days from './Days.svelte'
@@ -30,6 +31,7 @@
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>
+<MoreLinks on="ekadashi" title="More for Ekadashi" />
 
 <h2>Dates for Dallas</h2>
 <p>

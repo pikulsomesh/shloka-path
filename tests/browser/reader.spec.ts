@@ -46,7 +46,7 @@ test('an address opens a verse and a name', async ({ page }) => {
 
 test('settings change the text and are remembered', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script').selectOption('devanagari')
+  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
   await page.getByRole('radio', { name: 'Night' }).check()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
@@ -91,7 +91,7 @@ test('the display choices open over the text and keep the verse where it is', as
   await page.getByRole('radio', { name: 'Huge' }).check()
   await kept('Huge')
   for (const script of ['devanagari', 'tamil']) {
-    await page.getByLabel('Script').selectOption(script)
+    await page.getByLabel('Script', { exact: true }).selectOption(script)
     await page.evaluate(() => document.fonts.ready)
     await kept(script)
   }
@@ -126,7 +126,7 @@ test('contents lead to a section and to every tenth verse', async ({ page }) => 
 
 test('the verses can be read in other Indian scripts, with the same breaks', async ({ page }) => {
   await page.goto('./#/settings')
-  const choice = page.getByLabel('Script')
+  const choice = page.getByLabel('Script', { exact: true })
   await expect(choice.getByRole('option')).toHaveCount(9)
   for (const [script, start] of [
     ['bengali', 'বিশ্বং বিষ্ণুর্-বষট্-কারো'],
