@@ -86,9 +86,9 @@
           <a href="#/stories">
             <strong>Stories behind the names</strong>
             <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
-            </a>
-          </li>
-          {#each file.themes as item (item.id)}
+          </a>
+        </li>
+        {#each file.themes as item (item.id)}
           <li>
             <a href="#/names/{item.id}">
               <strong>{item.title}</strong>
