@@ -89,7 +89,8 @@
   {#each divisions as division (division.id)}
     <details open={division.id === (opened ?? last?.division.id) || divisions.length === 1}>
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
-      <ol>
+      {#if division.note}<p class="quiet">{division.note}</p>{/if}
+      <ol class={{ numbers: division.chapters.every(({ title, detailed }) => !title && !detailed) }}>
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
@@ -133,6 +134,9 @@
   summary h2 { margin: 0; font-size: 1.15rem; }
   summary span { color: var(--muted); white-space: nowrap; }
   ol { list-style: none; margin: 0 0 1rem; padding: 0; columns: 20rem 2; column-gap: 2rem; }
+  /* Chapters that have only a number stand side by side. */
+  ol.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); gap: 0 0.5rem; }
+  ol.numbers li:has(.tag) { grid-column: span 3; }
   li { break-inside: avoid; }
   ol a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; padding: 0.55rem 0; line-height: 1.6rem; }
   ol a[aria-current] { font-weight: 700; }

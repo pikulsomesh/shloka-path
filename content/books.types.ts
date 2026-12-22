@@ -26,6 +26,8 @@ export interface Division {
   title: string
   /** For a part that many people read by itself. It gets its own place on the shelf and its own page, #/book/<book>/<division>. */
   alone?: { title: string; about: string; order: number }
+  /** One line about this division, such as which version of the text it holds. */
+  note?: string
   chapters: Chapter[]
 }
 

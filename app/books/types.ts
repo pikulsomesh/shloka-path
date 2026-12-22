@@ -1,7 +1,8 @@
+import type { BookVerse } from '../../tools/books/format'
 import type { BookInfo, Chapter, Division } from '../../content/books.types'
 
 /** A chapter as the app loads it. */
-export type PackedChapter = { number?: string; speaker?: string; prose?: true; lines: string[] }[]
+export type PackedChapter = BookVerse[]
 
 export interface IndexedChapter extends Chapter {
   /** The packed file that holds it. */
