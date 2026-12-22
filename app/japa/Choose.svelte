@@ -114,6 +114,8 @@
   />
 {/if}
 
+<p><a class="other" href="#/offering">Say the thousand names, one by one</a></p>
+
 <h2>Repeat something else</h2>
 <Search label="Find a name or a line" address={(hit) => `#/japa/${keyOf(hit)}`} />
 <ul>
@@ -130,6 +132,7 @@
 <p class="quiet">Finished rounds are part of your progress and count as a day of practice. A round you have not finished stays on this device.</p>
 
 <style>
+  .other { display: inline-block; line-height: 2.75rem; }
   .top { display: flex; align-items: center; justify-content: space-between; }
   section { outline: none; }
   .quiet { color: var(--muted); }

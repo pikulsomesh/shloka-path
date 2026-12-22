@@ -56,6 +56,7 @@
       <p>The word breaks, and the way each word is divided by meaning, were prepared by a computer using published sources. “Unreviewed” means they have not been checked by a person yet.</p>
       <p>Automatic checks make sure that the pieces add up to the printed line and that each piece can be said by itself. They cannot tell whether a word was divided the way a scholar would divide it. Where the sources disagree or a split is uncertain, the word’s details say so.</p>
       <p>Meanings in languages other than English were translated by Claude from the English ones. They stay unreviewed until someone who reads that language has checked them. Tap a word to see the English beside it.</p>
+      <p>The simple meanings and the stories behind the names were written by Claude too. Each story names the text it follows.</p>
       <p>Recordings made with a computer voice stay unreviewed until a person has listened to them.</p>
       <p>If something looks wrong, tap the word and choose “Report a mistake”. That opens a form on GitHub, which needs a free account.</p>
     {/if}

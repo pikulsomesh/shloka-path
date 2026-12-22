@@ -38,3 +38,24 @@ test('going from one theme to another starts at the top', async ({ page }) => {
   await page.evaluate(() => (location.hash = '#/names/self'))
   await expect(page.getByRole('heading', { level: 1, name: 'The Supreme Self' })).toBeInViewport()
 })
+
+test('two commentaries stand side by side, and a name shows them on its own page', async ({ page }) => {
+  await page.goto('./#/names')
+  await page.getByRole('link', { name: /^Two commentaries/ }).click()
+  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+  await expect(page.getByText('As Rāma, he shone all the more when he married Sītā.')).toBeVisible()
+  await page.getByRole('link', { name: 'parameśvaraḥ' }).click()
+  await expect(page.getByRole('heading', { name: 'Explained in two ways' })).toBeVisible()
+  await expect(page.getByRole('main').getByText('He is the supreme Lord, the same in all beings.')).toBeVisible()
+  await page.goto('./#/name/3')
+  await expect(page.getByRole('heading', { level: 1, name: 'vaṣaṭkāraḥ' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Explained in two ways' })).toHaveCount(0)
+})
+
+test('a name of another text does not get the themes of Viṣṇu’s names', async ({ page }) => {
+  await page.goto('./#/read/lsn-names-1/1')
+  const details = page.getByRole('dialog')
+  await expect(details).toContainText('Name 1')
+  await expect(details.getByText(/^Themes?:/)).toHaveCount(0)
+  await expect(details.getByRole('link', { name: 'Repeat it 108 times' })).toHaveCount(0)
+})
