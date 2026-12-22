@@ -1,5 +1,3 @@
-import { t } from '../lib/labels'
-
 /** Where the reader stopped in each book: "<division>/<chapter>/<verse block>". Kept on this device. */
 const KEY = 'shloka-path-book-places'
 
@@ -25,6 +23,3 @@ export function keepPlaceIn(book: string, place: string): void {
     // Storage is blocked, so the place lasts only as long as the address.
   }
 }
-
-/** "Bāla Kāṇḍa 5", but "Book 10, chapter 5" where the part is itself only a number. */
-export const chapterName = (part: string, chapter: string): string => (/\d$/.test(part) ? t`${part}, chapter ${chapter}` : `${part} ${chapter}`)

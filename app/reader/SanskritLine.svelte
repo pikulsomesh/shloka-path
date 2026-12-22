@@ -3,6 +3,7 @@
   import { chanting } from '../lib/chanting.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
+  import { drawTones, hasTones } from '../lib/tones'
   import { firstSyllable, markLine, runsToHtml, soundsBefore, type Piece } from './marks'
 
   interface Props {
@@ -42,7 +43,10 @@
   /** About as wide as the word, so that its length is a hint too. */
   const width = (piece: Piece) => `${piece.runs.reduce((length, run) => length + run.roman.length, 0) * 0.5}em`
 
-  const html = (q: number, p: number) => runsToHtml(quarters, q, p, show)
+  /** The line below a low tone and the line below a long vowel look alike, so a line shows one kind or the other. */
+  const toned = $derived(settings.tones === 'on' && hasTones(line.printed))
+
+  const html = (q: number, p: number) => (toned ? drawTones(runsToHtml(quarters, q, p, show)) : runsToHtml(quarters, q, p, show))
 
   /** A word that can be a single letter or two in an Indian script, which would be too narrow to tap. */
   const isShort = (piece: Piece) => piece.runs.reduce((length, run) => length + run.roman.length, 0) <= 5
@@ -110,7 +114,7 @@
   wrap inside a quarter are indented, so the two cannot be confused. -->
 <p
   {@attach (onpick || changes) && listen}
-  class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }}
+  class={{ line: true, marked: settings.marks === 'on', toned, pointing: point !== undefined }}
   data-script={settings.script}
   lang={scripts[settings.script].lang}
 >
@@ -154,8 +158,13 @@
   .pointing :global(strong) { color: var(--ink); }
   .line :global(.closing) { white-space: nowrap; }
   .line :global(.danda) { color: var(--muted); font-family: var(--deva); }
-  .marked :global(.long) { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
-  .marked:not([data-script='roman']) :global(.long) { text-underline-offset: 0.42em; }
+  .marked:not(.toned) :global(.long) { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
+  .marked:not([data-script='roman'], .toned) :global(.long) { text-underline-offset: 0.42em; }
+  /* The Roman letters of the app's font have no tone marks, so they are drawn. */
+  .line :global(.low) { text-decoration: underline; text-decoration-thickness: 0.07em; text-underline-offset: 0.2em; text-decoration-skip-ink: none; }
+  .line :global(:is(.high, .high-long)) { position: relative; }
+  .line :global(:is(.high, .high-long)::after) { content: ''; position: absolute; left: calc(50% - 0.035em); top: 0.02em; width: 0; height: 0.3em; border-left: 0.07em solid; }
+  .line :global(.high-long::after) { left: calc(50% - 0.12em); width: 0.12em; border-right: 0.07em solid; }
   .marked :global(.changed) { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   @media (forced-colors: active) {
     .marked :global(.changed) { outline: 1px solid; }

@@ -37,7 +37,7 @@
   }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the word only on a wide screen. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     /* The area to tap is wider than the picture, so it reaches into the gaps beside it. */
     button { margin: 0 -0.75rem; }
     span { display: none; }

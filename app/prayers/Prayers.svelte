@@ -35,7 +35,7 @@
 <p>Say one at its moment. Each takes less than a minute.</p>
 <nav aria-label="Moments of the day">
   <ul>
-    {#each sections as { id, title } (id)}<li><a href="#/prayers/{id}">{title}</a></li>{/each}
+    {#each sections as { id, title } (id)}<li><a class="chip" href="#/prayers/{id}">{title}</a></li>{/each}
   </ul>
 </nav>
 
@@ -72,8 +72,7 @@
 {/if}
 
 <style>
-  nav ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0.5rem 0; padding: 0; list-style: none; }
-  nav a { display: inline-block; line-height: 2.75rem; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; padding: 0; list-style: none; }
   /* The three choices and the buttons share one row, as on Read. */
   .row { display: flex; align-items: center; justify-content: space-between; }
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }

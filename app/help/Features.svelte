@@ -29,23 +29,22 @@
 </script>
 
 {#each parts as { title, href, about, more } (href)}
-  <h3><a {href}>{title}</a></h3>
+  <h3><a class="go" {href}>{title}</a></h3>
   <p>{about}</p>
   {#if more.length > 0}
     <ul>
       {#each more as { label, about, href } (href)}
-        <li><a {href}>{label}</a> <span>{about}</span></li>
+        <li class="opens"><a {href}>{label}</a> <span>{about}</span></li>
       {/each}
     </ul>
   {/if}
 {/each}
 
 <style>
-  h3 { margin: 1rem 0 0; font-size: 1.15rem; line-height: 2.75rem; }
+  h3 { margin: 1rem 0 0; font-size: 1.15rem; }
   p { margin: 0; }
   ul { max-width: 40rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
   li { padding: 0.15rem 0 0.4rem; }
-  li a { display: block; line-height: 2.25rem; }
-  h3 a { display: inline-block; }
+  li a { display: block; font-weight: 600; line-height: 2.25rem; }
   span { display: block; color: var(--muted); }
 </style>

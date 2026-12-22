@@ -81,8 +81,8 @@
     </div>
 
     <nav aria-label="Other verses">
-      {#if before}<a href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
-      {#if after}<a class="next" href="#/verse/{after.id}" rel="next">Next</a>{/if}
+      {#if before}<a class="back" href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
+      {#if after}<a class="next go" href="#/verse/{after.id}" rel="next">Next</a>{/if}
     </nav>
 
     {#if recordedVerse(verse.id) || couldBeMade(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}

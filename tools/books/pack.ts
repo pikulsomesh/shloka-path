@@ -19,6 +19,7 @@ const save = (path: string, data: unknown) => {
 
 export function packBook(info: BookInfo, chapterSource: (division: string, chapter: string) => string): { index: BookIndex, files: Record<string, Record<string, PackedChapter>> } {
   const files: Record<string, Record<string, PackedChapter>> = {}
+  let meanings = false as boolean
   const divisions = info.divisions.map((division) => {
     let file = ''
     let size = Infinity
@@ -35,12 +36,13 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
       }
       size += bytes
       total += bytes
+      meanings ||= verses.some(({ meaning }) => meaning)
       files[file]![`${division.id}/${chapter.id}`] = verses
-      return { ...chapter, file, verses: verses.filter((verse) => !verse.prose && verse.lines.length).length }
+      return { ...chapter, file, verses: verses.filter((verse) => (verse.number || !verse.prose) && verse.lines.length).length }
     })
     return { ...division, chapters, bytes: total }
   })
-  return { index: { ...info, divisions }, files }
+  return { index: { ...info, divisions, ...(meanings && { meanings: true as const }) }, files }
 }
 
 export function packBooks(): void {

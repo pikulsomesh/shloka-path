@@ -74,3 +74,15 @@ Nothing waits for this. The open copy lacks one closing verse and two half verse
 2. Photograph those pages and drop the photos in the project chat, with the name of the book and its publisher.
 
 The photos are only for comparison. They never go into the repository.
+
+## Odia Ramayana and Mahabharata: a copy we may use
+
+Nothing else waits for this. Both poems are centuries old, but the complete copies we found are modern editions with no licence stated.
+
+- **Mahabharata (Sāraḷā Dāsa).** Odia Wikisource has only the first of 18 books, with an editor's footnotes that seem to come from the 1965 edition. The later volumes of that edition on archive.org state no licence.
+- **Ramayana (Baḷarāma Dāsa).** Odia Wikisource has a small piece of two of the seven books. On archive.org we found five parts of a 1976 edition, with no licence stated.
+
+If you want them in the app, one of these would do:
+
+1. If you know a person or press in Odisha that has a typed copy, ask them: "May the open, free app Shloka Path publish your text of this poem under CC BY-SA 4.0?" Put their written yes and the file in the project chat.
+2. If you own or can borrow a copy printed before 1930, send a photo of its title page to the project chat. We will say if it can be used and what to scan.

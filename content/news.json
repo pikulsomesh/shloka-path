@@ -8,9 +8,27 @@
       ]
     },
     {
-      "id": "downloads",
+      "id": "library",
       "date": "2026-12-22",
       "notes": [
+        { "title": "The Library", "about": "Every book in one place, with filters for kind, deity, language and chanting. Go straight to Read, Listen or Practise.", "href": "#/library" },
+        { "title": "Your favourite books on top", "about": "Tap the heart beside a book, and it comes first in Read, Listen and Practise.", "href": "#/library/mine=favourites" }
+      ]
+    },
+    {
+      "id": "long-books",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "The whole Bhagavad Gītā", "about": "All 18 chapters, with word breaks and meanings that nobody has checked yet, also in Hindi and Odia.", "href": "#/read/gita-1-1" },
+        { "title": "The great books, complete", "about": "The Mahābhārata, the Rāmāyaṇa, the Śrīmad Bhāgavatam and the Padma Purāṇa in Sanskrit. Most chapters have no meanings yet.", "href": "#/library" },
+        { "title": "The Sundara Kāṇḍa with meanings", "about": "Every verse has a first English meaning that nobody has checked yet.", "href": "#/book/ramayana/5" },
+        { "title": "The 26 Ekādaśī chapters", "about": "The Padma Purāṇa’s story of each Ekādaśī, with first English meanings that nobody has checked yet.", "href": "#/ekadashi-day" },
+        { "title": "The Devī Māhātmya", "about": "The Caṇḍī in 13 chapters, with word breaks and meanings that nobody has checked yet.", "href": "#/book/devi-mahatmyam" },
+        { "title": "The Gīta Govinda", "about": "Jayadeva’s 24 songs, with first English meanings that nobody has checked yet.", "href": "#/book/gita-govinda" },
+        { "title": "Tulsīdās in Awadhi", "about": "The Hanumān Chālīsā and the whole Rāmcharitmānas, with English meanings that nobody has checked yet.", "href": "#/book/hanuman-chalisa" },
+        { "title": "Books in Odia", "about": "Jagannātha Dāsa’s Bhāgabata and the Lakṣmī Purāṇa, to read in Odia or Roman letters.", "href": "#/book/odia-bhagabata" },
+        { "title": "Songs of Sālabega", "about": "Fourteen songs in Odia, with first English meanings that nobody has checked yet.", "href": "#/book/salabega" },
+        { "title": "Vedic hymns and Upaniṣads", "about": "The Puruṣa and Śrī Sūktas, the Rudram, the peace chants and four Upaniṣads. Learn their tones from a teacher.", "href": "#/book/purusha-suktam" },
         { "title": "Download any book", "about": "Save it as a PDF or an e-book, in your script, all of it or one part.", "href": "#/download" }
       ]
     },

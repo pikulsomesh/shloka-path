@@ -5,7 +5,7 @@ import { explain, readTokens, toProbabilities, type Tokens } from './likelihood.
 import { readSounds, syllables, written, type Sound } from './sounds.ts'
 import type { LineResult, ModelOutput, Verdict } from './types.ts'
 
-/** Starting values. They are to be set from the stage 1 clips, then left alone for stage 2. */
+/** First guesses, which did well on the stage 1 clips. They stay as they are until stage 2 is measured. */
 export const SETTINGS = {
   /** Three readings of the same sound. A positive number favours silence, a negative one favours sound. */
   readings: { cautious: 2, plain: 0, eager: -3 },

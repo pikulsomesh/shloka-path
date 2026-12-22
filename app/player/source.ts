@@ -1,6 +1,7 @@
 import { METRES } from '../lib/metre'
 import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
+import { canChant } from '../device-voice/can-chant'
 import { deviceVoice } from '../device-voice/device-voice.svelte'
 import { inDeviceVoice } from '../device-voice/lines'
 import { voices, voiceSamples } from '../voice/voices.svelte'
@@ -18,7 +19,7 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       id: verse.id,
       get label() { return verse.number ? t`Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title) },
       number: verse.number,
-      text: { id: text.id, get title() { return text.title }, sanskrit: text.language === 'sa' },
+      text: { id: text.id, get title() { return text.title }, sanskrit: canChant(`text/${text.id}`, text.language) },
       sectionId: section.id,
       get section() { return inText(text, section.title) },
       quarter: METRES[verse.metre],

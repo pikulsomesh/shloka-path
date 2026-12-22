@@ -1,0 +1,36 @@
+{
+  "id": "isha-upanishad",
+  "title": "Īśa Upaniṣad",
+  "about": "A short Upaniṣad on seeing the Self in everything, in the versions of two Vedic schools",
+  "order": 53,
+  "source": "Sanskrit Wikisource, revisions 37761 and 310965",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The Kāṇva version is the one most often read as the Upaniṣad. The Mādhyandina version is chapter 40 of the Vājasaneyi Saṃhitā. Both belong to the Śukla Yajurveda. The Wikisource pages do not name the printed editions they were typed from.",
+  "gaps": [
+    "The Kāṇva version has no tone marks in this copy. The Mādhyandina version has them.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisionName": "Version",
+  "divisions": [
+    {
+      "id": "kanva",
+      "title": "Kāṇva version",
+      "note": "Kāṇva school of the Śukla Yajurveda, 18 verses. This copy has no tone marks: a line below a letter shows a long vowel.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "madhyandina",
+      "title": "Mādhyandina version",
+      "note": "Mādhyandina school of the Śukla Yajurveda, 17 verses in a different order, with tone marks.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

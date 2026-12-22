@@ -1,6 +1,6 @@
 // Turns the pages saved from Odia Wikisource into the chapter files of the Lakshmi Purana and the Odia Bhagabata.
 // Run it with: node tools/books/odia-wikisource.ts. The pages are in content/sources/odia/pages.jsonl.gz.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { gunzipSync } from 'node:zlib'
 import type { BookInfo } from '../../content/books.types.ts'
@@ -220,6 +220,29 @@ export function withMeanings(blocks: Block[], file: string): Block[] {
   })
 }
 
+/**
+ * Joins the meanings to a chapter of the Bhagabata. Each line of the file is a couplet's number and its meaning, and a
+ * chapter counts only when every numbered couplet has one. Couplets without a number stay without a meaning.
+ */
+export function withNumberedMeanings(blocks: Block[], file: string, where: string): Block[] {
+  const meanings = new Map(file.trim().split('\n').map((line) => {
+    const [, number, meaning] = line.match(/^(\d+[a-z]?) (.+)$/) ?? []
+    if (!number) throw new Error(`${where}: cannot read "${line}"`)
+    return [number, meaning!]
+  }))
+  const numbers = blocks.flatMap((block) => block.number ?? [])
+  const missing = numbers.filter((number) => !meanings.has(number))
+  const extra = [...meanings.keys()].filter((number) => !numbers.includes(number))
+  if (missing.length || extra.length) throw new Error(`${where}: no meaning for ${missing.join(' ') || 'none'}; no couplet for ${extra.join(' ') || 'none'}`)
+  return blocks.map((block) => (block.number ? { ...block, meaning: meanings.get(block.number)! } : block))
+}
+
+/** The meanings file of a chapter, or nothing where the meanings are still to come. */
+export const meaningsOf = (book: number, chapter: number): string | undefined => {
+  const file = `${root}sources/odia/bhagabata-meanings/${book}/${chapter}.txt`
+  return existsSync(file) ? readFileSync(file, 'utf8') : undefined
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const save = (book: string, division: string, chapters: Block[][]) => {
     const folder = `${root}books/${book}/${division}`
@@ -232,7 +255,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   save('lakshmi-purana', '1', PARTS.map((from, p) => all.slice(from, PARTS[p + 1]).map((block, i) => (block.prose ? block : { number: String(i + 1), ...block }))))
 
   const report: Report = { slips: [], unnumbered: 0, jumps: [], oneHalf: [], odd: [] }
-  const books = skandhas.map((page, b) => skandha(b + 1, rows(page.text), report))
+  const books = skandhas.map((page, b) => skandha(b + 1, rows(page.text), report).map((blocks, c) => {
+    const meanings = meaningsOf(b + 1, c + 1)
+    return meanings ? withNumberedMeanings(blocks, meanings, `${b + 1}.${c + 1}`) : blocks
+  }))
   books.forEach((chapters, b) => save('odia-bhagabata', String(b + 1), chapters))
 
   // A chapter that has fewer couplets than its last number says so at the top.
@@ -246,6 +272,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       return { id: String(c + 1), ...(missing && { note: `The numbers skip ${skips.join(' and ')} in the source, so couplets may be missing there.` }) }
     })
   })
+  const done = books.flatMap((chapters, b) => (chapters.every((blocks) => blocks.some((block) => block.meaning)) ? [b + 1] : []))
+  info.state = `The whole Odia text of the source. ${done.length === books.length ? 'Every book has' : done.length ? `So far book${done.length > 1 ? 's' : ''} ${done.join(', ').replace(/, (\d+)$/, ' and $1')} ${done.length > 1 ? 'have' : 'has'}` : 'No book has'} a first English meaning for each couplet, written by an AI. No person has checked the text or the meanings yet.`
   writeFileSync(file, `${JSON.stringify(info, null, 2)}\n`)
 
   console.log('Lakshmi Purana', all.length, 'blocks. Bhagabata', books.map((chapters) => chapters.length).join(' '), 'chapters,', books.flat(2).filter((block) => !block.prose && !block.kind).length, 'couplets')

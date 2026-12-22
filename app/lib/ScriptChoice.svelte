@@ -25,8 +25,8 @@
       <option value={script}>{own ? `${t(name)} · ${own}` : t(name)}</option>
     {/each}
   </select>
-  {#if note}<p id="{id}-note">{t(note)} <a href="#/help/scripts">More about scripts</a></p>{/if}
-  {#if lessons}<p><a href="#/learn-script/{settings.script}">Learn to read {t(scripts[settings.script].name)}</a></p>{/if}
+  {#if note}<p id="{id}-note">{t(note)} <a class="go" href="#/help/scripts">More about scripts</a></p>{/if}
+  {#if lessons}<p><a class="go" href="#/learn-script/{settings.script}">Learn to read {t(scripts[settings.script].name)}</a></p>{/if}
 </div>
 
 <style>

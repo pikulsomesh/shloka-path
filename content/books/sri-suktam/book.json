@@ -1,0 +1,36 @@
+{
+  "id": "sri-suktam",
+  "title": "Śrī Sūkta",
+  "about": "The hymn to Śrī, goddess of beauty and plenty, from the supplements to the Rigveda",
+  "order": 51,
+  "source": "Sanskrit Wikisource, revision 287919",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The text commonly recited today, the second of two readings on its Wikisource page. The hymn is a supplement (khila) to the Rigveda and is not in the Rigveda itself. The page does not name a printed edition.",
+  "gaps": [
+    "There are no tone marks. No free copy with them was found.",
+    "Copies of this hymn differ in many words, and in how many closing verses they add. The older supplement text of the Rigveda reads some words differently.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "hymn",
+      "title": "The hymn",
+      "note": "The 15 verses of the hymn itself. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this version with them was found.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "The closing verses",
+      "note": "Verses 16 to 36, which were added later and are often recited after the hymn. Verse 16 itself speaks of a hymn of 15 verses. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this version with them was found.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

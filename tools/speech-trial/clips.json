@@ -1,0 +1,2112 @@
+[
+ {
+  "id": "trial-095-2-correct",
+  "verse": "vsn-names-095",
+  "line": 1,
+  "set": "tune",
+  "printed": "anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ",
+  "spoken": "anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-095-2-altered-1",
+  "verse": "vsn-names-095",
+  "line": 1,
+  "set": "tune",
+  "printed": "anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ",
+  "spoken": "anirviṇṇaḥ sadāmarṣī kālodhiṣṭhānamadbhuta",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     8,
+     9
+    ],
+    "from": "lokā",
+    "to": "kālo"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-095-2-altered-2",
+  "verse": "vsn-names-095",
+  "line": 1,
+  "set": "tune",
+  "printed": "anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ",
+  "spoken": "anirviṇṇaḥ sadamarṣī lokādhiṣṭhāmadbhutaḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     5
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     12
+    ],
+    "from": "na",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-095-2-altered-3",
+  "verse": "vsn-names-095",
+  "line": 1,
+  "set": "tune",
+  "printed": "anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ",
+  "spoken": "anirviṇṇaḥ sadāmarṣī lokadhiṣṭhānamadbhūtaḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     9
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "u",
+    "to": "ū"
+   }
+  ]
+ },
+ {
+  "id": "trial-015-1-correct",
+  "verse": "vsn-names-015",
+  "line": 0,
+  "set": "held-out",
+  "printed": "lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ",
+  "spoken": "lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-015-1-altered-1",
+  "verse": "vsn-names-015",
+  "line": 0,
+  "set": "held-out",
+  "printed": "lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ",
+  "spoken": "lokādhyakṣaḥ surādhyakṣo darmādhyakṣaḥ kṛtākṛta",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     8
+    ],
+    "from": "dh",
+    "to": "d"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-015-1-altered-2",
+  "verse": "vsn-names-015",
+  "line": 0,
+  "set": "held-out",
+  "printed": "lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ",
+  "spoken": "lokādhyakṣaḥ rāsudhyakṣo dharmādhyakṣaḥ kṛtātaḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     4,
+     5
+    ],
+    "from": "surā",
+    "to": "rāsu"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     14
+    ],
+    "from": "kṛ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-015-1-altered-3",
+  "verse": "vsn-names-015",
+  "line": 0,
+  "set": "held-out",
+  "printed": "lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ",
+  "spoken": "lokādhyakṣaḥ sūrādhyakṣo dharmādhyakṣa kṛtākṛtaḥ",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     4
+    ],
+    "from": "u",
+    "to": "ū"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     11
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-078-1-correct",
+  "verse": "vsn-names-078",
+  "line": 0,
+  "set": "tune",
+  "printed": "eko naikaḥ savaḥ kaḥ kiṃ yat tatpadamanuttamam",
+  "spoken": "eko naikaḥ savaḥ kaḥ kiṃ yat tatpadamanuttamam",
+  "mistakes": []
+ },
+ {
+  "id": "trial-078-1-altered-1",
+  "verse": "vsn-names-078",
+  "line": 0,
+  "set": "tune",
+  "printed": "eko naikaḥ savaḥ kaḥ kiṃ yat tatpadamanuttamam",
+  "spoken": "eko naikaḥ vasaḥ kaḥ kiṃ yat tatpādamanuttamam",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     4,
+     5
+    ],
+    "from": "sava",
+    "to": "vasa"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     10
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-078-1-altered-2",
+  "verse": "vsn-names-078",
+  "line": 0,
+  "set": "tune",
+  "printed": "eko naikaḥ savaḥ kaḥ kiṃ yat tatpadamanuttamam",
+  "spoken": "eko naika savaḥ kaḥ kiṃ yat tatpadanuttamam",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     3
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     12
+    ],
+    "from": "ma",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-078-1-altered-3",
+  "verse": "vsn-names-078",
+  "line": 0,
+  "set": "tune",
+  "printed": "eko naikaḥ savaḥ kaḥ kiṃ yat tatpadamanuttamam",
+  "spoken": "eko kanaiḥ savaḥ kaḥ kiṃ yat tatpamanuttamam",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     2,
+     3
+    ],
+    "from": "naika",
+    "to": "kanai"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     11
+    ],
+    "from": "da",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-022-2-correct",
+  "verse": "vsn-names-022",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
+  "spoken": "ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
+  "mistakes": []
+ },
+ {
+  "id": "trial-022-2-altered-1",
+  "verse": "vsn-names-022",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
+  "spoken": "ajo durmarṣaṇaḥ sāstā viśrutātma surārihā",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     6
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-022-2-altered-2",
+  "verse": "vsn-names-022",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
+  "spoken": "ajo durmarṣaṇaḥ śastā viśrutātmā sūrārihā",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     6
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "u",
+    "to": "ū"
+   }
+  ]
+ },
+ {
+  "id": "trial-022-2-altered-3",
+  "verse": "vsn-names-022",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
+  "spoken": "ajo durmarṣaṇa śāstā viśrutātmā surārīhā",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     5
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "i",
+    "to": "ī"
+   }
+  ]
+ },
+ {
+  "id": "trial-090-1-correct",
+  "verse": "vsn-names-090",
+  "line": 0,
+  "set": "tune",
+  "printed": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
+  "spoken": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
+  "mistakes": []
+ },
+ {
+  "id": "trial-090-1-altered-1",
+  "verse": "vsn-names-090",
+  "line": 0,
+  "set": "tune",
+  "printed": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
+  "spoken": "aṇurbṛhatkṛsaḥ sthūlo guṇabṛnnirguṇo mahān",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     5
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     10
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-090-1-altered-2",
+  "verse": "vsn-names-090",
+  "line": 0,
+  "set": "tune",
+  "printed": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
+  "spoken": "aṇurbṛhatkṛśaḥ sthulo guṇabhṛnnirgūṇo mahān",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     6
+    ],
+    "from": "ū",
+    "to": "u"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "u",
+    "to": "ū"
+   }
+  ]
+ },
+ {
+  "id": "trial-090-1-altered-3",
+  "verse": "vsn-names-090",
+  "line": 0,
+  "set": "tune",
+  "printed": "aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān",
+  "spoken": "aṇurbṛhatkṛśaḥ sthūlo ṇagubhṛnnirguṇo māhān",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     8,
+     9
+    ],
+    "from": "guṇa",
+    "to": "ṇagu"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-069-1-correct",
+  "verse": "vsn-names-069",
+  "line": 0,
+  "set": "held-out",
+  "printed": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ",
+  "spoken": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-069-1-altered-1",
+  "verse": "vsn-names-069",
+  "line": 0,
+  "set": "held-out",
+  "printed": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ",
+  "spoken": "kālanenihā vīraḥ sauriḥ śūrajaneśvaraḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     3
+    ],
+    "from": "mi",
+    "to": ""
+   },
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     8
+    ],
+    "from": "ś",
+    "to": "s"
+   }
+  ]
+ },
+ {
+  "id": "trial-069-1-altered-2",
+  "verse": "vsn-names-069",
+  "line": 0,
+  "set": "held-out",
+  "printed": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ",
+  "spoken": "kālaneminiha vīraḥ śauriḥ sūrajaneśvaraḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     5
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     10
+    ],
+    "from": "ś",
+    "to": "s"
+   }
+  ]
+ },
+ {
+  "id": "trial-069-1-altered-3",
+  "verse": "vsn-names-069",
+  "line": 0,
+  "set": "held-out",
+  "printed": "kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ",
+  "spoken": "kālaneminihā ravīḥ śauriḥ śūrajaneśvara",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     6,
+     7
+    ],
+    "from": "vīra",
+    "to": "ravī"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-019-1-correct",
+  "verse": "vsn-names-019",
+  "line": 0,
+  "set": "tune",
+  "printed": "mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ",
+  "spoken": "mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-019-1-altered-1",
+  "verse": "vsn-names-019",
+  "line": 0,
+  "set": "tune",
+  "printed": "mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ",
+  "spoken": "mabuddhirmahāvīryo mahāsaktirmahādyutiḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     1
+    ],
+    "from": "hā",
+    "to": ""
+   },
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     10
+    ],
+    "from": "ś",
+    "to": "s"
+   }
+  ]
+ },
+ {
+  "id": "trial-019-1-altered-2",
+  "verse": "vsn-names-019",
+  "line": 0,
+  "set": "tune",
+  "printed": "mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ",
+  "spoken": "mahābuddhirmahāvīryo maśahāktirmahādyuti",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     9,
+     10
+    ],
+    "from": "hāśa",
+    "to": "śahā"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-019-1-altered-3",
+  "verse": "vsn-names-019",
+  "line": 0,
+  "set": "tune",
+  "printed": "mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ",
+  "spoken": "mahābuddhirmavīryo mahāśaktirmahadyutiḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     5
+    ],
+    "from": "hā",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     13
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-011-1-correct",
+  "verse": "vsn-names-011",
+  "line": 0,
+  "set": "held-out",
+  "printed": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ",
+  "spoken": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-011-1-altered-1",
+  "verse": "vsn-names-011",
+  "line": 0,
+  "set": "held-out",
+  "printed": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ",
+  "spoken": "ajaḥ sarveśvāraḥ siddhaḥ siddhiḥ sarvāradicyutaḥ",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     4
+    ],
+    "from": "a",
+    "to": "ā"
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     12,
+     13
+    ],
+    "from": "dira",
+    "to": "radi"
+   }
+  ]
+ },
+ {
+  "id": "trial-011-1-altered-2",
+  "verse": "vsn-names-011",
+  "line": 0,
+  "set": "held-out",
+  "printed": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ",
+  "spoken": "aja sarveśvaraḥ siddhaḥ siddhiḥ sarvadiracyutaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     1
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-011-1-altered-3",
+  "verse": "vsn-names-011",
+  "line": 0,
+  "set": "held-out",
+  "printed": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ",
+  "spoken": "ajaḥ sarveśvara siddhaḥ siddhiḥ sarvāracyutaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     5
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     12
+    ],
+    "from": "di",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-021-2-correct",
+  "verse": "vsn-names-021",
+  "line": 1,
+  "set": "tune",
+  "printed": "hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ",
+  "spoken": "hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-021-2-altered-1",
+  "verse": "vsn-names-021",
+  "line": 1,
+  "set": "tune",
+  "printed": "hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ",
+  "spoken": "hiraṇyanābaḥ sutapāḥ padmanābhaḥ prapatiḥ",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     4
+    ],
+    "from": "bh",
+    "to": "b"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     13
+    ],
+    "from": "jā",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-021-2-altered-2",
+  "verse": "vsn-names-021",
+  "line": 1,
+  "set": "tune",
+  "printed": "hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ",
+  "spoken": "hiraṇyanabhaḥ sutapāḥ padmanābaḥ prajāpatiḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     3
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     11
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-021-2-altered-3",
+  "verse": "vsn-names-021",
+  "line": 1,
+  "set": "tune",
+  "printed": "hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ",
+  "spoken": "hiraṇyanābhaḥ supātaḥ padmanābhaḥ prājāpatiḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     6,
+     7
+    ],
+    "from": "tapā",
+    "to": "pāta"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-067-2-correct",
+  "verse": "vsn-names-067",
+  "line": 1,
+  "set": "held-out",
+  "printed": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ",
+  "spoken": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-067-2-altered-1",
+  "verse": "vsn-names-067",
+  "line": 1,
+  "set": "held-out",
+  "printed": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ",
+  "spoken": "bhūśayo būṣaṇo bhūtirviśokaḥ sokanāśanaḥ",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     3
+    ],
+    "from": "bh",
+    "to": "b"
+   },
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     11
+    ],
+    "from": "ś",
+    "to": "s"
+   }
+  ]
+ },
+ {
+  "id": "trial-067-2-altered-2",
+  "verse": "vsn-names-067",
+  "line": 1,
+  "set": "held-out",
+  "printed": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ",
+  "spoken": "bhūsayo bhūṣaṇo būtirviśokaḥ śokanāśanaḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     1
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     6
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-067-2-altered-3",
+  "verse": "vsn-names-067",
+  "line": 1,
+  "set": "held-out",
+  "printed": "bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ",
+  "spoken": "bhūśayo bhūsaṇo bhūtirvikaśoḥ śokanāśanaḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     4
+    ],
+    "from": "ṣ",
+    "to": "s"
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     9,
+     10
+    ],
+    "from": "śoka",
+    "to": "kaśo"
+   }
+  ]
+ },
+ {
+  "id": "trial-059-2-correct",
+  "verse": "vsn-names-059",
+  "line": 1,
+  "set": "tune",
+  "printed": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+  "spoken": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-059-2-altered-1",
+  "verse": "vsn-names-059",
+  "line": 1,
+  "set": "tune",
+  "printed": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+  "spoken": "varuṇo vāṇo vṛkṣaḥ puṣkārākṣo mahāmanāḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     4
+    ],
+    "from": "ru",
+    "to": ""
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     9
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-059-2-altered-2",
+  "verse": "vsn-names-059",
+  "line": 1,
+  "set": "tune",
+  "printed": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+  "spoken": "varuṇo vāruṇo vṛkṣaḥ puṣkarakṣo mahāmanā",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     10
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-059-2-altered-3",
+  "verse": "vsn-names-059",
+  "line": 1,
+  "set": "tune",
+  "printed": "varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
+  "spoken": "varuṇo vāṇoru vṛkṣaḥ puṣkarākṣo mahānāḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     4,
+     5
+    ],
+    "from": "ruṇo",
+    "to": "ṇoru"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     14
+    ],
+    "from": "ma",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-039-1-correct",
+  "verse": "vsn-names-039",
+  "line": 0,
+  "set": "held-out",
+  "printed": "atulaḥ śarabho bhīmaḥ samayajño havirhariḥ",
+  "spoken": "atulaḥ śarabho bhīmaḥ samayajño havirhariḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-039-1-altered-1",
+  "verse": "vsn-names-039",
+  "line": 0,
+  "set": "held-out",
+  "printed": "atulaḥ śarabho bhīmaḥ samayajño havirhariḥ",
+  "spoken": "atūlaḥ śarabho bīmaḥ samayajño havirhariḥ",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     1
+    ],
+    "from": "u",
+    "to": "ū"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     6
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-039-1-altered-2",
+  "verse": "vsn-names-039",
+  "line": 0,
+  "set": "held-out",
+  "printed": "atulaḥ śarabho bhīmaḥ samayajño havirhariḥ",
+  "spoken": "atulaḥ śarabo bhīmaḥ samayajño havirhari",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     5
+    ],
+    "from": "bh",
+    "to": "b"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-039-1-altered-3",
+  "verse": "vsn-names-039",
+  "line": 0,
+  "set": "held-out",
+  "printed": "atulaḥ śarabho bhīmaḥ samayajño havirhariḥ",
+  "spoken": "atulaḥ sarabho bhīmaḥ samayajño havirhāriḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     3
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-073-1-correct",
+  "verse": "vsn-names-073",
+  "line": 0,
+  "set": "tune",
+  "printed": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ",
+  "spoken": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-073-1-altered-1",
+  "verse": "vsn-names-073",
+  "line": 0,
+  "set": "tune",
+  "printed": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ",
+  "spoken": "stavyaḥ stavapriya stotraṃ stutiḥ stota raṇapriyaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     5
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-073-1-altered-2",
+  "verse": "vsn-names-073",
+  "line": 0,
+  "set": "tune",
+  "printed": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ",
+  "spoken": "stavya stavapriyaḥ stotraṃ stutiḥ stotā ṇarapriyaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     1
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     12,
+     13
+    ],
+    "from": "raṇa",
+    "to": "ṇara"
+   }
+  ]
+ },
+ {
+  "id": "trial-073-1-altered-3",
+  "verse": "vsn-names-073",
+  "line": 0,
+  "set": "tune",
+  "printed": "stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ",
+  "spoken": "stavyaḥ stavaprīyaḥ stotraṃ stuti stotā raṇapriyaḥ",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     4
+    ],
+    "from": "i",
+    "to": "ī"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     9
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-005-2-correct",
+  "verse": "vsn-names-005",
+  "line": 1,
+  "set": "held-out",
+  "printed": "anādinidhano dhātā vidhātā dhāturuttamaḥ",
+  "spoken": "anādinidhano dhātā vidhātā dhāturuttamaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-005-2-altered-1",
+  "verse": "vsn-names-005",
+  "line": 1,
+  "set": "held-out",
+  "printed": "anādinidhano dhātā vidhātā dhāturuttamaḥ",
+  "spoken": "anādinidhano dātā vidhātā dhaturuttamaḥ",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     6
+    ],
+    "from": "dh",
+    "to": "d"
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-005-2-altered-2",
+  "verse": "vsn-names-005",
+  "line": 1,
+  "set": "held-out",
+  "printed": "anādinidhano dhātā vidhātā dhāturuttamaḥ",
+  "spoken": "anādinino dhātā vidhātā dāturuttamaḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     4
+    ],
+    "from": "dha",
+    "to": ""
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     11
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-005-2-altered-3",
+  "verse": "vsn-names-005",
+  "line": 1,
+  "set": "held-out",
+  "printed": "anādinidhano dhātā vidhātā dhāturuttamaḥ",
+  "spoken": "anadinidhano dhātā vidātā dhāturuttamaḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     1
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     9
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-065-1-correct",
+  "verse": "vsn-names-065",
+  "line": 0,
+  "set": "tune",
+  "printed": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+  "spoken": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-065-1-altered-1",
+  "verse": "vsn-names-065",
+  "line": 0,
+  "set": "tune",
+  "printed": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+  "spoken": "śrīdaḥ śrīsaḥ śrīnivāsaḥ śrīnidiḥ śrīvibhāvanaḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     3
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     10
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-065-1-altered-2",
+  "verse": "vsn-names-065",
+  "line": 0,
+  "set": "tune",
+  "printed": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+  "spoken": "śrīdaḥ śrīśaḥ śrīvānisaḥ śrīnidhiḥ śrīvivanaḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     5,
+     6
+    ],
+    "from": "nivā",
+    "to": "vāni"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     13
+    ],
+    "from": "bhā",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-065-1-altered-3",
+  "verse": "vsn-names-065",
+  "line": 0,
+  "set": "tune",
+  "printed": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ",
+  "spoken": "śrīdaḥ śrīśaḥ śrīnivāsaḥ śrinidhiḥ śrīvibāvanaḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     8
+    ],
+    "from": "ī",
+    "to": "i"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     13
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-084-1-correct",
+  "verse": "vsn-names-084",
+  "line": 0,
+  "set": "held-out",
+  "printed": "śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ",
+  "spoken": "śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-084-1-altered-1",
+  "verse": "vsn-names-084",
+  "line": 0,
+  "set": "held-out",
+  "printed": "śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ",
+  "spoken": "śubhāṅgo lokāsāraṅgaḥ sutantustantuvardhana",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     4
+    ],
+    "from": "a",
+    "to": "ā"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-084-1-altered-2",
+  "verse": "vsn-names-084",
+  "line": 0,
+  "set": "held-out",
+  "printed": "śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ",
+  "spoken": "śubhāṅgo lokaraṅgaḥ sutantustantuvardhānaḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     5
+    ],
+    "from": "sā",
+    "to": ""
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-084-1-altered-3",
+  "verse": "vsn-names-084",
+  "line": 0,
+  "set": "held-out",
+  "printed": "śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ",
+  "spoken": "śubhāṅgo lokarasāṅgaḥ sutantustantūvardhanaḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     5,
+     6
+    ],
+    "from": "sāra",
+    "to": "rasā"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "u",
+    "to": "ū"
+   }
+  ]
+ },
+ {
+  "id": "trial-004-1-correct",
+  "verse": "vsn-names-004",
+  "line": 0,
+  "set": "tune",
+  "printed": "sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ",
+  "spoken": "sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-004-1-altered-1",
+  "verse": "vsn-names-004",
+  "line": 0,
+  "set": "tune",
+  "printed": "sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ",
+  "spoken": "sarvaḥ sarvaḥ śivaḥ sthāṇurbhūtādirnidiravyayaḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     2
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     12
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-004-1-altered-2",
+  "verse": "vsn-names-004",
+  "line": 0,
+  "set": "tune",
+  "printed": "sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ",
+  "spoken": "sarvaḥ śarvaḥ sivaḥ sthāṇurbhūditārnidhiravyayaḥ",
+  "mistakes": [
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     4
+    ],
+    "from": "ś",
+    "to": "s"
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     9,
+     10
+    ],
+    "from": "tādi",
+    "to": "ditā"
+   }
+  ]
+ },
+ {
+  "id": "trial-004-1-altered-3",
+  "verse": "vsn-names-004",
+  "line": 0,
+  "set": "tune",
+  "printed": "sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ",
+  "spoken": "sarvaḥ śarva śivaḥ sthāṇurbhutādirnidhiravyayaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     3
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     8
+    ],
+    "from": "ū",
+    "to": "u"
+   }
+  ]
+ },
+ {
+  "id": "trial-052-2-correct",
+  "verse": "vsn-names-052",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+  "spoken": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-052-2-altered-1",
+  "verse": "vsn-names-052",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+  "spoken": "ādivo mahādevo deveso devabhṛdguruḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     2
+    ],
+    "from": "de",
+    "to": ""
+   },
+   {
+    "type": "sibilant-swap",
+    "syllables": [
+     10
+    ],
+    "from": "ś",
+    "to": "s"
+   }
+  ]
+ },
+ {
+  "id": "trial-052-2-altered-2",
+  "verse": "vsn-names-052",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+  "spoken": "ādidevo mahāvo deveśo devabṛdguruḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     6
+    ],
+    "from": "de",
+    "to": ""
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     13
+    ],
+    "from": "bh",
+    "to": "b"
+   }
+  ]
+ },
+ {
+  "id": "trial-052-2-altered-3",
+  "verse": "vsn-names-052",
+  "line": 1,
+  "set": "held-out",
+  "printed": "ādidevo mahādevo deveśo devabhṛdguruḥ",
+  "spoken": "ādidevo hāmadevo deveśo devābhṛdguruḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     4,
+     5
+    ],
+    "from": "mahā",
+    "to": "hāma"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-107-2-correct",
+  "verse": "vsn-names-107",
+  "line": 1,
+  "set": "tune",
+  "printed": "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ",
+  "spoken": "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-107-2-altered-1",
+  "verse": "vsn-names-107",
+  "line": 1,
+  "set": "tune",
+  "printed": "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ",
+  "spoken": "ratāṅgapāṇirakṣobhyaḥ sarvapraharaṇayudhaḥ",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     1
+    ],
+    "from": "th",
+    "to": "t"
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     13
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-107-2-altered-2",
+  "verse": "vsn-names-107",
+  "line": 1,
+  "set": "tune",
+  "printed": "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ",
+  "spoken": "rathāṅgaṇipārakṣobhyaḥ sarvapraharayudhaḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     3,
+     4
+    ],
+    "from": "pāṇi",
+    "to": "ṇipā"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     13
+    ],
+    "from": "ṇā",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-107-2-altered-3",
+  "verse": "vsn-names-107",
+  "line": 1,
+  "set": "tune",
+  "printed": "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ",
+  "spoken": "rathāṅgapaṇirakṣobhyaḥ sarvapraharaṇāyudaḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     3
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     15
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-064-2-correct",
+  "verse": "vsn-names-064",
+  "line": 1,
+  "set": "held-out",
+  "printed": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+  "spoken": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-064-2-altered-1",
+  "verse": "vsn-names-064",
+  "line": 1,
+  "set": "held-out",
+  "printed": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+  "spoken": "śrīvatsavakṣā śrīvāsaḥ śrīpatiḥ śrimatāṃvaraḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     4
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ī",
+    "to": "i"
+   }
+  ]
+ },
+ {
+  "id": "trial-064-2-altered-2",
+  "verse": "vsn-names-064",
+  "line": 1,
+  "set": "held-out",
+  "printed": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+  "spoken": "śrīvatsavakṣāḥ śrīsaḥ śrīpatiḥ śrītāmaṃvaraḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     6
+    ],
+    "from": "vā",
+    "to": ""
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     12,
+     13
+    ],
+    "from": "matā",
+    "to": "tāma"
+   }
+  ]
+ },
+ {
+  "id": "trial-064-2-altered-3",
+  "verse": "vsn-names-064",
+  "line": 1,
+  "set": "held-out",
+  "printed": "śrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṃvaraḥ",
+  "spoken": "śrīvatsavakṣāḥ śrīvāsa śrīpatiḥ śrīmātāṃvaraḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     7
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     12
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-025-2-correct",
+  "verse": "vsn-names-025",
+  "line": 1,
+  "set": "tune",
+  "printed": "ahaḥ saṃvartako vahniranilo dharaṇīdharaḥ",
+  "spoken": "ahaḥ saṃvartako vahniranilo dharaṇīdharaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-025-2-altered-1",
+  "verse": "vsn-names-025",
+  "line": 1,
+  "set": "tune",
+  "printed": "ahaḥ saṃvartako vahniranilo dharaṇīdharaḥ",
+  "spoken": "ahaḥ saṃvartako vahniniralo dharaṇīdaraḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     8,
+     9
+    ],
+    "from": "rani",
+    "to": "nira"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     14
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-025-2-altered-2",
+  "verse": "vsn-names-025",
+  "line": 1,
+  "set": "tune",
+  "printed": "ahaḥ saṃvartako vahniranilo dharaṇīdharaḥ",
+  "spoken": "aha saṃvartako vahniralo dharaṇīdharaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     1
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     9
+    ],
+    "from": "ni",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-025-2-altered-3",
+  "verse": "vsn-names-025",
+  "line": 1,
+  "set": "tune",
+  "printed": "ahaḥ saṃvartako vahniranilo dharaṇīdharaḥ",
+  "spoken": "ahaḥ saṃvartāko vahniranilo daraṇīdharaḥ",
+  "mistakes": [
+   {
+    "type": "long-for-short",
+    "syllables": [
+     4
+    ],
+    "from": "a",
+    "to": "ā"
+   },
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     11
+    ],
+    "from": "dh",
+    "to": "d"
+   }
+  ]
+ },
+ {
+  "id": "trial-018-1-correct",
+  "verse": "vsn-names-018",
+  "line": 0,
+  "set": "held-out",
+  "printed": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ",
+  "spoken": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-018-1-altered-1",
+  "verse": "vsn-names-018",
+  "line": 0,
+  "set": "held-out",
+  "printed": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ",
+  "spoken": "vedyo vaidya sadāyogī vīrahā madhavo madhuḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     3
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     11
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ },
+ {
+  "id": "trial-018-1-altered-2",
+  "verse": "vsn-names-018",
+  "line": 0,
+  "set": "held-out",
+  "printed": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ",
+  "spoken": "vedyo vaidyaḥ sadāgī vīrahā dhamāvo madhuḥ",
+  "mistakes": [
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     6
+    ],
+    "from": "yo",
+    "to": ""
+   },
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     11,
+     12
+    ],
+    "from": "mādha",
+    "to": "dhamā"
+   }
+  ]
+ },
+ {
+  "id": "trial-018-1-altered-3",
+  "verse": "vsn-names-018",
+  "line": 0,
+  "set": "held-out",
+  "printed": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ",
+  "spoken": "vedyo vaidyaḥ sadāyogī virahā mādhavo mādhuḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     8
+    ],
+    "from": "ī",
+    "to": "i"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-002-1-correct",
+  "verse": "vsn-names-002",
+  "line": 0,
+  "set": "tune",
+  "printed": "pūtātmā paramātmā ca muktānāṃ paramā gatiḥ",
+  "spoken": "pūtātmā paramātmā ca muktānāṃ paramā gatiḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-002-1-altered-1",
+  "verse": "vsn-names-002",
+  "line": 0,
+  "set": "tune",
+  "printed": "pūtātmā paramātmā ca muktānāṃ paramā gatiḥ",
+  "spoken": "pūtātma paramātmā ca muktānāṃ pamā gatiḥ",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     2
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     12
+    ],
+    "from": "ra",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-002-1-altered-2",
+  "verse": "vsn-names-002",
+  "line": 0,
+  "set": "tune",
+  "printed": "pūtātmā paramātmā ca muktānāṃ paramā gatiḥ",
+  "spoken": "pūtātmā rapamātmā ca muktānāṃ paramā gātiḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     3,
+     4
+    ],
+    "from": "para",
+    "to": "rapa"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     14
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-002-1-altered-3",
+  "verse": "vsn-names-002",
+  "line": 0,
+  "set": "tune",
+  "printed": "pūtātmā paramātmā ca muktānāṃ paramā gatiḥ",
+  "spoken": "pūtātmā paramātma ca muktānāṃ paramā gati",
+  "mistakes": [
+   {
+    "type": "short-for-long",
+    "syllables": [
+     6
+    ],
+    "from": "ā",
+    "to": "a"
+   },
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     15
+    ],
+    "from": "ḥ",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-035-1-correct",
+  "verse": "vsn-names-035",
+  "line": 0,
+  "set": "held-out",
+  "printed": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ",
+  "spoken": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ",
+  "mistakes": []
+ },
+ {
+  "id": "trial-035-1-altered-1",
+  "verse": "vsn-names-035",
+  "line": 0,
+  "set": "held-out",
+  "printed": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ",
+  "spoken": "acyutaḥ pratitaḥ prāṇaḥ prāṇādo vāsavānujaḥ",
+  "mistakes": [
+   {
+    "type": "lost-aspiration",
+    "syllables": [
+     4
+    ],
+    "from": "th",
+    "to": "t"
+   },
+   {
+    "type": "long-for-short",
+    "syllables": [
+     9
+    ],
+    "from": "a",
+    "to": "ā"
+   }
+  ]
+ },
+ {
+  "id": "trial-035-1-altered-2",
+  "verse": "vsn-names-035",
+  "line": 0,
+  "set": "held-out",
+  "printed": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ",
+  "spoken": "acyutaḥ prathitaḥ prāṇa prāṇado vāsanujaḥ",
+  "mistakes": [
+   {
+    "type": "missing-visarga",
+    "syllables": [
+     7
+    ],
+    "from": "ḥ",
+    "to": ""
+   },
+   {
+    "type": "dropped-syllable",
+    "syllables": [
+     13
+    ],
+    "from": "vā",
+    "to": ""
+   }
+  ]
+ },
+ {
+  "id": "trial-035-1-altered-3",
+  "verse": "vsn-names-035",
+  "line": 0,
+  "set": "held-out",
+  "printed": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ",
+  "spoken": "acyutaḥ pratathiḥ prāṇaḥ prāṇado vāsavanujaḥ",
+  "mistakes": [
+   {
+    "type": "swapped-syllables",
+    "syllables": [
+     4,
+     5
+    ],
+    "from": "thita",
+    "to": "tathi"
+   },
+   {
+    "type": "short-for-long",
+    "syllables": [
+     13
+    ],
+    "from": "ā",
+    "to": "a"
+   }
+  ]
+ }
+]

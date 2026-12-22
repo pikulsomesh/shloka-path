@@ -106,7 +106,7 @@ test('the list finds a verse, and leads back to the page that was left', async (
 
 test('every book opens where it was left, and Back in the browser leaves the book', async ({ page }) => {
   await page.goto('./#/read')
-  await page.getByRole('list', { name: 'Hymns' }).getByRole('link', { name: 'Madhurāṣṭakam' }).click()
+  await page.getByRole('list', { name: 'Good ones to begin with' }).getByRole('link', { name: 'Madhurāṣṭakam' }).click()
   await next(page).click()
   await next(page).click()
   await expect(page.locator('#madhurashtakam-3')).toBeVisible()
@@ -149,6 +149,7 @@ test('the full reading turns page by page, keeps its place and is finished on th
 })
 
 test('the pages fit narrow phones with huge letters, in every script', async ({ page }) => {
+  test.slow() // Thirty pages, each loaded twice.
   await page.setViewportSize({ width: 320, height: 640 })
   for (const script of ['roman', 'devanagari', 'odia', 'tamil', 'malayalam']) {
     for (const [pages, meanings] of [['one', 'en'], ['fit', 'hi'], ['fit', 'or']]) {

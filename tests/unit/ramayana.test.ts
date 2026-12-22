@@ -1,0 +1,83 @@
+import { readFileSync } from 'node:fs'
+import { expect, test } from 'vitest'
+import { addMeanings } from '../../tools/books/add-meanings'
+import { readChapter } from '../../tools/books/format'
+import { joinWords, skeleton } from '../../tools/books/join-words'
+import { CORRECTIONS, keepAdded, readPage } from '../../tools/books/ramayana'
+
+test.for([
+  ['tataḥ bhūta upasṛṣṭā iva vepamānā', 'tato bhūtopasṛṣṭeva vepamānā'],
+  ['kṣaṇam api atra jīvitum', 'kṣaṇam apyatra jīvitum'],
+  ['yasya āryaḥ anumate gataḥ', 'yasyāryo ’numate gataḥ'],
+  ['tat tat abruvan', 'tat tad abruvan'],
+  ['sa eko mṛṣṭam aśnātu', 'sa eko mṛṣṭam aśnātu'],
+  ['mātaraḥ ca pitṛm ca', 'mātaraś ca pitṛṃ ca'],
+])('joins "%s"', ([apart, joined]) => {
+  expect(joinWords(apart!)).toBe(joined)
+})
+
+test('a skeleton does not see spaces, nasals or common slips', () => {
+  expect(skeleton('saṃtāpaṃ gacchati')).toBe(skeleton('santāpam gaccati'))
+})
+
+test('a page gives its verses, without the heading and with the closing line as prose', () => {
+  const page = `{{header}}
+<poem>
+'''श्रीमद्वाल्मीकियरामायणे बालकाण्डे द्वितीयः सर्गः ॥१-२॥'''
+
+नारदस्य तु तद्वाक्यं श्रुत्वा वाक्यविशारदः ।
+पूजयामास धर्मात्मा सहशिष्यो महामुनिम् ॥१-२-१॥
+
+उदारवृत्तार्थपदैर्मनोरमै-
+::स्तदास्य रामस्य चकार कीर्तिमान् ।
+समाक्षरैः श्लोकशतैर्यशस्विनो
+::यशस्करं काव्यमुदारदर्शनः ॥१-२-२॥
+
+'''इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे द्वितीयः सर्गः ॥१-२॥'''
+</poem>
+==स्रोतः==
+पाठकौ`
+  expect(readPage(page).verses).toEqual([
+    { number: '1', lines: ['nāradasya tu tadvākyaṃ śrutvā vākyaviśāradaḥ', 'pūjayāmāsa dharmātmā sahaśiṣyo mahāmunim'] },
+    { number: '2', lines: ['udāravṛttārthapadairmanoramaistadāsya rāmasya cakāra kīrtimān', 'samākṣaraiḥ ślokaśatairyaśasvino yaśaskaraṃ kāvyamudāradarśanaḥ'] },
+    { prose: true, lines: ['ityārṣe śrīmadrāmāyaṇe vālmīkīye ādikāvye bālakāṇḍe dvitīyaḥ sargaḥ'] },
+  ])
+})
+
+const verse = (chapter: number, number: string) =>
+  readChapter(readFileSync(`content/books/ramayana/5/${chapter}.txt`, 'utf8')).find((one) => one.number === number)!
+
+test('every verse of the Sundara Kāṇḍa has a meaning, and the breaks fit their lines', () => {
+  const verses = Array.from({ length: 68 }, (_, i) => readChapter(readFileSync(`content/books/ramayana/5/${i + 1}.txt`, 'utf8')))
+    .flat()
+    .filter((one) => one.number)
+  expect(verses).toHaveLength(2865)
+  expect(verses.filter((one) => !one.meaning).map((one) => one.number)).toEqual([])
+  expect(verses.filter((one) => one.breaks).length).toBeGreaterThan(1500)
+})
+
+test('the corrected spelling stands in the stored text, and the printed one is gone', () => {
+  for (const [place, [printed, corrected]] of Object.entries(CORRECTIONS)) {
+    const [, chapter, number] = /^5\/(\d+)\.(\d+)$/.exec(place)!
+    const text = verse(Number(chapter), number!).lines.join('\n')
+    expect(text, place).toContain(corrected)
+    if (!corrected.includes(printed)) expect(text, place).not.toContain(printed)
+  }
+})
+
+test('a new run keeps breaks and meanings only where the text is unchanged', () => {
+  const old = '1\nrāmo gacchati\n+ rāmo gacchati | rāmaḥ gacchati\n= Rāma goes.\n\n2\nsītā gacchati\n= Sītā goes.\n'
+  expect(keepAdded(old, '1\nrāmo gacchati\n\n2\nsītā tiṣṭhati\n')).toBe(
+    '1\nrāmo gacchati\n+ rāmo gacchati | rāmaḥ gacchati\n= Rāma goes.\n\n2\nsītā tiṣṭhati\n',
+  )
+})
+
+test('a meaning is added to its verse, replaces an older one, and is refused for a verse that is not there', () => {
+  const chapter = '1\nrāmo gacchati\n= Old.\n\n2\nsītā gacchati\n'
+  expect(addMeanings(chapter, new Map([['1', 'Rāma goes.']]))).toBe('1\nrāmo gacchati\n= Rāma goes.\n\n2\nsītā gacchati\n')
+  expect(() => addMeanings(chapter, new Map([['3', 'No one.']]))).toThrow('No verse 3')
+})
+
+test('breaks that do not fit their line are refused', () => {
+  expect(() => readChapter('1\nrāmo gacchati\n+ rāmo-tiṣṭhati | rāmaḥ tiṣṭhati\n')).toThrow('do not fit')
+})

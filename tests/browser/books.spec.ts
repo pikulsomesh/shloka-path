@@ -61,3 +61,53 @@ pages('a chapter can be read page by page, and goes on to the next one', async (
   await page.getByRole('link', { name: 'Close' }).click()
   await expect(page.getByRole('link', { name: /^Continue: Uttara Khaṇḍa 41/ })).toBeVisible()
 })
+
+test('a book names its language and marks the verses in another one', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas/bala/1-10')
+  await expect(page.getByText('This is in Awadhi, except the verses marked “in Sanskrit”.')).toBeVisible()
+  await expect(page.getByText('Shloka, in Sanskrit').first()).toBeVisible()
+  await page.goto('#/book/hanuman-chalisa')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.getByText('This is in Awadhi.', { exact: true })).toBeVisible()
+})
+
+test('a book whose chapters have names turns pages and remembers the place', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 1 to 10')
+  await page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Dohas 11 to 20' }).first().click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 11 to 20')
+  await page.goto('#/book/ramcharitmanas')
+  await expect(page.getByRole('link', { name: 'Continue: Bāl Kāṇḍ, Dohas 11 to 20' })).toBeVisible()
+})
+
+test('the Sundara Kāṇḍa shows word breaks and meanings, marked as unreviewed', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ view: 'meaning', pages: 'scroll' })))
+  await page.goto('#/book/ramayana/5/68/1')
+  await expect(page.getByText(/of the \d+ lines here have word breaks/)).toBeVisible()
+  const verse = page.locator('#block-0')
+  await expect(verse.locator('.meaning')).toContainText('Then, tiger among men')
+  await expect(verse.locator('.meaning').getByRole('link', { name: 'Unreviewed' })).toHaveAttribute('href', '#/help/unreviewed')
+  await expect(page.locator('.words').first()).toContainText(' · ')
+})
+
+test('the Mahābhārata lists its chapters under the smaller books, and leads to the Gītā and the thousand names', async ({ page }) => {
+  await page.goto('#/book/mahabharata')
+  await expect(page.locator('summary')).toHaveCount(18)
+  await page.locator('summary', { hasText: 'Bhīṣma Parva' }).click()
+  await expect(page.getByRole('heading', { name: 'Bhagavadgītā', exact: true })).toBeVisible()
+  await page.getByRole('link', { name: /Bhagavad Gītā 12/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bhīṣma Parva 36')
+  await page.getByRole('link', { name: 'Read this chapter with word breaks and meanings' }).click()
+  await expect(page).toHaveURL(/#\/read\/gita-12-1$/)
+  await page.goto('#/book/mahabharata/13/254')
+  await page.getByRole('link', { name: 'Read the thousand names with word breaks and meanings' }).click()
+  await expect(page).toHaveURL(/#\/read\/vsn-names-1$/)
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Viṣṇu')
+})
+
+test('a chapter with English meanings shows them under its verses, marked as unreviewed', async ({ page }) => {
+  await page.goto('#/book/padma-purana/6/41')
+  await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
+  await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+})

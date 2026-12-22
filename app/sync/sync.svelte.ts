@@ -242,6 +242,8 @@ class Sync {
 
   syncNow = async () => {
     await carryNow()
+    // Said at once: a sync that was under way when the connection broke can take a while to fail.
+    if (this.state === 'on' && navigator.onLine === false) this.message = explain(undefined)
     this.#soon(0)
   }
 

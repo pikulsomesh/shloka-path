@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { noteBook } from '../library/opened.svelte'
   import { books } from './list'
 
   /** A book id, or a book id with a division, a chapter and perhaps a verse number. */
@@ -6,12 +7,16 @@
   /** A part that is offered by itself, when its own page is asked for. */
   const alone = $derived(books.find(({ id, division }) => id === rest[0] && division !== undefined && division === rest[1]))
   const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
+  $effect(() => {
+    const open = alone ?? book
+    if (open) noteBook(`book/${open.id}${open.division ? `/${open.division}` : ''}`)
+  })
 </script>
 
 {#if !book}
   <h1>Long books</h1>
   <ul>
-    {#each books as { title, about, href } (href)}<li><a {href}>{title}</a> <span>{about}</span></li>{/each}
+    {#each books as { title, about, href } (href)}<li class="opens"><a {href}>{title}</a> <span>{about}</span></li>{/each}
   </ul>
 {:else if rest[2]}
   {#await import('./ChapterPage.svelte') then { default: ChapterPage }}

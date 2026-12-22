@@ -11,7 +11,7 @@
   import Unreviewed from '../progress/Unreviewed.svelte'
   import { levelOf, titleOf } from '../progress/verses'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import { joinAfter, nextJoin, type Join } from './joins'
+  import { joinAfter, nextJoin, SAME_ENDING, type Join } from './joins'
   import { isKnown } from './next'
 
   /** Shows how one verse ends, and asks how the next one begins. */
@@ -23,7 +23,8 @@
   } = $props()
 
   const { from, to } = $derived(join)
-  const end = $derived(from.lines.length - 1)
+  const last = $derived(from.lines.length - 1)
+  const ending = $derived(SAME_ENDING.includes(from.id) ? [last - 1, last] : [last])
   const words = $derived(wordsOf(to)[0]!)
   const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
 
@@ -82,7 +83,7 @@
 </p>
 
 <div class="lines" data-testid="what-next" tabindex="-1" bind:this={shownLines}>
-  <SanskritLine line={from.lines[end]!} {view} metre={from.metre} end={dandaAfter(from, end)} />
+  {#each ending as at (at)}<SanskritLine line={from.lines[at]!} {view} metre={from.metre} end={dandaAfter(from, at)} />{/each}
   <h2>{titleOf(to)}</h2>
   {#if to.speaker}<div class="speaker"><SanskritLine line={to.speaker} {view} metre="prose" /></div>{/if}
   <SanskritLine line={to.lines[0]!} {view} metre={to.metre} end={dandaAfter(to, 0)} {hidden} onreveal={reveal} />
@@ -98,7 +99,7 @@
     <button type="button" class="progress-button main" onclick={() => show('say')}>Try again</button>
     <a class="progress-button" href={nextPage}>Go on</a>
   </div>
-  <p><a href="#/verse/{to.id}">Open {titleOf(to)}</a></p>
+  <p><a class="go" href="#/verse/{to.id}">Open {titleOf(to)}</a></p>
 {/if}
 {#if view === 'easy'}<Unreviewed verse={from.review.breaks === 'unreviewed' ? from : to} />{/if}
 

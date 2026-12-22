@@ -6,11 +6,10 @@
 </script>
 
 {#if news.unread}
-  <p>New: {t(first.title)}. <a href="#/status">See what is new</a> <button type="button" onclick={() => news.close()}>Hide</button></p>
+  <p>New: {t(first.title)}. <a class="go" href="#/status">See what is new</a> <button type="button" class="chip" onclick={() => news.close()}>Hide</button></p>
 {/if}
 
 <style>
-  p { margin-top: 1.25rem; color: var(--muted); line-height: 2.75rem; }
-  a { display: inline-block; margin-right: 1rem; }
-  button { min-width: 2.75rem; min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+  p { margin-top: 1.25rem; color: var(--muted); }
+  a { margin-right: 1rem; }
 </style>

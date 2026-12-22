@@ -44,3 +44,11 @@ test('the guide follows the chosen city', async ({ page }) => {
   await page.goto('./#/ekadashi-day/after')
   await expect(page.getByRole('heading', { name: 'When, in Chennai' })).toBeVisible()
 })
+
+test('the guide of every other Ekadashi opens its chapter of the Padma Purāṇa', async ({ page }) => {
+  // The Ekadashi after this day is Pauṣa Putradā.
+  await page.clock.setFixedTime(new Date(2027, 0, 16, 9))
+  await page.goto('./#/ekadashi-day')
+  await page.getByText('The story of Pauṣa Putradā').click()
+  await expect(page.getByRole('link', { name: 'Read the whole chapter' })).toHaveAttribute('href', '#/book/padma-purana/6/41')
+})

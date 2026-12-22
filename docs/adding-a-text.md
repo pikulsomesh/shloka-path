@@ -31,6 +31,8 @@ The top has four lines that must be there, then an empty line.
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
 | `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
 
+In the Library, a book also has a deity, a finer kind such as Suktams, and one line on what it is. Add them for `text/<id>` (or `book/<id>` for a long book) in `content/library.json`. The names to use are in `app/library/filing.ts`. Until then the book stands under its kind alone.
+
 After that:
 
 | What you type | What it is |
@@ -55,6 +57,12 @@ A hyphen inside a word is kept as an "easy to say" break. The job adds breaks on
 - It drafts the "easy to say" breaks from syllables and from words in the texts already here.
 - It works out how each word looked before it met the next one, such as `namaḥ` from `namo`.
 - **It does not divide compounds by meaning.** Those words are marked uncertain until someone divides them. A division copied from another text is marked "likely", never "sure".
+
+## Dividing the words by meaning
+
+This step needs someone who knows Sanskrit, or Claude, and can wait until after the text is live. For a few words, edit `parts`, `confidence` and `note` in `content/texts/<name>/`.
+
+For a whole chapter, write a short draft instead and let [draft-passage.ts](../tools/draft-passage.ts) build the file. The draft lists each line, then its words with their parts and a short meaning. The format is explained at the top of that tool, and [padma-purana-6-40.txt](../content/drafts/padma-purana-6-40.txt) is a full example. It refuses a division that does not join back into the printed line. The file it makes replaces the drafted one, so keep the same verse ids.
 
 ## Correcting a text
 

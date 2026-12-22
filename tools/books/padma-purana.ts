@@ -5,7 +5,9 @@
 // It prints what looks wrong in the source: gaps in the verse numbers, chapters whose length differs from the count in
 // the source's own table of contents, and signs it could not read. Nothing is filled in. The note of each chapter in
 // book.json comes from the same findings.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+//
+// The English meanings are written by hand in content/sources/padma-purana/meanings/<part>-<chapter>.txt.
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import type { BookInfo, Chapter } from '../../content/books.types.ts'
 import { countSyllables, toDevanagari, toRoman } from '../../app/lib/sanskrit.ts'
@@ -168,6 +170,25 @@ export function jumps(verses: BookVerse[]): string[] {
   return out
 }
 
+/**
+ * Joins the meanings to the verses. Each row of the file is "12 = What it means". A verse without a number is named after
+ * the one before it: "12+", then "12++". Every verse must have its meaning, in order, so that none can slip.
+ */
+export function addMeanings(verses: BookVerse[], file: string, name: string): BookVerse[] {
+  const rows = file.trim().split('\n').map((row) => row.match(/^(\S+) = (.+)$/) ?? [row])
+  let at = 0
+  let label = ''
+  const out = verses.map((verse) => {
+    if (verse.prose || !verse.lines.length) return verse
+    label = verse.number ?? `${label}+`
+    const [row, found, meaning] = rows[at++] ?? []
+    if (found !== label || !meaning) throw new Error(`${name}: verse ${label} has no meaning of its own, but there is "${row ?? 'nothing'}"`)
+    return { ...verse, meaning }
+  })
+  if (at !== rows.length) throw new Error(`${name}: ${rows.length - at} meanings are left over`)
+  return out
+}
+
 const list = (parts: string[]) => (parts.length < 2 ? parts.join('') : `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}`)
 
 if (import.meta.main) {
@@ -193,7 +214,9 @@ if (import.meta.main) {
       used.push(page)
       const { verses: read, problems } = readPage(page.text)
       const mended = mendNumbers(read)
-      const verses = splitDoubles(read)
+      const meanings = new URL(`../../content/sources/padma-purana/meanings/${id}-${number}.txt`, import.meta.url)
+      const explained = existsSync(meanings)
+      const verses = explained ? addMeanings(splitDoubles(read), readFileSync(meanings, 'utf8'), `${id}-${number}`) : splitDoubles(read)
       slips += mended.length
       writeFileSync(new URL(`${id}/${number}.txt`, OUT), chapterText(verses))
       const last = Number(verses.findLast(({ number: n }) => n)?.number)
@@ -214,7 +237,7 @@ if (import.meta.main) {
       if (problems.length) notes.push('A sign in the source could not be read and was left out.')
       for (const problem of [...problems, ...gaps, ...(count && count !== last ? [`contents ${count}, text ${last}`] : [])]) console.log(`${id}/${number} ${problem}`)
       const title = titleIn(verses)
-      return { id: String(number), ...(title ? { title } : {}), ...(notes.length ? { note: notes.join(' ') } : {}), ...(id === '6' && number === 40 ? { detailed: 'padma-purana-6-40' } : {}) }
+      return { id: String(number), ...(title ? { title } : {}), ...(notes.length ? { note: notes.join(' ') } : {}), ...(id === '6' && number === 40 ? { detailed: 'padma-purana-6-40' } : {}), ...(explained ? { meanings: true as const } : {}) }
     })
     return { id, title: roman, chapters }
   })
@@ -228,6 +251,7 @@ if (import.meta.main) {
     source: 'Sanskrit Wikisource, where volunteers typed it, above all the user Puranastudy',
     licence: 'CC BY-SA 4.0',
     edition: `The text as it stands on Sanskrit Wikisource, in seven parts with ${chapters.length} chapters. Its pages were last changed between 2015 and ${newest.slice(0, 4)}, and were read on 22 December 2026. They do not name the printed book they were typed from. Other versions of the Purāṇa have five or six parts, in another order, so a chapter number from another book may not match.`,
+    state: 'The whole text is here in Sanskrit. The chapters on the 26 Ekādaśīs of the year, 38 to 63 of the Uttara Khaṇḍa, also have English meanings, written by Claude. The other chapters have none yet, and word breaks are only in chapter 40. No person has checked the text or the meanings yet.',
     gaps: [
       `The end of ${cut.length} chapters is missing in the source: ${list(cut)}.`,
       `The text was compared with the number of verses in the source’s own table of contents. ${agree} of the ${counted} chapters that could be compared agree, and most of the others differ by a few verses or by a slip in the table.`,

@@ -129,3 +129,15 @@ test('a pasted verse can be chanted', async ({ page }) => {
   await expect(page.getByRole('button', { name: /^Pause/ }).first()).toBeVisible()
   await expect.poll(() => made(page)).toBe(2)
 })
+
+test('the Library says which books this device can chant, and leaves out the Vedic ones', async ({ page }) => {
+  await open(page, './#/library/sound=made')
+  const books = page.getByRole('list', { name: 'Books', exact: true })
+  await expect(books.getByRole('heading', { name: 'Padma Purāṇa', exact: true })).toBeVisible()
+  await expect(books).toContainText('Can be made on this device')
+  await expect(books.getByRole('heading', { name: /Sūkta|Rudram|Upaniṣad|Lakṣmī Purāṇa|Hanumān Chālīsā/ })).toHaveCount(0)
+  await page.goto('./#/book/purusha-suktam')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.locator('.block').first()).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Play/ })).toHaveCount(0)
+})

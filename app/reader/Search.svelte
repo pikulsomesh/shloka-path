@@ -1,5 +1,6 @@
 <script lang="ts" module>
   import { findText, findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { fetchAll } from '../lib/chapters'
   import { menuLanguage } from '../lib/language.svelte'
   import { sourceOf, verseSource, type Source } from '../meanings/sources'
   import { translate, translationsOf } from '../meanings/translations.svelte'
@@ -8,6 +9,9 @@
   import { lastPlace } from './place'
   import { loadLibrary, placesToFind, type Library } from './places'
   import { buildIndex, type SearchIndex } from './search'
+
+  /** The chapters that are fetched when needed are all here, or some could not be fetched. */
+  let whole = $state(false)
 
   let saved: { index: SearchIndex; made: unknown[] } | undefined
   let savedPlaces: { index: PlaceIndex; made: unknown[] } | undefined
@@ -36,7 +40,7 @@
 
   /** Built the first time somebody searches, and again after a change of language. */
   function everything(): SearchIndex {
-    const made = [menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
+    const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
     if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
     return saved.index
   }
@@ -74,6 +78,7 @@
 </script>
 
 <script lang="ts">
+  import { takeAsked } from './ask'
   import { find, type Found, type PlaceHit } from './find'
   import { search, type Hit } from './search'
   import { t } from '../lib/labels'
@@ -85,7 +90,7 @@
   }
   let { address, label = address ? t('Find a verse, name or meaning') : t('Find a text, verse, story or page') }: Props = $props()
 
-  let query = $state('')
+  let query = $state(takeAsked())
   const typed = $derived(query.trim())
   const found = $derived.by((): { hits: Found[]; total: number } => {
     if (!typed) return { hits: [], total: 0 }
@@ -94,6 +99,12 @@
 
   $effect(() => {
     if (typed && !address) void fetchLibrary()
+  })
+  $effect(() => {
+    if (!typed || whole) return
+    const rest = fetchAll()
+    if (rest) rest.then(() => (whole = true), () => {}) // Without a connection it finds what is here.
+    else whole = true
   })
 
   const message = $derived.by(() => {
@@ -157,7 +168,7 @@
     <ul>
       {#each found.hits as hit, i (i)}
         <li>
-          <a href={goesTo(hit)} onclick={(event) => follow(event, hit)}>
+          <a class="opens" href={goesTo(hit)} onclick={(event) => follow(event, hit)}>
             {#if hit.kind === 'place'}
               {@render place(hit)}
             {:else}
@@ -191,7 +202,7 @@
   .count:empty { display: none; }
   ul { list-style: none; margin: 0.5rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
+  a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }
   .sanskrit { font: 1.35rem/1.5 var(--script); overflow-wrap: anywhere; }
   .title { font: 700 1.1rem/1.5 var(--verse); overflow-wrap: anywhere; }
   .place { font-size: 0.9rem; }

@@ -7,10 +7,12 @@ export type PackedChapter = BookVerse[]
 export interface IndexedChapter extends Chapter {
   /** The packed file that holds it. */
   file: string
-  /** How many verses it has, without prose lines. */
+  /** How many verses it has, without prose lines that have no number. */
   verses: number
 }
 
 export interface BookIndex extends Omit<BookInfo, 'divisions'> {
+  /** Set when at least one verse has an English meaning. */
+  meanings?: true
   divisions: (Omit<Division, 'chapters'> & { chapters: IndexedChapter[]; bytes: number })[]
 }
