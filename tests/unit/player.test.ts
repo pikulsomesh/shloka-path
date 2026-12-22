@@ -4,7 +4,9 @@ import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wordAt, type Track } from '../../app/player/sound'
+import { cueAt, joinVerses, layOut, makeLongTrack, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wavOf, wordAt, type Track } from '../../app/player/sound'
+
+vi.mock('../../app/lib/this-device.svelte', () => ({ thisDevice: { now: { system: 'android' } } }))
 
 const verse = (id: string, section = 'Names'): PlayerVerse => ({
   id,
@@ -156,12 +158,47 @@ describe('track layout', () => {
     expect(sung.map(({ start, words }) => words![1]! - start)).toEqual([2, 1, 2, 1].map((time) => expect.closeTo(time)))
   })
 
-  test('writes a valid sound file', () => {
+  test('writes a valid sound file', async () => {
     const samples = placeholderTones(16)
-    const view = new DataView(encodeWav(samples))
+    const pcm = Int16Array.from(samples, (sample) => sample * 32767)
+    const view = new DataView(await wavOf([pcm.slice(0, 1000), pcm.slice(1000)]).arrayBuffer())
     expect(view.byteLength).toBe(44 + samples.length * 2)
+    expect(view.getUint32(40, true)).toBe(samples.length * 2)
+    expect(view.getInt16(44 + 2 * 1500, true)).toBe(pcm[1500])
     expect(view.getUint32(4, true)).toBe(view.byteLength - 8)
     expect(samples.some((sample) => Math.abs(sample) > 0.05)).toBe(true)
+  })
+})
+
+describe('a track of several verses', () => {
+  test('keeps every word at its own moment, to the sample', async () => {
+    const { items } = buildCatalog(['a', 'b', 'c'].map((id) => verse(id)), [])
+    let file: Blob | undefined
+    vi.spyOn(URL, 'createObjectURL').mockImplementation((blob) => ((file = blob as Blob), 'blob:long'))
+    const { cues, spans } = await makeLongTrack(items, 'none')
+    const samples = new Int16Array((await file!.arrayBuffer()).slice(44))
+    expect(spans!.map(({ index }) => index)).toEqual([0, 1, 2])
+    expect(samples.length).toBe(Math.round(spans!.at(-1)!.end * 24000))
+    const sung = cues.filter(({ kind }) => kind === 'line')
+    expect(sung.length).toBe(6)
+    for (const { start, words } of sung) {
+      for (const time of words!) {
+        // Each tone begins from silence, so there is sound just after the word's time and none exactly at it.
+        const at = Math.round(time * 24000)
+        expect(Math.abs(samples[at]!)).toBeLessThan(200)
+        expect(Math.max(...samples.slice(at + 600, at + 1200).map(Math.abs))).toBeGreaterThan(3000)
+      }
+      if (start > 0) expect(Math.max(...samples.slice(Math.round(start * 24000) - 6000, Math.round(start * 24000) - 10).map(Math.abs))).toBe(0)
+    }
+  })
+
+  test('leaves out a verse that cannot be loaded, and fails when none can', async () => {
+    const { items } = buildCatalog(['a', 'b', 'c'].map((id) => verse(id)), [])
+    const own = (load: () => Promise<Float32Array>): PlayerItem => ({ ...items[1]!, lines: [{ line: 0, source: { kind: 'own', seconds: 1, load } }] })
+    const broken = own(() => Promise.reject(new Error('gone')))
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:long')
+    expect((await makeLongTrack([items[0]!, broken, items[2]!], 'none')).spans!.map(({ index }) => index)).toEqual([0, 2])
+    await expect(makeLongTrack([broken, broken], 'none')).rejects.toThrow('gone')
   })
 })
 
@@ -418,5 +455,197 @@ describe('player', () => {
     audio.src = ''
     await settle()
     expect(new Set(revoked).size).toBeGreaterThanOrEqual(made.length - 1)
+  })
+})
+
+/** On an iPhone or iPad several verses share one track, and iOS must never see it end. */
+describe('player with long tracks', () => {
+  const settle = () => new Promise((done) => setTimeout(done))
+  const { items } = buildCatalog(['a', 'b', 'c', 'd', 'e'].map((id) => verse(id)), [])
+  const options = { speed: 1, repeats: 1, pause: 'none' as const, loop: false }
+  /** Each verse lasts ten seconds here, with its line in the first five. */
+  const LENGTH = 10
+  let audio: FakeAudio
+  let broken: Set<string>
+  let made: string[]
+  let places: (string | undefined)[]
+  let player: Player
+  let ends: number
+
+  beforeEach(() => {
+    audio = new FakeAudio()
+    ends = 0
+    audio.addEventListener('ended', () => ends++)
+    broken = new Set()
+    made = []
+    places = []
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:silence')
+    vi.spyOn(URL, 'revokeObjectURL').mockImplementation(() => {})
+    const never = () => Promise.reject(new Error('one verse was asked for'))
+    player = new Player(audio as unknown as HTMLAudioElement, never, async (asked, pause) => {
+      // Three verses at most, so that five verses need two tracks.
+      const names = asked.map(({ verse }) => verse.id)
+      const verses = names.flatMap((id, index) => (broken.has(id) ? [] : [{ index, length: LENGTH * 24000, cues: [
+        { kind: 'line' as const, line: 0, start: 0, end: 5, words: [0, 2] }, { kind: 'gap' as const, start: 5, end: LENGTH },
+      ] }]))
+      if (!verses.length) throw new Error('no connection')
+      const url = `blob:${names.join('')}/${pause}/${made.length}`
+      made.push(url)
+      return { url, ...joinVerses(verses) }
+    }, () => true)
+  })
+
+  const start = (list = items, from = 0) => player.start(list, from, (item) => places.push(item?.verse.id))
+  /** Lets the sound run on to a moment, looked at four times a second as a phone does with its screen off. */
+  const runTo = (time: number) => {
+    const { src } = audio
+    for (let at = audio.currentTime; at < time && audio.src === src && !audio.paused; at += 0.25) {
+      if (audio.currentTime > at) break
+      audio.currentTime = at
+      audio.dispatchEvent(new Event('timeupdate'))
+      if (audio.currentTime < at) break
+    }
+  }
+  const track = () => audio.src.replace('blob:', '').split('/')[0]
+  /** A list longer than one track holds. */
+  const longVerse = (id: string): PlayerItem => {
+    const { items: [item] } = buildCatalog([verse(id)], [])
+    return { ...item!, lines: [{ line: 0, source: { kind: 'own', seconds: 100, load: async () => new Float32Array(1) } }] }
+  }
+  const longList = ['a', 'b', 'c', 'd', 'e'].map(longVerse)
+
+  test('goes from verse to verse without touching the sound', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    expect(track()).toBe('abcde')
+    runTo(9.9)
+    expect([player.index, chanting.lines.length]).toEqual([0, 2])
+    runTo(12.5)
+    expect([player.index, player.word, audio.src]).toEqual([1, 1, src])
+    expect(chanting.line).toBe(items[1]!.verse.lines[0])
+    runTo(60)
+    expect(places).toEqual(['a', 'b', 'c', 'd', 'e', undefined])
+    expect([player.state, ends, audio.paused]).toEqual(['finished', 0, true])
+  })
+
+  test('changes to the next track before the first one ends', async () => {
+    start(longList)
+    await settle()
+    expect(track()).toBe('ab')
+    runTo(20)
+    expect(track()).toBe('cd')
+    expect([player.index, player.state, audio.paused, ends]).toEqual([2, 'playing', false, 0])
+    expect(audio.currentTime).toBe(0)
+  })
+
+  test('repeats each verse inside the track, and starts again without a new one', async () => {
+    player.configure({ ...options, repeats: 2, loop: true })
+    start(items.slice(0, 2))
+    await settle()
+    const { src } = audio
+    runTo(LENGTH)
+    expect([player.index, player.round, audio.currentTime]).toEqual([0, 2, 0])
+    runTo(12)
+    expect([player.index, player.round]).toEqual([1, 1])
+    runTo(20)
+    expect([player.index, player.round, audio.currentTime]).toEqual([1, 2, LENGTH])
+    runTo(20)
+    expect([player.index, player.round, audio.currentTime, audio.src === src, ends]).toEqual([0, 1, 0, true, 0])
+  })
+
+  test('counts the end even if the phone looked too late', async () => {
+    start(longList)
+    await settle()
+    expect(audio.loop).toBe(true)
+    runTo(19)
+    audio.currentTime = 0.1 // The sound started over by itself.
+    audio.dispatchEvent(new Event('timeupdate'))
+    expect([player.index, track()]).toEqual([2, 'cd'])
+  })
+
+  test('next, previous and a tapped word move inside the track', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    player.next()
+    expect([player.index, audio.currentTime]).toEqual([1, 10])
+    player.next()
+    chanting.playFrom(items[2]!.verse.lines[0]!, 1)
+    expect([audio.currentTime, player.word]).toEqual([22, 1])
+    runTo(25)
+    player.previous()
+    expect([player.index, audio.currentTime]).toEqual([2, 20])
+    player.previous()
+    expect([player.index, audio.currentTime, audio.src]).toEqual([1, 10, src])
+    audio.currentTime = 41 // Dragged on the lock screen.
+    audio.dispatchEvent(new Event('timeupdate'))
+    expect([player.index, player.round]).toEqual([4, 1])
+  })
+
+  test('starts in the middle, and goes back before the track', async () => {
+    start(items, 3)
+    await settle()
+    expect([track(), player.index, audio.currentTime]).toEqual(['de', 3, 0])
+    player.previous()
+    await settle()
+    expect([track(), player.index]).toEqual(['cde', 2])
+  })
+
+  test('passes over a verse that cannot be loaded, and says so', async () => {
+    broken.add('a').add('c')
+    start()
+    await settle()
+    expect([player.index, player.skipped]).toEqual([1, ['a', 'c']])
+    player.next()
+    expect(player.index).toBe(3)
+  })
+
+  test('gives up when nothing can be loaded, and can try again', async () => {
+    for (const { verse } of items) broken.add(verse.id)
+    start()
+    await settle()
+    expect([player.state, audio.paused]).toEqual(['failed', true])
+    broken.clear()
+    player.play()
+    await settle()
+    expect([player.state, player.index, track()]).toEqual(['playing', 0, 'abcde'])
+  })
+
+  test('uses a new pause setting from the next verse', async () => {
+    start()
+    await settle()
+    const before = audio.src
+    player.configure({ ...options, pause: 'half' })
+    await settle()
+    expect(audio.src).toBe(before)
+    runTo(LENGTH)
+    expect([audio.src, player.index]).toEqual(['blob:bcde/half/1', 1])
+  })
+
+  test('uses a pause setting chosen while the sound was loading', async () => {
+    start()
+    player.configure({ ...options, pause: 'half' })
+    await settle()
+    runTo(LENGTH)
+    expect(audio.src).toMatch(/^blob:bcde\/half/)
+  })
+
+  test('a new list never plays the old track', async () => {
+    start()
+    await settle()
+    player.start(items.slice(2, 4))
+    await settle()
+    expect([track(), player.index, player.item!.verse.id]).toEqual(['cd', 0, 'c'])
+  })
+
+  test('the sleep timer stops after the verse', async () => {
+    start()
+    await settle()
+    player.sleepAt = Date.now() - 1
+    runTo(9)
+    expect(player.state).toBe('playing')
+    runTo(11)
+    expect([player.state, places.at(-1), ends]).toEqual(['asleep', 'b', 0])
   })
 })
