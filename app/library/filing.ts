@@ -22,6 +22,7 @@ export const deities = {
   devi: 'The Goddess',
   ganesha: 'Gaṇeśa',
   hanuman: 'Hanumān',
+  karttikeya: 'Kārttikeya (Murugan)',
   surya: 'The Sun and the planets',
 } as const
 export type Deity = keyof typeof deities

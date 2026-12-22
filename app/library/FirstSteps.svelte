@@ -1,9 +1,10 @@
 <script lang="ts">
   import { welcome } from '../help/welcome.svelte'
-  import { progress } from '../progress/progress.svelte'
+  import { lastPlace } from '../reader/place'
   import { openedBooks } from './opened.svelte'
 
-  const isNew = $derived(progress.state !== 'loading' && progress.done.size === 0 && (welcome.open || openedBooks().length === 0))
+  // Decided once, from what is known at once, so that nothing below it moves while the page is open.
+  const isNew = welcome.open || (openedBooks().length === 0 && !lastPlace())
 </script>
 
 {#if isNew}

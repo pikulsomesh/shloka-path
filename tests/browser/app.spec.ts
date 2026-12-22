@@ -42,19 +42,19 @@ test('can be installed from its subfolder', async ({ page, request }) => {
   }
 })
 
-test('the menu has four entries that stay on one row, and names each page', async ({ page }) => {
+test('the menu has five entries that stay on one row, and names each page', async ({ page }) => {
   await page.goto('./')
   const entries = page.getByRole('navigation', { name: 'Main' }).getByRole('link')
-  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise'])
+  await expect(entries).toHaveText(['Today', 'Library', 'Read', 'Listen', 'Practise'])
   const { width, height } = page.viewportSize()!
   for (const size of [320, 360, 412, width]) {
     await page.setViewportSize({ width: size, height })
     const tops = await entries.evaluateAll((all) => new Set(all.map((each) => each.getBoundingClientRect().top)).size)
     expect(tops, `${size} px`).toBe(1)
   }
-  await entries.nth(1).click()
+  await entries.nth(2).click()
   await expect(page).toHaveTitle('Read · Shloka Path')
-  await expect(entries.nth(1)).toHaveAttribute('aria-current', 'page')
+  await expect(entries.nth(2)).toHaveAttribute('aria-current', 'page')
   await page.goto('./#/ekadashi/read')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   await expect(entries).toHaveCount(0)
