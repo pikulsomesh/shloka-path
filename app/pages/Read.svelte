@@ -123,8 +123,9 @@
   .views { position: sticky; top: 0; z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
   .row { display: flex; align-items: center; justify-content: space-between; }
   /* The three choices and the button share one row, down to a small phone with wide letters. */
-  .row :global(.options span) { padding: 0 clamp(0.3rem, 1.5vw, 0.9rem); font-size: clamp(0.8rem, 3.6vw, 1rem); }
+  .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   .tools { display: flex; flex: none; }
+  .tools :global(.script) { min-width: 2.25rem; }
   .row button { flex: none; min-width: 2.25rem; padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); text-align: end; cursor: pointer; }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   #display { position: absolute; inset: 100% 0 auto; max-height: 65vh; margin: 0; padding: 0.25rem 1.25rem; overflow: auto; box-shadow: 0 0.75rem 2rem rgb(24 14 8 / 0.25); }
