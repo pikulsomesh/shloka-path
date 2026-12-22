@@ -1,5 +1,6 @@
 <script lang="ts" module>
   import { nameOf, texts, verseTitle } from '../lib/text'
+  import { inText } from '../lib/titles'
   import { buildIndex, type SearchIndex } from './search'
 
   let saved: SearchIndex | undefined
@@ -11,7 +12,7 @@
         text.sections.flatMap((section) =>
           section.verses.map((verse) => ({
             id: verse.id,
-            title: section.id === 'names' || !verse.number ? verseTitle(verse, section) : `${section.title}, verse ${verse.number}`,
+            title: section.id === 'names' || !verse.number ? inText(text, verseTitle(verse, section)) : `${section.title}, verse ${verse.number}`,
             number: verse.number,
             meaning: verse.meaning,
             lines: verse.lines.map((line) => ({

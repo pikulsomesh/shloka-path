@@ -68,16 +68,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Three irregular joins are listed by name in `tools/sandhi.ts`: vartatedaṃ, śiroru and the pause before oṃ | A general rule for them would let real mistakes through |
 | 2026-12-21 | The commentary is a separate file that is loaded when somebody opens a name | It is about a quarter of the first download and few visits need it. It is still saved for use without a connection |
 | 2026-12-21 | Verses far from the screen are laid out only when they come near it, except in browsers without scroll anchoring | Long pages open and change view faster. Without anchoring, the text would jump when scrolling up |
-| 2026-12-21 | Reading marks: hyphens, a row for each quarter verse, a line under long vowels, and shading where words change each other's sounds | They help reading aloud. The shading is worked out by lining up the printed line with the separate words, so it needs no extra data, and it is as unreviewed as the word splits. One setting turns the underlines and shading off |
-| 2026-12-21 | Accessibility is checked with axe on every page, in day and night colours and both scripts | It catches weak contrast and missing labels before they go live. It is used only in tests and is not part of the app |
-| 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
-| 2026-12-21 | The commentary is a separate file that is loaded when somebody opens a name | It is about a quarter of the first download and few visits need it. It is still saved for use without a connection |
-| 2026-12-21 | Verses far from the screen are laid out only when they come near it, except in browsers without scroll anchoring | Long pages open and change view faster. Without anchoring, the text would jump when scrolling up |
-| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
-| 2026-12-21 | The menu has five entries: Today, Read, Listen, Practise, Ekadashi. It sits at the bottom on phones. Settings is at the top right, and other pages are linked from Settings | Six or more entries wrapped onto two lines on a phone |
-| 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
-| 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
-| 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
 | 2026-12-21 | Sync keeps one Firestore record per practice day, and two devices combine by taking every event from both | A device only fetches and sends the days that changed, which stays far inside the free plan |
 | 2026-12-21 | Sync uses the small "lite" Firestore library and syncs when the app opens, returns to view or reconnects, two seconds after a change, and every five minutes | Live updates would need a much larger library, and progress is already saved on the device |
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
@@ -115,6 +105,3 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Importing a file never replaces a note. Where two notes on a verse differ, both are kept | Importing promises never to remove anything |
 | 2026-12-22 | A shared verse says what is unreviewed, who wrote the meanings, the licence and where it came from. The learner's own note is never in it | The picture travels without the app around it, and CC BY-SA 4.0 asks for credit |
 | 2026-12-22 | The picture to share is drawn on the device, always in day colours | Nothing about what someone reads is sent anywhere |
-| 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
-| 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
-| 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |

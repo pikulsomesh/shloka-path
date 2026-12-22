@@ -1,5 +1,6 @@
 import type { Line, Verse } from '../../content/types'
 import { texts, verseTitle } from '../lib/text'
+import { inText } from '../lib/titles'
 import type { WordKey } from './format'
 import { levels, verseOf, wordsOf, type Level } from './path'
 
@@ -23,12 +24,16 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
     const verses = section.verses.filter((verse) => verse.metre !== 'prose')
     verses.forEach((verse, index) => {
       const place = verses.length > 1 ? `, ${index + 1} of ${verses.length}` : ''
-      titles.set(verse.id, verseTitle(verse, section) + (verse.number ? '' : place))
+      titles.set(verse.id, inText(text, verseTitle(verse, section) + (verse.number ? '' : place)))
     })
   }
   return levels(text.verses.filter((verse) => verse.metre !== 'prose')).map((level) => {
     const section = text.sections.find((each) => each.id === level.section)!
+<<<<<<< HEAD
     return { ...level, text: text.title, id: `${text.id}-${level.id}`, title: level.number ? `Level ${level.number}: ${range(level)}` : section.title }
+=======
+    return { ...level, id: `${text.id}-${level.id}`, title: level.number ? inText(text, `Level ${level.number}: ${range(level)}`) : section.title }
+>>>>>>> origin/claude/project-thread-tytn0b
   })
 })
 

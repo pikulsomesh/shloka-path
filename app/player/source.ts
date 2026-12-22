@@ -1,4 +1,5 @@
 import { texts } from '../lib/text'
+import { inText } from '../lib/titles'
 import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse } from './catalog'
 
 const opening = (printed: string) => {
@@ -12,8 +13,12 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       id: verse.id,
       label: verse.number ? `Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title),
       number: verse.number,
+<<<<<<< HEAD
       text: { id: text.id, title: text.title },
       section: section.title,
+=======
+      section: inText(text, section.title),
+>>>>>>> origin/claude/project-thread-tytn0b
       lines: verse.lines,
       audioReview: verse.review.audio,
     })),
