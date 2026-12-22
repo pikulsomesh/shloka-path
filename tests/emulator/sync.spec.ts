@@ -24,7 +24,7 @@ const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
 /** Finishes the first step of a verse. */
 async function practise(page: Page, verse: number) {
   await page.goto(`./#/practise/vsn-names-${verse}`)
-  await page.getByRole('button', { name: 'I have heard it' }).click()
+  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
   await expect(page.getByRole('button', { name: /In pieces/ })).toHaveAttribute('aria-current', 'step')
 }
 

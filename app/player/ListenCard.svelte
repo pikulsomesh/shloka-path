@@ -25,7 +25,7 @@
 
 <style>
   h2 { margin: 0; }
-  a { display: inline-block; min-height: 1.75rem; color: inherit; text-underline-offset: 0.2em; }
+  a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; color: inherit; }
   button {
     min-width: 7rem;
     min-height: 2.75rem;
