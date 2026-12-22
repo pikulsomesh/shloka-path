@@ -19,7 +19,7 @@ const appleSaving = [
   'Safari may delete what a website has saved after seven days of use without a visit. Install the app or turn on sync.',
 ]
 const appleSound = [
-  'If the chanting stops after a verse while the screen is off, open the app again and keep the screen on. Apple has an open report of this in installed apps.',
+  'In the installed app, the chanting may stop after a verse while the screen is off. If it does, keep the screen on, or open this site in Safari to listen, where it should go on.',
   'The full reading keeps the screen on. In the installed app this needs version 18.4 or later.',
 ]
 
@@ -76,7 +76,7 @@ export const guides: Record<Kind, DeviceGuide> = {
     parts: [
       { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Command and K opens search.`] },
       { title: 'Listening', points: [mediaKeys] },
-      { title: 'Keeping your progress', points: ['In Chrome or Edge, the installed app shares its progress with the browser.', 'In Safari, the app in the Dock keeps its own progress, apart from Safari.', 'Safari may delete what a website has saved after seven days of use without a visit. Add the app to the Dock, turn on sync, or use Chrome.'] },
+      { title: 'Keeping your progress', points: ['In Chrome or Edge, the installed app shares its progress with the browser.', 'In Safari, the app in the Dock keeps its own progress, apart from Safari.', 'Safari may delete what a website has saved after seven days of use without a visit. Turn on sync, or use Chrome.'] },
     ],
   },
   linux: {
@@ -92,13 +92,16 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Chromebook',
     title: 'On a Chromebook',
     parts: [
-      { title: 'Reading', points: [window, `${keys} Ctrl and K opens search.`, touch] },
+      { title: 'Reading', points: [window, 'In a wide window, Read has search and the contents at the right, and a clicked word opens there.', `${keys} Ctrl and K opens search.`, touch] },
       { title: 'Listening', points: [mediaKeys] },
       { title: 'Keeping your progress', points: [oneBrowser] },
     ],
   },
 }
 
-/** Whether Safari may delete saved progress here, which installing prevents. Installed apps are not at this risk. */
+/**
+ * Whether Safari may delete saved progress here. WebKit exempts apps on the Home Screen (webkit.org/tracking-prevention).
+ * It does not say whether that holds for the Dock on a Mac, so nobody is told there that installing helps.
+ */
 export const mayForget = (kind: Kind | 'unknown', browser: Browser, installed: boolean): boolean =>
   !installed && browser === 'safari' && (kind === 'iphone' || kind === 'ipad' || kind === 'mac')
