@@ -33,6 +33,10 @@ const IRREGULAR = [
   // saptarṣayaḥ would be regular. The metre needs the extra syllable, and grammar allows it before ṛ.
   ['sapta', 'ṛṣayaḥ', 'saptaṛṣayaḥ', 'a and ṛ stay apart, which is allowed before ṛ'],
   ['rājan', 'tasya', 'rājantasya', 'n stays before t (irregular; usually ṃs)'],
+  // In the Āditya Hṛdayam these stay apart, because the metre needs both syllables.
+  ['mārtāṇḍaḥ', 'aṃśumān', 'mārtāṇḍaaṃśumān', 'ḥ drops, and the two vowels stay apart to keep the metre (irregular)'],
+  ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
+  ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
 ] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
@@ -78,6 +82,7 @@ export function join(first: string, second: string, word = first): Join {
 
   if (last === 'ḥ') {
     if (word === 'saḥ' && isConsonant(next)) return { text: `${first.slice(0, -1)}${second}`, change: 'saḥ loses its ḥ before a consonant' }
+    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (HARD.has(next)) {
       const hiss = next === 't' || next === 'th' ? 's' : next === 'c' || next === 'ch' ? 'ś' : null
       return hiss ? make(hiss, next, `ḥ before ${next} becomes ${hiss}`) : same
@@ -85,7 +90,6 @@ export function join(first: string, second: string, word = first): Join {
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
     if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
-    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
@@ -112,9 +116,9 @@ export function join(first: string, second: string, word = first): Join {
 
   if (last === 't') {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
-    if (next === 'c' || next === 'j' || next === 'l') return make(next, next, `t before ${next} becomes ${next}`)
+    if (next === 'c' || next === 'j' || next === 'l' || next === 'ṭ' || next === 'ḍ') return make(next, next, `t before ${next} becomes ${next}`)
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
-    if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'h') return make('d', 'dh', 't + h becomes ddh')
   }
   if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
