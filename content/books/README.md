@@ -21,7 +21,8 @@ One block for each verse, with a blank line between blocks:
 - The first row is the printed number, such as `12`, `12-13` or `12a`. Leave it out if there is none.
 - `@` is who speaks. `>` is prose, such as a closing line.
 - `~ doha` names the kind of verse. Every stanza of a song has the same `~ Song 2`, which is shown once as a heading. `~ shloka sa` also gives its language, where it is not the book's own. A Sanskrit block is in Roman spelling in every book.
-- `= ` is what the verse means, in English. The app marks it as unreviewed.
+- `+ ` under a line holds its word breaks: the line with hyphens, then ` | `, then every word by itself with `+` between the parts of a compound. Leave it out for a line without breaks. The app marks breaks as unreviewed. `tools/books/dcs-breaks.ts` makes these rows from the Digital Corpus of Sanskrit, and only for lines that it has word for word.
+- `= ` is what the verse means, in English. The app marks it as unreviewed. `tools/books/add-meanings.ts` puts a list of them in place.
 - Each other row is a half verse, in the app's Roman spelling (see `app/lib/sanskrit.ts`): no bars and no digits. The Vedic tone marks U+0951, U+0952 and U+1CDA may follow a vowel.
 
 `tools/books/pack.ts` packs the chapters into files of about 200 KB when the app is built. Nothing else has to change for a new book.

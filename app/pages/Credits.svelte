@@ -86,6 +86,14 @@
   the Lakṣmī Purāṇa into six parts and wrote its English meanings.
 </p>
 <p>
+  The <a class="within" href="#/book/ramayana">Rāmāyaṇa</a> is from
+  <a class="within" href="https://sa.wikisource.org/wiki/वाल्मीकिरामायणम्">Sanskrit Wikisource</a>, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
+  we also joined words that the source prints apart, with help from the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>

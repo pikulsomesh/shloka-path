@@ -3,6 +3,7 @@ import { expect, test } from 'vitest'
 import { toDevanagari, toRoman } from '../../app/lib/sanskrit'
 import type { BookInfo } from '../../content/books.types'
 import { readChapter } from '../../tools/books/format'
+import { books } from '../../app/books/list'
 import { packBook } from '../../tools/books/pack'
 
 const root = new URL('../../content/books/', import.meta.url)
@@ -25,6 +26,15 @@ test('chapters are packed into files that stay within one division', () => {
   expect(Object.keys(files)).toEqual(['a-01', 'a-02', 'a-03', 'b-01'])
   expect(Object.keys(files['b-01']!)).toEqual(['b/1', 'b/2', 'b/3'])
   expect(index.divisions[1]!.chapters[2]).toEqual({ id: '3', file: 'b-01', verses: 1 })
+})
+
+test('a part offered by itself is on the list with its own size and address', () => {
+  const whole = books.find(({ id, division }) => id === 'ramayana' && !division)!
+  const part = books.find(({ id, division }) => id === 'ramayana' && division === '5')!
+  expect(part).toMatchObject({ title: 'Sundara Kāṇḍa', href: '#/book/ramayana/5' })
+  expect(whole.href).toBe('#/book/ramayana')
+  expect(part.chapters).toBeLessThan(whole.chapters)
+  expect(part.bytes).toBeLessThan(whole.bytes)
 })
 
 test.for(ids)('%s names its source, licence and edition, and lists every chapter file once', (id) => {
