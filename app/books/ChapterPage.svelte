@@ -2,14 +2,17 @@
   import { onMount, tick } from 'svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
+  import { t } from '../lib/labels'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
   import { settings } from '../lib/settings.svelte'
+  import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
   import { keepPlaceIn } from './place'
-  import type { BookIndex, PackedChapter } from './types'
+  import type { BookVerse } from '../../tools/books/format'
+  import type { BookIndex, IndexedChapter, PackedChapter } from './types'
   import { writeLine } from './write'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
@@ -21,6 +24,12 @@
   const every = $derived(index?.divisions.flatMap((part) => part.chapters.map((entry) => ({ part, entry }))) ?? [])
   const at = $derived(every.findIndex(({ part, entry }) => part.id === division && entry.id === chapter))
   const here = $derived(every[at])
+  const next = $derived(every[at + 1])
+  const items = $derived(blocks?.map((block, i) => ({ id: String(i), block, i })) ?? [])
+  type Item = (typeof items)[number]
+  /** The last part of the address: the verse's number, or its place where it has none. */
+  const nameOf = ({ block, i }: Item) => block.number ?? `x${i}`
+  const start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
   const bookLanguage = $derived(index?.language ?? 'sa')
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
@@ -37,6 +46,7 @@
       if (!found) return (problem = 'missing')
       blocks = await loadChapter(book.id, division, found)
       await tick()
+      if (settings.pages !== 'scroll') return
       const target = verse ? blocks.findIndex(({ number }, i) => number === verse || `x${i}` === verse) : -1
       const block = target >= 0 && document.getElementById(`block-${target}`)
       if (block) void holdInView(block)
@@ -46,11 +56,26 @@
     }
   }
 
+  function place(first: Item, last: Item): string {
+    const chapterName = `${here!.part.title} ${here!.entry.id}`
+    const end = items.findLast(({ block }) => block.number)?.block.number
+    const numbers = items.slice(first.i, last.i + 1).flatMap(({ block }) => block.number ?? [])
+    if (!numbers.length || !end) return chapterName
+    return `${chapterName} · ${numbers.length === 1 ? t`Verse ${numbers[0]!} of ${end}` : t`Verses ${numbers[0]!} to ${numbers.at(-1)!} of ${end}`}`
+  }
+
+  function onturn(first: Item) {
+    const at = `${division}/${chapter}${first.i ? `/${nameOf(first)}` : ''}`
+    keepPlaceIn(book.id, at)
+    // The address follows without a new step in the history, so that Back leaves the chapter at once.
+    history.replaceState(history.state, '', `#/book/${book.id}/${at}`)
+  }
+
   let waiting: ReturnType<typeof setTimeout> | undefined
   function noteScroll() {
     clearTimeout(waiting)
     waiting = setTimeout(() => {
-      if (!blocks) return
+      if (!blocks || settings.pages !== 'scroll') return
       const top = blocks.findIndex((_, i) => (document.getElementById(`block-${i}`)?.getBoundingClientRect().bottom ?? 0) > 80)
       if (top >= 0) keepPlaceIn(book.id, top === 0 ? `${division}/${chapter}` : `${division}/${chapter}/${blocks[top]!.number ?? `x${top}`}`)
     }, 300)
@@ -71,6 +96,45 @@
   </nav>
 {/snippet}
 
+{#snippet intro(entry: IndexedChapter)}
+  {#if entry.title}<p class="title" lang="sa">{entry.title}</p>{/if}
+  {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
+  {#if entry.note}<p class="note">{entry.note}</p>{/if}
+{/snippet}
+
+{#snippet one(block: BookVerse, i: number)}
+    {const language = $derived(block.language ?? bookLanguage)}
+    {const sanskrit = $derived(language === 'sa')}
+    <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
+      {#if isSong(block.kind)}
+        {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
+      {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
+      {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
+      {#each block.lines as line, l (l)}
+      {#if sanskrit}
+          <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+        {:else}
+          <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
+        {/if}
+      {/each}
+      {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
+      {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
+    </div>
+{/snippet}
+
+{#if blocks && here && settings.pages !== 'scroll'}
+  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={blocks}>
+    {#snippet item({ block, i })}
+      {#if i === 0}{@render intro(here.entry)}{/if}
+      {@render one(block, i)}
+    {/snippet}
+    {#snippet after()}<p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>{/snippet}
+    {#snippet finish()}
+      {#if next}<a class="last" href="#/book/{book.id}/{next.part.id}/{next.entry.id}">Next chapter</a>
+      {:else}<a class="last" href="#/book/{book.id}">Finish</a>{/if}
+    {/snippet}
+  </Pages>
+{:else}
 <p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
 <h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
 
@@ -81,34 +145,15 @@
 {:else if !blocks || !here}
   <p role="status">Loading the chapter</p>
 {:else}
-  {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
-  {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read {here.entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
-  {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
+  {@render intro(here.entry)}
   <div class="tools"><ScriptButton /><DisplayButton /></div>
 
   <div class="text">
-    {#each blocks as block, i (i)}
-      {const language = $derived(block.language ?? bookLanguage)}
-      {const sanskrit = $derived(language === 'sa')}
-      <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
-        {#if isSong(block.kind)}
-          {#if block.kind !== blocks[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
-        {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
-        {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
-        {#each block.lines as line, l (l)}
-{#if sanskrit}
-            <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
-          {:else}
-            <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
-          {/if}
-        {/each}
-        {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
-        {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
-      </div>
-    {/each}
+    {#each blocks as block, i (i)}{@render one(block, i)}{/each}
   </div>
   <p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>
   {@render turn()}
+{/if}
 {/if}
 
 <style>

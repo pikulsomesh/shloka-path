@@ -26,7 +26,7 @@ const KHANDAS = [
 ] as const
 
 const arabic = (text: string) => text.replace(/[०-९]/g, (digit) => String(digit.charCodeAt(0) - 0x966))
-const SPEAKER = /(^|\s)\S*(uvāca|ūcuḥ|ūcatuḥ|ūcuśca|uvācuḥ)$/
+const SPEAKER = /(^|\s)\S*([uo]vāca|ūcuḥ|ūcatuḥ|ūcuśca|uvācuḥ)$/
 /** The closing words of a chapter, which name the book. */
 const COLOPHON = /^(oṃ )?(tatsad)?i?tiṃ?\s?(śrī|pādme|padma|mahāpurāṇe|uttarakhaṇḍe|śrīmad)/
 

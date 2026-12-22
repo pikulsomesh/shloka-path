@@ -1,6 +1,7 @@
 <script lang="ts">
   import '../progress/buttons.css'
   import { onMount } from 'svelte'
+  import LanguageTag from '../lib/LanguageTag.svelte'
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
@@ -46,6 +47,7 @@
 
 {#if book.division}<p class="whole"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
 <h1>{book.title}</h1>
+<LanguageTag language={book.language} />
 <p>{book.about}.</p>
 
 {#if failed}
