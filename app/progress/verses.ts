@@ -1,4 +1,4 @@
-import type { Verse } from '../../content/types'
+import type { Line, Verse } from '../../content/types'
 import { texts, verseTitle } from '../lib/text'
 import type { WordKey } from './format'
 import { levels, verseOf, wordsOf, type Level } from './path'
@@ -42,7 +42,9 @@ export const verseAfter = (verse: Verse): Verse | undefined => inOrder[inOrder.i
 export interface FoundWord {
   key: WordKey
   verse: Verse
-  line: number
+  text: Line
+  /** Which printed word of the line it is, counted from 0. */
+  at: number
   easy: string
 }
 
@@ -51,7 +53,7 @@ export function findWord(key: WordKey): FoundWord | undefined {
   const verse = byId.get(verseOf(key))
   if (!verse) return
   for (const [line, words] of wordsOf(verse).entries()) {
-    const word = words.find((each) => each.key === key)
-    if (word) return { key, verse, line, easy: word.easy }
+    const at = words.findIndex((each) => each.key === key)
+    if (at >= 0) return { key, verse, text: verse.lines[line]!, at, easy: words[at]!.easy }
   }
 }
