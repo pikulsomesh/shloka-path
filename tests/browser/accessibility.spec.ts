@@ -28,6 +28,7 @@ const pages = [
   'sounds/long-and-short',
   'sounds/verse-beat',
   'sounds/why-h-changes',
+  'prayers',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
