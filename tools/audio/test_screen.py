@@ -1,6 +1,6 @@
 import unittest
 
-from screen import compare, normalise
+from screen import compare, normalise, rescreen
 
 LINE = "rathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ"
 
@@ -14,6 +14,16 @@ class Screen(unittest.TestCase):
         self.assertEqual(normalise("rāmaḥ"), normalise("rāmaha"))
         self.assertEqual(normalise("viṣṇuḥ sarvaḥ"), normalise("viṣṇussarvaḥ"))
         self.assertEqual(normalise("devaṃ"), normalise("devam"))
+
+    def test_slips_in_writing_are_not_mistakes(self):
+        self.assertEqual(normalise("धर्म गुब््धर्मकृृद्धर्मी"), normalise("dharmagubdharmakṛddharmī"))
+        self.assertEqual(normalise("किञ जपन्"), normalise("kiṃ japan"))
+
+    def test_an_extra_vowel_still_fails(self):
+        self.assertEqual(compare("sthāvarasthāṇuḥ pramāṇaṃ", "स्थावर सथाणुः प्रमाणं")["problems"][-1], "syllables")
+
+    def test_judging_again_keeps_a_pause(self):
+        self.assertEqual(rescreen(LINE, {"heard": LINE, "problems": ["pause"]})["result"], "mismatch")
 
     def test_correct_line_passes(self):
         self.assertEqual(compare(LINE, LINE)["result"], "pass")

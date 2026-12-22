@@ -17,6 +17,8 @@ import re
 import shutil
 import zipfile
 
+from screen import rescreen
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENT = os.path.join(ROOT, "content")
 FIELDS = ["id", "verse", "line", "src", "voice", "seconds", "bytes", "sha256", "text", "metre", "seed", "steps", "screen"]
@@ -109,6 +111,7 @@ def merge(a):
         new = read(path, None)
         with open(path[:-5] + ".mp3", "rb") as f:  # a clip can pass through folders that add metadata
             data = f.read()
+        new["screen"] = rescreen(new["text"], new["screen"])
         new |= {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
         old = index.get(new["id"])
         rank = lambda c: (c["screen"]["result"] == "pass", c["screen"]["score"])  # noqa: E731
