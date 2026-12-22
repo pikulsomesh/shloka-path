@@ -3,7 +3,7 @@
   import { chosen, isDallas } from '../almanac/place.svelte'
   import Choice from '../lib/Choice.svelte'
   import { daysBetween, upcoming } from './calendar'
-  import { ekadashiDays } from './days.svelte'
+  import { ekadashiDays } from './city-days.svelte'
   import { ekadashiEvents } from './events'
   import { savedKeeps, saveKeeps } from './saved'
   import { currentDay } from './today.svelte'

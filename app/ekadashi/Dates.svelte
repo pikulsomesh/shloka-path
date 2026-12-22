@@ -6,7 +6,7 @@
   import BreakFast from './BreakFast.svelte'
   import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
   import Days from './Days.svelte'
-  import { ekadashiDays } from './days.svelte'
+  import { ekadashiDays } from './city-days.svelte'
   import { savedPlace, savePlace } from './saved'
   import { currentDay } from './today.svelte'
 
