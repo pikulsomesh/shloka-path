@@ -76,6 +76,7 @@ test('a meaning is added to its verse, replaces an older one, and is refused for
   const chapter = '1\nrāmo gacchati\n= Old.\n\n2\nsītā gacchati\n'
   expect(addMeanings(chapter, new Map([['1', 'Rāma goes.']]))).toBe('1\nrāmo gacchati\n= Rāma goes.\n\n2\nsītā gacchati\n')
   expect(() => addMeanings(chapter, new Map([['3', 'No one.']]))).toThrow('No verse 3')
+  expect(addMeanings('1\nrāmaḥ\n\n1\nsītā\n', new Map([['1/2', 'Sītā.']]))).toBe('1\nrāmaḥ\n\n1\nsītā\n= Sītā.\n')
 })
 
 test('breaks that do not fit their line are refused', () => {
