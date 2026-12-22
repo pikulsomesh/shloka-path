@@ -136,7 +136,7 @@
   <a class="within" href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
   (<a class="within" href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
-  the Lakṣmī Purāṇa into six parts and wrote its English meanings, and those of the Bhāgabata, book by book.
+  the Lakṣmī Purāṇa into six parts and wrote the English meanings of both.
 </p>
 <p>
   The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
