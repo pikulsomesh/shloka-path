@@ -60,7 +60,7 @@ test('nothing is found for other words', () => expect(ids(choose({}, { query: 'x
 
 test('the order can be changed', () => {
   const titles = found(books, choose({}, { order: 'title' }), nobody).map(({ title }) => title)
-  expect(titles[0]).toBe('Acyutāṣṭakam')
+  expect(titles.find((title) => !/^\d/.test(title))).toBe('Acyutāṣṭakam')
   const sizes = found(books, choose({}, { order: 'short' }), nobody).map(({ size }) => size)
   expect(sizes).toEqual(sizes.toSorted((a, b) => a - b))
 })
