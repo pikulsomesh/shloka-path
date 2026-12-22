@@ -61,6 +61,17 @@ test('a blank gives its first syllable, then the word, and a line can be shown a
   await expect(blanks(page).nth(1)).toHaveText('vi')
 })
 
+test('one tap gives only the first syllable, also after the line was shown whole', async ({ page }) => {
+  await page.goto('./#/by-heart/vsn-names-1')
+  await press(page, 'Hide some words')
+  await press(page, 'Hide fewer')
+  await press(page, 'Hide some words')
+  const all = await blanks(page).count()
+  await blanks(page).first().click()
+  await expect(verse(page).getByRole('button', { name: /starts with/ })).toHaveCount(1)
+  await expect(blanks(page)).toHaveCount(all)
+})
+
 test('a missed verse shows a few words again', async ({ page }) => {
   await page.goto('./#/by-heart/vsn-names-1')
   await hideAll(page)
