@@ -1,0 +1,68 @@
+# Temporary: saves the text of the Valmiki Ramayana from Sanskrit Wikisource (CC BY-SA 4.0) to this branch, as Somesh approved. Removed afterwards.
+name: Save the Ramayana
+on:
+  push:
+    branches: [claude/project-thread-1ffgyy]
+    paths: [.github/workflows/save-ramayana.yml]
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          cat > "$RUNNER_TEMP/get.py" <<'P'
+          import collections, gzip, json, os, time, urllib.parse, urllib.request
+          API = 'https://sa.wikisource.org/w/api.php?'
+          def ask(**q):
+              q.update(format='json', formatversion=2, action='query', maxlag=5)
+              for wait in (0, 5, 15, 30):
+                  time.sleep(wait)
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
+                          data = r.read()
+                          if r.headers.get('Content-Encoding') == 'gzip': data = gzip.decompress(data)
+                      answer = json.loads(data)
+                      if 'error' not in answer: return answer
+                      print(answer['error'])
+                  except Exception as e: print('retry', e)
+              raise SystemExit('The site did not answer')
+          def titles(prefix):
+              out, more = [], {}
+              while True:
+                  a = ask(list='allpages', apprefix=prefix, aplimit=500, **more)
+                  out += [p['title'] for p in a['query']['allpages']]
+                  if 'continue' not in a: return out
+                  more = a['continue']
+          os.makedirs('content/sources/books', exist_ok=True)
+          rights = ask(meta='siteinfo', siprop='rightsinfo')['query']['rightsinfo']
+          def pages(names):
+              for i in range(0, len(names), 40):
+                  for p in ask(prop='revisions', rvprop='ids|timestamp|user|content', rvslots='main', titles='|'.join(names[i:i + 40]))['query']['pages']:
+                      if 'revisions' in p:
+                          r = p['revisions'][0]
+                          yield {'title': p['title'], 'rev': r['revid'], 'time': r['timestamp'], 'user': r.get('user'), 'text': r['slots']['main']['content']}
+                  time.sleep(0.5)
+          log = {'rights': rights}
+          for book, starts in {'ramayana': ['रामायण', 'वाल्मीकि', 'वाल्मीकीय', 'श्रीमद्वाल्मीकि', 'श्रीमद्रामायण', 'सुन्दरकाण्ड']}.items():
+              names = sorted({t for s in starts for t in titles(s)})
+              log[book] = names
+              groups = collections.Counter(n.split('/')[0] for n in names)
+              print(book, len(names), groups.most_common(12))
+              n = 0
+              with gzip.open(f'content/sources/books/{book}.jsonl.gz', 'wt', encoding='utf8') as f:
+                  for page in pages(names):
+                      f.write(json.dumps(page, ensure_ascii=False) + '\n'); n += 1
+              print(book, 'saved', n)
+          json.dump(log, open('content/sources/books/ramayana-titles.json', 'w'), ensure_ascii=False, indent=0)
+          P
+          python3 "$RUNNER_TEMP/get.py"
+          ls -l content/sources/books
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add content/sources/books
+          git commit -m "Save the Ramayana from Sanskrit Wikisource"
+          git pull --rebase origin claude/project-thread-1ffgyy
+          git push
