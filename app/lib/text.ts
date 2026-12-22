@@ -1,5 +1,6 @@
 import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
 import { t } from './labels'
+import { findWords } from './late-words'
 
 export interface Section {
   id: string
@@ -20,7 +21,7 @@ export interface Text extends TextInfo {
 const infos = import.meta.glob<TextInfo>('../../content/texts/*/text.json', { eager: true, import: 'default' })
 const parts = import.meta.glob<Part>(
   ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json'],
-  { eager: true, import: 'default' },
+  { eager: true, import: 'default', query: '?opening' },
 )
 
 /** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
@@ -30,6 +31,7 @@ export const texts: Text[] = Object.entries(infos)
     const sections: Section[] = []
     for (const file of Object.keys(parts).filter((name) => name.startsWith(folder)).sort()) {
       const part = parts[file]!
+      part.verses.forEach(findWords)
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
       else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })
@@ -59,6 +61,7 @@ const nameOfWord = new Map<Word, Name>()
 const textOfName = new Map<Name, string>()
 for (const text of texts) {
   const list = namesOf(text.id)
+  if (!list.length) continue // Also keeps the words that come late from being fetched before the first page is drawn.
   for (const name of list) textOfName.set(name, text.id)
   for (const verse of text.verses)
     for (const line of verse.lines)

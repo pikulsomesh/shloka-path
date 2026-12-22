@@ -17,7 +17,12 @@ export interface TextInfo {
   language: TextLanguage
   source: string
   licence: string
+  /** True for a text whose divided words and meanings are fetched just after the app opens, so that it opens quickly. */
+  wordsLate?: true
 }
+
+/** What the texts with wordsLate open without, by verse. The lines begin with the speaker, if the verse has one. */
+export type LateWords = Record<string, Pick<Verse, 'meaning' | 'meaningSource'> & { lines: Pick<Line, 'words' | 'variants'>[] }>
 
 /**
  * Every other .json file in content/texts/<id>/, except names.data.json. Files are read in order of file name, so a

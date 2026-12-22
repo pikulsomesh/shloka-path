@@ -331,7 +331,7 @@ function fitMatrasamaka(lines: Line[]): Metre | null {
     const ends = [0]
     let time = 0
     syllables.forEach((s, i) => {
-      if (time + 2 === 16 * ends.length && (syllables[i + 1]?.startsWord ?? true)) {
+      if (time + 2 === 16 * ends.length && (s.heavy || (syllables[i + 1]?.startsWord ?? true))) {
         ends.push(i + 1)
         time += 2
       } else time += s.heavy ? 2 : 1
@@ -341,18 +341,35 @@ function fitMatrasamaka(lines: Line[]): Metre | null {
   return { id: 'matrasamaka', name: 'mātrāsamaka (16 mātrās a quarter)', perLine: lines[0]!.syllables.length, issues: [], confidence: 'medium' }
 }
 
+/** Puṣpitāgrā: each half verse has a quarter of 12 syllables and then one of 13. Only an exact fit counts. */
+function fitPushpitagra(lines: Line[]): Metre | null {
+  const half = variant('', '', 'n n r y').pattern + variant('', '', 'n j j r g').pattern
+  const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
+  return fits ? { id: 'pushpitagra', name: 'puṣpitāgrā', perLine: half.length, issues: [], confidence: 'high' } : null
+}
+
+/** Halves a line that holds twice as many syllables as the shortest one, because some verses print two quarters together where a word runs on. */
+function evenLines(lines: Line[]): Line[] {
+  const quarter = Math.min(...lines.map(({ syllables }) => syllables.length))
+  return lines.flatMap(({ index, syllables }) =>
+    syllables.length === 2 * quarter ? [{ index, syllables: syllables.slice(0, quarter) }, { index, syllables: syllables.slice(quarter) }] : [{ index, syllables }])
+}
+
 /** Finds the metre of one verse from its printed lines (half verses, or one pāda each). */
 export function identifyMetre(padasOrLines: string[]): Metre | null {
-  const lines = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
+  const printed = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
+  const lines = evenLines(printed)
   if (!lines.length) return null
-  const arya = lines.length === padasOrLines.length ? fitArya(padasOrLines) : null
+  const exact = fitPushpitagra(lines)
+  if (exact) return exact
+  const arya = printed.length === padasOrLines.length ? fitArya(padasOrLines) : null
   const fits = [1, 2, 4].flatMap((padas) => [fitShloka(lines, padas), ...FAMILIES.map((f) => fitFamily(lines, f, padas))])
   // Real verses rarely break a quarter of the rules; beyond that the match is chance.
   const usable = fits.filter((f) => f.cost / f.checks <= 0.25)
   let best = usable.length ? usable.reduce((a, b) => (b.cost < a.cost ? b : a)) : null
   // Āryā has no fixed syllable count, so it only counts when nothing else fits cleanly.
   if (arya && (!best || (best.cost > 0 && arya.cost === 0))) best = arya
-  if (!best) return lines.length === padasOrLines.length ? fitMatrasamaka(lines) : null
+  if (!best) return printed.length === padasOrLines.length ? fitMatrasamaka(printed) : null
   const { id, name, perLine, issues, cost, checks } = best
   const share = cost / checks
   const confidence = best === arya ? arya.confidence : share <= 0.07 ? 'high' : share <= 0.15 ? 'medium' : 'low'

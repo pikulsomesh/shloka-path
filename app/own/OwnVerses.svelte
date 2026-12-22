@@ -11,11 +11,13 @@
   import { PasteError, publishedWords, readPasted, type Reading } from './read-verse'
   import { savedVerses, saveVerses, type Saved } from './saved'
   import { t } from '../lib/labels'
+  import { wordsHere } from '../lib/late-words'
 
   /** The saved text that the address names. The text itself never goes in the address. */
   let { open }: { open?: string } = $props()
 
-  const words = publishedWords()
+  // Read again when the words that come late arrive.
+  const words = $derived((wordsHere(), publishedWords()))
   let saved = $state.raw(savedVerses())
   let kept = $state(true)
   let typed = $state('')
