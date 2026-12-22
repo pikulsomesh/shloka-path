@@ -816,7 +816,9 @@ The weapon śakti is बरछी and ବର୍ଚ୍ଛା, so that it is not h
 
 ## The new hymns and the lists of names, in Odia and Hindi
 
-On 2026-12-22 67 hymns and name lists were translated from the app's English: the daily hymns, the hymns to Śiva, the Goddess, Gaṇeśa, Hanumān, Skanda, the planets and the teacher, and eleven lists of names, about 12,000 different entries in each language. A second Claude for each part read them all and corrected 224 in Odia and 169 in Hindi. Typical faults: words with another everyday meaning, unclear pronouns, glosses that only repeated the Sanskrit, and sentences built like English ones. After that, 57 entries were redone because their English was corrected, and nobody has read those a second time. Nor has anybody read the Nārāyaṇa, Durgā and Medhā Sūktas a second time. No person has read any of them.
+On 2026-12-22 67 hymns and name lists were translated from the app's English: the daily hymns, the hymns to Śiva, the Goddess, Gaṇeśa, Hanumān, Skanda, the planets and the teacher, and eleven lists of names, about 12,000 different entries in each language. A second Claude for each part read them all and corrected 224 in Odia and 169 in Hindi. Typical faults: words with another everyday meaning, unclear pronouns, glosses that only repeated the Sanskrit, and sentences built like English ones. After that, 57 entries were redone because their English was corrected, and nobody has read those a second time.
+
+The same day 29 hymns to Viṣṇu, Kṛṣṇa and Rāma followed, about 3,900 entries in each language, and the Nārāyaṇa, Durgā and Medhā Sūktas. The second reading corrected 71 in Odia and 48 in Hindi. No person has read any of these texts.
 
 The Odia word for verse is now written ଶ୍ଳୋକ everywhere, as in the app's menus.
 
@@ -865,6 +867,22 @@ The Odia word for verse is now written ଶ୍ଳୋକ everywhere, as in the app
 | Durga 108 names, 1 and Lakshmi 108 names, 8 | ସତ୍ୟମୟୀ | Used for satī, "the true one". The usual Odia sense of satī is a faithful wife, and readers may expect that word. |
 | Hanuman 108 names, 2 | ଗୁଣିଗାରେଡ଼ି | A homely word for the spells of enemies. It is clear, but may sound too colloquial in a list of holy names. |
 | Lakshmi 108 names, 3 and closing verses | କ୍ଷୀର ସାଗର | Written as two words here, but as one word in the Navagraha Stotram. Choose one spelling for the ocean of milk. |
+| Hari Stotram 8 | ଆସକ୍ତି ଓ ଦ୍ୱେଷର ଅତୀତ | Used for "beyond like and dislike". The Sanskrit pair rāga and dveṣa was changed because ରାଗ is everyday Odia for anger; is ଆସକ୍ତି the best word here? |
+| Gajendra Moksha 14 | ଅସତ୍ୟ ସେହିପରି ଆପଣଙ୍କ ସୂଚନା ଦିଏ | "The unreal" is given as ଅସତ୍ୟ, which in everyday Odia is first of all a lie. ଅସତ୍ or ମିଥ୍ୟା ଜଗତ may be clearer. |
+| Gajendra Moksha 11 and 16 | କର୍ମରୁ ମୁକ୍ତି | The same Sanskrit word naiṣkarmya is "action without attachment" in verse 11 and "freedom from action" in verse 16, as in the English. A reader may want one sense for both. |
+| Gopi Gita 19 | ଆମେ ରଖିବୁ | The Sanskrit is a careful "we would place" or "we place". The Odia future may sound like a plan; is it natural here? |
+| Krishnashtakam 7 | କେଶର | Used for the red kuṅkuma on the breasts. In Odia କେଶର can also be a mane or the stamens of a flower; କୁଙ୍କୁମ may be clearer. |
+| Durga Suktam 8 and Narayana Suktam 14 | ଆମେ ଜାଣୁ | The English is a wish, "may we know". The Odia form can also be heard as "we know". The Sri Suktam in the app has the same wording, so all would change together to ଜାଣିପାରୁ. |
+| Narayana Suktam 3 | ଅଚ୍ୟୁତ | Used for "unfailing". Most readers will hear only the name of Vishnu, not the meaning "one who never falls". |
+| Govinda Damodara 6 | ଖନେଇ ଯାଉଥିବା କଣ୍ଠ | Used for the stumbling voices of the caged mynas. Is it natural for birds that are learning to speak? |
+| Rama Bhujangam 24 and Ranganathashtakam 4 | ସ୍ୱର୍ଗର ମନ୍ଦାର | ମନ୍ଦାର is the everyday Odia name of the hibiscus, so "of heaven" was added for the heavenly mandāra. Is the addition clear and wanted? |
+| Lakshmi Nrisimha Karavalambam 10 | ହତଚେତନ | Used for "dazed" with sinking in the ocean of rebirth. The word can also mean fully unconscious; is it too strong for someone who is praying? |
+| Lakshmi Nrisimha Pancharatnam 1 | ମୂଳ ରୂପ | Used for "the thing reflected", the face as against its image in the mirror. Is it understood without the explanation? |
+| Narayana Kavacham 5 and 7 | ସ୍ଥାପନ କରନ୍ତୁ | Used for nyāsa, the placing of syllables on the body. A reader who knows the rite may expect the word ନ୍ୟାସ. |
+| Narayana Kavacham 22 | ସନ୍ଧିରେ | Used for the meeting of day and night. The word also means joint, treaty and the joints of the body in verse 9; is it clear here? |
+| Rama Bhujangam 18 | ଗଣ୍ୟ | Used for "that person counts". It is the Sanskrit word itself; does it sound natural alone, or would "worthy of being counted" be better? |
+| Ramashtakam of Vyasa 3 | ସମଭାବାପନ୍ନ | Used for "even" (samam), the same toward all. It may be bookish for a home reader. |
+| Shikshashtakam 8 | ଛଳିଆ | Used for "rogue" (lampaṭa), said of Kṛṣṇa in love. It means a trickster; is the tone affectionate enough? |
 
 ### Hindi
 
@@ -908,3 +926,12 @@ The Odia word for verse is now written ଶ୍ଳୋକ everywhere, as in the app
 | Subrahmanya Bhujangam 12 | काल का डंडा | Changed from मृत्यु का दंड, which reads as "death penalty". डंडा is plain and perhaps homely; the learned word is कालदंड. |
 | Saraswati 108 names 17 | नीले पैरों वाली | Changed from जंघाओं, which means thighs in Hindi, while the Sanskrit is the lower leg and the English says legs. पैर can also be heard as feet. |
 | Shiva 108 names 3 | साँवले कंठ वाले | "Dark-throated" uses the word for a dusky complexion. A reader may expect नीले कंठ वाले, but blue is not in the English here. |
+| Damodarashtakam 3 | आप अपने गाँव को ... डुबो देते हैं | The English begins with "he" and ends with "I bow to you". The Hindi now says "you" throughout, so that both are clearly the same person. Is that right here? |
+| Govinda Damodara 47 | शंख मुनि के साथ | The verse says only "with Shankha". Read alone, the Hindi word means a conch, so "muni" was added to show that this is a person, the priest of King Hamsadhvaja in the story. Is that how the story is known? |
+| Govindashtakam 5 | चिंतन जान लेता है कि वे भले हैं | For cintitasadbhavam the English has "thought finds that he is good". The Sanskrit sadbhava can also mean "true being", which may suit the verse better than the plain Hindi word for a good person. |
+| Haristotram 8 | गुण प्रकृति के तीन सूत्र हैं | The three qualities of nature are called three threads here, but simply three gunas in the Gajendra Moksha. Will readers understand "threads"? |
+| Narayana Kavacham 18 | यज्ञ मुझे लोगों की कही बातों से बचाएँ | Yajña is here the name of a descent of Viṣṇu, but यज्ञ alone will be read as "the sacrifice". A word such as भगवान यज्ञ might make it clear. |
+| Narayana Kavacham 5 and 6 | हृदय और छाती पर, | The sentence runs on into the next verse, as in the English. A reader who opens verse 5 alone may find it unfinished. |
+| Lakshmi Nrisimha Karavalambam 8 | काम उसका फूल है | For "love" (anaṅga). काम is exact beside कर्म and इंद्रियाँ, but in everyday Hindi it also means "work". |
+| Nama Ramayanam, Yuddha 2 | अहिरावण और महिरावण से निपटने वाले | निपटने वाले, "who dealt with", is a rather everyday phrase in a praise; the English is just as vague and does not say that Rāma killed them. |
+| Shikshashtakam 8 | वे छलिया जैसा चाहें, वैसा करें | छलिया is warm and usual for Kṛṣṇa, but softer than the Sanskrit lampaṭa, "libertine". Is the softer word right here? |
