@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { settings, show } from '../lib/settings.svelte'
+  import { show } from '../lib/settings.svelte'
   import type { Rating, WordKey } from './format'
   import type { PathWord } from './path'
 
@@ -60,7 +60,7 @@
     <p id="hard-question" class="question">Which words were difficult? They will come back for review.</p>
     <div class="row">
       {#each words as word (word.key)}
-        <button type="button" class={['progress-button', 'word', settings.script === 'devanagari' && 'deva']} lang="sa"
+        <button type="button" class="progress-button word" lang="sa"
           aria-pressed={hard.includes(word.key)} disabled={busy} onclick={() => toggle(word.key)}>{show(word.printed)}</button>
       {/each}
     </div>
@@ -74,6 +74,5 @@
 <style>
   .question { margin: 1.25rem 0 0.6rem; font-weight: 600; }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
-  .word { font: 1.15rem/1.4 var(--verse); overflow-wrap: anywhere; }
-  .deva { font-family: var(--deva); }
+  .word { font: 1.15rem/1.4 var(--script); overflow-wrap: anywhere; }
 </style>

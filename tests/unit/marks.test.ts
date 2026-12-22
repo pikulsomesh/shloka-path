@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { texts } from '../../app/lib/text'
 import { countSyllables, toDevanagari, toSounds } from '../../app/lib/sanskrit'
-import { changedSounds, markLine } from '../../app/reader/marks'
+import { changedSounds, markLine, runsToHtml } from '../../app/reader/marks'
 
 const lines = texts.flatMap(({ verses }) => verses.flatMap((verse) => verse.lines.map((line) => ({ verse, line }))))
 const lineOf = (id: string, line: number) => lines.find(({ verse, line: l }) => verse.id === id && verse.lines[line] === l)!.line
@@ -15,24 +15,24 @@ test('marks only the sounds that changed where words meet', () => {
 })
 
 test('leaves a final m written as ṃ unmarked', () => {
-  const marked = markLine(lineOf('vsn-names-1', 0), 'easy', 'anushtubh', false).flat().flatMap((piece) => piece.runs)
+  const marked = markLine(lineOf('vsn-names-1', 0), 'easy', 'anushtubh', 'roman').flat().flatMap((piece) => piece.runs)
   expect(marked.filter((run) => run.changed).map((run) => run.roman)).toEqual(['r', 'o'])
 })
 
 test('underlines long vowels, with e and o among them', () => {
-  const long = markLine(lineOf('vsn-names-3', 0), 'easy', 'anushtubh', false).flat().flatMap((piece) => piece.runs)
+  const long = markLine(lineOf('vsn-names-3', 0), 'easy', 'anushtubh', 'roman').flat().flatMap((piece) => piece.runs)
   expect(long.filter((run) => run.long).map((run) => run.roman)).toEqual(['o', 'o', 'o', 'ā', 'e', 'ā', 'ā', 'e'])
 })
 
 describe.each(['easy', 'printed'] as const)('%s', (view) => {
-  test.each([false, true])('keeps every letter and breaks after the first quarter (by syllable: %s)', (bySyllable) => {
+  test.each(['roman', 'devanagari'] as const)('keeps every letter and breaks after the first quarter (%s)', (script) => {
     for (const { verse, line } of lines) {
-      const quarters = markLine(line, view, verse.metre, bySyllable)
+      const quarters = markLine(line, view, verse.metre, script)
       const [first] = text(quarters)
       expect(text(quarters).join(' ').replace(/- /g, '-').replaceAll(' ', ''), verse.id).toBe(line[view].replaceAll(' ', ''))
       if (quarters.length > 1 && verse.metre === 'anushtubh') expect(countSyllables(first!), verse.id).toBe(8)
       // Drawing the pieces one by one must give the same Devanagari as the whole word.
-      if (bySyllable) {
+      if (script === 'devanagari') {
         for (const piece of quarters.flat()) {
           const drawn = piece.runs.map((run) => toDevanagari(run.roman)).join('')
           expect(drawn, verse.id).toBe(piece.runs.map((run) => run.roman).join('').split('-').map(toDevanagari).join('-'))
@@ -40,4 +40,9 @@ describe.each(['easy', 'printed'] as const)('%s', (view) => {
       }
     }
   })
+})
+
+test('escapes the text when the marks are drawn, so that a pasted verse cannot add tags', () => {
+  const html = runsToHtml([[{ at: 0, runs: [{ roman: '<img src=x onerror="a()">' }, { roman: '&ā', long: true }] }]], 0, 0, (roman) => roman)
+  expect(html).toBe('&#60;img src=x onerror=&#34;a()&#34;&#62;<span class="long">&#38;ā</span>')
 })

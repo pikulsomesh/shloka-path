@@ -19,6 +19,7 @@ The speech page is a trial and is not linked from the app. This file says how th
 | Any device whose browser reports 2 GB or less | "Not on this device" |
 | Android with a browser that does not report memory, such as Firefox | A warning, then one thread |
 | iPhone and iPad | A warning, then one thread, loaded only once |
+| A device the app does not recognise | The same as an iPhone. Settings lets the reader say what it is |
 
 If the device shuts the page down while the model starts, the page says "Not on this device" at the next visit and offers another try.
 

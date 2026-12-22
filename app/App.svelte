@@ -2,8 +2,12 @@
   import { onMount, tick } from 'svelte'
   import Lotus from './lib/Lotus.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
+  import { book } from './lib/icons'
+  import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
+  import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
+  import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
   import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
@@ -14,7 +18,7 @@
 
   const links = [
     { page: 'today', label: 'Today', order: 10, icon: 'M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z' },
-    { page: 'read', label: 'Read', order: 20, icon: 'M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14' },
+    { page: 'read', label: 'Read', order: 20, icon: book },
     ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
@@ -30,17 +34,32 @@
   onMount(() => {
     history.scrollRestoration = 'manual'
     nameWindow()
+    followLaunches()
     prepareOffline((state) => (offline = state))
   })
 
+  const papers = { light: '#fff8f1', dark: '#1a110d' }
   const scale = { small: 0.85, medium: 1, large: 1.2, huge: 1.5 }
 
   $effect(() => {
     const root = document.documentElement
     if (settings.theme === 'auto') delete root.dataset.theme
     else root.dataset.theme = settings.theme
+    root.dataset.script = settings.script
     root.style.setProperty('--scale', String(scale[settings.size]))
+    // The browser colours its bar, or the title bar of the installed app, to match.
+    for (const meta of document.querySelectorAll<HTMLMetaElement>('meta[name=theme-color]')) {
+      const theme = settings.theme === 'auto' ? (meta.media.includes('dark') ? 'dark' : 'light') : settings.theme
+      meta.content = papers[theme]
+    }
     saveSettings()
+  })
+
+  // Before the page is drawn, so that whoever waits for the typefaces waits for this one too.
+  const inUse = $derived([settings.script, settings.second].filter((script) => script !== 'none'))
+  $effect.pre(() => inUse.forEach(useScriptFont))
+  $effect(() => {
+    if (offline === 'ready') inUse.forEach(saveScriptFont)
   })
 
   const appTitle = document.title
@@ -60,9 +79,22 @@
     nameWindow()
     main.focus({ preventScroll: true })
   }
+
+  /** Goes to the search field from any page that shows the menu. */
+  async function find(event: KeyboardEvent) {
+    if (!isFind(event) || quiet) return
+    event.preventDefault()
+    if (route.page !== 'read') {
+      location.hash = '#/read'
+      await new Promise((moved) => addEventListener('hashchange', moved, { once: true }))
+      await tick()
+      await tick()
+    }
+    document.getElementById('find')?.focus()
+  }
 </script>
 
-<svelte:window onhashchange={follow} />
+<svelte:window onhashchange={follow} onkeydown={find} />
 
 <!-- A button, because a link to #main would be read as a page address. -->
 <button type="button" class="skip" onclick={() => main.focus()}>Skip to the page</button>
@@ -114,7 +146,7 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 0 1.5rem;
-    max-width: 60rem;
+    max-width: var(--page);
     margin: 0 auto;
     padding: max(0.5rem, env(safe-area-inset-top)) 1.25rem 0;
   }
@@ -128,7 +160,7 @@
   nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
   main {
-    max-width: 60rem;
+    max-width: var(--page);
     margin: 0 auto;
     padding: 1.25rem 1.25rem 2.5rem;
     outline: none;
@@ -136,6 +168,9 @@
   main.quiet { padding-top: max(0.75rem, env(safe-area-inset-top)); }
   .bar { position: sticky; bottom: 0; z-index: 5; }
 
+  @media print {
+    header, .bar { display: none; }
+  }
   @media (max-width: 47.99rem) {
     /* Within reach of the thumb. It wraps onto two rows when the letters are very large. */
     nav {

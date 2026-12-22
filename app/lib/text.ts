@@ -1,5 +1,4 @@
-import type { Name, Part, TextInfo, Verse, Word } from '../../content/types'
-import nameList from '../../content/texts/vsn/names.data.json'
+import type { Commentary, Name, Part, TextInfo, Verse, Word } from '../../content/types'
 
 export interface Section {
   id: string
@@ -38,8 +37,45 @@ const byId = new Map(texts.flatMap((text) => text.verses.map((verse) => [verse.i
 
 export const findVerse = (id: string): { verse: Verse; text: Text } | undefined => byId.get(id)
 
-export const names = nameList as Name[]
-export const nameOf = (word: Word): Name | undefined => (word.name ? names[word.name - 1] : undefined)
+const nameLists = import.meta.glob<Name[]>('../../content/texts/*/names.data.json', { eager: true, import: 'default', query: '?short' })
+const commentaryFiles = import.meta.glob<Commentary[]>('../../content/texts/*/names.data.json', { import: 'default', query: '?commentary' })
+const nameFile = (textId: string) => `../../content/texts/${textId}/names.data.json`
+
+/** The numbered names of a text, in order. Empty for a text that is not a list of names. */
+export const namesOf = (textId: string): Name[] => nameLists[nameFile(textId)] ?? []
+
+/** The names of the Viṣṇu Sahasranāma. */
+export const names = namesOf('vsn')
+
+// Each text numbers its names from 1, so a word is looked up in the names of its own text.
+const nameOfWord = new Map<Word, Name>()
+const textOfName = new Map<Name, string>()
+for (const text of texts) {
+  const list = namesOf(text.id)
+  for (const name of list) textOfName.set(name, text.id)
+  for (const verse of text.verses)
+    for (const line of verse.lines)
+      for (const word of line.words) {
+        const name = word.name && list[word.name - 1]
+        if (name) nameOfWord.set(word, name)
+      }
+}
+
+export const nameOf = (word: Word): Name | undefined => nameOfWord.get(word)
+
+const commentaries = new Map<string, Promise<Commentary[]>>()
+
+/** The commentary on a name. It is large, so it is loaded the first time somebody opens a name. */
+export async function commentaryOn(name: Name): Promise<Commentary> {
+  const textId = textOfName.get(name) ?? ''
+  if (!commentaries.has(textId)) commentaries.set(textId, commentaryFiles[nameFile(textId)]?.() ?? Promise.resolve([]))
+  try {
+    return (await commentaries.get(textId))?.[name.n - 1] ?? {}
+  } catch (error) {
+    commentaries.delete(textId) // So that the next name tries again.
+    throw error
+  }
+}
 
 /** "Verse 7", or the section title for a verse with no number. */
 export const verseTitle = (verse: Verse, section: Section): string => (verse.number ? `Verse ${verse.number}` : section.title)

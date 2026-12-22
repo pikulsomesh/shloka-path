@@ -34,17 +34,16 @@ Nothing else waits for this. The page is not linked from the app.
 6. Press **Save the results file** and add the file to the Claude project. It holds your voice, so never add it to this repository.
 
 If the page reloads by itself, or will not record, note the phone model and what you had just pressed. A phone with little memory may not manage the model.
-## Check breaks and audio (step D4)
-
-Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
-
-1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
-2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
-3. Choose **Save review file** and attach the file in the project chat.
-
-Answers stay on the device you used until you hand over the file.
 
 ## Done
 
 - Step B1, protecting `main`: 2026-12-21.
 - Step D2, the Firebase project and its access rules: 2026-12-21.
+
+## Read the Ekadashi guide once, before January 2 if you can
+
+Nothing waits for this. No person has checked the guide yet.
+
+1. Open <https://pikulsomesh.github.io/shloka-path/#/ekadashi-day> after it is live.
+2. Read the five parts and the story of Saphalā.
+3. In the project chat, say what your family does differently, and whether you follow the Smarta or the Vaishnava day.
