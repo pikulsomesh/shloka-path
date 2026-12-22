@@ -70,11 +70,17 @@ for (const text of texts) {
 
 export const nameOf = (word: Word): Name | undefined => nameOfWord.get(word)
 
+/** The id of the text that numbers this name. */
+export const textIdOf = (name: Name): string => textOfName.get(name) ?? ''
+
+/** The address of a name's own page: #/name/58 for the Viṣṇu Sahasranāma, and #/name/lsn/58 for another text. */
+export const pageOfName = (name: Name): string => (textIdOf(name) === 'vsn' ? `#/name/${name.n}` : `#/name/${textIdOf(name)}/${name.n}`)
+
 const commentaries = new Map<string, Promise<Commentary[]>>()
 
 /** The commentary on a name. It is large, so it is loaded the first time somebody opens a name. */
 export async function commentaryOn(name: Name): Promise<Commentary> {
-  const textId = textOfName.get(name) ?? ''
+  const textId = textIdOf(name)
   if (!commentaries.has(textId)) commentaries.set(textId, commentaryFiles[nameFile(textId)]?.() ?? Promise.resolve([]))
   try {
     return (await commentaries.get(textId))?.[name.n - 1] ?? {}

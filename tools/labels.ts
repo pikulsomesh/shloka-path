@@ -56,8 +56,10 @@ export function englishLabels(): Map<string, string> {
   add('content/ekadashi/day-verses.json', Object.values(json<Record<string, { meaning: string }>>('content/ekadashi/day-verses.json')).map(({ meaning }) => meaning))
   const { releases } = json<{ releases: { notes: { title: string; about: string }[] }[] }>('content/news.json')
   add('content/news.json', releases.flatMap(({ notes }) => notes.flatMap(({ title, about }) => [title, about])))
-  const { themes } = json<{ themes: { title: string; about: string; groups: { title?: string }[] }[] }>('content/themes/vsn.json')
-  add('content/themes/vsn.json', themes.flatMap(({ title, about, groups }) => [title, about, ...groups.map((group) => group.title)]))
+  for (const file of readdirSync('content/themes').sort().reverse()) {
+    const { themes } = json<{ themes: { title: string; about: string; groups: { title?: string }[] }[] }>(`content/themes/${file}`)
+    add(`content/themes/${file}`, themes.flatMap(({ title, about, groups }) => [title, about, ...groups.map((group) => group.title)]))
+  }
   return labels
 }
 
