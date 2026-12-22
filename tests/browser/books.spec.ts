@@ -80,3 +80,13 @@ test('a book whose chapters have names turns pages and remembers the place', asy
   await page.goto('#/book/ramcharitmanas')
   await expect(page.getByRole('link', { name: 'Continue: Bāl Kāṇḍ, Dohas 11 to 20' })).toBeVisible()
 })
+
+test('the Sundara Kāṇḍa shows word breaks and meanings, marked as unreviewed', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ view: 'meaning', pages: 'scroll' })))
+  await page.goto('#/book/ramayana/5/68/1')
+  await expect(page.getByText(/of the \d+ lines here have word breaks/)).toBeVisible()
+  const verse = page.locator('#block-0')
+  await expect(verse.locator('.meaning')).toContainText('Then, tiger among men')
+  await expect(verse.locator('.meaning').getByRole('link', { name: 'Unreviewed' })).toHaveAttribute('href', '#/help/unreviewed')
+  await expect(page.locator('.words').first()).toContainText(' · ')
+})

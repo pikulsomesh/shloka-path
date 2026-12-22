@@ -169,7 +169,7 @@
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
-      {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
+      {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
     </div>
 {/snippet}

@@ -2,7 +2,7 @@
 
 The text is the traditional one from Sanskrit Wikisource. On 22 December 2026 Claude compared all 5,777 lines with the critical edition in the Digital Corpus of Sanskrit, checked their metre, and read those that have no counterpart there. No person has checked the result.
 
-24 typing mistakes were corrected. They are listed, with the printed form beside the corrected one, in `CORRECTIONS` in `tools/books/ramayana.ts`.
+35 typing mistakes were corrected. They are listed, with the printed form beside the corrected one, in `CORRECTIONS` in `tools/books/ramayana.ts`.
 
 These lines may still hold a mistake. They stand as printed, because more than one correction is possible or the printed form could be meant.
 
