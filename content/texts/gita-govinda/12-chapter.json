@@ -276,7 +276,7 @@
       "number": 3,
       "song": 23,
       "metre": "song",
-      "meaning": "I take your feet in my lotus hands. You have come a long way. For a moment do for me on this bed what your anklet does, which is brave in following you.",
+      "meaning": "I take your feet in my lotus hands. You have come a long way. For a moment, on this bed, favour me as you favour your anklet, for I too am brave in following you.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -350,7 +350,7 @@
               "form": "upakuru",
               "parts": ["upakuru"],
               "at": [0],
-              "meaning": "do a kindness",
+              "meaning": "favour, do a kindness to",
               "confidence": "high"
             },
             {
@@ -940,7 +940,7 @@
           "variants": [
             {
               "source": "Digital Corpus of Sanskrit",
-              "reading": "mīlitalajjitamiva nayanaṃ tava viramati sṛjasi vṛthā ratikhedam"
+              "reading": "mīlitalajjitamiva nayanaṃ tava virama visṛja ratikhedam"
             }
           ]
         }
@@ -1344,7 +1344,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [4],
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -1890,6 +1890,12 @@
               "meaning": "the string of pearls",
               "confidence": "high"
             }
+          ],
+          "variants": [
+            {
+              "source": "Named in the 1899 edition",
+              "reading": "vyākośaḥ keśapāśastaralitamalakaiḥ svedalolau kapolau kliṣṭā bimbādharaśrīḥ kucakalaśarucā hāritā hārayaṣṭiḥ"
+            }
           ]
         },
         {
@@ -1901,8 +1907,8 @@
               "parts": ["kāñcī", "kāntiḥ"],
               "at": [0],
               "meaning": "the shine of the belt",
-              "confidence": "low",
-              "note": "The typed page is damaged here. These words fit the metre and the commentary, but they are a guess."
+              "confidence": "medium",
+              "note": "The typed page is damaged here. The commentary in the same edition gives these words. Another wording says that the belt has gone off somewhere."
             },
             {
               "form": "hatāśā",
@@ -1911,8 +1917,8 @@
               "inside": ["a + ā becomes ā"],
               "join": "ḥ before h becomes r",
               "meaning": "without hope, lost",
-              "confidence": "low",
-              "note": "Restored by guess, like the word before it."
+              "confidence": "medium",
+              "note": "From the commentary, like the word before it."
             },
             {
               "form": "stanajaghanapadam",
@@ -1993,6 +1999,12 @@
               "join": "ḥ before dh becomes r",
               "meaning": "gives delight",
               "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Named in the 1899 edition",
+              "reading": "kāñcī kāñcidgatāśāṃ stanajaghanapadaṃ pāṇinācchādya sadyaḥ paśyantī satrapā sā tadapi vilulitā mugdhakāntirdhinoti"
             }
           ]
         }
@@ -3139,7 +3151,7 @@
               "parts": ["api"],
               "at": [7],
               "join": "aḥ + a becomes o, and the a falls silent",
-              "meaning": "even",
+              "meaning": "also",
               "confidence": "high"
             },
             {

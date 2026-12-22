@@ -489,7 +489,7 @@
       "number": 5,
       "song": 13,
       "metre": "song",
-      "meaning": "Death itself would be better for me. My body is quite useless. Why do I bear the fire of parting here, senseless as I am?",
+      "meaning": "Death itself would be better for me. Our meeting place has proved quite false. Why do I bear the fire of parting, senseless as I am?",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -639,7 +639,7 @@
               "parts": ["api"],
               "at": [0],
               "join": "ā + a becomes ā",
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -1038,7 +1038,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [1],
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -1183,7 +1183,7 @@
               "form": "eva",
               "parts": ["eva"],
               "at": [4],
-              "meaning": "only",
+              "meaning": "even",
               "confidence": "high"
             },
             {
@@ -1344,7 +1344,7 @@
               "parts": ["api"],
               "at": [2],
               "join": "ā + a becomes ā",
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -1439,7 +1439,7 @@
               "parts": ["api"],
               "at": [0],
               "join": "ā + a becomes ā",
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -2083,7 +2083,7 @@
       "number": 23,
       "song": 15,
       "metre": "song",
-      "meaning": "Her hair is lovely as a mass of clouds, and her young face trembles beneath it. It is the forest where Love, the deer, roams. In it he sets a kurabaka flower, bright as lightning.",
+      "meaning": "Her hair is lovely as a mass of clouds, and it makes the faces of young men tremble. It is the forest where Love, the deer, roams. In it he sets a kurabaka flower, bright as lightning.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -2116,7 +2116,7 @@
               "parts": ["taralita", "taruṇa", "ānane"],
               "at": [3],
               "inside": ["a + ā becomes ā"],
-              "meaning": "which makes the young man's face tremble",
+              "meaning": "which makes young men's faces tremble",
               "confidence": "high"
             }
           ]
@@ -2524,7 +2524,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [2],
-              "meaning": "even",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -2553,7 +2553,7 @@
               "form": "kim",
               "parts": ["kim"],
               "at": [0],
-              "meaning": "is it that",
+              "meaning": "why",
               "confidence": "high"
             },
             {
@@ -2791,7 +2791,7 @@
               "form": "kim",
               "parts": ["kim"],
               "at": [6],
-              "meaning": "is it that",
+              "meaning": "why",
               "confidence": "high"
             },
             {
@@ -2836,7 +2836,7 @@
               "form": "kim",
               "parts": ["kim"],
               "at": [12],
-              "meaning": "is it that",
+              "meaning": "what",
               "confidence": "high"
             },
             {
@@ -3401,7 +3401,7 @@
       "number": 37,
       "song": 16,
       "metre": "song",
-      "meaning": "He is the finest of the young men in all the worlds. She does not bear the pain of great pity.",
+      "meaning": "He is the finest of the young men in all the worlds. He is full of pity, and she bears no pain.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -3455,9 +3455,7 @@
               "at": [3],
               "meaning": "by him who is full of pity",
               "confidence": "high",
-              "alternatives": [
-                "Taken with the pain, \"a most pitiful pain\""
-              ]
+              "alternatives": ["Taken with the pain, \"a most pitiful pain\""]
             }
           ]
         }
@@ -3512,7 +3510,7 @@
               "parts": ["api"],
               "at": [1],
               "join": "ḥ before a becomes r",
-              "meaning": "even",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -3680,7 +3678,7 @@
       "section": "chapter-7",
       "number": 40,
       "metre": "harini",
-      "meaning": "The company of my friends is like an enemy, the cool wind is like fire, and the nectar-rayed moon is like poison, when he is in my mind and pains it. Yet my heart turns again by force to that pitiless one. Love is perverse to lotus-eyed women, and nothing at all holds it back.",
+      "meaning": "When he is in my mind, the company of my friends torments me like an enemy, the cool wind like fire, and the nectar-rayed moon like poison. Yet my heart turns again by force to that pitiless one. Love is perverse to lotus-eyed women, and nothing at all holds it back.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -3978,7 +3976,7 @@
               "form": "kim",
               "parts": ["kim"],
               "at": [0],
-              "meaning": "is it that",
+              "meaning": "what use",
               "confidence": "high"
             },
             {
@@ -3986,7 +3984,7 @@
               "parts": ["te"],
               "at": [1],
               "join": "m before t becomes ṃ",
-              "meaning": "your",
+              "meaning": "to you",
               "confidence": "high"
             },
             {

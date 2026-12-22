@@ -695,7 +695,7 @@
               "parts": ["api"],
               "at": [1],
               "join": "ā + a becomes ā",
-              "meaning": "though",
+              "meaning": "even",
               "confidence": "high"
             },
             {
@@ -812,7 +812,7 @@
               "parts": ["api"],
               "at": [4],
               "join": "aḥ + a becomes o, and the a falls silent",
-              "meaning": "though",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -972,7 +972,7 @@
               "parts": ["eva"],
               "at": [1],
               "join": "ā + e becomes ai",
-              "meaning": "already",
+              "meaning": "alone",
               "confidence": "high"
             },
             {
@@ -1053,7 +1053,7 @@
               "parts": ["api"],
               "at": [3],
               "join": "aḥ + a becomes o, and the a falls silent",
-              "meaning": "though",
+              "meaning": "even",
               "confidence": "high"
             },
             {
@@ -1206,7 +1206,7 @@
               "parts": ["api"],
               "at": [4],
               "join": "t before a becomes d",
-              "meaning": "though",
+              "meaning": "even",
               "confidence": "high"
             },
             {
@@ -1302,7 +1302,8 @@
               "at": [2],
               "join": "ḥ before v becomes r",
               "meaning": "may it make great",
-              "confidence": "high"
+              "confidence": "high",
+              "note": "A rare word. The commentary in the edition explains it so. Another wording is vyapohayatu vo’śreyāṃsi, \"may it drive away your ills\"."
             },
             {
               "form": "vaḥ",
@@ -1324,6 +1325,12 @@
               "at": [5],
               "meaning": "the sound of the flute",
               "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Named in the 1899 edition",
+              "reading": "dṛpyaddānavadūyamānadiviṣaddurvāraduḥkhāpadāṃ bhraṃśaḥ kaṃsariporvyapohayatu vo’śreyāṃsi vaṃśīravaḥ"
             }
           ]
         }

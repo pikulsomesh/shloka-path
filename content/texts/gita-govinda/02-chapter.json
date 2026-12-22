@@ -136,7 +136,7 @@
               "parts": ["api"],
               "at": [4],
               "join": "ā + a becomes ā",
-              "meaning": "or other",
+              "meaning": "though",
               "confidence": "high"
             },
             {
@@ -586,7 +586,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [0],
-              "meaning": "or other",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -708,7 +708,7 @@
       "section": "chapter-2",
       "number": 10,
       "metre": "harini",
-      "meaning": "My mind counts up his many virtues. It does not think of anger even by mistake. It is content with him, and it leaves his faults far behind. Kṛṣṇa's thirst for young women grows, and he plays without me. Still my perverse heart longs for him. What can I do?",
+      "meaning": "My mind counts up his many virtues. It does not want to wander from him, even by mistake. It is content with him, and it leaves his faults far behind. Kṛṣṇa's thirst for young women grows, and he plays without me. Still my perverse heart longs for him. What can I do?",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -880,7 +880,7 @@
               "parts": ["api"],
               "at": [6],
               "join": "ḥ before a becomes r",
-              "meaning": "even",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -1757,7 +1757,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [0],
-              "meaning": "even",
+              "meaning": "also",
               "confidence": "high"
             },
             {
@@ -1906,7 +1906,7 @@
               "parts": ["gamita", "ākāṅkṣaḥ"],
               "at": [3],
               "inside": ["a + ā becomes ā"],
-              "meaning": "whose longing has been led on",
+              "meaning": "whose longing is gone",
               "confidence": "high"
             },
             {
@@ -1926,11 +1926,18 @@
               "confidence": "high"
             },
             {
-              "form": "antarmugdhamanoharam",
-              "parts": ["antar", "mugdha", "manoharam"],
+              "form": "antar",
+              "parts": ["antar"],
               "at": [4],
               "join": "n doubles between a short vowel and a",
-              "meaning": "charming in his secret, artless way",
+              "meaning": "within, in his heart",
+              "confidence": "high"
+            },
+            {
+              "form": "mugdhamanoharam",
+              "parts": ["mugdha", "manoharam"],
+              "at": [4],
+              "meaning": "what is artless and charming",
               "confidence": "high"
             },
             {
