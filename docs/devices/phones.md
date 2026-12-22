@@ -22,7 +22,7 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 - **Every browser uses Safari's engine** in most countries, so limits are mostly the same in Chrome.
 - **Installing first matters most here.** Safari may delete saved progress after seven days of use without a visit, and the installed app does not share progress with Safari. That is why the iPhone guide begins with this.
 - **Space:** from version 17, up to about 60% of the disk, also when installed ([WebKit](https://webkit.org/?p=14403)).
-- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). Listen plays one clip for each verse, so chanting may stop after a verse. Whether current versions still do this is unknown.
+- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). Listen plays one clip for each verse, so chanting may stop after a verse. Whether current versions still do this is unknown. The report says that an ordinary Safari tab is not affected, so the guide suggests Safari for listening with the screen off.
 - **Keeping the screen on:** works in installed apps from iOS 18.4 ([254545](https://bugs.webkit.org/show_bug.cgi?id=254545)).
 
 ## What was tried

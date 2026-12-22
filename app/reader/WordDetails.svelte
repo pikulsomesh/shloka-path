@@ -68,6 +68,9 @@
   @media (min-width: 48rem) {
     dialog { margin: auto; border-radius: 1rem; }
   }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
+    dialog { max-width: 44rem; margin: auto auto 0; border-radius: 1rem 1rem 0 0; }
+  }
   .beside { position: static; max-height: none; margin: 0; border: 1px solid var(--line); overflow: visible; }
   .beside footer { border-radius: 0 0 1rem 1rem; }
   .body { padding: 1.25rem 1.25rem 0; }
