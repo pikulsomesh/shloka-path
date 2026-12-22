@@ -62,6 +62,9 @@
     'hour-more': 'Records of clock changes before 1970 have gaps. If the clocks were an hour ahead of what we used',
   }
 
+  /** Only births in the state around it are likely to have been timed by a city's own clock. */
+  const clockOf: Partial<Record<ClockDoubt, string>> = { kolkata: 'West Bengal', mumbai: 'Maharashtra' }
+
   /** The nearer edge of the quarter, when the time of birth is close to it. */
   function edge(reading: Reading) {
     const [before, after] = [reading.at - reading.from, reading.to - reading.at]
@@ -83,7 +86,7 @@
   </p>
 {/snippet}
 
-{#snippet reader(reading: Reading, zone: string)}
+{#snippet reader(reading: Reading, zone: string, region: string)}
   {const close = $derived(edge(reading))}
   <StarVerse quarter={reading.quarter} />
   <h3>How sure is this?</h3>
@@ -98,7 +101,7 @@
     <li>This quarter lasted from {when(reading.from, zone)} to {when(reading.to, zone)}. Any time of birth between those gives the same verse.</li>
     <li>{starName(reading.quarter)} lasted from {when(reading.star.from, zone)} to {when(reading.star.to, zone)}.</li>
     <li>We took the clocks there to be {offset(reading.ahead)} on that date, with any summer time.</li>
-    {#each reading.clocks as { why, quarter } (why)}<li>{doubts[why]}, it would be {fullName(quarter)}.</li>{/each}
+    {#each reading.clocks.filter(({ why }) => region.startsWith(clockOf[why] ?? '')) as { why, quarter } (why)}<li>{doubts[why]}, it would be {fullName(quarter)}.</li>{/each}
     {#each reading.others as { name, quarter } (name)}<li>A calendar that uses the {name} ayanamsa gives {fullName(quarter)}.</li>{/each}
   </ul>
 {/snippet}
@@ -142,7 +145,7 @@
     {#if answer.kind === 'known'}
       <h2 id="star-result" tabindex="-1" bind:this={heading}>{fullName(answer.reading.quarter)}</h2>
       <p class="quiet">Also called {stars[starOf(answer.reading.quarter)]!.also}</p>
-      {@render reader(answer.reading, zone)}
+      {@render reader(answer.reading, zone, city.region)}
       {@render keep(answer.reading.quarter)}
     {:else if answer.kind === 'twice'}
       <h2 id="star-result" tabindex="-1" bind:this={heading}>Two answers are possible</h2>

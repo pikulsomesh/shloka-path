@@ -16,7 +16,7 @@ test('a birth star is worked out on the device, and the details are not saved', 
     if (!request.url().startsWith(new URL(baseURL!).origin) && !/^(blob|data):/.test(request.url())) outside.push(request.url())
   })
   // Published: Anurādhā, second quarter. Berlin kept summer time.
-  await fill(page, '1990-07-04', '10:12', 'berlin', 'Berlin')
+  await fill(page, '1990-07-04', '10:12', 'berlin', 'Berlin Germany')
   const heading = page.getByRole('heading', { name: 'Anurādhā, second quarter' })
   await expect(heading).toBeFocused()
   await expect(page.getByText('2 h ahead of UTC')).toBeVisible()

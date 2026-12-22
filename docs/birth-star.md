@@ -13,7 +13,7 @@
 - **Time not known:** every quarter of that date is listed with its hours. None is picked.
 - **Within 15 minutes of a change:** it names the other quarter.
 - **A time the clocks showed twice** (when summer time ended): both answers, if they differ. **A time they skipped:** it asks for the time to be checked.
-- **India before 1956:** Kolkata kept its own clock until 1948 (UTC+5:53) and Mumbai until 1955 (UTC+4:51), by [Time in India](https://en.wikipedia.org/wiki/Time_in_India). We use Indian Standard Time, and say so when one of those would change the answer.
+- **India before 1956:** Kolkata kept its own clock until 1948 (UTC+5:53) and Mumbai until 1955 (UTC+4:51), by [Time in India](https://en.wikipedia.org/wiki/Time_in_India). We use Indian Standard Time, and for places in West Bengal or Maharashtra the page says when that city's clock would change the answer.
 - **Elsewhere before 1970:** time zone records have gaps, so the page says when an hour either way would change the answer.
 - **Other ayanamsas:** Krishnamurti is about 0.10° and Raman about 1.45° from Lahiri. The page names them when they give another quarter. Raman does so for about four births in ten.
 - **Vākya almanacs**, used by some temples and families, follow older tables and can differ by hours. We do not calculate them.
