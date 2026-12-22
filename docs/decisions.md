@@ -82,3 +82,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
 | 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
+| 2026-12-22 | Eight festival days are given for Dallas, each with what to read. Where the rule leaves two days open, both are shown, and Varāha and Hanumān Jayantī are left out | A guess would look like a fact. The rules, checks and doubts are in `docs/festivals.md` |
