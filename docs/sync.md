@@ -26,6 +26,9 @@ looks for changes when it is opened, when someone comes back to it, and every 5 
 
 Reading one part of a reading that was shared out is saved as an event too, so it syncs like a lesson.
 
+When a reading place comes from another device, Read offers to go there and never moves by itself. The offer lasts until it is
+answered or the tab is closed, also through a reload.
+
 Deleting all data on one device deletes what syncs from the others. Notes on the others stay.
 
 ## Publishing the access rules

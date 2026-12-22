@@ -76,6 +76,11 @@
     two possible days. Smarta days go by the lunar day at midday, sunset or midnight, depending
     on the festival. Vaishnava days go by the lunar day at sunrise.
   </p>
+  <p>
+    The birth days of Rāmānuja, Nammāḻvār and Āṇḍāl go by the moon’s star at sunrise, in a month of the sun. If the star
+    comes twice in that month, the later day is given. They agree with published calendars for twelve places, for some years
+    from 2020 to 2030. We do not give Śrī Jayantī by the star Rohiṇī, because temples follow different rules for it.
+  </p>
   <p>The descriptions and the choice of readings were written by Claude and are not checked by a person yet.</p>
   <p><a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/festivals.md">The rules, and what is uncertain</a></p>
 </details>
