@@ -238,7 +238,7 @@ if (import.meta.main) {
     divisions,
   }
   // Which revision of which page was used, so that anyone can look up a doubtful line.
-  writeFileSync(new URL('../../sources/padma-purana/pages.tsv', OUT), used.map(({ title, rev, time, user }) => [title, rev, time, user].join('\t')).join('\n') + '\n')
+  writeFileSync(new URL('../../sources/padma-purana/pages.tsv', OUT), used.map(({ title, rev, time, user }) => [title, rev, time, /^[\d.]+$|:/.test(user) ? 'an editor without a name' : user].join('\t')).join('\n') + '\n')
   writeFileSync(new URL('book.json', OUT), `${JSON.stringify(info, null, 1)}\n`)
   console.log(chapters.length, 'chapters,', total, 'verses,', slips, 'numbers mended,', words, 'signs left out,', agree, 'of', counted, 'agree; without a name:', chapters.filter(({ title }) => !title).length)
 }
