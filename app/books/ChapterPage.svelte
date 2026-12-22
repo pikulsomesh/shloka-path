@@ -1,5 +1,7 @@
 <script lang="ts">
-  import { onMount, tick } from 'svelte'
+  import { onMount, tick, untrack } from 'svelte'
+  import { canChant } from '../device-voice/can-chant'
+  import ChantFrom from '../device-voice/ChantFrom.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { t } from '../lib/labels'
@@ -8,6 +10,9 @@
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings, show } from '../lib/settings.svelte'
+  import type { PlayerVerse } from '../player/catalog'
+  import { sharedPlayer } from '../player/player.svelte'
+  import Translated from '../meanings/Translated.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { detailedAt } from './detailed'
@@ -15,7 +20,9 @@
   import { loadChapter, loadIndex } from './load'
   import OdiaLettersButton from './OdiaLettersButton.svelte'
   import { odia, odiaLetters } from './odia-letters.svelte'
+  import { bookMeaning, loadBookMeanings, meaningsOf, nameOfBlock } from './meanings.svelte'
   import { keepPlaceIn } from './place'
+  import type { Line } from '../../content/types'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
   import Choice from '../lib/Choice.svelte'
@@ -38,8 +45,8 @@
   const items = $derived(blocks?.map((block, i) => ({ id: String(i), block, i })) ?? [])
   type Item = (typeof items)[number]
   /** The last part of the address: the verse's number, or its place where it has none. */
-  const nameOf = ({ block, i }: Item) => block.number ?? `x${i}`
-  const start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
+  const nameOf = ({ block, i }: Item) => nameOfBlock(block, i)
+  let start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
   const toned = $derived(blocks?.some(({ lines }) => lines.some(hasTones)) ?? false)
   const bookLanguage = $derived(index?.language ?? 'sa')
   const inOdia = $derived(bookLanguage === 'or')
@@ -51,6 +58,10 @@
     if (inOdia && odia.letters === 'odia') saveScriptFont('odia')
   })
 
+  $effect(() => {
+    void loadBookMeanings(book.id)
+  })
+
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
   /** How many lines have word breaks, and how many could. */
@@ -59,6 +70,47 @@
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
   /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
   const isSong = (kind?: string) => !!kind?.startsWith('Song ')
+
+  /** The Sanskrit of the chapter for the computer voice, and the block each verse of it is. */
+  const spoken = $derived.by(() => {
+    // The voice does not sing the tones of the Veda, and without them the chanting would be wrong.
+    if (!blocks || !here || toned || !canChant(`book/${book.id}`, 'sa')) return []
+    const section = chapterName(here.entry, here.part)
+    return blocks.flatMap((block, i) => {
+      if ((block.language ?? bookLanguage) !== 'sa' || !block.lines.length) return []
+      const words = block.lines[0]!.split(' ')
+      const verse: PlayerVerse = {
+        id: `book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
+        label: block.number ? t`Verse ${block.number}` : `${words.slice(0, 3).join(' ')}${words.length > 3 ? '…' : ''}`,
+        text: { id: `book/${book.id}`, title: book.title, sanskrit: true },
+        sectionId: `${division}/${chapter}`,
+        section,
+        metre: block.prose ? 'prose' : undefined,
+        lines: linesOf(block),
+        audioReview: 'unreviewed',
+        page: `#/book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
+      }
+      return { verse, block: i }
+    })
+  })
+  const verses = $derived(spoken.map(({ verse }) => verse))
+  const placeOf = $derived(new Map(spoken.map(({ block }, at) => [block, at])))
+
+  /** The same objects for the page and the player, so that the line being chanted lights up. */
+  const shownLines = new WeakMap<BookVerse, Line[]>()
+  function linesOf(block: BookVerse): Line[] {
+    let lines = shownLines.get(block)
+    if (!lines) shownLines.set(block, (lines = block.lines.map((line, l) => ({ printed: line, easy: block.breaks?.[l]?.easy ?? line, words: [] }))))
+    return lines
+  }
+
+  // The page turns with the chanting.
+  const player = sharedPlayer()
+  const heard = $derived(player.active ? spoken.find(({ verse }) => verse === player.item?.verse)?.block : undefined)
+  $effect(() => {
+    const block = heard
+    if (block !== undefined && settings.pages !== 'scroll' && !document.getElementById(`block-${block}`)) untrack(() => (start = block))
+  })
 
   /** A line that holds two quarters, each closed by a bar or a comma, breaks between them on a narrow screen. */
   const quarters = (line: string) => line.split(/(?<=[।,]) (?=\S)/)
@@ -163,7 +215,7 @@
       {#each block.lines as line, l (l)}
       {#if sanskrit}
           {const breaks = $derived(block.breaks?.[l])}
-          <SanskritLine line={{ printed: line, easy: breaks?.easy ?? line, words: [] }} view={settings.view === 'easy' ? 'easy' : 'printed'} metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+          <SanskritLine line={linesOf(block)[l]!} view={settings.view === 'easy' ? 'easy' : 'printed'} metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {#if breaks && settings.view === 'meaning'}<p class="words" lang="sa">{breaks.words.split(' ').map((word) => word.split('+').map((part) => show(part)).join(' + ')).join(' · ')}</p>{/if}
         {:else if language === 'or'}
           <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
@@ -171,13 +223,17 @@
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
-      {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}<p class="meaning"><span lang="en">{block.meaning}</span> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
+      {#if placeOf.has(i)}<ChantFrom {verses} at={placeOf.get(i)!} />{/if}
+      {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
+        {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
+        <p class="meaning"><Translated {...meaning} /> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+      {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
     </div>
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
@@ -223,7 +279,7 @@
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; overflow-wrap: anywhere; }
   /* Both halves of a short couplet share a row where they fit, as they are printed. */
   .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }

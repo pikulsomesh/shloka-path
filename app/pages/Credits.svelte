@@ -52,11 +52,37 @@
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
 </p>
 <p>
+  The 21 hymns to Śiva, such as the Liṅgāṣṭakam and the Śiva Mahimna Stotram, are from Sanskrit and Hindi Wikisource, shared
+  under <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word
+  breaks and meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-shiva-hymns.md">Every page and every difference is listed</a>.
+</p>
+<p>
+  The Āditya Hṛdayam, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram are from Sanskrit Wikisource,
+  shared under <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Śiva Sahasranāma is the version in
+  the Mahābhārata, from the <a class="within" href="https://github.com/sarit/SARIT-corpus">SARIT</a> text by Shrinivasa Varakhedi, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We corrected misprints, compared the wording with
+  scanned printed books, and added the word breaks and meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-daily-hymns.md">Every important difference is listed</a>.
+</p>
+<p>
+  The 29 hymns to Viṣṇu, Kṛṣṇa and Rāma, such as the Rāma Rakṣā and the Gopī Gītā, are from Sanskrit Wikisource, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word breaks and
+  meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-vishnu-hymns.md">Every page and every difference is listed</a>.
+</p>
+<p>
   The Lalitā Sahasranāma is from
   <a class="within" href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
   there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared
   under <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling, restored
   damaged words, and added the word breaks and meanings.
+</p>
+<p>
+  The lists of 108 names are traditional. Eight are from Sanskrit Wikisource and three from Telugu Wikisource, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected misprints, and added the word
+  breaks and meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-108-names.md">Sources and differences</a>.
 </p>
 <p>
   The Padma Purāṇa chapter is from
@@ -85,6 +111,7 @@
   <a class="within" href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्">Sanskrit Wikisource</a> and is shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/bhagavata-doubts.md">Corrected and doubtful lines are listed too</a>.
   Many of its word breaks are from the <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by
   Oliver Hellwig, shared under <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We made the other breaks and
   wrote the English meanings.
@@ -101,7 +128,7 @@
   the volunteers of <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
   <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
-  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and added the word breaks and meanings.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
 </p>
 <p>
@@ -109,7 +136,7 @@
   <a class="within" href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
   (<a class="within" href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
-  the Lakṣmī Purāṇa into six parts and wrote its English meanings, and those of the Bhāgabata, book by book.
+  the Lakṣmī Purāṇa into six parts and wrote the English meanings of both.
 </p>
 <p>
   The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
@@ -136,6 +163,12 @@
   <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>.
 </p>
 <p>
+  The Nārāyaṇa, Durgā and Medhā Sūktas, and the tone marks of the Mantra Puṣpam and of the Taittirīya Puruṣa Sūkta, are from the
+  <a class="within" href="https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis">Taittirīya
+  Āraṇyaka printed in Calcutta in 1872</a>, edited by Rājendralāla Mitra and in the public domain. Claude read them from the
+  scan, and no person has checked them.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
@@ -149,6 +182,11 @@
 <p>
   The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0, except where this page names another licence.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
+</p>
+<p>
+  Where there is no recorded chanting, a smaller version of Vāgdhenu can run on your own device. It was made by Hemanth HM
+  (<a class="within" href="https://github.com/hemanth/sanskrit-tts-web">sanskrit-tts-web</a>, MIT) and downloads from Hugging Face when you ask for it. It builds
+  on AI4Bharat IndicF5 and Vocos, both MIT, and runs with ONNX Runtime Web by Microsoft, also MIT.
 </p>
 <p>
   Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX

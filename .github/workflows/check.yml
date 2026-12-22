@@ -49,6 +49,9 @@ jobs:
       - run: node tools/audio/fetch.mjs
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:browser -- --project ${{ matrix.device }}
+      # What was on the page when a test failed, in the log as well as in the report.
+      - run: find test-results -name error-context.md -exec tail -n +1 {} +
+        if: failure()
       - uses: actions/upload-artifact@v7
         if: failure()
         with:

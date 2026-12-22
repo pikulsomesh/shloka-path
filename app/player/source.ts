@@ -1,7 +1,11 @@
 import { createSubscriber } from 'svelte/reactivity'
 import { METRES } from '../lib/metre'
+import { openingOf } from '../lib/chapters'
 import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
+import { canChant } from '../device-voice/can-chant'
+import { deviceVoice } from '../device-voice/device-voice.svelte'
+import { inDeviceVoice } from '../device-voice/lines'
 import { voices, voiceSamples } from '../voice/voices.svelte'
 import { buildCatalog, clipsOf, type FindTimes, type PlayerItem, type PlayerVerse } from './catalog'
 import type { ClipList, ClipTimes } from './clips'
@@ -16,13 +20,14 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
   text.sections.flatMap((section) =>
     section.verses.map((verse) => ({
       id: verse.id,
-      get label() { return verse.number ? t`Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title) },
+      get label() { return verse.number ? t`Verse ${verse.number}` : opening(openingOf(verse) ?? section.title) },
       number: verse.number,
-      text: { id: text.id, get title() { return text.title } },
+      text: { id: text.id, get title() { return text.title }, sanskrit: canChant(`text/${text.id}`, text.language) },
       sectionId: section.id,
       get section() { return inText(text, section.title) },
       quarter: METRES[verse.metre],
-      lines: verse.lines,
+      metre: verse.metre,
+      get lines() { return verse.lines },
       audioReview: verse.review.audio,
     })),
   ),
@@ -59,11 +64,11 @@ export const findTimes: FindTimes = (clip) => {
 
 export const catalog = buildCatalog(verses, clips, findTimes)
 
-/** The verse in the voice the listener chose, if that voice has recorded it. Otherwise the verse as it was. */
+/** The verse in the voice the listener chose, if that voice has recorded it. Otherwise lines with no clip are made on this device, if that is on. */
 export function inChosenVoice(item: PlayerItem): PlayerItem {
   const voice = voices.chosen ? voices.find(voices.chosen) : undefined
   const take = voice && voices.take(voice.id, item.verse.id)
-  if (!take || take.lines.length !== item.verse.lines.length) return item
+  if (!take || take.lines.length !== item.verse.lines.length) return inDeviceVoice(item)
   return {
     verse: item.verse,
     voice: voice.name,
@@ -78,5 +83,11 @@ export function inChosenVoice(item: PlayerItem): PlayerItem {
 export function recordedVerse(id: string): PlayerItem | undefined {
   const known = catalog.items.find((item) => item.verse.id === id)
   const item = known && inChosenVoice(known)
-  return item && (item.voice || !catalog.placeholder) && item.lines.length > 0 ? item : undefined
+  return item && (item.voice || !catalog.placeholder || item.lines[0]?.source.kind === 'made') && item.lines.length > 0 ? item : undefined
+}
+
+/** The verse, if the computer voice on this device could chant it once it has been downloaded. */
+export function couldBeMade(id: string): PlayerVerse | undefined {
+  const verse = deviceVoice.possible ? catalog.items.find((item) => item.verse.id === id)?.verse : undefined
+  return verse?.text.sanskrit ? verse : undefined
 }

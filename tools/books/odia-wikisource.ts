@@ -222,19 +222,26 @@ export function withMeanings(blocks: Block[], file: string): Block[] {
 
 /**
  * Joins the meanings to a chapter of the Bhagabata. Each line of the file is a couplet's number and its meaning, and a
- * chapter counts only when every numbered couplet has one. Couplets without a number stay without a meaning.
+ * chapter counts only when every numbered couplet has one. A couplet that the source leaves without a number is named by
+ * its place after the last number, as in "10+1", and may stay without a meaning, as the closing lines of a chapter do.
  */
 export function withNumberedMeanings(blocks: Block[], file: string, where: string): Block[] {
   const meanings = new Map(file.trim().split('\n').map((line) => {
-    const [, number, meaning] = line.match(/^(\d+[a-z]?) (.+)$/) ?? []
+    const [, number, meaning] = line.match(/^(\d+[a-z]?(?:\+\d+)?) (.+)$/) ?? []
     if (!number) throw new Error(`${where}: cannot read "${line}"`)
     return [number, meaning!]
   }))
-  const numbers = blocks.flatMap((block) => block.number ?? [])
-  const missing = numbers.filter((number) => !meanings.has(number))
-  const extra = [...meanings.keys()].filter((number) => !numbers.includes(number))
+  let last = '0'
+  let after = 0
+  const names = blocks.map(({ number }) => {
+    if (!number) return `${last}+${++after}`
+    after = 0
+    return (last = number)
+  })
+  const missing = names.filter((name) => !name.includes('+') && !meanings.has(name))
+  const extra = [...meanings.keys()].filter((name) => !names.includes(name))
   if (missing.length || extra.length) throw new Error(`${where}: no meaning for ${missing.join(' ') || 'none'}; no couplet for ${extra.join(' ') || 'none'}`)
-  return blocks.map((block) => (block.number ? { ...block, meaning: meanings.get(block.number)! } : block))
+  return blocks.map((block, at) => (meanings.has(names[at]!) ? { ...block, meaning: meanings.get(names[at]!)! } : block))
 }
 
 /** The meanings file of a chapter, or nothing where the meanings are still to come. */

@@ -2,7 +2,7 @@
   import { untrack } from 'svelte'
   import type { Verse } from '../../content/types'
   import { settings } from '../lib/settings.svelte'
-  import { noteText } from '../lib/shelves.svelte'
+  import { noteText } from '../library/opened.svelte'
   import { findVerse, type Text } from '../lib/text'
   import Elsewhere from './Elsewhere.svelte'
   import { keepPlaceIn, KEY as PLACE, lastPlace, placeAt, placeIn, placeInHistory, savePlace } from './place'

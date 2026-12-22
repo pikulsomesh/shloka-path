@@ -29,6 +29,7 @@ test('both days are shown when they differ', async ({ page }) => {
   await page.goto('./')
   await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
   await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { level: 1, name: 'Ekadashi' })).toBeVisible() // Today names the day in the same words.
   await expect(page.getByRole('heading', { name: 'Mokṣadā Ekadashi is today for Vaishnavas' })).toBeVisible()
   await expect(page.getByText('Smarta: Saturday, December 19')).toBeVisible()
 })

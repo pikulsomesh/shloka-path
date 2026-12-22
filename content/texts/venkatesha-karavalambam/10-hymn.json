@@ -1,0 +1,2597 @@
+{
+  "section": "hymn",
+  "title": "Śrī Veṅkaṭeśa Karāvalamba Stotram",
+  "verses": [
+    {
+      "id": "venkatesha-karavalambam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrīśeṣaśailasuniketana divyamūrte nārāyaṇācyuta hare nalināyatākṣa",
+          "easy": "śrīśeṣa-śaila-suni-ketana divya-mūrte nārāyaṇā-cyuta hare nalinā-yatākṣa",
+          "words": [
+            {
+              "form": "śrīśeṣaśailasuniketana",
+              "parts": [
+                "śrī",
+                "śeṣa",
+                "śaila",
+                "su",
+                "niketana"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who live on the holy hill of Śeṣa",
+              "confidence": "high"
+            },
+            {
+              "form": "divyamūrte",
+              "parts": [
+                "divya",
+                "mūrte"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is divine",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇa",
+              "parts": [
+                "nārāyaṇa"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "acyuta",
+              "parts": [
+                "acyuta"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "O Acyuta",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "nalināyatākṣa",
+              "parts": [
+                "nalina",
+                "āyata",
+                "akṣa"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose eyes are long as lotus petals",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "līlākaṭākṣaparirakṣitasarvaloka śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "līlā-kaṭākṣa-pari-rakṣita-sarva-loka śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "līlākaṭākṣaparirakṣitasarvaloka",
+              "parts": [
+                "līlā",
+                "kaṭākṣa",
+                "parirakṣita",
+                "sarva",
+                "loka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose playful glance protects all the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You live on the hill of Śeṣa, and your form is divine. Nārāyaṇa, Acyuta, Hari, your eyes are long as lotus petals. Your playful glance protects all the worlds. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "brahmādivanditapadāmbuja śaṅkhapāṇe śrīmatsudarśanasuśobhitadivyahasta",
+          "easy": "brahmādi-vandita-padāmbuja śaṅkha-pāṇe śrīmat-sudarśana-suśobhita-divya-hasta",
+          "words": [
+            {
+              "form": "brahmādivanditapadāmbuja",
+              "parts": [
+                "brahma",
+                "ādi",
+                "vandita",
+                "pada",
+                "ambuja"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "to whose lotus feet Brahmā and the others bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhapāṇe",
+              "parts": [
+                "śaṅkha",
+                "pāṇe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who hold the conch",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmatsudarśanasuśobhitadivyahasta",
+              "parts": [
+                "śrīmat",
+                "sudarśana",
+                "su",
+                "śobhita",
+                "divya",
+                "hasta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose divine hand is adorned by the glorious Sudarśana",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kāruṇyasāgara śaraṇya supuṇyamūrte śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "kāruṇya-sāgara śaraṇya supuṇya-mūrte śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "kāruṇyasāgara",
+              "parts": [
+                "kāruṇya",
+                "sāgara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O ocean of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇya",
+              "parts": [
+                "śaraṇya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "supuṇyamūrte",
+              "parts": [
+                "su",
+                "puṇya",
+                "mūrte"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O form of great merit",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Brahmā and the others bow to your lotus feet, and you hold the conch. The glorious discus Sudarśana adorns your divine hand. You are an ocean of compassion, a refuge, a form of great merit. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "vedāntavedya bhavasāgarakarṇadhāra śrīpadmanābha kamalārcitapādapadma",
+          "easy": "vedānta-vedya bhava-sāgara-karṇa-dhāra śrīpadma-nābha kamalār-cita-pāda-padma",
+          "words": [
+            {
+              "form": "vedāntavedya",
+              "parts": [
+                "vedānta",
+                "vedya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "known through the Upanishads",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavasāgarakarṇadhāra",
+              "parts": [
+                "bhava",
+                "sāgara",
+                "karṇadhāra"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O steersman over the ocean of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīpadmanābha",
+              "parts": [
+                "śrī",
+                "padma",
+                "nābha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O lord with the lotus navel",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalārcitapādapadma",
+              "parts": [
+                "kamalā",
+                "arcita",
+                "pāda",
+                "padma"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "whose lotus feet Lakṣmī worships",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lokaikapāvana parātpara pāpahārin śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "lokaika-pāvana parāt-para pāpa-hārin śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "lokaikapāvana",
+              "parts": [
+                "loka",
+                "eka",
+                "pāvana"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "who alone make the world pure",
+              "confidence": "high"
+            },
+            {
+              "form": "parātpara",
+              "parts": [
+                "parātpara"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "higher than the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpahārin",
+              "parts": [
+                "pāpa",
+                "hārin"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who take away sin",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The Upanishads make you known, and you steer us over the ocean of worldly life. A lotus grows from your navel, and Lakṣmī worships your lotus feet. You alone make the world pure. You are higher than the highest and take away sin. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "lakṣmīpate nigamalakṣyanijasvarūpa kāmādidoṣaparihāraka bodhadāyin",
+          "easy": "lakṣmī-pate nigama-lakṣya-nija-svarūpa kāmādi-doṣa-pari-hāraka bodha-dāyin",
+          "words": [
+            {
+              "form": "lakṣmīpate",
+              "parts": [
+                "lakṣmī",
+                "pate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O lord of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "nigamalakṣyanijasvarūpa",
+              "parts": [
+                "nigama",
+                "lakṣya",
+                "nija",
+                "svarūpa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to whose own form the Vedas point",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmādidoṣaparihāraka",
+              "parts": [
+                "kāma",
+                "ādi",
+                "doṣa",
+                "parihāraka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who remove desire and the other faults",
+              "confidence": "high"
+            },
+            {
+              "form": "bodhadāyin",
+              "parts": [
+                "bodha",
+                "dāyin"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who give understanding",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "daityādimardana janārdana vāsudeva śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "daityādi-mardana janār-dana vāsudeva śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "daityādimardana",
+              "parts": [
+                "daitya",
+                "ādi",
+                "mardana"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who crush the demons and others",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdana",
+              "parts": [
+                "janārdana"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Janārdana",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsudeva",
+              "parts": [
+                "vāsudeva"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lord of Lakṣmī, the Vedas point to your own form. You remove desire and the other faults, and you give understanding. You crush the demons and other foes, Janārdana, Vāsudeva. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "tāpatrayaṃ hara vibho rabhasā murāre saṃrakṣa māṃ karuṇayā sarasīruhākṣa",
+          "easy": "tāpa-trayaṃ hara vibho rabhasā murāre saṃrakṣa māṃ karuṇayā sarasī-ruhākṣa",
+          "words": [
+            {
+              "form": "tāpatrayam",
+              "parts": [
+                "tāpa",
+                "trayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the three kinds of pain",
+              "confidence": "high"
+            },
+            {
+              "form": "hara",
+              "parts": [
+                "hara"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "vibho",
+              "parts": [
+                "vibho"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "rabhasā",
+              "parts": [
+                "rabhasā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "murāre",
+              "parts": [
+                "mura",
+                "are"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O Murāri",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃrakṣa",
+              "parts": [
+                "saṃrakṣa"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇayā",
+              "parts": [
+                "karuṇayā"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "with compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasīruhākṣa",
+              "parts": [
+                "sarasīruha",
+                "akṣa"
+              ],
+              "at": [
+                8
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lotus-eyed one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "macchiṣyamityanudinaṃ parirakṣa viṣṇo śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "macchiṣya-mityanu-dinaṃ parirakṣa viṣṇo śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "macchiṣyam",
+              "parts": [
+                "mat",
+                "śiṣyam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t + ś becomes cch"
+              ],
+              "meaning": "my pupil",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "anudinam",
+              "parts": [
+                "anudinam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "parirakṣa",
+              "parts": [
+                "parirakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "guard",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇo",
+              "parts": [
+                "viṣṇo"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lord Murāri, quickly take away my three kinds of pain. Lotus-eyed one, protect me with compassion. Viṣṇu, guard me every day, thinking \"this one is my pupil\". Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrījātarūpanavaratnalasatkirīṭa kastūrikātilakaśobhilalāṭadeśa",
+          "easy": "śrījāta-rūpa-nava-ratna-lasat-kirīṭa kastūrikā-tilaka-śobhi-lalāṭa-deśa",
+          "words": [
+            {
+              "form": "śrījātarūpanavaratnalasatkirīṭa",
+              "parts": [
+                "śrī",
+                "jātarūpa",
+                "nava",
+                "ratna",
+                "lasat",
+                "kirīṭa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose crown shines with gold and the nine jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "kastūrikātilakaśobhilalāṭadeśa",
+              "parts": [
+                "kastūrikā",
+                "tilaka",
+                "śobhi",
+                "lalāṭa",
+                "deśa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose forehead is adorned by a musk mark",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rākendubimbavadanāmbuja vārijākṣa śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "rākendu-bimba-vadanām-buja vārijākṣa śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "rākendubimbavadanāmbuja",
+              "parts": [
+                "rākā",
+                "indu",
+                "bimba",
+                "vadana",
+                "ambuja"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + i becomes e",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus face is like the disc of the full moon",
+              "confidence": "high"
+            },
+            {
+              "form": "vārijākṣa",
+              "parts": [
+                "vārija",
+                "akṣa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lotus-eyed one",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your crown shines with gold and the nine jewels, and a musk mark adorns your forehead. Your lotus face is like the disc of the full moon, and your eyes are lotuses. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "vandārulokavaradānavacovilāsa ratnāḍhyahārapariśobhitakambukaṇṭha",
+          "easy": "vandāru-loka-varadāna-vaco-vilāsa ratnāḍhya-hāra-pari-śobhita-kambu-kaṇṭha",
+          "words": [
+            {
+              "form": "vandārulokavaradānavacovilāsa",
+              "parts": [
+                "vandāru",
+                "loka",
+                "vara",
+                "dāna",
+                "vacaḥ",
+                "vilāsa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ before v becomes o"
+              ],
+              "meaning": "whose playful words grant boons to those who bow",
+              "confidence": "high"
+            },
+            {
+              "form": "ratnāḍhyahārapariśobhitakambukaṇṭha",
+              "parts": [
+                "ratna",
+                "āḍhya",
+                "hāra",
+                "pariśobhita",
+                "kambu",
+                "kaṇṭha"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose conch-like neck is adorned by a rich necklace of jewels",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keyūraratnasuvibhāsidigantarāla śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "keyūra-ratna-suvibhāsi-digan-tarāla śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "keyūraratnasuvibhāsidigantarāla",
+              "parts": [
+                "keyūra",
+                "ratna",
+                "su",
+                "vibhāsi",
+                "dik",
+                "antarāla"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "k before a becomes g"
+              ],
+              "meaning": "the jewels of whose armlets light up every direction",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Your playful words grant boons to the people who bow to you. A rich necklace of jewels adorns your neck, which is like a conch. The jewels of your armlets light up the sky in every direction. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "divyāṅgadāṅkitabhujadvaya maṅgalātman keyūrabhūṣaṇasuśobhitadīrghabāho",
+          "easy": "divyāṅga-dāṅkita-bhuja-dvaya maṅga-lātman keyūra-bhūṣaṇa-suśobhita-dīrgha-bāho",
+          "words": [
+            {
+              "form": "divyāṅgadāṅkitabhujadvaya",
+              "parts": [
+                "divya",
+                "aṅgada",
+                "aṅkita",
+                "bhuja",
+                "dvaya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose two arms are marked by divine armlets",
+              "confidence": "high"
+            },
+            {
+              "form": "maṅgalātman",
+              "parts": [
+                "maṅgala",
+                "ātman"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O blessed self",
+              "confidence": "high"
+            },
+            {
+              "form": "keyūrabhūṣaṇasuśobhitadīrghabāho",
+              "parts": [
+                "keyūra",
+                "bhūṣaṇa",
+                "su",
+                "śobhita",
+                "dīrgha",
+                "bāho"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose long arms are adorned by arm bands",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāgendrakaṅkaṇakaradvaya kāmadāyin śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "nāgendra-kaṅkaṇa-kara-dvaya kāma-dāyin śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "nāgendrakaṅkaṇakaradvaya",
+              "parts": [
+                "nāga",
+                "indra",
+                "kaṅkaṇa",
+                "kara",
+                "dvaya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "whose two hands have serpent bracelets",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmadāyin",
+              "parts": [
+                "kāma",
+                "dāyin"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who grant wishes",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Divine armlets mark your two arms, O blessed self. Bands adorn your long arms, and serpent bracelets circle your two hands. You grant wishes. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "svāmin jagaddharaṇa vāridhimadhyamagnaṃ māmuddharāśu kṛpayā karuṇāpayodhe",
+          "easy": "svāmin jagad-dharaṇa vāridhi-madhya-magnaṃ māmud-dharāśu kṛpayā karuṇā-payodhe",
+          "words": [
+            {
+              "form": "svāmin",
+              "parts": [
+                "svāmin"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O master",
+              "confidence": "high"
+            },
+            {
+              "form": "jagaddharaṇa",
+              "parts": [
+                "jagat",
+                "dharaṇa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before dh becomes d"
+              ],
+              "meaning": "who hold up the world",
+              "confidence": "high"
+            },
+            {
+              "form": "vāridhimadhyamagnam",
+              "parts": [
+                "vāridhi",
+                "madhya",
+                "magnam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "sunk in the middle of the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "uddhara",
+              "parts": [
+                "uddhara"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "lift out",
+              "confidence": "high"
+            },
+            {
+              "form": "āśu",
+              "parts": [
+                "āśu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpayā",
+              "parts": [
+                "kṛpayā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "in kindness",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāpayodhe",
+              "parts": [
+                "karuṇā",
+                "payodhe"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O sea of compassion",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lakṣmīṃ ca dehi mama dharmasamṛddhihetuṃ śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "lakṣmīṃ ca dehi mama dharma-samṛddhi-hetuṃ śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "lakṣmīm",
+              "parts": [
+                "lakṣmīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dharmasamṛddhihetum",
+              "parts": [
+                "dharma",
+                "samṛddhi",
+                "hetum"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "which lets dharma grow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                8
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Master, you hold up the world. I am sunk in the middle of the ocean. Lift me out in your kindness, O sea of compassion, and give me the fortune that lets my dharma grow. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "divyāṅgarāgaparicarcitakomalāṅga pītāmbarāvṛtatano taruṇārkabhāsa",
+          "easy": "divyāṅga-rāga-pari-carcita-komalāṅga pītām-barāvṛta-tano taruṇārka-bhāsa",
+          "words": [
+            {
+              "form": "divyāṅgarāgaparicarcitakomalāṅga",
+              "parts": [
+                "divya",
+                "aṅga",
+                "rāga",
+                "paricarcita",
+                "komala",
+                "aṅga"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose soft body is covered with divine paste",
+              "confidence": "high"
+            },
+            {
+              "form": "pītāmbarāvṛtatano",
+              "parts": [
+                "pīta",
+                "ambara",
+                "āvṛta",
+                "tano"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose body is wrapped in a yellow robe",
+              "confidence": "high"
+            },
+            {
+              "form": "taruṇārkabhāsa",
+              "parts": [
+                "taruṇa",
+                "arka",
+                "bhāsa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who shine like the young sun",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "satkāñcanābhaparidhānasupaṭṭabandha śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "satkāñ-canābha-paridhāna-supaṭṭa-bandha śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "satkāñcanābhaparidhānasupaṭṭabandha",
+              "parts": [
+                "sat",
+                "kāñcana",
+                "ābha",
+                "paridhāna",
+                "su",
+                "paṭṭa",
+                "bandha"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "with a fine sash on a garment that shines like true gold",
+              "confidence": "medium",
+              "note": "The copy is badly misprinted here. This reading is restored by sense and metre."
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Divine paste covers your soft body, and a yellow robe wraps it. You shine like the young sun, and a fine sash holds your garment, bright as true gold. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "ratnāḍhyadāmasunibaddhakaṭipradeśa māṇikyadarpaṇasusannibhajānudeśa",
+          "easy": "ratnāḍhya-dāma-sunibaddha-kaṭi-pradeśa māṇikya-darpaṇa-susannibha-jānu-deśa",
+          "words": [
+            {
+              "form": "ratnāḍhyadāmasunibaddhakaṭipradeśa",
+              "parts": [
+                "ratna",
+                "āḍhya",
+                "dāma",
+                "su",
+                "nibaddha",
+                "kaṭi",
+                "pradeśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "at whose waist a rich belt of jewels is tied",
+              "confidence": "high"
+            },
+            {
+              "form": "māṇikyadarpaṇasusannibhajānudeśa",
+              "parts": [
+                "māṇikya",
+                "darpaṇa",
+                "su",
+                "sannibha",
+                "jānu",
+                "deśa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose knees are like ruby mirrors",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jaṅghādvayena parimohitasarvaloka śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "jaṅghā-dvayena pari-mohita-sarva-loka śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "jaṅghādvayena",
+              "parts": [
+                "jaṅghā",
+                "dvayena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with two legs",
+              "confidence": "high"
+            },
+            {
+              "form": "parimohitasarvaloka",
+              "parts": [
+                "parimohita",
+                "sarva",
+                "loka"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who enchant all the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A rich belt of jewels is tied at your waist, and your knees are like ruby mirrors. Your two legs enchant all the worlds. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "lokaikapāvanasaritpariśobhitāṅghre tvatpādadarśanadine ca mamāghamīśa",
+          "easy": "lokaika-pāvana-saritpari-śobhitāṅghre tvatpāda-darśana-dine ca mamāgha-mīśa",
+          "words": [
+            {
+              "form": "lokaikapāvanasaritpariśobhitāṅghre",
+              "parts": [
+                "loka",
+                "eka",
+                "pāvana",
+                "sarit",
+                "pariśobhita",
+                "aṅghre"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + e becomes ai",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose foot is adorned by the river that alone makes the world pure",
+              "confidence": "high"
+            },
+            {
+              "form": "tvatpādadarśanadine",
+              "parts": [
+                "tvat",
+                "pāda",
+                "darśana",
+                "dine"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the day of seeing your feet",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "agham",
+              "parts": [
+                "agham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "sin",
+              "confidence": "high"
+            },
+            {
+              "form": "īśa",
+              "parts": [
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hārdaṃ tamaśca sakalaṃ layamāpa bhūman śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "hārdaṃ tamaśca sakalaṃ layamāpa bhūman śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "hārdam",
+              "parts": [
+                "hārdam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "tamaḥ",
+              "parts": [
+                "tamaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "darkness",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalam",
+              "parts": [
+                "sakalam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "layam",
+              "parts": [
+                "layam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "dissolving",
+              "confidence": "high"
+            },
+            {
+              "form": "āpa",
+              "parts": [
+                "āpa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "reached",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūman",
+              "parts": [
+                "bhūman"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O great one",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                8
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The river Gaṅgā, who alone makes the world pure, adorns your foot. Lord, on the day I saw your feet my sin, and all the darkness of my heart, were dissolved, O great one. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "kāmādivairinivaho’cyuta me prayāto dāridryamapyapagataṃ sakalaṃ dayālo",
+          "easy": "kāmādi-vairi-nivaho-’cyuta me prayāto dāridrya-mapya-pagataṃ sakalaṃ dayālo",
+          "words": [
+            {
+              "form": "kāmādivairinivahaḥ",
+              "parts": [
+                "kāma",
+                "ādi",
+                "vairi",
+                "nivahaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the crowd of enemies beginning with desire",
+              "confidence": "high"
+            },
+            {
+              "form": "acyuta",
+              "parts": [
+                "acyuta"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "O Acyuta",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "prayātaḥ",
+              "parts": [
+                "prayātaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "gone",
+              "confidence": "high"
+            },
+            {
+              "form": "dāridryam",
+              "parts": [
+                "dāridryam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "too",
+              "confidence": "high"
+            },
+            {
+              "form": "apagatam",
+              "parts": [
+                "apagatam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "has left",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalam",
+              "parts": [
+                "sakalam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "dayālo",
+              "parts": [
+                "dayālo"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "O kind one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dīnaṃ ca māṃ samavalokya dayārdradṛṣṭyā śrīveṅkaṭeśa mama dehi karāvalambam",
+          "easy": "dīnaṃ ca māṃ samava-lokya dayārdra-dṛṣṭyā śrī-veṅka-ṭeśa mama dehi karāva-lambam",
+          "words": [
+            {
+              "form": "dīnam",
+              "parts": [
+                "dīnam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "poor",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "samavalokya",
+              "parts": [
+                "samavalokya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "having looked on",
+              "confidence": "high"
+            },
+            {
+              "form": "dayārdradṛṣṭyā",
+              "parts": [
+                "dayā",
+                "ārdra",
+                "dṛṣṭyā"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "with a glance wet with pity",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśa",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "to me",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "karāvalambam",
+              "parts": [
+                "kara",
+                "avalambam"
+              ],
+              "at": [
+                8
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "a hand to hold",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Acyuta, desire and my other enemies are gone, and all my poverty has left me too, kind one. Look on me, who am poor, with a glance wet with pity. Lord Veṅkaṭeśa, give me your hand to hold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "venkatesha-karavalambam-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrīveṅkaṭeśapadapaṅkajaṣaṭpadena śrīmannṛsiṃhayatinā racitaṃ jagatyām",
+          "easy": "śrī-veṅka-ṭeśa-pada-paṅkaja-ṣaṭpadena śrīman-nṛsiṃha-yatinā racitaṃ jagatyām",
+          "words": [
+            {
+              "form": "śrīveṅkaṭeśapadapaṅkajaṣaṭpadena",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa",
+                "pada",
+                "paṅkaja",
+                "ṣaṭ",
+                "padena"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "a bee at the lotus feet of Lord Veṅkaṭeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmannṛsiṃhayatinā",
+              "parts": [
+                "śrīmat",
+                "nṛsiṃha",
+                "yatinā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "by the blessed ascetic Nṛsiṃha",
+              "confidence": "high"
+            },
+            {
+              "form": "racitam",
+              "parts": [
+                "racitam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "composed",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatyām",
+              "parts": [
+                "jagatyām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "in the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ye tatpaṭhanti manujāḥ puruṣottamasya te prāpnuvanti paramāṃ padavīṃ murāreḥ",
+          "easy": "ye tat-paṭhanti manujāḥ puruṣot-tamasya te prāpnu-vanti paramāṃ padavīṃ murāreḥ",
+          "words": [
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhanti",
+              "parts": [
+                "paṭhanti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "recite",
+              "confidence": "high"
+            },
+            {
+              "form": "manujāḥ",
+              "parts": [
+                "manujāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "people",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣottamasya",
+              "parts": [
+                "puruṣa",
+                "uttamasya"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "of the best of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "prāpnuvanti",
+              "parts": [
+                "prāpnuvanti"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "reach",
+              "confidence": "high"
+            },
+            {
+              "form": "paramām",
+              "parts": [
+                "paramām"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "padavīm",
+              "parts": [
+                "padavīm"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "place",
+              "confidence": "high"
+            },
+            {
+              "form": "murāreḥ",
+              "parts": [
+                "mura",
+                "areḥ"
+              ],
+              "at": [
+                8
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of Murāri",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The blessed ascetic Nṛsiṃha, a bee at the lotus feet of Lord Veṅkaṭeśa, composed this in the world. Those who recite this work reach the highest place of Murāri, the best of beings.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

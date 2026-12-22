@@ -38,6 +38,8 @@ const VERSES: [string, string, string][] = [
   ['trishtubh', 'triṣṭubh (upendravajrā)', 'tvameva mātā ca pitā tvameva'],
   ['shalini', 'śālinī', 'mātā rāmo matpitā rāmacandraḥ'],
   ['rathoddhata', 'rathoddhatā', 'kauśalendrapadakañjamañjulau'],
+  ['dodhaka', 'dodhaka', 'nirmalabhāsitaśobhitaliṅgam'],
+  ['shuddhakamada', 'śuddhakāmadā', 'jayati te’dhikaṃ janmanā vrajaḥ'],
   ['svagata', 'svāgatā', 'svāgateti ranabhād guruyugmam'],
   ['vamshastha', 'vaṃśastha', 'śriyaḥ kurūṇām adhipasya pālanīṃ'],
   ['indravamsha', 'indravaṃśā', 'syād indravaṃśā tatajai rasaṃyutaiḥ'],
@@ -48,14 +50,18 @@ const VERSES: [string, string, string][] = [
   ['praharshini', 'praharṣiṇī', 'mnau jrau gas tridaśayatiḥ praharṣiṇīyam'],
   ['manjubhashini', 'mañjubhāṣiṇī', 'tava suprabhātam aravindalocane'],
   ['vasantatilaka', 'vasantatilakā', 'govindam ādipuruṣaṃ tam ahaṃ bhajāmi'],
+  ['rucira', 'rucirā', 'stuvanti ye stutibhiramūbhiranvahaṃ'],
   ['malini', 'mālinī', 'asitagirisamaṃ syāt kajjalaṃ sindhupātre'],
+  ['tunaka', 'tūṇaka', 'devarājasevyamānapāvanāṅghripaṅkajam'],
   ['panchachamara', 'pañcacāmara', 'jaṭākaṭāhasambhramabhramannilimpanirjharī'],
   ['shikharini', 'śikhariṇī', 'śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavituṃ'],
   ['mandakranta', 'mandākrāntā', 'kaścit kāntāvirahaguruṇā svādhikārāt pramattaḥ'],
   ['prithvi', 'pṛthvī', 'jasau jasayalā vasugrahayatiś ca pṛthvī guruḥ'],
   ['harini', 'hariṇī', 'nasamarasalā gaḥ ṣaḍvedair hayair hariṇī matā'],
+  ['charchari', 'carcarī', 'ratnasānuśarāsanaṃ rajatādriśṛṅganiketanam'],
   ['shardulavikridita', 'śārdūlavikrīḍita', 'yā kundendutuṣārahāradhavalā yā śubhravastrāvṛtā'],
   ['sragdhara', 'sragdharā', 'yā sṛṣṭiḥ sraṣṭur ādyā vahati vidhihutaṃ yā havir yā ca hotrī'],
+  ['ayigiri', 'ayi giri (the beat of the Mahiṣāsura Mardinī)', 'ayi girinandini nanditamedini viśvavinodini nandinute'],
 ]
 
 describe('identifyMetre', () => {
@@ -127,6 +133,11 @@ describe('identifyMetre', () => {
 
   test('a verse of three lines', () => {
     expect(identifyMetre([...SHUKLAM, SHUKLAM[0]])).toMatchObject({ id: 'anushtubh', perLine: 16, issues: [], confidence: 'high' })
+  })
+
+  test('names aparavaktra, with 11 and 12 syllables in a half verse', () => {
+    const half = ['suragaṇapitṛyakṣasevitaṃ hyasuraniśācarasiddhavanditam', 'varakanakahutāśanaprabhaṃ tvam api manasy abhidhehi bhāskaram']
+    expect(identifyMetre(half)).toMatchObject({ id: 'aparavaktra', perLine: 23, issues: [] })
   })
 
   test('gives up on prose and on nothing', () => {

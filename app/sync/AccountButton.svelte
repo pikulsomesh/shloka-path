@@ -60,7 +60,7 @@
   .tick { stroke: var(--accent); }
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the words only on a wide screen. Screen readers still say them. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     .in { width: 2.75rem; margin: 0 -0.75rem; }
     .in span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   }

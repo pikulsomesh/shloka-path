@@ -1,5 +1,5 @@
-import { expect, type Page } from '@playwright/test'
-import { test } from './scroll'
+import { expect, test, type Page } from '@playwright/test'
+import { test as longPage } from './scroll'
 
 /** The files of chapters that the page has asked for. */
 function chaptersAsked(page: Page): string[] {
@@ -12,8 +12,9 @@ function chaptersAsked(page: Page): string[] {
 }
 
 test.use({ serviceWorkers: 'block' })
+longPage.use({ serviceWorkers: 'block' })
 
-test('no chapter is fetched until it is needed, and then only that one', async ({ page }) => {
+longPage('no chapter is fetched until it is needed, and then only that one', async ({ page }) => {
   const asked = chaptersAsked(page)
   for (const address of ['today', 'read', 'listen', 'practise', 'practise/text/gita', 'by-heart/text/gita']) {
     await page.goto(`./#/${address}`)
@@ -30,7 +31,7 @@ test('no chapter is fetched until it is needed, and then only that one', async (
   await expect(page.locator('article')).toHaveCount(72)
 })
 
-test('a verse deep in a chapter opens in its place and stays there', async ({ page }) => {
+longPage('a verse deep in a chapter opens in its place and stays there', async ({ page }) => {
   await page.goto('./#/read/gita-18-66')
   const place = () => page.locator('#gita-18-66').evaluate((verse) => Math.round(verse.getBoundingClientRect().top - parseFloat(getComputedStyle(verse).scrollMarginTop)))
   await expect.poll(async () => Math.abs(await place())).toBeLessThanOrEqual(1)
@@ -38,7 +39,7 @@ test('a verse deep in a chapter opens in its place and stays there', async ({ pa
   expect(Math.abs(await place())).toBeLessThanOrEqual(1)
 })
 
-test('chapters lead to each other, Back returns, and the book opens where it was left', async ({ page }) => {
+longPage('chapters lead to each other, Back returns, and the book opens where it was left', async ({ page }) => {
   await page.goto('./#/read/text/gita')
   await expect(page.locator('#gita-1-1')).toContainText('dharma')
   const chapters = page.getByRole('navigation', { name: 'Chapters' })
@@ -66,6 +67,53 @@ test('chapters lead to each other, Back returns, and the book opens where it was
   await page.goto('./#/read')
   await page.goto('./#/read/text/gita')
   await expect(page.locator('#gita-3-1')).toHaveCount(1)
+})
+
+const next = (page: Page) => page.getByRole('button', { name: 'Next', exact: true })
+const back = (page: Page) => page.getByRole('button', { name: 'Back', exact: true })
+
+test('pages turn from one chapter into the next and back, and the book opens where it was left', async ({ page }) => {
+  const asked = chaptersAsked(page)
+  await page.goto('./#/read/gita-18-30')
+  await expect(page.locator('#gita-18-30')).toContainText('pravṛttiṃ')
+  await expect(page.getByText('Chapter 18 · Verse 30 of 78')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  expect(asked).toEqual(['18'])
+  await page.goto('./#/read/gita-1-47')
+  await expect(page.locator('#gita-1-47')).toBeVisible()
+  await next(page).click()
+  await expect(page.locator('#gita-2-1')).toContainText('Madhusūdana spoke')
+  await expect(page).toHaveURL(/#\/read\/gita-2-1$/)
+  await page.goto('./#/read/gita-4-1')
+  await expect(page.locator('#gita-4-1')).toBeVisible()
+  await back(page).click()
+  await expect(page.locator('#gita-3-43')).toContainText('durāsadam')
+  await page.goto('./#/read')
+  await page.goto('./#/read/text/gita')
+  await expect(page.locator('#gita-3-43')).toContainText('durāsadam')
+})
+
+test('a full screen of verses still fits when a chapter arrives late', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit', withMeaning: 'off' })))
+  await page.setViewportSize({ width: 412, height: 839 }) // On a lower screen the next chapter begins on a page of its own.
+  await page.route('**/06-chapter-*', async (route) => {
+    await new Promise((later) => setTimeout(later, 800))
+    await route.continue()
+  })
+  await page.goto('./#/read/gita-5-29')
+  await expect(page.locator('#gita-6-1')).toContainText('anāśritaḥ')
+  const over = () => page.locator('article').evaluateAll((all) => all.at(-1)!.getBoundingClientRect().bottom - document.querySelector('nav[aria-label=Pages]')!.getBoundingClientRect().top)
+  await expect.poll(over).toBeLessThanOrEqual(1)
+})
+
+test('a page whose chapter cannot be fetched says so', async ({ page }) => {
+  await page.route('**/02-chapter-*', (route) => route.abort())
+  await page.goto('./#/read/gita-1-47')
+  await next(page).click()
+  await expect(page.getByRole('alert')).toContainText('could not be fetched')
+  await page.unroute('**/02-chapter-*')
+  await page.getByRole('button', { name: 'Try again' }).click()
+  await expect(page.locator('#gita-2-1')).toContainText('Madhusūdana spoke')
 })
 
 test('search looks through every chapter', async ({ page }) => {

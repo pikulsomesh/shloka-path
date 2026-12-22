@@ -1,0 +1,1112 @@
+{
+  "section": "hymn",
+  "title": "Kṛṣṇāṣṭakam (Vasudevasutaṃ devam)",
+  "verses": [
+    {
+      "id": "krishnashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vasudevasutaṃ devaṃ kaṃsacāṇūramardanam",
+          "easy": "vasudeva-sutaṃ devaṃ kaṃsa-cāṇūra-mardanam",
+          "words": [
+            {
+              "form": "vasudevasutam",
+              "parts": [
+                "vasudeva",
+                "sutam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of Vasudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṃsacāṇūramardanam",
+              "parts": [
+                "kaṃsa",
+                "cāṇūra",
+                "mardanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who crushed Kaṃsa and Cāṇūra",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "devakīparamānandaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "devakī-paramā-nandaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "devakīparamānandam",
+              "parts": [
+                "devakī",
+                "parama",
+                "ānandam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the highest joy of Devakī",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. He is the divine son of Vasudeva, who crushed Kaṃsa and Cāṇūra, and he is the highest joy of Devakī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "atasīpuṣpasaṅkāśaṃ hāranūpuraśobhitam",
+          "easy": "atasī-puṣpa-saṅkāśaṃ hāra-nūpura-śobhitam",
+          "words": [
+            {
+              "form": "atasīpuṣpasaṅkāśam",
+              "parts": [
+                "atasī",
+                "puṣpa",
+                "saṅkāśam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "like the blue flax flower",
+              "confidence": "high"
+            },
+            {
+              "form": "hāranūpuraśobhitam",
+              "parts": [
+                "hāra",
+                "nūpura",
+                "śobhitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "shining with necklace and anklets",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ratnakaṅkaṇakeyūraṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "ratna-kaṅkaṇa-keyūraṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "ratnakaṅkaṇakeyūram",
+              "parts": [
+                "ratna",
+                "kaṅkaṇa",
+                "keyūram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with bracelets and armlets of jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. He is dark as the flax flower, and he shines with necklace, anklets, and bracelets and armlets set with jewels.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kuṭilālakasaṃyuktaṃ pūrṇacandranibhānanam",
+          "easy": "kuṭilā-laka-saṃyuktaṃ pūrṇa-candra-nibhā-nanam",
+          "words": [
+            {
+              "form": "kuṭilālakasaṃyuktam",
+              "parts": [
+                "kuṭila",
+                "alaka",
+                "saṃyuktam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with curly locks",
+              "confidence": "high"
+            },
+            {
+              "form": "pūrṇacandranibhānanam",
+              "parts": [
+                "pūrṇa",
+                "candra",
+                "nibha",
+                "ānanam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "whose face is like the full moon",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vilasatkuṇḍaladharaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "vilasat-kuṇḍala-dharaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "vilasatkuṇḍaladharam",
+              "parts": [
+                "vilasat",
+                "kuṇḍala",
+                "dharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "wearing bright, swinging earrings",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. His hair is curly, his face is like the full moon, and he wears bright, swinging earrings.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mandāragandhasaṃyuktaṃ cāruhāsaṃ caturbhujam",
+          "easy": "mandāra-gandha-saṃyuktaṃ cāru-hāsaṃ catur-bhujam",
+          "words": [
+            {
+              "form": "mandāragandhasaṃyuktam",
+              "parts": [
+                "mandāra",
+                "gandha",
+                "saṃyuktam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with the scent of mandāra flowers",
+              "confidence": "high"
+            },
+            {
+              "form": "cāruhāsam",
+              "parts": [
+                "cāru",
+                "hāsam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "with a lovely smile",
+              "confidence": "high"
+            },
+            {
+              "form": "caturbhujam",
+              "parts": [
+                "catur",
+                "bhujam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "four-armed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "barhipiñchāvacūḍāṅgaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "barhi-piñchā-vacūḍāṅgaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "barhipiñchāvacūḍāṅgam",
+              "parts": [
+                "barhi",
+                "piñcha",
+                "avacūḍa",
+                "aṅgam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "with a peacock feather as his crest",
+              "confidence": "medium",
+              "note": "The source is misprinted here (\"bahirpiṃchāva cūḍāṃgaṃ\"). This is the usual wording."
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. He carries the scent of mandāra flowers. His smile is lovely, he has four arms, and a peacock feather is the ornament of his crest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "utphullapadmapatrākṣaṃ nīlajīmūtasannibham",
+          "easy": "utphulla-padma-patrākṣaṃ nīla-jīmūta-sannibham",
+          "words": [
+            {
+              "form": "utphullapadmapatrākṣam",
+              "parts": [
+                "utphulla",
+                "padma",
+                "patra",
+                "akṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with eyes like petals of an open lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlajīmūtasannibham",
+              "parts": [
+                "nīla",
+                "jīmūta",
+                "sannibham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "like a dark rain cloud",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yādavānāṃ śiroratnaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "yādavānāṃ śiro-ratnaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "yādavānām",
+              "parts": [
+                "yādavānām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the Yādavas",
+              "confidence": "high"
+            },
+            {
+              "form": "śiroratnam",
+              "parts": [
+                "śiras",
+                "ratnam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "as before r becomes o"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the crest jewel",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. His eyes are like the petals of an open lotus, he is dark as a rain cloud, and he is the crest jewel of the Yādavas.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rukmiṇīkelisaṃyuktaṃ pītāmbarasuśobhitam",
+          "easy": "rukmiṇī-keli-saṃyuktaṃ pītāmbara-suśobhitam",
+          "words": [
+            {
+              "form": "rukmiṇīkelisaṃyuktam",
+              "parts": [
+                "rukmiṇī",
+                "keli",
+                "saṃyuktam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "joined with Rukmiṇī in play",
+              "confidence": "high"
+            },
+            {
+              "form": "pītāmbarasuśobhitam",
+              "parts": [
+                "pīta",
+                "ambara",
+                "suśobhitam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "shining in yellow clothes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "avāptatulasīgandhaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "avāpta-tulasī-gandhaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "avāptatulasīgandham",
+              "parts": [
+                "avāpta",
+                "tulasī",
+                "gandham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has taken on the scent of tulasī",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. He joins Rukmiṇī in play, he shines in yellow silk, and he carries the scent of tulasī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gopikānāṃ kucadvandvakuṅkumāṅkitavakṣasam",
+          "easy": "gopikānāṃ kuca-dvandva-kuṅkumāṅ-kita-vakṣasam",
+          "words": [
+            {
+              "form": "gopikānām",
+              "parts": [
+                "gopikānām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the cowherd women",
+              "confidence": "high"
+            },
+            {
+              "form": "kucadvandvakuṅkumāṅkitavakṣasam",
+              "parts": [
+                "kuca",
+                "dvandva",
+                "kuṅkuma",
+                "aṅkita",
+                "vakṣasam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "whose chest is marked with saffron from their breasts",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīniketaṃ maheṣvāsaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "śrīniketaṃ maheṣvāsaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "śrīniketam",
+              "parts": [
+                "śrī",
+                "niketam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the home of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "maheṣvāsam",
+              "parts": [
+                "mahā",
+                "iṣvāsam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + i becomes e"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "with a great bow",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. His chest is marked with saffron from the breasts of the cowherd women. He is the home of Lakṣmī, and he carries a great bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śrīvatsāṅkaṃ mahoraskaṃ vanamālāvirājitam",
+          "easy": "śrīvatsāṅkaṃ mahoraskaṃ vana-mālā-virājitam",
+          "words": [
+            {
+              "form": "śrīvatsāṅkam",
+              "parts": [
+                "śrīvatsa",
+                "aṅkam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "marked with the Śrīvatsa",
+              "confidence": "high"
+            },
+            {
+              "form": "mahoraskam",
+              "parts": [
+                "mahā",
+                "uraskam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "broad-chested",
+              "confidence": "high"
+            },
+            {
+              "form": "vanamālāvirājitam",
+              "parts": [
+                "vana",
+                "mālā",
+                "virājitam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "shining with a garland of forest flowers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śaṅkhacakradharaṃ devaṃ kṛṣṇaṃ vande jagadgurum",
+          "easy": "śaṅkha-cakra-dharaṃ devaṃ kṛṣṇaṃ vande jagad-gurum",
+          "words": [
+            {
+              "form": "śaṅkhacakradharam",
+              "parts": [
+                "śaṅkha",
+                "cakra",
+                "dharam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "holding the conch and the wheel",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇam",
+              "parts": [
+                "kṛṣṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadgurum",
+              "parts": [
+                "jagat",
+                "gurum"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the teacher of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Kṛṣṇa, the teacher of the world. The Śrīvatsa mark is on his broad chest. He shines with a garland of forest flowers, and he holds the conch and the wheel.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "krishnashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kṛṣṇāṣṭakamidaṃ puṇyaṃ prātarutthāya yaḥ paṭhet",
+          "easy": "kṛṣṇāṣṭaka-midaṃ puṇyaṃ prāta-rutthāya yaḥ paṭhet",
+          "words": [
+            {
+              "form": "kṛṣṇāṣṭakam",
+              "parts": [
+                "kṛṣṇa",
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high",
+              "note": "This word is missing in the source, which leaves the line two syllables short. It is the usual wording."
+            },
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "koṭijanmakṛtaṃ pāpaṃ smaraṇena vinaśyati",
+          "easy": "koṭi-janma-kṛtaṃ pāpaṃ smaraṇena vinaśyati",
+          "words": [
+            {
+              "form": "koṭijanmakṛtam",
+              "parts": [
+                "koṭi",
+                "janma",
+                "kṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "done in a crore of births",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "sin",
+              "confidence": "high"
+            },
+            {
+              "form": "smaraṇena",
+              "parts": [
+                "smaraṇena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "by remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "vinaśyati",
+              "parts": [
+                "vinaśyati"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is destroyed",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever rises in the morning and recites these eight holy verses to Kṛṣṇa loses, by remembering them, the sins of a crore of births.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

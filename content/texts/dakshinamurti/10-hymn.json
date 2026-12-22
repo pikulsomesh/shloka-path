@@ -1,0 +1,3226 @@
+{
+  "section": "hymn",
+  "title": "Dakṣiṇāmūrti Stotram",
+  "verses": [
+    {
+      "id": "dakshinamurti-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "viśvaṃ darpaṇadṛśyamānanagarītulyaṃ nijāntargatam",
+          "easy": "viśvaṃ darpaṇa-dṛśyamāna-nagarī-tulyaṃ nijān-targatam",
+          "words": [
+            {
+              "form": "viśvam",
+              "parts": [
+                "viśvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all this",
+              "confidence": "high"
+            },
+            {
+              "form": "darpaṇadṛśyamānanagarītulyam",
+              "parts": [
+                "darpaṇa",
+                "dṛśyamāna",
+                "nagarī",
+                "tulyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "like a city seen in a mirror",
+              "confidence": "high"
+            },
+            {
+              "form": "nijāntargatam",
+              "parts": [
+                "nija",
+                "antargatam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "lying within oneself",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paśyannātmani māyayā bahirivodbhūtaṃ yathā nidrayā",
+          "easy": "paśyan-nātmani māyayā bahiri-vodbhūtaṃ yathā nidrayā",
+          "words": [
+            {
+              "form": "paśyan",
+              "parts": [
+                "paśyan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "seeing",
+              "confidence": "high"
+            },
+            {
+              "form": "ātmani",
+              "parts": [
+                "ātmani"
+              ],
+              "at": [
+                0
+              ],
+              "join": "n doubles between a short vowel and ā",
+              "meaning": "in the Self",
+              "confidence": "high"
+            },
+            {
+              "form": "māyayā",
+              "parts": [
+                "māyayā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "through Māyā",
+              "confidence": "high"
+            },
+            {
+              "form": "bahiḥ",
+              "parts": [
+                "bahiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "outside",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "as if",
+              "confidence": "high"
+            },
+            {
+              "form": "udbhūtam",
+              "parts": [
+                "udbhūtam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + u becomes o",
+              "meaning": "come up",
+              "confidence": "high"
+            },
+            {
+              "form": "yathā",
+              "parts": [
+                "yathā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "as",
+              "confidence": "high"
+            },
+            {
+              "form": "nidrayā",
+              "parts": [
+                "nidrayā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "through sleep",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ sākṣātkurute prabodhasamaye svātmānamevādvayam",
+          "easy": "yaḥ sākṣāt-kurute prabodha-samaye svātmāna-mevādvayam",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "sākṣātkurute",
+              "parts": [
+                "sākṣāt",
+                "kurute"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sees face to face",
+              "confidence": "high"
+            },
+            {
+              "form": "prabodhasamaye",
+              "parts": [
+                "prabodha",
+                "samaye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "at the time of waking",
+              "confidence": "high"
+            },
+            {
+              "form": "svātmānam",
+              "parts": [
+                "sva",
+                "ātmānam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "his own Self",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "advayam",
+              "parts": [
+                "advayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "without a second",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "All this is like a city seen in a mirror. It lies within oneself, yet through Māyā one sees it as if it had come up outside, as in sleep. At the time of waking he sees face to face his own Self alone, one without a second. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "bījasyāntarivāṅkuro jagadidaṃ prāṅnirvikalpaṃ punaḥ",
+          "easy": "bījasyānta-rivāṅkuro jagadidaṃ prāṅ-nirvikalpaṃ punaḥ",
+          "words": [
+            {
+              "form": "bījasya",
+              "parts": [
+                "bījasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of a seed",
+              "confidence": "high"
+            },
+            {
+              "form": "antar",
+              "parts": [
+                "antar"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "inside",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "aṅkuraḥ",
+              "parts": [
+                "aṅkuraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "the sprout",
+              "confidence": "high"
+            },
+            {
+              "form": "jagat",
+              "parts": [
+                "jagat"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "world",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before i becomes d",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "prāk",
+              "parts": [
+                "prāk"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "before",
+              "confidence": "high"
+            },
+            {
+              "form": "nirvikalpam",
+              "parts": [
+                "nirvikalpam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "k before n becomes ṅ",
+              "meaning": "without divisions",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": [
+                "punaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "then again",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māyākalpitadeśakālakalanāvaicitryacitrīkṛtam",
+          "easy": "māyā-kalpita-deśa-kāla-kalanā-vaicitrya-citrīkṛtam",
+          "words": [
+            {
+              "form": "māyākalpitadeśakālakalanāvaicitryacitrīkṛtam",
+              "parts": [
+                "māyā",
+                "kalpita",
+                "deśa",
+                "kāla",
+                "kalanā",
+                "vaicitrya",
+                "citrīkṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "painted in the many colours of place and time shaped by Māyā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māyāvīva vijṛmbhayatyapi mahāyogīva yaḥ svecchayā",
+          "easy": "māyāvīva vijṛmbhayat-yapi mahā-yogīva yaḥ svecchayā",
+          "words": [
+            {
+              "form": "māyāvī",
+              "parts": [
+                "māyāvī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a magician",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "vijṛmbhayati",
+              "parts": [
+                "vijṛmbhayati"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "spreads out",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāyogī",
+              "parts": [
+                "mahā",
+                "yogī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a great yogi",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": [
+                "iva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "svecchayā",
+              "parts": [
+                "sva",
+                "icchayā"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "by his own will",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the beginning this world was without divisions, like the sprout inside a seed. Then Māyā shaped place and time and painted it in many colours. Like a magician, or like a great yogi, he spreads it out by his own will. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "yasyaiva sphuraṇaṃ sadātmakamasatkalpārthagaṃ bhāsate",
+          "easy": "yasyaiva sphuraṇaṃ sadātmaka-masat-kalpārtha-gaṃ bhāsate",
+          "words": [
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "sphuraṇam",
+              "parts": [
+                "sphuraṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "shining",
+              "confidence": "high"
+            },
+            {
+              "form": "sadātmakam",
+              "parts": [
+                "sat",
+                "ātmakam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "which is real",
+              "confidence": "high"
+            },
+            {
+              "form": "asatkalpārthagam",
+              "parts": [
+                "asat",
+                "kalpa",
+                "artha",
+                "gam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "going into things as good as unreal",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāsate",
+              "parts": [
+                "bhāsate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "appears",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sākṣāttattvamasīti vedavacasā yo bodhayatyāśritān",
+          "easy": "sākṣāttat-tvamasīti veda-vacasā yo bodhayat-yāśritān",
+          "words": [
+            {
+              "form": "sākṣāt",
+              "parts": [
+                "sākṣāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "directly",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": [
+                "asi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "are",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "vedavacasā",
+              "parts": [
+                "veda",
+                "vacasā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the Veda's words",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "bodhayati",
+              "parts": [
+                "bodhayati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before b becomes o",
+              "meaning": "wakes",
+              "confidence": "high"
+            },
+            {
+              "form": "āśritān",
+              "parts": [
+                "āśritān"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + ā becomes yā",
+              "meaning": "those who come to him",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yatsākṣātkaraṇādbhavenna punarāvṛttirbhavāmbhonidhau",
+          "easy": "yatsākṣāt-karaṇād-bhavenna puna-rāvṛttir-bhavām-bhonidhau",
+          "words": [
+            {
+              "form": "yatsākṣātkaraṇāt",
+              "parts": [
+                "yat",
+                "sākṣātkaraṇāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from seeing whom face to face",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before bh becomes d",
+              "meaning": "there may be",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "punarāvṛttiḥ",
+              "parts": [
+                "punaḥ",
+                "āvṛttiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before ā becomes r"
+              ],
+              "meaning": "a coming back",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavāmbhonidhau",
+              "parts": [
+                "bhava",
+                "ambhonidhau"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "in the sea of existence",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His shining alone, which is real, appears as things that are as good as unreal. With the Veda's words \"you are that\" he himself wakes those who come to him. From seeing him face to face there is no more coming back into the sea of existence. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "nānācchidraghaṭodarasthitamahādīpaprabhābhāsvaram",
+          "easy": "nānāc-chidra-ghaṭodara-sthita-mahā-dīpa-prabhā-bhāsvaram",
+          "words": [
+            {
+              "form": "nānācchidraghaṭodarasthitamahādīpaprabhābhāsvaram",
+              "parts": [
+                "nānā",
+                "chidra",
+                "ghaṭa",
+                "udara",
+                "sthita",
+                "mahā",
+                "dīpa",
+                "prabhā",
+                "bhāsvaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ch may become cch after a long vowel too",
+                "a + u becomes o"
+              ],
+              "meaning": "bright like the light of a great lamp inside a pot with many holes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jñānaṃ yasya tu cakṣurādikaraṇadvārā bahiḥ spandate",
+          "easy": "jñānaṃ yasya tu cakṣurādi-karaṇa-dvārā bahiḥ spandate",
+          "words": [
+            {
+              "form": "jñānam",
+              "parts": [
+                "jñānam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "knowing",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "cakṣurādikaraṇadvārā",
+              "parts": [
+                "cakṣuḥ",
+                "ādi",
+                "karaṇa",
+                "dvārā"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ḥ before ā becomes r"
+              ],
+              "meaning": "through the eye and the other senses",
+              "confidence": "high"
+            },
+            {
+              "form": "bahiḥ",
+              "parts": [
+                "bahiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "outside",
+              "confidence": "high"
+            },
+            {
+              "form": "spandate",
+              "parts": [
+                "spandate"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "streams",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jānāmīti tameva bhāntamanubhātyetatsamastaṃ jagat",
+          "easy": "jānāmīti tameva bhāntama-nubhātyetat-samastaṃ jagat",
+          "words": [
+            {
+              "form": "jānāmi",
+              "parts": [
+                "jānāmi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I know",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāntam",
+              "parts": [
+                "bhāntam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "shining",
+              "confidence": "high"
+            },
+            {
+              "form": "anubhāti",
+              "parts": [
+                "anubhāti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "shines after",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "samastam",
+              "parts": [
+                "samastam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "jagat",
+              "parts": [
+                "jagat"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His knowing is bright like the light of a great lamp inside a pot with many holes, and it streams out through the eye and the other senses. As he shines in \"I know\", all this world shines after him. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "dehaṃ prāṇamapīndriyāṇyapi calāṃ buddhiṃ ca śūnyaṃ viduḥ",
+          "easy": "dehaṃ prāṇama-pīndriyāṇ-yapi calāṃ buddhiṃ ca śūnyaṃ viduḥ",
+          "words": [
+            {
+              "form": "deham",
+              "parts": [
+                "deham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the body",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇam",
+              "parts": [
+                "prāṇam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the breath",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "indriyāṇi",
+              "parts": [
+                "indriyāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "the senses",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "calām",
+              "parts": [
+                "calām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "restless",
+              "confidence": "high"
+            },
+            {
+              "form": "buddhim",
+              "parts": [
+                "buddhim"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śūnyam",
+              "parts": [
+                "śūnyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "emptiness",
+              "confidence": "high"
+            },
+            {
+              "form": "viduḥ",
+              "parts": [
+                "viduḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "they take for",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "strībālāndhajaḍopamāstvahamiti bhrāntā bhṛśaṃ vādinaḥ",
+          "easy": "strī-bālāndha-jaḍopamās-tvahamiti bhrāntā bhṛśaṃ vādinaḥ",
+          "words": [
+            {
+              "form": "strībālāndhajaḍopamāḥ",
+              "parts": [
+                "strī",
+                "bāla",
+                "andha",
+                "jaḍa",
+                "upamāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + u becomes o"
+              ],
+              "meaning": "like women, children, the blind and the dull",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "join": "u + a becomes va",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "bhrāntāḥ",
+              "parts": [
+                "bhrāntāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "confused",
+              "confidence": "high"
+            },
+            {
+              "form": "bhṛśam",
+              "parts": [
+                "bhṛśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before bh",
+              "meaning": "deeply",
+              "confidence": "high"
+            },
+            {
+              "form": "vādinaḥ",
+              "parts": [
+                "vādinaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "talkers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māyāśaktivilāsakalpitamahāvyāmohasaṃhāriṇe",
+          "easy": "māyā-śakti-vilāsa-kalpita-mahā-vyāmoha-saṃhāriṇe",
+          "words": [
+            {
+              "form": "māyāśaktivilāsakalpitamahāvyāmohasaṃhāriṇe",
+              "parts": [
+                "māyā",
+                "śakti",
+                "vilāsa",
+                "kalpita",
+                "mahā",
+                "vyāmoha",
+                "saṃhāriṇe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who takes away the great delusion made by the play of Māyā's power",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Some take the body for \"I\", or the breath, the senses, the restless mind, or emptiness. They are like women, children, the blind and the dull, deeply confused, and they talk much. He takes away the great delusion made by the play of Māyā's power. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "rāhugrastadivākarendusadṛśo māyāsamācchādanāt",
+          "easy": "rāhu-grasta-divāka-rendu-sadṛśo māyā-samāc-chādanāt",
+          "words": [
+            {
+              "form": "rāhugrastadivākarendusadṛśaḥ",
+              "parts": [
+                "rāhu",
+                "grasta",
+                "divākara",
+                "indu",
+                "sadṛśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "like the sun or moon seized by Rāhu",
+              "confidence": "high"
+            },
+            {
+              "form": "māyāsamācchādanāt",
+              "parts": [
+                "māyā",
+                "samācchādanāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "because Māyā covers him",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sanmātraḥ karaṇopasaṃharaṇato yo’bhūtsuṣuptaḥ pumān",
+          "easy": "sanmātraḥ karaṇo-pasaṃha-raṇato yo’bhūt-suṣuptaḥ pumān",
+          "words": [
+            {
+              "form": "sanmātraḥ",
+              "parts": [
+                "sat",
+                "mātraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "pure being",
+              "confidence": "high"
+            },
+            {
+              "form": "karaṇopasaṃharaṇataḥ",
+              "parts": [
+                "karaṇa",
+                "upasaṃharaṇataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "from the drawing in of the senses",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "abhūt",
+              "parts": [
+                "abhūt"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "was",
+              "confidence": "high"
+            },
+            {
+              "form": "suṣuptaḥ",
+              "parts": [
+                "suṣuptaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in deep sleep",
+              "confidence": "high"
+            },
+            {
+              "form": "pumān",
+              "parts": [
+                "pumān"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prāgasvāpsamiti prabodhasamaye yaḥ pratyabhijñāyate",
+          "easy": "prāgasvāpsa-miti prabodha-samaye yaḥ pratyabhij-ñāyate",
+          "words": [
+            {
+              "form": "prāk",
+              "parts": [
+                "prāk"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "before",
+              "confidence": "high"
+            },
+            {
+              "form": "asvāpsam",
+              "parts": [
+                "asvāpsam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "k before a becomes g",
+              "meaning": "I slept",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "prabodhasamaye",
+              "parts": [
+                "prabodha",
+                "samaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "at the time of waking",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "pratyabhijñāyate",
+              "parts": [
+                "pratyabhijñāyate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is recognised",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Like the sun or the moon seized by Rāhu, he is covered by Māyā. When the senses are drawn in, he is in deep sleep and is pure being. On waking he recognises, \"I slept before\". To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "bālyādiṣvapi jāgradādiṣu tathā sarvāsvavasthāsvapi",
+          "easy": "bālyā-diṣvapi jāgra-dādiṣu tathā sarvāsva-vasthāsvapi",
+          "words": [
+            {
+              "form": "bālyādiṣu",
+              "parts": [
+                "bālya",
+                "ādiṣu"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "in childhood and the other ages",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "u + a becomes va",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "jāgradādiṣu",
+              "parts": [
+                "jāgrat",
+                "ādiṣu"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "in waking and the other states",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "likewise",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvāsu",
+              "parts": [
+                "sarvāsu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in all",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthāsu",
+              "parts": [
+                "avasthāsu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "u + a becomes va",
+              "meaning": "states",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                3
+              ],
+              "join": "u + a becomes va",
+              "meaning": "also",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vyāvṛttāsvanuvartamānamahamityantaḥ sphurantaṃ sadā",
+          "easy": "vyāvṛttāsva-nuvarta-mānamaha-mityantaḥ sphurantaṃ sadā",
+          "words": [
+            {
+              "form": "vyāvṛttāsu",
+              "parts": [
+                "vyāvṛttāsu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which come and go",
+              "confidence": "high"
+            },
+            {
+              "form": "anuvartamānam",
+              "parts": [
+                "anuvartamānam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "u + a becomes va",
+              "meaning": "going on",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "antaḥ",
+              "parts": [
+                "antaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "within",
+              "confidence": "high"
+            },
+            {
+              "form": "sphurantam",
+              "parts": [
+                "sphurantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "shining",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svātmānaṃ prakaṭīkaroti bhajatāṃ yo mudrayā bhadrayā",
+          "easy": "svātmānaṃ prakaṭī-karoti bhajatāṃ yo mudrayā bhadrayā",
+          "words": [
+            {
+              "form": "svātmānam",
+              "parts": [
+                "sva",
+                "ātmānam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "his own Self",
+              "confidence": "high"
+            },
+            {
+              "form": "prakaṭīkaroti",
+              "parts": [
+                "prakaṭīkaroti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "shows",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajatām",
+              "parts": [
+                "bhajatām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to those who worship",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "mudrayā",
+              "parts": [
+                "mudrayā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "with the hand sign",
+              "confidence": "high"
+            },
+            {
+              "form": "bhadrayā",
+              "parts": [
+                "bhadrayā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "blessed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In childhood and the other ages, in waking and the other states, all of which come and go, he goes on, always shining within as \"I\". With the blessed hand sign he shows his own Self to those who worship him. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "viśvaṃ paśyati kāryakāraṇatayā svasvāmisambandhataḥ",
+          "easy": "viśvaṃ paśyati kārya-kāra-ṇatayā svasvāmi-sambandhataḥ",
+          "words": [
+            {
+              "form": "viśvam",
+              "parts": [
+                "viśvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all this",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyati",
+              "parts": [
+                "paśyati"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "sees",
+              "confidence": "high"
+            },
+            {
+              "form": "kāryakāraṇatayā",
+              "parts": [
+                "kārya",
+                "kāraṇatayā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "as effect and cause",
+              "confidence": "high"
+            },
+            {
+              "form": "svasvāmisambandhataḥ",
+              "parts": [
+                "sva",
+                "svāmi",
+                "sambandhataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by the tie of servant and master",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śiṣyācāryatayā tathaiva pitṛputrādyātmanā bhedataḥ",
+          "easy": "śiṣyā-cāryatayā tathaiva pitṛ-putrādyāt-manā bhedataḥ",
+          "words": [
+            {
+              "form": "śiṣyācāryatayā",
+              "parts": [
+                "śiṣya",
+                "ācāryatayā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "as pupil and teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "likewise",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "pitṛputrādyātmanā",
+              "parts": [
+                "pitṛ",
+                "putra",
+                "ādi",
+                "ātmanā"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "i + ā becomes yā"
+              ],
+              "meaning": "as father, son and so on",
+              "confidence": "high"
+            },
+            {
+              "form": "bhedataḥ",
+              "parts": [
+                "bhedataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by division",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svapne jāgrati vā ya eṣa puruṣo māyāparibhrāmitaḥ",
+          "easy": "svapne jāgrati vā ya eṣa puruṣo māyā-paribhrā-mitaḥ",
+          "words": [
+            {
+              "form": "svapne",
+              "parts": [
+                "svapne"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in dream",
+              "confidence": "high"
+            },
+            {
+              "form": "jāgrati",
+              "parts": [
+                "jāgrati"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in waking",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣaḥ",
+              "parts": [
+                "eṣaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣaḥ",
+              "parts": [
+                "puruṣaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ drops before p",
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "māyāparibhrāmitaḥ",
+              "parts": [
+                "māyā",
+                "paribhrāmitaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "made to wander by Māyā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A person sees all this divided into effect and cause, servant and master, pupil and teacher, father and son and so on. In dream or in waking Māyā makes this person wander. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "bhūrambhāṃsyanalo’nilo’mbaramaharnātho himāṃśuḥ pumān",
+          "easy": "bhūram-bhāṃsyanalo-’nilo’mbara-mahar-nātho himāṃśuḥ pumān",
+          "words": [
+            {
+              "form": "bhūḥ",
+              "parts": [
+                "bhūḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "earth",
+              "confidence": "high"
+            },
+            {
+              "form": "ambhāṃsi",
+              "parts": [
+                "ambhāṃsi"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "waters",
+              "confidence": "high"
+            },
+            {
+              "form": "analaḥ",
+              "parts": [
+                "analaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "fire",
+              "confidence": "high"
+            },
+            {
+              "form": "anilaḥ",
+              "parts": [
+                "anilaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "air",
+              "confidence": "high"
+            },
+            {
+              "form": "ambaram",
+              "parts": [
+                "ambaram"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "sky",
+              "confidence": "high"
+            },
+            {
+              "form": "aharnāthaḥ",
+              "parts": [
+                "ahar",
+                "nāthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lord of day, the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "himāṃśuḥ",
+              "parts": [
+                "hima",
+                "aṃśuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "the cool-rayed moon",
+              "confidence": "high"
+            },
+            {
+              "form": "pumān",
+              "parts": [
+                "pumān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the soul",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ityābhāti carācarātmakamidaṃ yasyaiva mūrtyaṣṭakam",
+          "easy": "ityābhāti carāca-rātmaka-midaṃ yasyaiva mūrtyaṣṭakam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "ābhāti",
+              "parts": [
+                "ābhāti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + ā becomes yā",
+              "meaning": "appears",
+              "confidence": "high"
+            },
+            {
+              "form": "carācarātmakam",
+              "parts": [
+                "cara",
+                "acara",
+                "ātmakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "made of moving and unmoving things",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "mūrtyaṣṭakam",
+              "parts": [
+                "mūrti",
+                "aṣṭakam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "eightfold form",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nānyatkiñcana vidyate vimṛśatāṃ yasmātparasmādvibhoḥ",
+          "easy": "nānyat-kiñcana vidyate vimṛśatāṃ yasmāt-parasmād-vibhoḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "anyat",
+              "parts": [
+                "anyat"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "other",
+              "confidence": "high"
+            },
+            {
+              "form": "kiñcana",
+              "parts": [
+                "kiñcana"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "anything",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyate",
+              "parts": [
+                "vidyate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "exists",
+              "confidence": "high"
+            },
+            {
+              "form": "vimṛśatām",
+              "parts": [
+                "vimṛśatām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "for those who look closely",
+              "confidence": "high"
+            },
+            {
+              "form": "yasmāt",
+              "parts": [
+                "yasmāt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "than whom",
+              "confidence": "high"
+            },
+            {
+              "form": "parasmāt",
+              "parts": [
+                "parasmāt"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhoḥ",
+              "parts": [
+                "vibhoḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before v becomes d",
+              "meaning": "the all-pervading",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai śrīgurumūrtaye nama idaṃ śrīdakṣiṇāmūrtaye",
+          "easy": "tasmai śrīguru-mūrtaye nama idaṃ śrī-dakṣiṇā-mūrtaye",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurumūrtaye",
+              "parts": [
+                "śrī",
+                "guru",
+                "mūrtaye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdakṣiṇāmūrtaye",
+              "parts": [
+                "śrī",
+                "dakṣiṇāmūrtaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to Śrī Dakṣiṇāmūrti",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Earth, water, fire, air, sky, the lord of day, the cool-rayed moon and the soul: this world of moving and unmoving things appears as his eightfold form. For those who look closely nothing else exists beyond him, the highest and all-pervading. To him whose form is the teacher, to Śrī Dakṣiṇāmūrti, this bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "dakshinamurti-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "sarvātmatvamiti sphuṭīkṛtamidaṃ yasmādamuṣmiṃstave",
+          "easy": "sarvātmatva-miti sphuṭīkṛta-midaṃ yasmā-damuṣmiṃ-stave",
+          "words": [
+            {
+              "form": "sarvātmatvam",
+              "parts": [
+                "sarva",
+                "ātmatvam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "that the Self is all",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "sphuṭīkṛtam",
+              "parts": [
+                "sphuṭīkṛtam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "made clear",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "yasmāt",
+              "parts": [
+                "yasmāt"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "because",
+              "confidence": "high"
+            },
+            {
+              "form": "amuṣmin",
+              "parts": [
+                "amuṣmin"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before a becomes d",
+              "meaning": "in this",
+              "confidence": "high"
+            },
+            {
+              "form": "stave",
+              "parts": [
+                "stave"
+              ],
+              "at": [
+                2
+              ],
+              "join": "n before st becomes ṃ here (irregular)",
+              "meaning": "hymn",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tenāsya śravaṇāttadarthamananāddhyānācca saṅkīrtanāt",
+          "easy": "tenāsya śravaṇāt-tadartha-mananād-dhyānācca saṅkīrtanāt",
+          "words": [
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "therefore",
+              "confidence": "high"
+            },
+            {
+              "form": "asya",
+              "parts": [
+                "asya"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "of this",
+              "confidence": "high"
+            },
+            {
+              "form": "śravaṇāt",
+              "parts": [
+                "śravaṇāt"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "from hearing",
+              "confidence": "high"
+            },
+            {
+              "form": "tadarthamananāt",
+              "parts": [
+                "tat",
+                "artha",
+                "mananāt"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "from thinking about its meaning",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyānāt",
+              "parts": [
+                "dhyānāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before dh becomes d",
+              "meaning": "from meditating",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before c becomes c",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "saṅkīrtanāt",
+              "parts": [
+                "saṅkīrtanāt"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "from singing",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvātmatvamahāvibhūtisahitaṃ syādīśvaratvaṃ svataḥ",
+          "easy": "sarvātmatva-mahā-vibhūti-sahitaṃ syādī-śvaratvaṃ svataḥ",
+          "words": [
+            {
+              "form": "sarvātmatvamahāvibhūtisahitam",
+              "parts": [
+                "sarva",
+                "ātmatva",
+                "mahā",
+                "vibhūti",
+                "sahitam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "with the great glory of being the Self of all",
+              "confidence": "high"
+            },
+            {
+              "form": "syāt",
+              "parts": [
+                "syāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "may be",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaratvam",
+              "parts": [
+                "īśvaratvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before ī becomes d",
+              "meaning": "lordship",
+              "confidence": "high"
+            },
+            {
+              "form": "svataḥ",
+              "parts": [
+                "svataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of itself",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sidhyettatpunaraṣṭadhā pariṇataṃ caiśvaryamavyāhatam",
+          "easy": "sidhyettat-puna-raṣṭadhā pariṇataṃ caiśvarya-mavyāhatam",
+          "words": [
+            {
+              "form": "sidhyet",
+              "parts": [
+                "sidhyet"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "may be gained",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": [
+                "punaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭadhā",
+              "parts": [
+                "aṣṭadhā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "in eight forms",
+              "confidence": "high"
+            },
+            {
+              "form": "pariṇatam",
+              "parts": [
+                "pariṇatam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "turned",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "aiśvaryam",
+              "parts": [
+                "aiśvaryam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + ai becomes ai",
+              "meaning": "lordship",
+              "confidence": "high"
+            },
+            {
+              "form": "avyāhatam",
+              "parts": [
+                "avyāhatam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "unhindered",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Because this hymn makes it clear that the Self is all, hearing it, thinking about its meaning, meditating on it and singing it bring lordship of itself, with the great glory of being the Self of all. And lordship that nothing can hinder, in its eight forms, is gained as well.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

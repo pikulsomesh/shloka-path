@@ -3,13 +3,13 @@
 //   node tools/labels.ts todo hi > todo.tsv     what is missing: the English, and where it is used
 //   node tools/labels.ts add hi done.tsv        puts translations in, and drops those whose English is gone
 // Columns of the second file: the English, the translation.
+import type { BookInfo } from '../content/books.types.ts'
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
 import { MESSAGES } from '../app/coach/messages.ts'
 import { lessons as lettersLessons } from '../app/learn-script/lessons.ts'
 import { sentencesOf, withoutLastNumber, withoutNumbers } from '../app/books/notes.ts'
-import type { BookInfo } from '../content/books.types.ts'
 import { courses } from '../app/learn-script/scripts.ts'
 import { scripts } from '../app/lib/scripts.ts'
 import { languages as meaningLanguages } from '../app/meanings/languages.ts'
@@ -56,6 +56,7 @@ export function englishLabels(): Map<string, string> {
     add(`${folder}/text.json`, [json<{ title: string }>(`${folder}/text.json`).title])
     for (const file of readdirSync(folder).filter((name) => name !== 'text.json' && !name.endsWith('.data.json'))) add(folder, [json<{ title: string }>(`${folder}/${file}`).title])
   }
+  add('content/library.json', Object.values(json<Record<string, { about?: string }>>('content/library.json')).map(({ about }) => about))
   // Other Sanskrit names are written in the reader's letters, so nobody has to translate them: app/books/words.ts.
   for (const book of readdirSync('content/books', { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(({ name }) => name).sort()) {
     const place = `content/books/${book}/book.json`

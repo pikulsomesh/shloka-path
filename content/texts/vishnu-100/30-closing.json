@@ -1,0 +1,172 @@
+{
+  "section": "closing",
+  "title": "After the 100 names of Viṣṇu",
+  "verses": [
+    {
+      "id": "vishnu-100-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vyāsena kathitaṃ pūrvaṃ sarvapāpapraṇāśanam",
+          "easy": "vyāsena kathitaṃ pūrvaṃ sarva-pāpa-praṇāśanam",
+          "words": [
+            {
+              "form": "vyāsena",
+              "parts": [
+                "vyāsena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by Vyāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "kathitam",
+              "parts": [
+                "kathitam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "told",
+              "confidence": "high"
+            },
+            {
+              "form": "pūrvam",
+              "parts": [
+                "pūrvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "long ago",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvapāpapraṇāśanam",
+              "parts": [
+                "sarva",
+                "pāpa",
+                "praṇāśanam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "ending all wrongs",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ paṭhet prātar utthāya sa bhaved vaiṣṇavo naraḥ",
+          "easy": "yaḥ paṭhet prātar utthāya sa bhaved vaiṣṇavo naraḥ",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                5
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "becomes",
+              "confidence": "high"
+            },
+            {
+              "form": "vaiṣṇavaḥ",
+              "parts": [
+                "vaiṣṇavaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "t before v becomes d",
+              "meaning": "devoted to Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                7
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "person",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Vyāsa told it long ago, and it ends all wrongs. Whoever recites it after rising in the morning becomes a devotee of Viṣṇu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

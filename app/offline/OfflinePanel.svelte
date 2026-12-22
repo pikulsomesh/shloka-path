@@ -14,6 +14,7 @@
   const clips = $derived(works?.flatMap((work) => work.clips) ?? [])
 
   const notSaved = $derived(t('The app and its text are not saved yet. Stay connected for a moment, or reload the page.'))
+  const mostSaved = $derived(t`${9999} of ${clipCount(9999)} saved on this device.`)
   let app = $state<'checking' | 'saved' | 'not-saved' | 'unsupported'>('checking')
   let kept = $state<Kept>()
   let refused = $state(false)
@@ -157,7 +158,7 @@
   {:else}
     {#if !saving}
       <!-- The line and the button keep their place while the clips are counted, so that nothing below them moves. -->
-      <p>{works && saved ? `${saved.size} of ${clipCount(clips.length)} saved on this device.` : 'Counting the saved clips…'}</p>
+      <p class="app" data-longest={mostSaved}><span>{works && saved ? `${saved.size} of ${clipCount(clips.length)} saved on this device.` : 'Counting the saved clips…'}</span></p>
     {/if}
     {#if saving}
       <progress max={wanted.length} value={done} aria-label="Saving audio"></progress>

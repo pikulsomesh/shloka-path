@@ -1,0 +1,1374 @@
+{
+  "section": "hymn",
+  "title": "Saṅkaṭanāśana Gaṇeśa Stotram",
+  "verses": [
+    {
+      "id": "sankata-nashana-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam",
+          "easy": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam",
+          "words": [
+            {
+              "form": "praṇamya",
+              "parts": [
+                "praṇamya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having bowed",
+              "confidence": "high"
+            },
+            {
+              "form": "śirasā",
+              "parts": [
+                "śirasā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the head",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the god",
+              "confidence": "high"
+            },
+            {
+              "form": "gaurīputram",
+              "parts": [
+                "gaurī",
+                "putram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "son of Gaurī",
+              "confidence": "high"
+            },
+            {
+              "form": "vināyakam",
+              "parts": [
+                "vināyakam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Vināyaka, a name of Gaṇeśa",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaktāvāsaṃ smarennityamāyuḥkāmārthasiddhaye",
+          "easy": "bhaktāvāsaṃ smaren-nityamāyuḥ-kāmārtha-siddhaye",
+          "words": [
+            {
+              "form": "bhaktāvāsam",
+              "parts": [
+                "bhakta",
+                "āvāsam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who lives in his devotees",
+              "confidence": "high"
+            },
+            {
+              "form": "smaret",
+              "parts": [
+                "smaret"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "one should remember",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "āyuḥkāmārthasiddhaye",
+              "parts": [
+                "āyuḥ",
+                "kāma",
+                "artha",
+                "siddhaye"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to gain long life, wishes and wealth",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "bhaktyā vyāsaḥ smarennityamāyuḥkāmārthasiddhaye",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "\"with devotion, Vyāsa should remember him always\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Nārada said: Having bowed the head to the god Vināyaka, son of Gaurī, who lives in his devotees, one should always remember him for the sake of long life, wishes and wealth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "speaker": {
+        "printed": "nārada uvāca",
+        "easy": "nārada uvāca",
+        "words": [
+          {
+            "form": "nāradaḥ",
+            "parts": [
+              "nāradaḥ"
+            ],
+            "at": [
+              0
+            ],
+            "meaning": "Nārada",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": [
+              "uvāca"
+            ],
+            "at": [
+              1
+            ],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sankata-nashana-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
+          "easy": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
+          "words": [
+            {
+              "form": "prathamam",
+              "parts": [
+                "prathamam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "first",
+              "confidence": "high"
+            },
+            {
+              "form": "vakratuṇḍam",
+              "parts": [
+                "vakra",
+                "tuṇḍam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the one with the curved trunk",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ekadantam",
+              "parts": [
+                "eka",
+                "dantam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a and e stay apart, because of the pause",
+              "meaning": "the one with a single tusk",
+              "confidence": "high",
+              "note": "The a of ca and the e of eka stay apart here, because the pause falls between them."
+            },
+            {
+              "form": "dvitīyakam",
+              "parts": [
+                "dvitīyakam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "second",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
+          "easy": "tṛtīyaṃ kṛṣṇa-piṅgākṣaṃ gajavaktraṃ caturthakam",
+          "words": [
+            {
+              "form": "tṛtīyam",
+              "parts": [
+                "tṛtīyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "third",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇapiṅgākṣam",
+              "parts": [
+                "kṛṣṇa",
+                "piṅga",
+                "akṣam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the one with dark, tawny eyes",
+              "confidence": "medium",
+              "note": "Kṛṣṇa, \"dark\", and piṅga, \"tawny\", can both describe the eyes, or the first can stand by itself: \"dark, with tawny eyes\"."
+            },
+            {
+              "form": "gajavaktram",
+              "parts": [
+                "gaja",
+                "vaktram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the elephant-faced",
+              "confidence": "high"
+            },
+            {
+              "form": "caturthakam",
+              "parts": [
+                "caturthakam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "fourth",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The first name is Vakratuṇḍa, of the curved trunk. The second is Ekadanta, of the single tusk. The third is Kṛṣṇapiṅgākṣa, with dark, tawny eyes. The fourth is Gajavaktra, the elephant-faced.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭameva ca",
+          "easy": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭa-meva ca",
+          "words": [
+            {
+              "form": "lambodaram",
+              "parts": [
+                "lamba",
+                "udaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the one with the big belly",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcamam",
+              "parts": [
+                "pañcamam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "fifth",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ṣaṣṭham",
+              "parts": [
+                "ṣaṣṭham"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "sixth",
+              "confidence": "high"
+            },
+            {
+              "form": "vikaṭam",
+              "parts": [
+                "vikaṭam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the huge, unusual one",
+              "confidence": "medium",
+              "note": "Vikaṭa can mean huge, strange or fearsome. The sense here is a choice."
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
+          "easy": "saptamaṃ vighna-rājendraṃ dhūmravarṇaṃ tathāṣṭamam",
+          "words": [
+            {
+              "form": "saptamam",
+              "parts": [
+                "saptamam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "seventh",
+              "confidence": "high"
+            },
+            {
+              "form": "vighnarājendram",
+              "parts": [
+                "vighna",
+                "rāja",
+                "indram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the great king of obstacles",
+              "confidence": "high"
+            },
+            {
+              "form": "dhūmravarṇam",
+              "parts": [
+                "dhūmra",
+                "varṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "the smoke-coloured",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "likewise",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭamam",
+              "parts": [
+                "aṣṭamam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "eighth",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "saptamaṃ vighnarājaṃ ca dhūmravarṇaṃ tathāṣṭamam",
+              "source": "Bṛhatstotraratnākara, both printed books",
+              "note": "\"the king of obstacles\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The fifth is Lambodara, of the big belly. The sixth is Vikaṭa, the huge one. The seventh is Vighnarājendra, great king of obstacles. The eighth is Dhūmravarṇa, the smoke-coloured.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
+          "easy": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
+          "words": [
+            {
+              "form": "navamam",
+              "parts": [
+                "navamam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ninth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhālacandram",
+              "parts": [
+                "bhāla",
+                "candram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the one with the moon on his forehead",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "daśamam",
+              "parts": [
+                "daśamam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "tenth",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vināyakam",
+              "parts": [
+                "vināyakam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the leader",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
+          "easy": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
+          "words": [
+            {
+              "form": "ekādaśam",
+              "parts": [
+                "ekādaśam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "eleventh",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇapatim",
+              "parts": [
+                "gaṇa",
+                "patim"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
+            },
+            {
+              "form": "dvādaśam",
+              "parts": [
+                "dvādaśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "twelfth",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "gajānanam",
+              "parts": [
+                "gaja",
+                "ānanam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the elephant-faced",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The ninth is Bhālacandra, with the moon on his forehead. The tenth is Vināyaka, the leader. The eleventh is Gaṇapati, lord of the hosts. The twelfth is Gajānana, the elephant-faced.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dvādaśaitāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ",
+          "easy": "dvādaśai-tāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ",
+          "words": [
+            {
+              "form": "dvādaśa",
+              "parts": [
+                "dvādaśa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "twelve",
+              "confidence": "high"
+            },
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmāni",
+              "parts": [
+                "nāmāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "names",
+              "confidence": "high"
+            },
+            {
+              "form": "trisandhyam",
+              "parts": [
+                "tri",
+                "sandhyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "at the three joints of the day: dawn, noon and dusk",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before n becomes n",
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na ca vighnabhayaṃ tasya sarvasiddhikaraṃ prabho",
+          "easy": "na ca vighnabhayaṃ tasya sarva-siddhi-karaṃ prabho",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vighnabhayam",
+              "parts": [
+                "vighna",
+                "bhayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "fear of obstacles",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "for that person",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasiddhikaram",
+              "parts": [
+                "sarva",
+                "siddhi",
+                "karam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "bringing every success",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "O lord",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "na ca vighnabhayaṃ tasya sarvasiddhikaraḥ prabhuḥ",
+              "source": "Sanskrit Wikisource, revision 37846",
+              "note": "\"The lord brings that person every success.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites these twelve names at the three joints of the day has no fear of obstacles. Lord, it brings every success.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vidyārthī labhate vidyāṃ dhanārthī labhate dhanam",
+          "easy": "vidyārthī labhate vidyāṃ dhanārthī labhate dhanam",
+          "words": [
+            {
+              "form": "vidyārthī",
+              "parts": [
+                "vidyā",
+                "arthī"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "one who seeks knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyām",
+              "parts": [
+                "vidyām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanārthī",
+              "parts": [
+                "dhana",
+                "arthī"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "one who seeks wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanam",
+              "parts": [
+                "dhanam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "wealth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "putrārthī labhate putrānmokṣārthī labhate gatim",
+          "easy": "putrārthī labhate putrān-mokṣārthī labhate gatim",
+          "words": [
+            {
+              "form": "putrārthī",
+              "parts": [
+                "putra",
+                "arthī"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "one who seeks children",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "putrān",
+              "parts": [
+                "putrān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "children, literally \"sons\"",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣārthī",
+              "parts": [
+                "mokṣa",
+                "arthī"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "one who seeks freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "gatim",
+              "parts": [
+                "gatim"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the way",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who seeks knowledge gains knowledge. One who seeks wealth gains wealth. One who seeks children gains children. One who seeks freedom gains the way there.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "japedgaṇapatistotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet",
+          "easy": "japed-gaṇa-pati-stotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet",
+          "words": [
+            {
+              "form": "japet",
+              "parts": [
+                "japet"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one should repeat",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇapatistotram",
+              "parts": [
+                "gaṇa",
+                "pati",
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before g becomes d",
+              "meaning": "the hymn to Gaṇapati",
+              "confidence": "high"
+            },
+            {
+              "form": "ṣaḍbhiḥ",
+              "parts": [
+                "ṣaḍbhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ṣ becomes ṃ",
+              "meaning": "in six",
+              "confidence": "high"
+            },
+            {
+              "form": "māsaiḥ",
+              "parts": [
+                "māsaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "months",
+              "confidence": "high"
+            },
+            {
+              "form": "phalam",
+              "parts": [
+                "phalam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "labhet",
+              "parts": [
+                "labhet"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "one would gain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+          "easy": "saṃvat-sareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+          "words": [
+            {
+              "form": "saṃvatsareṇa",
+              "parts": [
+                "saṃvatsareṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in a year",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhim",
+              "parts": [
+                "siddhim"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "success",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "atra",
+              "parts": [
+                "atra"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃśayaḥ",
+              "parts": [
+                "saṃśayaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "doubt",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One should repeat this hymn to Gaṇapati. In six months it bears fruit, and in a year one gains success. There is no doubt of this.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "sankata-nashana-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "aṣṭabhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet",
+          "easy": "aṣṭabhyo brāhma-ṇebhyaśca likhitvā yaḥ samarpayet",
+          "words": [
+            {
+              "form": "aṣṭabhyaḥ",
+              "parts": [
+                "aṣṭabhyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to eight",
+              "confidence": "high"
+            },
+            {
+              "form": "brāhmaṇebhyaḥ",
+              "parts": [
+                "brāhmaṇebhyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before b becomes o",
+              "meaning": "brahmins",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "likhitvā",
+              "parts": [
+                "likhitvā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having written",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "samarpayet",
+              "parts": [
+                "samarpayet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "would give",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "aṣṭebhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet",
+              "source": "Sanskrit Wikisource, revision 37846",
+              "note": "Another spelling of \"to eight\"."
+            }
+          ]
+        },
+        {
+          "printed": "tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
+          "easy": "tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
+          "words": [
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that person's",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyā",
+              "parts": [
+                "vidyā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "would be",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvā",
+              "parts": [
+                "sarvā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśasya",
+              "parts": [
+                "gaṇa",
+                "īśasya"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "of Gaṇeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "prasādataḥ",
+              "parts": [
+                "prasādataḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "by the grace",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever writes it out and gives it to eight brahmins gains all knowledge, by the grace of Gaṇeśa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

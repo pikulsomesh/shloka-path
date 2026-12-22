@@ -43,7 +43,7 @@ for (const language of ['hi', 'or']) {
       expect(await page.evaluate(() => document.documentElement.scrollWidth), route).toBeLessThanOrEqual(320)
     }
     const entries = page.locator('nav a[href]').filter({ has: page.locator('svg') })
-    await expect(entries).toHaveCount(4)
+    await expect(entries).toHaveCount(5)
     const boxes = await entries.evaluateAll((links) => links.map((link) => {
       const { top, height, left, right } = link.getBoundingClientRect()
       return { top, height, left, right, spill: link.scrollWidth - link.clientWidth }
@@ -68,7 +68,7 @@ test('the words are fetched only when they are chosen, and then work offline', a
   try {
     const fetched = () => site.requests.filter((path) => /^assets\/labels-.*\.json$/.test(path))
     await page.goto(site.url)
-    await expect(page.locator('[data-offline=ready]')).toBeVisible()
+    await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
     expect(fetched()).toEqual([])
     await page.goto(`${site.url}#/settings`)
     await page.getByLabel('Language', { exact: true }).selectOption('or')

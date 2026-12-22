@@ -1,0 +1,950 @@
+{
+  "section": "yuddha",
+  "title": "Yuddhakāṇḍa",
+  "verses": [
+    {
+      "id": "nama-ramayanam-yuddha-1",
+      "section": "yuddha",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "rāvaṇanidhanaprasthita rāma vānarasainyasamāvṛta rāma",
+          "easy": "rāvaṇa-nidhana-prasthita rāma vānara-sainya-samāvṛta rāma",
+          "words": [
+            {
+              "form": "rāvaṇanidhanaprasthita",
+              "parts": [
+                "rāvaṇa",
+                "nidhana",
+                "prasthita"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who set out to kill Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "vānarasainyasamāvṛta",
+              "parts": [
+                "vānara",
+                "sainya",
+                "samāvṛta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "surrounded by the army of monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śoṣitaśaradhīśārthita rāma vibhīṣaṇābhayadāyaka rāma",
+          "easy": "śoṣita-śaradhī-śārthita rāma vibhīṣaṇā-bhaya-dāyaka rāma",
+          "words": [
+            {
+              "form": "śoṣitaśaradhīśārthita",
+              "parts": [
+                "śoṣita",
+                "śaradhi",
+                "īśa",
+                "arthita"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + ī becomes ī",
+                "a + a becomes ā"
+              ],
+              "meaning": "begged by the lord of the sea, whom he was drying up",
+              "confidence": "medium",
+              "note": "The copy is misprinted here. This is the reading that fits the story of Rāma and the ocean."
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhīṣaṇābhayadāyaka",
+              "parts": [
+                "vibhīṣaṇa",
+                "abhaya",
+                "dāyaka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who gave Vibhīṣaṇa safety",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who set out to kill Rāvaṇa. O Rāma, surrounded by the army of monkeys. O Rāma, begged by the lord of the sea, whom he was drying up. O Rāma, who gave Vibhīṣaṇa safety.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-2",
+      "section": "yuddha",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "parvatasetunibandhaka rāma kumbhakarṇaśiraśchedana rāma",
+          "easy": "parvata-setu-nibandhaka rāma kumbhakarṇa-śiraś-chedana rāma",
+          "words": [
+            {
+              "form": "parvatasetunibandhaka",
+              "parts": [
+                "parvata",
+                "setu",
+                "nibandhaka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who built the bridge of mountains",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kumbhakarṇaśiraśchedana",
+              "parts": [
+                "kumbhakarṇa",
+                "śiraḥ",
+                "chedana"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ḥ before ch becomes ś"
+              ],
+              "meaning": "who cut off Kumbhakarṇa's head",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rākṣasasaṅghavimardaka rāma ahimahirāvaṇacāraṇa rāma",
+          "easy": "rākṣasa-saṅgha-vimardaka rāma ahimahi-rāvaṇa-cāraṇa rāma",
+          "words": [
+            {
+              "form": "rākṣasasaṅghavimardaka",
+              "parts": [
+                "rākṣasa",
+                "saṅgha",
+                "vimardaka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who crushed the hosts of demons",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "ahimahirāvaṇacāraṇa",
+              "parts": [
+                "ahi",
+                "mahi",
+                "rāvaṇa",
+                "cāraṇa"
+              ],
+              "at": [
+                2
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "who dealt with Ahirāvaṇa and Mahirāvaṇa",
+              "confidence": "low",
+              "note": "This name is unclear. Ahirāvaṇa and Mahirāvaṇa are demons of later stories, not of Vālmīki's Rāmāyaṇa."
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who built the bridge of mountains. O Rāma, who cut off Kumbhakarṇa's head. O Rāma, who crushed the hosts of demons. O Rāma, who dealt with Ahirāvaṇa and Mahirāvaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-3",
+      "section": "yuddha",
+      "number": 3,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "saṃhṛtadaśamukharāvaṇa rāma vidhibhavamukhasurasaṃstuta rāma",
+          "easy": "saṃhṛta-daśamukha-rāvaṇa rāma vidhi-bhava-mukha-sura-saṃstuta rāma",
+          "words": [
+            {
+              "form": "saṃhṛtadaśamukharāvaṇa",
+              "parts": [
+                "saṃhṛta",
+                "daśa",
+                "mukha",
+                "rāvaṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who killed the ten-faced Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhibhavamukhasurasaṃstuta",
+              "parts": [
+                "vidhi",
+                "bhava",
+                "mukha",
+                "sura",
+                "saṃstuta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "praised by Brahmā, Śiva and the other gods",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "khasthitadaśarathavīkṣita rāma sītādarśanamodita rāma",
+          "easy": "khasthita-daśaratha-vīkṣita rāma sītā-darśana-modita rāma",
+          "words": [
+            {
+              "form": "khasthitadaśarathavīkṣita",
+              "parts": [
+                "kha",
+                "sthita",
+                "daśaratha",
+                "vīkṣita"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "seen by Daśaratha, who stood in the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sītādarśanamodita",
+              "parts": [
+                "sītā",
+                "darśana",
+                "modita"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "gladdened by the sight of Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who killed the ten-faced Rāvaṇa. O Rāma, praised by Brahmā, Śiva and the other gods. O Rāma, seen by Daśaratha, who stood in the sky. O Rāma, gladdened by the sight of Sītā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-4",
+      "section": "yuddha",
+      "number": 4,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "abhiṣiktavibhīṣaṇanuta rāma puṣpakayānārohaṇa rāma",
+          "easy": "abhiṣikta-vibhīṣaṇa-nuta rāma puṣpaka-yānā-rohaṇa rāma",
+          "words": [
+            {
+              "form": "abhiṣiktavibhīṣaṇanuta",
+              "parts": [
+                "abhiṣikta",
+                "vibhīṣaṇa",
+                "nuta"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "praised by the crowned Vibhīṣaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "puṣpakayānārohaṇa",
+              "parts": [
+                "puṣpaka",
+                "yāna",
+                "ārohaṇa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who mounted the flying chariot Puṣpaka",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bharadvājādiniṣevaṇa rāma bharataprāṇapriyakara rāma",
+          "easy": "bhara-dvājādi-niṣevaṇa rāma bharata-prāṇa-priyakara rāma",
+          "words": [
+            {
+              "form": "bharadvājādiniṣevaṇa",
+              "parts": [
+                "bharadvāja",
+                "ādi",
+                "niṣevaṇa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who waited on Bharadvāja and others",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "bharataprāṇapriyakara",
+              "parts": [
+                "bharata",
+                "prāṇa",
+                "priya",
+                "kara"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who gladdened Bharata's life",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, praised by the crowned Vibhīṣaṇa. O Rāma, who mounted the flying chariot Puṣpaka. O Rāma, who waited on Bharadvāja and others. O Rāma, who gladdened Bharata's life.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-5",
+      "section": "yuddha",
+      "number": 5,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "sāketapurībhūṣaṇa rāma sakalasvīyasamānata rāma",
+          "easy": "sāketa-purī-bhūṣaṇa rāma sakala-svīya-samānata rāma",
+          "words": [
+            {
+              "form": "sāketapurībhūṣaṇa",
+              "parts": [
+                "sāketa",
+                "purī",
+                "bhūṣaṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ornament of the city of Sāketa, Ayodhyā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalasvīyasamānata",
+              "parts": [
+                "sakala",
+                "svīya",
+                "samānata"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to whom all his own people bowed",
+              "confidence": "medium",
+              "note": "The copy has \"samānasa\". \"samānata\" is the likely word, because the two letters look alike."
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ratnalasatpīṭhāsthita rāma paṭṭābhiṣekālaṅkṛta rāma",
+          "easy": "ratna-lasat-pīṭhāsthita rāma paṭṭā-bhiṣekā-laṅkṛta rāma",
+          "words": [
+            {
+              "form": "ratnalasatpīṭhāsthita",
+              "parts": [
+                "ratna",
+                "lasat",
+                "pīṭha",
+                "āsthita"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "seated on a throne bright with jewels",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭṭābhiṣekālaṅkṛta",
+              "parts": [
+                "paṭṭa",
+                "abhiṣeka",
+                "alaṅkṛta"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "adorned at the coronation",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, ornament of the city of Sāketa, Ayodhyā. O Rāma, to whom all his own people bowed. O Rāma, seated on a throne bright with jewels. O Rāma, adorned at the coronation.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-6",
+      "section": "yuddha",
+      "number": 6,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "pārthivakulasammānita rāma vibhīṣaṇārpitaraṅgaka rāma",
+          "easy": "pārthiva-kula-sammānita rāma vibhīṣa-ṇārpita-raṅgaka rāma",
+          "words": [
+            {
+              "form": "pārthivakulasammānita",
+              "parts": [
+                "pārthiva",
+                "kula",
+                "sammānita"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "honoured by the families of kings",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhīṣaṇārpitaraṅgaka",
+              "parts": [
+                "vibhīṣaṇa",
+                "arpita",
+                "raṅgaka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who gave the image of Raṅga to Vibhīṣaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kīśakulānugrahakara rāma sakalajīvasaṃrakṣaka rāma",
+          "easy": "kīśa-kulā-nugraha-kara rāma sakala-jīva-saṃrakṣaka rāma",
+          "words": [
+            {
+              "form": "kīśakulānugrahakara",
+              "parts": [
+                "kīśa",
+                "kula",
+                "anugraha",
+                "kara"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "kind to the tribe of monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalajīvasaṃrakṣaka",
+              "parts": [
+                "sakala",
+                "jīva",
+                "saṃrakṣaka"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "protector of all living things",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, honoured by the families of kings. O Rāma, who gave the image of Raṅga to Vibhīṣaṇa. O Rāma, kind to the tribe of monkeys. O Rāma, protector of all living things.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-yuddha-7",
+      "section": "yuddha",
+      "number": 7,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "samastalokoddhāraka rāma",
+          "easy": "samasta-lokod-dhāraka rāma",
+          "words": [
+            {
+              "form": "samastalokoddhāraka",
+              "parts": [
+                "samasta",
+                "loka",
+                "uddhāraka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "who lifts up all the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": [
+                "rājā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "king",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "sītā",
+              "parts": [
+                "sītā"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, who lifts up all the worlds. Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

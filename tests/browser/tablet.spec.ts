@@ -156,20 +156,25 @@ test('a place noted before the browser reports the new size is not taken for whe
   await expect(page.locator('#vsn-names-40')).toBeInViewport()
 })
 
-test('somebody who starts scrolling before the letters have arrived is not taken back to the top', async ({ page }) => {
-  await page.route('**/*.woff2', async (route) => {
-    await new Promise((done) => setTimeout(done, 1500))
-    await route.continue()
+for (const anchoring of ['auto', 'none']) {
+  // Safari has no scroll anchoring before version 27.
+  test(`somebody who starts scrolling before the letters have arrived stays there (overflow-anchor: ${anchoring})`, async ({ page }) => {
+    await page.addInitScript((value) => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('overflow-anchor', value)), anchoring)
+    await page.route('**/*.woff2', async (route) => {
+      await new Promise((done) => setTimeout(done, 1500))
+      await route.continue()
+    })
+    await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await page.keyboard.press('ArrowRight')
+    await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+    await page.evaluate(() => document.fonts.ready.then(() => {}))
+    await expect(page.locator('.place')).toContainText('Verse 40')
   })
-  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
-  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.keyboard.press('ArrowRight')
-  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
-  await page.evaluate(() => document.fonts.ready.then(() => {}))
-  await expect(page.locator('.place')).toContainText('Verse 40')
-})
+}
 
 test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {
+  test.slow() // Sixty presses took 21 to 25 seconds in Safari's engine on GitHub, close to the limit of 30.
   await open(page, 'read/vsn-names-1', upright[2])
   await page.locator('#vsn-names-1 .word').first().focus()
   for (let i = 0; i < 60; i++) {
@@ -204,4 +209,27 @@ test('the closing mark of a verse never stands alone on a row', async ({ page })
       }).map((mark) => mark.closest('article')!.id))
     expect(alone, `${width}`).toEqual([])
   }
+})
+
+test('letters that arrive between a scroll and the news of it do not change the verse', async ({ page }) => {
+  // Safari has no scroll anchoring before version 27.
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('overflow-anchor', 'none')))
+  let arrive = () => {}
+  const arrived = new Promise<void>((done) => (arrive = done))
+  await page.route('**/*.woff2', async (route) => {
+    await arrived
+    await route.continue()
+  })
+  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+  await expect(page.locator('#vsn-names-40')).toBeAttached()
+  await page.keyboard.press('ArrowRight')
+  setTimeout(arrive, 100)
+  // The page is busy while the letters come, so it hears of them and of the scroll at the same time.
+  await page.locator('#vsn-names-40').evaluate((verse) => {
+    verse.scrollIntoView()
+    const end = performance.now() + 600
+    while (performance.now() < end);
+  })
+  await page.evaluate(() => document.fonts.ready.then(() => {}))
+  await expect(page.locator('.place')).toContainText('Verse 40')
 })

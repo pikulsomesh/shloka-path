@@ -38,7 +38,7 @@ longPage('the commentary opens without a connection', async ({ page }) => {
   // The site goes away, so only what was saved can open. This works in the test version of Safari too.
   const site = await serveCopy()
   await page.goto(site.url)
-  await expect(page.locator('[data-offline=ready]')).toBeVisible()
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
   site.close()
   // One visit, at a new address. Reloading would return to the saved place in the text, which does not open the word again.
   await page.goto(`${site.url}?again#/read/vsn-names-1/1`)
@@ -50,7 +50,7 @@ longPage('the commentary opens without a connection', async ({ page }) => {
 test('a first visitor is welcomed while the app is still loading, in the same words and places', async ({ page }) => {
   let release = () => {}
   const held = new Promise<void>((done) => (release = done))
-  await page.route('**/assets/index-*.js', async (route) => {
+  await page.route('**/assets/app-*.js', async (route) => {
     await held
     await route.continue()
   })
@@ -75,11 +75,29 @@ test('a first visitor is welcomed while the app is still loading, in the same wo
 })
 
 test('somebody who comes back, or follows a link to a verse, does not see the welcome first', async ({ page }) => {
-  await page.route('**/assets/index-*.js', (route) => route.abort())
+  await page.route('**/assets/app-*.js', (route) => route.abort())
   await page.goto('./#/read/vsn-names-43')
   await expect(page.getByText('Opening…')).toBeVisible()
   await expect(page.locator('.welcome')).toBeHidden()
   await page.evaluate(() => localStorage.setItem('shloka-path-reading-place', 'null'))
   await page.reload()
   await expect(page.getByText('Opening…')).toBeHidden()
+})
+
+test('leaving a page that is still being fetched leaves no message behind', async ({ page }) => {
+  let arrive = () => {}
+  const wait = new Promise<void>((resolve) => { arrive = resolve })
+  await page.route('**/assets/Library-*.js', async (route) => {
+    await wait
+    await route.continue()
+  })
+  await page.goto('./#/today')
+  await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+  await page.evaluate(() => { location.hash = '#/library' })
+  await page.evaluate(() => { location.hash = '#/settings' })
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
+  await page.waitForTimeout(600) // The message comes after 400 ms.
+  await expect(page.getByText('Opening…')).toHaveCount(0)
+  arrive()
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
 })

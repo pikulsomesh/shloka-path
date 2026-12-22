@@ -16,16 +16,19 @@ export interface Text extends TextInfo {
   name: string
   /** Every verse in reading order. */
   verses: Verse[]
+  /** Long enough to be read one chapter at a time. Its files are named <nn>-chapter.json. */
+  byChapter: boolean
 }
 
 const infos = import.meta.glob<TextInfo>('../../content/texts/*/text.json', { eager: true, import: 'default' })
-const parts = import.meta.glob<Part>(
-  ['../../content/texts/*/*.json', '!../../content/texts/*/text.json', '!../../content/texts/*/*.data.json', '!../../content/texts/*/*-chapter.json'],
-  { eager: true, import: 'default' },
-)
-
-const outlines = import.meta.glob<Outline>('../../content/texts/*/*-chapter.json', { eager: true, import: 'default', query: '?outline' })
-const chapters = import.meta.glob<Part>('../../content/texts/*/*-chapter.json', { import: 'default' })
+// The app opens on the Viṣṇu Sahasranāma, so that text comes with it. The others are fetched when they are read, however
+// many there are. See chapters.ts.
+const parts = import.meta.glob<Part>('../../content/texts/vsn/[0-9]*.json', { eager: true, import: 'default' })
+const outlines = import.meta.glob<Outline>(['../../content/texts/*/[0-9]*.json', '!../../content/texts/vsn/*'], { eager: true, import: 'default', query: '?outline' })
+// A text is fetched whole, as one file, but for the chapters of a long one.
+const whole = import.meta.glob<Record<string, Part>>(['../../content/texts/*/text.json', '!../../content/texts/vsn/*'], { import: 'default', query: '?parts' })
+const chapters = import.meta.glob<Part>('../../content/texts/*/[0-9]*-chapter.json', { import: 'default' })
+const fetchPart = async (folder: string, file: string): Promise<Part> => chapters[file]?.() ?? (await whole[`${folder}text.json`]!())[file.slice(folder.length)]!
 
 /** Every text, found from the files under content/texts. Titles are read each time, in the reader's language. */
 export const texts: Text[] = Object.entries(infos)
@@ -34,14 +37,19 @@ export const texts: Text[] = Object.entries(infos)
     const sections: Section[] = []
     for (const file of [...Object.keys(parts), ...Object.keys(outlines)].filter((name) => name.startsWith(folder)).sort()) {
       const outline = outlines[file]
-      const part = outline ? { ...outline, verses: versesOf(outline, chapters[file]!) } : parts[file]!
+      const part = outline ? { ...outline, verses: versesOf(outline, () => fetchPart(folder, file).then((part) => (linkNames(info.id, part.verses), part))) } : parts[file]!
       const last = sections.at(-1)
       if (last?.id === part.section) last.verses.push(...part.verses)
       else sections.push({ id: part.section, name: part.title, get title() { return t(part.title) }, verses: [...part.verses] })
     }
-    return { ...info, name: info.title, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
+    const byChapter = Object.keys(outlines).some((file) => file.startsWith(folder) && file.endsWith('-chapter.json'))
+    return { ...info, byChapter, name: info.title, get title() { return t(info.title) }, sections, verses: sections.flatMap((section) => section.verses) }
   })
   .sort((a, b) => a.order - b.order)
+
+/** The number of the song that starts with this verse. */
+export const songStarting = ({ verses }: Section, verse: Verse): number | undefined =>
+  verse.song !== verses[verses.indexOf(verse) - 1]?.song ? verse.song : undefined
 
 export const findText = (id: string | undefined): Text | undefined => texts.find((text) => text.id === id)
 
@@ -62,20 +70,22 @@ export const namesOf = (textId: string): Name[] => nameLists[nameFile(textId)] ?
 /** The names of the Viṣṇu Sahasranāma. */
 export const names = namesOf('vsn')
 
-// Each text numbers its names from 1, so a word is looked up in the names of its own text.
 const nameOfWord = new Map<Word, Name>()
 const textOfName = new Map<Name, string>()
-for (const text of texts) {
-  const list = namesOf(text.id)
-  if (list.length === 0) continue
-  for (const name of list) textOfName.set(name, text.id)
-  for (const verse of text.verses)
-    for (const line of verse.lines)
-      for (const word of line.words) {
+for (const { id } of texts) for (const name of namesOf(id)) textOfName.set(name, id)
+
+/** Each text numbers its names from 1, so a word is looked up in the names of its own text. */
+function linkNames(textId: string, verses: Verse[]): void {
+  const list = namesOf(textId)
+  if (list.length === 0) return
+  for (const { lines } of verses)
+    for (const { words } of lines)
+      for (const word of words) {
         const name = word.name && list[word.name - 1]
         if (name) nameOfWord.set(word, name)
       }
 }
+linkNames('vsn', findText('vsn')!.verses)
 
 export const nameOf = (word: Word): Name | undefined => nameOfWord.get(word)
 

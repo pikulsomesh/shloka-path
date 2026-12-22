@@ -1,3 +1,4 @@
+import { books } from '../books/list'
 import { about as festivals } from '../festivals/about'
 import { hasAbout, loadAbout } from '../about/about'
 import { t } from '../lib/labels'
@@ -5,7 +6,6 @@ import { names, texts, type Text } from '../lib/text'
 import { loadThemes, type Theme } from '../names/themes'
 import { lessons } from '../sounds/lessons'
 import { loadStories, type Story } from '../stories/stories'
-import { books } from '../books/list'
 import { sayName } from '../books/words'
 import { bookWords, pages, textWords } from './pages'
 import type { Place } from './find'
@@ -15,14 +15,14 @@ export interface Library {
   stories: Story[]
   themes: Theme[]
   /** The pages on the story behind a text. */
-  backgrounds: { text: Text; claims: string[] }[]
+  backgrounds: { text: Pick<Text, 'id' | 'title' | 'name'>; claims: string[] }[]
 }
 
 export async function loadLibrary(): Promise<Library> {
   const [{ stories }, { themes }, ...backgrounds] = await Promise.all([
     loadStories(),
     loadThemes(),
-    ...texts.filter(({ id }) => hasAbout(id)).map(async (text) => {
+    ...[...texts, ...books.filter(({ division }) => !division).map((book) => ({ ...book, name: book.title }))].filter(({ id }) => hasAbout(id)).map(async (text) => {
       const about = await loadAbout(text.id)!
       return { text, claims: [...about.text, ...about.later].flatMap(({ claims }) => claims.map((claim) => claim.text)) }
     }),
@@ -52,7 +52,7 @@ export function placesToFind(library?: Library): Place[] {
     })),
     ...books.map(({ id, division, title, about, href }): Place => {
       const words = bookWords[division ? `${id}/${division}` : id]
-      return { kind: t('Book'), kindWords: 'book, text', href, titles: [...new Set([sayName(title), title])], about: t(about), words: list(words) }
+      return { kind: t('Book'), kindWords: 'book, text', href, titles: [...new Set([sayName(title), title])], about: t(about), words: [id, ...list(words)] }
     }),
     ...pages.map(({ href, title, about, words }): Place => ({ ...page, href, titles: both(title), about: about && t(about), words: list(words) })),
     // The first part of a text opens where the text does.
@@ -69,7 +69,7 @@ export function placesToFind(library?: Library): Place[] {
       ...lesson, href: `#/sounds/${id}`, titles: [title], about, words: [], body: parts.flatMap((part) => [part.title ?? '', ...part.text, ...(part.list ?? [])]),
     })),
     ...(library?.stories ?? []).map((own): Place => ({
-      ...story, href: `#/stories/${own.id}`, titles: [own.title], words: own.names.map((n) => names[n - 1]!.roman), body: own.text,
+      ...story, href: `#/stories/${own.id}`, titles: [own.title], words: [own.id.replaceAll('-', ' '), ...own.names.map((n) => names[n - 1]!.roman)], body: own.text,
     })),
     ...(library?.backgrounds ?? []).map(({ text: own, claims }): Place => ({
       ...story, english: false, href: `#/about/${own.id}`, titles: [t`The story behind ${own.title}`, `The story behind ${own.name}`],

@@ -40,7 +40,7 @@ describe('a long book', () => {
     ['ramayan', '#/book/ramayana'], ['valmiki ramayana', '#/book/ramayana'], ['ramcharitmanas', '#/book/ramcharitmanas'], ['manas', '#/book/ramcharitmanas'], ['tulsidas', '#/book/hanuman-chalisa'],
     ['sundar kand', '#/book/ramcharitmanas/sundara'], ['sundara kanda', '#/book/ramayana/5'],
     ['chandi', '#/book/devi-mahatmyam'], ['durga saptashati', '#/book/devi-mahatmyam'], ['devi mahatmyam', '#/book/devi-mahatmyam'],
-    ['gita govinda', '#/book/gita-govinda'], ['gita govindam', '#/book/gita-govinda'], ['ashtapadi', '#/book/gita-govinda'], ['jayadeva', '#/book/gita-govinda'], ['dasavatara', '#/book/gita-govinda'],
+    ['gita govinda', '#/read/gita-govinda-1-1'], ['gita govindam', '#/read/gita-govinda-1-1'], ['ashtapadi', '#/read/gita-govinda-1-1'], ['jayadeva', '#/read/gita-govinda-1-1'], ['dasavatara', '#/read/gita-govinda-1-1'],
     ['odia bhagabata', '#/book/odia-bhagabata'], ['bhagabata', '#/book/odia-bhagabata'], ['ଭାଗବତ', '#/book/odia-bhagabata'], ['laxmi purana', '#/book/lakshmi-purana'], ['salabega', '#/book/salabega'], ['padma purana', '#/book/padma-purana'],
     ['mahabharat', '#/book/mahabharata'], ['srimad bhagavatam', '#/book/bhagavata'], ['bhagwat', '#/book/bhagavata'],
     ['purusha suktam', '#/book/purusha-suktam'], ['sri suktam', '#/book/sri-suktam'], ['rudram', '#/book/sri-rudram'], ['chamakam', '#/book/sri-rudram'],
@@ -57,6 +57,13 @@ describe('also in the list', () => {
     ['narasimha story', '#/stories/man-lion'], ['bridge', '#/stories/bridge'], ['hanuman', '#/stories/hanuman'], ['kaliya', '#/stories/kaliya'],
     ['ekadashi', '#/ekadashi-day'], ['fasting', '#/ekadashi-day'], ['gita 12 15', 'gita-12-15'], ['who wrote the gita', '#/about/gita'], ['gita story', '#/about/gita'], ['closing prayers', '#/read/apaduddharaka-rama-closing-1'],
   ])('%s', (query, href) => expect(results(query).slice(0, 5)).toContain(href))
+})
+
+test('what bears the name comes before what is only about it', () => {
+  const hanuman = results('hanuman')
+  expect(hanuman.indexOf('#/book/hanuman-chalisa')).toBeLessThan(hanuman.indexOf('#/book/ramayana'))
+  const krishna = results('krishna')
+  expect(krishna.indexOf('#/read/krishnashtakam-1')).toBeLessThan(krishna.indexOf('#/read/bhaja-govindam-1'))
 })
 
 test('a text and a number go to the verse', () => {
@@ -102,7 +109,7 @@ test('titles are found in the language of the menus and in English', async () =>
 })
 
 test('every page of the app can be found', () => {
-  // The first is hidden on purpose, 'print' is the older address of 'download', long books stand on the shelf, and the others open only with the id of a verse or a name.
+  // The first is hidden on purpose, 'print' is the older address of 'download', long books are found as books, and the others open only with the id of a verse or a name.
   const left = ['speech-test', 'print', 'book', 'verse', 'name', 'about', 'stories', 'prayers', 'names']
   const routes = readdirSync('app').map((folder) => `app/${folder}/plugin.ts`).filter((file) => existsSync(file))
     .flatMap((file) => [...readFileSync(file, 'utf8').matchAll(/route: '([\w-]+)'/g)].map(([, route]) => route!))

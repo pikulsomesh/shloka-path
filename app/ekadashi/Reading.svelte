@@ -15,7 +15,7 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
   import { cameFrom } from './came-from'
-  import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { CLOSING, PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
   import { t } from '../lib/labels'
 
@@ -23,7 +23,7 @@
 
   const from = cameFrom()
   const text = texts.find(({ id }) => id === 'vsn')!
-  const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
+  const closing = texts.filter(({ id }) => CLOSING.includes(id))
   const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
   const namesHere = new Set(text.verses.flatMap(({ lines }) => lines.flatMap(({ words }) => words.flatMap(({ name }) => name ?? [])))).size
 
@@ -47,12 +47,16 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
+  function lineBelowBar(): number {
+    const first = page.querySelector('article')
+    return first ? parseFloat(getComputedStyle(first).scrollMarginTop) + 24 : 0
+  }
+
   /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
       row below the bar, because a typeface that arrives late moves the lines by a few pixels. */
   function verseOnScreen(): string | null {
-    const all = articles()
-    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 24 : 0
-    return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
+    const line = lineBelowBar()
+    return articles().findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
   }
 
   function remember() {
@@ -61,7 +65,36 @@
     place = describe(verse)
   }
 
+  /** Where the reader has gone before the typefaces are here, and how far down the screen that verse stands. */
+  let early: { verse: HTMLElement; top: number } | undefined
+
+  /** How far down the page each verse stood at the last look, and how far the page was scrolled then. */
+  let stood: { verse: HTMLElement; top: number }[] = []
+  let scrolled = 0
+
+  /** Looks in every frame, after every scroll and at the arrival of every typeface. A typeface can arrive between a scroll
+      and the news of it, and by then another verse is on the screen than the one the reader went to. */
+  function look() {
+    if (ready || !page) return
+    const now = articles().map((verse) => ({ verse, top: verse.getBoundingClientRect().top + window.scrollY }))
+    if (window.scrollY !== scrolled) {
+      // A browser that keeps the verse in place by itself has scrolled for the new lines too, so there the new places count.
+      const anchored = getComputedStyle(document.documentElement).overflowAnchor === 'auto'
+      const line = window.scrollY + lineBelowBar()
+      const verse = (anchored ? now : stood).findLast(({ top }) => top <= line)
+      early = verse && { verse: verse.verse, top: verse.top - window.scrollY }
+    }
+    stood = now
+    scrolled = window.scrollY
+  }
+
+  function lookInEveryFrame() {
+    look()
+    if (!ready && page) requestAnimationFrame(lookInEveryFrame)
+  }
+
   function onscroll() {
+    look()
     if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
@@ -124,12 +157,18 @@
     const hands = new AbortController()
     for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
       window.addEventListener(type, () => (touched = true), { signal: hands.signal, passive: true })
+    lookInEveryFrame()
+    for (const face of document.fonts) face.loaded.then(look, () => {})
     document.fonts.ready.then(() =>
       requestAnimationFrame(async () => {
         hands.abort()
         const verse = saved && page && document.getElementById(saved)
         const moved = touched && window.scrollY > 0
-        if (moved) await tick()
+        if (moved) {
+          await tick()
+          // Safari does not keep the verse in place when the lines above it take another height.
+          if (early) await holdInView(early.verse, early.top)
+        }
         else if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
         if (!page) return

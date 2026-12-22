@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { findText } from '../lib/text'
+  import { noteBook } from '../library/opened.svelte'
   import { books } from './list'
   import { sayName } from './words'
   import { t } from '../lib/labels'
@@ -8,6 +10,12 @@
   /** A part that is offered by itself, when its own page is asked for. */
   const alone = $derived(books.find(({ id, division }) => id === rest[0] && division !== undefined && division === rest[1]))
   const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
+  $effect(() => {
+    // A long book that has become a text keeps its old address.
+    if (!book && findText(rest[0])) location.replace(`#/read/text/${rest[0]}`)
+    const open = alone ?? book
+    if (open) noteBook(`book/${open.id}${open.division ? `/${open.division}` : ''}`)
+  })
 </script>
 
 {#if !book}

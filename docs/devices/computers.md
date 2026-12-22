@@ -50,6 +50,18 @@ Everything can be reached without a mouse, and nothing appears only when the poi
 ### Sound
 The play, pause, stop and skip keys on the keyboard or on headphones control the chanting. The browser passes them on, and another program that plays sound may take them.
 
+### Chanting made on the computer
+Verses with no recording can be chanted by a voice that runs in the browser, after one download of about 315 MB. The code is in `app/device-voice`. It uses the graphics chip in Chrome and Edge, and the processor where the chip cannot be used. Safari and Firefox do not have it.
+
+Measured in Chromium on a Mac Mini M2 with 40 different runs:
+
+| Choice in Settings | Seconds of work for one second of chanting | Syllables that the listening program heard rightly |
+|---|---|---|
+| Best sound, the first choice | 2.2 | 338 of 348 |
+| Quicker | 0.7 | 309 of 348 |
+
+So "Best sound" waits between new verses on an M2, and "Quicker" keeps up. The next verses are made while one is playing, and a finished line is kept. 11 of the 29 extra mistakes of "Quicker" were in "jaya jaya jaya", which now always uses the whole recording. No person has compared the two. Windows and Linux are untried.
+
 ### The installed app
 It has its own window. Opening it again brings that window forward, in browsers that support [launch handlers](https://developer.mozilla.org/en-US/docs/Web/API/Launch_Handler_API). In other browsers a second window may open. The title bar follows Day or Night, also when that differs from the computer's own setting.
 

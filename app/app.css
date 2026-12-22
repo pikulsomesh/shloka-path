@@ -68,6 +68,9 @@ body {
 /* Keeps scrolled text from showing behind the clock where the app reaches the top edge of the screen. */
 body::before { content: ''; position: fixed; inset: 0 0 auto; z-index: 4; height: var(--above); background: var(--paper); }
 h1, h2, h3 { font-family: var(--verse); line-height: 1.2; margin: 0; text-wrap: balance; }
+/* The height of Gentium's small letters. The device's own typeface, shown until Gentium arrives, takes the same size, so a heading keeps its number of rows. */
+:root:not(:lang(hi), :lang(or)) :is(h1, h2, h3) { font-size-adjust: 0.454; }
+:root :is(h1, h2, h3):is(.sanskrit, :lang(sa)), :root :is(h1, h2, h3) :is(.sanskrit, :lang(sa)) { font-size-adjust: none; }
 h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem); letter-spacing: -0.01em; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
 p { margin: 0.6rem 0; max-width: 40rem; }
@@ -175,6 +178,7 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 .arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
 .arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
 .arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving .new { margin: 0 0 0.35rem; font-weight: 600; }
 .arriving [role='status'] { color: var(--muted); }
 
 /* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */

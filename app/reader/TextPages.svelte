@@ -2,6 +2,7 @@
   import { onMount, type Snippet } from 'svelte'
   import type { Meanings, Verse, Word } from '../../content/types'
   import { keepScreenOn } from '../ekadashi/wake-lock'
+  import { fetchVerses } from '../lib/chapters'
   import Choice from '../lib/Choice.svelte'
   import { t } from '../lib/labels'
   import { meaningsOf } from '../lib/meanings'
@@ -46,6 +47,16 @@
   })
   onMount(() => keepScreenOn(() => {}))
 
+  /** The chapters on both sides of a page are fetched before it is turned. Their arrival can change what fits on it. */
+  let arrived = $state(0)
+  let failed = $state(false)
+  function fetchAround(verse: Verse) {
+    failed = false
+    fetchVerses([verse.id])?.then(() => arrived++, () => (failed = true))
+    const i = text.verses.indexOf(verse)
+    fetchVerses(text.verses.slice(Math.max(0, i - 24), i + 48).map(({ id }) => id))?.then(() => arrived++, () => {})
+  }
+
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] }>()
   $effect(() => {
     const verse = name ? text.verses[start] : undefined
@@ -62,7 +73,9 @@
     if (from.number === undefined) return verses.length > 1 ? t`${section.title}, ${number(from)} of ${last}` : section.title
     const said = from === to || !same || to.number === undefined ? t`Verse ${from.number} of ${last}` : t`Verses ${from.number} to ${to.number} of ${last}`
     // The names are the main part of their text, and need no title.
-    return section.id === 'names' || text.sections.length === 1 ? said : `${section.title} · ${said}`
+    // A chapter's number is enough: with its name, the verse would not fit a phone.
+    const title = section.id.startsWith('chapter-') ? section.title.split(':')[0]! : section.title
+    return section.id === 'names' || text.sections.length === 1 ? said : `${title} · ${said}`
   }
 </script>
 
@@ -73,6 +86,7 @@
   {place}
   onturn={(verse) => {
     first = verse
+    fetchAround(verse)
     onturn(verse)
   }}
   {close}
@@ -80,12 +94,15 @@
   {notice}
   {finish}
   {after}
-  redraw={[longer, simple, view, isLoaded()]}
+  redraw={[longer, simple, view, isLoaded(), arrived]}
 >
   {#snippet choices()}
     <div class="view"><Choice label="View" bind:value={view} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} /></div>
   {/snippet}
   {#snippet item(verse, alone)}
+    {#if failed && !verse.lines[0]!.printed}
+      <p role="alert">This chapter could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
+    {/if}
     <PageVerse {verse} section={sections.get(verse.id)!} text={text.id} {view} {alone} {longer} {simple} onpick={(line, words) => (picked = { verse, line, words })} />
   {/snippet}
 </Pages>

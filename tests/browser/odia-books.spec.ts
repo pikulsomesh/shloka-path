@@ -41,3 +41,15 @@ test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) =
   await page.getByRole('link', { name: /Chapter 2/ }).click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
 })
+
+test('the long words of the Bhāgabata stay on a narrow phone', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or', menus: true })))
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('#/book/odia-bhagabata/1/1')
+  for (const block of [0, 1, 2, 3, 4, 5, 6, 7]) {
+    await expect(page.locator(`#block-${block}`)).toBeVisible()
+    await page.evaluate(() => document.fonts.ready)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), `page ${block + 1}`).toBeLessThanOrEqual(320)
+    await page.keyboard.press('ArrowRight')
+  }
+})

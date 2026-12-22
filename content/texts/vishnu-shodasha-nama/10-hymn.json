@@ -1,0 +1,748 @@
+{
+  "section": "hymn",
+  "title": "Viṣṇoḥ Ṣoḍaśanāma Stotram",
+  "verses": [
+    {
+      "id": "vishnu-shodasha-nama-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "auṣadhe cintayedviṣṇuṃ bhojane ca janārdanam",
+          "easy": "auṣadhe cintaye-dviṣṇuṃ bhojane ca janār-danam",
+          "words": [
+            {
+              "form": "auṣadhe",
+              "parts": [
+                "auṣadhe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in taking medicine",
+              "confidence": "high"
+            },
+            {
+              "form": "cintayet",
+              "parts": [
+                "cintayet"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one should think of",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇum",
+              "parts": [
+                "viṣṇum"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before v becomes d",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "bhojane",
+              "parts": [
+                "bhojane"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "in eating",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdanam",
+              "parts": [
+                "janārdanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Janārdana",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śayane padmanābhaṃ ca vivāhe ca prajāpatim",
+          "easy": "śayane padma-nābhaṃ ca vivāhe ca prajā-patim",
+          "words": [
+            {
+              "form": "śayane",
+              "parts": [
+                "śayane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in lying down",
+              "confidence": "high"
+            },
+            {
+              "form": "padmanābham",
+              "parts": [
+                "padma",
+                "nābham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Padmanābha, the lotus-navelled",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vivāhe",
+              "parts": [
+                "vivāhe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "at a wedding",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "prajāpatim",
+              "parts": [
+                "prajā",
+                "patim"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Prajāpati, lord of creatures",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Think of him as Viṣṇu when you take medicine, as Janārdana when you eat, as Padmanābha when you lie down, and as Prajāpati at a wedding.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shodasha-nama-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yuddhe cakradharaṃ devaṃ pravāse ca trivikramam",
+          "easy": "yuddhe cakra-dharaṃ devaṃ pravāse ca trivi-kramam",
+          "words": [
+            {
+              "form": "yuddhe",
+              "parts": [
+                "yuddhe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "cakradharam",
+              "parts": [
+                "cakra",
+                "dharam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bearer of the wheel",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
+            },
+            {
+              "form": "pravāse",
+              "parts": [
+                "pravāse"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "on a journey",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "trivikramam",
+              "parts": [
+                "tri",
+                "vikramam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Trivikrama, of the three strides",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nārāyaṇaṃ tanutyāge śrīdharaṃ priyasaṅgame",
+          "easy": "nārāyaṇaṃ tanu-tyāge śrīdharaṃ priya-saṅgame",
+          "words": [
+            {
+              "form": "nārāyaṇam",
+              "parts": [
+                "nārāyaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "tanutyāge",
+              "parts": [
+                "tanu",
+                "tyāge"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "in leaving the body",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīdharam",
+              "parts": [
+                "śrī",
+                "dharam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Śrīdhara, who bears Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "priyasaṅgame",
+              "parts": [
+                "priya",
+                "saṅgame"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in meeting a loved one",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Think of him as the bearer of the wheel in battle, as Trivikrama on a journey, as Nārāyaṇa when leaving the body, and as Śrīdhara when meeting a loved one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shodasha-nama-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "duḥsvapne smara govindaṃ saṅkaṭe madhusūdanam",
+          "easy": "duḥsvapne smara govindaṃ saṅkaṭe madhu-sūdanam",
+          "words": [
+            {
+              "form": "duḥsvapne",
+              "parts": [
+                "duḥsvapne"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in a bad dream",
+              "confidence": "high"
+            },
+            {
+              "form": "smara",
+              "parts": [
+                "smara"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "remember",
+              "confidence": "high"
+            },
+            {
+              "form": "govindam",
+              "parts": [
+                "govindam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            },
+            {
+              "form": "saṅkaṭe",
+              "parts": [
+                "saṅkaṭe"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "in trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "madhusūdanam",
+              "parts": [
+                "madhu",
+                "sūdanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Madhusūdana, slayer of Madhu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kānane nārasiṃhaṃ ca pāvake jalaśāyinam",
+          "easy": "kānane nāra-siṃhaṃ ca pāvake jala-śāyinam",
+          "words": [
+            {
+              "form": "kānane",
+              "parts": [
+                "kānane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the forest",
+              "confidence": "high"
+            },
+            {
+              "form": "nārasiṃham",
+              "parts": [
+                "nārasiṃham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Nārasiṃha, the man-lion",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pāvake",
+              "parts": [
+                "pāvake"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in fire",
+              "confidence": "high"
+            },
+            {
+              "form": "jalaśāyinam",
+              "parts": [
+                "jala",
+                "śāyinam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the one who rests on the waters",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Remember Govinda after a bad dream, Madhusūdana in trouble, Nārasiṃha in the forest, and the one who rests on the waters when there is fire.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shodasha-nama-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jalamadhye varāhaṃ ca parvate raghunandanam",
+          "easy": "jala-madhye varāhaṃ ca parvate raghu-nandanam",
+          "words": [
+            {
+              "form": "jalamadhye",
+              "parts": [
+                "jala",
+                "madhye"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the midst of water",
+              "confidence": "high"
+            },
+            {
+              "form": "varāham",
+              "parts": [
+                "varāham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the Boar",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "parvate",
+              "parts": [
+                "parvate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "on a mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunandanam",
+              "parts": [
+                "raghu",
+                "nandanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma, joy of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gamane vāmanaṃ caiva sarvakāryeṣu mādhavam",
+          "easy": "gamane vāmanaṃ caiva sarva-kāryeṣu mādhavam",
+          "words": [
+            {
+              "form": "gamane",
+              "parts": [
+                "gamane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "when walking",
+              "confidence": "high"
+            },
+            {
+              "form": "vāmanam",
+              "parts": [
+                "vāmanam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Vāmana",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvakāryeṣu",
+              "parts": [
+                "sarva",
+                "kāryeṣu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in all deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhavam",
+              "parts": [
+                "mādhavam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Mādhava",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Think of the Boar in the midst of water, of the joy of the Raghus on a mountain, of Vāmana when walking, and of Mādhava in all that you do.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shodasha-nama-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ṣoḍaśaitāni nāmāni prātarutthāya yaḥ paṭhet",
+          "easy": "ṣoḍaśai-tāni nāmāni prāta-rutthāya yaḥ paṭhet",
+          "words": [
+            {
+              "form": "ṣoḍaśa",
+              "parts": [
+                "ṣoḍaśa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "sixteen",
+              "confidence": "high"
+            },
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmāni",
+              "parts": [
+                "nāmāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "names",
+              "confidence": "high"
+            },
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvapāpavinirmukto viṣṇuloke mahīyate",
+          "easy": "sarva-pāpa-vinir-mukto viṣṇu-loke mahīyate",
+          "words": [
+            {
+              "form": "sarvapāpavinirmuktaḥ",
+              "parts": [
+                "sarva",
+                "pāpa",
+                "vinirmuktaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "freed from all sins",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuloke",
+              "parts": [
+                "viṣṇu",
+                "loke"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "in the world of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīyate",
+              "parts": [
+                "mahīyate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "is honoured",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever rises in the morning and recites these sixteen names is freed from all sins, and is honoured in the world of Viṣṇu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

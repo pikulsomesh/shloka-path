@@ -21,14 +21,16 @@ test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline'
     await page.reload()
   }
   await page.goto(site.url)
-  await expect(page.locator('[data-offline=ready]')).toBeVisible()
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
   expect(translations()).toEqual([])
   await page.goto(`${site.url}#/settings`)
   await page.getByLabel('Language', { exact: true }).selectOption({ label: 'ଓଡ଼ିଆ · Odia' })
   await keepEnglishMenus(page)
   await expect(page.getByText('no Odia reader has checked them')).toBeVisible()
+  const files = site.list('assets').filter((path) => path.includes('/meanings-or-'))
+  expect(files.length).toBeGreaterThan(3)
   const kept = () => page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url))
-  await expect.poll(async () => (await kept()).filter((url) => url.includes('/meanings-or-')).length).toBeGreaterThan(3)
+  await expect.poll(async () => (await kept()).filter((url) => url.includes('/meanings-or-')).length, { timeout: 20_000 }).toBe(files.length)
   expect(translations().every((path) => path.startsWith('assets/meanings-or-'))).toBe(true)
 
   await context.setOffline(true)

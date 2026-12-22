@@ -1,0 +1,1899 @@
+{
+  "section": "hymn",
+  "title": "Haryaṣṭakam",
+  "verses": [
+    {
+      "id": "haryashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "harirharati pāpāni duṣṭacittairapi smṛtaḥ",
+          "easy": "harir-harati pāpāni duṣṭa-cittai-rapi smṛtaḥ",
+          "words": [
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "harati",
+              "parts": [
+                "harati"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before h becomes r",
+              "meaning": "takes away",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpāni",
+              "parts": [
+                "pāpāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sins",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣṭacittaiḥ",
+              "parts": [
+                "duṣṭa",
+                "cittaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by people of wicked mind",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "smṛtaḥ",
+              "parts": [
+                "smṛtaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "remembered",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anicchayā’pi saṃspṛṣṭo dahatyeva hi pāvakaḥ",
+          "easy": "anic-chayā’pi saṃspṛṣṭo dahatyeva hi pāvakaḥ",
+          "words": [
+            {
+              "form": "anicchayā",
+              "parts": [
+                "anicchayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without wishing",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃspṛṣṭaḥ",
+              "parts": [
+                "saṃspṛṣṭaḥ"
+              ],
+              "at": [
+                0,
+                1
+              ],
+              "meaning": "touched",
+              "confidence": "high"
+            },
+            {
+              "form": "dahati",
+              "parts": [
+                "dahati"
+              ],
+              "at": [
+                1,
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "burns",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "surely",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                2,
+                3
+              ],
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "pāvakaḥ",
+              "parts": [
+                "pāvakaḥ"
+              ],
+              "at": [
+                3,
+                4
+              ],
+              "meaning": "fire",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Hari takes away sins even when wicked people remember him. Fire burns even when it is touched by accident.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sā gaṅgā sā gayā setuḥ sā kāśī sa ca puṣkaram",
+          "easy": "sā gaṅgā sā gayā setuḥ sā kāśī sa ca puṣkaram",
+          "words": [
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that is",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṅgā",
+              "parts": [
+                "gaṅgā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the Gaṅgā",
+              "confidence": "high"
+            },
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that is",
+              "confidence": "high"
+            },
+            {
+              "form": "gayā",
+              "parts": [
+                "gayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Gayā",
+              "confidence": "high"
+            },
+            {
+              "form": "setuḥ",
+              "parts": [
+                "setuḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Setu, Rāma's bridge",
+              "confidence": "high"
+            },
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "that is",
+              "confidence": "high"
+            },
+            {
+              "form": "kāśī",
+              "parts": [
+                "kāśī"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Kāśī",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "that is",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                8
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "puṣkaram",
+              "parts": [
+                "puṣkaram"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Puṣkara",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jihvāgre vartate yasya harirityakṣaradvayam",
+          "easy": "jihvāgre vartate yasya hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "jihvāgre",
+              "parts": [
+                "jihvā",
+                "agre"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "on the tip of the tongue",
+              "confidence": "high"
+            },
+            {
+              "form": "vartate",
+              "parts": [
+                "vartate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "For one whose tongue holds the two syllables \"Hari\", it is the Gaṅgā, it is Gayā and Setu, it is Kāśī, and it is Puṣkara.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vārāṇasyāṃ kurukṣetre naimiśāraṇya eva ca",
+          "easy": "vārāṇasyāṃ kuru-kṣetre naimiśā-raṇya eva ca",
+          "words": [
+            {
+              "form": "vārāṇasyām",
+              "parts": [
+                "vārāṇasyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at Vārāṇasī",
+              "confidence": "high"
+            },
+            {
+              "form": "kurukṣetre",
+              "parts": [
+                "kurukṣetre"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "at Kurukṣetra",
+              "confidence": "high"
+            },
+            {
+              "form": "naimiśāraṇye",
+              "parts": [
+                "naimiśa",
+                "araṇye"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "in the Naimiśa forest",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "e before e becomes a",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yatkṛtaṃ tena yenoktaṃ harirityakṣaradvayam",
+          "easy": "yat-kṛtaṃ tena yenoktaṃ hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "is done",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "by that one",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + u becomes o",
+              "meaning": "is said",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever has said the two syllables \"Hari\" has done all that is done at Vārāṇasī, at Kurukṣetra and in the Naimiśa forest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "pṛthivyāṃ yāni tīrthāni puṇyānyāyatanāni ca",
+          "easy": "pṛthivyāṃ yāni tīrthāni puṇyānyā-yatanāni ca",
+          "words": [
+            {
+              "form": "pṛthivyām",
+              "parts": [
+                "pṛthivyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on earth",
+              "confidence": "high"
+            },
+            {
+              "form": "yāni",
+              "parts": [
+                "yāni"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "tīrthāni",
+              "parts": [
+                "tīrthāni"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "bathing places",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyāni",
+              "parts": [
+                "puṇyāni"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "āyatanāni",
+              "parts": [
+                "āyatanāni"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + ā becomes yā",
+              "meaning": "shrines",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tāni sarvāṇyaśeṣāṇi harirityakṣaradvayam",
+          "easy": "tāni sarvāṇyaśe-ṣāṇi hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "tāni",
+              "parts": [
+                "tāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "those",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvāṇi",
+              "parts": [
+                "sarvāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣāṇi",
+              "parts": [
+                "aśeṣāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "without exception",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "All the holy bathing places on earth, and all its holy shrines, without exception, are the two syllables \"Hari\".",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gavāṃ koṭisahasrāṇi hemakanyāsahasrakam",
+          "easy": "gavāṃ koṭi-sahasrāṇi hema-kanyā-sahasrakam",
+          "words": [
+            {
+              "form": "gavām",
+              "parts": [
+                "gavām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of cows",
+              "confidence": "high"
+            },
+            {
+              "form": "koṭisahasrāṇi",
+              "parts": [
+                "koṭi",
+                "sahasrāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "thousands of crores",
+              "confidence": "high"
+            },
+            {
+              "form": "hemakanyāsahasrakam",
+              "parts": [
+                "hema",
+                "kanyā",
+                "sahasrakam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a thousand maidens with gold",
+              "confidence": "medium",
+              "note": "The gift of a daughter in marriage with gold was counted as a great gift. The compound can also be read as \"gold and a thousand maidens\"."
+            }
+          ]
+        },
+        {
+          "printed": "dattaṃ syāttena yenoktaṃ harirityakṣaradvayam",
+          "easy": "dattaṃ syāt-tena yenoktaṃ hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "dattam",
+              "parts": [
+                "dattam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "given",
+              "confidence": "high"
+            },
+            {
+              "form": "syāt",
+              "parts": [
+                "syāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "would be",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by that one",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + u becomes o",
+              "meaning": "is said",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever has said the two syllables \"Hari\" has given thousands of crores of cows and a thousand maidens with gold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ṛgvedo’tha yajurvedaḥ sāmavedo’pyatharvaṇaḥ",
+          "easy": "ṛgvedo’tha yajur-vedaḥ sāma-vedo-’pyathar-vaṇaḥ",
+          "words": [
+            {
+              "form": "ṛgvedaḥ",
+              "parts": [
+                "ṛgvedaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the Ṛgveda",
+              "confidence": "high"
+            },
+            {
+              "form": "atha",
+              "parts": [
+                "atha"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "yajurvedaḥ",
+              "parts": [
+                "yajurvedaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the Yajurveda",
+              "confidence": "high"
+            },
+            {
+              "form": "sāmavedaḥ",
+              "parts": [
+                "sāmavedaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Sāmaveda",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "atharvaṇaḥ",
+              "parts": [
+                "atharvaṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the Atharvaveda",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "adhītastena yenoktaṃ harirityakṣaradvayam",
+          "easy": "adhī-tastena yenoktaṃ hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "adhītaḥ",
+              "parts": [
+                "adhītaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "studied",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "by that one",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + u becomes o",
+              "meaning": "is said",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever has said the two syllables \"Hari\" has studied the Ṛgveda, the Yajurveda, the Sāmaveda and the Atharvaveda.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "aśvamedhairmahāyajñairnaramedhaistathaiva ca",
+          "easy": "aśvamedhair-mahā-yajñair-naramedhais-tathaiva ca",
+          "words": [
+            {
+              "form": "aśvamedhaiḥ",
+              "parts": [
+                "aśvamedhaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by horse sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāyajñaiḥ",
+              "parts": [
+                "mahā",
+                "yajñaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "by great sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "naramedhaiḥ",
+              "parts": [
+                "naramedhaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "by human sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "iṣṭaṃ syāttena yenoktaṃ harirityakṣaradvayam",
+          "easy": "iṣṭaṃ syāt-tena yenoktaṃ hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "iṣṭam",
+              "parts": [
+                "iṣṭam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "sacrificed",
+              "confidence": "high"
+            },
+            {
+              "form": "syāt",
+              "parts": [
+                "syāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "would be",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by that one",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + u becomes o",
+              "meaning": "is said",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever has said the two syllables \"Hari\" has offered the great horse sacrifices and the human sacrifices of old.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "prāṇaprayāṇapātheyaṃ saṃsāravyādhināśanam",
+          "easy": "prāṇa-prayāṇa-pātheyaṃ saṃsāra-vyādhi-nāśanam",
+          "words": [
+            {
+              "form": "prāṇaprayāṇapātheyam",
+              "parts": [
+                "prāṇa",
+                "prayāṇa",
+                "pātheyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "food for the journey when life departs",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsāravyādhināśanam",
+              "parts": [
+                "saṃsāra",
+                "vyādhi",
+                "nāśanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "ending the disease of rebirth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "duḥkhātyantaparitrāṇaṃ harirityakṣaradvayam",
+          "easy": "duḥkhātyanta-paritrāṇaṃ hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "duḥkhātyantaparitrāṇam",
+              "parts": [
+                "duḥkha",
+                "atyanta",
+                "paritrāṇam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "complete rescue from sorrow",
+              "confidence": "medium",
+              "note": "The order of the words is unusual. The sense is \"complete rescue from sorrow\"."
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The two syllables \"Hari\" are food for the journey when life departs. They end the disease of rebirth, and they rescue completely from sorrow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "baddhaḥ parikarastena mokṣāya gamanaṃ prati",
+          "easy": "baddhaḥ parikara-stena mokṣāya gamanaṃ prati",
+          "words": [
+            {
+              "form": "baddhaḥ",
+              "parts": [
+                "baddhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "tied",
+              "confidence": "high"
+            },
+            {
+              "form": "parikaraḥ",
+              "parts": [
+                "parikaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the belt",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "by that one",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣāya",
+              "parts": [
+                "mokṣāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "for freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "gamanam",
+              "parts": [
+                "gamanam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "going",
+              "confidence": "high"
+            },
+            {
+              "form": "prati",
+              "parts": [
+                "prati"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "toward",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sakṛduccāritaṃ yena harirityakṣaradvayam",
+          "easy": "sakṛ-duccāritaṃ yena hari-rityakṣara-dvayam",
+          "words": [
+            {
+              "form": "sakṛt",
+              "parts": [
+                "sakṛt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "once",
+              "confidence": "high"
+            },
+            {
+              "form": "uccāritam",
+              "parts": [
+                "uccāritam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before u becomes d",
+              "meaning": "spoken",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": [
+                "hariḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before i becomes r",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaradvayam",
+              "parts": [
+                "akṣara",
+                "dvayam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "the two syllables",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever has said the two syllables \"Hari\" even once has tied up the belt, ready to set out for freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "haryaṣṭakamidaṃ puṇyaṃ prātarutthāya yaḥ paṭhet",
+          "easy": "haryaṣṭaka-midaṃ puṇyaṃ prāta-rutthāya yaḥ paṭhet",
+          "words": [
+            {
+              "form": "haryaṣṭakam",
+              "parts": [
+                "hari",
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "the eight verses to Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "āyuṣyaṃ balamārogyaṃ yaśo vṛddhiḥ śriyāvaham",
+          "easy": "āyuṣyaṃ balamā-rogyaṃ yaśo vṛddhiḥ śriyā-vaham",
+          "words": [
+            {
+              "form": "āyuṣyam",
+              "parts": [
+                "āyuṣyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "long life",
+              "confidence": "high"
+            },
+            {
+              "form": "balam",
+              "parts": [
+                "balam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "strength",
+              "confidence": "high"
+            },
+            {
+              "form": "ārogyam",
+              "parts": [
+                "ārogyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "health",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśaḥ",
+              "parts": [
+                "yaśaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "fame",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛddhiḥ",
+              "parts": [
+                "vṛddhiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "growth",
+              "confidence": "high"
+            },
+            {
+              "form": "śriyāvaham",
+              "parts": [
+                "śriyā",
+                "āvaham"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "bringing prosperity",
+              "confidence": "low",
+              "note": "The usual form would be śriyam + āvaham or śrī + āvaham. The line is loosely built in the source."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever rises in the morning and recites these eight holy verses to Hari gains long life, strength, health, fame, growth and prosperity.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "haryashtakam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "prahlādena kṛtaṃ stotraṃ duḥkhasāgaraśoṣaṇam",
+          "easy": "prahlādena kṛtaṃ stotraṃ duḥkha-sāgara-śoṣaṇam",
+          "words": [
+            {
+              "form": "prahlādena",
+              "parts": [
+                "prahlādena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by Prahlāda",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "made",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "duḥkhasāgaraśoṣaṇam",
+              "parts": [
+                "duḥkha",
+                "sāgara",
+                "śoṣaṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "which dries up the ocean of sorrow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ paṭhetsa naro yāti tadviṣṇoḥ paramaṃ padam",
+          "easy": "yaḥ paṭhet-sa naro yāti tad-viṣṇoḥ paramaṃ padam",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "yāti",
+              "parts": [
+                "yāti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "goes",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇoḥ",
+              "parts": [
+                "viṣṇoḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before v becomes d",
+              "meaning": "of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "paramam",
+              "parts": [
+                "paramam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "highest",
+              "confidence": "high"
+            },
+            {
+              "form": "padam",
+              "parts": [
+                "padam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "place",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Prahlāda made this hymn, which dries up the ocean of sorrow. The person who recites it goes to that highest place of Viṣṇu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

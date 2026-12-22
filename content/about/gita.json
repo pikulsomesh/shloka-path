@@ -5,20 +5,41 @@
       "title": "Who speaks, and why",
       "claims": [
         {
-          "text": "Two armies face each other at Kurukṣetra. Arjuna sees his own relatives on both sides, puts down his bow and will not fight.",
+          "text": "Two armies face each other at Kurukṣetra. Arjuna sees his own people on both sides, puts down his bow and sits down in grief.",
           "from": [
             {
-              "label": "Mahābhārata 6.25, which is Gītā 1, in Ganguli’s translation",
-              "href": "https://sacred-texts.com/book/the-mahabharata-book-6-bhishma-parva/shell/section-xxv-bhagavad-gita-chapter-i"
+              "label": "chapter 1, verse 1",
+              "href": "#/read/gita-1-1"
+            },
+            {
+              "label": "chapter 1, verse 28",
+              "href": "#/read/gita-1-28"
+            },
+            {
+              "label": "chapter 1, verse 47",
+              "href": "#/read/gita-1-47"
             }
           ]
         },
         {
-          "text": "Kṛṣṇa, who drives his chariot, answers him. Sañjaya reports their words to the blind king Dhṛtarāṣṭra.",
+          "text": "He tells Kṛṣṇa that he is confused about dharma, and asks to be taught as a pupil. Kṛṣṇa answers him through the rest of the book.",
           "from": [
             {
-              "label": "the same chapter",
-              "href": "https://sacred-texts.com/book/the-mahabharata-book-6-bhishma-parva/shell/section-xxv-bhagavad-gita-chapter-i"
+              "label": "chapter 2, verse 7",
+              "href": "#/read/gita-2-7"
+            }
+          ]
+        },
+        {
+          "text": "Sañjaya tells all this to King Dhṛtarāṣṭra. He says that he heard it by the grace of Vyāsa.",
+          "from": [
+            {
+              "label": "chapter 1, verse 1",
+              "href": "#/read/gita-1-1"
+            },
+            {
+              "label": "chapter 18, verse 75",
+              "href": "#/read/gita-18-75"
             }
           ]
         },
@@ -28,6 +49,68 @@
             {
               "label": "Mahābhārata 13.149, in Ganguli’s translation",
               "href": "https://sacred-texts.com/hin/m13/m13b114.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What it teaches",
+      "claims": [
+        {
+          "text": "Your claim is to the action alone, Kṛṣṇa says, and never to its fruits. To be the same in success and failure is what he calls yoga.",
+          "from": [
+            {
+              "label": "chapter 2, verse 47",
+              "href": "#/read/gita-2-47"
+            },
+            {
+              "label": "chapter 2, verse 48",
+              "href": "#/read/gita-2-48"
+            }
+          ]
+        },
+        {
+          "text": "He says that he comes into being in age after age, whenever dharma grows weak.",
+          "from": [
+            {
+              "label": "chapter 4, verse 7",
+              "href": "#/read/gita-4-7"
+            },
+            {
+              "label": "chapter 4, verse 8",
+              "href": "#/read/gita-4-8"
+            }
+          ]
+        },
+        {
+          "text": "A leaf, a flower, a fruit or water is enough for him, if it is given with devotion.",
+          "from": [
+            {
+              "label": "chapter 9, verse 26",
+              "href": "#/read/gita-9-26"
+            }
+          ]
+        },
+        {
+          "text": "In chapter 11 he gives Arjuna a divine eye and shows him his lordly form. It is also a frightening one. He says that he is time, the destroyer of the world.",
+          "from": [
+            {
+              "label": "chapter 11, verse 8",
+              "href": "#/read/gita-11-8"
+            },
+            {
+              "label": "chapter 11, verse 32",
+              "href": "#/read/gita-11-32"
+            }
+          ]
+        },
+        {
+          "text": "Near the end he tells Arjuna to come to him alone for refuge, and not to grieve.",
+          "from": [
+            {
+              "label": "chapter 18, verse 66",
+              "href": "#/read/gita-18-66"
             }
           ]
         }
@@ -113,11 +196,65 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How it ends",
+      "claims": [
+        {
+          "text": "Arjuna says that his delusion is gone and that he will do as Kṛṣṇa says.",
+          "from": [
+            {
+              "label": "chapter 18, verse 73",
+              "href": "#/read/gita-18-73"
+            }
+          ]
+        },
+        {
+          "text": "Kṛṣṇa promises that whoever studies this dialogue worships him with the sacrifice of knowledge. A person who only hears it, with faith, will reach the bright worlds of those who do good.",
+          "from": [
+            {
+              "label": "chapter 18, verse 70",
+              "href": "#/read/gita-18-70"
+            },
+            {
+              "label": "chapter 18, verse 71",
+              "href": "#/read/gita-18-71"
+            }
+          ]
+        },
+        {
+          "text": "He also sets a limit. It must not be told to someone without devotion, or to someone who does not wish to listen.",
+          "from": [
+            {
+              "label": "chapter 18, verse 67",
+              "href": "#/read/gita-18-67"
+            }
+          ]
+        }
+      ]
     }
   ],
   "later": [
     {
-      "title": "How these chapters are used",
+      "title": "Who composed it",
+      "claims": [
+        {
+          "text": "It is part of the Mahābhārata, which is traditionally ascribed to Vyāsa. In this app’s copy of the epic it begins at chapter 25 of the sixth book.",
+          "from": [
+            {
+              "label": "Wikipedia on the Mahābhārata",
+              "href": "https://en.wikipedia.org/wiki/Mahabharata"
+            },
+            {
+              "label": "Mahābhārata, book 6, chapter 25",
+              "href": "#/book/mahabharata/6/25/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "When people recite it",
       "claims": [
         {
           "text": "In many homes, verses from chapter 15 are said before a meal. The verse on the fire of digestion is the best known.",

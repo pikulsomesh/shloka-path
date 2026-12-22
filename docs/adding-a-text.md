@@ -31,6 +31,8 @@ The top has four lines that must be there, then an empty line.
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
 | `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
 
+In the Library, a book also has a deity, a finer kind such as Suktams, and one line on what it is. Add them for `text/<id>` (or `book/<id>` for a long book) in `content/library.json`. The names to use are in `app/library/filing.ts`. Until then the book stands under its kind alone.
+
 After that:
 
 | What you type | What it is |
@@ -42,7 +44,7 @@ After that:
 | `> line` | Prose, such as a heading or closing line. It is not checked for metre |
 | `अर्जुन उवाच` | A speaker, on its own line above the verse |
 | `meaning: ...` | Under a verse: what it means, on one line |
-| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre |
+| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre, and `names` for a list with one name on each line |
 | `metre note: ...` | Under a verse: why a line really has too many or too few syllables |
 | `// ...` | A note to yourself, which the job skips |
 
@@ -61,6 +63,15 @@ A hyphen inside a word is kept as an "easy to say" break. The job adds breaks on
 This step needs someone who knows Sanskrit, or Claude, and can wait until after the text is live. For a few words, edit `parts`, `confidence` and `note` in `content/texts/<name>/`.
 
 For a whole chapter, write a short draft instead and let [draft-passage.ts](../tools/draft-passage.ts) build the file. The draft lists each line, then its words with their parts and a short meaning. The format is explained at the top of that tool, and [padma-purana-6-40.txt](../content/drafts/padma-purana-6-40.txt) is a full example. It refuses a division that does not join back into the printed line. The file it makes replaces the drafted one, so keep the same verse ids.
+
+## Keeping the app quick to open
+
+Nothing has to be set. Only the Viṣṇu Sahasranāma comes with the app. Of every other text it starts with an outline, made by `tools/outlines.ts`: which verses there are, their metre and how many lines each has. The words and meanings are fetched when they are first needed, and saved on the device after the first visit. [chapters.ts](../app/lib/chapters.ts) explains how.
+
+- A page is drawn once the text that its address names is here. If a page always needs other texts, name them in `needs` in its `plugin.ts`.
+- Code that reads `line.printed`, `line.words` or `verse.meaning` while a page is drawn starts the fetching, and is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `fetchVerses(ids)` or `fetchAll()`.
+- Do not read words when a file is first loaded, outside a function. That would fetch every text before the first page is drawn.
+- Name a part `<nn>-chapter.json` when a text is so long that its chapters should be fetched one at a time.
 
 ## Correcting a text
 

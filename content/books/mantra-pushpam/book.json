@@ -3,20 +3,21 @@
   "title": "Mantra Puṣpam",
   "about": "The flower of the waters, recited when flowers are offered at the end of worship",
   "order": 60,
-  "source": "Sanskrit Wikisource, revision 402129",
+  "source": "Sanskrit Wikisource, revision 402129; tone marks from the 1872 Calcutta edition",
   "licence": "CC BY-SA 4.0",
-  "edition": "Taittirīya Āraṇyaka 1.22 and 1.31, of the Kṛṣṇa Yajurveda. The Wikisource page does not name the printed edition it was typed from.",
+  "edition": "Taittirīya Āraṇyaka 1.22 and 1.31, of the Kṛṣṇa Yajurveda. The Wikisource page does not name the printed edition it was typed from. The tone marks of the Taittirīya text are from the Taittirīya Āraṇyaka edited by Rājendralāla Mitra, Bibliotheca Indica, Calcutta 1872.",
   "gaps": [
-    "There are no tone marks in this copy.",
+    "The tone marks were read by Claude from a scan of the printed edition of 1872. No person has checked them.",
     "Families and temples add other verses before and after these. Those are not here.",
     "The source does not number the passages. The numbers are this app’s own.",
-    "The English meanings are written by a machine, and no person has checked them."
+    "The English meanings are written by a machine, and no person has checked them.",
+    "There is no recorded chanting. This text is recited with Vedic tones, and the voice this app uses for its recordings cannot keep them."
   ],
   "divisions": [
     {
       "id": "text",
       "title": "The whole text",
-      "note": "Taittirīya Āraṇyaka 1.22, up to the boat on the waters, and the verse to Kubera from 1.31. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this text with them was found.",
+      "note": "Taittirīya Āraṇyaka 1.22, up to the boat on the waters, and the verse to Kubera from 1.31. With tone marks.",
       "chapters": [
         {
           "id": "1"

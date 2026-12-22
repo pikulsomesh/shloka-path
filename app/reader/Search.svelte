@@ -38,7 +38,7 @@
     return savedPlaces.index
   }
 
-  /** Built the first time somebody searches, and again after a change of language. */
+  /** Built the first time somebody searches, and again after a change of language or when the last words arrive. */
   function everything(): SearchIndex {
     const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
     if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
@@ -78,6 +78,7 @@
 </script>
 
 <script lang="ts">
+  import { takeAsked } from './ask'
   import { untrack } from 'svelte'
   import { find, type Found, type PlaceHit } from './find'
   import { search, type Hit } from './search'
@@ -90,7 +91,7 @@
   }
   let { address, label = address ? t('Find a verse, name or meaning') : t('Find a text, verse, story or page') }: Props = $props()
 
-  let query = $state('')
+  let query = $state(takeAsked())
   const typed = $derived(query.trim())
   const found = $derived.by((): { hits: Found[]; total: number } => {
     if (!typed) return { hits: [], total: 0 }

@@ -1,0 +1,1918 @@
+{
+  "section": "hymn",
+  "title": "Śivāṣṭakam",
+  "verses": [
+    {
+      "id": "shivashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "prabhuṃ prāṇanāthaṃ vibhuṃ viśvanāthaṃ jagannāthanāthaṃ sadānandabhājām",
+          "easy": "prabhuṃ prāṇa-nāthaṃ vibhuṃ viśva-nāthaṃ jagan-nātha-nāthaṃ sadānanda-bhājām",
+          "words": [
+            {
+              "form": "prabhum",
+              "parts": [
+                "prabhum"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the master",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇanātham",
+              "parts": [
+                "prāṇa",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "lord of the breath",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhum",
+              "parts": [
+                "vibhum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "mighty",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvanātham",
+              "parts": [
+                "viśva",
+                "nātham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthanātham",
+              "parts": [
+                "jagat",
+                "nātha",
+                "nātham"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "lord of the world's lord",
+              "confidence": "high"
+            },
+            {
+              "form": "sadānandabhājām",
+              "parts": [
+                "sadā",
+                "ānanda",
+                "bhājām"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of those who are always glad",
+              "confidence": "medium",
+              "note": "A plural, \"of those who share in lasting joy\". It goes loosely with \"lord\"."
+            }
+          ]
+        },
+        {
+          "printed": "bhavadbhavyabhūteśvaraṃ bhūtanāthaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "bhavad-bhavya-bhūteśvaraṃ bhūta-nāthaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "bhavadbhavyabhūteśvaram",
+              "parts": [
+                "bhavat",
+                "bhavya",
+                "bhūta",
+                "īśvaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before bh becomes d",
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of what is, will be and was",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtanātham",
+              "parts": [
+                "bhūta",
+                "nātham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "lord of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I praise Śiva, who does good, the source of joy, the ruler. He is the master, the lord of our breath, the mighty lord of all, the lord of the world's lord, the lord of those who are always glad, the ruler of what is, what was and what will be, and the lord of all beings.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "gale ruṇḍamālaṃ tanau sarpajālaṃ mahākālakālaṃ gaṇeśādhipālam",
+          "easy": "gale ruṇḍa-mālaṃ tanau sarpa-jālaṃ mahā-kāla-kālaṃ gaṇeśā-dhipālam",
+          "words": [
+            {
+              "form": "gale",
+              "parts": [
+                "gale"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the neck",
+              "confidence": "high"
+            },
+            {
+              "form": "ruṇḍamālam",
+              "parts": [
+                "ruṇḍa",
+                "mālam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with a garland of skulls",
+              "confidence": "medium",
+              "note": "Strictly ruṇḍa is a body without a head. A garland of skulls would be muṇḍamālā, but ruṇḍa is also used for the heads."
+            },
+            {
+              "form": "tanau",
+              "parts": [
+                "tanau"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "on the body",
+              "confidence": "high"
+            },
+            {
+              "form": "sarpajālam",
+              "parts": [
+                "sarpa",
+                "jālam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with a net of snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "mahākālakālam",
+              "parts": [
+                "mahā",
+                "kāla",
+                "kālam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the death of great Death",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśādhipālam",
+              "parts": [
+                "gaṇa",
+                "īśa",
+                "adhipālam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e",
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "overlord of the lords of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jaṭājūṭagaṅgottaraṅgairviśālaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "jaṭā-jūṭa-gaṅgot-taraṅgair-viśālaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "jaṭājūṭagaṅgottaraṅgaiḥ",
+              "parts": [
+                "jaṭā",
+                "jūṭa",
+                "gaṅgā",
+                "uttaraṅgaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "meaning": "with the high waves of Gaṅgā in the piled-up, matted hair",
+              "confidence": "high"
+            },
+            {
+              "form": "viśālam",
+              "parts": [
+                "viśālam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "jaṭājūṭabhaṅgottaraṅgairviśālaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+              "source": "Bṛhat Stotra Ratnākara, 1912",
+              "note": "\"with the high waves of the breaking, matted hair\". We follow the other copy, which names Gaṅgā."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A garland of skulls is on his neck and a net of snakes on his body. He is the death of great Death and the overlord of the Gaṇas. He is mighty with the high waves of Gaṅgā in his piled-up, matted hair. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "mudāmākaraṃ maṇḍanaṃ maṇḍayantaṃ mahāmaṇḍalaṃ bhasmabhūṣādharaṃ tam",
+          "easy": "mudā-mākaraṃ maṇḍanaṃ maṇḍayantaṃ mahā-maṇḍalaṃ bhasma-bhūṣā-dharaṃ tam",
+          "words": [
+            {
+              "form": "mudām",
+              "parts": [
+                "mudām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of joys",
+              "confidence": "high"
+            },
+            {
+              "form": "ākaram",
+              "parts": [
+                "ākaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a mine",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇḍanam",
+              "parts": [
+                "maṇḍanam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "an ornament",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇḍayantam",
+              "parts": [
+                "maṇḍayantam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who adorns",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāmaṇḍalam",
+              "parts": [
+                "mahā",
+                "maṇḍalam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the great circle",
+              "confidence": "medium",
+              "note": "It can mean the whole circle of the world, or one whose circle of followers is great."
+            },
+            {
+              "form": "bhasmabhūṣādharam",
+              "parts": [
+                "bhasma",
+                "bhūṣā",
+                "dharam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who wears ash as an ornament",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anādiṃ hyapāraṃ mahāmohamāraṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "anādiṃ hyapāraṃ mahā-moha-māraṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "anādim",
+              "parts": [
+                "anādim"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without beginning",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "apāram",
+              "parts": [
+                "apāram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "without a far shore",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāmohamāram",
+              "parts": [
+                "mahā",
+                "moha",
+                "māram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who kills great delusion",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is a mine of joy and an ornament that adorns. He is the great circle, and he wears ash as his jewel. He has no beginning and no far shore, and he destroys great delusion. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "vaṭādhonivāsaṃ mahāṭṭāṭṭahāsaṃ mahāpāpanāśaṃ sadā suprakāśam",
+          "easy": "vaṭā-dhonivāsaṃ mahāṭṭāṭ-ṭahāsaṃ mahā-pāpa-nāśaṃ sadā su-prakāśam",
+          "words": [
+            {
+              "form": "vaṭādhonivāsam",
+              "parts": [
+                "vaṭa",
+                "adhonivāsam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who lives below the banyan tree",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāṭṭāṭṭahāsam",
+              "parts": [
+                "mahā",
+                "aṭṭa",
+                "aṭṭahāsam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who laughs a great, loud laugh",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāpāpanāśam",
+              "parts": [
+                "mahā",
+                "pāpa",
+                "nāśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who destroys great wrongs",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "suprakāśam",
+              "parts": [
+                "su",
+                "prakāśam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "shining brightly",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "taṭādhonivāsaṃ mahāhāhahāsaṃ mahāpāpanāśaṃ sadā suprakāśam",
+              "source": "Bṛhat Stotra Ratnākara, 1912",
+              "note": "\"who lives below the bank, with the great laugh hāhā\""
+            }
+          ]
+        },
+        {
+          "printed": "girīśaṃ gaṇeśaṃ sureśaṃ maheśaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "girīśaṃ gaṇeśaṃ sureśaṃ maheśaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "girīśam",
+              "parts": [
+                "giri",
+                "īśam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "lord of the mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśam",
+              "parts": [
+                "gaṇa",
+                "īśam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "lord of the Gaṇas",
+              "confidence": "high"
+            },
+            {
+              "form": "sureśam",
+              "parts": [
+                "sura",
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "lord of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśam",
+              "parts": [
+                "mahā",
+                "īśam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the great lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He lives below the banyan tree and laughs his great, loud laugh. He destroys great wrongs and always shines. He is lord of the mountain, lord of the Gaṇas, lord of the gods and the great lord. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "girīndrātmajāsaṅgṛhītārdhadehaṃ girau saṃsthitaṃ sarvadāsannageham",
+          "easy": "girīndrāt-majā-saṅgṛhī-tārdha-dehaṃ girau saṃsthitaṃ sarva-dāsanna-geham",
+          "words": [
+            {
+              "form": "girīndrātmajāsaṅgṛhītārdhadeham",
+              "parts": [
+                "giri",
+                "indra",
+                "ātmajā",
+                "saṅgṛhīta",
+                "ardha",
+                "deham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + i becomes ī",
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "half of whose body is held by the daughter of the king of mountains",
+              "confidence": "high"
+            },
+            {
+              "form": "girau",
+              "parts": [
+                "girau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "on the mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsthitam",
+              "parts": [
+                "saṃsthitam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "staying",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadāsannageham",
+              "parts": [
+                "sarvadā",
+                "āsanna",
+                "geham"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whose home is always near",
+              "confidence": "medium",
+              "note": "It can also be cut as sarvadā sanna-geham. We take it as \"near to all who seek him\"."
+            }
+          ]
+        },
+        {
+          "printed": "parabrahma brahmādibhirvandyamānaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "para-brahma brahmādibhir-vandyamānaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "parabrahma",
+              "parts": [
+                "para",
+                "brahma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the highest Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmādibhiḥ",
+              "parts": [
+                "brahma",
+                "ādibhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "by Brahmā and the others",
+              "confidence": "high"
+            },
+            {
+              "form": "vandyamānam",
+              "parts": [
+                "vandyamānam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "honoured",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Half of his body is held by the daughter of the king of mountains. He stays on the mountain, and his home is always near. He is the highest Brahman, honoured by Brahmā and the others. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "kapālaṃ triśūlaṃ karābhyāṃ dadhānaṃ padāmbhojanamrāya kāmaṃ dadānam",
+          "easy": "kapālaṃ triśūlaṃ karābhyāṃ dadhānaṃ padāmbhoja-namrāya kāmaṃ dadānam",
+          "words": [
+            {
+              "form": "kapālam",
+              "parts": [
+                "kapālam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a skull",
+              "confidence": "high"
+            },
+            {
+              "form": "triśūlam",
+              "parts": [
+                "tri",
+                "śūlam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "a trident",
+              "confidence": "high"
+            },
+            {
+              "form": "karābhyām",
+              "parts": [
+                "karābhyām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "in both hands",
+              "confidence": "high"
+            },
+            {
+              "form": "dadhānam",
+              "parts": [
+                "dadhānam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "holding",
+              "confidence": "high"
+            },
+            {
+              "form": "padāmbhojanamrāya",
+              "parts": [
+                "pada",
+                "ambhoja",
+                "namrāya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "to one who bows at his lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmam",
+              "parts": [
+                "kāmam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a wish",
+              "confidence": "high"
+            },
+            {
+              "form": "dadānam",
+              "parts": [
+                "dadānam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "giving",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "balīvardayānaṃ surāṇāṃ pradhānaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "balīvarda-yānaṃ surāṇāṃ pradhānaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "balīvardayānam",
+              "parts": [
+                "balīvarda",
+                "yānam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who rides a bull",
+              "confidence": "high"
+            },
+            {
+              "form": "surāṇām",
+              "parts": [
+                "surāṇām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "pradhānam",
+              "parts": [
+                "pradhānam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the first",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He holds a skull and a trident in his hands. He gives what they wish to those who bow at his lotus feet. He rides a bull and is first among the gods. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "śaraccandragātraṃ guṇānandapātraṃ trinetraṃ pavitraṃ dhaneśasya mitram",
+          "easy": "śarac-candra-gātraṃ guṇānanda-pātraṃ trinetraṃ pavitraṃ dhaneśasya mitram",
+          "words": [
+            {
+              "form": "śaraccandragātram",
+              "parts": [
+                "śarat",
+                "candra",
+                "gātram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before c becomes c"
+              ],
+              "meaning": "whose body is like the autumn moon",
+              "confidence": "high"
+            },
+            {
+              "form": "guṇānandapātram",
+              "parts": [
+                "guṇa",
+                "ānanda",
+                "pātram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "a vessel of good qualities and joy",
+              "confidence": "high"
+            },
+            {
+              "form": "trinetram",
+              "parts": [
+                "tri",
+                "netram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "three-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "pavitram",
+              "parts": [
+                "pavitram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "pure",
+              "confidence": "high"
+            },
+            {
+              "form": "dhaneśasya",
+              "parts": [
+                "dhana",
+                "īśasya"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "of the lord of wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "mitram",
+              "parts": [
+                "mitram"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "friend",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śaraccandragātraṃ gaṇānandapātraṃ trinetraṃ dhaneśasya mitram",
+              "source": "Wikisource, revision 33640",
+              "note": "\"the vessel of joy for the Gaṇas\". This copy leaves out pavitram."
+            }
+          ]
+        },
+        {
+          "printed": "aparṇākalatraṃ caritraṃ vicitraṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "aparṇā-kalatraṃ caritraṃ vicitraṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "aparṇākalatram",
+              "parts": [
+                "aparṇā",
+                "kalatram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose wife is Aparṇā",
+              "confidence": "high"
+            },
+            {
+              "form": "caritram",
+              "parts": [
+                "caritram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "of deeds",
+              "confidence": "medium",
+              "note": "The grammar is loose here. We take \"wonderful in his deeds\"."
+            },
+            {
+              "form": "vicitram",
+              "parts": [
+                "vicitram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "wonderful",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "aparṇākalatraṃ sadā saccaritraṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+              "source": "Wikisource, revision 33640",
+              "note": "\"whose deeds are always good\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His body is bright like the autumn moon. He is a vessel of good qualities and joy. He has three eyes, he makes pure, and he is the friend of the lord of wealth. Aparṇā is his wife, and his ways are wonderful. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "haraṃ sarpahāraṃ citābhūvihāraṃ bhavaṃ vedasāraṃ sadā nirvikāram",
+          "easy": "haraṃ sarpa-hāraṃ citābhū-vihāraṃ bhavaṃ veda-sāraṃ sadā nirvikāram",
+          "words": [
+            {
+              "form": "haram",
+              "parts": [
+                "haram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Hara",
+              "confidence": "high"
+            },
+            {
+              "form": "sarpahāram",
+              "parts": [
+                "sarpa",
+                "hāram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whose necklace is snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "citābhūvihāram",
+              "parts": [
+                "citā",
+                "bhū",
+                "vihāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who wanders on the ground of funeral fires",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavam",
+              "parts": [
+                "bhavam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "existence, a name of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "vedasāram",
+              "parts": [
+                "veda",
+                "sāram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the heart of the Veda",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "nirvikāram",
+              "parts": [
+                "nirvikāram"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "without change",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śmaśāne vasantaṃ manojaṃ dahantaṃ śivaṃ śaṅkaraṃ śambhumīśānamīḍe",
+          "easy": "śmaśāne vasantaṃ manojaṃ dahantaṃ śivaṃ śaṅkaraṃ śambhu-mīśāna-mīḍe",
+          "words": [
+            {
+              "form": "śmaśāne",
+              "parts": [
+                "śmaśāne"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the burning ground",
+              "confidence": "high"
+            },
+            {
+              "form": "vasantam",
+              "parts": [
+                "vasantam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "manojam",
+              "parts": [
+                "manas",
+                "jam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "as before j becomes o"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the god born of the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "dahantam",
+              "parts": [
+                "dahantam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "burning",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śiva, the kind one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaram",
+              "parts": [
+                "śaṅkaram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who does good",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhum",
+              "parts": [
+                "śambhum"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the source of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānam",
+              "parts": [
+                "īśānam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the ruler",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is Hara, who wears snakes as a necklace and wanders on the ground of the funeral fires. He is existence, the heart of the Veda, and never changes. He lives in the burning ground and burns the god born of the mind. I praise Śiva, who does good, the source of joy, the ruler.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shivashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "bhujangaprayata",
+      "lines": [
+        {
+          "printed": "stavaṃ yaḥ prabhāte naraḥ śūlapāṇeḥ paṭhetsarvadā bhargabhāvānuraktaḥ",
+          "easy": "stavaṃ yaḥ prabhāte naraḥ śūla-pāṇeḥ paṭhet-sarvadā bharga-bhāvā-nuraktaḥ",
+          "words": [
+            {
+              "form": "stavam",
+              "parts": [
+                "stavam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the praise",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhāte",
+              "parts": [
+                "prabhāte"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "śūlapāṇeḥ",
+              "parts": [
+                "śūla",
+                "pāṇeḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of the one with the trident in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may recite",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadā",
+              "parts": [
+                "sarvadā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "bhargabhāvānuraktaḥ",
+              "parts": [
+                "bharga",
+                "bhāva",
+                "anuraktaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "devoted to Bharga with feeling",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sa putraṃ dhanaṃ dhānyamitraṃ kalatraṃ vicitraṃ samāsādya mokṣaṃ prayāti",
+          "easy": "sa putraṃ dhanaṃ dhānya-mitraṃ kalatraṃ vicitraṃ samāsādya mokṣaṃ prayāti",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "putram",
+              "parts": [
+                "putram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "a child",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanam",
+              "parts": [
+                "dhanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "dhānyamitram",
+              "parts": [
+                "dhānya",
+                "mitram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "grain and friends",
+              "confidence": "high"
+            },
+            {
+              "form": "kalatram",
+              "parts": [
+                "kalatram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "a wife",
+              "confidence": "high"
+            },
+            {
+              "form": "vicitram",
+              "parts": [
+                "vicitram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "wonderful",
+              "confidence": "medium",
+              "note": "The printed copy has vicitraḥ, which would describe the reciter. We read vicitram, which fits \"gained\"."
+            },
+            {
+              "form": "samāsādya",
+              "parts": [
+                "samāsādya"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "having gained",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣam",
+              "parts": [
+                "mokṣam"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "prayāti",
+              "parts": [
+                "prayāti"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "goes to",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "svayaṃ yaḥ prabhāte naraśśūlapāṇeḥ paṭhet stotraratnaṃ tvihaprāpyaratnam saputraṃ sudhānyaṃ samitraṃ kalatraṃ vicitraiḥ samārādhya mokṣaṃ prayāti",
+              "source": "Wikisource, revision 33640",
+              "note": "Another wording of the whole verse"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever, loving Bharga with the whole heart, always recites this praise of the one with the trident in the morning gains children, wealth, grain, friends and a wife, wonderful things, and goes on to freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -46,8 +46,9 @@
   /** More than any screen holds. */
   const MOST = 24
 
-  let from = $state(0)
-  let to = $state(1)
+  // Not at the first item, which would then be drawn, and its chapter fetched, for nothing.
+  let from = $state(untrack(() => start))
+  let to = $state(untrack(() => start + 1))
   let head: HTMLElement
   let foot: HTMLElement
   let page: HTMLElement

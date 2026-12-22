@@ -1,0 +1,5216 @@
+{
+  "section": "chapter-1",
+  "title": "Canto 1: Sāmoda-Dāmodara",
+  "verses": [
+    {
+      "id": "gita-govinda-1-1",
+      "section": "chapter-1",
+      "number": 1,
+      "metre": "shardulavikridita",
+      "meaning": "\"The sky is thick with clouds. The forest is dark with tamāla trees. It is night, and he is timid. Rādhā, you take him home.\" So Nanda told them, and they set out. On the bank of the Yamunā, by every tree and bower on the way, Rādhā and Mādhava play in secret. Victory to that play!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "meghairmeduramambaraṃ vanabhuvaḥ śyāmāstamāladrumairnaktaṃ bhīrurayaṃ tvameva tadimaṃ rādhe gṛhaṃ prāpaya",
+          "easy": "meghair-medura-mambaraṃ vana-bhuvaḥ śyāmās-tamāla-drumair-naktaṃ bhīrurayaṃ tvameva tadimaṃ rādhe gṛhaṃ prāpaya",
+          "words": [
+            {
+              "form": "meghaiḥ",
+              "parts": ["meghaiḥ"],
+              "at": [0],
+              "meaning": "with clouds",
+              "confidence": "high"
+            },
+            {
+              "form": "meduram",
+              "parts": ["meduram"],
+              "at": [0],
+              "join": "ḥ before m becomes r",
+              "meaning": "thick, soft",
+              "confidence": "high"
+            },
+            {
+              "form": "ambaram",
+              "parts": ["ambaram"],
+              "at": [0],
+              "meaning": "the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "vanabhuvaḥ",
+              "parts": ["vana", "bhuvaḥ"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "the forest floors",
+              "confidence": "high"
+            },
+            {
+              "form": "śyāmāḥ",
+              "parts": ["śyāmāḥ"],
+              "at": [2],
+              "meaning": "dark",
+              "confidence": "high"
+            },
+            {
+              "form": "tamāladrumaiḥ",
+              "parts": ["tamāla", "drumaiḥ"],
+              "at": [2],
+              "join": "ḥ before t becomes s",
+              "meaning": "with tamāla trees",
+              "confidence": "high"
+            },
+            {
+              "form": "naktam",
+              "parts": ["naktam"],
+              "at": [2],
+              "join": "ḥ before n becomes r",
+              "meaning": "at night",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīruḥ",
+              "parts": ["bhīruḥ"],
+              "at": [3],
+              "join": "m before bh becomes ṃ",
+              "meaning": "timid",
+              "confidence": "high"
+            },
+            {
+              "form": "ayam",
+              "parts": ["ayam"],
+              "at": [3],
+              "join": "ḥ before a becomes r",
+              "meaning": "he, this one",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": ["tvam"],
+              "at": [4],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [4],
+              "meaning": "just, alone",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": ["tat"],
+              "at": [5],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "imam",
+              "parts": ["imam"],
+              "at": [5],
+              "join": "t before i becomes d",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhe",
+              "parts": ["rādhe"],
+              "at": [6],
+              "join": "m before r becomes ṃ",
+              "meaning": "O Rādhā",
+              "confidence": "high"
+            },
+            {
+              "form": "gṛham",
+              "parts": ["gṛham"],
+              "at": [7],
+              "meaning": "home",
+              "confidence": "high"
+            },
+            {
+              "form": "prāpaya",
+              "parts": ["prāpaya"],
+              "at": [8],
+              "join": "m before p becomes ṃ",
+              "meaning": "take, bring",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "itthaṃ nandanideśataścalitayoḥ pratyadhvakuñjadrumaṃ rādhāmādhavayorjayanti yamunākūle rahaḥkelayaḥ",
+          "easy": "itthaṃ nanda-nideśataś-calitayoḥ pratyadhva-kuñja-drumaṃ rādhā-mādhavayor-jayanti yamunā-kūle rahaḥ-kelayaḥ",
+          "words": [
+            {
+              "form": "ittham",
+              "parts": ["ittham"],
+              "at": [0],
+              "meaning": "in this way",
+              "confidence": "high"
+            },
+            {
+              "form": "nandanideśataḥ",
+              "parts": ["nanda", "nideśataḥ"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "at Nanda's word",
+              "confidence": "high"
+            },
+            {
+              "form": "calitayoḥ",
+              "parts": ["calitayoḥ"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "of the two who set out",
+              "confidence": "high"
+            },
+            {
+              "form": "pratyadhvakuñjadrumam",
+              "parts": ["prati", "adhva", "kuñja", "drumam"],
+              "at": [2],
+              "inside": ["i + a becomes ya"],
+              "meaning": "to each bower and tree on the way",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhāmādhavayoḥ",
+              "parts": ["rādhā", "mādhavayoḥ"],
+              "at": [3],
+              "join": "m before r becomes ṃ",
+              "meaning": "of Rādhā and Mādhava",
+              "confidence": "high"
+            },
+            {
+              "form": "jayanti",
+              "parts": ["jayanti"],
+              "at": [3],
+              "join": "ḥ before j becomes r",
+              "meaning": "they triumph",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunākūle",
+              "parts": ["yamunā", "kūle"],
+              "at": [4],
+              "meaning": "on the bank of the Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "rahaḥkelayaḥ",
+              "parts": ["rahaḥ", "kelayaḥ"],
+              "at": [5],
+              "meaning": "the secret games",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-2",
+      "section": "chapter-1",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "meaning": "The deeds of the goddess of speech are painted on the house of his heart, and he is the first among those who serve at the feet of Padmāvatī. This is the poet Jayadeva. He makes this work, which holds the tales of love of Vāsudeva and Śrī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vāgdevatācaritacitritacittasadmā padmāvatīcaraṇacāraṇacakravartī",
+          "easy": "vāgdevatā-carita-citrita-citta-sadmā padmāvatī-caraṇa-cāraṇa-cakravartī",
+          "words": [
+            {
+              "form": "vāgdevatācaritacitritacittasadmā",
+              "parts": ["vāgdevatā", "carita", "citrita", "citta", "sadmā"],
+              "at": [0],
+              "meaning": "the house of whose mind is painted with the deeds of the goddess of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "padmāvatīcaraṇacāraṇacakravartī",
+              "parts": ["padmāvatī", "caraṇa", "cāraṇa", "cakravartī"],
+              "at": [1],
+              "meaning": "the emperor of the singers at Padmāvatī's feet",
+              "confidence": "medium",
+              "note": "Padmāvatī is taken as the goddess Lakṣmī, or as the poet's wife, for whose dancing feet he sang."
+            }
+          ]
+        },
+        {
+          "printed": "śrīvāsudevaratikelikathāsametametaṃ karoti jayadevakaviḥ prabandham",
+          "easy": "śrī-vāsudeva-rati-keli-kathā-sameta-metaṃ karoti jayadeva-kaviḥ prabandham",
+          "words": [
+            {
+              "form": "śrīvāsudevaratikelikathāsametam",
+              "parts": ["śrī", "vāsudeva", "rati", "keli", "kathā", "sametam"],
+              "at": [0],
+              "meaning": "holding the stories of the love games of Śrī and Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "etam",
+              "parts": ["etam"],
+              "at": [0],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "karoti",
+              "parts": ["karoti"],
+              "at": [1],
+              "join": "m before k becomes ṃ",
+              "meaning": "makes",
+              "confidence": "high"
+            },
+            {
+              "form": "jayadevakaviḥ",
+              "parts": ["jayadeva", "kaviḥ"],
+              "at": [2],
+              "meaning": "the poet Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "prabandham",
+              "parts": ["prabandham"],
+              "at": [3],
+              "meaning": "a composition, a poem",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-3",
+      "section": "chapter-1",
+      "number": 3,
+      "metre": "drutavilambita",
+      "meaning": "If your heart is glad to remember Hari, if you are curious about the arts of love, then listen to the speech of Jayadeva. It is a string of sweet, tender and lovely words.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "yadi harismaraṇe sarasaṃ mano yadi vilāsakalāsu kutūhalam",
+          "easy": "yadi hari-smaraṇe sarasaṃ mano yadi vilāsa-kalāsu kutūhalam",
+          "words": [
+            {
+              "form": "yadi",
+              "parts": ["yadi"],
+              "at": [0],
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "harismaraṇe",
+              "parts": ["hari", "smaraṇe"],
+              "at": [1],
+              "meaning": "in remembering Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasam",
+              "parts": ["sarasam"],
+              "at": [2],
+              "meaning": "full of feeling",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": ["manaḥ"],
+              "at": [3],
+              "join": "m before m becomes ṃ",
+              "meaning": "the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "yadi",
+              "parts": ["yadi"],
+              "at": [4],
+              "join": "aḥ before y becomes o",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "vilāsakalāsu",
+              "parts": ["vilāsa", "kalāsu"],
+              "at": [5],
+              "meaning": "in the arts of love",
+              "confidence": "high"
+            },
+            {
+              "form": "kutūhalam",
+              "parts": ["kutūhalam"],
+              "at": [6],
+              "meaning": "eagerness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "madhurakomalakāntapadāvalīṃ śṛṇu tadā jayadevasarasvatīm",
+          "easy": "madhura-komala-kānta-padā-valīṃ śṛṇu tadā jayadeva-sarasvatīm",
+          "words": [
+            {
+              "form": "madhurakomalakāntapadāvalīm",
+              "parts": ["madhura", "komala", "kānta", "pada", "āvalīm"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "whose rows of words are sweet, soft and lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "śṛṇu",
+              "parts": ["śṛṇu"],
+              "at": [1],
+              "join": "m before ś becomes ṃ",
+              "meaning": "hear",
+              "confidence": "high"
+            },
+            {
+              "form": "tadā",
+              "parts": ["tadā"],
+              "at": [2],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "jayadevasarasvatīm",
+              "parts": ["jayadeva", "sarasvatīm"],
+              "at": [3],
+              "meaning": "the speech of Jayadeva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-4",
+      "section": "chapter-1",
+      "number": 4,
+      "metre": "shardulavikridita",
+      "meaning": "Umāpatidhara makes words put out new leaves. Only Jayadeva knows how to put them together with purity. Śaraṇa is praised for his quick flow in hard verse. No one is known to rival the teacher Govardhana in true works of love. Dhoyī, king of poets, remembers whatever he hears.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vācaḥ pallavayatyumāpatidharaḥ saṃdarbhaśuddhiṃ girāṃ jānīte jayadeva eva śaraṇaḥ ślāghyo durūhadruteḥ",
+          "easy": "vācaḥ pallavaya-tyumāpati-dharaḥ saṃdarbha-śuddhiṃ girāṃ jānīte jayadeva eva śaraṇaḥ ślāghyo durūha-druteḥ",
+          "words": [
+            {
+              "form": "vācaḥ",
+              "parts": ["vācaḥ"],
+              "at": [0],
+              "meaning": "words",
+              "confidence": "high"
+            },
+            {
+              "form": "pallavayati",
+              "parts": ["pallavayati"],
+              "at": [1],
+              "meaning": "makes sprout, spreads out",
+              "confidence": "high"
+            },
+            {
+              "form": "umāpatidharaḥ",
+              "parts": ["umāpati", "dharaḥ"],
+              "at": [1],
+              "join": "i + u becomes yu",
+              "meaning": "Umāpatidhara, a poet",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃdarbhaśuddhim",
+              "parts": ["saṃdarbha", "śuddhim"],
+              "at": [2],
+              "meaning": "purity of composition",
+              "confidence": "high"
+            },
+            {
+              "form": "girām",
+              "parts": ["girām"],
+              "at": [3],
+              "join": "m before g becomes ṃ",
+              "meaning": "of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "jānīte",
+              "parts": ["jānīte"],
+              "at": [4],
+              "join": "m before j becomes ṃ",
+              "meaning": "knows",
+              "confidence": "high"
+            },
+            {
+              "form": "jayadevaḥ",
+              "parts": ["jayadevaḥ"],
+              "at": [5],
+              "meaning": "Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [6],
+              "join": "ḥ drops before e",
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇaḥ",
+              "parts": ["śaraṇaḥ"],
+              "at": [7],
+              "meaning": "Śaraṇa, a poet",
+              "confidence": "high"
+            },
+            {
+              "form": "ślāghyaḥ",
+              "parts": ["ślāghyaḥ"],
+              "at": [8],
+              "meaning": "is to be praised",
+              "confidence": "high"
+            },
+            {
+              "form": "durūhadruteḥ",
+              "parts": ["durūha", "druteḥ"],
+              "at": [9],
+              "join": "aḥ before d becomes o",
+              "meaning": "for swift writing that is hard to follow",
+              "confidence": "medium",
+              "note": "The other wording is \"durūhadrute\", in swift verse that is hard to follow."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "vācaḥ pallavayatyumāpatidharaḥ saṃdarbhaśuddhiṃ girāṃ jānīte jayadeva eva śaraṇaḥ ślāghyo durūhadrute"
+            }
+          ]
+        },
+        {
+          "printed": "śṛṅgārottarasatprameyaracanairācāryagovardhanaspardhī ko ’pi na viśrutaḥ śrutidharo dhoyī kavikṣmāpatiḥ",
+          "easy": "śṛṅgārot-tarasat-prameya-racanai-rācārya-govardhana-spardhī ko ’pi na viśrutaḥ śruti-dharo dhoyī kavi-kṣmāpatiḥ",
+          "words": [
+            {
+              "form": "śṛṅgārottarasatprameyaracanaiḥ",
+              "parts": ["śṛṅgāra", "uttara", "sat", "prameya", "racanaiḥ"],
+              "at": [0],
+              "inside": ["a + u becomes o"],
+              "meaning": "with works on good themes in which love is foremost",
+              "confidence": "high"
+            },
+            {
+              "form": "ācāryagovardhanaspardhī",
+              "parts": ["ācārya", "govardhana", "spardhī"],
+              "at": [0],
+              "join": "ḥ before ā becomes r",
+              "meaning": "a rival of the teacher Govardhana",
+              "confidence": "high"
+            },
+            {
+              "form": "kaḥ",
+              "parts": ["kaḥ"],
+              "at": [1],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [3],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "viśrutaḥ",
+              "parts": ["viśrutaḥ"],
+              "at": [4],
+              "meaning": "is heard of",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutidharaḥ",
+              "parts": ["śruti", "dharaḥ"],
+              "at": [5],
+              "meaning": "who keeps what he hears",
+              "confidence": "high"
+            },
+            {
+              "form": "dhoyī",
+              "parts": ["dhoyī"],
+              "at": [6],
+              "join": "aḥ before dh becomes o",
+              "meaning": "Dhoyī, a poet",
+              "confidence": "high"
+            },
+            {
+              "form": "kavikṣmāpatiḥ",
+              "parts": ["kavi", "kṣmāpatiḥ"],
+              "at": [7],
+              "meaning": "the king of poets",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-5",
+      "section": "chapter-1",
+      "number": 5,
+      "song": 1,
+      "metre": "song",
+      "meaning": "In the waters of the flood you held up the Veda. You played the part of a boat, and did not tire. Keśava, who took the body of a fish, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "pralayapayodhijale dhṛtavānasi vedaṃ",
+          "easy": "pralaya-payodhi-jale dhṛtavā-nasi vedaṃ",
+          "words": [
+            {
+              "form": "pralayapayodhijale",
+              "parts": ["pralaya", "payodhi", "jale"],
+              "at": [0],
+              "meaning": "in the water of the ocean at the end of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtavān",
+              "parts": ["dhṛtavān"],
+              "at": [1],
+              "meaning": "held up",
+              "confidence": "high"
+            },
+            {
+              "form": "asi",
+              "parts": ["asi"],
+              "at": [1],
+              "meaning": "you have (with the word before)",
+              "confidence": "high"
+            },
+            {
+              "form": "vedam",
+              "parts": ["vedam"],
+              "at": [2],
+              "meaning": "the Veda",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vihitavahitracaritramakhedam",
+          "easy": "vihita-vahitra-caritra-makhedam",
+          "words": [
+            {
+              "form": "vihitavahitracaritram",
+              "parts": ["vihita", "vahitra", "caritram"],
+              "at": [0],
+              "meaning": "doing the work of a boat",
+              "confidence": "high"
+            },
+            {
+              "form": "akhedam",
+              "parts": ["akhedam"],
+              "at": [0],
+              "meaning": "without tiring",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtamīnaśarīra jaya jagadīśa hare",
+          "easy": "keśava dhṛta-mīna-śarīra jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtamīnaśarīra",
+              "parts": ["dhṛta", "mīna", "śarīra"],
+              "at": [1],
+              "meaning": "you who took the body of a fish",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-6",
+      "section": "chapter-1",
+      "number": 6,
+      "song": 1,
+      "metre": "song",
+      "meaning": "The earth rests on your very broad back, which is hard with rings of callus from bearing it. Keśava, who took the form of a tortoise, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kṣitirativipulatare tava tiṣṭhati pṛṣṭhe",
+          "easy": "kṣitirati-vipula-tare tava tiṣṭhati pṛṣṭhe",
+          "words": [
+            {
+              "form": "kṣitiḥ",
+              "parts": ["kṣitiḥ"],
+              "at": [0],
+              "meaning": "the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "ativipulatare",
+              "parts": ["ati", "vipula", "tare"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "on the very broad",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [1],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "tiṣṭhati",
+              "parts": ["tiṣṭhati"],
+              "at": [2],
+              "meaning": "stands, rests",
+              "confidence": "high"
+            },
+            {
+              "form": "pṛṣṭhe",
+              "parts": ["pṛṣṭhe"],
+              "at": [3],
+              "meaning": "on the back",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dharaṇidharaṇakiṇacakragariṣṭhe",
+          "easy": "dharaṇi-dharaṇa-kiṇa-cakra-gariṣṭhe",
+          "words": [
+            {
+              "form": "dharaṇidharaṇakiṇacakragariṣṭhe",
+              "parts": ["dharaṇi", "dharaṇa", "kiṇa", "cakra", "gariṣṭhe"],
+              "at": [0],
+              "meaning": "made very hard by rings of callus from bearing the earth",
+              "confidence": "medium",
+              "note": "Gariṣṭha is \"heaviest\". The scar tissue is taken to make the back heavy, and so thick and hard."
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtakacchaparūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-kacchapa-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtakacchaparūpa",
+              "parts": ["dhṛta", "kacchapa", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of a tortoise",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-7",
+      "section": "chapter-1",
+      "number": 7,
+      "song": 1,
+      "metre": "song",
+      "meaning": "The earth sits fixed on the tip of your tusk, like the dark mark sunk in the moon. Keśava, who took the form of a boar, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vasati daśanaśikhare dharaṇī tava lagnā",
+          "easy": "vasati daśana-śikhare dharaṇī tava lagnā",
+          "words": [
+            {
+              "form": "vasati",
+              "parts": ["vasati"],
+              "at": [0],
+              "meaning": "dwells, stays",
+              "confidence": "high"
+            },
+            {
+              "form": "daśanaśikhare",
+              "parts": ["daśana", "śikhare"],
+              "at": [1],
+              "meaning": "on the tip of the tusk",
+              "confidence": "high"
+            },
+            {
+              "form": "dharaṇī",
+              "parts": ["dharaṇī"],
+              "at": [2],
+              "meaning": "the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [3],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnā",
+              "parts": ["lagnā"],
+              "at": [4],
+              "meaning": "fixed, clinging",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śaśini kalaṅkakaleva nimagnā",
+          "easy": "śaśini kalaṅka-kaleva nimagnā",
+          "words": [
+            {
+              "form": "śaśini",
+              "parts": ["śaśini"],
+              "at": [0],
+              "meaning": "in the moon",
+              "confidence": "high"
+            },
+            {
+              "form": "kalaṅkakalā",
+              "parts": ["kalaṅka", "kalā"],
+              "at": [1],
+              "meaning": "the patch of the dark mark",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [1],
+              "join": "ā + i becomes e",
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "nimagnā",
+              "parts": ["nimagnā"],
+              "at": [2],
+              "meaning": "sunk",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtaśūkararūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-śūkara-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtaśūkararūpa",
+              "parts": ["dhṛta", "śūkara", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of a boar",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-8",
+      "section": "chapter-1",
+      "number": 8,
+      "song": 1,
+      "metre": "song",
+      "meaning": "On your fine lotus hand is a nail with a wonderful point. It tore apart Hiraṇyakaśipu, whose body was the bee. Keśava, who took the form of the man-lion, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "tava karakamalavare nakhamadbhutaśṛṅgaṃ",
+          "easy": "tava kara-kamala-vare nakha-madbhuta-śṛṅgaṃ",
+          "words": [
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [0],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "karakamalavare",
+              "parts": ["kara", "kamala", "vare"],
+              "at": [1],
+              "meaning": "on the best of lotus hands",
+              "confidence": "high"
+            },
+            {
+              "form": "nakham",
+              "parts": ["nakham"],
+              "at": [2],
+              "meaning": "the nail",
+              "confidence": "high"
+            },
+            {
+              "form": "adbhutaśṛṅgam",
+              "parts": ["adbhuta", "śṛṅgam"],
+              "at": [2],
+              "meaning": "with a wonderful point",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dalitahiraṇyakaśiputanubhṛṅgam",
+          "easy": "dalita-hiraṇya-kaśipu-tanu-bhṛṅgam",
+          "words": [
+            {
+              "form": "dalitahiraṇyakaśiputanubhṛṅgam",
+              "parts": ["dalita", "hiraṇyakaśipu", "tanu", "bhṛṅgam"],
+              "at": [0],
+              "meaning": "that tore the bee, the body of Hiraṇyakaśipu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtanaraharirūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-narahari-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtanaraharirūpa",
+              "parts": ["dhṛta", "nara", "hari", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of the man-lion",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-9",
+      "section": "chapter-1",
+      "number": 9,
+      "song": 1,
+      "metre": "song",
+      "meaning": "With your stride you outwit Bali, wonderful dwarf. The water from the nails of your feet makes people pure. Keśava, who took the form of a dwarf, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "chalayasi vikramaṇe balimadbhutavāmana",
+          "easy": "chalayasi vikramaṇe bali-madbhuta-vāmana",
+          "words": [
+            {
+              "form": "chalayasi",
+              "parts": ["chalayasi"],
+              "at": [0],
+              "meaning": "you outwit",
+              "confidence": "high"
+            },
+            {
+              "form": "vikramaṇe",
+              "parts": ["vikramaṇe"],
+              "at": [1],
+              "meaning": "in striding",
+              "confidence": "high"
+            },
+            {
+              "form": "balim",
+              "parts": ["balim"],
+              "at": [2],
+              "meaning": "Bali, the king of the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "adbhutavāmana",
+              "parts": ["adbhuta", "vāmana"],
+              "at": [2],
+              "meaning": "wonderful dwarf",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "padanakhanīrajanitajanapāvana",
+          "easy": "pada-nakha-nīra-janita-jana-pāvana",
+          "words": [
+            {
+              "form": "padanakhanīrajanitajanapāvana",
+              "parts": ["pada", "nakha", "nīra", "janita", "jana", "pāvana"],
+              "at": [0],
+              "meaning": "you who make people pure with the water from the nails of your feet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtavāmanarūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-vāmana-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtavāmanarūpa",
+              "parts": ["dhṛta", "vāmana", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of a dwarf",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-10",
+      "section": "chapter-1",
+      "number": 10,
+      "song": 1,
+      "metre": "song",
+      "meaning": "You bathe the world in water that is the blood of warriors, so that its evil goes and the burning of worldly life is calmed. Keśava, who took the form of the lord of the Bhṛgus, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kṣatriyarudhiramaye jagadapagatapāpaṃ",
+          "easy": "kṣatriya-rudhira-maye jagadapa-gata-pāpaṃ",
+          "words": [
+            {
+              "form": "kṣatriyarudhiramaye",
+              "parts": ["kṣatriya", "rudhira", "maye"],
+              "at": [0],
+              "meaning": "made of the blood of warriors",
+              "confidence": "high"
+            },
+            {
+              "form": "jagat",
+              "parts": ["jagat"],
+              "at": [1],
+              "meaning": "the world",
+              "confidence": "high"
+            },
+            {
+              "form": "apagatapāpam",
+              "parts": ["apagata", "pāpam"],
+              "at": [1],
+              "join": "t before a becomes d",
+              "meaning": "so that its evil is gone",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "snapayasi payasi śamitabhavatāpam",
+          "easy": "snapayasi payasi śamita-bhava-tāpam",
+          "words": [
+            {
+              "form": "snapayasi",
+              "parts": ["snapayasi"],
+              "at": [0],
+              "meaning": "you bathe",
+              "confidence": "high"
+            },
+            {
+              "form": "payasi",
+              "parts": ["payasi"],
+              "at": [1],
+              "meaning": "in water",
+              "confidence": "high"
+            },
+            {
+              "form": "śamitabhavatāpam",
+              "parts": ["śamita", "bhava", "tāpam"],
+              "at": [2],
+              "meaning": "so that the burning of worldly life is calmed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtabhṛgupatirūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-bhṛgupati-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtabhṛgupatirūpa",
+              "parts": ["dhṛta", "bhṛgu", "pati", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of the lord of the Bhṛgus, Paraśurāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-11",
+      "section": "chapter-1",
+      "number": 11,
+      "song": 1,
+      "metre": "song",
+      "meaning": "In battle you give to the directions a lovely offering that their guardians long for, the crowned heads of the ten-faced one. Keśava, who took the body of Rāma, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vitarasi dikṣu raṇe dikpatikamanīyaṃ",
+          "easy": "vitarasi dikṣu raṇe dikpati-kamanīyaṃ",
+          "words": [
+            {
+              "form": "vitarasi",
+              "parts": ["vitarasi"],
+              "at": [0],
+              "meaning": "you give out",
+              "confidence": "high"
+            },
+            {
+              "form": "dikṣu",
+              "parts": ["dikṣu"],
+              "at": [1],
+              "meaning": "in the directions",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇe",
+              "parts": ["raṇe"],
+              "at": [2],
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "dikpatikamanīyam",
+              "parts": ["dik", "pati", "kamanīyam"],
+              "at": [3],
+              "meaning": "longed for by the guardians of the directions",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "daśamukhamaulibaliṃ ramaṇīyam",
+          "easy": "daśamukha-mauli-baliṃ ramaṇīyam",
+          "words": [
+            {
+              "form": "daśamukhamaulibalim",
+              "parts": ["daśa", "mukha", "mauli", "balim"],
+              "at": [0],
+              "meaning": "the offering that is the crowned heads of the ten-faced one, Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ramaṇīyam",
+              "parts": ["ramaṇīyam"],
+              "at": [1],
+              "join": "m before r becomes ṃ",
+              "meaning": "lovely",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtarāmaśarīra jaya jagadīśa hare",
+          "easy": "keśava dhṛta-rāma-śarīra jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtarāmaśarīra",
+              "parts": ["dhṛta", "rāma", "śarīra"],
+              "at": [1],
+              "meaning": "you who took the body of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-12",
+      "section": "chapter-1",
+      "number": 12,
+      "song": 1,
+      "metre": "song",
+      "meaning": "On your bright body you wear a cloth dark as a rain cloud. It looks like the Yamunā, come close in fear of a blow from your plough. Keśava, who took the form of the bearer of the plough, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vahasi vapuṣi viśade vasanaṃ jaladābhaṃ",
+          "easy": "vahasi vapuṣi viśade vasanaṃ jaladābhaṃ",
+          "words": [
+            {
+              "form": "vahasi",
+              "parts": ["vahasi"],
+              "at": [0],
+              "meaning": "you wear",
+              "confidence": "high"
+            },
+            {
+              "form": "vapuṣi",
+              "parts": ["vapuṣi"],
+              "at": [1],
+              "meaning": "on the body",
+              "confidence": "high"
+            },
+            {
+              "form": "viśade",
+              "parts": ["viśade"],
+              "at": [2],
+              "meaning": "bright, white",
+              "confidence": "high"
+            },
+            {
+              "form": "vasanam",
+              "parts": ["vasanam"],
+              "at": [3],
+              "meaning": "a cloth",
+              "confidence": "high"
+            },
+            {
+              "form": "jaladābham",
+              "parts": ["jalada", "ābham"],
+              "at": [4],
+              "inside": ["a + ā becomes ā"],
+              "join": "m before j becomes ṃ",
+              "meaning": "looking like a rain cloud",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "halahatibhītimilitayamunābham",
+          "easy": "hala-hati-bhīti-milita-yamunābham",
+          "words": [
+            {
+              "form": "halahatibhītimilitayamunābham",
+              "parts": ["hala", "hati", "bhīti", "milita", "yamunā", "ābham"],
+              "at": [0],
+              "inside": ["ā + ā becomes ā"],
+              "meaning": "like the Yamunā, come close in fear of a blow from the plough",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtahaladhararūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-haladhara-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtahaladhararūpa",
+              "parts": ["dhṛta", "hala", "dhara", "rūpa"],
+              "at": [1],
+              "meaning": "you who took the form of the bearer of the plough, Balarāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-13",
+      "section": "chapter-1",
+      "number": 13,
+      "song": 1,
+      "metre": "song",
+      "meaning": "You find fault, ah, with the many texts of scripture that lay down sacrifice, for your heart is full of pity and they teach the killing of animals. Keśava, who took the body of the Buddha, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "nindasi yajñavidherahaha śrutijātaṃ",
+          "easy": "nindasi yajña-vidhe-rahaha śruti-jātaṃ",
+          "words": [
+            {
+              "form": "nindasi",
+              "parts": ["nindasi"],
+              "at": [0],
+              "meaning": "you find fault with",
+              "confidence": "high"
+            },
+            {
+              "form": "yajñavidheḥ",
+              "parts": ["yajña", "vidheḥ"],
+              "at": [1],
+              "meaning": "about the rules of sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "ahaha",
+              "parts": ["ahaha"],
+              "at": [1],
+              "join": "ḥ before a becomes r",
+              "meaning": "ah, alas",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutijātam",
+              "parts": ["śruti", "jātam"],
+              "at": [2],
+              "meaning": "the many texts of scripture",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sadayahṛdaya darśitapaśughātam",
+          "easy": "sadaya-hṛdaya darśita-paśu-ghātam",
+          "words": [
+            {
+              "form": "sadayahṛdaya",
+              "parts": ["sadaya", "hṛdaya"],
+              "at": [0],
+              "meaning": "you whose heart is full of pity",
+              "confidence": "high"
+            },
+            {
+              "form": "darśitapaśughātam",
+              "parts": ["darśita", "paśu", "ghātam"],
+              "at": [1],
+              "meaning": "in which the killing of animals is taught",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtabuddhaśarīra jaya jagadīśa hare",
+          "easy": "keśava dhṛta-buddha-śarīra jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtabuddhaśarīra",
+              "parts": ["dhṛta", "buddha", "śarīra"],
+              "at": [1],
+              "meaning": "you who took the body of the Buddha",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-14",
+      "section": "chapter-1",
+      "number": 14,
+      "song": 1,
+      "metre": "song",
+      "meaning": "To destroy the hosts of the mlecchas you take up a sword, terrible beyond words, like a comet. Keśava, who took the body of Kalki, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "mlecchanivahanidhane kalayasi karavālaṃ",
+          "easy": "mleccha-nivaha-nidhane kalayasi karavālaṃ",
+          "words": [
+            {
+              "form": "mlecchanivahanidhane",
+              "parts": ["mleccha", "nivaha", "nidhane"],
+              "at": [0],
+              "meaning": "for the destruction of the hosts of the mlecchas",
+              "confidence": "high"
+            },
+            {
+              "form": "kalayasi",
+              "parts": ["kalayasi"],
+              "at": [1],
+              "meaning": "you take up, wield",
+              "confidence": "high"
+            },
+            {
+              "form": "karavālam",
+              "parts": ["karavālam"],
+              "at": [2],
+              "meaning": "a sword",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhūmaketumiva kimapi karālam",
+          "easy": "dhūmaketu-miva kimapi karālam",
+          "words": [
+            {
+              "form": "dhūmaketum",
+              "parts": ["dhūmaketum"],
+              "at": [0],
+              "meaning": "a comet",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [0],
+              "meaning": "like",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": ["kim"],
+              "at": [1],
+              "meaning": "what (with api: beyond words)",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [1],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "karālam",
+              "parts": ["karālam"],
+              "at": [2],
+              "meaning": "terrible",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtakalkiśarīra jaya jagadīśa hare",
+          "easy": "keśava dhṛta-kalki-śarīra jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "Keśava, a name of Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtakalkiśarīra",
+              "parts": ["dhṛta", "kalki", "śarīra"],
+              "at": [1],
+              "meaning": "you who took the body of Kalki",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-15",
+      "section": "chapter-1",
+      "number": 15,
+      "song": 1,
+      "metre": "song",
+      "meaning": "Hear this noble song that the poet Jayadeva has uttered. It gives happiness, it gives what is good, and it is the best thing in worldly life. Keśava, who took ten forms, victory to you, Lord of the world, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śrījayadevakaveridamuditamudāraṃ",
+          "easy": "śrī-jayadeva-kave-rida-mudita-mudāraṃ",
+          "words": [
+            {
+              "form": "śrījayadevakaveḥ",
+              "parts": ["śrī", "jayadeva", "kaveḥ"],
+              "at": [0],
+              "meaning": "of the poet Śrī Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [0],
+              "join": "ḥ before i becomes r",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "uditam",
+              "parts": ["uditam"],
+              "at": [0],
+              "meaning": "what is said",
+              "confidence": "high"
+            },
+            {
+              "form": "udāram",
+              "parts": ["udāram"],
+              "at": [0],
+              "meaning": "noble, generous",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śṛṇu śubhadaṃ sukhadaṃ bhavasāram",
+          "easy": "śṛṇu śubhadaṃ sukhadaṃ bhava-sāram",
+          "words": [
+            {
+              "form": "śṛṇu",
+              "parts": ["śṛṇu"],
+              "at": [0],
+              "meaning": "hear",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhadam",
+              "parts": ["śubha", "dam"],
+              "at": [1],
+              "meaning": "giving good",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhadam",
+              "parts": ["sukha", "dam"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "giving happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavasāram",
+              "parts": ["bhava", "sāram"],
+              "at": [3],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the best thing in the world",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "śṛṇu sukhadaṃ śubhadaṃ bhavasāram"
+            }
+          ]
+        },
+        {
+          "printed": "keśava dhṛtadaśavidharūpa jaya jagadīśa hare",
+          "easy": "keśava dhṛta-daśavidha-rūpa jaya jagadīśa hare",
+          "words": [
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [0],
+              "meaning": "O Keśava (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtadaśavidharūpa",
+              "parts": ["dhṛta", "daśavidha", "rūpa"],
+              "at": [1],
+              "meaning": "you who took ten kinds of form",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": ["jagadīśa"],
+              "at": [3],
+              "meaning": "O Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-16",
+      "section": "chapter-1",
+      "number": 16,
+      "metre": "shardulavikridita",
+      "meaning": "You lift up the Vedas, you carry the world, you raise the globe of the earth, you tear the demons apart, you outwit Bali, you make an end of the warriors, you conquer Paulastya, you wield the plough, you spread compassion, you strike down the mlecchas. Kṛṣṇa, who took these ten forms, homage to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vedānuddharate jagannivahate bhūgolamudbibhrate daityāndārayate baliṃ chalayate kṣatrakṣayaṃ kurvate",
+          "easy": "vedā-nuddharate jagan-nivahate bhūgola-mudbibhrate daityān-dārayate baliṃ chalayate kṣatra-kṣayaṃ kurvate",
+          "words": [
+            {
+              "form": "vedān",
+              "parts": ["vedān"],
+              "at": [0],
+              "meaning": "the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "uddharate",
+              "parts": ["uddharate"],
+              "at": [0],
+              "meaning": "to him who lifts up",
+              "confidence": "high"
+            },
+            {
+              "form": "jagat",
+              "parts": ["jagat"],
+              "at": [1],
+              "meaning": "the world",
+              "confidence": "high"
+            },
+            {
+              "form": "nivahate",
+              "parts": ["nivahate"],
+              "at": [1],
+              "join": "t before n becomes n",
+              "meaning": "to him who carries",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūgolam",
+              "parts": ["bhū", "golam"],
+              "at": [2],
+              "meaning": "the globe of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "udbibhrate",
+              "parts": ["udbibhrate"],
+              "at": [2],
+              "meaning": "to him who holds up",
+              "confidence": "high"
+            },
+            {
+              "form": "daityān",
+              "parts": ["daityān"],
+              "at": [3],
+              "meaning": "the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "dārayate",
+              "parts": ["dārayate"],
+              "at": [3],
+              "meaning": "to him who tears apart",
+              "confidence": "high"
+            },
+            {
+              "form": "balim",
+              "parts": ["balim"],
+              "at": [4],
+              "meaning": "Bali",
+              "confidence": "high"
+            },
+            {
+              "form": "chalayate",
+              "parts": ["chalayate"],
+              "at": [5],
+              "join": "m before ch becomes ṃ",
+              "meaning": "to him who tricks",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣatrakṣayam",
+              "parts": ["kṣatra", "kṣayam"],
+              "at": [6],
+              "meaning": "the end of the warriors",
+              "confidence": "high"
+            },
+            {
+              "form": "kurvate",
+              "parts": ["kurvate"],
+              "at": [7],
+              "join": "m before k becomes ṃ",
+              "meaning": "to him who makes",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "vedānuddharate jagannivahate bhūgolamudbibhrate daityaṃ dārayate baliṃ chalayate kṣatrakṣayaṃ kurvate"
+            }
+          ]
+        },
+        {
+          "printed": "paulastyaṃ jayate halaṃ kalayate kāruṇyamātanvate mlecchānmūrchayate daśākṛtikṛte kṛṣṇāya tubhyaṃ namaḥ",
+          "easy": "paulastyaṃ jayate halaṃ kalayate kāruṇya-mātanvate mlecchān-mūrchayate daśā-kṛti-kṛte kṛṣṇāya tubhyaṃ namaḥ",
+          "words": [
+            {
+              "form": "paulastyam",
+              "parts": ["paulastyam"],
+              "at": [0],
+              "meaning": "the son of Pulastya's line (Rāvaṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "jayate",
+              "parts": ["jayate"],
+              "at": [1],
+              "join": "m before j becomes ṃ",
+              "meaning": "to him who conquers",
+              "confidence": "high"
+            },
+            {
+              "form": "halam",
+              "parts": ["halam"],
+              "at": [2],
+              "meaning": "the plough",
+              "confidence": "high"
+            },
+            {
+              "form": "kalayate",
+              "parts": ["kalayate"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "to him who bears",
+              "confidence": "high"
+            },
+            {
+              "form": "kāruṇyam",
+              "parts": ["kāruṇyam"],
+              "at": [4],
+              "meaning": "compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "ātanvate",
+              "parts": ["ātanvate"],
+              "at": [4],
+              "meaning": "to him who spreads",
+              "confidence": "high"
+            },
+            {
+              "form": "mlecchān",
+              "parts": ["mlecchān"],
+              "at": [5],
+              "meaning": "the barbarians",
+              "confidence": "high"
+            },
+            {
+              "form": "mūrchayate",
+              "parts": ["mūrchayate"],
+              "at": [5],
+              "meaning": "to him who strikes down",
+              "confidence": "high"
+            },
+            {
+              "form": "daśākṛtikṛte",
+              "parts": ["daśa", "ākṛti", "kṛte"],
+              "at": [6],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "to him who makes ten forms",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇāya",
+              "parts": ["kṛṣṇāya"],
+              "at": [7],
+              "meaning": "to Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": ["tubhyam"],
+              "at": [8],
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [9],
+              "join": "m before n becomes ṃ",
+              "meaning": "homage",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-17",
+      "section": "chapter-1",
+      "number": 17,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You rest on the round breast of Lakṣmī, you wear earrings, and a lovely garland of wild flowers plays about you. Refrain: Victory, victory to you, God, Hari!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śritakamalākucamaṇḍala dhṛtakuṇḍala e",
+          "easy": "śrita-kamalā-kuca-maṇḍala dhṛta-kuṇḍala e",
+          "words": [
+            {
+              "form": "śritakamalākucamaṇḍala",
+              "parts": ["śrita", "kamalā", "kuca", "maṇḍala"],
+              "at": [0],
+              "meaning": "you who rest on the round breasts of Kamalā (Lakṣmī)",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtakuṇḍala",
+              "parts": ["dhṛta", "kuṇḍala"],
+              "at": [1],
+              "meaning": "you who wear earrings",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "kalitalalitavanamāla jaya jaya deva hare",
+          "easy": "kalita-lalita-vana-māla jaya jaya deva hare",
+          "words": [
+            {
+              "form": "kalitalalitavanamāla",
+              "parts": ["kalita", "lalita", "vana", "māla"],
+              "at": [0],
+              "meaning": "you who wear a lovely garland of forest flowers",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-18",
+      "section": "chapter-1",
+      "number": 18,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You are the jewel in the circle of the sun. You break the round of worldly life. You are the swan on the lake of the sages' minds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "dinamaṇimaṇḍalamaṇḍana bhavakhaṇḍana e",
+          "easy": "dina-maṇi-maṇḍala-maṇḍana bhava-khaṇḍana e",
+          "words": [
+            {
+              "form": "dinamaṇimaṇḍalamaṇḍana",
+              "parts": ["dina", "maṇi", "maṇḍala", "maṇḍana"],
+              "at": [0],
+              "meaning": "ornament of the sun's disc",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavakhaṇḍana",
+              "parts": ["bhava", "khaṇḍana"],
+              "at": [1],
+              "meaning": "you who break rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "munijanamānasahaṃsa jaya jaya deva hare",
+          "easy": "muni-jana-mānasa-haṃsa jaya jaya deva hare",
+          "words": [
+            {
+              "form": "munijanamānasahaṃsa",
+              "parts": ["muni", "jana", "mānasa", "haṃsa"],
+              "at": [0],
+              "meaning": "swan on the lake of the sages' minds",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-19",
+      "section": "chapter-1",
+      "number": 19,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You crushed Kāliya, the snake full of poison. You delight people. You are the sun to the lotus that is the Yadu family.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kāliyaviṣadharagañjana janarañjana e",
+          "easy": "kāliya-viṣadhara-gañjana jana-rañjana e",
+          "words": [
+            {
+              "form": "kāliyaviṣadharagañjana",
+              "parts": ["kāliya", "viṣadhara", "gañjana"],
+              "at": [0],
+              "meaning": "you who humbled the snake Kāliya",
+              "confidence": "high"
+            },
+            {
+              "form": "janarañjana",
+              "parts": ["jana", "rañjana"],
+              "at": [1],
+              "meaning": "you who delight the people",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "yadukulanalinadineśa jaya jaya deva hare",
+          "easy": "yadu-kula-nalina-dineśa jaya jaya deva hare",
+          "words": [
+            {
+              "form": "yadukulanalinadineśa",
+              "parts": ["yadu", "kula", "nalina", "dina", "īśa"],
+              "at": [0],
+              "inside": ["a + ī becomes e"],
+              "meaning": "sun to the lotus of the Yadu family",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-20",
+      "section": "chapter-1",
+      "number": 20,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You destroyed Madhu, Mura and Naraka. You ride on Garuḍa. You are the source of the play of the gods.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "madhumuranarakavināśana garuḍāsana e",
+          "easy": "madhu-mura-naraka-vināśana garuḍā-sana e",
+          "words": [
+            {
+              "form": "madhumuranarakavināśana",
+              "parts": ["madhu", "mura", "naraka", "vināśana"],
+              "at": [0],
+              "meaning": "destroyer of Madhu, Mura and Naraka",
+              "confidence": "high"
+            },
+            {
+              "form": "garuḍāsana",
+              "parts": ["garuḍa", "āsana"],
+              "at": [1],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "you who sit on Garuḍa",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "surakulakelinidāna jaya jaya deva hare",
+          "easy": "sura-kula-keli-nidāna jaya jaya deva hare",
+          "words": [
+            {
+              "form": "surakulakelinidāna",
+              "parts": ["sura", "kula", "keli", "nidāna"],
+              "at": [0],
+              "meaning": "source of the games of the family of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-21",
+      "section": "chapter-1",
+      "number": 21,
+      "song": 2,
+      "metre": "song",
+      "meaning": "Your eyes are like petals of a spotless lotus. You set free from worldly life. You are the source of the house of the three worlds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "amalakamaladalalocana bhavamocana e",
+          "easy": "amala-kamala-dala-locana bhava-mocana e",
+          "words": [
+            {
+              "form": "amalakamaladalalocana",
+              "parts": ["amala", "kamala", "dala", "locana"],
+              "at": [0],
+              "meaning": "you whose eyes are clean lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavamocana",
+              "parts": ["bhava", "mocana"],
+              "at": [1],
+              "meaning": "you who free from rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "tribhuvanabhavananidāna jaya jaya deva hare",
+          "easy": "tribhuvana-bhavana-nidāna jaya jaya deva hare",
+          "words": [
+            {
+              "form": "tribhuvanabhavananidāna",
+              "parts": ["tri", "bhuvana", "bhavana", "nidāna"],
+              "at": [0],
+              "meaning": "first cause of the house of the three worlds",
+              "confidence": "medium",
+              "note": "The other wording is \"nidhāna\", the treasure of the three worlds."
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "tribhuvanabhavananidhāna jaya jaya deva hare"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-22",
+      "section": "chapter-1",
+      "number": 22,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You are the ornament of Janaka's daughter. You defeated Dūṣaṇa. In battle you laid the ten-necked Rāvaṇa to rest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "janakasutākṛtabhūṣaṇa jitadūṣaṇa e",
+          "easy": "janaka-sutā-kṛta-bhūṣaṇa jita-dūṣaṇa e",
+          "words": [
+            {
+              "form": "janakasutākṛtabhūṣaṇa",
+              "parts": ["janaka", "sutā", "kṛta", "bhūṣaṇa"],
+              "at": [0],
+              "meaning": "ornament made for Janaka's daughter (Sītā)",
+              "confidence": "high",
+              "alternatives": ["You whom Janaka's daughter adorned"]
+            },
+            {
+              "form": "jitadūṣaṇa",
+              "parts": ["jita", "dūṣaṇa"],
+              "at": [1],
+              "meaning": "conqueror of Dūṣaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "samaraśamitadaśakaṇṭha jaya jaya deva hare",
+          "easy": "samara-śamita-daśa-kaṇṭha jaya jaya deva hare",
+          "words": [
+            {
+              "form": "samaraśamitadaśakaṇṭha",
+              "parts": ["samara", "śamita", "daśa", "kaṇṭha"],
+              "at": [0],
+              "meaning": "you who put the ten-necked one (Rāvaṇa) to rest in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-23",
+      "section": "chapter-1",
+      "number": 23,
+      "song": 2,
+      "metre": "song",
+      "meaning": "You are beautiful as a new rain cloud. You held up Mount Mandara. You are the cakora bird that drinks the moon of Lakṣmī's face.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "abhinavajaladharasundara dhṛtamandara e",
+          "easy": "abhinava-jaladhara-sundara dhṛta-mandara e",
+          "words": [
+            {
+              "form": "abhinavajaladharasundara",
+              "parts": ["abhinava", "jaladhara", "sundara"],
+              "at": [0],
+              "meaning": "beautiful as a new rain cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtamandara",
+              "parts": ["dhṛta", "mandara"],
+              "at": [1],
+              "meaning": "you who held mount Mandara",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "śrīmukhacandracakora jaya jaya deva hare",
+          "easy": "śrīmukha-candra-cakora jaya jaya deva hare",
+          "words": [
+            {
+              "form": "śrīmukhacandracakora",
+              "parts": ["śrī", "mukha", "candra", "cakora"],
+              "at": [0],
+              "meaning": "cakora bird to the moon of Śrī's face",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-24",
+      "section": "chapter-1",
+      "number": 24,
+      "song": 2,
+      "metre": "song",
+      "meaning": "Think of us as those who have bowed at your feet. Give well-being to all who bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "tava caraṇe praṇatā vayamiti bhāvaya e",
+          "easy": "tava caraṇe praṇatā vayamiti bhāvaya e",
+          "words": [
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [0],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "caraṇe",
+              "parts": ["caraṇe"],
+              "at": [1],
+              "meaning": "at the foot",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇatāḥ",
+              "parts": ["praṇatāḥ"],
+              "at": [2],
+              "meaning": "bowed down",
+              "confidence": "high"
+            },
+            {
+              "form": "vayam",
+              "parts": ["vayam"],
+              "at": [3],
+              "join": "ḥ drops before v",
+              "meaning": "we",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāvaya",
+              "parts": ["bhāvaya"],
+              "at": [4],
+              "meaning": "consider, know",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [5],
+              "apart": true,
+              "meaning": "ah",
+              "confidence": "high",
+              "note": "The singer draws out this cry, so it does not join the word before it."
+            }
+          ]
+        },
+        {
+          "printed": "kuru kuśalaṃ praṇateṣu jaya jaya deva hare",
+          "easy": "kuru kuśalaṃ praṇateṣu jaya jaya deva hare",
+          "words": [
+            {
+              "form": "kuru",
+              "parts": ["kuru"],
+              "at": [0],
+              "meaning": "make",
+              "confidence": "high"
+            },
+            {
+              "form": "kuśalam",
+              "parts": ["kuśalam"],
+              "at": [1],
+              "meaning": "well-being",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇateṣu",
+              "parts": ["praṇateṣu"],
+              "at": [2],
+              "join": "m before p becomes ṃ",
+              "meaning": "for those who bow",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [3],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [4],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [5],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [6],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-25",
+      "section": "chapter-1",
+      "number": 25,
+      "song": 2,
+      "metre": "song",
+      "meaning": "This bright song of blessing by the poet Jayadeva gives joy.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śrījayadevakaveridaṃ kurute mudame",
+          "easy": "śrī-jayadeva-kave-ridaṃ kurute mudame",
+          "words": [
+            {
+              "form": "śrījayadevakaveḥ",
+              "parts": ["śrī", "jayadeva", "kaveḥ"],
+              "at": [0],
+              "meaning": "of the poet Śrī Jayadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [0],
+              "join": "ḥ before i becomes r",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "kurute",
+              "parts": ["kurute"],
+              "at": [1],
+              "join": "m before k becomes ṃ",
+              "meaning": "makes",
+              "confidence": "high"
+            },
+            {
+              "form": "mudam",
+              "parts": ["mudam"],
+              "at": [2],
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "e",
+              "parts": ["e"],
+              "at": [2],
+              "meaning": "ah",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "maṅgalamujjvalagīti jaya jaya deva hare",
+          "easy": "maṅgala-mujjvala-gīti jaya jaya deva hare",
+          "words": [
+            {
+              "form": "maṅgalam",
+              "parts": ["maṅgalam"],
+              "at": [0],
+              "meaning": "blessing",
+              "confidence": "high"
+            },
+            {
+              "form": "ujjvalagīti",
+              "parts": ["ujjvala", "gīti"],
+              "at": [0],
+              "meaning": "with bright song",
+              "confidence": "medium",
+              "note": "Here the words describe \"this\" blessing. The other wording is \"ujjvalagītam\", a bright song."
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [1],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": ["jaya"],
+              "at": [2],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": ["deva"],
+              "at": [3],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": ["hare"],
+              "at": [4],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "maṅgalamujjvalagītaṃ jaya jaya deva hare"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-26",
+      "section": "chapter-1",
+      "number": 26,
+      "metre": "vasantatilaka",
+      "meaning": "Madhusūdana holds Lakṣmī close, and saffron from her breast has marked his chest. It is as if his love showed on the outside. It is wet with the sweat of love's play. May that chest fulfil what you hold dear.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "padmāpayodharataṭīparirambhalagnakāśmīramudritamuro madhusūdanasya",
+          "easy": "padmā-payodhara-taṭī-parirambha-lagna-kāśmīra-mudrita-muro madhu-sūdanasya",
+          "words": [
+            {
+              "form": "padmāpayodharataṭīparirambhalagnakāśmīramudritam",
+              "parts": ["padmā", "payodhara", "taṭī", "parirambha", "lagna", "kāśmīra", "mudritam"],
+              "at": [0],
+              "meaning": "stamped with saffron that clung when he embraced the slopes of Padmā's breasts",
+              "confidence": "high"
+            },
+            {
+              "form": "uraḥ",
+              "parts": ["uraḥ"],
+              "at": [0],
+              "meaning": "the chest",
+              "confidence": "high"
+            },
+            {
+              "form": "madhusūdanasya",
+              "parts": ["madhu", "sūdanasya"],
+              "at": [1],
+              "join": "aḥ before m becomes o",
+              "meaning": "of the slayer of Madhu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vyaktānurāgamiva kheladanaṅgakhedasvedāmbupūramanupūrayatu priyaṃ vaḥ",
+          "easy": "vyaktā-nurāga-miva khela-danaṅga-kheda-svedāmbu-pūra-manupū-rayatu priyaṃ vaḥ",
+          "words": [
+            {
+              "form": "vyaktānurāgam",
+              "parts": ["vyakta", "anurāgam"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "with its love made visible",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [0],
+              "meaning": "as if",
+              "confidence": "high"
+            },
+            {
+              "form": "kheladanaṅgakhedasvedāmbupūram",
+              "parts": ["khelat", "anaṅga", "kheda", "sveda", "ambu", "pūram"],
+              "at": [1],
+              "inside": ["t before a becomes d", "a + a becomes ā"],
+              "meaning": "with a flood of sweat from the effort of playful love",
+              "confidence": "high"
+            },
+            {
+              "form": "anupūrayatu",
+              "parts": ["anupūrayatu"],
+              "at": [1],
+              "meaning": "may it fulfil",
+              "confidence": "high"
+            },
+            {
+              "form": "priyam",
+              "parts": ["priyam"],
+              "at": [2],
+              "meaning": "what is dear",
+              "confidence": "high"
+            },
+            {
+              "form": "vaḥ",
+              "parts": ["vaḥ"],
+              "at": [3],
+              "join": "m before v becomes ṃ",
+              "meaning": "to you all",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-27",
+      "section": "chapter-1",
+      "number": 27,
+      "metre": "shikharini",
+      "meaning": "In spring Rādhā, whose limbs are soft as spring flowers, wandered in the forest and searched for Kṛṣṇa again and again. The fever of love had filled her with anxious thoughts, and her pain grew. Her companion spoke to her tenderly.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vasante vāsantīkusumasukumārairavayavairbhramantīṃ kāntāre bahuvihitakṛṣṇānusaraṇām",
+          "easy": "vasante vāsantī-kusuma-sukumārai-ravayavair-bhramantīṃ kāntāre bahu-vihita-kṛṣṇā-nusaraṇām",
+          "words": [
+            {
+              "form": "vasante",
+              "parts": ["vasante"],
+              "at": [0],
+              "meaning": "in spring",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsantīkusumasukumāraiḥ",
+              "parts": ["vāsantī", "kusuma", "su", "kumāraiḥ"],
+              "at": [1],
+              "meaning": "delicate as the flowers of the spring vine",
+              "confidence": "high"
+            },
+            {
+              "form": "avayavaiḥ",
+              "parts": ["avayavaiḥ"],
+              "at": [1],
+              "join": "ḥ before a becomes r",
+              "meaning": "with limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "bhramantīm",
+              "parts": ["bhramantīm"],
+              "at": [1],
+              "join": "ḥ before bh becomes r",
+              "meaning": "wandering",
+              "confidence": "high"
+            },
+            {
+              "form": "kāntāre",
+              "parts": ["kāntāre"],
+              "at": [2],
+              "join": "m before k becomes ṃ",
+              "meaning": "in the wild forest",
+              "confidence": "high"
+            },
+            {
+              "form": "bahuvihitakṛṣṇānusaraṇām",
+              "parts": ["bahu", "vihita", "kṛṣṇa", "anusaraṇām"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "meaning": "who had searched for Kṛṣṇa in many ways",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "amandaṃ kandarpajvarajanitacintākulatayā valadbādhāṃ rādhāṃ sarasamidamūce sahacarī",
+          "easy": "amandaṃ kandarpa-jvara-janita-cintā-kulatayā valad-bādhāṃ rādhāṃ sarasa-mida-mūce sahacarī",
+          "words": [
+            {
+              "form": "amandam",
+              "parts": ["amandam"],
+              "at": [0],
+              "meaning": "strongly",
+              "confidence": "high"
+            },
+            {
+              "form": "kandarpajvarajanitacintākulatayā",
+              "parts": ["kandarpa", "jvara", "janita", "cintā", "ākulatayā"],
+              "at": [1],
+              "inside": ["ā + ā becomes ā"],
+              "join": "m before k becomes ṃ",
+              "meaning": "through the turmoil of thoughts that the fever of love brings",
+              "confidence": "high"
+            },
+            {
+              "form": "valadbādhām",
+              "parts": ["valat", "bādhām"],
+              "at": [2],
+              "inside": ["t before b becomes d"],
+              "meaning": "whose pain was growing",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhām",
+              "parts": ["rādhām"],
+              "at": [3],
+              "join": "m before r becomes ṃ",
+              "meaning": "to Rādhā",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasam",
+              "parts": ["sarasam"],
+              "at": [4],
+              "join": "m before s becomes ṃ",
+              "meaning": "with feeling",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [4],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "ūce",
+              "parts": ["ūce"],
+              "at": [4],
+              "meaning": "said",
+              "confidence": "high"
+            },
+            {
+              "form": "sahacarī",
+              "parts": ["sahacarī"],
+              "at": [5],
+              "meaning": "her friend",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-28",
+      "section": "chapter-1",
+      "number": 28,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The soft wind from the Malaya hills has brushed against lovely clove vines. The huts in the groves hum with swarms of bees and the calls of cuckoos. Refrain: Here in the sweet spring Hari plays. He dances with the young women, my friend, in the season that is so hard for those who are parted.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "lalitalavaṅgalatāpariśīlanakomalamalayasamīre",
+          "easy": "lalita-lavaṅga-latā-pari-śīlana-komala-malaya-samīre",
+          "words": [
+            {
+              "form": "lalitalavaṅgalatāpariśīlanakomalamalayasamīre",
+              "parts": ["lalita", "lavaṅga", "latā", "pariśīlana", "komala", "malaya", "samīre"],
+              "at": [0],
+              "meaning": "when the Malaya wind is soft from touching the lovely clove vines",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "madhukaranikarakarambitakokilakūjitakuñjakuṭīre",
+          "easy": "madhukara-nikara-karambita-kokila-kūjita-kuñja-kuṭīre",
+          "words": [
+            {
+              "form": "madhukaranikarakarambitakokilakūjitakuñjakuṭīre",
+              "parts": ["madhukara", "nikara", "karambita", "kokila", "kūjita", "kuñja", "kuṭīre"],
+              "at": [0],
+              "meaning": "when the huts of the bowers sound with cuckoos and swarms of bees",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "viharati haririha sarasavasante nṛtyati yuvatijanena samaṃ sakhi virahijanasya durante",
+          "easy": "viharati haririha sarasa-vasante nṛtyati yuvati-janena samaṃ sakhi virahi-janasya durante",
+          "words": [
+            {
+              "form": "viharati",
+              "parts": ["viharati"],
+              "at": [0],
+              "meaning": "plays",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [1],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": ["iha"],
+              "at": [1],
+              "join": "ḥ before i becomes r",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasavasante",
+              "parts": ["sarasa", "vasante"],
+              "at": [2],
+              "meaning": "in the spring full of feeling",
+              "confidence": "high"
+            },
+            {
+              "form": "nṛtyati",
+              "parts": ["nṛtyati"],
+              "at": [3],
+              "meaning": "dances",
+              "confidence": "high"
+            },
+            {
+              "form": "yuvatijanena",
+              "parts": ["yuvati", "janena"],
+              "at": [4],
+              "meaning": "the young women",
+              "confidence": "high"
+            },
+            {
+              "form": "samam",
+              "parts": ["samam"],
+              "at": [5],
+              "meaning": "together with",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhi",
+              "parts": ["sakhi"],
+              "at": [6],
+              "join": "m before s becomes ṃ",
+              "meaning": "friend",
+              "confidence": "high"
+            },
+            {
+              "form": "virahijanasya",
+              "parts": ["virahi", "janasya"],
+              "at": [7],
+              "meaning": "for people who are parted",
+              "confidence": "high"
+            },
+            {
+              "form": "durante",
+              "parts": ["dur", "ante"],
+              "at": [8],
+              "meaning": "which is hard to get through",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-29",
+      "section": "chapter-1",
+      "number": 29,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The wives of travellers grieve, stirred by love's wild longings. The bakula trees are thick with clusters of flowers crowded with bees.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "unmadamadanamanorathapathikavadhūjanajanitavilāpe",
+          "easy": "unmada-madana-manoratha-pathika-vadhū-jana-janita-vilāpe",
+          "words": [
+            {
+              "form": "unmadamadanamanorathapathikavadhūjanajanitavilāpe",
+              "parts": ["unmada", "madana", "manoratha", "pathika", "vadhū", "jana", "janita", "vilāpe"],
+              "at": [0],
+              "meaning": "when wild desire makes the wives of travellers lament",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "alikulasaṃkulakusumasamūhanirākulabakulakalāpe",
+          "easy": "ali-kula-saṃkula-kusuma-samūha-nirākula-bakula-kalāpe",
+          "words": [
+            {
+              "form": "alikulasaṃkulakusumasamūhanirākulabakulakalāpe",
+              "parts": ["ali", "kula", "saṃkula", "kusuma", "samūha", "nirākula", "bakula", "kalāpe"],
+              "at": [0],
+              "meaning": "when the bakula trees are full of flowers crowded with bees",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-30",
+      "section": "chapter-1",
+      "number": 30,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The tamāla trees wear garlands of new leaves that have caught the strong scent of musk. The bright kiṃśuka flowers look like the nails of Love, which tear the hearts of the young.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "mṛgamadasaurabharabhasavaśaṃvadanavadalamālatamāle",
+          "easy": "mṛgamada-saurabha-rabhasa-vaśaṃvada-nava-dala-māla-tamāle",
+          "words": [
+            {
+              "form": "mṛgamadasaurabharabhasavaśaṃvadanavadalamālatamāle",
+              "parts": ["mṛgamada", "saurabha", "rabhasa", "vaśaṃvada", "nava", "dala", "māla", "tamāle"],
+              "at": [0],
+              "meaning": "when the tamāla trees, garlanded with new leaves, have the strong scent of musk at their command",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yuvajanahṛdayavidāraṇamanasijanakharucikiṃśukajāle",
+          "easy": "yuva-jana-hṛdaya-vidāraṇa-manasija-nakha-ruci-kiṃśuka-jāle",
+          "words": [
+            {
+              "form": "yuvajanahṛdayavidāraṇamanasijanakharucikiṃśukajāle",
+              "parts": ["yuva", "jana", "hṛdaya", "vidāraṇa", "manasija", "nakha", "ruci", "kiṃśuka", "jāle"],
+              "at": [0],
+              "meaning": "when masses of kiṃśuka flowers shine like the nails of Love, tearing the hearts of the young",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-31",
+      "section": "chapter-1",
+      "number": 31,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The kesara flowers open, bright as the golden sceptre of King Love. The pāṭala flowers, with bees settled on them, look like Love's quivers.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "madanamahīpatikanakadaṇḍarucikesarakusumavikāse",
+          "easy": "madana-mahīpati-kanaka-daṇḍa-ruci-kesara-kusuma-vikāse",
+          "words": [
+            {
+              "form": "madanamahīpatikanakadaṇḍarucikesarakusumavikāse",
+              "parts": ["madana", "mahīpati", "kanaka", "daṇḍa", "ruci", "kesara", "kusuma", "vikāse"],
+              "at": [0],
+              "meaning": "when the open kesara flowers shine like the golden staff of King Love",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "militaśilīmukhapāṭalapaṭalakṛtasmaratūṇavilāse",
+          "easy": "milita-śilīmukha-pāṭala-paṭala-kṛta-smara-tūṇa-vilāse",
+          "words": [
+            {
+              "form": "militaśilīmukhapāṭalapaṭalakṛtasmaratūṇavilāse",
+              "parts": ["milita", "śilīmukha", "pāṭala", "paṭala", "kṛta", "smara", "tūṇa", "vilāse"],
+              "at": [0],
+              "meaning": "when the clusters of trumpet flowers, with bees gathered on them, look like Love's quiver",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "militaśilīmukhapāṭalipaṭalakṛtasmaratūṇavilāse"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-32",
+      "section": "chapter-1",
+      "number": 32,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The young karuṇa trees laugh with blossom to see that the world has lost its shyness. The directions bristle with ketaka flowers, shaped like spear points that cut those who are parted.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "vigalitalajjitajagadavalokanataruṇakaruṇakṛtahāse",
+          "easy": "vigalita-lajjita-jaga-dava-lokana-taruṇa-karuṇa-kṛta-hāse",
+          "words": [
+            {
+              "form": "vigalitalajjitajagadavalokanataruṇakaruṇakṛtahāse",
+              "parts": ["vigalita", "lajjita", "jagat", "avalokana", "taruṇa", "karuṇa", "kṛta", "hāse"],
+              "at": [0],
+              "inside": ["t before a becomes d"],
+              "meaning": "when the young karuṇa trees laugh to see the world lose its shame",
+              "confidence": "high",
+              "note": "Karuṇa is the name of a tree with white flowers, which are its laugh. The word also means \"pity\"."
+            }
+          ]
+        },
+        {
+          "printed": "virahinikṛntanakuntamukhākṛtiketakadanturitāśe",
+          "easy": "virahi-nikṛntana-kunta-mukhā-kṛti-ketaka-dantu-ritāśe",
+          "words": [
+            {
+              "form": "virahinikṛntanakuntamukhākṛtiketakadanturitāśe",
+              "parts": ["virahi", "nikṛntana", "kunta", "mukha", "ākṛti", "ketaka", "danturita", "āśe"],
+              "at": [0],
+              "inside": ["a + ā becomes ā", "a + ā becomes ā"],
+              "meaning": "when the sides of the sky bristle with ketaka flowers like spear points, which cut lonely lovers",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-33",
+      "section": "chapter-1",
+      "number": 33,
+      "song": 3,
+      "metre": "song",
+      "meaning": "Spring is sweet with the scent of mādhavī, and fragrant with fresh mālatī and jasmine. It bewilders even the minds of sages, and it is the friend of the young without any reason.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "mādhavikāparimalalalite navamālatijātisugandhau",
+          "easy": "mādhavikā-parimala-lalite nava-mālati-jāti-sugandhau",
+          "words": [
+            {
+              "form": "mādhavikāparimalalalite",
+              "parts": ["mādhavikā", "parimala", "lalite"],
+              "at": [0],
+              "meaning": "lovely with the scent of the mādhavikā vine",
+              "confidence": "high"
+            },
+            {
+              "form": "navamālatijātisugandhau",
+              "parts": ["nava", "mālati", "jāti", "su", "gandhau"],
+              "at": [1],
+              "meaning": "fragrant with new mālatī and jasmine",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "mādhavikāparimalalalite navamālikajātisugandhau"
+            }
+          ]
+        },
+        {
+          "printed": "munimanasāmapi mohanakāriṇi taruṇākāraṇabandhau",
+          "easy": "muni-manasā-mapi mohana-kāriṇi taruṇā-kāraṇa-bandhau",
+          "words": [
+            {
+              "form": "munimanasām",
+              "parts": ["muni", "manasām"],
+              "at": [0],
+              "meaning": "of the minds of sages",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [0],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "mohanakāriṇi",
+              "parts": ["mohana", "kāriṇi"],
+              "at": [1],
+              "meaning": "which bewilders",
+              "confidence": "high"
+            },
+            {
+              "form": "taruṇākāraṇabandhau",
+              "parts": ["taruṇa", "a", "kāraṇa", "bandhau"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "meaning": "a friend of the young who needs no reason",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "munimanasāmapi mohanakāriṇi taruṇakāraṇabandhau"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-34",
+      "section": "chapter-1",
+      "number": 34,
+      "song": 3,
+      "metre": "song",
+      "meaning": "The mango trees are in bud and thrill at the embrace of the swaying atimukta vine. The forest of Vṛndāvana is made pure by the water of the Yamunā that flows around it.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "sphuradatimuktalatāparirambhaṇamukulitapulakitacūte",
+          "easy": "sphura-datimukta-latā-pari-rambhaṇa-mukulita-pulakita-cūte",
+          "words": [
+            {
+              "form": "sphuradatimuktalatāparirambhaṇamukulitapulakitacūte",
+              "parts": ["sphurat", "atimukta", "latā", "parirambhaṇa", "mukulita", "pulakita", "cūte"],
+              "at": [0],
+              "inside": ["t before a becomes d"],
+              "meaning": "when the mango trees thrill and bud in the embrace of trembling atimukta vines",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vṛndāvanavipine parisaraparigatayamunājalapūte",
+          "easy": "vṛndāvana-vipine parisara-parigata-yamunā-jala-pūte",
+          "words": [
+            {
+              "form": "vṛndāvanavipine",
+              "parts": ["vṛndāvana", "vipine"],
+              "at": [0],
+              "meaning": "in the forest of Vṛndāvana",
+              "confidence": "high"
+            },
+            {
+              "form": "parisaraparigatayamunājalapūte",
+              "parts": ["parisara", "parigata", "yamunā", "jala", "pūte"],
+              "at": [1],
+              "meaning": "made pure by the water of the Yamunā that flows round it",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-35",
+      "section": "chapter-1",
+      "number": 35,
+      "song": 3,
+      "metre": "song",
+      "meaning": "These words of Jayadeva rise up, and their heart is the memory of Hari's feet. They paint the forest in the sweet time of spring, and with it the stirrings of love.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śrījayadevabhaṇitamidamudayati haricaraṇasmṛtisāram",
+          "easy": "śrī-jayadeva-bhaṇita-mida-mudayati hari-caraṇa-smṛti-sāram",
+          "words": [
+            {
+              "form": "śrījayadevabhaṇitam",
+              "parts": ["śrī", "jayadeva", "bhaṇitam"],
+              "at": [0],
+              "meaning": "what Śrī Jayadeva sang",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [0],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "udayati",
+              "parts": ["udayati"],
+              "at": [0],
+              "meaning": "rises",
+              "confidence": "high"
+            },
+            {
+              "form": "haricaraṇasmṛtisāram",
+              "parts": ["hari", "caraṇa", "smṛti", "sāram"],
+              "at": [1],
+              "meaning": "whose heart is the memory of Hari's feet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarasavasantasamayavanavarṇanamanugatamadanavikāram",
+          "easy": "sarasa-vasanta-samaya-vana-varṇana-manugata-madana-vikāram",
+          "words": [
+            {
+              "form": "sarasavasantasamayavanavarṇanam",
+              "parts": ["sarasa", "vasanta", "samaya", "vana", "varṇanam"],
+              "at": [0],
+              "meaning": "a picture of the forest in the spring, full of feeling",
+              "confidence": "high"
+            },
+            {
+              "form": "anugatamadanavikāram",
+              "parts": ["anugata", "madana", "vikāram"],
+              "at": [0],
+              "meaning": "which follows the changes that love brings",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-36",
+      "section": "chapter-1",
+      "number": 36,
+      "metre": "malini",
+      "meaning": "The wind blows and fills the woods with scent, from the pollen that shakes loose as the jasmine vines begin to open. It is the friend of the ketakī's fragrance and like the breath of Love. It burns the heart.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "daravidalitamallīvallicañcatparāgaprakaṭitapaṭavāsairvāsayankānanāni",
+          "easy": "dara-vidalita-mallī-valli-cañcat-parāga-prakaṭita-paṭavāsair-vāsayan-kānanāni",
+          "words": [
+            {
+              "form": "daravidalitamallīvallicañcatparāgaprakaṭitapaṭavāsaiḥ",
+              "parts": ["dara", "vidalita", "mallī", "valli", "cañcat", "parāga", "prakaṭita", "paṭavāsaiḥ"],
+              "at": [0],
+              "meaning": "with scented powder, the pollen that flies from half-open jasmine vines",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsayan",
+              "parts": ["vāsayan"],
+              "at": [0],
+              "join": "ḥ before v becomes r",
+              "meaning": "perfuming",
+              "confidence": "high"
+            },
+            {
+              "form": "kānanāni",
+              "parts": ["kānanāni"],
+              "at": [0],
+              "meaning": "the woods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "iha hi dahati cetaḥ ketakīgandhabandhuḥ prasaradasamabāṇaprāṇavadgandhavāhaḥ",
+          "easy": "iha hi dahati cetaḥ ketakī-gandha-bandhuḥ prasara-dasa-mabāṇa-prāṇa-vadgandha-vāhaḥ",
+          "words": [
+            {
+              "form": "iha",
+              "parts": ["iha"],
+              "at": [0],
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": ["hi"],
+              "at": [1],
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "dahati",
+              "parts": ["dahati"],
+              "at": [2],
+              "meaning": "burns",
+              "confidence": "high"
+            },
+            {
+              "form": "cetaḥ",
+              "parts": ["cetaḥ"],
+              "at": [3],
+              "meaning": "the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "ketakīgandhabandhuḥ",
+              "parts": ["ketakī", "gandha", "bandhuḥ"],
+              "at": [4],
+              "meaning": "friend of the ketakī's scent",
+              "confidence": "high"
+            },
+            {
+              "form": "prasaradasamabāṇaprāṇavat",
+              "parts": ["prasarat", "asamabāṇa", "prāṇa", "vat"],
+              "at": [5],
+              "inside": ["t before a becomes d"],
+              "meaning": "like the spreading breath of the god with the odd number of arrows (Love)",
+              "confidence": "high"
+            },
+            {
+              "form": "gandhavāhaḥ",
+              "parts": ["gandha", "vāhaḥ"],
+              "at": [5],
+              "join": "t before g becomes d",
+              "meaning": "the wind, bearer of scents",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-37",
+      "section": "chapter-1",
+      "number": 37,
+      "metre": "shardulavikridita",
+      "meaning": "The mango buds open, and bees greedy for their honey and scent shake them. The cuckoos play among them, and their soft calls bring fever to the ears. Travellers hardly live through these days. They think of the one who is dear as life, and only in that moment of thought do they feel the joy of being together.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "unmīlanmadhugandhalubdhamadhupavyādhūtacūtāṅkurakrīḍatkokilakākalīkalaravairudgīrṇakarṇajvarāḥ",
+          "easy": "unmīlan-madhu-gandha-lubdha-madhupa-vyādhūta-cūtāṅ-kura-krīḍat-kokila-kākalī-kalaravai-rudgīrṇa-karṇa-jvarāḥ",
+          "words": [
+            {
+              "form": "unmīlanmadhugandhalubdhamadhupavyādhūtacūtāṅkurakrīḍatkokilakākalīkalaravaiḥ",
+              "parts": ["unmīlat", "madhu", "gandha", "lubdha", "madhupa", "vyādhūta", "cūta", "aṅkura", "krīḍat", "kokila", "kākalī", "kalaravaiḥ"],
+              "at": [0],
+              "inside": ["t before m becomes n", "a + a becomes ā"],
+              "meaning": "with the soft low notes of cuckoos that play on mango shoots shaken by bees greedy for the scent of opening honey",
+              "confidence": "high"
+            },
+            {
+              "form": "udgīrṇakarṇajvarāḥ",
+              "parts": ["udgīrṇa", "karṇa", "jvarāḥ"],
+              "at": [0],
+              "join": "ḥ before u becomes r",
+              "meaning": "which pour out a fever for the ears",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "unmīlanmadhugandhalubdhamadhupavyādhūtacūtāṅkurakrīḍatkokilakākalīkalakalairudgīrṇakarṇajvarāḥ"
+            }
+          ]
+        },
+        {
+          "printed": "nīyante pathikaiḥ kathaṃ kathamapi dhyānāvadhānakṣaṇaprāptaprāṇasamāsamāgamarasollāsairamī vāsarāḥ",
+          "easy": "nīyante pathikaiḥ kathaṃ kathamapi dhyānā-vadhāna-kṣaṇa-prāpta-prāṇa-samā-samāgama-rasol-lāsai-ramī vāsarāḥ",
+          "words": [
+            {
+              "form": "nīyante",
+              "parts": ["nīyante"],
+              "at": [0],
+              "meaning": "are passed",
+              "confidence": "high"
+            },
+            {
+              "form": "pathikaiḥ",
+              "parts": ["pathikaiḥ"],
+              "at": [1],
+              "meaning": "by travellers",
+              "confidence": "high"
+            },
+            {
+              "form": "katham",
+              "parts": ["katham"],
+              "at": [2],
+              "meaning": "somehow",
+              "confidence": "high"
+            },
+            {
+              "form": "kathamapi",
+              "parts": ["kathamapi"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "with great trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyānāvadhānakṣaṇaprāptaprāṇasamāsamāgamarasollāsaiḥ",
+              "parts": ["dhyāna", "avadhāna", "kṣaṇa", "prāpta", "prāṇa", "samā", "samāgama", "rasa", "ullāsaiḥ"],
+              "at": [4],
+              "inside": ["a + a becomes ā", "a + u becomes o"],
+              "meaning": "who feel the joy of meeting the one dear as life, for the moment in which they fix their thoughts on her",
+              "confidence": "high"
+            },
+            {
+              "form": "amī",
+              "parts": ["amī"],
+              "at": [4],
+              "join": "ḥ before a becomes r",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsarāḥ",
+              "parts": ["vāsarāḥ"],
+              "at": [5],
+              "meaning": "days",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-38",
+      "section": "chapter-1",
+      "number": 38,
+      "metre": "vamshastha",
+      "meaning": "Murāri longed for the play that charms the heart, as many women pressed him in their arms. The friend pointed him out, not far away, and spoke to Rādhikā again.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "anekanārīparirambhasambhramasphuranmanohārivilāsalālasam",
+          "easy": "aneka-nārī-parirambha-sambhrama-sphuran-manohāri-vilāsa-lālasam",
+          "words": [
+            {
+              "form": "anekanārīparirambhasambhramasphuranmanohārivilāsalālasam",
+              "parts": ["aneka", "nārī", "parirambha", "sambhrama", "sphurat", "manohāri", "vilāsa", "lālasam"],
+              "at": [0],
+              "inside": ["t before m becomes n"],
+              "meaning": "longing for charming play that flashes in the rush to embrace many women",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "murārimārādupadarśayantyasau sakhī samakṣaṃ punarāha rādhikām",
+          "easy": "murāri-mārā-dupa-darśayan-tyasau sakhī samakṣaṃ punarāha rādhikām",
+          "words": [
+            {
+              "form": "murārim",
+              "parts": ["murārim"],
+              "at": [0],
+              "meaning": "Murāri, the foe of Mura (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "ārāt",
+              "parts": ["ārāt"],
+              "at": [0],
+              "meaning": "from near by",
+              "confidence": "high"
+            },
+            {
+              "form": "upadarśayantī",
+              "parts": ["upadarśayantī"],
+              "at": [0],
+              "join": "t before u becomes d",
+              "meaning": "pointing out",
+              "confidence": "high"
+            },
+            {
+              "form": "asau",
+              "parts": ["asau"],
+              "at": [0],
+              "join": "ī + a becomes ya",
+              "meaning": "she",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhī",
+              "parts": ["sakhī"],
+              "at": [1],
+              "meaning": "the friend",
+              "confidence": "high"
+            },
+            {
+              "form": "samakṣam",
+              "parts": ["samakṣam"],
+              "at": [2],
+              "meaning": "before her eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": ["punaḥ"],
+              "at": [3],
+              "join": "m before p becomes ṃ",
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "āha",
+              "parts": ["āha"],
+              "at": [3],
+              "join": "ḥ before ā becomes r",
+              "meaning": "said",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhikām",
+              "parts": ["rādhikām"],
+              "at": [4],
+              "meaning": "to Rādhā",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-39",
+      "section": "chapter-1",
+      "number": 39,
+      "song": 4,
+      "metre": "song",
+      "meaning": "His dark body is rubbed with sandal paste. He wears a yellow cloth and a garland of wild flowers. His jewelled earrings swing as he plays, and light up his cheeks and his smile. Refrain: Here Hari plays among the charming women, as they delight in their games.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "candanacarcitanīlakalevarapītavasanavanamālī",
+          "easy": "candana-carcita-nīla-kalevara-pīta-vasana-vana-mālī",
+          "words": [
+            {
+              "form": "candanacarcitanīlakalevarapītavasanavanamālī",
+              "parts": ["candana", "carcita", "nīla", "kalevara", "pīta", "vasana", "vana", "mālī"],
+              "at": [0],
+              "meaning": "with sandal paste on his dark body, in yellow clothes, with a garland of forest flowers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kelicalanmaṇikuṇḍalamaṇḍitagaṇḍayugaḥ smitaśālī",
+          "easy": "keli-calan-maṇi-kuṇḍala-maṇḍita-gaṇḍa-yugaḥ smita-śālī",
+          "words": [
+            {
+              "form": "kelicalanmaṇikuṇḍalamaṇḍitagaṇḍayugaḥ",
+              "parts": ["keli", "calat", "maṇi", "kuṇḍala", "maṇḍita", "gaṇḍa", "yugaḥ"],
+              "at": [0],
+              "inside": ["t before m becomes n"],
+              "meaning": "whose two cheeks are adorned by jewelled earrings that swing in the game",
+              "confidence": "high"
+            },
+            {
+              "form": "smitaśālī",
+              "parts": ["smita", "śālī"],
+              "at": [1],
+              "meaning": "smiling",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "kelicalanmaṇikuṇḍalamaṇḍitagaṇḍayugasmitaśālī"
+            }
+          ]
+        },
+        {
+          "printed": "haririha mugdhavadhūnikare vilāsini vilasati kelipare",
+          "easy": "haririha mugdha-vadhū-nikare vilāsini vilasati keli-pare",
+          "words": [
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [0],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": ["iha"],
+              "at": [0],
+              "join": "ḥ before i becomes r",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "mugdhavadhūnikare",
+              "parts": ["mugdha", "vadhū", "nikare"],
+              "at": [1],
+              "meaning": "in the crowd of artless women",
+              "confidence": "high"
+            },
+            {
+              "form": "vilāsini",
+              "parts": ["vilāsini"],
+              "at": [2],
+              "meaning": "playful",
+              "confidence": "high"
+            },
+            {
+              "form": "vilasati",
+              "parts": ["vilasati"],
+              "at": [3],
+              "meaning": "he plays",
+              "confidence": "high"
+            },
+            {
+              "form": "kelipare",
+              "parts": ["keli", "pare"],
+              "at": [4],
+              "meaning": "who are given up to the game",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-40",
+      "section": "chapter-1",
+      "number": 40,
+      "song": 4,
+      "metre": "song",
+      "meaning": "One of the cowherd women holds Hari close in her love, and sings after him in the high fifth note.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "pīnapayodharabhārabhareṇa hariṃ parirabhya sarāgam",
+          "easy": "pīna-payodhara-bhāra-bhareṇa hariṃ parirabhya sarāgam",
+          "words": [
+            {
+              "form": "pīnapayodharabhārabhareṇa",
+              "parts": ["pīna", "payodhara", "bhāra", "bhareṇa"],
+              "at": [0],
+              "meaning": "with the full weight of her heavy breasts",
+              "confidence": "high"
+            },
+            {
+              "form": "harim",
+              "parts": ["harim"],
+              "at": [1],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "parirabhya",
+              "parts": ["parirabhya"],
+              "at": [2],
+              "join": "m before p becomes ṃ",
+              "meaning": "embracing",
+              "confidence": "high"
+            },
+            {
+              "form": "sarāgam",
+              "parts": ["sa", "rāgam"],
+              "at": [3],
+              "meaning": "with passion",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "pīnapayodharabhāreṇa hariṃ parirabhya sarāgam"
+            }
+          ]
+        },
+        {
+          "printed": "gopavadhūranugāyati kācidudañcitapañcamarāgam",
+          "easy": "gopa-vadhū-ranu-gāyati kāci-dudañcita-pañcama-rāgam",
+          "words": [
+            {
+              "form": "gopavadhūḥ",
+              "parts": ["gopa", "vadhūḥ"],
+              "at": [0],
+              "meaning": "cowherd woman",
+              "confidence": "high"
+            },
+            {
+              "form": "anugāyati",
+              "parts": ["anugāyati"],
+              "at": [0],
+              "join": "ḥ before a becomes r",
+              "meaning": "sings after him",
+              "confidence": "high"
+            },
+            {
+              "form": "kācit",
+              "parts": ["kācit"],
+              "at": [1],
+              "meaning": "a certain, one",
+              "confidence": "high"
+            },
+            {
+              "form": "udañcitapañcamarāgam",
+              "parts": ["udañcita", "pañcama", "rāgam"],
+              "at": [1],
+              "join": "t before u becomes d",
+              "meaning": "raising the melody of the fifth note",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-41",
+      "section": "chapter-1",
+      "number": 41,
+      "song": 4,
+      "metre": "song",
+      "meaning": "Another charming woman thinks deeply of the lotus face of Madhusūdana. The play of his lively, restless eyes has woken love in her.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kāpi vilāsavilolavilocanakhelanajanitamanojam",
+          "easy": "kāpi vilāsa-vilola-vilocana-khelana-janita-manojam",
+          "words": [
+            {
+              "form": "kā",
+              "parts": ["kā"],
+              "at": [0],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [0],
+              "join": "ā + a becomes ā",
+              "meaning": "some",
+              "confidence": "high"
+            },
+            {
+              "form": "vilāsavilolavilocanakhelanajanitamanojam",
+              "parts": ["vilāsa", "vilola", "vilocana", "khelana", "janita", "manojam"],
+              "at": [1],
+              "meaning": "who wakes love by the play of his restless eyes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhyāyati mugdhavadhūradhikaṃ madhusūdanavadanasarojam",
+          "easy": "dhyāyati mugdha-vadhū-radhikaṃ madhu-sūdana-vadana-sarojam",
+          "words": [
+            {
+              "form": "dhyāyati",
+              "parts": ["dhyāyati"],
+              "at": [0],
+              "meaning": "thinks of, gazes at in her mind",
+              "confidence": "high"
+            },
+            {
+              "form": "mugdhavadhūḥ",
+              "parts": ["mugdha", "vadhūḥ"],
+              "at": [1],
+              "meaning": "artless woman",
+              "confidence": "high"
+            },
+            {
+              "form": "adhikam",
+              "parts": ["adhikam"],
+              "at": [1],
+              "join": "ḥ before a becomes r",
+              "meaning": "deeply",
+              "confidence": "high"
+            },
+            {
+              "form": "madhusūdanavadanasarojam",
+              "parts": ["madhu", "sūdana", "vadana", "sarojam"],
+              "at": [2],
+              "join": "m before m becomes ṃ",
+              "meaning": "the lotus face of the slayer of Madhu",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-42",
+      "section": "chapter-1",
+      "number": 42,
+      "song": 4,
+      "metre": "song",
+      "meaning": "Another, with lovely hips, leans to his cheek as if to whisper something in his ear. He thrills with pleasure, and she sweetly kisses her beloved.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kāpi kapolatale militā lapituṃ kimapi śrutimūle",
+          "easy": "kāpi kapola-tale militā lapituṃ kimapi śruti-mūle",
+          "words": [
+            {
+              "form": "kā",
+              "parts": ["kā"],
+              "at": [0],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [0],
+              "join": "ā + a becomes ā",
+              "meaning": "some",
+              "confidence": "high"
+            },
+            {
+              "form": "kapolatale",
+              "parts": ["kapola", "tale"],
+              "at": [1],
+              "meaning": "on the cheek",
+              "confidence": "high"
+            },
+            {
+              "form": "militā",
+              "parts": ["militā"],
+              "at": [2],
+              "meaning": "pressed close",
+              "confidence": "high"
+            },
+            {
+              "form": "lapitum",
+              "parts": ["lapitum"],
+              "at": [3],
+              "meaning": "to say",
+              "confidence": "high"
+            },
+            {
+              "form": "kimapi",
+              "parts": ["kimapi"],
+              "at": [4],
+              "join": "m before k becomes ṃ",
+              "meaning": "something",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutimūle",
+              "parts": ["śruti", "mūle"],
+              "at": [5],
+              "meaning": "at the root of the ear",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cāru cucumba nitambavatī dayitaṃ pulakairanukūle",
+          "easy": "cāru cucumba nitam-bavatī dayitaṃ pulakai-ranukūle",
+          "words": [
+            {
+              "form": "cāru",
+              "parts": ["cāru"],
+              "at": [0],
+              "meaning": "sweetly",
+              "confidence": "high"
+            },
+            {
+              "form": "cucumba",
+              "parts": ["cucumba"],
+              "at": [1],
+              "meaning": "kissed",
+              "confidence": "high"
+            },
+            {
+              "form": "nitambavatī",
+              "parts": ["nitambavatī"],
+              "at": [2],
+              "meaning": "a woman with fine hips",
+              "confidence": "high"
+            },
+            {
+              "form": "dayitam",
+              "parts": ["dayitam"],
+              "at": [3],
+              "meaning": "the beloved",
+              "confidence": "high"
+            },
+            {
+              "form": "pulakaiḥ",
+              "parts": ["pulakaiḥ"],
+              "at": [4],
+              "join": "m before p becomes ṃ",
+              "meaning": "with thrills",
+              "confidence": "high"
+            },
+            {
+              "form": "anukūle",
+              "parts": ["anukūle"],
+              "at": [4],
+              "join": "ḥ before a becomes r",
+              "meaning": "which was willing, favourable",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-43",
+      "section": "chapter-1",
+      "number": 43,
+      "song": 4,
+      "metre": "song",
+      "meaning": "One, eager for the arts of love, pulls at his fine cloth with her hand, as he goes to a pretty thicket of reeds on the bank of the Yamunā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "kelikalākutukena ca kācidamuṃ yamunājalakūle",
+          "easy": "keli-kalā-kutukena ca kācidamuṃ yamunā-jala-kūle",
+          "words": [
+            {
+              "form": "kelikalākutukena",
+              "parts": ["keli", "kalā", "kutukena"],
+              "at": [0],
+              "meaning": "out of eagerness for the arts of love",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kācit",
+              "parts": ["kācit"],
+              "at": [2],
+              "meaning": "a certain, one",
+              "confidence": "high"
+            },
+            {
+              "form": "amum",
+              "parts": ["amum"],
+              "at": [2],
+              "join": "t before a becomes d",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunājalakūle",
+              "parts": ["yamunā", "jala", "kūle"],
+              "at": [3],
+              "join": "m before y becomes ṃ",
+              "meaning": "by the water's edge of the Yamunā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mañjulavañjulakuñjagataṃ vicakarṣa kareṇa dukūle",
+          "easy": "mañjula-vañjula-kuñja-gataṃ vicakarṣa kareṇa dukūle",
+          "words": [
+            {
+              "form": "mañjulavañjulakuñjagatam",
+              "parts": ["mañjula", "vañjula", "kuñja", "gatam"],
+              "at": [0],
+              "meaning": "who had gone into the lovely bower of reeds",
+              "confidence": "high"
+            },
+            {
+              "form": "vicakarṣa",
+              "parts": ["vicakarṣa"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "pulled",
+              "confidence": "high"
+            },
+            {
+              "form": "kareṇa",
+              "parts": ["kareṇa"],
+              "at": [2],
+              "meaning": "with her hand",
+              "confidence": "high"
+            },
+            {
+              "form": "dukūle",
+              "parts": ["dukūle"],
+              "at": [3],
+              "meaning": "by his fine robe",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-44",
+      "section": "chapter-1",
+      "number": 44,
+      "song": 4,
+      "metre": "song",
+      "meaning": "In the joy of the rāsa dance one young woman dances with Hari, and he praises her. The clapping of hands sets her bangles ringing with the sweet notes of the flute.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "karatalatālataralavalayāvalikalitakalasvanavaṃśe",
+          "easy": "kara-tala-tāla-tarala-valayā-vali-kalita-kala-svana-vaṃśe",
+          "words": [
+            {
+              "form": "karatalatālataralavalayāvalikalitakalasvanavaṃśe",
+              "parts": ["kara", "tala", "tāla", "tarala", "valaya", "āvali", "kalita", "kala", "svana", "vaṃśe"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "when the sweet sound of the flute mixed with the rows of bangles that shook as hands beat time",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāsarase sahanṛtyaparā hariṇā yuvatiḥ praśaśaṃse",
+          "easy": "rāsa-rase saha-nṛtya-parā hariṇā yuvatiḥ praśaśaṃse",
+          "words": [
+            {
+              "form": "rāsarase",
+              "parts": ["rāsa", "rase"],
+              "at": [0],
+              "meaning": "in the joy of the rāsa dance",
+              "confidence": "high"
+            },
+            {
+              "form": "sahanṛtyaparā",
+              "parts": ["saha", "nṛtya", "parā"],
+              "at": [1],
+              "meaning": "eager to dance with him",
+              "confidence": "high"
+            },
+            {
+              "form": "hariṇā",
+              "parts": ["hariṇā"],
+              "at": [2],
+              "meaning": "by Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "yuvatiḥ",
+              "parts": ["yuvatiḥ"],
+              "at": [3],
+              "meaning": "the young woman",
+              "confidence": "high"
+            },
+            {
+              "form": "praśaśaṃse",
+              "parts": ["praśaśaṃse"],
+              "at": [4],
+              "meaning": "was praised",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-45",
+      "section": "chapter-1",
+      "number": 45,
+      "song": 4,
+      "metre": "song",
+      "meaning": "He embraces one, he kisses another, and he delights another lovely one. He looks at one who is beautiful in her smile, and he follows another who turns away.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śliṣyati kāmapi cumbati kāmapi kāmapi ramayati rāmām",
+          "easy": "śliṣyati kāmapi cumbati kāmapi kāmapi ramayati rāmām",
+          "words": [
+            {
+              "form": "śliṣyati",
+              "parts": ["śliṣyati"],
+              "at": [0],
+              "meaning": "he embraces",
+              "confidence": "high"
+            },
+            {
+              "form": "kām",
+              "parts": ["kām"],
+              "at": [1],
+              "meaning": "whom",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [1],
+              "meaning": "some",
+              "confidence": "high"
+            },
+            {
+              "form": "cumbati",
+              "parts": ["cumbati"],
+              "at": [2],
+              "meaning": "he kisses",
+              "confidence": "high"
+            },
+            {
+              "form": "kām",
+              "parts": ["kām"],
+              "at": [3],
+              "meaning": "whom",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [3],
+              "meaning": "some",
+              "confidence": "high"
+            },
+            {
+              "form": "kām",
+              "parts": ["kām"],
+              "at": [4],
+              "meaning": "whom",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [4],
+              "meaning": "some",
+              "confidence": "high"
+            },
+            {
+              "form": "ramayati",
+              "parts": ["ramayati"],
+              "at": [5],
+              "meaning": "he delights",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmām",
+              "parts": ["rāmām"],
+              "at": [6],
+              "meaning": "a lovely woman",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paśyati sasmitacārutarāmaparāmanugacchati vāmām",
+          "easy": "paśyati sasmita-cārutarā-maparā-manu-gacchati vāmām",
+          "words": [
+            {
+              "form": "paśyati",
+              "parts": ["paśyati"],
+              "at": [0],
+              "meaning": "he looks at",
+              "confidence": "high"
+            },
+            {
+              "form": "sasmitacārutarām",
+              "parts": ["sa", "smita", "cārutarām"],
+              "at": [1],
+              "meaning": "one who is lovelier for her smile",
+              "confidence": "high"
+            },
+            {
+              "form": "aparām",
+              "parts": ["aparām"],
+              "at": [1],
+              "meaning": "another",
+              "confidence": "high"
+            },
+            {
+              "form": "anugacchati",
+              "parts": ["anugacchati"],
+              "at": [1],
+              "meaning": "he follows",
+              "confidence": "high"
+            },
+            {
+              "form": "vāmām",
+              "parts": ["vāmām"],
+              "at": [2],
+              "meaning": "one who is contrary",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "paśyati sasmitacāruparāmaparāmanugacchati vāmām"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-46",
+      "section": "chapter-1",
+      "number": 46,
+      "song": 4,
+      "metre": "song",
+      "meaning": "This is Jayadeva's song of the wonderful secret play of Keśava in the forest of Vṛndāvana. It is graceful and brings renown. May it spread all that is good.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "śrījayadevabhaṇitamidamadbhutakeśavakelirahasyam",
+          "easy": "śrī-jayadeva-bhaṇita-mida-madbhuta-keśava-keli-rahasyam",
+          "words": [
+            {
+              "form": "śrījayadevabhaṇitam",
+              "parts": ["śrī", "jayadeva", "bhaṇitam"],
+              "at": [0],
+              "meaning": "what Śrī Jayadeva sang",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [0],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "adbhutakeśavakelirahasyam",
+              "parts": ["adbhuta", "keśava", "keli", "rahasyam"],
+              "at": [0],
+              "meaning": "the secret of Keśava's wonderful game",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "śrījayadevakaveridamadbhutakeśavakelirahasyam"
+            }
+          ]
+        },
+        {
+          "printed": "vṛndāvanavipine lalitaṃ vitanotu śubhāni yaśasyam",
+          "easy": "vṛndāvana-vipine lalitaṃ vitanotu śubhāni yaśasyam",
+          "words": [
+            {
+              "form": "vṛndāvanavipine",
+              "parts": ["vṛndāvana", "vipine"],
+              "at": [0],
+              "meaning": "in the forest of Vṛndāvana",
+              "confidence": "high"
+            },
+            {
+              "form": "lalitam",
+              "parts": ["lalitam"],
+              "at": [1],
+              "meaning": "lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "vitanotu",
+              "parts": ["vitanotu"],
+              "at": [2],
+              "join": "m before v becomes ṃ",
+              "meaning": "may it spread",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhāni",
+              "parts": ["śubhāni"],
+              "at": [3],
+              "meaning": "blessings",
+              "confidence": "high"
+            },
+            {
+              "form": "yaśasyam",
+              "parts": ["yaśasyam"],
+              "at": [4],
+              "meaning": "bringing honour",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-47",
+      "section": "chapter-1",
+      "number": 47,
+      "metre": "shardulavikridita",
+      "meaning": "He delights everyone and brings them joy. With limbs dark and soft as a row of blue lotuses he begins the festival of Love. The beautiful women of Vraja embrace him freely on every side, limb by limb. My friend, in spring Hari plays in his charm, like love itself in bodily form.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "viśveṣāmanurañjanena janayannānandamindīvaraśreṇīśyāmalakomalairupanayannaṅgairanaṅgotsavam",
+          "easy": "viśveṣā-manurañ-janena janayan-nānanda-mindīvara-śreṇī-śyāmala-komalai-rupanayan-naṅgai-ranaṅgot-savam",
+          "words": [
+            {
+              "form": "viśveṣām",
+              "parts": ["viśveṣām"],
+              "at": [0],
+              "meaning": "of all",
+              "confidence": "high"
+            },
+            {
+              "form": "anurañjanena",
+              "parts": ["anurañjanena"],
+              "at": [0],
+              "meaning": "by delighting",
+              "confidence": "high"
+            },
+            {
+              "form": "janayan",
+              "parts": ["janayan"],
+              "at": [1],
+              "meaning": "bringing about",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandam",
+              "parts": ["ānandam"],
+              "at": [1],
+              "join": "n doubles between a short vowel and ā",
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "indīvaraśreṇīśyāmalakomalaiḥ",
+              "parts": ["indīvara", "śreṇī", "śyāmala", "komalaiḥ"],
+              "at": [1],
+              "meaning": "dark and soft as rows of blue lotuses",
+              "confidence": "high"
+            },
+            {
+              "form": "upanayan",
+              "parts": ["upanayan"],
+              "at": [1],
+              "join": "ḥ before u becomes r",
+              "meaning": "bringing near",
+              "confidence": "high"
+            },
+            {
+              "form": "aṅgaiḥ",
+              "parts": ["aṅgaiḥ"],
+              "at": [1],
+              "join": "n doubles between a short vowel and a",
+              "meaning": "with his limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "anaṅgotsavam",
+              "parts": ["an", "aṅga", "utsavam"],
+              "at": [1],
+              "inside": ["a + u becomes o"],
+              "join": "ḥ before a becomes r",
+              "meaning": "the festival of the bodiless god (Love)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svacchandaṃ vrajasundarībhirabhitaḥ pratyaṅgamāliṅgitaḥ śṛṅgāraḥ sakhi mūrtimāniva madhau mugdho hariḥ krīḍati",
+          "easy": "svacchandaṃ vraja-sundarībhi-rabhitaḥ pratyaṅga-māliṅgitaḥ śṛṅgāraḥ sakhi mūrtimā-niva madhau mugdho hariḥ krīḍati",
+          "words": [
+            {
+              "form": "svacchandam",
+              "parts": ["svacchandam"],
+              "at": [0],
+              "meaning": "freely",
+              "confidence": "high"
+            },
+            {
+              "form": "vrajasundarībhiḥ",
+              "parts": ["vraja", "sundarībhiḥ"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "by the beautiful women of Vraja",
+              "confidence": "high"
+            },
+            {
+              "form": "abhitaḥ",
+              "parts": ["abhitaḥ"],
+              "at": [1],
+              "join": "ḥ before a becomes r",
+              "meaning": "on all sides",
+              "confidence": "high"
+            },
+            {
+              "form": "pratyaṅgam",
+              "parts": ["prati", "aṅgam"],
+              "at": [2],
+              "inside": ["i + a becomes ya"],
+              "meaning": "limb by limb",
+              "confidence": "high"
+            },
+            {
+              "form": "āliṅgitaḥ",
+              "parts": ["āliṅgitaḥ"],
+              "at": [2],
+              "meaning": "embraced",
+              "confidence": "high"
+            },
+            {
+              "form": "śṛṅgāraḥ",
+              "parts": ["śṛṅgāraḥ"],
+              "at": [3],
+              "meaning": "the feeling of love",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhi",
+              "parts": ["sakhi"],
+              "at": [4],
+              "meaning": "friend",
+              "confidence": "high"
+            },
+            {
+              "form": "mūrtimān",
+              "parts": ["mūrtimān"],
+              "at": [5],
+              "meaning": "in bodily form",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [5],
+              "meaning": "as if",
+              "confidence": "high"
+            },
+            {
+              "form": "madhau",
+              "parts": ["madhau"],
+              "at": [6],
+              "meaning": "in spring",
+              "confidence": "high"
+            },
+            {
+              "form": "mugdhaḥ",
+              "parts": ["mugdhaḥ"],
+              "at": [7],
+              "meaning": "charming, artless",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [8],
+              "join": "aḥ before h becomes o",
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "krīḍati",
+              "parts": ["krīḍati"],
+              "at": [9],
+              "meaning": "plays",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-48",
+      "section": "chapter-1",
+      "number": 48,
+      "metre": "shardulavikridita",
+      "meaning": "The wind from the sandal hills now goes to the mountain of Śiva and longs to plunge into the snow. Perhaps it is weary of the bites of the snakes that always live on its slopes. And the cuckoos see the buds on the tops of the soft mango trees, and in their joy break out in sweet, loud calls: \"Kuhū! Kuhū!\"",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "nityotsaṅgavasadbhujaṅgakavalakleśādiveśācalaṃ prāleyaplavanecchayānusarati śrīkhaṇḍaśailānilaḥ",
+          "easy": "nityot-saṅga-vasad-bhujaṅga-kavala-kleśā-dive-śācalaṃ prāleya-plavanec-chayā-nusarati śrīkhaṇḍa-śailā-nilaḥ",
+          "words": [
+            {
+              "form": "nityotsaṅgavasadbhujaṅgakavalakleśāt",
+              "parts": ["nitya", "utsaṅga", "vasat", "bhujaṅga", "kavala", "kleśāt"],
+              "at": [0],
+              "inside": ["a + u becomes o", "t before bh becomes d"],
+              "meaning": "from the pain of being swallowed by the snakes that always live in its lap",
+              "confidence": "medium",
+              "note": "The other wording begins with adya, \"today\"."
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [0],
+              "join": "t before i becomes d",
+              "meaning": "as if",
+              "confidence": "high"
+            },
+            {
+              "form": "īśācalam",
+              "parts": ["īśa", "acalam"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "join": "a + ī becomes e",
+              "meaning": "to the mountain of Śiva (Himālaya)",
+              "confidence": "high"
+            },
+            {
+              "form": "prāleyaplavanecchayā",
+              "parts": ["prāleya", "plavana", "icchayā"],
+              "at": [1],
+              "inside": ["a + i becomes e"],
+              "join": "m before p becomes ṃ",
+              "meaning": "with the wish to bathe in snow",
+              "confidence": "high"
+            },
+            {
+              "form": "anusarati",
+              "parts": ["anusarati"],
+              "at": [1],
+              "join": "ā + a becomes ā",
+              "meaning": "goes towards",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīkhaṇḍaśailānilaḥ",
+              "parts": ["śrīkhaṇḍa", "śaila", "anilaḥ"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "meaning": "the wind of the sandal mountain",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "adyotsaṅgavasadbhujaṅgakavalakleśādiveśācalaṃ prāleyaplavanecchayānusarati śrīkhaṇḍaśailānilaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "kiṃca snigdharasālamaulimukulānyālokya harṣodayādunmīlanti kuhūḥ kuhūriti kalottālāḥ pikānāṃ giraḥ",
+          "easy": "kiṃca snigdha-rasāla-mauli-mukulā-nyālokya harṣo-dayā-dunmīlanti kuhūḥ kuhūriti kalottālāḥ pikānāṃ giraḥ",
+          "words": [
+            {
+              "form": "kiṃca",
+              "parts": ["kiṃca"],
+              "at": [0],
+              "meaning": "and more",
+              "confidence": "high"
+            },
+            {
+              "form": "snigdharasālamaulimukulāni",
+              "parts": ["snigdha", "rasāla", "mauli", "mukulāni"],
+              "at": [1],
+              "meaning": "the buds on the tops of the glossy mango trees",
+              "confidence": "high"
+            },
+            {
+              "form": "ālokya",
+              "parts": ["ālokya"],
+              "at": [1],
+              "join": "i + ā becomes yā",
+              "meaning": "seeing",
+              "confidence": "high"
+            },
+            {
+              "form": "harṣodayāt",
+              "parts": ["harṣa", "udayāt"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "from rising joy",
+              "confidence": "high"
+            },
+            {
+              "form": "unmīlanti",
+              "parts": ["unmīlanti"],
+              "at": [2],
+              "join": "t before u becomes d",
+              "meaning": "break out",
+              "confidence": "high"
+            },
+            {
+              "form": "kuhūḥ",
+              "parts": ["kuhūḥ"],
+              "at": [3],
+              "meaning": "kuhū",
+              "confidence": "high"
+            },
+            {
+              "form": "kuhūḥ",
+              "parts": ["kuhūḥ"],
+              "at": [4],
+              "meaning": "kuhū",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [4],
+              "join": "ḥ before i becomes r",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "kalottālāḥ",
+              "parts": ["kala", "uttālāḥ"],
+              "at": [5],
+              "inside": ["a + u becomes o"],
+              "meaning": "sweet and high",
+              "confidence": "high"
+            },
+            {
+              "form": "pikānām",
+              "parts": ["pikānām"],
+              "at": [6],
+              "meaning": "of the cuckoos",
+              "confidence": "high"
+            },
+            {
+              "form": "giraḥ",
+              "parts": ["giraḥ"],
+              "at": [7],
+              "join": "m before g becomes ṃ",
+              "meaning": "the voices",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-govinda-1-49",
+      "section": "chapter-1",
+      "number": 49,
+      "metre": "shardulavikridita",
+      "meaning": "The cowherd women with their lovely brows were lost in the joy of the rāsa dance. In front of them Rādhā, blind with love, held him tight to her breast. \"Your face is lovely, it is made of nectar,\" she said, and under cover of praising his song she kissed him. He smiled and stole her heart. May that Hari protect you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "lines": [
+        {
+          "printed": "rāsollāsabhareṇa vibhramabhṛtāmābhīravāmabhruvāmabhyarṇe parirabhya nirbharamuraḥ premāndhayā rādhayā",
+          "easy": "rāsol-lāsa-bhareṇa vibhrama-bhṛtā-mābhīra-vāma-bhruvā-mabhyarṇe parirabhya nirbhara-muraḥ premāndhayā rādhayā",
+          "words": [
+            {
+              "form": "rāsollāsabhareṇa",
+              "parts": ["rāsa", "ullāsa", "bhareṇa"],
+              "at": [0],
+              "inside": ["a + u becomes o"],
+              "meaning": "in the full joy of the rāsa dance",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhramabhṛtām",
+              "parts": ["vibhrama", "bhṛtām"],
+              "at": [1],
+              "meaning": "full of graceful play",
+              "confidence": "high"
+            },
+            {
+              "form": "ābhīravāmabhruvām",
+              "parts": ["ābhīra", "vāma", "bhruvām"],
+              "at": [1],
+              "meaning": "of the cowherd women with lovely brows",
+              "confidence": "high"
+            },
+            {
+              "form": "abhyarṇe",
+              "parts": ["abhyarṇe"],
+              "at": [1],
+              "meaning": "in the presence",
+              "confidence": "high"
+            },
+            {
+              "form": "parirabhya",
+              "parts": ["parirabhya"],
+              "at": [2],
+              "meaning": "embracing",
+              "confidence": "high"
+            },
+            {
+              "form": "nirbharam",
+              "parts": ["nirbharam"],
+              "at": [3],
+              "meaning": "tightly",
+              "confidence": "high"
+            },
+            {
+              "form": "uraḥ",
+              "parts": ["uraḥ"],
+              "at": [3],
+              "meaning": "the chest",
+              "confidence": "high"
+            },
+            {
+              "form": "premāndhayā",
+              "parts": ["prema", "andhayā"],
+              "at": [4],
+              "inside": ["a + a becomes ā"],
+              "meaning": "blind with love",
+              "confidence": "high"
+            },
+            {
+              "form": "rādhayā",
+              "parts": ["rādhayā"],
+              "at": [5],
+              "meaning": "by Rādhā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sādhu tvadvadanaṃ sudhāmayamiti vyāhṛtya gītastutivyājādudbhaṭacumbitasmitamanohārī hariḥ pātu vaḥ",
+          "easy": "sādhu tvadvadanaṃ sudhā-maya-miti vyāhṛtya gīta-stuti-vyājā-dudbhaṭa-cumbita-smita-manohārī hariḥ pātu vaḥ",
+          "words": [
+            {
+              "form": "sādhu",
+              "parts": ["sādhu"],
+              "at": [0],
+              "meaning": "well",
+              "confidence": "high"
+            },
+            {
+              "form": "tvadvadanam",
+              "parts": ["tvat", "vadanam"],
+              "at": [1],
+              "inside": ["t before v becomes d"],
+              "meaning": "your face",
+              "confidence": "high"
+            },
+            {
+              "form": "sudhāmayam",
+              "parts": ["sudhā", "mayam"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "made of nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāhṛtya",
+              "parts": ["vyāhṛtya"],
+              "at": [3],
+              "meaning": "saying",
+              "confidence": "high"
+            },
+            {
+              "form": "gītastutivyājāt",
+              "parts": ["gīta", "stuti", "vyājāt"],
+              "at": [4],
+              "meaning": "on the pretext of praising his song",
+              "confidence": "high"
+            },
+            {
+              "form": "udbhaṭacumbitasmitamanohārī",
+              "parts": ["udbhaṭa", "cumbita", "smita", "manohārī"],
+              "at": [4],
+              "join": "t before u becomes d",
+              "meaning": "charming with a smile when he was boldly kissed",
+              "confidence": "high"
+            },
+            {
+              "form": "hariḥ",
+              "parts": ["hariḥ"],
+              "at": [5],
+              "meaning": "Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": ["pātu"],
+              "at": [6],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "vaḥ",
+              "parts": ["vaḥ"],
+              "at": [7],
+              "meaning": "you all",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

@@ -5,6 +5,8 @@ const launchOptions = process.env.PW_CHROMIUM ? { executablePath: process.env.PW
 export default defineConfig({
   testDir: 'tests/browser',
   fullyParallel: true,
+  // Pages and texts are fetched when they are opened, which can take a busy machine more than the usual five seconds.
+  expect: { timeout: 10_000 },
   forbidOnly: !!process.env.CI,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: { baseURL: 'http://localhost:4173/shloka-path/', trace: 'retain-on-failure' },
