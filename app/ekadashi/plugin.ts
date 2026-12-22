@@ -1,3 +1,4 @@
+import './came-from' // Has to watch the addresses before the reading, which is fetched, is opened.
 import type { Plugin } from '../lib/plugin'
 import CitySetting from './CitySetting.svelte'
 import { CLOSING } from './saved'
