@@ -40,6 +40,7 @@ const pages = [
   'names/lsn',
   'names/lsn/form',
   'name/lsn/109',
+  'names/questions',
   'offering',
   'offering/say',
   'stories',

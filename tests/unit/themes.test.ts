@@ -12,7 +12,7 @@ describe.each([vsn, lsn] as ThemeFile[])('$text', ({ text, themes, review }) => 
     expect(new Set(ids).size).toBe(ids.length)
     for (const theme of themes) {
       expect(theme.id).toMatch(/^[a-z]+$/)
-      expect(['repeats', 'others', 'commentaries', 'lsn']).not.toContain(theme.id)
+      expect(['repeats', 'others', 'commentaries', 'questions', 'lsn']).not.toContain(theme.id)
       expect(theme.title && theme.about, theme.id).toBeTruthy()
       for (const { title, names: places } of theme.groups) {
         const numbers = places.map(({ n }) => n)

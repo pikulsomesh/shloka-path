@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 
 test('a theme is found from Read, and each name leads to its verse and its page', async ({ page }) => {
@@ -83,4 +84,60 @@ test('the names of Lalitā have themes of their own', async ({ page }) => {
   await page.getByRole('link', { name: 'All themes' }).click()
   await page.getByRole('link', { name: /^The names of Viṣṇu/ }).click()
   await expect(page.getByRole('link', { name: /^Avatars/ })).toBeVisible()
+})
+
+test('five questions are asked gently, and a missed name comes back', async ({ page }) => {
+  const { kinds } = JSON.parse(readFileSync('content/questions/vsn.json', 'utf8')) as { kinds: { names: number[] }[] }
+  const names = JSON.parse(readFileSync('content/texts/vsn/names.data.json', 'utf8')) as { n: number; roman: string; meaning: string }[]
+  const pool = kinds.flatMap((kind) => kind.names).map((n) => names[n - 1]!)
+
+  await page.goto('./#/names')
+  await page.getByRole('link', { name: /^Five gentle questions/ }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Five gentle questions' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+  const round = page.locator('.round')
+
+  /** Answers one question, and says which name it was about. */
+  const answer = async (rightly: boolean): Promise<string> => {
+    const asked = (await round.locator('.ask').innerText()).trim()
+    const options = await round.locator('.options button').allInnerTexts()
+    expect(options).toHaveLength(3)
+    const toMeaning = await round.getByText('What does this name mean?').isVisible()
+    const right = pool.filter(({ roman, meaning }) => (toMeaning ? roman === asked && options.includes(meaning) : meaning === asked && options.includes(roman)))
+    expect(right.length, asked).toBeGreaterThan(0)
+    const expected = toMeaning ? right[0]!.meaning : right[0]!.roman
+    const choice = rightly ? expected : options.find((option) => option !== expected)!
+    await round.getByRole('button', { name: choice, exact: true }).click()
+    await expect(round.getByRole('status')).toContainText(rightly ? 'Yes.' : `Not this one. It is “${expected}”.`)
+    return right[0]!.roman
+  }
+
+  const missed = await answer(false)
+  await page.getByRole('button', { name: 'Next' }).click()
+  await expect(page.locator('#name-question')).toBeFocused()
+  for (let i = 2; i <= 5; i++) {
+    await expect(round.getByText(`${i} of 5`)).toBeVisible()
+    await answer(true)
+    await page.getByRole('button', { name: i === 5 ? 'Finish' : 'Next' }).click()
+  }
+  const list = page.getByRole('main').getByRole('listitem')
+  await expect(list).toHaveCount(5)
+  await expect(list.filter({ hasText: missed })).toHaveCount(1)
+  await expect(page.getByText('Any that you missed come back in the next five.')).toBeVisible()
+
+  await page.getByRole('button', { name: 'Five more' }).click()
+  const seen: string[] = []
+  for (let i = 1; i <= 5; i++) {
+    seen.push(await answer(true))
+    await page.getByRole('button', { name: i === 5 ? 'Finish' : 'Next' }).click()
+  }
+  expect(seen).toContain(missed)
+  await expect(page.getByText('Any that you missed')).toHaveCount(0)
+})
+
+test('the questions can be asked in Hindi', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'hi' })))
+  await page.goto('./#/names/questions')
+  await expect(page.locator('.round .translated[lang="hi"]').first()).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
 })
