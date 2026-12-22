@@ -103,6 +103,7 @@
       </div>
     {/each}
   </div>
+  <p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>
   {@render turn()}
 {/if}
 

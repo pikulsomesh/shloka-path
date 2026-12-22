@@ -5,7 +5,7 @@ import { serveCopy } from './site'
 const top = (id: string) => Math.round(document.getElementById(id)!.getBoundingClientRect().top)
 
 test('a verse deep in the text opens at the top of the screen and stays there', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const names = await page.evaluate(() => [...document.querySelectorAll('article')].map(({ id }) => id).filter((id) => id.startsWith('vsn-names-')))
   for (const id of [names[Math.floor(names.length / 2)]!, 'vsn-names-5']) {
     await page.goto('about:blank')
@@ -23,7 +23,7 @@ test('the commentary is loaded when a name is opened, and not before', async ({ 
   page.on('request', (request) => loaded.push(request.url()))
   await page.route('**/assets/names.data-*.js', (route) => route.abort(), { times: 1 })
   await page.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', { value: undefined }))
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await expect(page.locator('#vsn-names-1')).toBeVisible()
   expect(loaded.filter((url) => url.includes('names.data'))).toEqual([])
 

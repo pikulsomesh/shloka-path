@@ -15,6 +15,10 @@ export const verseSource = (verse: Verse, field: Field = 'meaning'): Source =>
 export const nameSource = (name: Name, field: Field = 'meaning'): Source =>
   ({ kind: 'names', text: texts.find(({ id }) => namesOf(id)[name.n - 1] === name)?.id ?? '', key: String(name.n), field })
 
+/** For a story behind a name: its title, its note, or one of its paragraphs, counted from 1. */
+export const storySource = (id: string, part: 'title' | 'note' | number): Source =>
+  ({ kind: 'verses', text: 'stories', key: `${id}-${part}`, field: 'meaning' })
+
 /** For the other reading of a name. */
 export const otherSource = (name: Name): Source => {
   const source = nameSource(name)

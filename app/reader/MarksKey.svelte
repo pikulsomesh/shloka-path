@@ -2,7 +2,7 @@
   import { settings, show } from '../lib/settings.svelte'
 </script>
 
-<details lang="en">
+<details>
   <summary>How to read the marks</summary>
   <ul>
     <li><b class="break">-</b> A place to split a long word. Say the pieces one after another, without a pause.</li>
