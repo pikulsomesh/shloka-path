@@ -22,8 +22,7 @@
     onsave: () => void
   } = $props()
 
-  const { from, to } = $derived(join)
-  const end = $derived(from.lines.length - 1)
+  const { from, to, start } = $derived(join)
   const words = $derived(wordsOf(to)[0]!)
   const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
 
@@ -82,7 +81,9 @@
 </p>
 
 <div class="lines" data-testid="what-next" tabindex="-1" bind:this={shownLines}>
-  <SanskritLine line={from.lines[end]!} {view} metre={from.metre} end={dandaAfter(from, end)} />
+  {#each from.lines.slice(start) as line, i (i)}
+    <SanskritLine {line} {view} metre={from.metre} end={dandaAfter(from, start + i)} />
+  {/each}
   <h2>{titleOf(to)}</h2>
   {#if to.speaker}<div class="speaker"><SanskritLine line={to.speaker} {view} metre="prose" /></div>{/if}
   <SanskritLine line={to.lines[0]!} {view} metre={to.metre} end={dandaAfter(to, 0)} {hidden} onreveal={reveal} />

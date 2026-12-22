@@ -6,7 +6,7 @@
       "id": "lingashtakam-1",
       "section": "hymn",
       "number": 1,
-      "metre": "matrasamaka",
+      "metre": "dodhaka",
       "lines": [
         {
           "printed": "brahmamurārisurārcitaliṅgaṃ nirmalabhāsitaśobhitaliṅgam",
@@ -231,7 +231,7 @@
       "id": "lingashtakam-3",
       "section": "hymn",
       "number": 3,
-      "metre": "matrasamaka",
+      "metre": "dodhaka",
       "lines": [
         {
           "printed": "sarvasugandhasulepitaliṅgaṃ buddhivivardhanakāraṇaliṅgam",
@@ -452,7 +452,7 @@
       "id": "lingashtakam-5",
       "section": "hymn",
       "number": 5,
-      "metre": "matrasamaka",
+      "metre": "dodhaka",
       "lines": [
         {
           "printed": "kuṅkumacandanalepitaliṅgaṃ paṅkajahārasuśobhitaliṅgam",
@@ -707,6 +707,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
+      "metreNote": "The metre has 16 beats in a quarter. In the third quarter the ṭi of dinakarakoṭi has to stay light before pra, as the hymn is sung.",
       "meaning": "I bow to that liṅga of Sadāśiva, which the hosts of gods worship and serve with love and devotion, and which shines like ten million suns.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
@@ -714,7 +715,7 @@
       "id": "lingashtakam-7",
       "section": "hymn",
       "number": 7,
-      "metre": "matrasamaka",
+      "metre": "dodhaka",
       "lines": [
         {
           "printed": "aṣṭadalopariveṣṭitaliṅgaṃ sarvasamudbhavakāraṇaliṅgam",

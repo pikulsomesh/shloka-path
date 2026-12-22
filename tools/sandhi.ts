@@ -40,6 +40,9 @@ const IRREGULAR = [
   // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
   ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
+  ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
+  // The edition writes n before st as it is written before t.
+  ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
 ] as const
 /**
  * Pairs around the pause in the middle of a line, mostly of the Śiva Sahasranāma, where the metre needs both vowels. The value
