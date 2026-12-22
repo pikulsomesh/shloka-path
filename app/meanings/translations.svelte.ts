@@ -6,6 +6,8 @@ import { languages, type Language, type OtherLanguage } from './languages'
 import type { Source } from './sources'
 
 let loaded = $state.raw<Partial<Record<OtherLanguage, Record<string, Translations>>>>({})
+/** The translations of the text on the screen, which come before all the others, so that nobody waits for a hundred files. */
+let first = $state.raw<Partial<Record<OtherLanguage, Record<string, Translations>>>>({})
 const status = $state({ failed: false })
 const busy = new Map<OtherLanguage, Promise<boolean>>()
 
@@ -18,10 +20,13 @@ export const isLoaded = (): boolean => settings.meanings !== 'en' && !!loaded[se
 /** What has been loaded for a language. It is another object once more has arrived. */
 export const translationsOf = (language: string): unknown => loaded[language as OtherLanguage]
 
+/** The same for the text on the screen, which may be here before the rest. Changes whenever its lines may take another height. */
+export const arrivedOf = (language: string): unknown => translationsOf(language) ?? first[language as OtherLanguage]
+
 /** The translation in the chosen language, or nothing when there is none or the English has changed since. */
 export function translate(source: Source, english: string, language: Language = settings.meanings): string | undefined {
   if (language === 'en') return
-  const texts = loaded[language]
+  const texts = loaded[language] ?? first[language]
   if (!texts) return
   if (source.kind === 'words') {
     const key = `${source.form} | ${english}`
@@ -41,6 +46,9 @@ export async function load(language: OtherLanguage): Promise<boolean> {
   return coming
 }
 
+/** Whether the address is that of a text, or of one of its verses, such as #/read/vsn-names-43. */
+const isOpen = (text: string): boolean => location.hash.split('/').some((part) => part === text || part.startsWith(`${text}-`))
+
 async function fetchLanguage(language: OtherLanguage): Promise<boolean> {
   const { script } = languages[language]
   status.failed = false
@@ -48,10 +56,15 @@ async function fetchLanguage(language: OtherLanguage): Promise<boolean> {
     const { filesOf } = await import('./files')
     const files = filesOf(language)
     const fetchAll = () => Promise.all(files.map(([, url]) => fetch(url)))
-    const responses = await fetchAll()
-    if (responses.some((response) => !response.ok)) throw new Error('A translation is missing')
-    const bodies: Translations[] = await Promise.all(responses.map((response) => response.json()))
-    loaded = { ...loaded, [language]: Object.fromEntries(files.map(([text], i) => [text, bodies[i]!])) }
+    const read = async (some: typeof files): Promise<Record<string, Translations>> =>
+      Object.fromEntries(await Promise.all(some.map(async ([text, url]) => {
+        const response = await fetch(url)
+        if (!response.ok) throw new Error('A translation is missing')
+        return [text, (await response.json()) as Translations] as const
+      })))
+    const open = await read(files.filter(([text]) => isOpen(text)))
+    first = { ...first, [language]: open }
+    loaded = { ...loaded, [language]: { ...open, ...(await read(files.filter(([text]) => !(text in open)))) } }
     // On a first visit the service worker starts too late to have kept them, so it gets a second chance.
     const worker = navigator.serviceWorker
     if (worker && !worker.controller) {

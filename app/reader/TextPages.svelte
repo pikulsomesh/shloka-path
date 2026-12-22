@@ -9,7 +9,7 @@
   import { settings } from '../lib/settings.svelte'
   import type { Section, Text } from '../lib/text'
   import { simpleMeanings } from '../meanings/simple'
-  import { isLoaded } from '../meanings/translations.svelte'
+  import { arrivedOf } from '../meanings/translations.svelte'
   import Pages from './Pages.svelte'
   import PageVerse from './PageVerse.svelte'
   import WordDetails from './WordDetails.svelte'
@@ -94,7 +94,7 @@
   {notice}
   {finish}
   {after}
-  redraw={[longer, simple, view, isLoaded(), arrived]}
+  redraw={[longer, simple, view, arrivedOf(settings.meanings), arrived]}
 >
   {#snippet choices()}
     <Choice label="View" bind:value={view} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />

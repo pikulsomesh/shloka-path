@@ -66,3 +66,13 @@ for (const theme of ['light', 'dark']) {
     expect(violations.map(({ id, nodes }) => `${id} at ${nodes[0]?.target}`)).toEqual([])
   })
 }
+
+test('the meaning of the open text does not wait for the other texts', async ({ page, context }) => {
+  // Every other file of translations is held back.
+  await context.route(/assets\/meanings-or-(?!vsn-)/, () => {})
+  await page.goto('./#/read/vsn-prayers-1')
+  await expect(page.locator('article .meaning').first()).toBeVisible()
+  await pick(page, page.locator('.tools'), { language: 'ଓଡ଼ିଆ' })
+  await expect(page.locator('article .meaning').first()).toHaveText(/^[\u0b00-\u0b7f]/)
+  await expect(page.locator('article li .meaning').first()).toHaveText(/[\u0b00-\u0b7f]/)
+})
