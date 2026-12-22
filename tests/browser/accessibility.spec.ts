@@ -27,6 +27,10 @@ const pages = [
   'names/others',
   'ekadashi/city',
   'ekadashi/calendar',
+  'sounds',
+  'sounds/long-and-short',
+  'sounds/verse-beat',
+  'sounds/why-h-changes',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
