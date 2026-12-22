@@ -166,3 +166,18 @@ test('rating a try has large buttons, beside the verse when there is room', asyn
   expect(easy.x).toBeGreaterThan(verse.x + verse.width)
   expect(easy.height).toBeGreaterThanOrEqual(56)
 })
+
+test('the closing mark of a verse never stands alone on a row', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'odia' })))
+  for (const width of [744, 800, 820, 834, 1032]) {
+    await open(page, 'read/jagannathashtakam-1', [width, 1180])
+    await page.evaluate(() => document.fonts.ready)
+    const alone = await page.locator('article .danda').evaluateAll((marks) =>
+      marks.filter((mark) => {
+        const row = mark.getBoundingClientRect()
+        const word = [...mark.closest('.quarter')!.querySelectorAll('[data-at]')].at(-1)!.getClientRects()
+        return row.top >= word[word.length - 1]!.bottom
+      }).map((mark) => mark.closest('article')!.id))
+    expect(alone, `${width}`).toEqual([])
+  }
+})

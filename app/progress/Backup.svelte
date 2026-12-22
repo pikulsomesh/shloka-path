@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { forgetArrivals } from '../lib/local'
   import { thisDevice } from '../lib/this-device.svelte'
   import './buttons.css'
   import { carryNow } from '../carry/carry'
@@ -23,6 +24,7 @@
 
   function clearDevice() {
     thisDevice.choose('auto')
+    forgetArrivals()
     try {
       for (const key of placesAndChoices) {
         localStorage.removeItem(key)
