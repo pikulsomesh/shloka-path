@@ -859,8 +859,8 @@
       "meaningSource": "Written for this app by Claude, not checked by a person yet",
       "lines": [
         {
-          "printed": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanādhṛtiḥ",
-          "easy": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaś-cetanā-dhṛtiḥ",
+          "printed": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanā dhṛtiḥ",
+          "easy": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaś-cetanā dhṛtiḥ",
           "words": [
             {
               "form": "icchā",
@@ -912,7 +912,7 @@
             {
               "form": "dhṛtiḥ",
               "parts": ["dhṛtiḥ"],
-              "at": [4],
+              "at": [5],
               "meaning": "steadiness",
               "confidence": "high"
             }
@@ -2773,8 +2773,8 @@
       "meaningSource": "Written for this app by Claude, not checked by a person yet",
       "lines": [
         {
-          "printed": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥsaha",
-          "easy": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ-saha",
+          "printed": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha",
+          "easy": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha",
           "words": [
             {
               "form": "yaḥ",
@@ -2832,7 +2832,7 @@
             {
               "form": "saha",
               "parts": ["saha"],
-              "at": [6],
+              "at": [7],
               "meaning": "together with",
               "confidence": "high"
             }
