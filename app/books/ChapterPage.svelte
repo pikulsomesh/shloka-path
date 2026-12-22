@@ -18,6 +18,7 @@
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
   import { writeLine } from './write'
+  import { chapterName, kindName, languageNames } from './names'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
 
@@ -52,6 +53,9 @@
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
   /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
   const isSong = (kind?: string) => !!kind?.startsWith('Song ')
+
+  /** A line that holds two quarters, each closed by a bar or a comma, breaks between them on a narrow screen. */
+  const quarters = (line: string) => line.split(/(?<=[।,]) (?=\S)/)
 
   async function open() {
     problem = ''
@@ -106,8 +110,8 @@
 
 {#snippet turn()}
   <nav aria-label="Chapters">
-    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`}</a>{:else}<span></span>{/if}
-    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`} →</a>{:else}<span></span>{/if}
+    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {chapterName(entry, part.id === division ? undefined : part)}</a>{:else}<span></span>{/if}
+    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{chapterName(entry, part.id === division ? undefined : part)} →</a>{:else}<span></span>{/if}
   </nav>
 {/snippet}
 
@@ -116,6 +120,11 @@
 {#snippet nothing()}{/snippet}
 
 {#snippet intro(entry: IndexedChapter)}
+  {#if bookLanguage !== 'sa'}
+    <p class="note">
+      {#if blocks?.some(({ language }) => language === 'sa')}This is in {languageNames[bookLanguage]}, except the verses marked “in Sanskrit”.{:else}This is in {languageNames[bookLanguage]}.{/if}
+    </p>
+  {/if}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
   {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
@@ -137,7 +146,7 @@
     <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
       {#if isSong(block.kind)}
         {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
-      {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
+      {:else if block.kind}<p class="speaker" lang="en">{#if sanskrit && bookLanguage !== 'sa'}{kindName(block.kind)}, in Sanskrit{:else}{kindName(block.kind)}{/if}</p>{/if}
       {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
       {#each block.lines as line, l (l)}
       {#if sanskrit}
@@ -147,7 +156,7 @@
         {:else if language === 'or'}
           <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
         {:else}
-          <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
+          <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
       {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
@@ -170,7 +179,7 @@
   </Pages>
 {:else}
 <p class="book"><a href="#/book/{book.id}">{book.title}</a> <LanguageTag language={bookLanguage} /></p>
-<h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
+<h1>{here ? chapterName(here.entry, here.part) : book.title}</h1>
 
 {#if problem === 'missing'}
   <p>This chapter is not in the book. <a href="#/book/{book.id}">See all chapters</a>.</p>
@@ -200,10 +209,11 @@
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-  .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
   /* Both halves of a short couplet share a row where they fit, as they are printed. */
   .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }
+  .plain span { display: inline-block; }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
     .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }

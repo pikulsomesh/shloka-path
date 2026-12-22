@@ -61,3 +61,22 @@ pages('a chapter can be read page by page, and goes on to the next one', async (
   await page.getByRole('link', { name: 'Close' }).click()
   await expect(page.getByRole('link', { name: /^Continue: Uttara Khaṇḍa 41/ })).toBeVisible()
 })
+
+test('a book names its language and marks the verses in another one', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas/bala/1-10')
+  await expect(page.getByText('This is in Awadhi, except the verses marked “in Sanskrit”.')).toBeVisible()
+  await expect(page.getByText('Shloka, in Sanskrit').first()).toBeVisible()
+  await page.goto('#/book/hanuman-chalisa')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.getByText('This is in Awadhi.', { exact: true })).toBeVisible()
+})
+
+test('a book whose chapters have names turns pages and remembers the place', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 1 to 10')
+  await page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Dohas 11 to 20' }).first().click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 11 to 20')
+  await page.goto('#/book/ramcharitmanas')
+  await expect(page.getByRole('link', { name: 'Continue: Bāl Kāṇḍ, Dohas 11 to 20' })).toBeVisible()
+})

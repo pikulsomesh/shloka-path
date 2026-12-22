@@ -19,6 +19,8 @@ export interface BookInfo {
   state?: string
   /** What is missing or damaged, in sentences for the reader. */
   gaps: string[]
+  /** What the book has and lacks beside its text, where that is more than the text alone. */
+  state?: string
   /** What a division is called, such as "Book" or "Part". */
   divisionName?: string
   divisions: Division[]
@@ -38,6 +40,8 @@ export interface Division {
 export interface Chapter {
   /** The name of the file, and part of every address. */
   id: string
+  /** What it is called where "Chapter 7" would be wrong, such as "Dohas 1 to 10". */
+  name?: string
   title?: string
   /** Something the reader should know about this chapter, such as verses that are missing in the source. */
   note?: string
