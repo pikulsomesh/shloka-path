@@ -1,4 +1,4 @@
-import { deviceOf } from '../lib/device'
+import { thisDevice } from '../lib/this-device.svelte'
 
 /** Only browsers built on Chrome have this event, so TypeScript does not know it. */
 interface InstallEvent extends Event {
@@ -8,7 +8,9 @@ interface InstallEvent extends Event {
 class Install {
   #event = $state.raw<InstallEvent | null>(null)
   installed = $state(false)
-  readonly device = deviceOf(navigator.userAgent, navigator.maxTouchPoints)
+  get device() {
+    return thisDevice.now
+  }
   /** Whether the browser lets the app open its install window. */
   canAsk = $derived(this.#event !== null)
 
