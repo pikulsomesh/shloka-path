@@ -22,6 +22,17 @@
   <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
+<p>
+  The Padma Purāṇa chapter is from
+  <a href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the
+  word breaks and meanings.
+</p>
+
+<p>
+  The customs and stories in the <a href="#/ekadashi-day">Ekadashi guide</a> are retold from the books and pages that it
+  names, above all P. V. Kane’s <cite>History of Dharmaśāstra</cite> and N. A. Deshpande’s translation of the Padma Purāṇa.
+</p>
 
 <h2>This app</h2>
 <p>

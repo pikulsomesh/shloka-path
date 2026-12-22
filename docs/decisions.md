@@ -96,6 +96,13 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
+| 2026-12-21 | The Padma Purāṇa chapter is Uttara Khaṇḍa 40, the story of Saphalā Ekādaśī | It is about keeping Ekadashi, has 49 verses, and belongs to the next one, on 2 January 2027 |
+| 2026-12-21 | Its text comes from Sanskrit Wikisource, whose site states CC BY-SA 4.0. The page names no printed edition, so its wording has not been compared with a book | It was the source found with a clear licence. Two doubtful words are marked low |
+| 2026-12-21 | In that chapter, nasals inside a word follow the next sound (rājendra, not rājeṃdra) and kartt- is written kart-. Two words that the source runs together are printed apart, in verses 1 and 45. Other changes are recorded on the line | These are spelling habits of the printing and do not change the sound or the metre |
+| 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
+| 2026-12-22 | The Ekadashi guide gives customs side by side, each with its source, and never one rule for everyone | Families, teachers and temples differ, and the reader's own come first |
+| 2026-12-22 | The guide shows both Smarta and Vaishnava dates and times until the reader picks one | We do not know which tradition a reader follows |
+| 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
 | 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
