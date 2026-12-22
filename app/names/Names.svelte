@@ -20,6 +20,8 @@
   let file = $state.raw<ThemeFile | null>(null)
   let failed = $state(false)
   const theme = $derived(file?.themes.find(({ id }) => id === page))
+  /** Only these are translated. The rest of the page is in English. */
+  const meanings = $derived((theme?.groups ?? []).flatMap((group) => group.names.map(({ n }): Piece => [nameSource(names[n - 1]!), names[n - 1]!.meaning])))
   const others = $derived(file ? withoutTheme(names, file.themes) : [])
   const title = $derived(theme?.title ?? titles[page] ?? 'Names by theme')
 
@@ -66,7 +68,7 @@
         <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
         Written by Claude from the 1927 translation of Śaṅkara’s commentary.
       </p>
-      {#if theme}<TranslationNote of={theme.groups.flatMap(({ names: some }) => some.map(({ n }): Piece => [nameSource(names[n - 1]!), names[n - 1]!.meaning]))} />{/if}
+      <TranslationNote of={meanings} />
     {/if}
     {#if theme}
       {#each theme.groups as group, i (i)}

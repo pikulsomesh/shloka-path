@@ -1,5 +1,5 @@
 import { KEEPS, PLACE as EKADASHI_PLACE, savedKeeps, savedPlace, savedView, saveKeeps, savePlace, saveView, VIEW } from '../ekadashi/saved'
-import { ARRIVED } from '../lib/local'
+import { noteArrival } from '../lib/local'
 import { KEY as PLAYER, listsIn, loadPreferences, savePreferences } from '../player/preferences'
 import { KEY as READING_PLACE, keepPlace, lastPlace } from '../reader/place'
 import { change, KEY as SAVED, readKept } from '../saved/format'
@@ -98,5 +98,5 @@ export function writeBrowser(changes: ReadonlyMap<string, string | null>): void 
   if (keys.has(LESSONS)) localStorage.setItem(LESSONS, JSON.stringify(lessons))
   // Pages already listen for changes from other tabs, which arrive in the same way.
   for (const key of keys) dispatchEvent(new StorageEvent('storage', { key }))
-  if (keys.size) dispatchEvent(new CustomEvent(ARRIVED, { detail: [...keys] }))
+  if (keys.size) noteArrival([...keys])
 }
