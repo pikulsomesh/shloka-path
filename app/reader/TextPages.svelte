@@ -73,7 +73,9 @@
     if (from.number === undefined) return verses.length > 1 ? t`${section.title}, ${number(from)} of ${last}` : section.title
     const said = from === to || !same || to.number === undefined ? t`Verse ${from.number} of ${last}` : t`Verses ${from.number} to ${to.number} of ${last}`
     // The names are the main part of their text, and need no title.
-    return section.id === 'names' || text.sections.length === 1 ? said : `${section.title} · ${said}`
+    // A chapter's number is enough: with its name, the verse would not fit a phone.
+    const title = section.id.startsWith('chapter-') ? section.title.split(':')[0]! : section.title
+    return section.id === 'names' || text.sections.length === 1 ? said : `${title} · ${said}`
   }
 </script>
 
