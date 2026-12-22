@@ -1,0 +1,222 @@
+{
+  "section": "dhyana",
+  "title": "Meditation verse",
+  "verses": [
+    {
+      "id": "lsn-dhyana-1",
+      "section": "dhyana",
+      "number": 1,
+      "metre": "shardulavikridita",
+      "meaning": "One should meditate on the supreme Mother: red as vermilion, three-eyed, the moon shining as the crest of her ruby crown, smiling, full-breasted, holding in her hands a jewelled cup filled with wine and a red lotus, gentle, her red feet resting on a jewelled pot.",
+      "lines": [
+        {
+          "printed": "sindūrāruṇavigrahāṃ trinayanāṃ māṇikyamaulisphurattārānāyakaśekharāṃ smitamukhīmāpīnavakṣoruhām",
+          "easy": "sindūrā-ruṇa-vigrahāṃ trinayanāṃ māṇikya-mauli-sphurat-tārā-nāyaka-śekharāṃ smita-mukhī-māpīna-vakṣo-ruhām",
+          "words": [
+            {
+              "form": "sindūrāruṇavigrahām",
+              "parts": [
+                "sindūra",
+                "aruṇa",
+                "vigrahām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose body is red as vermilion",
+              "confidence": "high"
+            },
+            {
+              "form": "trinayanām",
+              "parts": [
+                "tri",
+                "nayanām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "three-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "māṇikyamaulisphurattārānāyakaśekharām",
+              "parts": [
+                "māṇikya",
+                "mauli",
+                "sphurat",
+                "tārā",
+                "nāyaka",
+                "śekharām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "on whose ruby crown the moon, lord of the stars, shines as the crest",
+              "confidence": "high"
+            },
+            {
+              "form": "smitamukhīm",
+              "parts": [
+                "smita",
+                "mukhīm"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with a smiling face",
+              "confidence": "high"
+            },
+            {
+              "form": "āpīnavakṣoruhām",
+              "parts": [
+                "āpīna",
+                "vakṣaḥ",
+                "ruhām"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "aḥ before r becomes o"
+              ],
+              "meaning": "full-breasted",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pāṇibhyāmalipūrṇaratnacaṣakaṃ raktotpalaṃ bibhratīṃ saumyāṃ ratnaghaṭastharaktacaraṇāṃ dhyāyetparāmambikām",
+          "easy": "pāṇi-bhyāmali-pūrṇa-ratna-caṣakaṃ raktotpalaṃ bibhratīṃ saumyāṃ ratna-ghaṭastha-rakta-caraṇāṃ dhyāyet-parā-mambikām",
+          "words": [
+            {
+              "form": "pāṇibhyām",
+              "parts": [
+                "pāṇibhyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with her two hands",
+              "confidence": "high"
+            },
+            {
+              "form": "alipūrṇaratnacaṣakam",
+              "parts": [
+                "ali",
+                "pūrṇa",
+                "ratna",
+                "caṣakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a jewelled cup filled with wine",
+              "confidence": "medium",
+              "note": "Ali also means \"bee\": a cup full of bees."
+            },
+            {
+              "form": "raktotpalam",
+              "parts": [
+                "rakta",
+                "utpalam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "a red lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "bibhratīm",
+              "parts": [
+                "bibhratīm"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "holding",
+              "confidence": "high"
+            },
+            {
+              "form": "saumyām",
+              "parts": [
+                "saumyām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "gentle",
+              "confidence": "high"
+            },
+            {
+              "form": "ratnaghaṭastharaktacaraṇām",
+              "parts": [
+                "ratna",
+                "ghaṭa",
+                "stha",
+                "rakta",
+                "caraṇām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "whose red feet rest on a jewelled pot",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyāyet",
+              "parts": [
+                "dhyāyet"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "one should meditate on",
+              "confidence": "high"
+            },
+            {
+              "form": "parām",
+              "parts": [
+                "parām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the supreme",
+              "confidence": "high"
+            },
+            {
+              "form": "ambikām",
+              "parts": [
+                "ambikām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Mother",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

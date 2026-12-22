@@ -37,6 +37,20 @@
   <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>. The English meanings were written for this app.
 </p>
 <p>
+  The Veṅkaṭeśa Stotram, Prapatti and Maṅgalāśāsanam, the Acyutāṣṭakam and the Madhurāṣṭakam are from Sanskrit Wikisource,
+  shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling and
+  compared the wording with other public copies. No openly licensed copy of the Jagannāthāṣṭakam was found, so its
+  traditional wording was settled by comparing six public copies.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
+</p>
+<p>
+  The Lalitā Sahasranāma is from
+  <a href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
+  there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared
+  under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling, restored
+  damaged words, and added the word breaks and meanings.
+</p>
+<p>
   The Padma Purāṇa chapter is from
   <a href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the

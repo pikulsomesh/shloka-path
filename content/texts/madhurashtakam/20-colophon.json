@@ -1,0 +1,81 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "madhurashtakam-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the Madhurāṣṭakam composed by the revered Vallabhācārya.",
+      "lines": [
+        {
+          "printed": "iti śrīmadvallabhācāryaviracitaṃ madhurāṣṭakaṃ sampūrṇam",
+          "easy": "iti śrīmad-vallabhā-cārya-viracitaṃ madhu-rāṣṭakaṃ sampūrṇam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmadvallabhācāryaviracitam",
+              "parts": [
+                "śrīmat",
+                "vallabha",
+                "ācārya",
+                "viracitam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before v becomes d",
+                "a + ā becomes ā"
+              ],
+              "meaning": "composed by the revered Vallabhācārya",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurāṣṭakam",
+              "parts": [
+                "madhura",
+                "aṣṭakam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the eight verses on sweetness",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūrṇam",
+              "parts": [
+                "sampūrṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

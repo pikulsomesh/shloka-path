@@ -1,0 +1,2081 @@
+{
+  "section": "hymn",
+  "title": "Jagannāthāṣṭakam",
+  "verses": [
+    {
+      "id": "jagannathashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "shikharini",
+      "meaning": "Now and then he sings in the groves on the bank of the Yamunā. In joy he is the bee that tastes the lotus faces of the cowherd women. Lakṣmī, Śiva, Brahmā, Indra and Gaṇeśa worship his feet. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "kadācitkālindītaṭavipinasaṅgītakaravo mudābhīrīnārīvadanakamalāsvādamadhupaḥ",
+          "easy": "kadācit-kālindī-taṭa-vipina-saṅgī-taka-ravo mudābhīrī-nārī-vadana-kamalā-svāda-madhupaḥ",
+          "words": [
+            {
+              "form": "kadācit",
+              "parts": [
+                "kadācit"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "now and then, once",
+              "confidence": "high"
+            },
+            {
+              "form": "kālindītaṭavipinasaṅgītakaravaḥ",
+              "parts": [
+                "kālindī",
+                "taṭa",
+                "vipina",
+                "saṅgītaka",
+                "ravaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose song sounds in the groves on the bank of the Kālindī (Yamunā)",
+              "confidence": "medium",
+              "note": "Two copies read saṅgītakavaraḥ, \"excellent in song\"."
+            },
+            {
+              "form": "mudā",
+              "parts": [
+                "mudā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "with joy",
+              "confidence": "high"
+            },
+            {
+              "form": "ābhīrīnārīvadanakamalāsvādamadhupaḥ",
+              "parts": [
+                "ābhīrī",
+                "nārī",
+                "vadana",
+                "kamala",
+                "āsvāda",
+                "madhupaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "the bee that tastes the lotus faces of the cowherd women",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Sankara copy, Kāvyasaṅgraha",
+              "reading": "kadācitkālindītaṭavipinasaṅgītakavaro mudābhīrīnārīvadanakamalāsvādamadhupaḥ"
+            },
+            {
+              "source": "Sankara copy, Script Learn",
+              "reading": "kadācitkālindītaṭavipinasaṅgītakaravo mudā gopīnārīvadanakamalāsvādamadhupaḥ"
+            }
+          ]
+        },
+        {
+          "printed": "ramāśambhubrahmāmarapatigaṇeśārcitapado jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "ramā-śambhu-brahmā-marapati-gaṇeśār-cita-pado jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "ramāśambhubrahmāmarapatigaṇeśārcitapadaḥ",
+              "parts": [
+                "ramā",
+                "śambhu",
+                "brahma",
+                "amara",
+                "pati",
+                "gaṇa",
+                "īśa",
+                "arcita",
+                "padaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ī becomes e",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose feet are worshipped by Lakṣmī, Śiva, Brahmā, the king of the gods and Gaṇeśa",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "shikharini",
+      "meaning": "In his left hand is a flute, on his head a peacock feather, at his hips fine silk. From the corner of his eye he casts a sidelong glance at his companions. He is always at home in the play of life in blessed Vṛndāvana. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "bhuje savye veṇuṃ śirasi śikhipicchaṃ kaṭitaṭe dukūlaṃ netrānte sahacarakaṭākṣaṃ vidadhate",
+          "easy": "bhuje savye veṇuṃ śirasi śikhi-picchaṃ kaṭi-taṭe dukūlaṃ netrānte sahacara-kaṭākṣaṃ vidadhate",
+          "words": [
+            {
+              "form": "bhuje",
+              "parts": [
+                "bhuje"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the arm, the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "savye",
+              "parts": [
+                "savye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "left",
+              "confidence": "high"
+            },
+            {
+              "form": "veṇum",
+              "parts": [
+                "veṇum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a flute",
+              "confidence": "high"
+            },
+            {
+              "form": "śirasi",
+              "parts": [
+                "śirasi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "on the head",
+              "confidence": "high"
+            },
+            {
+              "form": "śikhipiccham",
+              "parts": [
+                "śikhi",
+                "piccham"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a peacock feather",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭitaṭe",
+              "parts": [
+                "kaṭi",
+                "taṭe"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "at the hips",
+              "confidence": "high"
+            },
+            {
+              "form": "dukūlam",
+              "parts": [
+                "dukūlam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "fine silk",
+              "confidence": "high"
+            },
+            {
+              "form": "netrānte",
+              "parts": [
+                "netra",
+                "ante"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "in the corner of the eye",
+              "confidence": "high"
+            },
+            {
+              "form": "sahacarakaṭākṣam",
+              "parts": [
+                "saha",
+                "cara",
+                "kaṭākṣam"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "a sidelong glance for his companions",
+              "confidence": "medium",
+              "note": "It could also be the glance of his companions."
+            },
+            {
+              "form": "vidadhate",
+              "parts": [
+                "vidadhate"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "bears, casts",
+              "confidence": "medium",
+              "note": "The form is unusual. By rule it could also be \"for him who bears\" or \"they bear\"."
+            }
+          ],
+          "variants": [
+            {
+              "source": "Sankara copy",
+              "reading": "bhuje savye veṇuṃ śirasi śikhipicchaṃ kaṭitaṭe dukūlaṃ netrāntaṃ sahacarakaṭākṣaṃ vidadhat"
+            },
+            {
+              "source": "Kāvyasaṅgraha",
+              "reading": "bhuje savye veṇuṃ śirasi śikhipicchaṃ kaṭitaṭe dukūlaṃ netrānte sahacarakaṭākṣeṇa vidadhat"
+            }
+          ]
+        },
+        {
+          "printed": "sadā śrīmadvṛndāvanavasatilīlāparicayo jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "sadā śrīmad-vṛndāvana-vasati-līlā-paricayo jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmadvṛndāvanavasatilīlāparicayaḥ",
+              "parts": [
+                "śrīmat",
+                "vṛndāvana",
+                "vasati",
+                "līlā",
+                "paricayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "meaning": "who knows well the play of life in blessed Vṛndāvana",
+              "confidence": "medium",
+              "note": "Paricaya is \"close acquaintance\". It could also be \"to whom it is always present\"."
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "shikharini",
+      "meaning": "On the shore of the great ocean, on the blue summit bright as gold, he lives within the palace with his strong brother Balabhadra. Subhadrā stands between them, and he gives all the gods their turn to serve him. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "mahāmbhodhestīre kanakarucire nīlaśikhare vasanprāsādāntaḥ sahajabalabhadreṇa balinā",
+          "easy": "mahāmbhodhes-tīre kanaka-rucire nīla-śikhare vasan-prāsādāntaḥ sahaja-bala-bhadreṇa balinā",
+          "words": [
+            {
+              "form": "mahāmbhodheḥ",
+              "parts": [
+                "mahā",
+                "ambhodheḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "of the great ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "tīre",
+              "parts": [
+                "tīre"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "on the shore",
+              "confidence": "high"
+            },
+            {
+              "form": "kanakarucire",
+              "parts": [
+                "kanaka",
+                "rucire"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bright with gold, lovely as gold",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlaśikhare",
+              "parts": [
+                "nīla",
+                "śikhare"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the blue summit (Nīlādri)",
+              "confidence": "high"
+            },
+            {
+              "form": "vasan",
+              "parts": [
+                "vasan"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            },
+            {
+              "form": "prāsādāntaḥ",
+              "parts": [
+                "prāsāda",
+                "antaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "within the palace, the temple",
+              "confidence": "high"
+            },
+            {
+              "form": "sahajabalabhadreṇa",
+              "parts": [
+                "sahaja",
+                "balabhadreṇa"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with his brother Balabhadra",
+              "confidence": "high"
+            },
+            {
+              "form": "balinā",
+              "parts": [
+                "balinā"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the strong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "subhadrāmadhyasthaḥ sakalasurasevāvasarado jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "subhadrā-madhyasthaḥ sakala-sura-sevā-vasarado jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "subhadrāmadhyasthaḥ",
+              "parts": [
+                "subhadrā",
+                "madhya",
+                "sthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with Subhadrā in the middle",
+              "confidence": "medium",
+              "note": "Literally \"standing in the middle of Subhadrā\", or \"having Subhadrā in the middle\". In the temple she stands between her brothers."
+            },
+            {
+              "form": "sakalasurasevāvasaradaḥ",
+              "parts": [
+                "sakala",
+                "sura",
+                "sevā",
+                "avasara",
+                "daḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "who gives all the gods their turn to serve",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "shikharini",
+      "meaning": "An ocean of compassion, lovely as a line of clouds full of rain, the delight of Lakṣmī and Sarasvatī, his face an open, spotless lotus. The kings of the gods worship him, and the crest of the Vedas sings his deeds. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "kṛpāpārāvāraḥ sajalajaladaśreṇiruciro ramāvāṇīrāmaḥ sphuradamalapaṅkeruhamukhaḥ",
+          "easy": "kṛpā-pārā-vāraḥ sajala-jalada-śreṇi-ruciro ramā-vāṇī-rāmaḥ sphura-damala-paṅke-ruha-mukhaḥ",
+          "words": [
+            {
+              "form": "kṛpāpārāvāraḥ",
+              "parts": [
+                "kṛpā",
+                "pārāvāraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "an ocean of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "sajalajaladaśreṇiruciraḥ",
+              "parts": [
+                "sa",
+                "jala",
+                "jala",
+                "da",
+                "śreṇi",
+                "ruciraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lovely as a line of rain-filled clouds",
+              "confidence": "high"
+            },
+            {
+              "form": "ramāvāṇīrāmaḥ",
+              "parts": [
+                "ramā",
+                "vāṇī",
+                "rāmaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the delight of Lakṣmī and Sarasvatī",
+              "confidence": "medium",
+              "note": "Two copies have a different line here."
+            },
+            {
+              "form": "sphuradamalapaṅkeruhamukhaḥ",
+              "parts": [
+                "sphurat",
+                "amala",
+                "paṅkeruha",
+                "mukhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "meaning": "whose face is an open, spotless lotus",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Sankara copy, Script Learn",
+              "reading": "kṛpāpārāvāraḥ sajalajaladaśreṇiruciro ramāvāṇīsomasphuradamalapadmodbhavamukhaiḥ"
+            }
+          ]
+        },
+        {
+          "printed": "surendrairārādhyaḥ śrutigaṇaśikhāgītacarito jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "surendrai-rārādhyaḥ śruti-gaṇa-śikhā-gīta-carito jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "surendraiḥ",
+              "parts": [
+                "sura",
+                "indraiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "by the kings of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "ārādhyaḥ",
+              "parts": [
+                "ārādhyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before ā becomes r",
+              "meaning": "to be worshipped",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutigaṇaśikhāgītacaritaḥ",
+              "parts": [
+                "śruti",
+                "gaṇa",
+                "śikhā",
+                "gīta",
+                "caritaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose deeds are sung in the crest of the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "shikharini",
+      "meaning": "As he rides by on his chariot, the crowds of brahmins who gather on the road break into praise, and he hears it at every step with compassion. Ocean of mercy, friend of all the worlds, with the daughter of the ocean. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "rathārūḍho gacchanpathi militabhūdevapaṭalaiḥ stutiprādurbhāvaṃ pratipadamupākarṇya sadayaḥ",
+          "easy": "rathā-rūḍho gacchan-pathi milita-bhūdeva-paṭalaiḥ stuti-prādur-bhāvaṃ prati-pada-mupākarṇya sadayaḥ",
+          "words": [
+            {
+              "form": "rathārūḍhaḥ",
+              "parts": [
+                "ratha",
+                "ārūḍhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "mounted on the chariot",
+              "confidence": "high"
+            },
+            {
+              "form": "gacchan",
+              "parts": [
+                "gacchan"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "going",
+              "confidence": "high"
+            },
+            {
+              "form": "pathi",
+              "parts": [
+                "pathi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the road",
+              "confidence": "high"
+            },
+            {
+              "form": "militabhūdevapaṭalaiḥ",
+              "parts": [
+                "milita",
+                "bhūdeva",
+                "paṭalaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by the crowds of brahmins who have gathered",
+              "confidence": "high"
+            },
+            {
+              "form": "stutiprādurbhāvam",
+              "parts": [
+                "stuti",
+                "prādurbhāvam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the breaking out of praise",
+              "confidence": "high"
+            },
+            {
+              "form": "pratipadam",
+              "parts": [
+                "prati",
+                "padam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "at every step",
+              "confidence": "high"
+            },
+            {
+              "form": "upākarṇya",
+              "parts": [
+                "upākarṇya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "hearing",
+              "confidence": "high"
+            },
+            {
+              "form": "sadayaḥ",
+              "parts": [
+                "sa",
+                "dayaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "full of compassion",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dayāsindhurbandhuḥ sakalajagatāṃ sindhusutayā jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "dayā-sindhur-bandhuḥ sakala-jagatāṃ sindhu-sutayā jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "dayāsindhuḥ",
+              "parts": [
+                "dayā",
+                "sindhuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "an ocean of mercy",
+              "confidence": "high"
+            },
+            {
+              "form": "bandhuḥ",
+              "parts": [
+                "bandhuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "friend, kinsman",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalajagatām",
+              "parts": [
+                "sakala",
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of all the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "sindhusutayā",
+              "parts": [
+                "sindhu",
+                "sutayā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with the daughter of the ocean (Lakṣmī)",
+              "confidence": "medium",
+              "note": "How it joins the sentence is not certain."
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Kāvyasaṅgraha",
+              "reading": "dayāsindhorbandhuḥ sakalajagatāṃ sindhusadṛśo jagannāthaḥ svāmī nayanapathagāmī bhavatu me"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "shikharini",
+      "meaning": "He is the highest Brahman, the crown of all, his eyes wide as open blue lotus petals. He lives on the Blue Hill with his foot set upon the head of Ananta. His bliss is love, and he is happy in the embrace of Rādhā’s lovely body. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "parabrahmāpīḍaḥ kuvalayadalotphullanayano nivāsī nīlādrau nihitacaraṇo’nantaśirasi",
+          "easy": "para-brahmāpīḍaḥ kuvalaya-dalot-phulla-nayano nivāsī nīlādrau nihita-caraṇo-’nanta-śirasi",
+          "words": [
+            {
+              "form": "parabrahmāpīḍaḥ",
+              "parts": [
+                "para",
+                "brahma",
+                "āpīḍaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the highest Brahman, the crown of all",
+              "confidence": "medium",
+              "note": "Āpīḍa is a crown or garland. How it joins \"highest Brahman\" can be taken in more than one way."
+            },
+            {
+              "form": "kuvalayadalotphullanayanaḥ",
+              "parts": [
+                "kuvalaya",
+                "dala",
+                "utphulla",
+                "nayanaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "whose eyes are wide as blue lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "nivāsī",
+              "parts": [
+                "nivāsī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "who lives",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlādrau",
+              "parts": [
+                "nīla",
+                "adrau"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "on the Blue Hill",
+              "confidence": "high"
+            },
+            {
+              "form": "nihitacaraṇaḥ",
+              "parts": [
+                "nihita",
+                "caraṇaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "whose foot is set",
+              "confidence": "high"
+            },
+            {
+              "form": "anantaśirasi",
+              "parts": [
+                "ananta",
+                "śirasi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "on the head of Ananta, the serpent",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rasānando rādhāsarasavapurāliṅganasukho jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "rasā-nando rādhā-sarasa-vapurā-liṅgana-sukho jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "rasānandaḥ",
+              "parts": [
+                "rasa",
+                "ānandaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose bliss is love",
+              "confidence": "medium",
+              "note": "Rasa is \"taste, love, essence\". Two copies read rasānandī."
+            },
+            {
+              "form": "rādhāsarasavapurāliṅganasukhaḥ",
+              "parts": [
+                "rādhā",
+                "sa",
+                "rasa",
+                "vapuḥ",
+                "āliṅgana",
+                "sukhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ḥ before ā becomes r"
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "happy in the embrace of Rādhā’s lovely body",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Read Slokas",
+              "reading": "rasānandī rādhāsarasavapurāliṅganasukho jagannāthaḥ svāmī nayanapathagāmī bhavatu me"
+            },
+            {
+              "source": "Script Learn, Śaṅkara works",
+              "reading": "rasānando rādhāsarasavapurāliṅganasakho jagannāthaḥ svāmī nayanapathagāmī bhavatu me"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "shikharini",
+      "meaning": "I do not ask for a kingdom, nor for wealth of gold and rubies. I do not ask for a lovely bride whom everyone desires. Time after time the Lord of the Pramathas sings his deeds. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "na vai yāce rājyaṃ na ca kanakamāṇikyavibhavaṃ na yāce’haṃ ramyāṃ sakalajanakāmyāṃ varavadhūm",
+          "easy": "na vai yāce rājyaṃ na ca kanaka-māṇikya-vibhavaṃ na yāce’haṃ ramyāṃ sakala-jana-kāmyāṃ vara-vadhūm",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yāce",
+              "parts": [
+                "yāce"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I ask for",
+              "confidence": "high"
+            },
+            {
+              "form": "rājyam",
+              "parts": [
+                "rājyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kanakamāṇikyavibhavam",
+              "parts": [
+                "kanaka",
+                "māṇikya",
+                "vibhavam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "wealth of gold and rubies",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "yāce",
+              "parts": [
+                "yāce"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "I ask for",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                8
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "ramyām",
+              "parts": [
+                "ramyām"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalajanakāmyām",
+              "parts": [
+                "sakala",
+                "jana",
+                "kāmyām"
+              ],
+              "at": [
+                10
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whom everyone desires",
+              "confidence": "high"
+            },
+            {
+              "form": "varavadhūm",
+              "parts": [
+                "vara",
+                "vadhūm"
+              ],
+              "at": [
+                11
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "a fine bride",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Sankara copy, Script Learn",
+              "reading": "na vai prārthyaṃ rājyaṃ na ca kanakatā bhogavibhave na yāce’haṃ ramyāṃ sakalajanakāmyāṃ varavadhūm",
+              "note": "The two copies differ in their last letters."
+            },
+            {
+              "source": "Sankara copy, Script Learn, Śaṅkara works",
+              "reading": "na vai yāce rājyaṃ na ca kanakamāṇikyavibhavaṃ na yāce’haṃ ramyāṃ nikhilajanakāmyāṃ varavadhūm"
+            }
+          ]
+        },
+        {
+          "printed": "sadā kāle kāle pramathapatinā gītacarito jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "sadā kāle kāle pramatha-patinā gīta-carito jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "kāle",
+              "parts": [
+                "kāle"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "at time",
+              "confidence": "high"
+            },
+            {
+              "form": "kāle",
+              "parts": [
+                "kāle"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "after time",
+              "confidence": "high"
+            },
+            {
+              "form": "pramathapatinā",
+              "parts": [
+                "pramatha",
+                "patinā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by the Lord of the Pramathas, Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "gītacaritaḥ",
+              "parts": [
+                "gīta",
+                "caritaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "whose deeds are sung",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "shikharini",
+      "meaning": "Lord of the gods, quickly take away this empty round of birth and death. Lord of the Yādavas, take away my endless spread of sins. Ah, it is certain: he has set his feet among the poor and the helpless. May Jagannātha, my Lord, come into the path of my eyes.",
+      "lines": [
+        {
+          "printed": "hara tvaṃ saṃsāraṃ drutataramasāraṃ surapate hara tvaṃ pāpānāṃ vitatimaparāṃ yādavapate",
+          "easy": "hara tvaṃ saṃsāraṃ druta-tara-masāraṃ surapate hara tvaṃ pāpānāṃ vitati-maparāṃ yādava-pate",
+          "words": [
+            {
+              "form": "hara",
+              "parts": [
+                "hara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsāram",
+              "parts": [
+                "saṃsāram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the round of birth and death",
+              "confidence": "high"
+            },
+            {
+              "form": "drutataram",
+              "parts": [
+                "drutataram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "very quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "asāram",
+              "parts": [
+                "a",
+                "sāram"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "empty, without worth",
+              "confidence": "high"
+            },
+            {
+              "form": "surapate",
+              "parts": [
+                "sura",
+                "pate"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Lord of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "hara",
+              "parts": [
+                "hara"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpānām",
+              "parts": [
+                "pāpānām"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "of sins",
+              "confidence": "high"
+            },
+            {
+              "form": "vitatim",
+              "parts": [
+                "vitatim"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the spread",
+              "confidence": "high"
+            },
+            {
+              "form": "aparām",
+              "parts": [
+                "aparām"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "endless",
+              "confidence": "medium",
+              "note": "Taken in the sense of apārām, \"without a far shore\". The plain sense is \"other, further\"."
+            },
+            {
+              "form": "yādavapate",
+              "parts": [
+                "yādava",
+                "pate"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "Lord of the Yādavas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "aho dīne’nāthe nihitacaraṇo niścitamidaṃ jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+          "easy": "aho dīne’nāthe nihita-caraṇo niścita-midaṃ jagan-nāthaḥ svāmī nayana-patha-gāmī bhavatu me",
+          "words": [
+            {
+              "form": "aho",
+              "parts": [
+                "aho"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ah",
+              "confidence": "high"
+            },
+            {
+              "form": "dīne",
+              "parts": [
+                "dīne"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the poor",
+              "confidence": "high"
+            },
+            {
+              "form": "anāthe",
+              "parts": [
+                "a",
+                "nāthe"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "on the helpless",
+              "confidence": "high"
+            },
+            {
+              "form": "nihitacaraṇaḥ",
+              "parts": [
+                "nihita",
+                "caraṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose foot is set",
+              "confidence": "high"
+            },
+            {
+              "form": "niścitam",
+              "parts": [
+                "niścitam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "certain",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannāthaḥ",
+              "parts": [
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "Jagannātha, Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the Lord, master",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanapathagāmī",
+              "parts": [
+                "nayana",
+                "patha",
+                "gāmī"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "coming into the path of the eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "my, for me",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Sankara copy",
+              "reading": "aho dīnānāthaṃ nihitamacalaṃ pātumaniśaṃ jagannāthaḥ svāmī nayanapathagāmī bhavatu me"
+            },
+            {
+              "source": "Script Learn",
+              "reading": "aho dīnānāthaṃ nihitamacalaṃ niścitapadaṃ jagannāthaḥ svāmī nayanapathagāmī bhavatu me"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "jagannathashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "meaning": "Whoever recites this holy Jagannāthāṣṭakam with care, being pure, is cleansed of every sin and goes to the world of Viṣṇu.",
+      "lines": [
+        {
+          "printed": "jagannāthāṣṭakaṃ puṇyaṃ yaḥ paṭhetprayataḥ śuciḥ",
+          "easy": "jagannā-thāṣṭakaṃ puṇyaṃ yaḥ paṭhet-prayataḥ śuciḥ",
+          "words": [
+            {
+              "form": "jagannāthāṣṭakam",
+              "parts": [
+                "jagat",
+                "nātha",
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before n becomes n",
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Jagannātha",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "prayataḥ",
+              "parts": [
+                "prayataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "careful, self-controlled",
+              "confidence": "high"
+            },
+            {
+              "form": "śuciḥ",
+              "parts": [
+                "śuciḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "pure",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvapāpaviśuddhātmā viṣṇulokaṃ sa gacchati",
+          "easy": "sarva-pāpa-viśuddhātmā viṣṇu-lokaṃ sa gacchati",
+          "words": [
+            {
+              "form": "sarvapāpaviśuddhātmā",
+              "parts": [
+                "sarva",
+                "pāpa",
+                "viśuddha",
+                "ātmā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose self is cleansed of every sin",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇulokam",
+              "parts": [
+                "viṣṇu",
+                "lokam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the world of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "that person",
+              "confidence": "high"
+            },
+            {
+              "form": "gacchati",
+              "parts": [
+                "gacchati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "goes to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

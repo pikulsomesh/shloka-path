@@ -321,6 +321,26 @@ function fitArya(lines: string[]): Fit | null {
   return { id: 'arya', name: 'āryā', perLine, issues: [issues[0]], confidence: 'medium', cost: 1, checks: 1 }
 }
 
+/**
+ * Mātrāsamaka: two half verses, each with two quarters of 16 mātrās. The last syllable of a quarter may be
+ * light and still counts as heavy. Only an exact fit counts, because the metre fixes nothing else to check.
+ */
+function fitMatrasamaka(lines: Line[]): Metre | null {
+  if (lines.length !== 2) return null
+  for (const { syllables } of lines) {
+    const ends = [0]
+    let time = 0
+    syllables.forEach((s, i) => {
+      if (time + 2 === 16 * ends.length && (syllables[i + 1]?.startsWord ?? true)) {
+        ends.push(i + 1)
+        time += 2
+      } else time += s.heavy ? 2 : 1
+    })
+    if (ends.length !== 3 || ends[2] !== syllables.length) return null
+  }
+  return { id: 'matrasamaka', name: 'mātrāsamaka (16 mātrās a quarter)', perLine: lines[0]!.syllables.length, issues: [], confidence: 'medium' }
+}
+
 /** Finds the metre of one verse from its printed lines (half verses, or one pāda each). */
 export function identifyMetre(padasOrLines: string[]): Metre | null {
   const lines = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
@@ -332,7 +352,7 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   let best = usable.length ? usable.reduce((a, b) => (b.cost < a.cost ? b : a)) : null
   // Āryā has no fixed syllable count, so it only counts when nothing else fits cleanly.
   if (arya && (!best || (best.cost > 0 && arya.cost === 0))) best = arya
-  if (!best) return null
+  if (!best) return lines.length === padasOrLines.length ? fitMatrasamaka(lines) : null
   const { id, name, perLine, issues, cost, checks } = best
   const share = cost / checks
   const confidence = best === arya ? arya.confidence : share <= 0.07 ? 'high' : share <= 0.15 ? 'medium' : 'low'
