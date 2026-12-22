@@ -15,9 +15,12 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import zipfile
 
-from screen import rescreen
+import numpy as np
+
+from screen import longest_pause, rescreen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENT = os.path.join(ROOT, "content")
@@ -122,6 +125,14 @@ def plan(a):
     print(f"{len(jobs)} clips to make")
 
 
+def pause_in(path):
+    """The longest pause in a finished clip, in seconds, without the silence at its ends."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "24000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    sound = np.frombuffer(raw, dtype="<f4")
+    loud = np.flatnonzero(np.abs(sound) > 0.02)
+    return longest_pause(sound[loud[0] : loud[-1]], 24000)
+
+
 def merge(a):
     """Adds new results, but never lets a failed remake replace a clip of the same words that did better."""
     index = read(a.index, {})
@@ -130,7 +141,8 @@ def merge(a):
         new = read(path, None)
         with open(path[:-5] + ".mp3", "rb") as f:  # a clip can pass through folders that add metadata
             data = f.read()
-        new["screen"] = rescreen(new["text"], new["screen"])
+        pause = pause_in(path[:-5] + ".mp3") if "pause" in new["screen"]["problems"] else None
+        new["screen"] = rescreen(new["text"], new["screen"], pause)
         new |= {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
         old = index.get(new["id"])
         # A clip whose oṃ is still to be judged by om.py comes before one with other mistakes or without the oṃ.

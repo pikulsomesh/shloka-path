@@ -45,6 +45,11 @@ class Screen(unittest.TestCase):
         self.assertIn("syllables", compare("oṃ śāntiḥ śāntiḥ śāntiḥ", "ओ शिः शान्तिः शान्तिः")["problems"])
         self.assertNotEqual(compare("oṃ asya śrīśivarakṣāstotramahāmantrasya", "ओस्य श्रीशिवरक्षा स्तोत्र महामन्त्रस्य")["problems"], ["om"])
 
+    def test_a_breath_is_allowed_only_in_a_long_line(self):
+        self.assertEqual(compare(LINE + " " + LINE + " " + LINE, LINE + LINE + LINE, pause=0.6)["result"], "pass")
+        self.assertEqual(compare(LINE + " " + LINE + " " + LINE, LINE + LINE + LINE, pause=0.8)["problems"], ["pause"])
+        self.assertEqual(compare(LINE, LINE, pause=0.6)["problems"], ["pause"])
+
     def test_long_pause_fails(self):
         self.assertEqual(compare(LINE, LINE, pause=0.8)["problems"], ["pause"])
 

@@ -5,11 +5,15 @@ the listening model makes mistakes of its own, so every clip stays unreviewed un
 """
 import re
 
+import numpy as np
 from indic_transliteration import sanscript
 
 # About two wrong letters in a 16-syllable half verse. The listening model's authors report 4.36%.
 MAX_ERROR = 0.06
 MAX_PAUSE = 0.45  # seconds of silence inside a half verse
+# The closing line of a chapter, or a whole line of a very long metre, needs a breath.
+LONG_LINE = 32  # syllables
+MAX_BREATH = 0.7
 
 VOWELS = "aAiIuUfFxXeEoO"
 
@@ -84,7 +88,7 @@ def judge(expected, heard, pause=0.0):
         problems.append("letters")
     if syllables(want) != syllables(got):
         problems.append("syllables")
-    if pause > MAX_PAUSE:
+    if pause > (MAX_BREATH if syllables(want) > LONG_LINE else MAX_PAUSE):
         problems.append("pause")
     return {
         "result": "mismatch" if problems else "pass",
@@ -94,10 +98,21 @@ def judge(expected, heard, pause=0.0):
     }
 
 
-def rescreen(text, old):
-    """Judges an earlier transcript again, for clips made before a rule here changed."""
-    new = compare(text, old["heard"])
-    if "pause" in old["problems"]:
+def longest_pause(audio, rate):
+    step = int(0.02 * rate)
+    level = [np.sqrt((audio[i : i + step] ** 2).mean()) for i in range(0, len(audio) - step, step)]
+    longest = run = 0
+    for x in level:
+        run = run + 1 if x < 0.01 else 0
+        longest = max(longest, run)
+    return longest * 0.02
+
+
+def rescreen(text, old, pause=None):
+    """Judges an earlier transcript again, for clips made before a rule here changed.
+    Without the length of its longest pause, a clip that failed for a pause fails again."""
+    new = compare(text, old["heard"], pause or 0.0)
+    if pause is None and "pause" in old["problems"]:
         new["problems"].append("pause")
         new["result"] = "mismatch"
     return new

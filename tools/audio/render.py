@@ -26,7 +26,7 @@ sys.path[:0] = [HERE, f"{HOME}/vagdhenu/src", f"{HOME}/BigVGAN"]
 from indic_transliteration import sanscript  # noqa: E402
 
 from download import path  # noqa: E402
-from screen import compare  # noqa: E402
+from screen import compare, longest_pause  # noqa: E402
 
 VOICE = "prathoshap/vagdhenu"
 EARS = "gnumanth/sushrota-sanskrit-asr-onnx"
@@ -95,16 +95,6 @@ class Listener:
         best = logits.argmax(-1)
         kept = [t for i, t in enumerate(best) if t != 0 and (i == 0 or t != best[i - 1])]
         return "".join(self.vocab.get(int(t), "") for t in kept).replace("\u2581", " ").strip()
-
-
-def longest_pause(audio, rate):
-    step = int(0.02 * rate)
-    level = [np.sqrt((audio[i : i + step] ** 2).mean()) for i in range(0, len(audio) - step, step)]
-    longest = run = 0
-    for x in level:
-        run = run + 1 if x < 0.01 else 0
-        longest = max(longest, run)
-    return longest * 0.02
 
 
 def level(audio, rate):
