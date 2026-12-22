@@ -5,7 +5,6 @@ import { expect, test } from '@playwright/test'
 const pages = [
   'today',
   'read',
-  'name/1',
   'help',
   'ekadashi',
   'ekadashi/read',
@@ -32,6 +31,9 @@ const pages = [
   'sounds/long-and-short',
   'sounds/verse-beat',
   'sounds/why-h-changes',
+  'learn-script',
+  'learn-script/devanagari/rama',
+  'learn-script/odia/vishnu',
   'prayers',
   'names/commentaries',
   'offering',
