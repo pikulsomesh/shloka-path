@@ -146,6 +146,8 @@ function rankPlace({ place, titles, phrases, of, kind, about, body }: Entry, typ
     }
   }
   if (borrowed === typed.length) return null
+  // A text or a book with the word in its title: krishna finds the Kṛṣṇāṣṭakam.
+  if (farthest + borrowed === 0 && (place.text || place.href.startsWith('#/book/'))) return hit(1.65)
   if (farthest < 2) return hit(2.2 + farthest / 10)
   const sentences = body.filter(({ words }) => missing.some((word) => says(words, word)))
   if (!missing.every((word) => sentences.some(({ words }) => says(words, word)))) return null

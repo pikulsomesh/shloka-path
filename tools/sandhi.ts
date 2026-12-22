@@ -67,7 +67,8 @@ const IRREGULAR = [
   ['prahāpayan', 'lokabhayam', 'prahāpayaṃllokabhayam', 'n before l becomes a nasal l, written ṃl'],
   ['asatā', 'chāyayā', 'asatācchāyayā', 'ch may become cch after a long vowel too'],
   ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
-  // Printed with n unchanged before l, which is allowed.
+  // Printed with n unchanged, which is allowed.
+  ['svāmin', 'jagaddharaṇa', 'svāminjagaddharaṇa', null],
   ['devāsuragaṇān', 'lokān', 'devāsuragaṇānlokān', null],
   ['bhavān', 'lokatātaḥ', 'bhavānlokatātaḥ', null],
   // The edition writes n before st as it is written before t.
@@ -224,7 +225,6 @@ export function join(first: string, second: string, word = first): Join {
   if (soft) return isSoft(next) ? make(soft, next, `${last} before ${next} becomes ${soft}`) : same
   const plain = PLAIN[last]
   if (plain && isConsonant(next)) return make(plain, next, `${last} before ${next} becomes ${plain}`)
-  if (last === 'n' && next === 'j') return make('ñ', next, 'n before j becomes ñ')
   if (last === 'n' && (next === 'c' || next === 'ch')) return make('ṃś', next, `n before ${next} becomes ṃś`)
   // Not in compounds such as an + ādi, where the first part is no word of its own.
   if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
