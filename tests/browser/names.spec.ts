@@ -109,3 +109,10 @@ test('five questions are asked gently, and a missed name comes back', async ({ p
   expect(seen).toContain(missed)
   await expect(page.getByText('Any that you missed')).toHaveCount(0)
 })
+
+test('the questions can be asked in Hindi', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'hi' })))
+  await page.goto('./#/names/questions')
+  await expect(page.locator('.round .translated[lang="hi"]').first()).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
+})

@@ -5,7 +5,7 @@
   import { settings, show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
-  import { nameSource } from '../meanings/sources'
+  import { nameSource, type Piece } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import '../progress/buttons.css'
   import NameRow from './NameRow.svelte'
@@ -23,6 +23,7 @@
   let missed = $state.raw<number[]>([])
 
   const now = $derived(questions[at])
+  const meanings = $derived(questions.flatMap(({ options }) => options.map((name): Piece => [nameSource(name), name.meaning])))
 
   function start() {
     questions = makeRound(file!, names, missed, asked)
@@ -95,7 +96,7 @@
     <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     These meanings come from the 1927 translation or were written by Claude. No person has checked them yet.
   </p>
-  <TranslationNote />
+  <TranslationNote of={meanings} />
 {/if}
 
 <style>
