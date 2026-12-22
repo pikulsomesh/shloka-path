@@ -24,7 +24,7 @@
   const missing = $derived(clips.filter((clip) => !saved?.has(clip.id)))
   const size = $derived(
     missing.every((clip) => clip.bytes !== undefined)
-      ? t`(${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`
+      ? ` ${t`(${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`}`
       : '',
   )
 
