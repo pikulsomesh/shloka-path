@@ -163,8 +163,9 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   const offer = laptop.getByText(/On another device: Verse 4[23]/)
   await expect(offer).toBeVisible({ timeout: 15_000 })
   await expect(laptop.locator('#vsn-names-2')).toBeInViewport()
+  const [, offered] = (await offer.textContent())!.match(/Verse (\d+)/)!
   await laptop.getByRole('button', { name: 'Go there' }).click()
-  await expect(laptop.locator('#vsn-names-43')).toBeInViewport()
+  await expect(laptop.locator(`#vsn-names-${offered}`)).toBeInViewport()
   await expect(offer).toBeHidden()
 
   await openAt(laptop, 'listen/now')
