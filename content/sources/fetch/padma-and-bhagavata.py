@@ -1,3 +1,17 @@
+# Waits 3 seconds before every request, and as long as the site asks when it says "too many requests".
+import time as _t, urllib.error as _e, urllib.request as _r
+_open = _r.urlopen
+def _polite(*a, **k):
+    for turn in range(6):
+        _t.sleep(3)
+        try: return _open(*a, **k)
+        except _e.HTTPError as e:
+            if e.code not in (429, 503) or turn == 5: raise
+            after = str(e.headers.get('Retry-After') or '')
+            wait = min(int(after) + 2 if after.isdigit() else 60, 600)
+            print('asked to wait', wait, 'seconds', flush=True); _t.sleep(wait)
+_r.urlopen = _polite
+
 import collections, gzip, json, os, time, urllib.parse, urllib.request
 API = 'https://sa.wikisource.org/w/api.php'
 def ask(**q):
