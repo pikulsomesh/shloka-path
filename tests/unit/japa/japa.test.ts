@@ -25,9 +25,9 @@ describe('what can be repeated', () => {
   })
 
   test('a search result leads to the name or line it shows', () => {
-    expect(keyOf({ kind: 'name', verse: 'vsn-names-7', title: '', name: 58, form: 'kṛṣṇaḥ' })).toBe('vsn-names-7/58')
+    expect(keyOf({ kind: 'name', text: 'vsn', verse: 'vsn-names-7', title: '', name: 58, form: 'kṛṣṇaḥ' })).toBe('vsn-names-7/58')
     const line = findItem('vsn-names-7/line-2')!.roman
-    expect(keyOf({ kind: 'verse', verse: 'vsn-names-7', title: '', line })).toBe('vsn-names-7/line-2')
+    expect(keyOf({ kind: 'verse', text: 'vsn', verse: 'vsn-names-7', title: '', line })).toBe('vsn-names-7/line-2')
   })
 })
 
