@@ -2,6 +2,7 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -63,6 +64,15 @@
     })
   }
 
+  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted before. */
+  let width = window.innerWidth
+  function onresize() {
+    if (!ready || window.innerWidth === width) return
+    width = window.innerWidth
+    const verse = window.scrollY > 0 && savedPlace()
+    if (verse) document.getElementById(verse)?.scrollIntoView()
+  }
+
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
     void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
@@ -112,7 +122,7 @@
   })
 </script>
 
-<svelte:window {onscroll} />
+<svelte:window {onscroll} {onresize} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
@@ -179,7 +189,8 @@
 </div>
 
 <style>
-  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  /* Wider with larger letters, so that half a verse still fits on one row where there is room. */
+  .page { max-width: calc(44rem * max(1, var(--scale))); margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
@@ -205,4 +216,14 @@
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
+  /* A tablet often stands an arm's length away, so the lines fill its width. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .page { max-width: 58rem; --line-size: clamp(1.5rem, 3.3vw, 1.8rem); }
+    .note { font-size: 1rem; }
+    .row button, .row a { min-width: 3.25rem; }
+  }
+  @media print {
+    .bar, .quiet { display: none; }
+    .page { max-width: none; }
+  }
 </style>

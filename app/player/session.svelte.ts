@@ -1,12 +1,16 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
-import { sharedPlayer } from './player.svelte'
-import { loadPreferences, savePreferences, type ChoiceKind, type Preferences } from './preferences'
+import { listItems, readyLists, type PlayList } from './lists'
+import { sharedPlayer, type PlayerOptions } from './player.svelte'
+import { loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
 import { playingSeconds } from './sound'
 import { catalog, firstVerse } from './source'
 
 const { items } = catalog
 /** The texts that can be played whole, in reading order. */
 export const texts = [...new Map(items.map(({ verse }) => [verse.text.id, verse.text])).values()]
+/** The texts that have something to hear, for making a list. */
+export const heardTexts = texts.filter(({ id }) => items.some((item) => item.verse.text.id === id && item.lines.length > 0))
+export const ready = readyLists(items)
 export const sets = setsOfTen(items.map((item) => item.verse))
 
 /** The learner's choices, shared by Listen and Drive and remembered on the device. */
@@ -17,14 +21,28 @@ class Session {
   /** Minutes on the sleep timer. Zero is off. */
   sleep = $state(0)
 
+  /** Whose playlist is in the player. A lesson has its own way of playing. */
+  private owner: 'listen' | 'lesson' = 'listen'
+
   constructor() {
-    this.player.configure(this.preferences)
+    this.player.configure(this.how)
   }
 
   // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.
   get chosen(): PlayerItem[] {
     const { kind, text, from, to } = this.preferences
+    if (kind === 'list') return this.list ? listItems(items, this.list) : []
     return kind === 'whole' ? items.filter((item) => item.verse.text.id === text) : between(items, from, to)
+  }
+
+  /** The chosen list, which is one of the listener's own or a ready-made one. */
+  get list(): PlayList | undefined {
+    return [...this.preferences.lists, ...ready].find(({ id }) => id === this.preferences.list)
+  }
+
+  /** How the choice plays. A list of the listener's own remembers its own way. */
+  get how(): PlayerOptions {
+    return (this.preferences.kind === 'list' && this.list?.how) || this.preferences
   }
 
   get playable(): PlayerItem[] {
@@ -38,6 +56,7 @@ class Session {
 
   /** What is chosen, such as "Viṣṇu Sahasranāma" or "The thousand names, verses 1 to 10". */
   get title(): string {
+    if (this.preferences.kind === 'list') return this.list?.name ?? ''
     const first = this.chosen[0]
     if (!first) return ''
     return this.preferences.kind === 'whole' ? first.verse.text.title : describeRange(first.verse, this.chosen.at(-1)!.verse)
@@ -51,13 +70,25 @@ class Session {
 
   /** Seconds left to hear from there. */
   get length(): number | undefined {
-    return playingSeconds(this.playable.slice(this.place), this.preferences)
+    return playingSeconds(this.playable.slice(this.place), this.how)
   }
 
   start(from = this.place): void {
     const { kind, text } = this.preferences
+    const asleepAt = this.player.active ? this.player.sleepAt : undefined
+    this.owner = 'listen'
+    this.player.configure(this.how)
     this.player.start(this.playable, from, kind === 'whole' ? (item) => this.remember(text, item) : undefined)
     this.player.sleepAfter(this.sleep)
+    // Starting a verse again must not give the timer a new full length.
+    if (asleepAt !== undefined) this.player.sleepAt = asleepAt
+  }
+
+  /** Plays one verse for a lesson, which leaves the listener's own choices alone. */
+  startLesson(item: PlayerItem): void {
+    this.owner = 'lesson'
+    this.player.configure(this.preferences.lesson)
+    this.player.start([item])
   }
 
   /** Plays a whole text, whatever was chosen before. Without an id it is the first text. */
@@ -88,8 +119,44 @@ class Session {
 
   /** How it plays. This can change while a verse is playing. */
   adjust(change: Partial<Pick<Preferences, 'speed' | 'repeats' | 'pause' | 'loop'>>): void {
-    this.save({ ...this.preferences, ...change })
-    this.player.configure(this.preferences)
+    const { kind, lists } = this.preferences
+    const own = kind === 'list' && this.list?.how
+    if (own) this.save({ ...this.preferences, lists: lists.map((list) => (list.id === this.list!.id ? { ...list, how: { ...own, ...change } } : list)) })
+    else this.save({ ...this.preferences, ...change })
+    if (this.owner !== 'listen') return
+    this.player.configure(this.how)
+    // Other pauses make another track, so the verse begins again.
+    if (change.pause && this.player.active) this.start(this.player.index)
+  }
+
+  adjustLesson(change: Partial<PlayerOptions>): void {
+    this.save({ ...this.preferences, lesson: { ...this.preferences.lesson, ...change } })
+    if (this.owner !== 'lesson') return
+    this.player.configure(this.preferences.lesson)
+    if (change.pause && this.player.active) this.startLesson(this.player.item!)
+  }
+
+  chooseList(id: string): void {
+    this.player.stop()
+    this.save(this.repair({ ...this.preferences, kind: 'list', list: id }))
+  }
+
+  /** Makes an empty list and chooses it. */
+  newList(): void {
+    const { lists } = this.preferences
+    const list: PlayList = { id: `own-${Date.now()}`, name: `My list ${lists.length + 1}`, parts: [], how: plain }
+    this.player.stop()
+    this.save({ ...this.preferences, kind: 'list', list: list.id, lists: [...lists, list] })
+  }
+
+  changeList(list: PlayList): void {
+    const { lists } = this.preferences
+    this.save({ ...this.preferences, lists: lists.map((old) => (old.id === list.id ? list : old)) })
+  }
+
+  removeList(id: string): void {
+    this.player.stop()
+    this.save(this.repair({ ...this.preferences, lists: this.preferences.lists.filter((list) => list.id !== id) }))
   }
 
   /** What to play. A new choice ends the old playlist. */
@@ -108,6 +175,10 @@ class Session {
     const { kind } = preferences
     if (kind === 'whole') {
       return { ...preferences, text: (texts.find(({ id }) => id === preferences.text) ?? texts[0])?.id ?? '' }
+    }
+    if (kind === 'list') {
+      const known = [...preferences.lists, ...ready]
+      return { ...preferences, list: (known.find(({ id }) => id === preferences.list) ?? known[0])?.id ?? '' }
     }
     const position = items.findIndex((item) => item.verse.id === preferences.from)
     const first = items.findIndex((item) => item.verse.id === firstVerse)

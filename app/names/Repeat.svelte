@@ -2,6 +2,8 @@
   import type { Name } from '../../content/types'
   import { show } from '../lib/settings.svelte'
   import { commentaryOn } from '../lib/text'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource } from '../meanings/sources'
 
   /** The places where one name is printed. */
   let { same }: { same: Name[] } = $props()
@@ -22,7 +24,7 @@
       {#each same as name (name.n)}
         <li>
           <h3>Name {name.n} <a href="#/read/vsn-names-{name.verse}/{name.n}">Verse {name.verse}</a></h3>
-          <p>{name.meaning}</p>
+          <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
           {#await commentaryOn(name) then { commentary }}
             {#if commentary}
               {#if name.other}

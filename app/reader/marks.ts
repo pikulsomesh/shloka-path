@@ -164,3 +164,11 @@ export function soundsBefore(quarters: Piece[][], q: number, p: number, r: numbe
   const earlier = p === 0 ? quarters[q - 1]?.at(-1) : undefined
   return earlier?.at === piece.at ? (earlier.runs.findLast((run) => !run.gap)?.roman ?? '') : ''
 }
+
+/** The start of a word up to its first vowel, with the ṃ or ḥ that belongs to it. */
+export function firstSyllable(piece: Piece): string {
+  const sounds = toSounds(piece.runs.map((run) => (run.gap ? '' : run.roman)).join(''))
+  let end = sounds.findIndex(isVowel) + 1
+  while (['ṃ', 'ḥ', 'm̐'].includes(sounds[end] ?? '')) end++
+  return sounds.slice(0, end).join('')
+}

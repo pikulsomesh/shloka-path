@@ -1,13 +1,6 @@
-export type Device = 'iphone' | 'android' | 'computer'
+import { thisDevice } from '../lib/this-device.svelte'
 
-export function deviceOf(userAgent: string, touchPoints: number): Device {
-  if (/iPhone|iPad|iPod/.test(userAgent)) return 'iphone'
-  // An iPad calls itself a Mac, but a Mac has no touch screen.
-  if (/Macintosh/.test(userAgent) && touchPoints > 1) return 'iphone'
-  return /Android/.test(userAgent) ? 'android' : 'computer'
-}
-
-/** Only Chrome and browsers built on it have this event, so TypeScript does not know it. */
+/** Only browsers built on Chrome have this event, so TypeScript does not know it. */
 interface InstallEvent extends Event {
   prompt(): Promise<unknown>
 }
@@ -15,7 +8,9 @@ interface InstallEvent extends Event {
 class Install {
   #event = $state.raw<InstallEvent | null>(null)
   installed = $state(false)
-  readonly device = deviceOf(navigator.userAgent, navigator.maxTouchPoints)
+  get device() {
+    return thisDevice.now
+  }
   /** Whether the browser lets the app open its install window. */
   canAsk = $derived(this.#event !== null)
 
@@ -34,7 +29,7 @@ class Install {
 
   async ask() {
     const event = this.#event
-    this.#event = null // It works once.
+    this.#event = null // It works once. After that the page shows the steps.
     await event?.prompt()
   }
 }

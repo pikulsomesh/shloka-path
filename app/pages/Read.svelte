@@ -1,8 +1,10 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import { MediaQuery } from 'svelte/reactivity'
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
+  import { stepVerse } from '../lib/keys'
   import { textPanels } from '../lib/plugins'
   import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -29,12 +31,30 @@
     { value: 'meaning' as const, label: 'By meaning' },
   ]
 
+  /** Room for a second column. The same width is in the styles below. */
+  const wide = new MediaQuery('(min-width: 68rem)')
+  let side: HTMLElement
+
+  function pick(verse: Verse, line: number, words: Word[]) {
+    picked = { verse, line, words }
+    side.scrollTop = 0
+  }
+
   let bar = $state(0)
   let waiting: ReturnType<typeof setTimeout> | undefined
 
   function noteScroll() {
     clearTimeout(waiting)
     waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
+  }
+
+  /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
+  let width = window.innerWidth
+  function noteResize() {
+    if (window.innerWidth === width) return
+    width = window.innerWidth
+    const place = window.scrollY > 0 && placeInHistory()
+    if (place) returnTo({ ...place, top: Math.min(place.top, window.innerHeight / 2) })
   }
 
   async function changeView(view: typeof settings.view) {
@@ -72,19 +92,31 @@
       if (article) void holdInView(article)
     })
     const line = verse.lines.findIndex(({ words }) => words.some((word) => word.name === name))
-    if (line >= 0) picked = { verse, line, words: verse.lines[line]!.words.filter((word) => word.name === name) }
+    if (line >= 0) pick(verse, line, verse.lines[line]!.words.filter((word) => word.name === name))
   })
 </script>
 
-<svelte:window onscroll={noteScroll} />
+<svelte:window onscroll={noteScroll} onresize={noteResize} onkeydown={stepVerse} />
 
+<div class="columns">
+<div>
 <h1>{text.title}</h1>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
-{#if text.id === 'vsn'}<p><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
+{#if text.id === 'vsn'}<p class="start"><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 
-<Search />
-<Contents {text} />
+</div>
+
+<!-- Above the text on a narrow screen. Beside it on a wide one, where it stays in view. -->
+<div class="side" bind:this={side}>
+  <Search />
+  {#if picked}
+    {#key [picked, wide.current]}<WordDetails {...picked} beside={wide.current} onclose={() => (picked = null)} />{/key}
+  {/if}
+  {#if !picked || !wide.current}<Contents {text} beside={wide.current} />{/if}
+</div>
+
+<div class="text">
 {#if settings.view === 'easy'}<MarksKey />{/if}
 
 <div class="views" bind:offsetHeight={bar}>
@@ -102,14 +134,12 @@
 {#each text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
   {#each section.verses as verse (verse.id)}
-    <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => (picked = { verse, line, words })} />
+    <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => pick(verse, line, words)} />
   {/each}
 {/each}
 </div>
-
-{#if picked}
-  {#key picked}<WordDetails {...picked} onclose={() => (picked = null)} />{/key}
-{/if}
+</div>
+</div>
 
 <style>
   .review { color: var(--muted); }
@@ -120,4 +150,15 @@
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   .tools { display: flex; flex: none; }
   .tools :global(.script) { min-width: 2.25rem; }
+  @media (min-width: 68rem) {
+    .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }
+    .text { grid-area: 2 / 1; min-width: 0; }
+    /* Room at the edges for the rings around what has the focus, and below for the bar that shows what is playing. */
+    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: 0; align-self: start; max-height: 100dvh; margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
+    .side :global(search) { margin-top: 0.5rem; }
+  }
+  @media print {
+    .side, .views, .review, .start { display: none; }
+    .columns { display: block; }
+  }
 </style>

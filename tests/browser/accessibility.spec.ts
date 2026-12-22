@@ -9,6 +9,11 @@ const pages = [
   'ekadashi',
   'ekadashi/read',
   'verse/vsn-names-43',
+  'festivals',
+  'by-heart',
+  'by-heart/vsn-names-43',
+  'ekadashi/city',
+  'ekadashi/calendar',
   'my-verses',
   'japa',
   'japa/count',
@@ -17,10 +22,12 @@ const pages = [
   'status',
   'credits',
   'ekadashi-day',
+  'about/vsn',
   'names',
   'names/avatars',
   'names/repeats',
   'names/others',
+  'name/1',
   'sounds',
   'sounds/long-and-short',
   'sounds/verse-beat',
@@ -28,13 +35,14 @@ const pages = [
   'learn-script',
   'learn-script/devanagari/rama',
   'learn-script/odia/vishnu',
+  'prayers',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
 const cases = [
   ...['light', 'dark'].flatMap((theme) => ['roman', 'devanagari'].map((script) => ({ theme, script, pages }))),
   // Colours do not depend on the script, so the others are checked once, on the pages that differ.
-  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'help', 'settings'] })),
+  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'name/1', 'help', 'settings'] })),
 ]
 
 // One test for each page, because checking the whole text takes a few seconds by itself.

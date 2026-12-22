@@ -1,9 +1,9 @@
-import dates from '../../content/ekadashi/dallas.json'
+import { ekadashiDays } from './city-days.svelte'
 
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
 
-/** From and to, as local time in Dallas: YYYY-MM-DDTHH:MM. */
+/** From and to, as local time in the reader's city: YYYY-MM-DDTHH:MM. */
 export type Window = [from: string, to: string]
 
 export interface Ekadashi {
@@ -14,20 +14,24 @@ export interface Ekadashi {
   /** When to break the fast, on the day after it. */
   breakFast: { smarta: Window; vaishnava: Window }
   reason?: Reason
+  /** ISKCON's day, when it is later than other Vaishnavas'. */
+  iskcon?: string
   /** The choice of day rests on a few minutes. */
   close?: boolean
 }
 
-/** Every Ekadashi in Dallas from 2026 to 2040, made by tools/ekadashi/write.ts. */
-export const allDates = dates as Ekadashi[]
+/** Every Ekadashi we have for the reader's city. Empty while they are being worked out. */
+export const cityDates = (): Ekadashi[] => ekadashiDays.list
 
 export const reasons: Record<Reason, string> = {
   'no-sunrise': 'The eleventh lunar day begins after one sunrise and ends before the next.',
-  'two-sunrises': 'The eleventh lunar day covers two sunrises.',
+  'two-sunrises': 'The eleventh lunar day covers two sunrises, and the twelfth is over before a third.',
   'dashami-before-dawn': 'The tenth lunar day runs into the last 96 minutes before sunrise.',
   'long-dvadashi': 'The twelfth lunar day covers two sunrises.',
   'short-dvadashi': 'The twelfth lunar day, when the fast is broken, ends before the next sunrise.',
 }
+
+export const iskconReason = 'The full or new moon day that follows covers two sunrises.'
 
 /** The device's own date, as YYYY-MM-DD. */
 export function today(now = new Date()): string {
@@ -45,11 +49,11 @@ export const endingsOf = ({ breakFast }: Ekadashi): Ending[] =>
   (['smarta', 'vaishnava'] as const).map((tradition) => ({ tradition, window: breakFast[tradition] }))
 
 /** The fasts that are broken on a day. */
-export const breaksOn = (day: string, dates = allDates): Ending[] =>
+export const breaksOn = (day: string, dates = cityDates()): Ending[] =>
   dates.flatMap(endingsOf).filter(({ window }) => window[0].startsWith(day))
 
 /** Ekadashis that are not over yet, soonest first. */
-export const upcoming = (day: string, dates = allDates): Ekadashi[] => dates.filter((date) => date.vaishnava >= day)
+export const upcoming = (day: string, dates = cityDates()): Ekadashi[] => dates.filter((date) => date.vaishnava >= day)
 
 export const daysBetween = (from: string, to: string): number => Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000)
 

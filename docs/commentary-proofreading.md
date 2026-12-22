@@ -3,7 +3,7 @@
 The English commentary and most meanings come from a machine scan of R. Ananthakrishna Sastry's 1927 translation. Every entry was read once by Claude, and each proposed correction was then read a second time. **No person has checked this work, and nobody has compared it with the printed book.** Please treat the text as unreviewed.
 
 - **490 corrections**, in [`content/corrections/sastry.json`](../content/corrections/sastry.json). Each one has the old words, the new words and a reason.
-- **134 uncertain places**, listed below in the words of the scan. The doubtful part is left unchanged.
+- **133 uncertain places**, listed below in the words of the scan. The doubtful part is left unchanged.
 
 ## What was corrected
 
@@ -16,6 +16,10 @@ The English commentary and most meanings come from a machine scan of R. Ananthak
 | Garbled marks on Sanskrit words | 47 | "Lakshmt" for "Lakshmī" |
 
 The old-fashioned English, the translator's spellings and the scripture references are left as they are. The scan often reads a printed ū as "a" or "t", so "Sarya" and "Vythas" are corrected to "Sūrya" and "Vyūhas".
+
+## Short meanings we replaced
+
+Six of the book's short meanings do not fit the Sanskrit word, or have a spelling slip: names 64, 398, 436, 443, 844 and 898. The app shows our own words there. The book's words and the reasons are in [`content/sources/vsn-name-meaning-edits.json`](../content/sources/vsn-name-meaning-edits.json). They are unreviewed.
 
 ## Left out of the commentary
 
@@ -170,7 +174,6 @@ A scan of the 1927 printing would settle most of what follows.
 | Verse 123 | (by knowing the meanings of the Vedas or by mastering (Vedanta)," | One bracket too many opened; probably "mastering Vedanta)," with a single pair. |
 | Verse 123 | without knowing God. Neither by action | Two different sources run together; probably 'knowing God." "Neither by action', but the scan has no marks here. |
 | Verse 132 | Faith the theistic idea. | A headword followed directly by its explanation; elsewhere the book has a colon between them, so the scan probably dropped one: "Faith: the theistic idea." |
-| Meaning 64 | beneficient | Likely 'beneficent'; may be the book's own misprint, raw has the same |
 | Meaning 439 | The great sacrificer | The heading reads so, but the name and the comment mean the sacrifice; possibly 'The great sacrifice'. |
 | Meaning 824 | (the tree of saṃsāra) | The scan heading is only "The Asvattha."; the words in brackets are not in the printed heading though the meaning is labelled as Sastry's. |
 | Meaning 927 | Vīrahā — who destroys the various evil paths of worldly men | Editorial wording. The heading reads: 'The destroyer (ha) of various (vi) evil paths. (ira) (Viraha).' Sastry's own words would be 'The destroyer (ha) of various (vi) evil paths (ira)'; the commentary then continues 'Of worldly men by conferring on them salvation.' |

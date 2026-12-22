@@ -25,7 +25,7 @@ test('links open the right part of the help page', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('link', { name: 'How to read the marks' }).click()
   await expect(page.getByRole('heading', { name: 'Reading the marks' })).toBeInViewport()
-  for (const name of ['What “unreviewed” means', 'Saying the letters', 'Putting it on your phone']) {
+  for (const name of ['What “unreviewed” means', 'Saying the letters', 'Installing the app']) {
     await page.getByRole('navigation', { name: 'On this page' }).getByRole('link', { name }).click()
     await expect(page.getByRole('heading', { name })).toBeInViewport()
   }

@@ -3,6 +3,9 @@
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { verseSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
   import SecondLine from './SecondLine.svelte'
@@ -26,16 +29,19 @@
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 
-  {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
-  {#if settings.view === 'meaning'}
-    <WordList {verse} {onpick} />
-  {:else}
-    {#each verse.lines as line, i (i)}
-      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
-      <SecondLine {line} view={settings.view} />
-    {/each}
-  {/if}
-  {#if verse.meaning}<p class="meaning">{verse.meaning}</p>{/if}
+  <div class="text">
+    {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
+    {#if settings.view === 'meaning'}
+      <WordList {verse} {onpick} />
+    {:else}
+      {#each verse.lines as line, i (i)}
+        <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
+        <SecondLine {line} view={settings.view} />
+      {/each}
+    {/if}
+  </div>
+  {#if verse.meaning}<p class="meaning"><Meaning source={verseSource(verse)} english={verse.meaning} /></p>{/if}
+  {#if verse.meaning || settings.view === 'meaning'}<TranslationNote />{/if}
   {#if verse.commentary}
     <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
   {/if}
@@ -45,7 +51,7 @@
 <style>
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    /* A close guess at the height until then: the heading, the row of buttons, and its lines, which take two rows each on a phone. */
+    /* A close guess at the height until then: the heading, the closed "Meaning and explanation" row, and its lines, which take two rows each on a phone. */
     article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(4.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
@@ -64,4 +70,11 @@
   .sanskrit { font-family: var(--script); }
   .speaker { color: var(--muted); }
   .meaning { display: block; color: var(--muted); }
+  /* A tablet held upright shows the meaning beside the verse, whose quarters then each have a row of their own. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) and (max-width: 67.99rem) {
+    article:has(> .meaning):has(> .text > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
+    article > :global(*) { grid-column: 1 / -1; }
+    article > .text { grid-column: 1; }
+    article > .meaning { grid-column: 2; margin: 0.6rem 0 0; }
+  }
 </style>

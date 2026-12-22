@@ -1,7 +1,7 @@
 import { addDays } from './days'
-import { isKnown, type Day, type SavedEvent, type WordKey } from './format'
+import { isKnown, type Day, type Rating, type SavedEvent, type WordKey } from './format'
 
-/** Days to wait before each review of a word. */
+/** Days to wait before each review of a word or a verse. */
 export const intervals = [1, 3, 7, 14, 30]
 
 export interface ReviewState {
@@ -16,33 +16,51 @@ export const stateAt = (stage: number, from: Day): ReviewState => {
   return { stage, due: wait === undefined ? null : addDays(from, wait) }
 }
 
+/** Where a rated try leaves something that comes back for review. */
+function afterTry(state: ReviewState, rating: Rating, day: Day): ReviewState {
+  if (rating === 'missed') return stateAt(0, day)
+  // An early try changes nothing, so the same one done offline on two devices counts once.
+  if (state.due === null || day < state.due) return state
+  return stateAt(state.stage + (rating === 'easy' ? 1 : 0), day)
+}
+
+const compare = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
+const inOrder = (events: readonly SavedEvent[]) => events.filter(isKnown).sort((a, b) => a.at - b.at || compare(a.id, b.id))
+
 /** Replays the history to find where each difficult word stands. */
 export function reviewStates(events: readonly SavedEvent[]): Map<WordKey, ReviewState> {
   const states = new Map<WordKey, ReviewState>()
-  const ordered = events.filter(isKnown).sort((a, b) => a.at - b.at || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
-  for (const event of ordered) {
+  for (const event of inOrder(events)) {
     if (event.kind === 'step') {
       for (const word of event.words ?? []) states.set(word, stateAt(0, event.day))
     } else if (event.kind === 'review') {
       const state = states.get(event.word)
-      if (!state) continue
-      if (event.rating === 'missed') {
-        states.set(event.word, stateAt(0, event.day))
-      } else if (state.due !== null && event.day >= state.due) {
-        // An early review changes nothing, so the same one done offline on two devices counts once.
-        states.set(event.word, stateAt(state.stage + (event.rating === 'easy' ? 1 : 0), event.day))
-      }
+      if (state) states.set(event.word, afterTry(state, event.rating, event.day))
     }
   }
   return states
 }
 
-/** Words to review today, longest overdue first. */
-export function dueWords(events: readonly SavedEvent[], today: Day): WordKey[] {
-  const due: { word: WordKey; day: Day }[] = []
-  for (const [word, state] of reviewStates(events)) {
-    if (state.due !== null && state.due <= today) due.push({ word, day: state.due })
+/** Replays the history to find where each verse stands that has been recited from memory. A first try that was missed does not count. */
+export function verseStates(events: readonly SavedEvent[]): Map<string, ReviewState> {
+  const states = new Map<string, ReviewState>()
+  for (const event of inOrder(events)) {
+    if (event.kind !== 'step' || event.step !== 'memory' || !event.rating) continue
+    const state = states.get(event.verse)
+    if (state) states.set(event.verse, afterTry(state, event.rating, event.day))
+    else if (event.rating !== 'missed') states.set(event.verse, stateAt(0, event.day))
   }
-  const compare = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
-  return due.sort((a, b) => compare(a.day, b.day) || compare(a.word, b.word)).map(({ word }) => word)
+  return states
 }
+
+function dueFirst(states: ReadonlyMap<string, ReviewState>, today: Day): string[] {
+  const due: { key: string; day: Day }[] = []
+  for (const [key, state] of states) if (state.due !== null && state.due <= today) due.push({ key, day: state.due })
+  return due.sort((a, b) => compare(a.day, b.day) || compare(a.key, b.key)).map(({ key }) => key)
+}
+
+/** Words to review today, longest overdue first. */
+export const dueWords = (events: readonly SavedEvent[], today: Day): WordKey[] => dueFirst(reviewStates(events), today)
+
+/** Verses to recite from memory again today, longest overdue first. */
+export const dueVerses = (events: readonly SavedEvent[], today: Day): string[] => dueFirst(verseStates(events), today)

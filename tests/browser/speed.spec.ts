@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { serveCopy } from './site'
 
 /** Distance from the top of the window, in whole pixels. */
 const top = (id: string) => Math.round(document.getElementById(id)!.getBoundingClientRect().top)
@@ -32,11 +33,13 @@ test('the commentary is loaded when a name is opened, and not before', async ({ 
   await page.keyboard.press('Escape')
 })
 
-test('the commentary opens without a connection', async ({ page, context }) => {
-  await page.goto('./')
+test('the commentary opens without a connection', async ({ page }) => {
+  // The site goes away, instead of the connection: the test version of Safari cannot open saved pages with the connection off.
+  const site = await serveCopy()
+  await page.goto(site.url)
   await expect(page.locator('[data-offline=ready]')).toBeVisible()
-  await context.setOffline(true)
-  await page.goto('./#/read/vsn-names-1/1')
+  site.close()
+  await page.goto(`${site.url}#/read/vsn-names-1/1`)
   await page.reload()
   await page.getByRole('dialog').getByText('Śaṅkara’s commentary').click()
   await expect(page.getByRole('dialog')).toContainText('the cause of origin, preservation')

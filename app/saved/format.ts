@@ -8,10 +8,11 @@ export interface Kept {
   note?: string
 }
 
-/** By address: a verse id, such as "vsn-names-7", or "name/58" for one of the thousand names. */
+/** By address: a verse id, such as "vsn-names-7", or a name as nameId gives it. */
 export type AllKept = Record<string, Kept>
 
-export const nameId = (n: number): string => `name/${n}`
+/** "name/58" for the Viṣṇu Sahasranāma, and "name/lsn/58" in any other text, because each numbers its names from 1. */
+export const nameId = (text: string, n: number): string => (text === 'vsn' ? `name/${n}` : `name/${text}/${n}`)
 
 const isObject = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null && !Array.isArray(value)
