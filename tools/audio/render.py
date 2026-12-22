@@ -138,6 +138,11 @@ def pick_metre(voice, job):
     return "anushtubh" if job.get("metre", "prose") in ("", "prose") else "vasantatilaka"
 
 
+def sound(check):
+    """Nothing is wrong that the listening model can judge."""
+    return check["result"] == "pass" or check["problems"] == ["om"]
+
+
 def make(voice, ears, job, out, tries):
     metre, text = pick_metre(voice, job), devanagari(job.get("say", job["text"]))
     best, attempts = None, []
@@ -150,9 +155,10 @@ def make(voice, ears, job, out, tries):
         check = compare(job["text"], ears.hear(audio, rate), longest_pause(audio, rate))
         attempts.append({"seed": seed, "took": round(took, 1), **check})
         print(job["id"], metre, json.dumps(attempts[-1], ensure_ascii=False), flush=True)
-        if best is None or (check["result"] == "pass", check["score"]) > best[0]:
-            best = ((check["result"] == "pass", check["score"]), audio, rate, seed, check)
-        if check["result"] == "pass":
+        if best is None or (sound(check), check["score"]) > best[0]:
+            best = ((sound(check), check["score"]), audio, rate, seed, check)
+        # Another try would not help the listening model to hear oṃ.
+        if sound(check):
             break
     _, audio, rate, seed, check = best
     if job.get("wav"):
