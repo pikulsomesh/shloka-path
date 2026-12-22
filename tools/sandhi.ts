@@ -32,6 +32,7 @@ const IRREGULAR = [
   ['prahṛṣṭāḥ', 'tiṣṭhanti', 'prahṛṣṭāḥtiṣṭhanti', 'ḥ stays before t, because of the pause'],
   // saptarṣayaḥ would be regular. The metre needs the extra syllable, and grammar allows it before ṛ.
   ['sapta', 'ṛṣayaḥ', 'saptaṛṣayaḥ', 'a and ṛ stay apart, which is allowed before ṛ'],
+  ['rājan', 'tasya', 'rājantasya', 'n stays before t (irregular; usually ṃs)'],
 ] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
@@ -91,7 +92,7 @@ export function join(first: string, second: string, word = first): Join {
       return { text: `${stem}o${next}${rest}`, change: `aḥ before ${next} becomes o` }
     }
     if (before === 'ā') return make('', next, `ḥ drops before ${next}`)
-    if (next === 'r') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'r') return { text: a.slice(0, -2).join('') + (LONG[before!] ?? before) + second, change: 'ḥ drops before r' }
     return make('r', next, `ḥ before ${next} becomes r`)
   }
 
@@ -123,6 +124,8 @@ export function join(first: string, second: string, word = first): Join {
   const plain = PLAIN[last]
   if (plain && isConsonant(next)) return make(plain, next, `${last} before ${next} becomes ${plain}`)
   if (last === 'n' && (next === 'c' || next === 'ch')) return make('ṃś', next, `n before ${next} becomes ṃś`)
+  // Not in compounds such as an + ādi, where the first part is no word of its own.
+  if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
   if (last === 'n' && next === 't') throw new Error(`No rule for ${first} + ${second}`)
   return same
 }
@@ -142,7 +145,7 @@ export function joinAll(parts: string[]): { text: string; changes: string[] } {
   for (const [i, part] of parts.slice(1).entries()) {
     const previous = parts[i]!
     const special = SPECIAL[`${previous} ${part}`]
-    const joined = special ? { ...special, text: text.slice(0, -previous.length) + special.text } : join(text, part)
+    const joined = special ? { ...special, text: text.slice(0, -previous.length) + special.text } : join(text, part, previous)
     text = joined.text
     if (joined.change) changes.push(joined.change)
   }
