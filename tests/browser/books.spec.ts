@@ -61,3 +61,9 @@ pages('a chapter can be read page by page, and goes on to the next one', async (
   await page.getByRole('link', { name: 'Close' }).click()
   await expect(page.getByRole('link', { name: /^Continue: Uttara Khaṇḍa 41/ })).toBeVisible()
 })
+
+test('a chapter with English meanings shows them under its verses, marked as unreviewed', async ({ page }) => {
+  await page.goto('#/book/padma-purana/6/41')
+  await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
+  await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
+})

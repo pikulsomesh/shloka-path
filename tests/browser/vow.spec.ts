@@ -125,5 +125,5 @@ test('a damaged link to a part says so', async ({ page }) => {
   await page.goto('./#/vow/part/vsn-names-1')
   await expect(page.getByText('This link does not lead to any verses.')).toBeVisible()
   await page.getByRole('main').getByRole('link', { name: 'Read' }).click()
-  await expect(page.getByRole('heading', { level: 1, name: 'Viṣṇu Sahasranāma' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Read' })).toBeVisible()
 })

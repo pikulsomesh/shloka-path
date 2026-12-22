@@ -45,4 +45,6 @@ export interface Chapter {
   detailed?: string
   /** Which part of the chapter that text holds, where it is not the whole chapter, such as "the Daśāvatāra hymn". */
   detailedPart?: string
+  /** Set when every verse of this chapter has its meaning in English, in a book where most chapters have none. */
+  meanings?: true
 }

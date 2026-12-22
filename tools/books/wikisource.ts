@@ -100,5 +100,5 @@ export function convertPage(wiki: string): Converted {
 
 export const chapterText = (verses: BookVerse[]): string =>
   verses
-    .map(({ number, speaker, prose, lines }) => [...(number ? [number] : []), ...(speaker ? [`@ ${speaker}`] : []), ...lines.map((line) => (prose ? `> ${line}` : line))].join('\n'))
+    .map(({ number, speaker, prose, lines, meaning }) => [...(number ? [number] : []), ...(speaker ? [`@ ${speaker}`] : []), ...lines.map((line) => (prose ? `> ${line}` : line)), ...(meaning ? [`= ${meaning}`] : [])].join('\n'))
     .join('\n\n') + '\n'
