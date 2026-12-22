@@ -14,6 +14,7 @@ import {
   type SavedProgress,
   type Setting,
   type SettingValue,
+  type SharedPartEvent,
   type StepEvent,
   type VowEndEvent,
   type VowEvent,
@@ -31,6 +32,7 @@ export type NewEvent =
   | Omit<LettersEvent, Filled>
   | Omit<VowEvent, Filled>
   | Omit<PartEvent, Filled>
+  | Omit<SharedPartEvent, Filled>
   | Omit<VowEndEvent, Filled>
 
 export interface ProgressStore {

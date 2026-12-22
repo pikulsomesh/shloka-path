@@ -57,9 +57,11 @@
     <p role="status"><strong>Your vow is complete.</strong> {now.total} of {now.total} {vow.way === 'parts' ? 'parts' : 'readings'}, finished on {writeDate(now.lastDay, 'short')}.</p>
     <p><button type="button" class="progress-button main" onclick={() => (again = true)}>Make another vow</button></p>
   {/if}
+  <p><a class="family" href="#/vow/family">Share out a reading in your family</a></p>
 {/if}
 
 <style>
+  .family { line-height: 2.75rem; }
   .back { margin: 0 0 0.25rem; }
   h2 { margin: 0.75rem 0; }
   blockquote { max-width: 40rem; margin: 1rem 0; padding: 0 0 0 1rem; border-left: 3px solid var(--accent); white-space: pre-line; overflow-wrap: anywhere; }
