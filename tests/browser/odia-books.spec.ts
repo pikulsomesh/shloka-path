@@ -1,8 +1,9 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit, and can be changed', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'tamil' })))
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'tamil', pages: 'scroll' })))
   await page.goto('#/book/lakshmi-purana/1/1')
   const first = page.locator('#block-0')
   await expect(first).toContainText('ନମସ୍ତେ କମଳା ମାଗୋ ସାଗର ଦୁଲ୍ଲଣୀ ।')
