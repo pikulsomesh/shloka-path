@@ -96,5 +96,11 @@ export const textWords: Record<string, string> = {
   'uma-maheshvara': 'uma maheshwara stotram, namah shivabhyam, shiva and parvati, shankara',
   'shiva-raksha': 'shiv raksha stotra, protection, yajnavalkya, charitam devadevasya',
   'shiva-namavali': 'shiva namavalyashtakam, he chandrachuda madanantaka, names of shiva, shankara',
+  'aditya-hridayam': 'aditya hrudayam, aditya hridaya, sun, surya, ramayana, agastya, rama',
+  'bhaja-govindam': 'moha mudgara, mohamudgara, shankaracharya, adi shankara, krishna, govinda',
+  'shiva-tandava': 'shiv tandav, tandava stotram, ravana, jatatavi, nataraja',
+  'soundarya-lahari': 'saundarya lahari, wave of beauty, shankaracharya, adi shankara, devi, shakti, sri vidya',
+  'shiva-sahasranama': 'sahasranamam, thousand names of shiva, 1008 names, shiv, mahabharata, upamanyu',
+  'lalita-trishati': 'trishathi, three hundred names of lalita, 300 names, lalitha, devi, hayagriva, agastya, sri vidya',
   'padma-purana-6-40': 'saphala, ekadashi story, purana',
 }

@@ -1,6 +1,6 @@
 # Sources and differences in the hymns to Śiva
 
-This page covers 21 hymns to Śiva. **No person has checked their wording, word breaks or meanings yet.**
+This page covers 21 hymns to Śiva. **No person has checked their wording, word breaks or meanings yet.** A second Claude read all of them again on 22 December 2026. It found no slip in the printed lines, and 23 in meanings and notes, which are corrected or noted.
 
 ## Where the text comes from
 
@@ -119,7 +119,7 @@ Whole verses that one copy has and the app leaves out: a verse on worship at the
 | Verse | Word | Confidence | Why |
 |---|---|---|---|
 | Liṅgāṣṭakam 2 | kāmadahanakaruṇākaraliṅgam | medium | The last part can also be read as karuṇā + ākara, a mine of compassion. |
-| Liṅgāṣṭakam 7 | aṣṭadalopariveṣṭitaliṅgam | medium | It can also be divided as dala + u + pariveṣṭita. Our division reads "surrounded above the eight petals". |
+| Liṅgāṣṭakam 7 | aṣṭadalopariveṣṭitaliṅgam | medium | Upari means "above", so word for word it is "surrounded above the eight petals". The sense wanted is that the petals lie round it. |
 | Bilvāṣṭakam 1 | triyāyudham | medium | The regular form is tryāyudham (tri + āyudham). The extra syllable keeps the metre. |
 | Bilvāṣṭakam 3 | aghorapāpasaṃhāram | low | Aghora normally means "not terrible" and is a name of Śiva. Here it seems to stand for "most terrible". Many people chant ghora or mahāghora. |
 | Bilvāṣṭakam 5 | khyātāḥ | medium | The word is plural and does not match pañcabilvam, which is singular. The sense is clear. |
@@ -151,6 +151,7 @@ Whole verses that one copy has and the app leaves out: a verse on worship at the
 | Śiva Mahimna Stotram 36 | arhanti | high | Both printed copies have the singular, arhati. The plural fits the list and is what people usually recite. |
 | Śiva Mahimna Stotram 37 | gurunijamahimnaḥ | high | Many people recite sa khalu nijamahimno, "he indeed, from his own glory". |
 | Śivāṣṭakam 1 | sadānandabhājām | medium | A plural, "of those who share in lasting joy". It goes loosely with "lord". |
+| Śivāṣṭakam 2 | ruṇḍamālam | medium | Strictly ruṇḍa is a body without a head. A garland of skulls would be muṇḍamālā, but ruṇḍa is also used for the heads. |
 | Śivāṣṭakam 3 | mahāmaṇḍalam | medium | It can mean the whole circle of the world, or one whose circle of followers is great. |
 | Śivāṣṭakam 5 | sarvadāsannageham | medium | It can also be cut as sarvadā sanna-geham. We take it as "near to all who seek him". |
 | Śivāṣṭakam 7 | caritram | medium | The grammar is loose here. We take "wonderful in his deeds". |
@@ -161,9 +162,9 @@ Whole verses that one copy has and the app leaves out: a verse on worship at the
 | Dvādaśa Jyotirliṅga Stotram long 5 | prajvalikānidhāne | medium | The place is not certain. It has also been read as "where the fire is kept". |
 | Dvādaśa Jyotirliṅga Stotram long 6 | bhogaiḥ | medium | Bhoga also means the coils of a snake, which fits Nāganātha. |
 | Dvādaśa Jyotirliṅga Stotram long 10 | bhīmādipadaprasiddham | high | One edition prints prasiddhaḥ, which does not fit "that Śaṅkara". We print prasiddhaṃ. |
-| Dvādaśa Jyotirliṅga Stotram long 13 | tadālokya | medium | The words are hard to divide. We follow the general sense, "the fruit of seeing them". |
+| Dvādaśa Jyotirliṅga Stotram long 13 | tadālokya | medium | Word for word "having seen them". The words are hard to join to the rest, and our meaning gives the general sense, "the fruit of seeing them". |
 | Dvādaśa Jyotirliṅga Stotram long 13 | nijam | medium | The printed copy has "tadālokyaniśaṃ". We read tadālokya nijaṃ, as the metre needs. Please check it. |
-| Candraśekharāṣṭakam 2 | acyutānanasāyakam | medium | Word for word "whose arrow has Acyuta as its face". Another common wording is acyutānalasāyakam, "whose arrow is Acyuta and fire". |
+| Candraśekharāṣṭakam 2 | acyutānanasāyakam | medium | Word for word "whose arrow has Acyuta as its face", which we take as its tip. Another common wording is acyutānalasāyakam, "whose arrow is Acyuta and fire". |
 | Candraśekharāṣṭakam 2 | yamaḥ | high | The printed book has "vai namaḥ" here, a slip. The other copy has yamaḥ. |
 | Candraśekharāṣṭakam 6 | kuṇḍalīkṛtakuṇḍaleśvarakuṇḍalam | medium | Kuṇḍalīśvara, "lord of the coiled ones", would be the expected word for the king of snakes. |
 | Candraśekharāṣṭakam 6 | andhakāndhakam | medium | Many people sing andhakāntaka, "who put an end to Andhaka". Both copies that we used have andhakāndhaka. |

@@ -257,7 +257,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Mother, your glance is wet with love for Śiva and scornful of other men. It is angry at Gaṅgā and full of wonder at the deeds of Śiva. It fears the snakes of Hara, it outshines the lotus, it smiles at your friends, and on me it falls with kindness.",
+      "meaning": "Mother, your glance is wet with love for Śiva and scornful of other men. It is angry at Gaṅgā and full of wonder at the deeds of Śiva. It fears the snakes of Hara, it gives the lotus its good fortune, it smiles at your friends, and on me it falls with kindness.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -4066,7 +4066,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Sarasvatī plays the vīṇā and sings the many great deeds of the lord of creatures. When you, nodding your head, begin to say a word of praise, the sweetness of your voice mocks the soft sound of the strings. Quickly she hides her vīṇā in its cover.",
+      "meaning": "Sarasvatī plays the vīṇā and sings the many great deeds of the lord of creatures. When you, nodding your head, begin to say a word of praise, the sweetness of your voice mocks the soft sound of the strings. Quietly she hides her vīṇā in its cover.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -8544,8 +8544,8 @@
           ]
         },
         {
-          "printed": "yayoḥ padyaṃ pāthaḥ paśupatijaṭājūṭataṭinī",
-          "easy": "yayoḥ padyaṃ pāthaḥ paśupati-jaṭā-jūṭa-taṭinī",
+          "printed": "yayoḥ pādyaṃ pāthaḥ paśupatijaṭājūṭataṭinī",
+          "easy": "yayoḥ pādyaṃ pāthaḥ paśupati-jaṭā-jūṭa-taṭinī",
           "words": [
             {
               "form": "yayoḥ",
@@ -8559,9 +8559,9 @@
               "confidence": "high"
             },
             {
-              "form": "padyam",
+              "form": "pādyam",
               "parts": [
-                "padyam"
+                "pādyam"
               ],
               "at": [
                 1
@@ -8594,6 +8594,13 @@
               ],
               "meaning": "the river in the matted hair of the lord of creatures",
               "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "yayoḥ padyaṃ pāthaḥ paśupatijaṭājūṭataṭinī",
+              "source": "Wikisource, revision 417794, verse text",
+              "note": "A misprint. The commentary under the verse and the second printed book have pādyam."
             }
           ]
         },

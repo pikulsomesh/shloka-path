@@ -35,3 +35,20 @@ test('two scripts stand together on a narrow phone', async ({ page }) => {
     expect(await extra(page), name).toBeLessThanOrEqual(0)
   }
 })
+
+test('the words of a text that opens without them arrive by themselves', async ({ page }) => {
+  let arrive = () => {}
+  const wait = new Promise<void>((resolve) => { arrive = resolve })
+  await page.route(/late-words/, async (route) => {
+    await wait
+    await route.continue()
+  })
+  await page.goto('./#/verse/shiva-tandava-2')
+  const main = page.getByRole('main')
+  await expect(main.locator('.word').first()).toBeVisible()
+  await expect(main).not.toContainText('Every moment my delight is in him')
+  arrive()
+  await expect(main).toContainText('Every moment my delight is in him')
+  await main.locator('.word').first().click()
+  await expect(page.getByRole('dialog')).toContainText('jaṭā')
+})
