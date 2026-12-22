@@ -23,8 +23,8 @@ export const versesOf = (choice: readonly string[]): Verse[] => choice.flatMap((
 
 const KEY = 'shloka-path-sitting'
 
-const TRIES = 3
-const TRY_AGAIN_MS = 300
+/** How long to wait before each new try. A busy phone can refuse the sound for a second or two. */
+const TRY_AGAIN_MS = [300, 600, 1200, 2400]
 
 /** What this device keeps. */
 export interface SavedSitting {
@@ -54,6 +54,7 @@ export class Sitting {
   left = $state(0)
 
   #audio: HTMLAudioElement
+  #track?: Blob
   #seconds = 0
   /** How often the browser has refused this sound. */
   #refusals = 0
@@ -121,17 +122,23 @@ export class Sitting {
   #refused(): void {
     const { src, currentTime } = this.#audio
     if (this.state !== 'sitting' && this.state !== 'paused') return
-    if (++this.#refusals >= TRIES) return this.#end('failed')
+    const wait = TRY_AGAIN_MS[this.#refusals++]
+    if (wait === undefined) return this.#end('failed')
     setTimeout(() => {
       if (this.#audio.src !== src || (this.state !== 'sitting' && this.state !== 'paused')) return
-      this.#audio.src = src
+      this.#open(this.#track!) // At a new address, because the old one can stay refused.
       if (currentTime > 0) this.#audio.currentTime = currentTime
       if (this.state === 'sitting') this.#play()
-    }, TRY_AGAIN_MS)
+    }, wait)
   }
 
   #load(sound: Blob): void {
     this.#refusals = 0
+    this.#track = sound
+    this.#open(sound)
+  }
+
+  #open(sound: Blob): void {
     const old = this.#audio.src
     this.#audio.src = URL.createObjectURL(sound)
     if (old) URL.revokeObjectURL(old)
