@@ -1,6 +1,8 @@
-import { describe, expect, test } from 'vitest'
+import { describe, expect, test, vi } from 'vitest'
 import { bell, BELL_SECONDS, RATE, sittingTrack } from '../../../app/japa/bell'
 import { choices, lengths, readSitting, versesOf } from '../../../app/japa/sitting.svelte'
+
+vi.mock('../../../app/lib/this-device.svelte', () => ({ thisDevice: { now: { system: 'android' } } }))
 
 const loudest = (samples: Iterable<number>) => {
   let most = 0
