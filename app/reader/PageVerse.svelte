@@ -68,7 +68,7 @@
       {/if}
     </div>
   {/if}
-  {#if alone}<p class="more"><a href="#/verse/{verse.id}">More about this verse</a></p>{/if}
+  {#if alone}<p class="more"><a class="go" href="#/verse/{verse.id}">More about this verse</a></p>{/if}
 </article>
 
 <style>

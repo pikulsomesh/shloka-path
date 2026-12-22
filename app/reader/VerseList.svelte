@@ -58,7 +58,7 @@
     {/each}
   </ol>
 {/each}
-<p class="end"><a href="#/read">All books</a> <a href="#/print/{text.id}">Print or save as PDF</a></p>
+<p class="end"><a class="back" href="#/read">All books</a> <a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
 
 <style>
   .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }

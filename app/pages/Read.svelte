@@ -39,10 +39,10 @@
       <a class="progress-button main" href="#/read/text/{texts[0]!.id}">Start reading: {texts[0]!.title}</a>
     {/if}
   </p>
-  <p class="reading"><StartReading outlined /> <a href="#/ekadashi">Ekadashi days</a></p>
+  <p class="reading"><StartReading outlined /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>
   <Search />
   <MoreLinks on="read" title="More to read" brief />
-  <Shelf href={({ id }) => `#/read/text/${id}`}><a href="#/my-verses">Read your own verse</a></Shelf>
+  <Shelf href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
 {/if}
 
 <style>

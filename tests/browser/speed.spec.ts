@@ -1,11 +1,11 @@
-import { expect } from '@playwright/test'
-import { test } from './scroll'
+import { expect, test } from '@playwright/test'
+import { test as longPage } from './scroll'
 import { serveCopy } from './site'
 
 /** Distance from the top of the window, in whole pixels. */
 const top = (id: string) => Math.round(document.getElementById(id)!.getBoundingClientRect().top)
 
-test('a verse deep in the text opens at the top of the screen and stays there', async ({ page }) => {
+longPage('a verse deep in the text opens at the top of the screen and stays there', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const names = await page.evaluate(() => [...document.querySelectorAll('article')].map(({ id }) => id).filter((id) => id.startsWith('vsn-names-')))
   for (const id of [names[Math.floor(names.length / 2)]!, 'vsn-names-5']) {
@@ -19,7 +19,7 @@ test('a verse deep in the text opens at the top of the screen and stays there', 
   }
 })
 
-test('the commentary is loaded when a name is opened, and not before', async ({ page }) => {
+longPage('the commentary is loaded when a name is opened, and not before', async ({ page }) => {
   const loaded: string[] = []
   page.on('request', (request) => loaded.push(request.url()))
   await page.route('**/assets/names.data-*.js', (route) => route.abort(), { times: 1 })
@@ -34,7 +34,7 @@ test('the commentary is loaded when a name is opened, and not before', async ({ 
   await page.keyboard.press('Escape')
 })
 
-test('the commentary opens without a connection', async ({ page }) => {
+longPage('the commentary opens without a connection', async ({ page }) => {
   // The site goes away, so only what was saved can open. This works in the test version of Safari too.
   const site = await serveCopy()
   await page.goto(site.url)
