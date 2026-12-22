@@ -5,6 +5,8 @@ import { levels, verseOf, wordsOf, type Level } from './path'
 
 export interface TitledLevel extends Level<Verse> {
   title: string
+  /** The title of the text that the level is part of. */
+  text: string
 }
 
 const range = (level: Level<Verse>): string => {
@@ -26,7 +28,7 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
   }
   return levels(text.verses.filter((verse) => verse.metre !== 'prose')).map((level) => {
     const section = text.sections.find((each) => each.id === level.section)!
-    return { ...level, id: `${text.id}-${level.id}`, title: level.number ? `Level ${level.number}: ${range(level)}` : section.title }
+    return { ...level, text: text.title, id: `${text.id}-${level.id}`, title: level.number ? `Level ${level.number}: ${range(level)}` : section.title }
   })
 })
 

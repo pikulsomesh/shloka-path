@@ -27,7 +27,16 @@ const LONG = new Set(['ā', 'ī', 'ū', 'ṝ', 'e', 'ai', 'o', 'au'])
  * Finds the sounds of the printed line that differ from the separate words where those words meet. The answer holds
  * positions in the line's sounds, counted without spaces.
  */
-export function changedSounds({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<number> {
+export function changedSounds(line: Pick<Line, 'printed' | 'words'>): Set<number> {
+  let changed = known.get(line)
+  if (!changed) known.set(line, (changed = compare(line)))
+  return changed
+}
+
+/** Lines never change while the app is open, and the comparison is slow on a phone. */
+const known = new WeakMap<object, Set<number>>()
+
+function compare({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<number> {
   const said = toSounds(printed.replaceAll(' ', ''))
   const alone = words.flatMap(({ form }, word) => toSounds(form.replaceAll(' ', '')).map((sound) => ({ sound, word })))
 
@@ -130,6 +139,22 @@ export function markLine(line: Line, view: 'easy' | 'printed', metre: string, sc
   }
   return quarters
 }
+
+const escape = (text: string): string => text.replace(/[&<>"']/g, (sign) => `&#${sign.charCodeAt(0)};`)
+
+/**
+ * The marks as plain HTML. A long page has thousands of them, and a component block for each is slow on a phone.
+ * Everything from the text is escaped, so that a pasted verse cannot add tags of its own.
+ */
+export const runsToHtml = (quarters: Piece[][], q: number, p: number, show: (roman: string, before: string) => string): string =>
+  quarters[q]![p]!.runs
+    .map(({ roman, gap, long, changed }, i) => {
+      if (gap) return '<span class="break">-</span><wbr>'
+      const text = escape(show(roman, soundsBefore(quarters, q, p, i)))
+      const marks = [long && 'long', changed && 'changed'].filter(Boolean).join(' ')
+      return marks ? `<span class="${marks}">${text}</span>` : text
+    })
+    .join('')
 
 /** What is written in the same word just before a run, or nothing where the word starts. */
 export function soundsBefore(quarters: Piece[][], q: number, p: number, r: number): string {
