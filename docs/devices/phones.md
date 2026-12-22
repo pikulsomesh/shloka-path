@@ -5,7 +5,8 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 ## The same on both
 
 - **Layout:** the menu is at the bottom, within reach of the thumb. Each quarter of a verse has its own row, up to 40rem wide. On its side, a phone gets half a verse on each row, and the menu scrolls away on very short screens.
-- **Sizes tested:** 412 px wide on every change. `devices.yml` adds 320, 360 and 448 px, and 860 by 360 on its side. The common sizes are in [devices.md](../devices.md). The Pixel 10 Pro XL is listed at [414 by 921](https://screensizechecker.com/devices/android-viewport-sizes), and "Display size" in Android changes that.
+- **Edges of the screen:** text keeps clear of the camera on either side when the phone is turned. The choices in Read stay below the clock. The menu stands above the gesture bar, and in Chrome it slides without the page being laid out again, as [Chrome asks](https://developer.chrome.com/docs/css-ui/edge-to-edge).
+- **Sizes tested:** 412 px wide on every change, and 320, 323 (the outer screen of a Galaxy Z Fold), 360, 402 and 414 px and an iPhone 17 on its side in `phones.spec.ts`. `devices.yml` adds 320, 360 and 448 px, and 860 by 360 on its side. The common sizes are in [devices.md](../devices.md). The Pixel 10 Pro XL is listed at [414 by 921](https://screensizechecker.com/devices/android-viewport-sizes), and "Display size" in Android changes that.
 - **Input:** nothing needs hovering or a long press. Swiping changes the verse on the page for one verse. A swipe from the edge of the screen is left to the phone.
 - **Screen:** the full reading asks the phone to keep the screen on.
 
@@ -30,5 +31,35 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 |---|---|---|
 | Recognition, guides, install steps | Chromium that gives the phone's name | No |
 | Layout | Chromium. Safari's engine in `check` | No |
+| Camera, clock and gesture bar | Chromium with the edges imitated, on 12 pages and 11 phones: see below | No |
+| Speed | Chromium slowed to a low-cost phone and to a recent one | No |
 | Sound with a locked screen | Cannot be simulated | No |
 | Installing, offline use after installing | No | No |
+
+## Phones that were imitated
+
+Sizes are in CSS pixels, with the edges each system keeps for itself. They come from public lists of screen sizes, not from Samsung or Google.
+
+| Phone | Upright | Notes |
+|---|---|---|
+| Galaxy Z Fold, outer screen | 323 by 792 | The narrowest. The three choices in Read use smaller letters to stay in one row |
+| Small Android phone | 320 by 640 | As the Fold |
+| Galaxy S26 class | 360 by 780 | Also on its side |
+| Galaxy A07 and A17 class | 360 by 800 | With the older row of three buttons, 48 px high |
+| iPhone SE | 375 by 667 | Clock 20 px, no gesture bar |
+| iPhone 17 and 17 Pro | 402 by 874 | Clock and camera 62 px, also on its side |
+| Pixel 10 Pro XL class | 414 by 921 | Also on its side |
+| iPhone 17 Pro Max | 440 by 956 | Clock and camera 62 px |
+
+## Speed on a slow phone and a recent one
+
+Measured on 2026-12-21 in Chromium, middle of three runs, first with the app as it was and then after the speed work. The slow phone is a processor slowed six times, the recent one 1.5 times. Both loaded over 1.6 Mbit/s.
+
+| | Slow phone | Recent phone |
+|---|---|---|
+| First visit | 2.0 s, now 1.8 s | 1.8 s, now 1.5 s |
+| Opening Read | 2.0 s, now 1.2 s | 0.6 s, now 0.2 s |
+| Changing to By meaning | 1.5 s, now 0.3 s | 0.3 s, now 0.1 s |
+| Opening the full reading | 1.7 s, now 0.5 s | 0.3 s, now 0.2 s |
+
+An iPhone gets the quicker opening of long texts from Safari 27. Older versions lay out the whole text at once, because they would otherwise jump while scrolling ([release notes](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes)).

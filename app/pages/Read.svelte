@@ -41,15 +41,18 @@
   }
 
   let bar = $state(0)
+  let row: HTMLElement
+  /** Where the row of buttons ends while it is held at the top, below the phone's clock. */
+  const barEnd = () => bar + (parseFloat(getComputedStyle(row).top) || 0)
   let waiting: ReturnType<typeof setTimeout> | undefined
 
   function noteScroll() {
     clearTimeout(waiting)
-    waiting = setTimeout(() => savePlace(currentPlace(bar)), 150)
+    waiting = setTimeout(() => savePlace(currentPlace(barEnd())), 150)
   }
 
   async function changeView(view: typeof settings.view) {
-    const place = currentPlace(bar)
+    const place = currentPlace(barEnd())
     settings.view = view
     await tick()
     returnTo(place)
@@ -63,7 +66,7 @@
       drawn = true
       return
     }
-    const place = currentPlace(bar)
+    const place = currentPlace(barEnd())
     tick().then(() => requestAnimationFrame(() => returnTo(place)))
   })
 
@@ -110,7 +113,7 @@
 <div class="text">
 {#if settings.view === 'easy'}<MarksKey />{/if}
 
-<div class="views" bind:offsetHeight={bar}>
+<div class="views" bind:this={row} bind:offsetHeight={bar}>
   <div class="row">
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
@@ -135,10 +138,15 @@
 <style>
   .review { color: var(--muted); }
   h2 { margin-bottom: 0.75rem; }
-  .views { position: sticky; top: 0; z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
+  .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
   .row { display: flex; align-items: center; justify-content: space-between; }
   /* The three choices and the button share one row, down to a small phone with wide letters. */
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
+  /* The outer screen of a folding phone. */
+  @media (max-width: 21.5rem) {
+    .row :global(.options span) { padding: 0 0.2rem; font-size: 0.7rem; }
+    .tools :global(button) { min-width: 2rem; }
+  }
   .tools { display: flex; flex: none; }
   .tools :global(.script) { min-width: 2.25rem; }
   @media (min-width: 68rem) {

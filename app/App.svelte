@@ -148,7 +148,7 @@
     gap: 0 1.5rem;
     max-width: var(--page);
     margin: 0 auto;
-    padding: max(0.5rem, env(safe-area-inset-top)) 1.25rem 0;
+    padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
   header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
   header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
@@ -165,8 +165,8 @@
     padding: 1.25rem 1.25rem 2.5rem;
     outline: none;
   }
-  main.quiet { padding-top: max(0.75rem, env(safe-area-inset-top)); }
-  .bar { position: sticky; bottom: 0; z-index: 5; }
+  main.quiet { padding-top: max(0.75rem, var(--above)); }
+  .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
   @media print {
     header, .bar { display: none; }
@@ -175,11 +175,12 @@
     /* Within reach of the thumb. It wraps onto two rows when the letters are very large. */
     nav {
       position: fixed;
-      inset: auto 0 0;
+      /* Its height never changes. It slides down by the room that is not needed at the moment. */
+      inset: auto 0 calc(env(safe-area-inset-bottom, 0px) - var(--below));
       z-index: 5;
       flex-wrap: wrap;
       gap: 0;
-      padding: 0 0.25rem env(safe-area-inset-bottom);
+      padding: 0 0.25rem var(--below);
       background: var(--raised);
       border-top: 1px solid var(--line);
     }
@@ -197,13 +198,17 @@
     nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
     nav a[aria-current] { font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
-    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
-    .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
+    main:not(.quiet) { padding-bottom: calc(6rem + var(--below)); }
+    .bar {
+      --under: 0px;
+      position: fixed;
+      inset: auto env(safe-area-inset-right, 0px) calc(3.5rem + 1px + env(safe-area-inset-bottom, 0px)) env(safe-area-inset-left, 0px);
+    }
   }
   /* On a short screen, such as a phone on its side, the menu scrolls away and leaves the room to the text. */
   @media (max-width: 47.99rem) and (max-height: 24rem) {
-    nav { position: static; width: 100%; }
+    nav { position: static; width: 100%; padding-bottom: 0; }
     main:not(.quiet) { padding-bottom: 2.5rem; }
-    .bar { inset: auto 0 0; }
+    .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
 </style>

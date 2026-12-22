@@ -90,7 +90,7 @@
   .end {
     position: absolute;
     top: max(1rem, env(safe-area-inset-top));
-    right: 1rem;
+    right: max(1rem, env(safe-area-inset-right));
     min-width: 5rem;
     height: 3.25rem;
     border: 1px solid #463127;
