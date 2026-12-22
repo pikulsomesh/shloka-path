@@ -23,6 +23,15 @@ const IRREGULAR = [
   ['bhirakṣatu', 'om', 'bhirakṣatuom', 'u stays before om, because of the pause'],
   // śiraūru would be regular.
   ['śiras', 'ūru', 'śiroru', 'as + ū becomes o (irregular)'],
+  // In the Veṅkaṭeśa Suprabhātam, each quarter ends with a pause, and the copies print the sounds unjoined there.
+  ['govinda', 'uttiṣṭha', 'govindauttiṣṭha', 'a and u stay apart, because of the pause'],
+  ['madhukaiṭabhāreḥ', 'vakṣovihāriṇi', 'madhukaiṭabhāreḥvakṣovihāriṇi', 'ḥ stays before v, because of the pause'],
+  ['vāsavādyāḥ', 'traivikramādicaritam', 'vāsavādyāḥtraivikramādicaritam', 'ḥ stays before t, because of the pause'],
+  ['ārāt', 'śeṣādriśekharavibho', 'ārātśeṣādriśekharavibho', 't stays before ś, because of the pause'],
+  ['śatapatragatālivargāḥ', 'hartum', 'śatapatragatālivargāḥhartum', 'ḥ stays before h, because of the pause'],
+  ['prahṛṣṭāḥ', 'tiṣṭhanti', 'prahṛṣṭāḥtiṣṭhanti', 'ḥ stays before t, because of the pause'],
+  // saptarṣayaḥ would be regular. The metre needs the extra syllable, and grammar allows it before ṛ.
+  ['sapta', 'ṛṣayaḥ', 'saptaṛṣayaḥ', 'a and ṛ stay apart, which is allowed before ṛ'],
 ] as const
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
@@ -94,6 +103,8 @@ export function join(first: string, second: string, word = first): Join {
     if (before !== 'a' && 'k kh p ph'.split(' ').includes(next)) return make('ṣ', next, `s before ${next} becomes ṣ`)
     throw new Error(`No rule for ${first} + ${second}`)
   }
+  if (last === 's' && before === 'a' && next === 'a')
+    return { text: `${a.slice(0, -2).join('')}o’${b.slice(1).join('')}`, change: 'as + a becomes o, and the a falls silent' }
   if (last === 'r' && next === 's') return make('ḥ', next, 'r before s becomes ḥ')
 
   if (last === 'm') return isVowel(next) ? same : make('ṃ', next, `m before ${next} becomes ṃ`)
@@ -104,6 +115,9 @@ export function join(first: string, second: string, word = first): Join {
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
     if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
   }
+  if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
+  // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
+  if (first.endsWith('śrīman') && isVowel(next)) return make('nn', next, `n after a short vowel doubles before ${next}`)
   const soft = VOICED[last]
   if (soft) return isSoft(next) ? make(soft, next, `${last} before ${next} becomes ${soft}`) : same
   const plain = PLAIN[last]

@@ -18,6 +18,7 @@ export const METRES: Record<string, number> = {
   drutavilambita: 12,
   sragvini: 12,
   praharshini: 13,
+  manjubhashini: 13,
   vasantatilaka: 14,
   malini: 15,
   panchachamara: 16,
