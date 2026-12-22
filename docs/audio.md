@@ -1,0 +1,70 @@
+# Chanting clips
+
+There is one clip for each printed line, 444 in all (34 minutes), and 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
+
+## Where they are
+
+- One zip in the [`audio-v1` release](https://github.com/pikulsomesh/shloka-path/releases/tag/audio-v1) holds the MP3s, and an `index.json` with every seed and transcript.
+- `content/audio/clips.json` and `content/audio/words.json` list the clips with their checksums. `content/audio/release.json` names the zip.
+- The publish job unpacks the zip into the site and stops if any checksum differs. **Add the zip to the release before merging a change to `release.json`.**
+
+## Screening
+
+A listening model wrote down each clip, and `tools/audio/screen.py` compared that with the text. A clip passes with at most 6% wrong letters, the right number of syllables and no pause over 0.45 seconds. One that failed was remade up to three times, or once for a single word.
+
+A pass only filters out bad clips. The listening model gets about 4% of letters wrong in its authors' own test, and it can miss a real mistake. It also seems to fail some good clips:
+
+- In sound pictures of two clips where it missed "hā" (`vsn-names-18-1` and `vsn-names-32-2`), the syllable seems to be there.
+- In a refrain where it missed "oṃ" (`vsn-vanamali-names-refrain-1`), the "oṃ" seems to be there.
+- In `apaduddharaka-rama-1-1`, the "oṃ" does seem to be missing.
+
+## Lines that did not pass
+
+The app leaves out these 23 lines until someone listens to them.
+
+| Clip | Printed | Heard |
+|---|---|---|
+| `apaduddharaka-rama-1-1` | oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām | āpadāmapahartāraṃ dātāraṃ sarvasampadām |
+| `apaduddharaka-rama-closing-1-2` | karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi | karomi yadya yat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi |
+| `dvadasanama-panjara-8-refrain-1` | oṃ nama iti | o nama iti |
+| `vsn-dialogue-1-1` | śrutvā dharmānaśeṣeṇa pāvanāni ca sarvaśaḥ | śrutvā dharmaśeṣeṇa pāvanāni ca sarvaśaḥ |
+| `vsn-dhyana-1-4` | ānandī naḥ punīyādarinalinagadāśaṅkhapāṇirmukundaḥ | ānandīnaḥ punīyā darilinagadāśaṅkhapāṇirmukundaḥ |
+| `vsn-names-18-1` | vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ | vedyo vaidyaḥ sadā yogī vīraḥ mādhavo madhuḥ |
+| `vsn-names-19-1` | mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ | mahābuddhirmāvīryo mahāśaktirmādyutiḥ |
+| `vsn-names-30-2` | ṛddhaḥ spaṣṭākṣaro mantraścandrāṃśurbhāskaradyutiḥ | raṛddhaḥ spaṣṭākṣaro mantraścandrāṃśurbhāskaradyutiḥ |
+| `vsn-names-32-2` | kāmahā kāmakṛtkāntaḥ kāmaḥ kāmapradaḥ prabhuḥ | kāmaḥ kāmakṛtkāntaḥ kāmaḥ kāmapradaḥ prabhuḥ |
+| `vsn-names-42-2` | pararddhiḥ paramaspaṣṭastuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ | parddhiḥ paramaspaṣṭastuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ |
+| `vsn-names-46-1` | vistāraḥ sthāvarasthāṇuḥ pramāṇaṃ bījamavyayam | vistāraḥ sthāvara sathāṇuḥ pramāṇaṃ bījamavyayam |
+| `vsn-names-61-1` | sudhanvā khaṇḍaparaśurdāruṇo draviṇapradaḥ | sudhanvā khaṇḍapaśurdāruṇo draviṇapradaḥ |
+| `vsn-names-72-2` | mahākraturmahāyajvā mahāyajño mahāhaviḥ | mahākraturmāyajvā mahāyajño mahāhaviḥ |
+| `vsn-names-79-2` | vīrahā viṣamaḥ śūnyo ghṛtāśīracalaścalaḥ | vīraḥ viṣamaḥ śūnyo ghṛtā śīracalaścalaḥ |
+| `vsn-names-90-1` | aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān | aṇurbṛhatkṛśaḥ sathūlo guṇabhṛnnirguṇo mahān |
+| `vsn-vanamali-names-refrain-1` | śrīsarvapraharaṇāyudha oṃ nama iti | śrīsarvapraharaṇāyudha nama iti |
+| `vsn-vanamali-1-refrain-1` | śrīvāsudevo’bhirakṣatu oṃ nama iti | śrīvāsudevobhirakṣatu vonama iti |
+| `vsn-phalashruti-22-refrain-1` | na te yānti parābhavam oṃ nama iti | na te yānti parābhavam nama iti |
+| `vsn-closing-2-refrain-1` | stuta eva na saṃśaya oṃ nama iti | stuta eva na saṃśaya nama iti |
+| `vsn-closing-3-refrain-1` | śrīvāsudeva namo’stu ta oṃ nama iti | śrīvāsudeva namotu tavo nama iti |
+| `vsn-closing-5-refrain-1` | śrīrāmanāma varānana oṃ nama iti | śrīrāmanāmavarāna navo nnama iti |
+| `vsn-closing-6-refrain-1` | sahasrakoṭīyugadhāriṇa oṃ nama iti | sahasrakoṭīyugadhāriṇa nama iti |
+| `vsn-closing-11-3` | karomi yadyat sakalaṃ parasmai | karomi yadya yat sakalaṃ parasmai |
+
+These 6 single words are left out too.
+
+| Clip | Printed | Heard |
+|---|---|---|
+| `word-vsn-names-24-1-1` | agraṇīrgrāmaṇīḥ | agraṇirgrāmaṇīḥ |
+| `word-vsn-names-62-2-1` | saṃnyāsakṛcchamaḥ | sannyāsakṛcchamaḥ |
+| `word-vsn-names-68-1-1` | arciṣmānarcitaḥ | arciṣmarcitaḥ |
+| `word-vsn-names-69-1-1` | kālaneminihā | kālane miniha |
+| `word-vsn-names-72-2-1` | mahākraturmahāyajvā | mahākraturmāyajvā |
+| `word-vsn-names-105-1-1` | yajñabhṛdyajñakṛdyajñī | yajñabhṛdyajñakṛdyagni |
+
+## Making more
+
+Needed when a text is added or a printed line changes.
+
+1. Open [the notebook in Google Colab](https://colab.research.google.com/github/pikulsomesh/shloka-path/blob/main/tools/audio/colab.ipynb) and follow its three steps. It makes only what is missing. `tools/audio/mac.sh` does the same on a Mac with Apple silicon, but has never been run on one.
+2. Unpack the zips into a folder named `clips`. Get the current index and MP3s from the zip in the release: put `index.json` beside `clips`, and the MP3s in a folder named `assets`.
+3. Run `python tools/audio/lines.py merge --index index.json --clips clips --assets assets`.
+4. Run `python tools/audio/lines.py manifest --index index.json --assets assets --zip clips-2.zip`, with the next free number.
+5. Add the new zip to the release, then merge the changed files in `content/audio`.

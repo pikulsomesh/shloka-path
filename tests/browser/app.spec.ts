@@ -42,10 +42,10 @@ test('can be installed from its subfolder', async ({ page, request }) => {
   }
 })
 
-test('the menu has five entries that stay on one row, and names each page', async ({ page }) => {
+test('the menu has four entries that stay on one row, and names each page', async ({ page }) => {
   await page.goto('./')
   const entries = page.getByRole('navigation', { name: 'Main' }).getByRole('link')
-  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise', 'Ekadashi'])
+  await expect(entries).toHaveText(['Today', 'Read', 'Listen', 'Practise'])
   const { width, height } = page.viewportSize()!
   for (const size of [320, 360, 412, width]) {
     await page.setViewportSize({ width: size, height })

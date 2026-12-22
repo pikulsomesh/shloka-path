@@ -7,6 +7,7 @@
   import { stepVerse } from '../lib/keys'
   import { textPanels } from '../lib/plugins'
   import { holdInView } from '../lib/scroll'
+  import StartReading from '../ekadashi/StartReading.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import Shelf from '../lib/Shelf.svelte'
@@ -111,7 +112,7 @@
 <h1>{text.title}</h1>
 <LanguageTag language={text.language} />
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
-{#if text.id === 'vsn'}<p class="start"><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
+{#if text.id === 'vsn'}<p class="start"><StartReading /> <a href="#/ekadashi">Ekadashi days</a></p>{/if}
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 
 </div>
@@ -153,6 +154,7 @@
 </div>
 
 <style>
+  .start { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin: 0.5rem 0; line-height: 3rem; }
   .review { color: var(--muted); }
   h2 { margin-bottom: 0.75rem; }
   .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
