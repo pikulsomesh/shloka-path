@@ -1154,8 +1154,8 @@
           ]
         },
         {
-          "printed": "mayyāpatettadiha mantharamīkṣaṇārdhaṃ mandālasaṃ ca makarālayakanyakāyāḥ",
-          "easy": "mayyāpatet-tadiha manthara-mīkṣaṇārdhaṃ mandālasaṃ ca maka-rālaya-kanyakāyāḥ",
+          "printed": "mayyāpatettadiha mantharamīkṣaṇārdhaṃ mandālasākṣi makarākarakanyakāyāḥ",
+          "easy": "mayyāpatet-tadiha manthara-mīkṣaṇārdhaṃ mandā-lasākṣi makarā-kara-kanyakāyāḥ",
           "words": [
             {
               "form": "mayi",
@@ -1230,42 +1230,32 @@
               "confidence": "high"
             },
             {
-              "form": "mandālasam",
+              "form": "mandālasākṣi",
               "parts": [
                 "manda",
-                "alasam"
+                "alasa",
+                "akṣi"
               ],
               "at": [
                 2
               ],
               "inside": [
+                "a + a becomes ā",
                 "a + a becomes ā"
               ],
               "join": "m before m becomes ṃ",
-              "meaning": "soft and languid",
+              "meaning": "with soft and languid eyes",
               "confidence": "high"
             },
             {
-              "form": "ca",
-              "parts": [
-                "ca"
-              ],
-              "at": [
-                3
-              ],
-              "join": "m before c becomes ṃ",
-              "meaning": "and",
-              "confidence": "high"
-            },
-            {
-              "form": "makarālayakanyakāyāḥ",
+              "form": "makarākarakanyakāyāḥ",
               "parts": [
                 "makara",
-                "ālaya",
+                "ākara",
                 "kanyakāyāḥ"
               ],
               "at": [
-                4
+                3
               ],
               "inside": [
                 "a + ā becomes ā"
@@ -1280,7 +1270,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Through its power, love first gained a place in Madhu’s destroyer, the home of all blessing. May that slow half glance of the ocean’s daughter, soft and languid, fall on me here.",
+      "meaning": "Through its power, love first gained a place in Madhu’s destroyer, the home of all blessing. May that slow half glance of the ocean’s daughter, with soft and languid eyes, fall on me here.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -2368,7 +2358,7 @@
           "variants": [
             {
               "reading": "namo’stu nālīkanibhānanāyai namo’stu dugdhodadhijanmabhūtyai",
-              "source": "The Kanakadhārā page on Wikisource, and Bṛhat Stotra Ratnākara, 1912",
+              "source": "Bṛhat Stotra Ratnākara, 1912",
               "note": "\"whose wealth of birth is the ocean of milk\""
             }
           ]
@@ -3133,8 +3123,8 @@
           ]
         },
         {
-          "printed": "tvadvandanāni duritoddharaṇodyatāni māmeva mātaraniśaṃ kalayantu mānye",
-          "easy": "tvadvan-danāni duritod-dhara-ṇodyatāni māmeva māta-raniśaṃ kalayantu mānye",
+          "printed": "tvadvandanāni duritāharaṇodyatāni māmeva mātaraniśaṃ kalayantu mānye",
+          "easy": "tvadvan-danāni duritā-haraṇo-dyatāni māmeva māta-raniśaṃ kalayantu mānye",
           "words": [
             {
               "form": "tvadvandanāni",
@@ -3152,20 +3142,20 @@
               "confidence": "high"
             },
             {
-              "form": "duritoddharaṇodyatāni",
+              "form": "duritāharaṇodyatāni",
               "parts": [
                 "durita",
-                "uddharaṇa",
+                "āharaṇa",
                 "udyatāni"
               ],
               "at": [
                 1
               ],
               "inside": [
-                "a + u becomes o",
+                "a + ā becomes ā",
                 "a + u becomes o"
               ],
-              "meaning": "ready to lift out of wrong",
+              "meaning": "ready to take away wrong",
               "confidence": "high"
             },
             {
@@ -3236,13 +3226,6 @@
               "meaning": "O honoured one",
               "confidence": "high"
             }
-          ],
-          "variants": [
-            {
-              "reading": "tvadvandanāni duritāharaṇodyatāni māmeva mātaraniśaṃ kalayantu mānye",
-              "source": "The scanned Śaṅkara volume on Wikisource",
-              "note": "\"ready to take away wrong\""
-            }
           ]
         }
       ],
@@ -3250,7 +3233,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Bows to you bring wealth, delight all the senses, can give a kingdom and are ready to lift us out of wrong. Lotus eyed one, honoured mother, may they always come to me.",
+      "meaning": "Bows to you bring wealth, delight all the senses, can give a kingdom and are ready to take away wrong. Lotus eyed one, honoured mother, may they always come to me.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -3533,8 +3516,8 @@
       "metre": "vasantatilaka",
       "lines": [
         {
-          "printed": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalaplutāṅgīm",
-          "easy": "digghastibhiḥ kanaka-kumbhamu-khāvasṛṣṭa-svarvāhinī-vimala-cāru-jala-plutāṅgīm",
+          "printed": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalāplutāṅgīm",
+          "easy": "digghastibhiḥ kanaka-kumbha-mukhā-vasṛṣṭa-svarvāhinī-vimala-cāru-jalā-plutāṅgīm",
           "words": [
             {
               "form": "digghastibhiḥ",
@@ -3552,7 +3535,7 @@
               "confidence": "high"
             },
             {
-              "form": "kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalaplutāṅgīm",
+              "form": "kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalāplutāṅgīm",
               "parts": [
                 "kanaka",
                 "kumbha",
@@ -3562,7 +3545,7 @@
                 "vimala",
                 "cāru",
                 "jala",
-                "pluta",
+                "āpluta",
                 "aṅgīm"
               ],
               "at": [
@@ -3570,17 +3553,11 @@
               ],
               "inside": [
                 "a + a becomes ā",
+                "a + ā becomes ā",
                 "a + a becomes ā"
               ],
               "meaning": "her whose limbs are bathed in the clear, lovely water of the heavenly river, poured from the mouths of golden jars",
               "confidence": "high"
-            }
-          ],
-          "variants": [
-            {
-              "reading": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭasvarvāhinīvimalacārujalāplutāṅgīm",
-              "source": "The scanned Śaṅkara volume on Wikisource",
-              "note": "The same meaning"
             }
           ]
         },
@@ -3851,201 +3828,6 @@
       "id": "kanakadhara-21",
       "section": "hymn",
       "number": 21,
-      "metre": "vasantatilaka",
-      "lines": [
-        {
-          "printed": "devi prasīda jagadīśvari lokamātaḥ kalyāṇagātri kamalekṣaṇajīvanāthe",
-          "easy": "devi prasīda jaga-dīśvari lokamātaḥ kalyāṇa-gātri kama-lekṣaṇa-jīva-nāthe",
-          "words": [
-            {
-              "form": "devi",
-              "parts": [
-                "devi"
-              ],
-              "at": [
-                0
-              ],
-              "meaning": "O goddess",
-              "confidence": "high"
-            },
-            {
-              "form": "prasīda",
-              "parts": [
-                "prasīda"
-              ],
-              "at": [
-                1
-              ],
-              "meaning": "be kind",
-              "confidence": "high"
-            },
-            {
-              "form": "jagadīśvari",
-              "parts": [
-                "jagat",
-                "īśvari"
-              ],
-              "at": [
-                2
-              ],
-              "inside": [
-                "t before ī becomes d"
-              ],
-              "meaning": "O ruler of the world",
-              "confidence": "high"
-            },
-            {
-              "form": "lokamātaḥ",
-              "parts": [
-                "loka",
-                "mātaḥ"
-              ],
-              "at": [
-                3
-              ],
-              "meaning": "O mother of the people",
-              "confidence": "high"
-            },
-            {
-              "form": "kalyāṇagātri",
-              "parts": [
-                "kalyāṇa",
-                "gātri"
-              ],
-              "at": [
-                4
-              ],
-              "meaning": "O you whose body is blessed",
-              "confidence": "high"
-            },
-            {
-              "form": "kamalekṣaṇajīvanāthe",
-              "parts": [
-                "kamala",
-                "īkṣaṇa",
-                "jīva",
-                "nāthe"
-              ],
-              "at": [
-                5
-              ],
-              "inside": [
-                "a + ī becomes e"
-              ],
-              "meaning": "O lotus eyed ruler of life",
-              "confidence": "medium",
-              "alternatives": [
-                "\"ruler of the life of the lotus eyed one\", that is, of Viṣṇu"
-              ]
-            }
-          ]
-        },
-        {
-          "printed": "dāridryabhītihṛdayaṃ śaraṇāgataṃ māmālokaya pratidinaṃ sadayairapāṅgaiḥ",
-          "easy": "dāridrya-bhīti-hṛdayaṃ śara-ṇāgataṃ māmā-lokaya pratidinaṃ sadayai-rapāṅgaiḥ",
-          "words": [
-            {
-              "form": "dāridryabhītihṛdayam",
-              "parts": [
-                "dāridrya",
-                "bhīti",
-                "hṛdayam"
-              ],
-              "at": [
-                0
-              ],
-              "meaning": "whose heart fears poverty",
-              "confidence": "high"
-            },
-            {
-              "form": "śaraṇāgatam",
-              "parts": [
-                "śaraṇa",
-                "āgatam"
-              ],
-              "at": [
-                1
-              ],
-              "inside": [
-                "a + ā becomes ā"
-              ],
-              "join": "m before ś becomes ṃ",
-              "meaning": "come for shelter",
-              "confidence": "high"
-            },
-            {
-              "form": "mām",
-              "parts": [
-                "mām"
-              ],
-              "at": [
-                2
-              ],
-              "join": "m before m becomes ṃ",
-              "meaning": "me",
-              "confidence": "high"
-            },
-            {
-              "form": "ālokaya",
-              "parts": [
-                "ālokaya"
-              ],
-              "at": [
-                2
-              ],
-              "meaning": "look at",
-              "confidence": "high"
-            },
-            {
-              "form": "pratidinam",
-              "parts": [
-                "prati",
-                "dinam"
-              ],
-              "at": [
-                3
-              ],
-              "meaning": "every day",
-              "confidence": "high"
-            },
-            {
-              "form": "sadayaiḥ",
-              "parts": [
-                "sadayaiḥ"
-              ],
-              "at": [
-                4
-              ],
-              "join": "m before s becomes ṃ",
-              "meaning": "with kind",
-              "confidence": "high"
-            },
-            {
-              "form": "apāṅgaiḥ",
-              "parts": [
-                "apāṅgaiḥ"
-              ],
-              "at": [
-                4
-              ],
-              "join": "ḥ before a becomes r",
-              "meaning": "glances",
-              "confidence": "high"
-            }
-          ]
-        }
-      ],
-      "review": {
-        "breaks": "unreviewed",
-        "audio": "unreviewed"
-      },
-      "meaning": "Goddess, be kind, ruler of the world, mother of the people, whose body is blessed, lotus eyed one, ruler of life. My heart fears poverty, and I have come for shelter. Look at me every day with your kind glances.",
-      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
-    },
-    {
-      "id": "kanakadhara-22",
-      "section": "hymn",
-      "number": 22,
       "metre": "rucira",
       "lines": [
         {
@@ -4150,8 +3932,8 @@
           ]
         },
         {
-          "printed": "guṇādhikā gurutarabhāgyabhāgino bhavanti te bhuvi budhabhāvitāśayāḥ",
-          "easy": "guṇādhikā gurutara-bhāgya-bhāgino bhavanti te bhuvi budhabhā-vitāśayāḥ",
+          "printed": "guṇādhikā gurutarabhāgyabhājino bhavanti te bhuvi budhabhāvitāśayāḥ",
+          "easy": "guṇādhikā gurutara-bhāgya-bhājino bhavanti te bhuvi budhabhā-vitāśayāḥ",
           "words": [
             {
               "form": "guṇādhikāḥ",
@@ -4169,11 +3951,11 @@
               "confidence": "high"
             },
             {
-              "form": "gurutarabhāgyabhāginaḥ",
+              "form": "gurutarabhāgyabhājinaḥ",
               "parts": [
                 "gurutara",
                 "bhāgya",
-                "bhāginaḥ"
+                "bhājinaḥ"
               ],
               "at": [
                 1
@@ -4236,9 +4018,9 @@
           ],
           "variants": [
             {
-              "reading": "guṇādhikā gurutarabhāgyabhājino bhavanti te bhuvi budhabhāvitāśayāḥ",
-              "source": "The scanned Śaṅkara volume on Wikisource",
-              "note": "The same meaning"
+              "reading": "guṇādhikā gurudhanabhāgyabhāgino bhavanti te bhavamanu bhāvitāśayāḥ",
+              "source": "Bṛhat Stotra Ratnākara, 1912, read by machine",
+              "note": "\"in great wealth and fortune\""
             }
           ]
         }
