@@ -68,7 +68,7 @@
   <a href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
   (<a href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
-  the Lakṣmī Purāṇa into six parts and wrote its English meanings.
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings, and those of the Bhāgabata, book by book.
 </p>
 <p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
