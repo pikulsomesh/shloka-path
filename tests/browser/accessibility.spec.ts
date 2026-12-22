@@ -21,6 +21,7 @@ const pages = [
   'names/avatars',
   'names/repeats',
   'names/others',
+  'prayers',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']

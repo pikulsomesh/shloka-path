@@ -38,6 +38,10 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the
   word breaks and meanings.
 </p>
+<p>
+  The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
+  says where each one comes from, or that we could not find out. The English meanings were written for this app.
+</p>
 
 <p>
   The customs and stories in the <a href="#/ekadashi-day">Ekadashi guide</a> are retold from the books and pages that it
