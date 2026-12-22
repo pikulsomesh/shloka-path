@@ -114,6 +114,25 @@ test('"Aa" makes language and letters one choice, and shows what each of them ch
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
 })
 
+test('the panel behind "Aa" shows all of its languages, however low the button stands', async ({ page }) => {
+  await page.setViewportSize({ width: 412, height: 915 })
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'scroll' })))
+  await page.goto('./#/read/text/vsn')
+  const button = page.getByRole('main').getByRole('button', { name: 'Language and letters' })
+  await button.click()
+  const panel = page.locator('dialog[open]')
+  await expect.poll(() => panel.evaluate((box) => box.scrollHeight - box.clientHeight)).toBeLessThanOrEqual(0)
+  const box = (await panel.boundingBox())!
+  expect(box.y).toBeGreaterThanOrEqual(0)
+  expect(box.y + box.height).toBeLessThanOrEqual(915)
+  await page.keyboard.press('Escape')
+  // The smallest phones have a narrower button, and the panel keeps its width.
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('./#/credits')
+  await page.getByRole('banner').getByRole('button', { name: 'Language and letters' }).click()
+  expect((await panel.boundingBox())!.width).toBeGreaterThan(280)
+})
+
 test('a list box keeps its arrow away from the edge, in both colours', async ({ page }) => {
   await page.goto('./#/settings')
   const box = page.getByRole('main').getByLabel('Language')

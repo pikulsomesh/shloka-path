@@ -332,7 +332,7 @@ test('the chanting of one book can be saved and removed by itself', async ({ pag
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
   test.slow()
   const kept = () =>
-    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
+    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]).filter((name) => name?.endsWith('.woff2'))) // The meanings in that language are kept there too.
   const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
   const shown = async () => {
     await page.goto(`${site.url}#/read/vsn-names-1`)
