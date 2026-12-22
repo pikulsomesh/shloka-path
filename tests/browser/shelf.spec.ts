@@ -5,12 +5,19 @@ const menu = (page: Page, name: string) => page.getByRole('navigation', { name: 
 const shelf = (page: Page, name: string) => page.getByRole('list', { name, exact: true })
 const title = (page: Page) => page.getByRole('heading', { level: 1 })
 
+const lists = [
+  'Viṣṇu Sahasranāma', 'Lalitā Sahasranāma', 'Śiva Sahasranāma', 'Lalitā Triśatī',
+  '108 names of Gaṇeśa', '108 names of Śiva', '108 names of Lakṣmī', '108 names of Kṛṣṇa',
+  '108 names of Rāma', '108 names of Hanumān', '108 names of Durgā', '108 names of Sarasvatī',
+  '100 names of Viṣṇu', '108 names of Sūrya', '108 names of Subrahmaṇya',
+]
+
 test('Read, Listen and Practise each open on all the texts, and a chosen one opens at its title', async ({ page }) => {
   await page.goto('./#/today')
   for (const name of ['Read', 'Listen', 'Practise']) {
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
-    await expect(shelf(page, 'Lists of names').getByRole('listitem')).toHaveText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma', 'Śiva Sahasranāma', 'Lalitā Triśatī', '108 names of Gaṇeśa', '108 names of Śiva', '108 names of Lakṣmī', '108 names of Kṛṣṇa', '108 names of Rāma', '108 names of Hanumān', '108 names of Durgā', '108 names of Sarasvatī', '100 names of Viṣṇu', '108 names of Sūrya', '108 names of Subrahmaṇya'])
+    await expect(shelf(page, 'Lists of names').getByRole('listitem')).toHaveText(name === 'Listen' ? lists.map((text) => new RegExp(`^${text}\\s+(No chanting yet|Ready)`)) : lists)
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
     await shelf(page, 'Hymns').getByRole('link', { name: 'Madhurāṣṭakam' }).click()
     await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : 'Madhurāṣṭakam')
