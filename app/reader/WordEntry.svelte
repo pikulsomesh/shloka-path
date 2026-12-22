@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
+  import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import { commentaryOn, nameOf } from '../lib/text'
   import Commentary from './Commentary.svelte'
@@ -58,6 +59,7 @@
   {:catch}
     <p>The commentary could not be loaded. Check your connection, then open the name again.</p>
   {/await}
+  {#if name}{#each namePanels as { component: Panel }, i (i)}<Panel {name} />{/each}{/if}
 </section>
 
 <style>
