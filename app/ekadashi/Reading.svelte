@@ -9,10 +9,11 @@
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
+  import Elsewhere from '../reader/Elsewhere.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
-  import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
   let { onfinish }: { onfinish: () => void } = $props()
@@ -127,6 +128,7 @@
         </button>
       </span>
     </div>
+    <Elsewhere key={PLACE} there={savedPlace} here={verseOnScreen} />
     <div id="display" hidden={!displayOpen}>
       <Choice
         label="View"

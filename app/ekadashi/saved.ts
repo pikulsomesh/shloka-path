@@ -1,7 +1,9 @@
+import { noteChange } from '../lib/local'
+
 export type ReadingView = 'easy' | 'printed'
 
-const PLACE = 'shloka-path-ekadashi-place'
-const VIEW = 'shloka-path-ekadashi-view'
+export const PLACE = 'shloka-path-ekadashi-place'
+export const VIEW = 'shloka-path-ekadashi-view'
 
 function read(key: string): string | null {
   try {
@@ -13,8 +15,10 @@ function read(key: string): string | null {
 
 function write(key: string, value: string | null): void {
   try {
+    if (localStorage.getItem(key) === value) return
     if (value === null) localStorage.removeItem(key)
     else localStorage.setItem(key, value)
+    noteChange()
   } catch {
     // Storage is blocked, so this lasts only until the page closes.
   }

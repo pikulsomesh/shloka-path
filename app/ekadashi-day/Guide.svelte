@@ -6,12 +6,14 @@
   import BreakFast from '../ekadashi/BreakFast.svelte'
   import { daysBetween, endingsOf, whenIs, writeDate } from '../ekadashi/calendar'
   import Days from '../ekadashi/Days.svelte'
-  import { savedPlace } from '../ekadashi/saved'
+  import { onArrival } from '../lib/local'
+  import { PLACE, savedPlace } from '../ekadashi/saved'
   import { currentDay } from '../ekadashi/today.svelte'
   import Choice from '../lib/Choice.svelte'
   import { findVerse } from '../lib/text'
   import { customs, intentionSources, padma, prayerSources, type Source } from './customs'
-  import { fastDays, fastToGuide, partNow, savedKeeps, saveKeeps, shiftDay, type Keeps, type Part } from './day'
+  import { fastDays, fastToGuide, partNow, shiftDay, type Part } from './day'
+  import { KEEPS, savedKeeps, saveKeeps, type Keeps } from './keeps'
   import Sources from './Sources.svelte'
   import Verse from './Verse.svelte'
 
@@ -43,6 +45,11 @@
   const day = currentDay()
   let keeps = $state<Keeps>(savedKeeps())
   $effect(() => saveKeeps(keeps))
+  let started = $state(!!savedPlace())
+  $effect(() => onArrival([KEEPS, PLACE], () => {
+    keeps = savedKeeps()
+    started = !!savedPlace()
+  }))
 
   const date = $derived(fastToGuide(day.value, keeps))
   const days = $derived(date ? fastDays(date, keeps) : [])
@@ -73,7 +80,7 @@
   <p>Families, teachers and temples differ in how they keep it. Follow yours first. Each custom here says where it comes from.</p>
 
   <p class="actions">
-    <a class="filled" href="#/ekadashi/read">{savedPlace() ? 'Continue' : 'Start'} the full reading</a>
+    <a class="filled" href="#/ekadashi/read">{started ? 'Continue' : 'Start'} the full reading</a>
     <a href="#/listen">Listen instead</a>
   </p>
 

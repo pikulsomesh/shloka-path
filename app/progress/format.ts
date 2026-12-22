@@ -64,6 +64,18 @@ export interface JapaEvent extends EventBase {
   beads: number
 }
 
+/**
+ * Something that is kept or no longer kept, such as a favourite or a playlist. The newest event with a name wins.
+ * It is not practice, so it is left out of `ProgressEvent`.
+ */
+export interface KeepEvent extends EventBase {
+  kind: 'keep'
+  /** Such as "favourite/vsn-names-7". The names are described in `app/carry`. */
+  name: string
+  /** Nothing when it was taken off or deleted. */
+  value: string | null
+}
+
 export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */

@@ -65,7 +65,7 @@
   <a href="#/settings">Settings</a>.
 </p>
 <p>
-  With sync on, you sign in with Google, and your practice history and settings are also kept in this app’s Google Firebase
+  With sync on, you sign in with Google, and your practice history, favourites, playlists, reading places and settings are also kept in this app’s Google Firebase
   project. Other learners can’t open them. The person who runs the app could, because they manage that project. Your email
   address is kept by the sign-in service and is not copied into your progress. Deleting your account in Settings removes
   all of it.

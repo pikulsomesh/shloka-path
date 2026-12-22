@@ -1,10 +1,11 @@
 <script lang="ts">
+  import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
   import { breaksOn, endingsOf, reasons, upcoming, whenIs } from './calendar'
   import Days from './Days.svelte'
-  import { savedPlace, savePlace } from './saved'
+  import { PLACE, savedPlace, savePlace } from './saved'
   import { currentDay } from './today.svelte'
 
   const day = currentDay()
@@ -12,7 +13,9 @@
   const dates = $derived(upcoming(day.value))
   const next = $derived(dates[0])
   const endings = $derived(breaksOn(day.value))
-  const place = findVerse(savedPlace() ?? '')?.verse
+  let placeId = $state(savedPlace())
+  $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
+  const place = $derived(findVerse(placeId ?? '')?.verse)
 </script>
 
 <h1>Ekadashi</h1>

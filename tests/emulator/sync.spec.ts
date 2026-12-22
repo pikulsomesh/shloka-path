@@ -82,6 +82,81 @@ test('a new step is sent without being asked', async ({ browser }) => {
   await written
 })
 
+/** Opens a page as if the app had just been started. */
+async function openAt(page: Page, address: string) {
+  await page.goto(`./#/${address}`)
+  await page.reload()
+}
+
+test('favourites, playlists, places and Ekadashi choices follow the learner, and notes do not', async ({ browser }) => {
+  test.slow()
+  test.use
+  const phone = await open(browser, 'keeper', phoneSize)
+  const laptop = await open(browser, 'keeper')
+  // What each device had before sync is combined.
+  await phone.goto('./#/read/vsn-names-7')
+  await phone.locator('#vsn-names-7').getByRole('button', { name: 'Favourite' }).click()
+  await phone.locator('#vsn-names-7').getByRole('button', { name: 'Note', exact: true }).click()
+  await phone.keyboard.type('private words')
+  await laptop.goto('./#/read/vsn-names-9')
+  await laptop.locator('#vsn-names-9').getByRole('button', { name: 'Favourite' }).click()
+  await signIn(phone)
+  await synced(phone)
+  await signIn(laptop)
+  await synced(laptop)
+  await syncNow(laptop)
+  await syncNow(phone)
+  for (const page of [phone, laptop]) {
+    await openAt(page, 'saved')
+    await expect(page.getByRole('main').getByRole('listitem')).toHaveCount(2)
+  }
+  await expect(phone.getByText('private words')).toBeVisible()
+  await expect(laptop.getByText('private words')).toHaveCount(0)
+
+  // A change made after signing in is sent without being asked.
+  await phone.goto('./#/listen')
+  const written = phone.waitForRequest((request) => request.url().includes(':commit') && !!request.postData()?.includes('My list 1'))
+  await phone.evaluate(() => {
+    const key = 'shloka-path.player'
+    const list = { id: 'own-1', name: 'My list 1', parts: [{ from: 'vsn-names-1', to: 'vsn-names-3' }], how: {} }
+    localStorage.setItem(key, JSON.stringify({ ...JSON.parse(localStorage.getItem(key) ?? '{}'), kind: 'list', list: 'own-1', lists: [list] }))
+    dispatchEvent(new Event('shloka-path-changed'))
+  })
+  await written
+  await openAt(phone, 'ekadashi-day')
+  await phone.getByRole('radio', { name: 'Vaishnava' }).check({ force: true })
+  await openAt(phone, 'read/vsn-names-42')
+  await expect(phone.locator('#vsn-names-42')).toBeInViewport()
+  await phone.mouse.move(100, 400)
+  await phone.mouse.wheel(0, 30)
+  await expect.poll(() => phone.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-reading-place') ?? 'null')?.id)).toMatch(/vsn-names-4[23]/)
+  await syncNow(phone)
+
+  // The laptop has the text open. It offers the place, and does not move the page by itself.
+  await openAt(laptop, 'read/vsn-names-2')
+  const offer = laptop.getByText(/On another device: Verse 4[23]/)
+  await expect(offer).toBeVisible({ timeout: 15_000 })
+  await expect(laptop.locator('#vsn-names-2')).toBeInViewport()
+  await laptop.getByRole('button', { name: 'Go there' }).click()
+  await expect(laptop.locator('#vsn-names-43')).toBeInViewport()
+  await expect(offer).toBeHidden()
+
+  await openAt(laptop, 'listen')
+  expect(await laptop.evaluate(() => JSON.parse(localStorage.getItem('shloka-path.player')!).lists[0].name)).toBe('My list 1')
+  expect(await laptop.evaluate(() => localStorage.getItem('shloka-path-ekadashi-keeps'))).toBe('vaishnava')
+  // Taking off a favourite reaches the other device too.
+  await openAt(laptop, 'saved')
+  await laptop.getByRole('main').getByRole('listitem').filter({ hasText: 'Verse 9' }).getByRole('button', { name: 'Favourite' }).click()
+  // A sync that was already running when the button was pressed may not hold the change yet.
+  await expect(async () => {
+    await syncNow(laptop)
+    await syncNow(phone)
+    await openAt(phone, 'saved')
+    await expect(phone.getByRole('main').getByRole('listitem')).toHaveCount(1, { timeout: 2_000 })
+  }).toPass()
+  await expect(phone.getByText('private words')).toBeVisible()
+})
+
 test('deleting the account removes the synced copy, keeps this device, and signs the other one out', async ({ browser, request }) => {
   const phone = await open(browser, 'leaver', phoneSize)
   const laptop = await open(browser, 'leaver')

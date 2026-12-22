@@ -3,6 +3,26 @@
 How it works is described in `app/sync/engine.ts`. Test it with `npm run test:sync`, which needs Java 21 or newer and starts
 the Firebase emulator by itself.
 
+## What syncs
+
+| Syncs | Stays on the device |
+|---|---|
+| Lessons, reviews, full readings, reciting by heart, finished japa rounds | Unfinished japa rounds and the chosen name |
+| Favourites | Private notes on verses |
+| Playlists, and where listening stopped in each text | Speed, repeats, pauses and what was last chosen in Listen |
+| Reading place, Ekadashi reading place and view, Smarta or Vaishnava | Verses the learner pasted |
+| Display settings, including the script | Recordings, saved audio, the speech model, answers from review mode |
+
+Pages keep favourites, playlists and places in the browser's own storage. `app/carry` compares that with the saved progress and
+copies changes both ways. To make something new sync, add it to `app/carry/browser.ts`, and call `noteChange()` after saving it.
+Something with one value also goes in `single` in `app/carry/reconcile.ts`. The access rules allow 100 settings in all, so
+anything there can be many of is saved as an event instead. Neither needs new rules.
+
+Places are sent every 10 seconds while they move, and when the page is hidden. Other changes are sent after about 3 seconds. A device
+looks for changes when it is opened, when someone comes back to it, and every 5 minutes.
+
+Deleting all data on one device deletes what syncs from the others. Notes on the others stay.
+
 ## Publishing the access rules
 
 Do this after every change to `firestore.rules`. Merging the file does not publish it.
