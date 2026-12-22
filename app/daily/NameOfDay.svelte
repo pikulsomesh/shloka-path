@@ -1,6 +1,7 @@
 <script lang="ts">
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
+  import { texts } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
@@ -20,7 +21,7 @@
     <p class="source">{name.meaningSource === 'editorial-from-sastry' ? 'Meaning based on Sastry’s commentary' : 'Meaning by R. A. Sastry, 1927'}</p>
   {/if}
   <p class="links">
-    <a class="go" href="#/read/{today.key}">Name {name.n}, in verse {name.verse}</a>
+    <a class="go" href="#/read/{today.key}">Name {name.n} of the {texts[0]?.title}, verse {name.verse}</a>
     <a class="go" href="#/japa/{today.key}">Repeat it 108 times</a>
   </p>
 </section>
