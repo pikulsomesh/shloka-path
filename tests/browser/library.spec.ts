@@ -87,7 +87,7 @@ test('coming to choose a book to hear, its title starts Listen', async ({ page }
   await page.goto('./#/listen')
   await page.getByRole('link', { name: /^Choose from all/ }).click()
   await expect(page.getByText('Choose a book to hear.')).toBeVisible()
-  await expect(row(page, 'Lalitā Sahasranāma')).toHaveCount(0)
+  await expect(row(page, 'Śiva Mahimna Stotram')).toHaveCount(0)
   await row(page, 'Viṣṇu Sahasranāma').getByRole('heading').getByRole('link').click()
   await expect(title(page)).toHaveText('Listen')
 })

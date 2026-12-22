@@ -108,8 +108,9 @@ test('a chapter with English meanings shows them under its verses, marked as unr
 
 pages('a full screen of a long book fits the screen and then stays as it is', async ({ page }) => {
   await page.setViewportSize({ width: 900, height: 1000 })
+  // Books whose verses are shorter than the screen: a longer one, as in the Rāmcaritmānas, has to scroll.
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit' })))
-  for (const address of ['ramcharitmanas/bala/1-10', 'devi-mahatmyam/1/7']) {
+  for (const address of ['bhagavata/1/1', 'devi-mahatmyam/1/7']) {
     await page.goto(`#/book/${address}`)
     await expect(page.locator('.page .block').first()).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
