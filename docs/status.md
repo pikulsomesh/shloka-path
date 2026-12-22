@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31.
+Updated 2026-12-22 (UTC), with pull request 40. After every publish the [live test](https://github.com/pikulsomesh/shloka-path/actions/workflows/live-test.yml) opens the real site by itself.
 
 ## Live
 
@@ -16,8 +16,7 @@ Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is
 - **Since pull request 37:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
 - **Since the fourth release:** long books, such as the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
 - **Since the fifth release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and all thirteen books of the Odia Bhāgabata.
-- **Since pull request 40:** a top bar of drawings, one Aa button for language and letters, short Settings, links that carry a language, and new Odia letters.
-- **Since the last release of 2026-12-22:** the recordings of the Devī Māhātmya, and the words that light up with them.
+- **Since pull request 40:** a top bar of drawings, one Aa button for language and letters, short Settings, links that carry a language, and new Odia letters, and the recordings of the whole Gītā, the Devī Māhātmya and most hymns.
 - **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
 ## Next
@@ -32,6 +31,6 @@ Every word break, meaning, explanation, translation, story page and recording. N
 
 ## Checks on the live site
 
-Version 5d9cfb4 passed the automatic live test, including offline use. Its main screens were also opened by hand on a computer, with no errors from the pages.
+The live test covers offline use too. The main screens of pull request 31 were also opened by hand on a computer, with no errors from the pages.
 
 What only Somesh can do is in [needs-somesh.md](needs-somesh.md).
