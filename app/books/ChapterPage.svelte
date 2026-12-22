@@ -11,6 +11,7 @@
   import { keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
   import { writeLine } from './write'
+  import { chapterName, kindName, languageNames } from './names'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
 
@@ -26,6 +27,9 @@
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
+
+  /** A line that holds two quarters, each closed by a bar or a comma, breaks between them on a narrow screen. */
+  const quarters = (line: string) => line.split(/(?<=[।,]) (?=\S)/)
 
   async function open() {
     problem = ''
@@ -64,13 +68,13 @@
 
 {#snippet turn()}
   <nav aria-label="Chapters">
-    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`}</a>{:else}<span></span>{/if}
-    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`} →</a>{:else}<span></span>{/if}
+    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {chapterName(entry, part.id === division ? undefined : part)}</a>{:else}<span></span>{/if}
+    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{chapterName(entry, part.id === division ? undefined : part)} →</a>{:else}<span></span>{/if}
   </nav>
 {/snippet}
 
 <p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
-<h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
+<h1>{here ? chapterName(here.entry, here.part) : book.title}</h1>
 
 {#if problem === 'missing'}
   <p>This chapter is not in the book. <a href="#/book/{book.id}">See all chapters</a>.</p>
@@ -79,6 +83,7 @@
 {:else if !blocks || !here}
   <p role="status">Loading the chapter</p>
 {:else}
+  {#if bookLanguage !== 'sa'}<p class="note">This is in {languageNames[bookLanguage]}, not Sanskrit.{#if blocks.some(({ language }) => language === 'sa')} The verses marked “in Sanskrit” are the exception.{/if}</p>{/if}
   {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
@@ -89,13 +94,13 @@
       {const language = $derived(block.language ?? bookLanguage)}
       {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
-        {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
+        {#if block.kind}<p class="speaker" lang="en">{kindName(block.kind)}{#if sanskrit && bookLanguage !== 'sa'}, in Sanskrit{/if}</p>{/if}
         {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
             <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {:else}
-            <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
+            <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
           {/if}
         {/each}
         {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
@@ -116,7 +121,8 @@
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-  .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .plain span { display: inline-block; }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
     .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }

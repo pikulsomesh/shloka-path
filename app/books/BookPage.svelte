@@ -3,6 +3,7 @@
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
+  import { chapterName } from './names'
   import { placeIn } from './place'
   import type { BookIndex } from './types'
 
@@ -54,23 +55,23 @@
 {:else}
   <p class="start">
     {#if last}
-      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {last.division.title} {last.chapter.id}</a>
+      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {chapterName(last.chapter, last.division)}</a>
     {:else if first}
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{#if book.chapters > 1}{count(book.chapters)}, {/if}{verses.toLocaleString('en')} verses. {index.state ?? 'The text only: word breaks and meanings are still to come, except where a chapter says otherwise.'} No person has checked the text yet.</p>
 
-  {#each divisions as division (division.id)}
+  {#each book.chapters > 1 ? divisions : [] as division (division.id)}
     <details bind:open={shown[division.id]}>
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
-      <ol class={{ numbers: !division.chapters.some(({ title, detailed, note }) => title || detailed || note) }}>
+      <ol class={{ numbers: !division.chapters.some(({ name, title, detailed, note }) => name || title || detailed || note) }}>
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
-              <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
+              {#if chapter.name}<span>{chapter.name}</span>{:else}<span class="n">{chapter.id}</span>{/if}{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
               {#if chapter.detailed}<span class="tag">With meanings</span>{/if}
               {#if chapter.note}<span class="tag">Incomplete</span>{/if}
             </a>
@@ -83,7 +84,7 @@
   {/each}
 
   <h2>Read without a connection</h2>
-  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1} To keep one part, open it above.{/if}</p>
+  <p>{book.chapters > 1 ? 'Every chapter you open is kept, with the ones around it.' : 'It is kept once you have opened it.'}{#if !book.division && divisions.length > 1} To keep one part, open it above.{/if}</p>
   <Keep book={book.id} division={book.division} name={book.division ? 'This part' : 'The whole book'} bytes={book.bytes} bind:changes />
 
   <h2>About this text</h2>
