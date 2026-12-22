@@ -744,7 +744,7 @@ About the English: it writes both "Śrīcakra" and "Śrī Cakra", and explains t
 
 ## The Devī Māhātmya and the Vedic texts, in Odia and Hindi
 
-On 2026-12-22 the 588 verses of the Devī Māhātmya and the 470 passages with meanings in the eleven Vedic books were translated from the app's English. A second Claude for each language read them all and corrected 110 in Odia and 71 in Hindi. Four verses were redone after that, when their English was corrected: Devī Māhātmya 2.47 and 8.31, Śrī Sūkta 27 (closing verses) and Kaṭha 6.17. No person has read any of them.
+On 2026-12-22 the 588 verses of the Devī Māhātmya and the 470 passages with meanings in the eleven Vedic books were translated from the app's English. A second Claude for each language read them all and corrected 110 in Odia and 71 in Hindi. A few passages were redone after that, when their English was corrected, and nobody has read those a second time: Devī Māhātmya 2.47 and 8.31, Śrī Sūkta 27 (closing verses), Kaṭha 6.17, Kena 1.3 and Gaṇapati Atharvaśīrṣa 17. No person has read any of them.
 
 The weapon śakti is बरछी and ବର୍ଚ୍ଛା, so that it is not heard as power. Bali is चढ़ावा and ନୈବେଦ୍ୟ, not animal sacrifice. The absolute is ब्रह्म and ବ୍ରହ୍ମ, never the name of the creator. In 8.31 the text does not settle before whom Kālī walks, so neither language says.
 
@@ -774,7 +774,6 @@ The weapon śakti is बरछी and ବର୍ଚ୍ଛା, so that it is not h
 | Isha Upanishad 1.9 to 1.11 | ଅଜ୍ଞାନତା, ଜ୍ଞାନ | Avidya and vidya are given as ignorance and knowledge, as in the English. Many explain them as rites and meditation, so "crosses death by ignorance" may puzzle a reader. |
 | Katha Upanishad 1.6 | ଦେଖ | "Look back" uses the familiar form, as if he speaks to himself. If he is speaking to his father, as many explain it, the respectful form is needed. |
 | Katha Upanishad 2.1 | ଶ୍ରେୟ, ପ୍ରିୟ | "The good" and "the pleasant" keep the Sanskrit terms. The second usually means "dear" in Odia, and the first can mean credit, so a short gloss might help. |
-| Katha Upanishad 6.17 | ଡେମ୍ଫରୁ ଭିତର ପତ୍ର | The Sanskrit is the inner reed drawn from its sheath; the English says blade from a stalk. Is this phrase natural for muñja grass? |
 | Shanti Mantras 1.8 | ପବିତ୍ର ବାଣୀ | "Sacred word" for brahma in the peace chant. Many readers will expect ବ୍ରହ୍ମ here; the Odia follows the English. Devi Suktam 1.6 uses the same phrase. |
 | Devi Suktam, Ratri 1.3 | ଉଷାଙ୍କୁ ତାଙ୍କ ସ୍ଥାନରେ ରଖିଲେ | Night put her sister Dawn "in her place". The English and the Odia can both mean Dawn's own place or Night's place; which is meant should be settled. |
 | Devi Suktam, Ratri 1.7 | ଘନ ଅଳଙ୍କାରରେ ସଜ୍ଜିତ | The darkness is "thick with ornament", probably the stars. Does the Odia read as an image of the night sky, or only as jewellery? |
