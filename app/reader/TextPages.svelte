@@ -60,7 +60,9 @@
     const number = (verse: Verse) => verse.number ?? verses.indexOf(verse) + 1
     const last = number(verses.at(-1)!)
     if (from.number === undefined) return verses.length > 1 ? t`${section.title}, ${number(from)} of ${last}` : section.title
-    return from === to || !same || to.number === undefined ? t`Verse ${from.number} of ${last}` : t`Verses ${from.number} to ${to.number} of ${last}`
+    const said = from === to || !same || to.number === undefined ? t`Verse ${from.number} of ${last}` : t`Verses ${from.number} to ${to.number} of ${last}`
+    // The names are the main part of their text, and need no title.
+    return section.id === 'names' || text.sections.length === 1 ? said : `${section.title} · ${said}`
   }
 </script>
 

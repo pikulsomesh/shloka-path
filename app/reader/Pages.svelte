@@ -163,6 +163,8 @@
 <style>
   /* Takes back the room that every page has at its edges, so that the rows reach the edges of the screen. */
   .book { display: flex; flex-direction: column; min-height: 100dvh; margin: calc(-1 * max(0.75rem, var(--above))) -1.25rem -2.5rem; }
+  /* Its rows reach both edges of a wide screen. */
+  :global(main.quiet:has(> .book)) { max-width: none; }
   .head { position: sticky; top: 0; z-index: 2; padding-top: var(--above); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: 1fr minmax(0, auto) 1fr; align-items: center; gap: 0.5rem; padding: 0.25rem 0.75rem; }
   .close { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--ink); }
