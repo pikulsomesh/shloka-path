@@ -1,6 +1,10 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect } from '@playwright/test'
 import { test } from './scroll'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit, and can be changed', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'tamil', pages: 'scroll' })))
@@ -41,6 +45,8 @@ test('the pages of the Odia books have no accessibility faults and fit the scree
 test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) => {
   await page.goto('#/book/odia-bhagabata/10/1')
   await expect(page.locator('#block-0')).toBeVisible()
+  // The link is below the whole chapter, and moves when the letters arrive.
+  await page.evaluate(() => document.fonts.ready)
   await page.getByRole('link', { name: /Chapter 2/ }).click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
 })

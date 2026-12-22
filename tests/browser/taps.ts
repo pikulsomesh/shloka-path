@@ -1,8 +1,8 @@
 import type { Page, TestInfo } from '@playwright/test'
 
 /**
- * On GitHub's iPhone project a tap was lost twice, for reasons not yet known (2026-12-22).
- * This notes every tap, and a failed test then prints them in its log.
+ * Notes every tap, and a failed test then prints them in its log.
+ * That showed why taps were lost on GitHub's iPhone project: the page was still scrolling (2026-12-22).
  */
 export async function noteTaps(page: Page): Promise<void> {
   await page.addInitScript(() => {

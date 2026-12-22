@@ -105,8 +105,13 @@ test('an older link, and one with unknown words in it, open as ever', async ({ p
   await expect(bar(page)).toHaveCount(0)
 })
 
-test('the app is shared in a language for somebody else, and the reader’s own stays', async ({ page, context, baseURL }) => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(baseURL!).origin })
+test('the app is shared in a language for somebody else, and the reader’s own stays', async ({ page }) => {
+  // The clipboard is replaced, because Safari's engine lets no test read it.
+  await page.addInitScript(() => {
+    const copied: string[] = []
+    Object.assign(window, { copied })
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text: string) => void copied.push(text) } })
+  })
   await page.goto('./#/credits')
   await page.getByRole('button', { name: 'Share the app' }).click()
   const sheet = page.getByRole('dialog', { name: 'Share the app' })
@@ -116,7 +121,7 @@ test('the app is shared in a language for somebody else, and the reader’s own 
   await sheet.getByLabel('Letters of the verses').selectOption('devanagari')
   await sheet.getByRole('button', { name: 'Copy link' }).click()
   await expect(sheet.getByRole('status')).toHaveText('Copied.')
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('https://pikulsomesh.github.io/shloka-path/?language=or&script=devanagari#/today')
+  expect(await page.evaluate(() => (window as unknown as { copied: string[] }).copied)).toEqual(['https://pikulsomesh.github.io/shloka-path/?language=or&script=devanagari#/today'])
   await page.keyboard.press('Escape')
   await expect(sheet).toBeHidden()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
