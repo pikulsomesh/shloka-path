@@ -70,6 +70,7 @@ Who wrote a hymn is given as tradition has it. "Attributed to Ādi Śaṅkara" m
 ## Doubts for somebody who knows the hymns
 
 - **Gurvaṣṭakam 1** has hareraṅghripadme, "Hari's lotus feet", where the other verses have the guru's. The app follows the book.
+- **Gurvaṣṭakam 9** has muktāni, "given away", in the book. Some copies are said to have bhuktāni, "enjoyed". The app follows the book.
 - **Guru Stotram 4 and 5** have tvaṃpadam and asitvam. With tatpadam in verse 1 they make up tat tvam asi, "you are That". Many people sing tatpadam each time. Verse 10, kṣarasampadām, is hard to understand.
 - **Subrahmaṇyāṣṭakam 3, 5 and 7** hold forms that are not regular or not clear: bhāgyapradāta, devendrapīṭhanagaram, hariyukta and parāsanātha.
 - **Śani 2 to 4** have pīḍyanti for pīḍyante, which is old but not regular. The hymn begins as Daśaratha's, and verse 10 gives the praise to Pippalāda.
