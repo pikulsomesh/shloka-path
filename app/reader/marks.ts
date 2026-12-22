@@ -37,6 +37,7 @@ export function changedSounds(line: Pick<Line, 'printed' | 'words'>): Set<number
 const known = new WeakMap<object, Set<number>>()
 
 function compare({ printed, words }: Pick<Line, 'printed' | 'words'>): Set<number> {
+  if (!words.length) return new Set() // A line of a long book that nobody has divided into words.
   const said = toSounds(printed.replaceAll(' ', ''))
   const alone = words.flatMap(({ form }, word) => toSounds(form.replaceAll(' ', '')).map((sound) => ({ sound, word })))
 
