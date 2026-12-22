@@ -97,6 +97,7 @@
             <p class="plain" lang={language}>{line}</p>
           {/if}
         {/each}
+        {#if block.meaning}<p class="meaning">{block.meaning} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>{/if}
         {#if block.number}<span class="number"><span class="sr-only">Verse </span>{block.number}</span>{/if}
       </div>
     {/each}

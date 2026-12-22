@@ -85,6 +85,7 @@
   {#each index.divisions as division (division.id)}
     <details open={division.id === (opened ?? last?.division.id) || index.divisions.length === 1}>
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
+      {#if division.note}<p class="quiet">{division.note}</p>{/if}
       <ol>
         {#each division.chapters as chapter (chapter.id)}
           <li>
