@@ -2,11 +2,12 @@ import { beforeEach, describe, expect, test, vi } from 'vitest'
 import { between, buildCatalog, describeRange, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, encodeWav, layOut, placeholderTones, turnSeconds, type Track } from '../../app/player/sound'
+import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, turnSeconds, type Track } from '../../app/player/sound'
 
 const verse = (id: string, section = 'Names'): PlayerVerse => ({
   id,
   label: id,
+  text: { id: 'vsn', title: 'The text' },
   section,
   lines: [{ printed: 'viśvaṃ viṣṇur', easy: 'viśvaṃ viṣṇur' }, { printed: 'vaṣaṭkāro', easy: 'vaṣaṭ-kāro' }],
   audioReview: 'unreviewed',
@@ -78,6 +79,14 @@ describe('track layout', () => {
     expect(layOut([{ line: 0, seconds: 1 }], 'none').at(-1)!.end).toBeGreaterThan(5)
   })
 
+  test('says how long a playlist takes, once every length is known', () => {
+    const items = (seconds?: number) =>
+      buildCatalog([verse('a')], [clip('a', 0, { seconds: 5 }), clip('a', 1, { seconds })]).items
+    const once = layOut([{ line: 0, seconds: 5 }, { line: 1, seconds: 4 }], 'half').at(-1)!.end
+    expect(playingSeconds(items(4), { pause: 'half', repeats: 3, speed: 0.75 })).toBeCloseTo((once * 3) / 0.75)
+    expect(playingSeconds(items(), { pause: 'none', repeats: 1, speed: 1 })).toBeUndefined()
+  })
+
   test('finds what is playing', () => {
     const cues = layOut(lines, 'none')
     expect(cueAt(cues, 0)?.line).toBe(0)
@@ -96,8 +105,9 @@ describe('track layout', () => {
 
 test('damaged or unknown preferences fall back', () => {
   const read = (value: string | null) => loadPreferences({ getItem: () => value })
-  expect(read(null)).toMatchObject({ kind: 'ten', speed: 1, repeats: 1, pause: 'none', loop: false })
-  expect(read('{oops')).toMatchObject({ kind: 'ten' })
+  expect(read(null)).toMatchObject({ kind: 'whole', speed: 1, repeats: 1, pause: 'none', loop: false })
+  expect(read('{oops')).toMatchObject({ kind: 'whole' })
+  expect(read('{"places":{"vsn":"a","x":4}}')).toMatchObject({ places: { vsn: 'a' } })
   expect(read('{"speed":9,"repeats":3,"pause":"x"}')).toMatchObject({ speed: 1, repeats: 3, pause: 'none' })
 })
 
@@ -260,6 +270,35 @@ describe('player', () => {
     player.previous()
     await settle()
     expect(playing()).toBe('a')
+  })
+
+  test('reports each verse as it begins, and the end', async () => {
+    const places: (string | undefined)[] = []
+    player.start(items.slice(0, 2), 1, (item) => places.push(item?.verse.id))
+    await settle()
+    player.previous()
+    await settle()
+    audio.end()
+    await settle()
+    audio.end()
+    expect(places).toEqual(['b', 'a', 'b', undefined])
+  })
+
+  test('the sleep timer lets the verse finish, then remembers the next one', async () => {
+    const places: (string | undefined)[] = []
+    player.configure({ ...options, repeats: 3 })
+    player.start(items, 0, (item) => places.push(item?.verse.id))
+    player.sleepAfter(15)
+    await settle()
+    audio.end()
+    expect(player.round).toBe(2)
+    vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 15 * 60_000)
+    expect(player.state).toBe('playing')
+    audio.end()
+    vi.mocked(Date.now).mockRestore()
+    expect(player.state).toBe('asleep')
+    expect(places.at(-1)).toBe('b')
+    expect(player.sleepAt).toBeUndefined()
   })
 
   test('lets go of every track except the one playing and the next two', async () => {

@@ -13,6 +13,8 @@ export interface Cue {
   end: number
 }
 
+/** Length of one test tone. */
+const TONE = 0.28
 const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
@@ -37,6 +39,23 @@ export function layOut(lines: { line: number; seconds: number }[], pause: PauseM
   if (pause === 'shloka') add('turn', turnSeconds(at))
   add('gap', Math.max(VERSE_GAP, SHORTEST_TRACK - at))
   return cues
+}
+
+/** How long the verses take to play, or undefined while the length of some clip is not known. */
+export function playingSeconds(
+  items: PlayerItem[],
+  { pause, repeats, speed }: { pause: PauseMode; repeats: number; speed: number },
+): number | undefined {
+  let total = 0
+  for (const { lines } of items) {
+    const lengths = lines.map(({ line, source }) => ({
+      line,
+      seconds: source.kind === 'clip' ? source.clip.seconds : source.syllables * TONE,
+    }))
+    if (lengths.some(({ seconds }) => seconds === undefined)) return undefined
+    total += layOut(lengths as { line: number; seconds: number }[], pause).at(-1)!.end
+  }
+  return (total * repeats) / speed
 }
 
 export const cueAt = (cues: Cue[], time: number) => cues.find((cue) => time < cue.end) ?? cues.at(-1)
@@ -64,7 +83,7 @@ export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffe
 
 /** Soft notes, one for each syllable. They stand in for chanting that has not been made and cannot be mistaken for it. */
 export function placeholderTones(syllables: number, rate = SAMPLE_RATE): Float32Array {
-  const step = Math.round(rate * 0.28)
+  const step = Math.round(rate * TONE)
   const samples = new Float32Array(step * syllables)
   for (let n = 0; n < syllables; n++) {
     const pitch = n === syllables - 1 ? 196 : [220, 220, 247, 220][n % 4]!

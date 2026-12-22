@@ -83,3 +83,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The Ekadashi guide gives customs side by side, each with its source, and never one rule for everyone | Families, teachers and temples differ, and the reader's own come first |
 | 2026-12-22 | The guide shows both Smarta and Vaishnava dates and times until the reader picks one | We do not know which tradition a reader follows |
 | 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
+| 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
+| 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
