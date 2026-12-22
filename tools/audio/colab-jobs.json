@@ -26713,7 +26713,7 @@
 {
 "id": "devi-mahatmyam-1-31-1",
 "text": "ayaṃ ca nikṛtaḥ putrairdārairbhṛtyaistathojjhitaḥ",
-"verse_text": "ayaṃ ca nikṛtaḥ putrairdārairbhṛtyaistathojjhitaḥ । svajanena ca santyaktasteṣu hārde tathāpyati",
+"verse_text": "ayaṃ ca nikṛtaḥ putrairdārairbhṛtyaistathojjhitaḥ । svajanena ca santyaktasteṣu hārdī tathāpyati",
 "metre": "anushtubh",
 "extra": {
 "verse": "devi-mahatmyam-1-31",
@@ -27347,6 +27347,39 @@
 "line": 0
 },
 "tries": 3
+},
+{
+"id": "devi-mahatmyam-1-31-2",
+"text": "svajanena ca santyaktasteṣu hārdī tathāpyati",
+"verse_text": "ayaṃ ca nikṛtaḥ putrairdārairbhṛtyaistathojjhitaḥ । svajanena ca santyaktasteṣu hārdī tathāpyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "devi-mahatmyam-1-31",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "devi-mahatmyam-1-16-1",
+"text": "sa pṛṣṭastena kastvaṃ bhoḥ hetuścāgamane’tra kaḥ",
+"verse_text": "sa pṛṣṭastena kastvaṃ bhoḥ hetuścāgamane’tra kaḥ । saśoka iva kasmāttvaṃ durmanā iva lakṣyase",
+"metre": "anushtubh",
+"extra": {
+"verse": "devi-mahatmyam-1-16",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "devi-mahatmyam-1-21-2",
+"text": "kathaṃ te kiṃ nu sadvṛttāḥ durvṛttāḥ kiṃ nu me sutāḥ",
+"verse_text": "kiṃ nu teṣāṃ gṛhe kṣemamakṣemaṃ kiṃ nu sāmpratam । kathaṃ te kiṃ nu sadvṛttāḥ durvṛttāḥ kiṃ nu me sutāḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "devi-mahatmyam-1-21",
+"line": 1
+},
+"tries": 3
 }
 ],
 [
@@ -27364,7 +27397,7 @@
 {
 "id": "devi-mahatmyam-1-61-1",
 "text": "khaḍginī śūlinī ghorā gadinī cakriṇī tathā",
-"verse_text": "khaḍginī śūlinī ghorā gadinī cakriṇī tathā । śaṅkhinī cāpinī bāṇabhuśuṇḍī parighāyudhā",
+"verse_text": "khaḍginī śūlinī ghorā gadinī cakriṇī tathā । śaṅkhinī cāpinī bāṇabhuśuṇḍīparighāyudhā",
 "metre": "anushtubh",
 "extra": {
 "verse": "devi-mahatmyam-1-61",
@@ -27374,8 +27407,8 @@
 },
 {
 "id": "devi-mahatmyam-1-61-2",
-"text": "śaṅkhinī cāpinī bāṇabhuśuṇḍī parighāyudhā",
-"verse_text": "khaḍginī śūlinī ghorā gadinī cakriṇī tathā । śaṅkhinī cāpinī bāṇabhuśuṇḍī parighāyudhā",
+"text": "śaṅkhinī cāpinī bāṇabhuśuṇḍīparighāyudhā",
+"verse_text": "khaḍginī śūlinī ghorā gadinī cakriṇī tathā । śaṅkhinī cāpinī bāṇabhuśuṇḍīparighāyudhā",
 "metre": "anushtubh",
 "extra": {
 "verse": "devi-mahatmyam-1-61",
@@ -27408,7 +27441,7 @@
 {
 "id": "devi-mahatmyam-1-63-1",
 "text": "yacca kiñcit kvacidvastu sadasadvākhilātmike",
-"verse_text": "yacca kiñcit kvacidvastu sadasadvākhilātmike । tasya sarvasya yā śaktiḥ sā tvaṃ kiṃ stūyate tadā",
+"verse_text": "yacca kiñcit kvacidvastu sadasadvākhilātmike । tasya sarvasya yā śaktiḥ sā tvaṃ kiṃ stūyase tadā",
 "metre": "anushtubh",
 "extra": {
 "verse": "devi-mahatmyam-1-63",
@@ -28656,6 +28689,17 @@
 "extra": {
 "verse": "devi-mahatmyam-2-41",
 "line": 0
+},
+"tries": 3
+},
+{
+"id": "devi-mahatmyam-1-63-2",
+"text": "tasya sarvasya yā śaktiḥ sā tvaṃ kiṃ stūyase tadā",
+"verse_text": "yacca kiñcit kvacidvastu sadasadvākhilātmike । tasya sarvasya yā śaktiḥ sā tvaṃ kiṃ stūyase tadā",
+"metre": "anushtubh",
+"extra": {
+"verse": "devi-mahatmyam-1-63",
+"line": 1
 },
 "tries": 3
 }
@@ -30415,7 +30459,7 @@
 {
 "id": "devi-mahatmyam-4-5-1",
 "text": "yā śrīḥ svayaṃ sukṛtināṃ bhavaneṣvalakṣmīḥ pāpātmanāṃ kṛtadhiyāṃ hṛdayeṣu buddhiḥ",
-"verse_text": "yā śrīḥ svayaṃ sukṛtināṃ bhavaneṣvalakṣmīḥ pāpātmanāṃ kṛtadhiyāṃ hṛdayeṣu buddhiḥ । śraddhāṃ satāṃ kulajanaprabhavasya lajjā tāṃ tvāṃ natāḥ sma paripālaya devi viśvam",
+"verse_text": "yā śrīḥ svayaṃ sukṛtināṃ bhavaneṣvalakṣmīḥ pāpātmanāṃ kṛtadhiyāṃ hṛdayeṣu buddhiḥ । śraddhā satāṃ kulajanaprabhavasya lajjā tāṃ tvāṃ natāḥ sma paripālaya devi viśvam",
 "metre": "vasantatilaka",
 "extra": {
 "verse": "devi-mahatmyam-4-5",
@@ -30470,7 +30514,7 @@
 {
 "id": "devi-mahatmyam-4-8-2",
 "text": "svāhāsi vai pitṛgaṇasya ca tṛptiheturuccāryase tvamata eva janaiḥ svadhā ca",
-"verse_text": "yasyāḥ samastasuratā samudīraṇena tṛptiṃ prayānti sakaleṣu makheṣu devi । svāhāsi vai pitṛgaṇasya ca tṛptiheturuccāryase tvamata eva janaiḥ svadhā ca",
+"verse_text": "yasyāḥ samastasuratā samudīraṇena tṛptiṃ prayāti sakaleṣu makheṣu devi । svāhāsi vai pitṛgaṇasya ca tṛptiheturuccāryase tvamata eva janaiḥ svadhā ca",
 "metre": "vasantatilaka",
 "extra": {
 "verse": "devi-mahatmyam-4-8",
@@ -31278,6 +31322,28 @@
 "extra": {
 "verse": "devi-mahatmyam-5-5",
 "line": 1
+},
+"tries": 3
+},
+{
+"id": "devi-mahatmyam-4-5-2",
+"text": "śraddhā satāṃ kulajanaprabhavasya lajjā tāṃ tvāṃ natāḥ sma paripālaya devi viśvam",
+"verse_text": "yā śrīḥ svayaṃ sukṛtināṃ bhavaneṣvalakṣmīḥ pāpātmanāṃ kṛtadhiyāṃ hṛdayeṣu buddhiḥ । śraddhā satāṃ kulajanaprabhavasya lajjā tāṃ tvāṃ natāḥ sma paripālaya devi viśvam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "devi-mahatmyam-4-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "devi-mahatmyam-4-8-1",
+"text": "yasyāḥ samastasuratā samudīraṇena tṛptiṃ prayāti sakaleṣu makheṣu devi",
+"verse_text": "yasyāḥ samastasuratā samudīraṇena tṛptiṃ prayāti sakaleṣu makheṣu devi । svāhāsi vai pitṛgaṇasya ca tṛptiheturuccāryase tvamata eva janaiḥ svadhā ca",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "devi-mahatmyam-4-8",
+"line": 0
 },
 "tries": 3
 }
