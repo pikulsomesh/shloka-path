@@ -5,12 +5,13 @@
 // The file is mahabharata-devanagari.xml of https://github.com/sarit/SARIT-corpus, commit 1eac9ee0. It is 38 MB, so it is
 // not kept here. The importer prints what looks wrong in the source: numbers that do not go on by one, places where
 // letters are missing, and signs it could not read. Nothing is filled in. Chapter notes come from the same findings.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+// English meanings are written by hand in content/sources/mahabharata/meanings, a file for each chapter and a row for each verse.
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import type { BookInfo, Chapter, Division } from '../../content/books.types.ts'
 import { countSyllables, toDevanagari, toRoman } from '../../app/lib/sanskrit.ts'
 import type { BookVerse } from './format.ts'
-import { jumps, mendNumbers } from './padma-purana.ts'
+import { addMeanings, jumps, mendNumbers } from './padma-purana.ts'
 import { chapterText, romanLine } from './wikisource.ts'
 
 const OUT = new URL('../../content/books/mahabharata/', import.meta.url)
@@ -19,9 +20,9 @@ const OUT = new URL('../../content/books/mahabharata/', import.meta.url)
 const BOOKS: { title: string; note?: string; sections?: [start: number, name: string][] }[] = [
   { title: 'Ādi Parva', sections: [[1, 'Anukramaṇikā'], [2, 'Parvasaṅgraha'], [3, 'Pauṣya'], [4, 'Pauloma'], [13, 'Āstīka'], [59, 'Aṃśāvataraṇa'], [66, 'Sambhava'], [154, 'Jatugṛha'], [164, 'Hiḍimbavadha'], [171, 'Bakavadha'], [179, 'Caitraratha'], [200, 'Svayaṃvara'], [208, 'Vaivāhika'], [217, 'Vidurāgamana Rājyalābha'], [233, 'Arjunavanavāsa'], [239, 'Subhadrāharaṇa'], [245, 'Haraṇāharaṇa'], [248, 'Khāṇḍavadāha'], [254, 'Mayadarśana']] },
   { title: 'Sabhā Parva', sections: [[1, 'Mantra'], [20, 'Jarāsandhavadha'], [26, 'Digvijaya'], [41, 'Arghāharaṇa'], [63, 'Śiśupālavadha'], [73, 'Dyūta'], [96, 'Anudyūta']] },
-  { title: 'Āraṇya Parva', sections: [[1, 'Kirmīravadha'], [12, 'Arjunābhigamana'], [38, 'Kairāta'], [42, 'Indralokābhigamana'], [49, 'Nalopākhyāna'], [78, 'Tīrthayātrā'], [158, 'Jaṭāsuravadha'], [159, 'Yakṣayuddha'], [166, 'Nivātakavacayuddha'], [178, 'Ājagara'], [184, 'Mārkaṇḍeyasamāsyā'], [234, 'Draupadī Satyabhāmā Saṃvāda'], [237, 'Ghoṣayātrā'], [259, 'Mṛgasvapnodbhava'], [260, 'Vrīhidrauṇika'], [263, 'Draupadīharaṇa'], [273, 'Jayadrathavimokṣaṇa'], [274, 'Rāmopākhyāna'], [294, 'Pativratāmāhātmya'], [301, 'Kuṇḍalāharaṇa'], [312, 'Āraṇeya']] },
+  { title: 'Āraṇya Parva', sections: [[1, 'Kirmīravadha'], [12, 'Arjunābhigamana'], [38, 'Kairāta'], [42, 'Indralokābhigamana'], [49, 'Nalopākhyāna: Nala and Damayantī'], [78, 'Tīrthayātrā'], [158, 'Jaṭāsuravadha'], [159, 'Yakṣayuddha'], [166, 'Nivātakavacayuddha'], [178, 'Ājagara'], [184, 'Mārkaṇḍeyasamāsyā'], [234, 'Draupadī Satyabhāmā Saṃvāda'], [237, 'Ghoṣayātrā'], [259, 'Mṛgasvapnodbhava'], [260, 'Vrīhidrauṇika'], [263, 'Draupadīharaṇa'], [273, 'Jayadrathavimokṣaṇa'], [274, 'Rāmopākhyāna'], [294, 'Pativratāmāhātmya: the story of Sāvitrī'], [301, 'Kuṇḍalāharaṇa'], [312, 'Āraṇeya: the Yakṣa’s questions']] },
   { title: 'Virāṭa Parva', sections: [[1, 'Pāṇḍavapraveśa'], [15, 'Samayapālana'], [16, 'Kīcakavadha'], [29, 'Gograhaṇa'], [74, 'Vaivāhika']] },
-  { title: 'Udyoga Parva', sections: [[1, 'Senodyoga'], [20, 'Sañjayayāna'], [33, 'Prajāgara'], [41, 'Sanatsujāta'], [47, 'Yānasandhi'], [71, 'Bhagavadyāna'], [151, 'Sainyaniryāṇa'], [160, 'Ulūkadūtāgamana'], [165, 'Rathātirathasaṅkhyāna'], [173, 'Ambopākhyāna']] },
+  { title: 'Udyoga Parva', sections: [[1, 'Senodyoga'], [20, 'Sañjayayāna'], [33, 'Prajāgara: the Vidura Nīti'], [41, 'Sanatsujāta: the Sanatsujātīya'], [47, 'Yānasandhi'], [71, 'Bhagavadyāna'], [151, 'Sainyaniryāṇa'], [160, 'Ulūkadūtāgamana'], [165, 'Rathātirathasaṅkhyāna'], [173, 'Ambopākhyāna']] },
   { title: 'Bhīṣma Parva', note: 'Chapters 25 to 42 are the Bhagavad Gītā.', sections: [[1, 'Jambūkhaṇḍavinirmāṇa'], [11, 'Bhūmi'], [13, 'Bhagavadgītā'], [25, 'The eighteen chapters of the Bhagavad Gītā'], [43, 'Bhīṣmavadha']] },
   { title: 'Droṇa Parva', sections: [[1, 'Droṇābhiṣeka'], [19, 'Saṃśaptakavadha'], [33, 'Abhimanyuvadha'], [72, 'Pratijñā'], [85, 'Jayadrathavadha'], [154, 'Ghaṭotkacavadha'], [185, 'Droṇavadha'], [194, 'Nārāyaṇāstramokṣa']] },
   { title: 'Karṇa Parva' },
@@ -274,11 +275,13 @@ if (import.meta.main) {
       if (gaps.length) notes.push(`The verse numbers in the source go from ${list(gaps)}, so lines may be missing there.`)
       if (problems.length) notes.push('A sign in the source could not be read and was left out.')
       for (const problem of [...problems, ...[...mended, ...gaps].map((each) => `${number}: ${each}`), `${number}: SECTION ${sectionIn(closing) ?? '?'}`]) console.log(`${id}/${problem}`)
-      writeFileSync(new URL(`${id}/${number}.txt`, OUT), chapterText(verses))
+      const meanings = new URL(`../../content/sources/mahabharata/meanings/${id}-${number}.txt`, import.meta.url)
+      const explained = existsSync(meanings)
+      writeFileSync(new URL(`${id}/${number}.txt`, OUT), chapterText(explained ? addMeanings(verses, readFileSync(meanings, 'utf8'), `${id}-${number}`) : verses))
       const gita = b === 5 && number >= 25 && number <= 42 ? { detailed: `gita-${number - 24}`, title: `Bhagavad Gītā ${number - 24}` } : {}
       const names1000 = b === 12 && number === 254 ? { detailed: 'vsn-names', detailedPart: 'the thousand names', title: 'Viṣṇu Sahasranāma' } : {}
       const section = names.get(number)
-      return [{ id: String(number), ...(section ? { section } : {}), ...gita, ...names1000, ...(notes.length ? { note: notes.join(' ') } : {}) }]
+      return [{ id: String(number), ...(section ? { section } : {}), ...gita, ...names1000, ...(notes.length ? { note: notes.join(' ') } : {}), ...(explained ? { meanings: true as const } : {}) }]
     })
     missing.push(...lost.map((number) => `${title} ${number}`))
     const about = [note, lost.length && `The text of chapter${lost.length > 1 ? 's' : ''} ${list(lost)} is missing in the source.`].filter(Boolean).join(' ')
@@ -293,6 +296,7 @@ if (import.meta.main) {
     source: 'SARIT, from the e-text by Shrinivasa Varakhedi and his team, prepared by Dominik Wujastyk and Patrick Mc Allister. This app changed the spelling to its own and left out the footnotes',
     licence: 'CC BY-SA 3.0',
     edition: `The Kumbakonam edition by T. R. Krishnacharya and T. R. Vyasacharya, printed in Bombay from 1906 to 1910, with ${(chapters.length + missing.length).toLocaleString('en')} chapters. It follows the southern copies of the text. Northern editions, and the critical edition made in Pune, have other verses and other chapter numbers.`,
+    state: 'The whole text is here in Sanskrit. Five parts also have English meanings, written by Claude: Nala and Damayantī, Sāvitrī and the Yakṣa’s questions in the Āraṇya Parva, and the Vidura Nīti and the Sanatsujātīya in the Udyoga Parva. The other chapters have none yet, except where a chapter says otherwise. Word breaks are only in the Bhagavad Gītā and the Viṣṇu Sahasranāma. No person has checked the text or the meanings yet.',
     gaps: [
       `The text of ${missing.length} chapters is missing in the source: ${list(missing)}.`,
       `Letters are missing in ${brokenVerses} verses. The chapter says where.`,

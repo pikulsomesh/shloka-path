@@ -3,19 +3,19 @@
   "title": "Śānti Mantras",
   "about": "Peace chants recited before and after the Upaniṣads and other Vedic texts",
   "order": 57,
-  "source": "Sanskrit Wikisource, revisions 81377 and 417938",
+  "source": "Sanskrit Wikisource, revisions 81377, 417938 and 310472",
   "licence": "CC BY-SA 4.0",
-  "edition": "The chants are taken from the Upaniṣads they stand beside, in the collection of 120 Upaniṣads on Wikisource, and from the page of the Puruṣa Sūkta there. The label above each chant names the Veda it is used with.",
+  "edition": "The chants are taken from the Upaniṣads they stand beside, in the collection of 120 Upaniṣads on Wikisource, and from the pages of the Puruṣa Sūkta and of chapter 36 of the Vājasaneyi Saṃhitā there. The label above each chant names the Veda it is used with.",
   "gaps": [
-    "There are no tone marks in this copy.",
-    "These are the seven that a free copy was found for. Others are recited too.",
+    "Only the last chant has tone marks. No free copy of the others with them was found.",
+    "These are the eight that a free copy was found for. Others are recited too.",
     "The English meanings are written by a machine, and no person has checked them."
   ],
   "divisions": [
     {
       "id": "text",
       "title": "The peace chants",
-      "note": "Seven chants, from different Vedas. This copy has no tone marks: a line below a letter shows a long vowel.",
+      "note": "Eight chants, from different Vedas. Only the last has tone marks. In the others a line below a letter shows a long vowel.",
       "chapters": [
         {
           "id": "1"

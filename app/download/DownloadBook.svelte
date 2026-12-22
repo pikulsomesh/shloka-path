@@ -3,6 +3,7 @@
   import type { BookEntry } from '../books/list'
   import { loadIndex } from '../books/load'
   import type { BookIndex } from '../books/types'
+  import { sayName } from '../books/words'
   import Choice from '../lib/Choice.svelte'
   import ScriptChoice from '../lib/ScriptChoice.svelte'
   import { settings } from '../lib/settings.svelte'
@@ -37,7 +38,7 @@
   const choices = $derived(JSON.stringify([wanted, letters, paper, settings.script, settings.longMarks, settings.marks]))
 </script>
 
-<p class="back"><a href="#/book/{book.id}">{book.title}</a></p>
+<p class="back"><a href="#/book/{book.id}">{sayName(book.title)}</a></p>
 <h1>Download</h1>
 <p>The file is made on your device, and says what no person has checked yet.</p>
 
@@ -51,7 +52,7 @@
       Part
       <select bind:value={() => part, (value) => { part = value; one = '' }}>
         <option value="">The whole book</option>
-        {#each index.divisions as { id, title } (id)}<option value={id}>{title}</option>{/each}
+        {#each index.divisions as { id, title } (id)}<option value={id}>{sayName(title)}</option>{/each}
       </select>
     </label>
     {#if chapters.length > 1}
@@ -59,7 +60,7 @@
         Chapter
         <select bind:value={one}>
           <option value="">All chapters</option>
-          {#each chapters as { id, title } (id)}<option value={id}>{id}{title ? ` · ${title}` : ''}</option>{/each}
+          {#each chapters as { id, title } (id)}<option value={id}>{id}{title ? ` · ${sayName(title)}` : ''}</option>{/each}
         </select>
       </label>
     {/if}
