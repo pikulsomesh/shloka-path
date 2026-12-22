@@ -157,3 +157,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The arrow keys, and turning a tablet, hold a verse in place while the page settles, as links to a verse already did | With wide letters the verse landed 7 pixels off, or the verse before it was shown |
 | 2026-12-22 | On the smallest phones the row with the reading choices is half a letter wider than the text on each side | With wide letters the three choices broke onto two rows on screens of 320 pixels |
 | 2026-12-22 | The width test for tablets is one test for each page and letter size, and nothing is left out | One test opened 72 pages, which took over 30 seconds in Safari's engine |
+| 2026-12-22 | While the reading mode holds a verse in place, it does not note a new place, and a change of width counts as a turn even if the page moves first | On GitHub a turned tablet went from verse 40 to 39. When the browser reports the new size late, it went to verse 34 |
