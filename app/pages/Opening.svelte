@@ -1,6 +1,6 @@
 <script lang="ts">
   import { isSoon, upcoming, whenIs } from '../ekadashi/calendar'
-  import BothDays from '../ekadashi/BothDays.svelte'
+  import Days from '../ekadashi/Days.svelte'
   import { currentDay } from '../ekadashi/today.svelte'
   import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
@@ -34,7 +34,7 @@
   <p class="words" lang="sa">{words}</p>
   {#if ekadashi && soon}
     <h2>{ekadashi.name} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
-    <BothDays date={ekadashi} />
+    <Days date={ekadashi} />
     <a class="filled" href="#/ekadashi/read">Start the full reading</a>
     <span class="more">{#each linksOn('ekadashi') as { href, label } (href)}<a {href}>{label}</a>{/each}</span>
   {:else if welcome.open && !started}

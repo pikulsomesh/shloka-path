@@ -1,4 +1,4 @@
-import { ekadashiDays } from './days.svelte'
+import { ekadashiDays } from './city-days.svelte'
 
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'

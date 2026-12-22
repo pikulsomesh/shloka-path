@@ -51,7 +51,7 @@ export interface NamePanel {
 export interface Link {
   on: 'read' | 'practise' | 'ekadashi'
   label: string
-  /** One short line on what it is. */
+  /** One short line on what it is. Read and Practise have no room for it, so the label must be clear alone. */
   about: string
   href: string
   order: number
