@@ -44,10 +44,11 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
-  /** The verse at the top of the screen, below the bar, or none before the first verse. */
+  /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
+      row below the bar, because a typeface that arrives late moves the lines by a few pixels. */
   function verseOnScreen(): string | null {
     const all = articles()
-    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 8 : 0
+    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 24 : 0
     return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
   }
 
@@ -58,22 +59,34 @@
   }
 
   function onscroll() {
-    if (!ready || waiting) return
+    if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
       waiting = false
-      if (ready) remember()
+      if (ready && !holding && !keepWhenTurned()) remember()
     })
   }
 
-  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted before. */
-  let width = window.innerWidth
-  function onresize() {
-    if (!ready || window.innerWidth === width) return
-    width = window.innerWidth
-    const verse = window.scrollY > 0 && savedPlace()
+  /** How many times a verse is being held in place. The page moves meanwhile, so its place is noted only afterwards. */
+  let holding = 0
+  async function hold(verse: string | null) {
     const article = verse && document.getElementById(verse)
-    if (article) void holdInView(article)
+    if (!article) return
+    holding++
+    await holdInView(article)
+    holding--
+    if (ready && !holding && !keepWhenTurned()) remember()
+  }
+
+  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted
+      before. The browser may report the movement before the new size, so both ask here. */
+  let width = document.documentElement.clientWidth
+  function keepWhenTurned(): boolean {
+    const now = document.documentElement.clientWidth
+    if (!ready || now === width) return false
+    width = now
+    if (window.scrollY > 0) void hold(savedPlace())
+    return true
   }
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
@@ -81,10 +94,7 @@
     void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() => {
-      const article = verse && document.getElementById(verse)
-      if (article) void holdInView(article)
-    })
+    tick().then(() => hold(verse))
   })
 
   $effect(() => saveView(view))
@@ -106,26 +116,35 @@
 
   onMount(() => {
     const saved = savedPlace()
-    // Lines move while the typefaces load, so the place is found after that.
+    // Lines move while the typefaces load, so the place is found after that, unless the reader has moved on by then.
+    let touched = false
+    const hands = new AbortController()
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
+      window.addEventListener(type, () => (touched = true), { signal: hands.signal, passive: true })
     document.fonts.ready.then(() =>
       requestAnimationFrame(async () => {
+        hands.abort()
         const verse = saved && page && document.getElementById(saved)
-        if (verse) await holdInView(verse)
+        const moved = touched && window.scrollY > 0
+        if (moved) await tick()
+        else if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
         if (!page) return
         ready = true
-        place = describe(verseOnScreen())
+        if (moved) remember()
+        else place = describe(verseOnScreen())
       }),
     )
     const letScreenSleep = keepScreenOn((state) => (screen = state))
     return () => {
       ready = false
+      hands.abort()
       letScreenSleep()
     }
   })
 </script>
 
-<svelte:window {onscroll} {onresize} onkeydown={stepVerse} />
+<svelte:window {onscroll} onresize={keepWhenTurned} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">

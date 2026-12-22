@@ -40,16 +40,16 @@ export function readSettings(saved: string | null): Settings {
   return result as Settings
 }
 
-/** Whether this device had choices of its own when the page opened. */
-export let remembered = false
+/** The choices this device had saved when the page opened. One that came with an update is not among them. */
+export let remembered: ReadonlySet<string> = new Set()
 
 function load(): Settings {
   try {
     const saved = localStorage.getItem(KEY)
-    remembered = saved !== null
+    remembered = new Set(Object.keys((JSON.parse(saved ?? '{}') as object | null) ?? {}))
     return readSettings(saved)
   } catch {
-    return { ...defaults } // Storage is blocked.
+    return { ...defaults } // Storage is blocked, or what it holds is damaged.
   }
 }
 

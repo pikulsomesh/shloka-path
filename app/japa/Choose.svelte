@@ -87,7 +87,7 @@
 
 <section class="card" bind:this={chosen} tabindex="-1" aria-label="What you repeat">
   <ItemText {item} />
-  {#if item.meaning && item.source}<p><Meaning source={item.source} english={item.meaning} /></p><TranslationNote />{/if}
+  {#if item.meaning && item.source}<p><Meaning source={item.source} english={item.meaning} /></p><TranslationNote of={[[item.source, item.meaning]]} />{/if}
   <p class="quiet">
     <a href="#/read/{item.verse.id}{item.name ? `/${item.name}` : ''}">{item.name ? `Name ${item.name} in its verse` : 'See the verse'}</a>
     {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}
