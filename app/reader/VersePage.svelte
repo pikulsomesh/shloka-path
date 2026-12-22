@@ -8,7 +8,7 @@
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
-  import { verseSource } from '../meanings/sources'
+  import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import { recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
@@ -94,7 +94,7 @@
     {/if}
     <h2>Word by word</h2>
     <WordList {verse} onpick={(line, words) => (picked = { line, words })} />
-    <TranslationNote />
+    <TranslationNote of={piecesOf(verse)} />
     {#if verse.commentary}
       <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
     {/if}

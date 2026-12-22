@@ -36,6 +36,9 @@ vi.mock('../../../app/sync/firebase', () =>
   Object.fromEntries(['watchUser', 'signIn', 'leave', 'confirmUser', 'deleteSignIn', 'openCloud'].map((name) =>
     [name, (...args: unknown[]) => now.firebase[name]!(...args)])))
 
+const carried = vi.hoisted(() => ({ now: async () => {} }))
+vi.mock('../../../app/carry/carry', () => ({ carryNow: () => carried.now() }))
+
 const KEY = 'shloka-path-sync'
 let saved: Map<string, string>
 let firebase: FakeFirebase
@@ -145,6 +148,15 @@ it('sends a deletion before signing out when there is a connection', async () =>
   browser.change(() => browser.clear(START + 9 * DAY))
   await tab.signOut()
   expect([tab.state, firebase.cloud('A').ids()]).toEqual(['ready', []])
+})
+
+it('sends the last place before signing out', async () => {
+  start(event('a'))
+  const tab = await signedIn()
+  carried.now = async () => browser.change(() => browser.add(event('last place', START + DAY)))
+  await tab.signOut()
+  carried.now = async () => {}
+  expect(firebase.cloud('A').ids()).toEqual(['a', 'last place'])
 })
 
 it.each(['records', 'sign-in'])('finishes deleting an account after the %s could not be deleted', async (part) => {

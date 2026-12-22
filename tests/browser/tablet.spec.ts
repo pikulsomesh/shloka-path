@@ -16,6 +16,13 @@ async function open(page: Page, name: string, [width, height]: readonly [number,
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
 }
 
+/** Moves the reading mode to verse 40. It starts at the top once the typefaces are there, which can undo a jump made too early. */
+const goTo40 = (page: Page) =>
+  expect(async () => {
+    await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+    await expect(page.locator('.place')).toContainText('Verse 40', { timeout: 1000 })
+  }).toPass({ timeout: 10_000 })
+
 const boxOf = async (page: Page, selector: string) => (await page.locator(selector).first().boundingBox())!
 const menu = 'nav[aria-label="Main"]'
 
@@ -80,7 +87,7 @@ test('Play stays near the thumbs and covers nothing at the end of the page', asy
     const play = page.getByRole('button', { name: 'Play', exact: true })
     expect((await play.boundingBox())!.y).toBeGreaterThan(size[1] * 0.75)
     await expect(page.getByRole('checkbox', { name: 'Show meanings' })).toBeChecked()
-    await page.locator('.choices details').evaluate((details: HTMLDetailsElement) => (details.open = true))
+    await page.locator('.choices details', { hasText: 'Choose what and how it plays' }).evaluate((details: HTMLDetailsElement) => (details.open = true))
     await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))
     const timer = (await page.getByLabel('Sleep timer').boundingBox())!
     expect(timer.y + timer.height, `${size}`).toBeLessThan((await boxOf(page, '.play')).y)
@@ -89,8 +96,7 @@ test('Play stays near the thumbs and covers nothing at the end of the page', asy
 
 test('turning the tablet keeps the verse', async ({ page }) => {
   await open(page, 'ekadashi/read', upright[2])
-  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
-  await expect(page.locator('.place')).toContainText('Verse 40')
+  await goTo40(page)
   for (const [width, height] of [[1180, 820], [820, 1180]] as const) {
     await page.setViewportSize({ width, height })
     await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))))
@@ -103,6 +109,40 @@ test('turning the tablet keeps the verse', async ({ page }) => {
   await page.waitForTimeout(400) // The place is noted a moment after the page stops moving.
   expect(await page.evaluate(() => history.state.place.id)).toBe('vsn-names-40')
   await expect(page.locator('#vsn-names-40')).toBeInViewport()
+})
+
+test('turning the tablet keeps the verse even when the browser reports the new size late', async ({ page }) => {
+  await page.addInitScript(() => {
+    let late = false
+    addEventListener('resize', (event) => {
+      if (late) return
+      event.stopImmediatePropagation()
+      setTimeout(() => {
+        late = true
+        dispatchEvent(new Event('resize'))
+        late = false
+      }, 60)
+    })
+  })
+  await open(page, 'ekadashi/read', upright[2])
+  await goTo40(page)
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await page.waitForTimeout(500)
+  await expect(page.locator('.place')).toContainText('Verse 40')
+  await expect(page.locator('#vsn-names-40')).toBeInViewport()
+})
+
+test('somebody who starts scrolling before the letters have arrived is not taken back to the top', async ({ page }) => {
+  await page.route('**/*.woff2', async (route) => {
+    await new Promise((done) => setTimeout(done, 1500))
+    await route.continue()
+  })
+  await page.goto('./#/ekadashi/read', { waitUntil: 'commit' })
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await page.keyboard.press('ArrowRight')
+  await page.locator('#vsn-names-40').evaluate((verse) => verse.scrollIntoView())
+  await page.evaluate(() => document.fonts.ready.then(() => {}))
+  await expect(page.locator('.place')).toContainText('Verse 40')
 })
 
 test('moving through a page with a keyboard never hides the chosen word behind the menu', async ({ page }) => {

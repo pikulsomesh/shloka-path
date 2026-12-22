@@ -182,3 +182,26 @@ test('says so when the browser will not save, and still works', async ({ page })
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await finishVerse(page)
 })
+
+test('a choice this version did not know before an update is taken from the other device', async ({ page }) => {
+  await page.goto('./#/settings')
+  const kept = () => page.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-settings')!) as Record<string, string>)
+  await expect.poll(async () => (await kept()).depth).toBe('full')
+  await page.evaluate(async () => {
+    // As an earlier version leaves it, after sync brought a choice that it could not use.
+    const { depth: _, ...older } = JSON.parse(localStorage.getItem('shloka-path-settings')!)
+    localStorage.setItem('shloka-path-settings', JSON.stringify({ ...older, theme: 'dark' }))
+    await new Promise<void>((done) => {
+      indexedDB.open('shloka-path').onsuccess = ({ target }) => {
+        const transaction = (target as IDBOpenDBRequest).result.transaction('settings', 'readwrite')
+        transaction.objectStore('settings').put({ value: 'simple', at: Date.now() }, 'depth')
+        transaction.objectStore('settings').put({ value: 'light', at: Date.now() - 1000 }, 'theme')
+        transaction.oncomplete = () => done()
+      }
+    })
+  })
+  await page.reload()
+  await expect.poll(async () => (await kept()).depth).toBe('simple')
+  // One that was made here just before the page closed still counts.
+  expect((await kept()).theme).toBe('dark')
+})
