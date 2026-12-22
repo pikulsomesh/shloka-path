@@ -96,7 +96,7 @@
 
   <p class="actions">
     <a class="filled" href="#/ekadashi/read">{started ? 'Continue the full reading' : 'Start the full reading'}</a>
-    <a href="#/listen">Listen instead</a>
+    <a href="#/listen/text/vsn">Listen instead</a>
   </p>
 
   <Choice

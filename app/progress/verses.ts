@@ -2,7 +2,7 @@ import type { Line, Verse } from '../../content/types'
 import { findVerse, texts, verseTitle } from '../lib/text'
 import { inText } from '../lib/titles'
 import { isKnown, type SavedEvent, type WordKey } from './format'
-import { levels, nextLesson, verseOf, wordsOf, type Lesson, type Level, type StepsDone } from './path'
+import { levels, nextLesson, verseOf, versesDone, wordsOf, type Lesson, type Level, type StepsDone } from './path'
 import { t } from '../lib/labels'
 
 export interface TitledLevel extends Level<Verse> {
@@ -46,6 +46,9 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
 
 export const titleOf = (verse: Verse): string => titles.get(verse.id)?.() ?? verse.id
 
+/** The title on a page that already names the text. */
+export const shortTitleOf = (verse: Verse): string => (verse.number ? t`Verse ${verse.number}` : titleOf(verse))
+
 const inOrder = path.flatMap((level) => level.verses)
 const byId = new Map(inOrder.map((verse) => [verse.id, verse]))
 
@@ -54,6 +57,11 @@ export const levelOf = (verse: Verse): TitledLevel | undefined => path.find((lev
 export const verseAfter = (verse: Verse): Verse | undefined => inOrder[inOrder.indexOf(verse) + 1]
 
 export const levelsOf = (textId: string): TitledLevel[] => path.filter((level) => level.textId === textId)
+
+export const versesIn = (textId: string): Verse[] => levelsOf(textId).flatMap((level) => level.verses)
+
+/** How many verses of a text have all four steps done. */
+export const doneIn = (textId: string, done: StepsDone): number => levelsOf(textId).reduce((sum, level) => sum + versesDone(done, level), 0)
 
 /** The text of the newest try at a verse, or the first text before anything is practised. */
 export function practisedLast(events: readonly SavedEvent[]): string {

@@ -4,11 +4,11 @@ import { findText, findVerse, texts, type Text } from './text'
 /** The shelves, in the order they are shown. */
 // labels
 const kinds: Record<Kind, string> = {
-  names: 'The thousand names',
-  scripture: 'From the Gītā and Purāṇas',
-  venkatesha: 'Śrī Veṅkaṭeśa',
+  names: 'Thousand names',
+  scripture: 'Gītā and Purāṇas',
+  venkatesha: 'Veṅkaṭeśa, for the morning',
   hymns: 'Hymns',
-  prayers: 'Every day',
+  prayers: 'Daily prayers',
 }
 
 /** Titles are English labels, so look them up where they are shown. */
@@ -55,4 +55,4 @@ export function noteVerse(verse: Verse | undefined): void {
 }
 
 /** The texts opened last, newest first, without the one that is open now. */
-export const usedLast = (open: Text): Text[] => used.flatMap((id) => findText(id) ?? []).filter((text) => text !== open)
+export const usedLast = (open?: Text): Text[] => used.flatMap((id) => findText(id) ?? []).filter((text) => text !== open).slice(0, KEPT - 1)

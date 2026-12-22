@@ -1,5 +1,4 @@
 <script lang="ts">
-  import MoreLinks from '../lib/MoreLinks.svelte'
   import type { Section, Text } from '../lib/text'
   import { t } from '../lib/labels'
 
@@ -44,7 +43,6 @@
     {@render list()}
   </details>
 {/if}
-<MoreLinks on="read" title="More to read" brief />
 
 <style>
   details { max-width: 40rem; border-block: 1px solid var(--line); }

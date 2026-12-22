@@ -6,7 +6,6 @@ const BROKEN = /karma\S*-\S*kāraste/
 
 test('a pasted verse is shown with breaks, kept, and deleted', async ({ page }) => {
   await page.goto('./#/read')
-  await page.getByText('All texts', { exact: true }).click()
   await page.getByRole('link', { name: 'Read your own verse' }).click()
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
   const box = page.getByLabel('Paste a verse')

@@ -5,6 +5,11 @@ import { expect, test } from '@playwright/test'
 const pages = [
   'today',
   'read',
+  'read/text/vsn',
+  'listen',
+  'practise',
+  'practise/text/vsn',
+  'by-heart/text/vsn',
   'help',
   'ekadashi',
   'ekadashi/read',
@@ -52,7 +57,7 @@ const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil',
 const cases = [
   ...['light', 'dark'].flatMap((theme) => ['roman', 'devanagari'].map((script) => ({ theme, script, pages }))),
   // Colours do not depend on the script, so the others are checked once, on the pages that differ.
-  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'name/1', 'help', 'settings'] })),
+  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read/text/vsn', 'name/1', 'help', 'settings'] })),
 ]
 
 // One test for each page, because checking the whole text takes a few seconds by itself.
@@ -84,13 +89,13 @@ for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text
 })
 
 test('the reading marks can be turned off', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const changed = page.locator('#vsn-names-1 .changed').first()
   const plain = 'rgba(0, 0, 0, 0)'
   await expect(changed).not.toHaveCSS('background-color', plain)
   await page.goto('./#/settings')
   await page.getByRole('group', { name: /Reading marks/ }).getByRole('radio', { name: 'Off' }).check()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await expect(changed).toHaveCSS('background-color', plain)
   await expect(page.locator('#vsn-names-1')).toContainText('viṣṇur-vaṣaṭ-kāro')
 })

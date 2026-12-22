@@ -22,7 +22,7 @@ async function openDrive(page: Page) {
 
 /** Chooses verses 1 to 10, as a learner would. */
 async function chooseTen(page: Page) {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('A set of ten')
 }
@@ -71,7 +71,7 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
 
 test('choices are remembered, and a pause gives the learner a turn', async ({ page }) => {
   await hurry(page)
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('One verse')
   await page.getByRole('radio', { name: '0.75×' }).check()
@@ -88,7 +88,7 @@ test('choices are remembered, and a pause gives the learner a turn', async ({ pa
 })
 
 test('sound continues on other pages', async ({ page }) => {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await page.getByRole('link', { name: 'Read', exact: true }).click()
   const bar = page.getByRole('region', { name: 'Playing', exact: true })
@@ -100,10 +100,10 @@ test('sound continues on other pages', async ({ page }) => {
 })
 
 test('player screens fit the width', async ({ page }) => {
-  for (const name of ['listen', 'drive']) {
+  for (const name of ['listen/now', 'drive']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    if (name === 'listen') {
+    if (name === 'listen/now') {
       await openChoices(page)
       await page.getByLabel('What to hear').selectOption('Any range')
       await page.getByRole('checkbox', { name: 'Show meanings' }).check()
@@ -135,12 +135,12 @@ test('Listen works when the browser refuses to store anything', async ({ page })
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Refused', 'SecurityError') } })
   })
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await expect(page.getByRole('button', { name: 'Play', exact: true })).toBeVisible()
 })
 
 test('someone who only listens presses Play, and continues another day', async ({ page }) => {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   const stage = page.getByRole('region', { name: 'Now playing' })
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   const next = page.getByRole('button', { name: 'Next verse' })
@@ -170,7 +170,7 @@ test('meanings follow the verse being heard', async ({ page }) => {
 
 test('a list of my own mixes texts, keeps its order and plays to the end', async ({ page }) => {
   await hurry(page)
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('A list')
   await page.getByRole('button', { name: 'Make a new list' }).click()

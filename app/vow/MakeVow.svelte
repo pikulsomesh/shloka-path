@@ -2,6 +2,7 @@
   import { daysBetween, upcoming, writeDate } from '../ekadashi/calendar'
   import Choice from '../lib/Choice.svelte'
   import { texts } from '../lib/text'
+  import TextOptions from '../lib/TextOptions.svelte'
   import { addDays } from '../progress/days'
   import { progress } from '../progress/progress.svelte'
   import { divide } from './vow'
@@ -60,7 +61,7 @@
   <label>
     Text
     <select bind:value={textId}>
-      {#each texts as each (each.id)}<option value={each.id}>{each.title}</option>{/each}
+      <TextOptions />
     </select>
   </label>
 

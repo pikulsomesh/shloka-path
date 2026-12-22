@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
-import { shelves } from '../../app/lib/shelf.svelte'
+import { shelves } from '../../app/lib/shelves.svelte'
 import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
 import { comparable, join, joinAll } from '../../tools/sandhi'

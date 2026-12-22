@@ -36,7 +36,7 @@ for (const language of ['hi', 'or']) {
   test(`in ${language}, the menu stays on one row on a narrow phone and every main screen fits`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 })
     await start(page, { meanings: language, menus: 'on' })
-    for (const route of ['', 'read', 'listen', 'practise', 'ekadashi', 'settings', 'ekadashi-day']) {
+    for (const route of ['', 'read', 'read/text/vsn', 'listen', 'listen/now', 'practise', 'practise/text/vsn', 'by-heart', 'ekadashi', 'settings', 'ekadashi-day']) {
       await page.goto(`./#/${route}`)
       await expect(page.locator('html')).toHaveAttribute('lang', language)
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(/[\u0900-\u0b7f]/)
@@ -104,7 +104,7 @@ test.describe('with a browser that asks for Hindi', () => {
 
 test('search finds a verse by a Hindi word, and says so in Hindi', async ({ page }) => {
   await start(page, { meanings: 'hi', menus: 'on' })
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.getByLabel('श्लोक, नाम या अर्थ खोजें').fill('जगत')
   await expect(page.getByRole('status').filter({ hasText: /मिले|मिला/ })).toBeVisible()
 })

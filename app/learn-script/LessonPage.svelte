@@ -57,7 +57,7 @@
     <a class="filled" href="#/learn-script/{course}/{next.id}">Next: Lesson {number + 1}</a>
   {:else}
     <p>That was the last lesson. Less common joined letters are left, and most of them show their parts.</p>
-    <a class="filled" href="#/read" onclick={() => (settings.script = course)}>Read the verses in {t(scripts[course].name)}</a>
+    <a class="filled" href="#/read/text/vsn" onclick={() => (settings.script = course)}>Read the verses in {t(scripts[course].name)}</a>
   {/if}
 </Round>
 

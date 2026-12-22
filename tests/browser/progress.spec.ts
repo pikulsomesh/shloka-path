@@ -67,8 +67,8 @@ test('a level can be finished', async ({ page }) => {
   await page.getByRole('link', { name: 'All levels' }).click()
   await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
   // Another list of names has a Level 1 of its own, and it is untouched.
-  await page.getByText('Choose another text', { exact: true }).click()
-  await expect(page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' })).toContainText('10 of ')
+  await page.getByRole('main').getByRole('link', { name: 'Practise' }).click()
+  await expect(page.getByRole('list', { name: 'Thousand names' }).getByRole('listitem').first()).toContainText(/Viṣṇu Sahasranāma\s*10 of \d+ done/)
   await page.getByRole('link', { name: 'Lalitā Sahasranāma' }).click()
   await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)

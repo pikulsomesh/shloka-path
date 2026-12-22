@@ -53,7 +53,7 @@ test('the menu has five entries that stay on one row, and names each page', asyn
     expect(tops, `${size} px`).toBe(1)
   }
   await entries.nth(1).click()
-  await expect(page).toHaveTitle('Viṣṇu Sahasranāma · Shloka Path')
+  await expect(page).toHaveTitle('Read · Shloka Path')
   await expect(entries.nth(1)).toHaveAttribute('aria-current', 'page')
   await page.goto('./#/ekadashi/read')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
@@ -71,7 +71,7 @@ test('the first key press offers to skip the menu', async ({ page }) => {
 })
 
 test('Read, Listen and Practise can each be opened from Today, without the others', async ({ page }) => {
-  for (const [name, title] of [['Read', 'Viṣṇu Sahasranāma'], ['Listen', 'Listen'], ['Practise', 'Practise']] as const) {
+  for (const [name, title] of [['Read', 'Read'], ['Listen', 'Listen'], ['Practise', 'Practise']] as const) {
     await page.goto('./')
     await page.getByRole('navigation', { name: 'Ways to begin' }).getByRole('link', { name: new RegExp(`^${name}`) }).click()
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
@@ -91,7 +91,7 @@ test('someone who only reads is taken back to their verse, not to a lesson', asy
 test('the script changes in one step wherever a verse is shown', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
   for (const [name, script, letters] of [
-    ['read', 'devanagari', /[\u0900-\u097f]/], ['listen', 'kannada', /[\u0c80-\u0cff]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
+    ['read/text/vsn', 'devanagari', /[\u0900-\u097f]/], ['listen/now', 'kannada', /[\u0c80-\u0cff]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
   ] as const) {
     await page.goto(`./#/${name}`)
     await page.getByLabel('Change script').selectOption(script)

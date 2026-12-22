@@ -80,7 +80,7 @@
   }
 </script>
 
-<p class="back"><a href="#/practise">All levels</a></p>
+<p class="back"><a href="#/practise/text/{levelOf(verse)?.textId}">All levels</a></p>
 <div class="head"><h1>{titleOf(verse)}</h1><ScriptButton /></div>
 {#if !verse.number || levelOf(verse)?.number}<p class="level">{levelOf(verse)?.title}</p>{/if}
 

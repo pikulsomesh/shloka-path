@@ -1,4 +1,5 @@
 <script lang="ts">
+  import TextOptions from '../lib/TextOptions.svelte'
   import { t } from '../lib/labels'
   import { tick } from 'svelte'
   import type { Meanings } from '../../content/types'
@@ -81,7 +82,7 @@
     <label>
       Text
       <select bind:value={chosen}>
-        {#each texts as { id, title } (id)}<option value={id}>{title}</option>{/each}
+        <TextOptions />
       </select>
     </label>
     {#if text.sections.length > 1}
