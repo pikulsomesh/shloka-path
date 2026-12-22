@@ -1,6 +1,6 @@
 <script lang="ts">
   import Account from './Account.svelte'
-  import { account } from './account.svelte'
+  import { account } from './account-window.svelte'
   import { syncing } from './sync.svelte'
 
   function open(dialog: HTMLDialogElement) {

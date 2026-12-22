@@ -52,7 +52,7 @@
   }
 </script>
 
-<p class="back"><a href="#/ekadashi">Ekadashi</a></p>
+<p class="back"><a href="#/read">Read</a></p>
 <h1>A reading vow</h1>
 <p>Choose a text and how long to stay with it. If you miss a day, the rest simply moves along.</p>
 

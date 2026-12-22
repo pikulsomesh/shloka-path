@@ -21,8 +21,10 @@ test('a city is chosen from the list and its dates are worked out on the device'
 
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Dates for New Delhi' })).toBeVisible()
+  await page.clock.setFixedTime(new Date(Date.UTC(2027, 2, 4, 9)))
   await page.goto('./#/')
-  await expect(page.getByText(/Vijayā Ekadashi is in \d+ days\./)).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'Vijayā Ekadashi is today' })).toBeVisible()
 
   await page.goto('./#/ekadashi/city')
   await page.getByLabel('City').fill('dallas')

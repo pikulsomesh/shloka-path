@@ -77,8 +77,8 @@ export function writeWindow([from, to]: Window, dated = false): string {
   return t`${dated ? `${writeTime(new Date(from.slice(0, 10)), { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' })}, ` : ''}${time(from)} to ${time(to)}`
 }
 
-/** True from the day before the first day to the end of the last. */
-export const isSoon = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 1
+/** True on the first day to keep it, the last, and any between, when the full reading is the main thing on Today. */
+export const isOn = (date: Ekadashi, day: string): boolean => daysBetween(day, date.smarta) <= 0
 
 /** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
 export function whenIs(date: Ekadashi, day: string): string {
@@ -86,10 +86,4 @@ export function whenIs(date: Ekadashi, day: string): string {
   if (away < 0) return t('today for Vaishnavas')
   if (away === 0) return date.smarta === date.vaishnava ? t('today') : t('today for Smartas')
   return away === 1 ? t('tomorrow') : t`in ${away} days`
-}
-
-/** True on an Ekadashi and the day before, when the full reading is the main thing on Today. */
-export function readingLeads(day = today()): boolean {
-  const next = upcoming(day)[0]
-  return next !== undefined && isSoon(next, day)
 }
