@@ -73,6 +73,10 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
 | 2026-12-21 | Google is contacted only after "Set up sync" is tapped | The app promises no tracking |
 | 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
+| 2026-12-22 | The name of the day follows the order of the text, starting with name 1 on 2026-12-21, and is the same for everyone | It needs no server, and after 1,000 days a reader has met every name |
+| 2026-12-22 | Japa repeats a name or line exactly as the text has it. The app does not offer forms such as “oṃ viṣṇave namaḥ” for all 1,000 names | Those forms would be our own grammar, and nobody has checked them |
+| 2026-12-22 | A finished round of japa is part of the synced progress and counts as a day of practice. An unfinished round stays on its device | Two devices counting the same round cannot be combined correctly |
+| 2026-12-22 | The counting screen counts as the finger lands, and one count can be taken back | A thumb that slides a little would otherwise be missed, and nobody watches the screen during japa |
 | 2026-12-21 | Seven more Indian scripts are written from the Roman text by rule, following ordinary print in each. Tamil uses raised numbers for missing sounds | One stored text cannot disagree with itself, and learners read what they know from books. The rules and what is lost are in `docs/scripts.md` |
 | 2026-12-21 | The font of a script is downloaded and saved only when the script is chosen | Nobody needs more than one of the seven |
 | 2026-12-21 | The first Bhagavad Gītā chapters are 12 and 15, as two sections of one text, `gita` | They are short, with 20 verses each, and often recited whole. Other chapters can join later without changing any address |

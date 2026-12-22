@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'names', 'names/avatars', 'names/repeats', 'names/others', 'my-verses', 'settings', 'status', 'credits']
+const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'names', 'names/avatars', 'names/repeats', 'names/others', 'my-verses', 'japa', 'japa/count', 'settings', 'status', 'credits']
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
 const cases = [
