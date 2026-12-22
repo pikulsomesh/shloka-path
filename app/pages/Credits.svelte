@@ -110,6 +110,14 @@
   the English meanings.
 </p>
 <p>
+  The Vedic hymns, the peace chants and the Īśa, Kena, Kaṭha and Gaṇapati Upaniṣads are from <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a>,
+  shared under <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and wrote the
+  meanings. To check them we compared them with the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and with
+  <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>

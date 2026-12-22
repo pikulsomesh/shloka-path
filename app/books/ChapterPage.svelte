@@ -17,6 +17,8 @@
   import { keepPlaceIn } from './place'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
+  import Choice from '../lib/Choice.svelte'
+  import { hasTones } from '../lib/tones'
   import { writeLine } from './write'
   import { chapterName, kindName, languageNames } from './names'
 
@@ -35,6 +37,7 @@
   /** The last part of the address: the verse's number, or its place where it has none. */
   const nameOf = ({ block, i }: Item) => block.number ?? `x${i}`
   const start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
+  const toned = $derived(blocks?.some(({ lines }) => lines.some(hasTones)) ?? false)
   const bookLanguage = $derived(index?.language ?? 'sa')
   const inOdia = $derived(bookLanguage === 'or')
   const letters = $derived(odiaLetters[odia.letters])
@@ -127,6 +130,7 @@
   {/if}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
   {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
+  {#if here?.part.note}<p class="part">{here.part.note}</p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
   {#if divided}
     <p class="note">
@@ -138,6 +142,14 @@
       <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     </p>
   {/if}
+{/snippet}
+
+{#snippet tones()}
+  <Choice label="Tone marks" bind:value={settings.tones} options={[{ value: 'on', label: 'Show' }, { value: 'off', label: 'Hide' }]} />
+{/snippet}
+
+{#snippet aboutTones()}
+  {#if toned && settings.tones === 'on'}<p class="key">A line below a letter means a low tone. One line above means a raised or falling tone, and two lines a long one. Learn the tones from a teacher: these marks are only a reminder. While they are shown, long vowels are not underlined.</p>{/if}
 {/snippet}
 
 {#snippet one(block: BookVerse, i: number)}
@@ -166,9 +178,9 @@
 
 {#if blocks && here && settings.pages !== 'scroll'}
   <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
-    {#snippet choices()}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
+    {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
     {#snippet item({ block, i })}
-      {#if i === 0}{@render intro(here.entry)}{/if}
+      {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
       <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
     {/snippet}
     {#snippet after()}<p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>{/snippet}
@@ -190,6 +202,7 @@
 {:else}
   {@render intro(here.entry)}
   <div class="tools">{@render script()}<DisplayButton sanskrit={bookLanguage === 'sa'} /></div>
+  {#if toned}{@render tones()}{@render aboutTones()}{/if}
 
   <div class={{ text: true, odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>
     {#each blocks as block, i (i)}{@render one(block, i)}{/each}
@@ -206,6 +219,8 @@
   .title, .speaker { color: var(--muted); font-family: var(--script); }
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
   .note { padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--accent-wash); }
+  .part, .key { color: var(--muted); font-size: 0.9rem; }
+  .unreviewed { display: inline-block; }
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }

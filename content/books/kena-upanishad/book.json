@@ -1,0 +1,35 @@
+{
+  "id": "kena-upanishad",
+  "title": "Kena Upaniṣad",
+  "about": "An Upaniṣad that asks who moves the mind, the breath and the senses",
+  "order": 54,
+  "source": "Sanskrit Wikisource, revision 407400",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The Upaniṣad belongs to the Talavakāra or Jaiminīya school of the Sāmaveda, where it is part of the Jaiminīya Upaniṣad Brāhmaṇa (4.18 to 4.21). The Wikisource page does not name a printed edition.",
+  "gaps": [
+    "There are no tone marks in this copy.",
+    "Verse 4.4 has two drawn-out vowels, marked with the figure 3 in print. The app cannot show that sign, so they appear as long vowels.",
+    "The English meanings are written by a machine, and no person has checked them."
+  ],
+  "divisions": [
+    {
+      "id": "khanda",
+      "title": "Section",
+      "note": "Talavakāra (Jaiminīya) school of the Sāmaveda, in four sections. This copy has no tone marks: a line below a letter shows a long vowel.",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    }
+  ]
+}

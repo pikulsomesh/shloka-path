@@ -1,8 +1,9 @@
 import type { Chapter, Division } from '../../content/books.types'
 
-/** What a chapter is called: its own name, such as "Dohas 1 to 10", or else its number. */
+/** What a chapter is called: its own name, such as "Dohas 1 to 10", or else its number. The only chapter of a part goes by the name of the part. */
 export const chapterName = (chapter: Chapter, division?: Division): string => {
   if (chapter.name) return division && division.title !== chapter.name ? `${division.title}, ${chapter.name}` : chapter.name
+  if (division?.chapters.length === 1) return division.title
   return division ? `${division.title} ${chapter.id}` : `Chapter ${chapter.id}`
 }
 

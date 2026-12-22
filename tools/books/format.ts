@@ -41,7 +41,7 @@ export function readChapter(source: string): BookVerse[] {
           verse.breaks = { ...verse.breaks, [at]: { easy: easy!, words } }
         } else if (row.startsWith('= ')) verse.meaning = row.slice(2)
         else if (row.startsWith('~ ')) {
-          const [, kind, language] = row.slice(2).match(/^(.*?)(?: (sa|or|awa))?$/)!
+          const [, kind, language] = /^(.+?)(?: (sa|or|awa))?$/.exec(row.slice(2))!
           verse.kind = kind!
           if (language) verse.language = language
         } else if (row.startsWith('> ')) {
