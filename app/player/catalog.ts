@@ -21,6 +21,8 @@ export interface PlayerVerse {
   metre?: string
   lines: { printed: string; easy: string }[]
   audioReview: string
+  /** Where it can be read, for a verse that Listen does not have. */
+  page?: string
 }
 
 /** One entry of content/audio/clips.json. There is one clip for each line of a verse. */

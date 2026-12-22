@@ -66,7 +66,7 @@ test('settings in Odia pass the accessibility check', async ({ page }) => {
 test('the words are fetched only when they are chosen, and then work offline', async ({ page, context }) => {
   const site = await serveCopy()
   try {
-    const fetched = () => site.requests.filter((path) => path.startsWith('assets/labels-'))
+    const fetched = () => site.requests.filter((path) => /^assets\/labels-.*\.json$/.test(path))
     await page.goto(site.url)
     await expect(page.locator('[data-offline=ready]')).toBeVisible()
     expect(fetched()).toEqual([])
@@ -104,7 +104,7 @@ test.describe('with a browser that asks for Hindi', () => {
 
 test('search finds a verse by a Hindi word, and says so in Hindi', async ({ page }) => {
   await start(page, { meanings: 'hi', menus: 'on' })
-  await page.goto('./#/read/text/vsn')
+  await page.goto('./#/list/text/vsn')
   await page.getByLabel('ग्रंथ, श्लोक, कथा या पन्ना खोजें').fill('जगत')
   await expect(page.getByRole('status').filter({ hasText: /मिले|मिला/ })).toBeVisible()
 })

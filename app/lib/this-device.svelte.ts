@@ -13,11 +13,15 @@ function read(): Kind | 'auto' {
 }
 
 class ThisDevice {
-  readonly found = deviceOf(navigator.userAgent, {
-    touchPoints: navigator.maxTouchPoints,
-    touchFirst: matchMedia('(pointer: coarse) and (hover: none)').matches,
-    shortSide: Math.min(screen.width, screen.height),
-  })
+  private seen: Device | undefined
+  /** Worked out when it is first asked for, because the unit tests load this file without a browser. */
+  get found(): Device {
+    return (this.seen ??= deviceOf(navigator.userAgent, {
+      touchPoints: navigator.maxTouchPoints,
+      touchFirst: matchMedia('(pointer: coarse) and (hover: none)').matches,
+      shortSide: Math.min(screen.width, screen.height),
+    }))
+  }
   chosen = $state(read())
   /** What was found, unless the reader has corrected it in Settings. */
   readonly now: Device = $derived(

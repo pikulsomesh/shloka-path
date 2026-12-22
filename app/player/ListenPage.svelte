@@ -36,7 +36,7 @@
 {:else}
   <h1>Listen</h1>
   {#if player.active && player.item}
-    <p>{describeRange(player.item.verse, player.item.verse)}. <a href="#/listen/now">Show the words</a></p>
+    <p>{describeRange(player.item.verse, player.item.verse)}. <a href={player.item.verse.page ?? '#/listen/now'}>Show the words</a></p>
     <Controls {player} onstart={begin} />
   {:else if heardTexts().length > 0}
     <p><a class="progress-button main" href="#/listen/now" onclick={begin}>{from ? `Continue: ${title}, ${from.label}` : `Play: ${title}`}</a></p>

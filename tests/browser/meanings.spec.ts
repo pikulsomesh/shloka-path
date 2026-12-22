@@ -1,4 +1,5 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test as base } from './scroll'
 import AxeBuilder from '@axe-core/playwright'
 import { serveCopy } from './site'
 

@@ -116,6 +116,15 @@ class Session {
     this.player.start([item])
   }
 
+  /** Plays verses that are in none of the texts here, such as a chapter of a long book, from one of them to the last. */
+  playHere(verses: PlayerItem[], from: number): void {
+    this.owner = 'lesson'
+    this.player.configure({ ...plain, speed: this.preferences.speed })
+    this.player.accompany(undefined)
+    this.player.readMeanings(undefined)
+    this.player.start(verses, from)
+  }
+
   /** Plays a whole text, whatever was chosen before. Without an id it is the first text. */
   playWhole(text = texts[0]!.id): void {
     this.chooseText(text)

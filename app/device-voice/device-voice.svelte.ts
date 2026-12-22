@@ -73,10 +73,10 @@ const isPhone = () => thisDevice.now.system === 'android'
 /** What the browser says without being asked for the graphics chip itself. */
 function mayWork(): boolean {
   if (globalThis.voiceTest) return true
+  if (typeof Worker === 'undefined' || typeof caches === 'undefined' || !crypto.subtle) return false
   const { system } = thisDevice.now
   // Nobody has tried it there, and Safari gives a page much less memory.
   if (system === 'iphone' || system === 'ipad') return false
-  if (typeof Worker === 'undefined' || typeof caches === 'undefined' || !crypto.subtle) return false
   const { deviceMemory = 8 } = navigator as { deviceMemory?: number }
   if (deviceMemory < LEAST_MEMORY || (navigator.hardwareConcurrency || 1) < LEAST_CORES) return false
   return mayUseGraphics() || mayUseCores()

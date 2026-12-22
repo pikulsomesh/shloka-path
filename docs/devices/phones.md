@@ -15,12 +15,14 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 - **First browsers:** Chrome, then Samsung Internet. Both are built on the same engine.
 - **Installing:** Chrome gives the app its own install button. Samsung Internet does not always do so, and its steps are shown instead.
 - **Saved data:** an origin may use up to [60% of the disk](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria). The app asks the browser to keep its data. Chrome decides without asking the reader. Chrome and Samsung Internet do not share progress.
+- **Chanting made on the phone:** offered in Chrome and other Chromium browsers with 4 GB of memory and four processor cores or more. It uses the processor, with the shorter settings of the voice's own trial page for phones. Its maker measured [about 15.5 seconds for a verse of 7.6 seconds](https://github.com/hemanth/sanskrit-tts-web/blob/main/benchmark.md) on a Pixel 10 Pro XL, so there are waits between new verses. Our version is untried on a real phone.
 - **Sound:** Listen uses the phone's own media controls. A test with a locked phone is still to be done. Spoken meanings stop with the screen: Chrome speaks only while the app can be seen ([source](https://chromium.googlesource.com/chromium/src/+/main/content/browser/speech/tts_environment_android_impl.h)). The chanting goes on without them.
 
 ## iPhone
 
 - **Every browser uses Safari's engine** in most countries, so limits are mostly the same in Chrome.
 - **Installing first matters most here.** Safari may delete saved progress after seven days of use without a visit, and the installed app does not share progress with Safari. That is why the iPhone guide begins with this.
+- **Chanting made on the device:** not offered. Safari gives a page less memory than this voice needs, and nobody has tried it. Recorded chanting works.
 - **Space:** from version 17, up to about 60% of the disk, also when installed ([WebKit](https://webkit.org/?p=14403)).
 - **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). The report says that an ordinary Safari tab is not affected, so the guide suggests Safari if the chanting stops.
   - **What other developers found:** the app's sound is closed when a track plays to its *end* in the background, not when it is paused or moved ([Andy Yeung](https://amsyn.org/articles/iphone-music-pwa-lock-screen-playback), and a [report from Safari 27](https://github.com/ChadFarrow/boostmebitch/pull/651)). Apple has not confirmed this.

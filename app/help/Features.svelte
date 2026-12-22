@@ -4,12 +4,12 @@
   /** Most lines come from the features themselves, so that a new one appears here without a change. */
   const parts = [
     {
-      title: 'Read', href: '#/read', about: 'Every verse in easy pieces. Tap a word for its meaning, or the title of a verse to open it on a page of its own.',
+      title: 'Read', href: '#/read', about: 'One verse on each page with its meaning, or as many as your screen holds. Tap a word for its parts. “Aa” changes the page, and “All verses” finds a verse.',
       more: [
         ...linksOn('read'),
         { label: 'Stories behind the names', about: 'What the hymn refers to, told in short', href: '#/stories' },
         { label: 'Your own verses', about: 'Paste a verse and read it in easy pieces.', href: '#/my-verses' },
-        { label: 'Print or save as PDF', about: 'Any text, in your script, with or without its meanings.', href: '#/print' },
+        { label: 'Download or print', about: 'Any text or book as a PDF or an e-book, in your script.', href: '#/download' },
       ],
     },
     {

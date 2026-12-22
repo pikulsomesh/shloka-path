@@ -37,7 +37,7 @@
   {:else if deviceVoice.on}
     <p>On. It chants every Sanskrit verse that has no recording, without a connection. Nothing you listen to is sent anywhere.</p>
     <Choice label="How it is made" options={ways} bind:value={() => deviceVoice.way, choose} />
-    <p class="quiet">Quicker takes about a third of the time, and the chanting may sound a little different.</p>
+    <p class="quiet">Quicker takes about a third of the time, but it says more sounds wrong.</p>
     {#if pace}<p>{pace}</p>{/if}
     <Download />
     <p>The voice takes up {megabytes(deviceVoice.bytes)} MB, and the chanting it has made {megabytes(deviceVoice.kept)} MB.</p>

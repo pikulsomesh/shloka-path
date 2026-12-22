@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 test('shows a verse in three views, with its label', async ({ page }) => {
   await page.goto('./#/read/text/vsn')

@@ -100,3 +100,32 @@ test('pro mode tells how a sound was made', async ({ page }) => {
   await expect(page.getByText('reduced to about a sixth of its size')).toBeVisible()
   await expect(page.getByText('Lines made on this device')).toBeVisible()
 })
+
+test('a long book is chanted from the verse that was tapped, and the page turns with it', async ({ page }) => {
+  await open(page, './#/book/padma-purana/3/29/2')
+  await page.getByRole('button', { name: 'Play Verse 2', exact: true }).click()
+  await download(page)
+  await dialog(page).getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.getByRole('button', { name: 'Pause Verse 2', exact: true })).toBeVisible()
+  await expect(page.getByText('A computer voice on this device makes this chanting.')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Pause Verse 3', exact: true })).toBeVisible({ timeout: 25_000 })
+  await page.getByRole('button', { name: 'Pause Verse 3', exact: true }).click()
+  await expect(page.getByRole('button', { name: 'Play Verse 3', exact: true })).toBeVisible()
+})
+
+test('a book in Odia has no computer voice', async ({ page }) => {
+  await open(page, './#/book/lakshmi-purana/1/1')
+  await expect(page.getByRole('button', { name: 'Next' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Play/ })).toHaveCount(0)
+})
+
+test('a pasted verse can be chanted', async ({ page }) => {
+  await open(page, './#/my-verses')
+  await page.getByLabel('Paste a verse in Devanagari or Roman letters').fill('तत्र स्नात्वा नरो राजन्न दुर्गतिमवाप्नुयात् ।\nततो गच्छेत राजेन्द्र कालिन्दीतीर्थमुत्तमम् ॥')
+  await page.getByRole('button', { name: 'Show the verse' }).click()
+  await page.getByRole('button', { name: /^Play/ }).click()
+  await download(page)
+  await dialog(page).getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.getByRole('button', { name: /^Pause/ }).first()).toBeVisible()
+  await expect.poll(() => made(page)).toBe(2)
+})

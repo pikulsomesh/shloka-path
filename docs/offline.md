@@ -7,6 +7,9 @@
 | The app and the whole text | Cache `shloka-path-app-<version>`, one per release | Three newer releases have been saved |
 | Audio | Cache `shloka-path-audio`, saved from Settings | The learner removes it, or saves audio again after a clip was remade or dropped |
 | The typeface of a chosen script, and the meanings and menus in a chosen language | Cache `shloka-path-fonts`, saved when the script or language is chosen | A release brings a newer file of the same font or translation |
+| The long books, such as the Padma Purāṇa | Cache `shloka-path-fonts`. A file is saved when one of its chapters is opened, and a whole book or one part when the reader asks | A release brings a newer file of the same chapters, or the reader removes it |
+| The computer voice for verses without a recording | Cache `shloka-path-voice-<version>`, about 315 MB on a computer, downloaded only when the reader asks | "Remove the voice" in Settings, or "Delete my data" |
+| Chanting that this voice has made | Cache `shloka-path-made`, up to 150 MB | The oldest go first when it is full. All of it goes with the voice |
 | Progress and settings | IndexedDB and `localStorage` | Never by an update |
 
 ## Rules the service worker keeps
@@ -25,7 +28,7 @@ The practical effect: after a release, the first visit shows the previous versio
 
 ## Adding large files
 
-The build fails if every visitor would have to download more than 15 MB. Files in `audio/` and `.wasm`, `.onnx` and `.map` files are left out of the automatic download. So are the fonts for the other Indian scripts, which are listed by name in `tools/build-sw.mjs`, and the translations, whose names begin with `meanings-`. Audio addresses come from `clipUrl()` in `app/offline/audio.ts`, which adds part of the clip's SHA-256, so a remade clip is never mistaken for the old one.
+The build fails if every visitor would have to download more than 15 MB. Files in `audio/` and `.wasm`, `.onnx` and `.map` files are left out of the automatic download. So are the fonts for the other Indian scripts, which are listed by name in `tools/build-sw.mjs`, and the translations, whose names begin with `meanings-`. The long books, whose names begin with `book-`, are left out as well. Audio addresses come from `clipUrl()` in `app/offline/audio.ts`, which adds part of the clip's SHA-256, so a remade clip is never mistaken for the old one.
 
 ## Limits
 

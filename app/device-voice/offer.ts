@@ -6,10 +6,20 @@ import VoiceOffer from './VoiceOffer.svelte'
 
 let open: object | undefined
 
+/** How to play the verses that are on the page and in no list of the player, such as those of a long book. */
+const onPage = new Map<string, () => void>()
+
+export function playLater(verse: string, play: () => void): () => void {
+  onPage.set(verse, play)
+  return () => void onPage.delete(verse)
+}
+
 /** Must follow a tap. It never comes up while a list is playing. `verse` is the id of what the listener wanted to hear. */
 export function offerVoice(verse = ''): void {
   if (open) return
   const play = () => {
+    const here = onPage.get(verse)
+    if (here) return here()
     const item = recordedVerse(verse)
     if (item) playerSession().startLesson(item)
   }

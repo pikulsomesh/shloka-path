@@ -1,11 +1,14 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
+import { test as longPage } from './scroll'
 
 // One on each line, so that features built side by side can each add theirs.
 const pages = [
   'today',
   'read',
   'read/text/vsn',
+  'read/vsn-names-43',
+  'list/text/vsn',
   'listen',
   'practise',
   'practise/text/vsn',
@@ -60,7 +63,8 @@ const pages = [
   'voice',
   'voice/vsn-names-43',
   'voice/vsn-names-43/file',
-  'print/gita',
+  'download/gita',
+  'download/padma-purana',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
@@ -81,7 +85,7 @@ for (const { theme, script, pages } of cases) {
       if ((await keys.count()) > 0) await keys.first().click()
       // Verses far from the screen only have a guessed height, so their words can seem to overlap the next verse. Lay out
       // all of them, as each one is by the time it can be seen.
-      await page.addStyleTag({ content: 'article { content-visibility: visible !important }' })
+      await page.addStyleTag({ content: 'article { content-visibility: visible !important } .book .foot { position: static !important }' }) // The row with Next lies over part of a word until the reader scrolls.
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
       expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
     })
@@ -98,7 +102,7 @@ for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text
   }
 })
 
-test('the reading marks can be turned off', async ({ page }) => {
+longPage('the reading marks can be turned off', async ({ page }) => {
   await page.goto('./#/read/text/vsn')
   const changed = page.locator('#vsn-names-1 .changed').first()
   const plain = 'rgba(0, 0, 0, 0)'

@@ -1,9 +1,24 @@
 {
   "releases": [
     {
+      "id": "voice-on-the-device",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Chanting for every Sanskrit verse", "about": "Where there is no recording, a computer voice on this device can chant it, in the long books and in your own verses too. You choose whether to download it.", "href": "#/settings" }
+      ]
+    },
+    {
+      "id": "downloads",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Download any book", "about": "Save it as a PDF or an e-book, in your script, all of it or one part.", "href": "#/download" }
+      ]
+    },
+    {
       "id": "app-in-hindi-and-odia",
       "date": "2026-12-22",
       "notes": [
+        { "title": "Read like a book", "about": "One verse on each page with its meaning, or a full screen of verses. Turn the page with Next, a swipe or the arrow keys.", "href": "#/read" },
         { "title": "All the texts on one shelf", "about": "Read, Listen and Practise now open on all the texts. Choose one to begin.", "href": "#/read" },
         { "title": "The app in Hindi or Odia", "about": "Choose your language in Settings, and the menus, buttons and help follow it.", "href": "#/settings" },
         { "title": "The Lalitā names explained", "about": "All 1,000 names, each with an explanation and grouped by theme.", "href": "#/names/lsn" },

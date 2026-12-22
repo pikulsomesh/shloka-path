@@ -30,8 +30,11 @@ export const METRES: Record<string, number> = {
   sragdhara: 21,
 }
 
-/** Metres that fix the length of a line in time, not in syllables. tools/newtext/metre.ts measures them. */
-export const TIMED_METRES = new Set(['arya', 'giti', 'upagiti', 'udgiti', 'matrasamaka'])
+/**
+ * Metres that fix the length of a line in time, not in syllables. tools/newtext/metre.ts measures them, except song,
+ * for the songs of the Gīta Govinda. Each keeps a beat of its own, which tests/unit/songs.test.ts counts.
+ */
+export const TIMED_METRES = new Set(['arya', 'giti', 'upagiti', 'udgiti', 'matrasamaka', 'song'])
 
 export function fitsMetre(syllables: number, metre: string): boolean {
   if (metre === 'prose' || TIMED_METRES.has(metre)) return true

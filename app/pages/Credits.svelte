@@ -64,6 +64,33 @@
   word breaks and meanings.
 </p>
 <p>
+  The complete Padma Purāṇa was typed by the volunteers of
+  <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The complete Śrīmad Bhāgavatam was typed by the volunteers of
+  <a href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
+  the volunteers of <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
+</p>
+<p>
+  The Lakṣmī Purāṇa and the Odia Bhāgabata, both in Odia, were typed by the volunteers of
+  <a href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
+  (<a href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings.
+</p>
+<p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
@@ -77,6 +104,11 @@
 <p>
   The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0.
   <a href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
+</p>
+<p>
+  Where there is no recorded chanting, a smaller version of Vāgdhenu can run on your own device. It was made by Hemanth HM
+  (<a href="https://github.com/hemanth/sanskrit-tts-web">sanskrit-tts-web</a>, MIT) and downloads from Hugging Face when you ask for it. It builds
+  on AI4Bharat IndicF5 and Vocos, both MIT, and runs with ONNX Runtime Web by Microsoft, also MIT.
 </p>
 <p>
   Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
