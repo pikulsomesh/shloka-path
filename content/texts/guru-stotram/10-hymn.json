@@ -1893,7 +1893,10 @@
                 0
               ],
               "meaning": "equal to the guru's mantra",
-              "confidence": "high"
+              "confidence": "medium",
+              "alternatives": [
+                "\"Equal to the mantra guru\", the word itself."
+              ]
             },
             {
               "form": "na",
@@ -1967,7 +1970,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "The guru is the beginning and has no beginning. The guru is the highest god. Nothing equals the mantra \"guru\". To that holy guru, a bow.",
+      "meaning": "The guru is the beginning and has no beginning. The guru is the highest god. Nothing equals the guru's mantra. To that holy guru, a bow.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
