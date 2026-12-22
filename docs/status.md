@@ -16,7 +16,7 @@ Updated 2026-12-22 (UTC), from the live site at version 5d9cfb4, which is pull r
 ## Next
 
 - **Audio (M3):** the player and drive mode are live, but no chanting is published yet. Pull request 34 is due to add chanting, a sign-in button and the birth star.
-- **Speech checking (M5):** a hidden trial page only. It goes no further until the accuracy is measured and Prof. Prathosh agrees.
+- **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in `docs/speech-trial.md`, which arrives with pull request 35.
 
 ## Unreviewed
 
