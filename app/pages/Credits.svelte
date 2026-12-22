@@ -34,9 +34,10 @@
   compared with copies by V. Sadagopan and <a class="within" href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
 <p>
-  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a class="within" href="https://github.com/gita/gita">gita/gita</a>, which is
-  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
-  yet.
+  The Sanskrit of the Bhagavad Gītā comes from <a class="within" href="https://github.com/gita/gita">gita/gita</a>, which is in the public
+  domain. The word breaks of sixteen chapters were worked out with the help of the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app by Claude and have not been checked by a person yet.
 </p>
 <p>
   The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across

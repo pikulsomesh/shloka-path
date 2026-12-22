@@ -16,6 +16,7 @@
   import { findText, findVerse, texts, verseTitle } from '../lib/text'
   import { currentPlace, keepPlaceIn, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
   import Elsewhere from '../reader/Elsewhere.svelte'
+  import { chapterToOpen, isByChapter } from '../reader/chapter'
   import Contents from '../reader/Contents.svelte'
   import Search from '../reader/Search.svelte'
   import PageChoice from '../reader/PageChoice.svelte'
@@ -29,6 +30,15 @@
   const target = $derived(findVerse(rest[0] ?? ''))
   const text = $derived(target?.text ?? findText(rest[1]) ?? texts[0]!)
   $effect(() => noteText(text.id))
+
+  /** A long text shows one chapter at a time, so that a phone is not kept busy with all of it. */
+  const chapter = $derived((void rest, isByChapter(text)) ? chapterToOpen(text, target?.verse) : undefined)
+  // The address of the book opens the chapter read last, which is another one later. Back must return to this one.
+  $effect(() => {
+    if (chapter && !target) history.replaceState(history.state, '', `#/read/${chapter.verses[0]!.id}`)
+  })
+  const at = $derived(chapter ? text.sections.indexOf(chapter) : -1)
+  const beside = $derived(chapter ? [{ way: '←', section: text.sections[at - 1] }, { way: '→', section: text.sections[at + 1] }] : [])
 
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
@@ -97,6 +107,14 @@
     return () => clearTimeout(waiting)
   })
 
+  /** Back can lead to another text or chapter while this page stays open. */
+  let shown: unknown
+  $effect(() => {
+    const now = chapter ?? text
+    if (shown && shown !== now) void tick().then(() => returnTo(placeInHistory()))
+    shown = now
+  })
+
   $effect(() => {
     if (!target || placeInHistory()) return
     const { verse } = target
@@ -149,12 +167,19 @@
 
 <div style:--bar="{bar}px">
 
-{#each text.sections as section (section.id)}
+{#each chapter ? [chapter] : text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
   {#each section.verses as verse (verse.id)}
     <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => pick(verse, line, words)} />
   {/each}
 {/each}
+{#if chapter}
+  <nav class="chapters" aria-label="Chapters">
+    {#each beside as { way, section } (way)}
+      {#if section}<a href="#/read/{section.verses[0]!.id}">{#if way === '←'}<span aria-hidden="true">←</span>{/if}{section.title}{#if way === '→'}<span aria-hidden="true">→</span>{/if}</a>{/if}
+    {/each}
+  </nav>
+{/if}
 </div>
 </div>
 </div>
@@ -162,6 +187,9 @@
 <style>
   .start { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin: 0.5rem 0; line-height: 3rem; }
   .review { color: var(--muted); }
+  .chapters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: 1rem 0; border-top: 1px solid var(--line); line-height: 3rem; }
+  .chapters a { display: inline-flex; gap: 0.4rem; }
+  .chapters a:only-child:last-child { margin-inline: auto 0; }
   h2 { margin-bottom: 0.75rem; }
   .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
   .row { display: flex; align-items: center; justify-content: space-between; }
@@ -183,7 +211,7 @@
     .side :global(search) { margin-top: 0.5rem; }
   }
   @media print {
-    .side, .views, .review, .start { display: none; }
+    .side, .views, .review, .start, .chapters { display: none; }
     .columns { display: block; }
   }
 </style>

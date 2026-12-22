@@ -1,5 +1,6 @@
 <script lang="ts">
   import TextOptions from '../lib/TextOptions.svelte'
+  import { fetchVerses } from '../lib/chapters'
   import { t } from '../lib/labels'
   import { tick } from 'svelte'
   import type { Meanings } from '../../content/types'
@@ -63,6 +64,7 @@
     working = true
     try {
       await meanings.catch(() => {})
+      await fetchVerses(sections.flatMap(({ verses }) => verses.map(({ id }) => id)))
       await tick()
       await document.fonts.ready // Otherwise the first copy could come out in another typeface.
     } finally {
