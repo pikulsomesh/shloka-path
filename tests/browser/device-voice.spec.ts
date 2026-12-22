@@ -1,3 +1,4 @@
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 import { serveVoice } from './voice-model/index.ts'
 
@@ -5,8 +6,17 @@ let host: Awaited<ReturnType<typeof serveVoice>>
 test.beforeEach(async () => void (host = await serveVoice()))
 test.afterEach(() => host.close())
 
-/** Nobody has recorded this verse. */
-const VERSE = 'gita-12-1'
+const { clips } = JSON.parse(readFileSync(new URL('../../content/audio/clips.json', import.meta.url), 'utf8')) as { clips: { verse: string }[] }
+/** A verse of two lines that has no recorded chanting. More is recorded all the time, so it is looked up. */
+const recorded = new Set(clips.map(({ verse }) => verse))
+const texts = new URL('../../content/texts/', import.meta.url)
+const VERSE = readdirSync(texts).flatMap((text) => {
+  if (!existsSync(new URL(`${text}/text.json`, texts))) return []
+  return readdirSync(new URL(`${text}/`, texts)).filter((name) => /^\d.*\.json$/.test(name)).flatMap((name) => {
+    const { verses = [] } = JSON.parse(readFileSync(new URL(`${text}/${name}`, texts), 'utf8')) as { verses?: { id: string; lines: unknown[] }[] }
+    return verses.filter(({ id, lines }) => lines.length === 2 && !recorded.has(id)).map(({ id }) => id)
+  })
+})[0]!
 
 async function open(page: Page, address: string) {
   await page.addInitScript((voice) => (globalThis.voiceTest = voice), host.voice)

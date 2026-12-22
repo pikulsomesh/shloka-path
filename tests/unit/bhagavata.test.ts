@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { chapterName } from '../../app/books/names'
-import { CHAPTERS, keepStudy, readPage } from '../../tools/books/bhagavata'
+import { CHAPTERS, keepStudy, readCorrections, readPage } from '../../tools/books/bhagavata'
 import { readChapter } from '../../tools/books/format'
 import { addStudy, breakRow, readDraft } from '../../tools/books/study'
 
@@ -37,16 +37,24 @@ test('a chapter of a numbered part is named so that the two numbers stay apart',
 
 const root = new URL('../../content/books/bhagavata/', import.meta.url)
 
-test('a chapter has a meaning for every verse or for none', () => {
-  let ready = 0
+test('every numbered verse has a meaning, and nearly every line has word breaks', () => {
+  let lines = 0
+  let divided = 0
   for (const [b, count] of CHAPTERS.entries())
     for (let c = 1; c <= count; c++) {
       const numbered = readChapter(readFileSync(new URL(`${b + 1}/${c}.txt`, root), 'utf8')).filter(({ number }) => number)
-      const done = numbered.filter(({ meaning }) => meaning).length
-      expect([0, numbered.length], `${b + 1}/${c}`).toContain(done)
-      if (done) ready++
+      expect(numbered.filter(({ meaning }) => !meaning).map(({ number }) => number), `${b + 1}/${c}`).toEqual([])
+      lines += numbered.reduce((sum, verse) => sum + verse.lines.length, 0)
+      divided += numbered.reduce((sum, verse) => sum + Object.keys(verse.breaks ?? {}).length, 0)
     }
-  expect(ready).toBeGreaterThanOrEqual(36)
+  expect(divided / lines).toBeGreaterThan(0.97)
+})
+
+test('a correction is applied to its own line only', () => {
+  const corrections = readCorrections('1/1/2\tdukha\tduḥkha\tclear slip\n11/10/1\tātmanaḥ\t\ta heading\n')
+  expect(corrections.get('1/1/2 dukha')).toBe('duḥkha')
+  expect(corrections.get('11/10/1 ātmanaḥ')).toBe('')
+  expect(() => readCorrections('1/1/2 dukha duḥkha')).toThrow('Not a correction')
 })
 
 test('words get into a chapter only when they join into the printed line', () => {

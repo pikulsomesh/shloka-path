@@ -43,6 +43,23 @@ test('a sitting goes from the verse through the silence to the last bell', async
   expect(await page.evaluate(() => window.heard!.paused)).toBe(false)
 })
 
+test('a sitting goes on when the browser refuses the sound the first time', async ({ page }) => {
+  await page.addInitScript(() => {
+    const play = HTMLMediaElement.prototype.play
+    let refused = false
+    HTMLMediaElement.prototype.play = function () {
+      if (refused) return play.call(this)
+      refused = true
+      queueMicrotask(() => this.dispatchEvent(new Event('error')))
+      return Promise.reject(new DOMException('Refused', 'NotSupportedError'))
+    }
+  })
+  await page.goto('./#/japa/sit')
+  await start(page)
+  await silence(page)
+  await expect.poll(() => time(page)).toBeGreaterThan(0)
+})
+
 test('a sitting can be paused, and closing it stops the sound', async ({ page }) => {
   await page.goto('./#/japa/sit')
   await start(page)

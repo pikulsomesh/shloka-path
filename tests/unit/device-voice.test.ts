@@ -1,3 +1,4 @@
+import { canChant } from '../../app/device-voice/can-chant'
 import { describe, expect, it } from 'vitest'
 import { join, level, melodyOf, piecesOf, plan, RATE, STEPS, trim, unpack, type Bank } from '../../app/device-voice/engine'
 import { chimes, divide, melodyFor, toVoice } from '../../app/device-voice/text'
@@ -123,4 +124,13 @@ describe('the sound', () => {
     expect(short.start).toBe(162)
     expect(short.frames).toBeLessThan(full.frames)
   })
+})
+
+it('the voice leaves out Vedic texts, whichever shelf they stand on, and other languages', () => {
+  for (const id of ['purusha-suktam', 'narayana-suktam', 'medha-suktam', 'sri-rudram', 'isha-upanishad', 'ganapati-atharvashirsha', 'shanti-mantras', 'mantra-pushpam']) {
+    expect(canChant(`book/${id}`, 'sa'), id).toBe(false)
+  }
+  expect(canChant('book/padma-purana', 'sa')).toBe(true)
+  expect(canChant('text/gita', 'sa')).toBe(true)
+  expect(canChant('book/lakshmi-purana', 'or')).toBe(false)
 })

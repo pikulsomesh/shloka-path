@@ -38,8 +38,7 @@ test('a place from another device is still offered after Read is reloaded', asyn
   await expect(offer(page)).toBeVisible()
   await expect(page.locator('#vsn-names-2')).toBeInViewport()
   // The page has saved its own place by now, and the offer must not follow it.
-  await page.mouse.move(100, 400)
-  await page.mouse.wheel(0, 30)
+  await page.evaluate(() => scrollBy(0, 30))
   await expect.poll(() => reading(page)).toMatch(/^vsn-names-[23]$/)
   await page.reload()
   await page.getByRole('button', { name: 'Go there' }).click()

@@ -2321,7 +2321,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "In her own yard a cowherd woman took a ball of butter and covered the eyes of the boy, who was playing with his bracelets, with the palm of her hand: \"Govinda, Dāmodara, Mādhava!\"",
+      "meaning": "In her own yard a cowherd woman took a ball of butter and rubbed the eyes of the boy, who was playing with his bracelets, with the palm of her hand: \"Govinda, Dāmodara, Mādhava!\"",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -6811,26 +6811,18 @@
               "confidence": "high"
             },
             {
-              "form": "kā",
+              "form": "kāpi",
               "parts": [
-                "kā"
-              ],
-              "at": [
-                5
-              ],
-              "meaning": "a certain",
-              "confidence": "high"
-            },
-            {
-              "form": "api",
-              "parts": [
+                "kā",
                 "api"
               ],
               "at": [
                 5
               ],
-              "join": "ā + a becomes ā",
-              "meaning": "one",
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "a certain",
               "confidence": "high"
             },
             {

@@ -21,7 +21,7 @@ async function openFirstLine(page: Page) {
   const answers = words.map(({ id, seen }) => ({ id, seen, verdict: 'approve' as const, at: new Date().toISOString() }))
   await page.evaluate((saved) => localStorage.setItem('shloka-path-review', saved), JSON.stringify(reviewFile(answers)))
   await page.reload()
-  await expect(card(page)).toHaveAttribute('data-item', /\/line$/)
+  await expect(card(page)).toHaveAttribute('data-item', /\/line$/, { timeout: 20_000 }) // It fetches every text first.
 }
 
 async function exported(page: Page) {

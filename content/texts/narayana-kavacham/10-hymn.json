@@ -746,19 +746,19 @@
       "metre": "anushtubh",
       "lines": [
         {
-          "printed": "nārāyaṇamayaṃ varma sannahyedbhaya āgate",
-          "easy": "nārāyaṇa-mayaṃ varma sannahyed-bhaya āgate",
+          "printed": "nārāyaṇaparaṃ varma sannahyedbhaya āgate",
+          "easy": "nārāyaṇa-paraṃ varma sannahyed-bhaya āgate",
           "words": [
             {
-              "form": "nārāyaṇamayam",
+              "form": "nārāyaṇaparam",
               "parts": [
                 "nārāyaṇa",
-                "mayam"
+                "param"
               ],
               "at": [
                 0
               ],
-              "meaning": "made of Nārāyaṇa",
+              "meaning": "devoted to Nārāyaṇa",
               "confidence": "high"
             },
             {
@@ -903,7 +903,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "When danger comes, put on the armour made of Nārāyaṇa: on the feet, the knees, the thighs, the belly, the heart and the chest,",
+      "meaning": "When danger comes, put on the armour devoted to Nārāyaṇa: on the feet, the knees, the thighs, the belly, the heart and the chest,",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -1288,8 +1288,8 @@
           ]
         },
         {
-          "printed": "ṣakāraṃ tu bhruvormadhye ṇakāraṃ śikhayā diśet",
-          "easy": "ṣakāraṃ tu bhruvor-madhye ṇakāraṃ śikhayā diśet",
+          "printed": "ṣakāraṃ tu bhruvormadhye ṇakāraṃ śikhayā nyaset",
+          "easy": "ṣakāraṃ tu bhruvor-madhye ṇakāraṃ śikhayā nyaset",
           "words": [
             {
               "form": "ṣakāram",
@@ -1363,14 +1363,14 @@
               "confidence": "high"
             },
             {
-              "form": "diśet",
+              "form": "nyaset",
               "parts": [
-                "diśet"
+                "nyaset"
               ],
               "at": [
                 5
               ],
-              "meaning": "one should assign",
+              "meaning": "one should place",
               "confidence": "high"
             }
           ]
@@ -3314,8 +3314,8 @@
       "metre": "upajati",
       "lines": [
         {
-          "printed": "dvaipāyano bhagavānaprabodhādbuddhastu pākhaṇḍagaṇapramādāt",
-          "easy": "dvaipā-yano bhagavā-napra-bodhād-buddhastu pākhaṇḍa-gaṇa-pramādāt",
+          "printed": "dvaipāyano bhagavānaprabodhādbuddhastu pāṣaṇḍagaṇapramādāt",
+          "easy": "dvaipā-yano bhagavā-napra-bodhād-buddhastu pāṣaṇḍa-gaṇa-pramādāt",
           "words": [
             {
               "form": "dvaipāyanaḥ",
@@ -3377,9 +3377,9 @@
               "confidence": "high"
             },
             {
-              "form": "pākhaṇḍagaṇapramādāt",
+              "form": "pāṣaṇḍagaṇapramādāt",
               "parts": [
-                "pākhaṇḍa",
+                "pāṣaṇḍa",
                 "gaṇa",
                 "pramādāt"
               ],
@@ -3910,8 +3910,8 @@
       "metre": "upajati",
       "lines": [
         {
-          "printed": "śrīvatsadhāmāpararātra īśaḥ pratyuṣa īśo’sidharo janārdanaḥ",
-          "easy": "śrīvatsa-dhāmā-para-rātra īśaḥ pratyuṣa īśo’si-dharo janār-danaḥ",
+          "printed": "śrīvatsadhāmāpararātra īśaḥ pratyūṣa īśo’sidharo janārdanaḥ",
+          "easy": "śrīvatsa-dhāmā-para-rātra īśaḥ pratyūṣa īśo’si-dharo janār-danaḥ",
           "words": [
             {
               "form": "śrīvatsadhāmā",
@@ -3951,9 +3951,9 @@
               "confidence": "high"
             },
             {
-              "form": "pratyuṣe",
+              "form": "pratyūṣe",
               "parts": [
-                "pratyuṣe"
+                "pratyūṣe"
               ],
               "at": [
                 2
@@ -4379,13 +4379,13 @@
           ]
         },
         {
-          "printed": "kūṣmāṇḍavaināyakayakṣarakṣobhūtagrahāṃścūrṇaya cūrṇayārīn",
-          "easy": "kūṣmāṇḍa-vainā-yaka-yakṣa-rakṣo-bhūta-grahāṃś-cūrṇaya cūrṇa-yārīn",
+          "printed": "kuṣmāṇḍavaināyakayakṣarakṣobhūtagrahāṃścūrṇaya cūrṇayārīn",
+          "easy": "kuṣmāṇḍa-vainā-yaka-yakṣa-rakṣo-bhūta-grahāṃś-cūrṇaya cūrṇa-yārīn",
           "words": [
             {
-              "form": "kūṣmāṇḍavaināyakayakṣarakṣobhūtagrahān",
+              "form": "kuṣmāṇḍavaināyakayakṣarakṣobhūtagrahān",
               "parts": [
-                "kūṣmāṇḍa",
+                "kuṣmāṇḍa",
                 "vaināyaka",
                 "yakṣa",
                 "rakṣaḥ",
@@ -4398,7 +4398,7 @@
               "inside": [
                 "aḥ before bh becomes o"
               ],
-              "meaning": "kūṣmāṇḍas, vaināyakas, yakṣas, demons, ghosts and evil spirits",
+              "meaning": "kuṣmāṇḍas, vaināyakas, yakṣas, demons, ghosts and evil spirits",
               "confidence": "high"
             },
             {
@@ -4443,7 +4443,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Mace, your sparks strike like thunderbolts, and the unconquered Lord loves you. Crush, crush the kūṣmāṇḍas, vaināyakas, yakṣas, demons, ghosts and evil spirits. Grind, grind my enemies to dust.",
+      "meaning": "Mace, your sparks strike like thunderbolts, and the unconquered Lord loves you. Crush, crush the kuṣmāṇḍas, vaināyakas, yakṣas, demons, ghosts and evil spirits. Grind, grind my enemies to dust.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -4918,8 +4918,8 @@
           ]
         },
         {
-          "printed": "sarīsṛpebhyo daṃṣṭribhyo bhūtebhyo’ṃhobhya eva vā",
-          "easy": "sarīsṛ-pebhyo daṃṣṭribhyo bhūte-bhyo’ṃhobhya eva vā",
+          "printed": "sarīsṛpebhyo daṃṣṭribhyo bhūtebhyo’ṃhobhya eva ca",
+          "easy": "sarīsṛ-pebhyo daṃṣṭribhyo bhūte-bhyo’ṃhobhya eva ca",
           "words": [
             {
               "form": "sarīsṛpebhyaḥ",
@@ -4981,14 +4981,14 @@
               "confidence": "high"
             },
             {
-              "form": "vā",
+              "form": "ca",
               "parts": [
-                "vā"
+                "ca"
               ],
               "at": [
                 4
               ],
-              "meaning": "or",
+              "meaning": "and",
               "confidence": "high"
             }
           ]
@@ -5008,8 +5008,8 @@
       "metre": "anushtubh",
       "lines": [
         {
-          "printed": "sarvāṇyetāni bhagavannāmarūpāstrakīrtanāt",
-          "easy": "sarvāṇye-tāni bhagavan-nāma-rūpāstra-kīrtanāt",
+          "printed": "sarvāṇyetāni bhagavannāmarūpānukīrtanāt",
+          "easy": "sarvāṇye-tāni bhagavan-nāma-rūpānu-kīrtanāt",
           "words": [
             {
               "form": "sarvāṇi",
@@ -5035,13 +5035,12 @@
               "confidence": "high"
             },
             {
-              "form": "bhagavannāmarūpāstrakīrtanāt",
+              "form": "bhagavannāmarūpānukīrtanāt",
               "parts": [
                 "bhagavat",
                 "nāma",
                 "rūpa",
-                "astra",
-                "kīrtanāt"
+                "anukīrtanāt"
               ],
               "at": [
                 1
@@ -5050,7 +5049,7 @@
                 "t before n becomes n",
                 "a + a becomes ā"
               ],
-              "meaning": "by singing of the blessed Lord's names, forms and weapons",
+              "meaning": "by singing of the blessed Lord's names and forms",
               "confidence": "high"
             }
           ]
@@ -5135,7 +5134,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "may all these be destroyed at once by singing of the blessed Lord's names, forms and weapons, all that stands against our good.",
+      "meaning": "may all these be destroyed at once by singing of the blessed Lord's names and forms, all that stands against our good.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -5384,7 +5383,7 @@
               "at": [
                 1
               ],
-              "meaning": "the best of his attendants",
+              "meaning": "the attendants who are his ornaments",
               "confidence": "high"
             }
           ]
@@ -5394,7 +5393,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "From every misfortune may Hari's names, forms, mounts and weapons, and the ornaments of his attendants, guard our mind, senses, thoughts and breath.",
+      "meaning": "From every misfortune may Hari's names, forms, mounts and weapons, and the attendants who are his ornaments, guard our mind, senses, thoughts and breath.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -6170,13 +6169,13 @@
           ]
         },
         {
-          "printed": "vijeṣyasyañjasā yena daṃśito’surayūthapān",
-          "easy": "vijeṣya-syañjasā yena daṃśi-to’sura-yūthapān",
+          "printed": "vijeṣyase’ñjasā yena daṃśito’surayūthapān",
+          "easy": "vijeṣya-se’ñjasā yena daṃśi-to’sura-yūthapān",
           "words": [
             {
-              "form": "vijeṣyasi",
+              "form": "vijeṣyase",
               "parts": [
-                "vijeṣyasi"
+                "vijeṣyase"
               ],
               "at": [
                 0
@@ -6192,7 +6191,7 @@
               "at": [
                 0
               ],
-              "join": "i + a becomes ya",
+              "join": "after e, the a falls silent",
               "meaning": "easily",
               "confidence": "high"
             },
@@ -6521,8 +6520,8 @@
           ]
         },
         {
-          "printed": "rājadasyugrahādibhyo vyāghrādibhyaśca karhicit",
-          "easy": "rāja-dasyu-grahā-dibhyo vyāghrā-dibhyaśca karhicit",
+          "printed": "rājadasyugrahādibhyo vyādhyādibhyaśca karhicit",
+          "easy": "rāja-dasyu-grahā-dibhyo vyādhyā-dibhyaśca karhicit",
           "words": [
             {
               "form": "rājadasyugrahādibhyaḥ",
@@ -6542,19 +6541,19 @@
               "confidence": "high"
             },
             {
-              "form": "vyāghrādibhyaḥ",
+              "form": "vyādhyādibhyaḥ",
               "parts": [
-                "vyāghra",
+                "vyādhi",
                 "ādibhyaḥ"
               ],
               "at": [
                 1
               ],
               "inside": [
-                "a + ā becomes ā"
+                "i + ā becomes yā"
               ],
               "join": "aḥ before v becomes o",
-              "meaning": "from tigers and the like",
+              "meaning": "from diseases and the like",
               "confidence": "high"
             },
             {
@@ -6587,7 +6586,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "One who holds this knowledge has no fear from anywhere, not from kings, robbers and evil spirits, nor ever from tigers and the like.",
+      "meaning": "One who holds this knowledge has no fear from anywhere, not from kings, robbers and evil spirits, nor ever from diseases and the like.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -7358,7 +7357,7 @@
           }
         ]
       },
-      "meaning": "Whoever hears this in time and wears it with respect: all beings bow to that person, who is freed from every fear.",
+      "meaning": "Whoever hears this in time, and whoever wears it with respect: all beings bow to that person, who is freed from every fear.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {

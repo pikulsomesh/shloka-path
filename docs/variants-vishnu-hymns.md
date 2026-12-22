@@ -1,6 +1,6 @@
 # Hymns to Viṣṇu, Kṛṣṇa and Rāma: sources and differences
 
-Thirty hymns, added on 22 December 2026. Nobody who teaches Sanskrit has checked them yet.
+Twenty-nine hymns, added on 22 December 2026. Nobody who teaches Sanskrit has checked them yet.
 
 - Every hymn is typed from Sanskrit Wikisource (CC BY-SA 4.0). The numbers below are page revisions: open
   `https://sa.wikisource.org/w/index.php?oldid=NUMBER`.
@@ -41,9 +41,8 @@ Thirty hymns, added on 22 December 2026. Nobody who teaches Sanskrit has checked
 | Raṅganāthāṣṭakam | 32411 |
 | Gajendra Mokṣa (Bhāgavatam 8.3) | 342572 |
 | Gopī Gītā (Bhāgavatam 10.31) | 97350 |
-| Nārāyaṇa Kavacam (Bhāgavatam 6.8) | 92988 |
+| Nārāyaṇa Kavacam (Bhāgavatam 6.8) | 333891 (the page of the chapter) |
 | Nārāyaṇa Stotram | 92985 |
-| Nandakumārāṣṭakam | 32651 |
 | Lakṣmī-Nṛsiṃha Pañcaratnam | 288116 and 288117 (1910) |
 | Govinda Dāmodara Stotram | 322249 |
 
@@ -98,16 +97,13 @@ Thirty hymns, added on 22 December 2026. Nobody who teaches Sanskrit has checked
 | venkatesha-karavalambam-9 | māmuddharāśu; lakṣmīṃ ca | māmuddhāraya; lakṣmīṃśca | The metre, and the sense "lift me up quickly" |
 | venkatesha-karavalambam-10 | satkāñcanābhaparidhānasupaṭṭabandha | "satyāṃca nābha paridhāna supattu bandha" | The source is not a sentence here. Doubtful: please check with a printed book |
 | gopi-gita-4 | gopikā° | gopīkā° | The metre |
-| narayana-kavacham-24, 25, 34, 35 | written with the right nasal | ñ and ṇ mixed up, stray marks | Slips of typing |
-| narayana-kavacham-27 | °bhyo'ṃhobhya eva vā | °bhyo'ṃhobhya vā | "eva" is supplied: the line is two syllables short |
-| nandakumarashtakam-3 | dhūlaṃ | dhulaṃ | The metre |
+| narayana-kavacham-34 | prahāpayan | prahāpaya | "Driving away". The letter n is lost before the next word |
 | govinda-damodara-6 | sārikāṇām | sārikānām | Spelling |
 | govinda-damodara-11 | ātmajaṃ | ātmanaṃ | "Her son". ātmanaṃ is not a form of any word |
 | govinda-damodara-56 | tvidameva | tu idameva | Joined, as the metre needs |
 
 ## Choices about the form
 
-- The refrain of the Nandakumārāṣṭakam is printed once in the source. The app repeats it in every verse, as it is sung.
 - The numbered lines of the Nārāyaṇa Stotram are paired two by two, and its refrain is printed once.
 - The Nāma Rāmāyaṇam has no verse numbers. Its lines are grouped by four, and the refrain closes each book.
 - The introduction to the Rāma Rakṣā (its seer, metre and so on) is prose and is marked with p.
@@ -123,6 +119,9 @@ Who wrote most of these hymns is a matter of tradition. The app says "ascribed t
 ## Left out
 
 - **Sudarśanāṣṭakam**: the only free copy found says that it was taken from sanskritdocuments.org.
+- **Nandakumārāṣṭakam**: the only free copy found (revision 32651) has traces of a machine conversion, such as "हलधर_अनुजं" and
+  "अण्गं", that point to a file of the same site. It was written up first and then taken out. The separate page of the Nārāyaṇa Kavacam
+  (revision 92988) has the same traces, so that hymn now follows the page of the Bhāgavatam chapter.
 - **No free copy found**: Nṛsiṃha Kavacam, Rāma Pañcaratnam, Hayagrīva Stotram, Rādhā Kṛpā Kaṭākṣa, and the hymn from the Brahma Saṃhitā.
 - **By modern authors**: Vāsudevāṣṭakam of Nārāyaṇa Guru, Raghunāthāṣṭakam of Śivadatta Miśra.
 - **Not yet done, though free copies exist**: Mukundamālā, the hymns of Bhīṣma, Jaṭāyu and Brahmā, Gopāla Stotram, Kamalāpatyaṣṭakam,

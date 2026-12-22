@@ -94,8 +94,18 @@ These verses are in the 1899 edition and not in the DCS: 1.24, 1.49, 2.21, 3.16,
 | 9.1 | rahasi | rahaḥ, with the same meaning. The metre, gīti, needs rahasi |
 | 10.13 | na muñca māṃ | The typed words make no sense. The edition gives this as another reading |
 | 11.36 | līlājuṣo | līlāpuṣo. The commentary explains it with juṣati |
-| 12.14 | kāñcīkāntirhatāśā | The typed words are damaged. This fits the metre and the commentary, but it is a guess |
+| 12.14 | kāñcīkāntirhatāśā | The typed words are damaged. The commentary in the same edition gives kāñcī kāntirhatāśā jātā |
 | 12.15 | vimuktaniḥsaha | vimuktiniḥsaha. The commentary explains vimukta |
 | 12.22 | mānasajadhvaja | manasijadhvaja. The line is a beat short with it |
 | 12.28 | dhara na tulāṃ | dhare na tulāṃ. The commentary has na dhara |
 | 12.29 | phalayorlipsāvatorhastayoḥ | The typed words are damaged. This fits the metre and the commentary |
+
+## Other wordings that the 1899 edition names itself
+
+The app keeps the wording that the edition prints and its commentary explains.
+
+| Place | In the app | The other wording |
+| --- | --- | --- |
+| 8.11 | vipolayatu vaḥ śreyāṃsi, explained as vipulīkarotu, "may it make great" | vyapohayatu vo’śreyāṃsi, "may it drive away your ills" |
+| 12.14 | svedamokṣau | svedalolau |
+| 12.14 | kāñcīkāntirhatāśā | kāñcī kāñcidgatāśāṃ, "the belt has gone off somewhere". The typed note is damaged and was read with the help of another copy |

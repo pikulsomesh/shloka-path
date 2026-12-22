@@ -23,6 +23,9 @@ export const versesOf = (choice: readonly string[]): Verse[] => choice.flatMap((
 
 const KEY = 'shloka-path-sitting'
 
+const TRIES = 3
+const TRY_AGAIN_MS = 300
+
 /** What this device keeps. */
 export interface SavedSitting {
   /** The first verse of the choice. */
@@ -52,6 +55,8 @@ export class Sitting {
 
   #audio: HTMLAudioElement
   #seconds = 0
+  /** How often the browser has refused this sound. */
+  #refusals = 0
   /** What the lock screen showed before. */
   #before: MediaMetadata | null = null
   #holdsLockScreen = false
@@ -60,9 +65,7 @@ export class Sitting {
     this.#audio = audio
     audio.addEventListener('timeupdate', () => this.#follow())
     audio.addEventListener('ended', () => this.#follow())
-    audio.addEventListener('error', () => {
-      if (this.state === 'sitting' || this.state === 'paused') this.#end('failed')
-    })
+    audio.addEventListener('error', () => this.#refused())
     // A phone call, unplugged headphones or the lock screen can stop and start the element directly.
     audio.addEventListener('pause', () => {
       if (audio.paused && !audio.ended && this.state === 'sitting') this.#setState('paused')
@@ -114,7 +117,21 @@ export class Sitting {
     else this.#end('over')
   }
 
+  /** Safari at times refuses a sound the first time, although it is already on the device. */
+  #refused(): void {
+    const { src, currentTime } = this.#audio
+    if (this.state !== 'sitting' && this.state !== 'paused') return
+    if (++this.#refusals >= TRIES) return this.#end('failed')
+    setTimeout(() => {
+      if (this.#audio.src !== src || (this.state !== 'sitting' && this.state !== 'paused')) return
+      this.#audio.src = src
+      if (currentTime > 0) this.#audio.currentTime = currentTime
+      if (this.state === 'sitting') this.#play()
+    }, TRY_AGAIN_MS)
+  }
+
   #load(sound: Blob): void {
+    this.#refusals = 0
     const old = this.#audio.src
     this.#audio.src = URL.createObjectURL(sound)
     if (old) URL.revokeObjectURL(old)

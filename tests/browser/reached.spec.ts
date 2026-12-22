@@ -65,6 +65,11 @@ test('the page fits a narrow phone in Odia', async ({ page }) => {
   await page.goto('./#/progress')
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
   await expect(page.getByRole('heading', { level: 1 })).not.toHaveText('How far you have come')
-  await expect(page.locator('section[aria-labelledby=days]')).toContainText('1 ଦିନ, 1 ଡିସେମ୍ବର 2026 ଠାରୁ')
+  // Safari writes Odia dates itself, with the month first. Chrome cannot, and then the app does it.
+  const day = await page.evaluate(() => {
+    const own = Intl.DateTimeFormat.supportedLocalesOf('or-IN').length > 0
+    return own ? new Date(2026, 11, 1).toLocaleDateString('or-IN', { day: 'numeric', month: 'long', year: 'numeric' }) : '1 ଡିସେମ୍ବର 2026'
+  })
+  await expect(page.locator('section[aria-labelledby=days]')).toContainText(`1 ଦିନ, ${day} ଠାରୁ`)
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
