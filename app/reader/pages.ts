@@ -101,7 +101,6 @@ export const textWords: Record<string, string> = {
   'gopi-gita': 'gopika geetam, gopi geet, jayati tedhikam, bhagavatam, krishna',
   'narayana-kavacham': 'narayana kavacha, narayana varma, armour, protection, bhagavatam',
   'narayana-stotram': 'narayana narayana jaya govinda hare, shankara',
-  nandakumarashtakam: 'nanda kumara ashtakam, sundara gopalam ura vanamalam, vallabhacharya',
   'lakshmi-nrisimha-pancharatnam': 'lakshmi narasimha pancharatnam, narasimha, five jewels, shankara',
   'govinda-damodara': 'govinda damodara madhaveti, bilvamangala, draupadi, agre kurunam',
   'padma-purana-6-40': 'saphala, ekadashi story, purana',
