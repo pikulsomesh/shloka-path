@@ -133,6 +133,29 @@ test('turning the tablet keeps the verse even when the browser reports the new s
   await expect(page.locator('#vsn-names-40')).toBeInViewport()
 })
 
+test('a place noted before the browser reports the new size is not taken for where the reader was', async ({ page }) => {
+  await page.addInitScript(() => {
+    let late = false
+    addEventListener('resize', (event) => {
+      if (late || innerWidth !== 1180) return
+      event.stopImmediatePropagation()
+      // A browser without scroll anchoring shows other verses now, and says that it scrolled.
+      scrollBy(0, -1500)
+      setTimeout(() => {
+        late = true
+        dispatchEvent(new Event('resize'))
+      }, 400)
+    })
+  })
+  await open(page, 'read/vsn-names-40', upright[2])
+  await expect.poll(() => page.evaluate(() => history.state?.place?.id)).toBe('vsn-names-40')
+  await page.waitForTimeout(500) // The app holds the verse in place until the page has settled.
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await page.waitForTimeout(1000)
+  expect(await page.evaluate(() => history.state.place.id)).toBe('vsn-names-40')
+  await expect(page.locator('#vsn-names-40')).toBeInViewport()
+})
+
 test('somebody who starts scrolling before the letters have arrived is not taken back to the top', async ({ page }) => {
   await page.route('**/*.woff2', async (route) => {
     await new Promise((done) => setTimeout(done, 1500))
