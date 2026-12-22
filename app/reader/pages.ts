@@ -74,5 +74,11 @@ export const textWords: Record<string, string> = {
   achyutashtakam: 'achyuta ashtakam, achyutam keshavam, krishna, shankara',
   madhurashtakam: 'madhura ashtakam, adharam madhuram, krishna, vallabhacharya, sweetness',
   jagannathashtakam: 'jagannatha ashtakam, jagannath, puri, odisha, krishna, shankara',
+  'aditya-hridayam': 'aditya hrudayam, aditya hridaya, sun, surya, ramayana, agastya, rama',
+  'bhaja-govindam': 'moha mudgara, mohamudgara, shankaracharya, adi shankara, krishna, govinda',
+  'shiva-tandava': 'shiv tandav, tandava stotram, ravana, jatatavi, nataraja',
+  'soundarya-lahari': 'saundarya lahari, wave of beauty, shankaracharya, adi shankara, devi, shakti, sri vidya',
+  'shiva-sahasranama': 'sahasranamam, thousand names of shiva, 1008 names, shiv, mahabharata, upamanyu',
+  'lalita-trishati': 'trishathi, three hundred names of lalita, 300 names, lalitha, devi, hayagriva, agastya, sri vidya',
   'padma-purana-6-40': 'saphala, ekadashi story, purana',
 }

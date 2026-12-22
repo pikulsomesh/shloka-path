@@ -56,6 +56,12 @@ A hyphen inside a word is kept as an "easy to say" break. The job adds breaks on
 - It works out how each word looked before it met the next one, such as `namaḥ` from `namo`.
 - **It does not divide compounds by meaning.** Those words are marked uncertain until someone divides them. A division copied from another text is marked "likely", never "sure".
 
+## Keeping the app quick to open
+
+Every text is part of what the app downloads first. The divided words and the meanings are most of its size, so a text with `"wordsLate": true` in its `text.json` opens without them, and they are fetched as soon as the first page is drawn (`tools/late-words.ts` and `app/lib/late-words.ts`). Set it for every new text, unless its names are numbered.
+
+Code that reads `line.words` or `verse.meaning` in a page is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `loadWords()`.
+
 ## Correcting a text
 
 Before the text is merged, edit your file in `texts/`. If you have already corrected the drafted files by hand, the job leaves them alone.
