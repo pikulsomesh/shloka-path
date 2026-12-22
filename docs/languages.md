@@ -18,6 +18,7 @@ English is the language of the app. A reader can put the menus, buttons, help an
 | `tools/labels/markup.ts` | Finds the English in the markup while the app is built, and has it looked up. A sentence with a link in it is one label: `Read <1>Help</1> first` |
 | `app/lib/labels.ts` | Looks a label up. In a script, write `t('Play')` or `` t`Verse ${n}` `` |
 | `app/lib/dates.ts` | Writes dates. Chrome cannot write them in Odia, so the names of days and months are labels too |
+| `app/books/words.ts` | What a long book says about itself in its `book.json`. Its notes are looked up one sentence at a time, and those that differ only in their numbers share one label. A Sanskrit name without a translation, such as Sṛṣṭi Khaṇḍa, is written in the reader's letters |
 | `tests/unit/labels.test.ts` | Fails on a lost value or link, on letters of another script, and on a warning, an "Unreviewed" label or a line of the Ekadashi guide that has no translation |
 
 To change a screen, write plain English as before. The new words show in English until they are translated:
@@ -39,6 +40,7 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 | Where | Why |
 |---|---|
 | The lessons on sounds, the story behind each text, notes on words, and the notes on the offering forms and prayers | Long texts, which need a careful round of their own. Their buttons and headings are translated |
+| The meanings of the verses in the long books | Many thousands, and still drafts in English |
 | The 1927 commentary | It is a published English book |
 | The pages for checking breaks and audio, and the hidden speech trial | Only for the people who check the app |
 | Names of cities, sources and people | They are names |

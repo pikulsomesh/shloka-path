@@ -1,4 +1,8 @@
 import { afterEach, describe, expect, test } from 'vitest'
+import { globSync, readFileSync } from 'node:fs'
+import { sentencesOf } from '../../app/books/notes'
+import { sayName, sayNote } from '../../app/books/words'
+import type { BookInfo } from '../../content/books.types'
 import { writeTime } from '../../app/lib/dates'
 import { part, t, useLabels } from '../../app/lib/labels'
 import { englishLabels, faultIn, labelsOf, languages } from '../../tools/labels'
@@ -93,4 +97,37 @@ test('dates and times are written in the language of the menus', () => {
   } finally {
     Intl.DateTimeFormat.supportedLocalesOf = known
   }
+})
+
+describe('what a long book says about itself', () => {
+  test('is put together again word for word in English', () => {
+    const texts = ['The source skips the number 45. We could not tell whether a verse is missing.', 'By T. R. Krishnacharya, 1906 to 1910. It has 2,315 chapters.']
+    for (const text of texts) expect(sentencesOf(text).join(' ')).toBe(text)
+    expect(sentencesOf(texts[1]!)).toHaveLength(2)
+  })
+
+  test('has one sentence for notes that differ only in their numbers', () => {
+    show('hi')
+    expect(sayNote('The verse numbers in the source go from 76 to 78, 79 to 81 and 234 to 236, so lines may be missing there.'))
+      .toBe('स्रोत में श्लोक-संख्या 76 से 78, 79 से 81, 234 से 236 पर चली जाती है, इसलिए वहाँ पंक्तियाँ छूटी हो सकती हैं।')
+  })
+
+  test('writes a Sanskrit name in the letters of the language', () => {
+    expect(sayName('Sṛṣṭi Khaṇḍa')).toBe('Sṛṣṭi Khaṇḍa')
+    show('hi')
+    expect(['Sṛṣṭi Khaṇḍa', 'Dohas 11 to 20', 'Book 10', 'Bhagavad Gītā 7'].map(sayName)).toEqual(['सृष्टि खण्ड', 'दोहे 11 से 20', 'स्कंध 10', 'भगवद् गीता 7'])
+    show('or')
+    expect(['Śalya Parva', 'Song 4'].map(sayName)).toEqual(['ଶଲ୍ୟ ପର୍ବ', 'ଗୀତ 4'])
+  })
+
+  test('has no name left in Roman letters', () => {
+    const names = globSync('content/books/*/book.json').flatMap((file) => {
+      const { title, divisions } = JSON.parse(readFileSync(file, 'utf8')) as BookInfo
+      return [title, ...divisions.flatMap((part) => [part.title, ...part.chapters.flatMap((chapter) => [chapter.name, chapter.title, chapter.section])])]
+    })
+    for (const each of languages()) {
+      show(each)
+      expect(names.filter((name) => name && /\p{Script=Latin}/u.test(sayName(name)))).toEqual([])
+    }
+  })
 })
