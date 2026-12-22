@@ -100,6 +100,16 @@ test('the script changes in one step wherever a verse is shown', async ({ page }
   }
 })
 
+test('the top of the page keeps to one row on a phone before our own letters arrive', async ({ page }) => {
+  // One of the widest typefaces a device may show in the meantime.
+  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => document.documentElement.style.setProperty('--verse', "'DejaVu Serif'")))
+  await page.goto('./#/settings')
+  for (const width of [320, 360, 375, 384, 390, 393, 402, 412, 440]) {
+    await page.setViewportSize({ width, height: 660 })
+    expect(await page.getByRole('banner').evaluate((header) => header.getBoundingClientRect().height), `${width}`).toBeLessThan(60)
+  }
+})
+
 test('nothing in Settings moves under a finger while the page finds out what is saved', async ({ page }) => {
   // Where each link and button first appears, and any that later stands somewhere else.
   await page.addInitScript(() => {
