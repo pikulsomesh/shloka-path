@@ -123,6 +123,8 @@ export interface Translations {
 }
 
 export interface Translation extends Meaning {
+  /** Of content/simple/<text id>.json. */
+  simple?: string
   /** The fingerprint of the English that each field was translated from. */
-  of: { [K in keyof Meaning]?: string }
+  of: { [K in keyof Meaning | 'simple']?: string }
 }

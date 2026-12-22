@@ -1,5 +1,7 @@
 /** The keys for someone at a computer. Only keys that write nothing are used, so dictation cannot set them off. */
 
+import { holdInView } from './scroll'
+
 const typing = 'input, select, textarea, [contenteditable]'
 const pressable = `${typing}, button, summary, [role=button]`
 
@@ -33,5 +35,5 @@ export function stepVerse(event: KeyboardEvent): void {
   const verse = step > 0 ? verses.find((each) => top(each) > 4) : verses.findLast((each) => top(each) < -4)
   if (!verse) return
   event.preventDefault()
-  verse.scrollIntoView()
+  void holdInView(verse)
 }

@@ -18,6 +18,7 @@ export function englishOf(text: string): English[] {
   const found: English[] = []
   const words = new Set<string>()
   const extra = readIf<Meanings>(`content/meanings/en/${text}.json`, { verses: {} })
+  const simple = readIf<{ verses: Record<string, string> }>(`content/simple/${text}.json`, { verses: {} }).verses
   const add = (kind: English['kind'], key: string, field: string, sanskrit: string, english?: string) => {
     if (english) found.push({ text, kind, key, field, sanskrit, english })
   }
@@ -34,6 +35,7 @@ export function englishOf(text: string): English[] {
   for (const file of readdirSync(folder).filter((name) => name !== 'text.json' && !name.endsWith('.data.json')).sort()) {
     for (const verse of read<Part>(`${folder}/${file}`).verses) {
       addAll('verses', verse.id, verse.lines.map((line) => line.printed).join(' / '), verse.meaning)
+      add('verses', verse.id, 'simple', verse.lines.map((line) => line.printed).join(' / '), simple[verse.id])
       for (const { name, form, meaning } of verse.lines.flatMap((line) => line.words)) {
         const key = `${form} | ${meaning}`
         if (name || !meaning || words.has(key)) continue

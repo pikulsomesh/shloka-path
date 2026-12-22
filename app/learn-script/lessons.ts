@@ -29,7 +29,7 @@ export const lessons: Lesson[] = [
   lesson(first, 'rama', 'n r m v +ā ḥ', 'Every consonant carries a short a. A sign changes that a into another vowel, and ḥ is a mark after it.'),
   lesson(first, 'kavi', 'a d t k +i', 'A vowel has a letter of its own only when no consonant comes before it. Otherwise it is a sign.'),
   lesson(first, 'guru', 'g p +u +ī', 'Two more signs, for u and the long ī.'),
-  lesson(first, 'shiva', 's h ś y +ū', 'The short and the long u sit in the same place. Look at which way they turn.'),
+  lesson(first, 'shiva', 's h ś y +ū', 'The short and the long u sit in the same place. Look at how their shapes differ.'),
   lesson(first, 'bhuta', 'bh j +ṛ', 'The vowel ṛ is a sign too.'),
   lesson(first, 'narayana', 'ṣ ṇ +o', 'With these you can read Nārāyaṇa.'),
   lesson(first, 'keshava', 'dh l +e', 'With these you can read Keśava and Mādhava.'),

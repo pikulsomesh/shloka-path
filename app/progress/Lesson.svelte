@@ -68,7 +68,9 @@
       if (step !== 'memory') message = 'Try this step once more, as slowly as you like.'
       return
     }
-    message = ''
+    // Only the last step leads back to one that was skipped, so only there does the learner need to be told.
+    const skipped = step === 'memory' && nextStep(progress.done, verse.id)
+    message = skipped ? `Saved. “${names[skipped]}” is still to do.` : ''
     step = steps[steps.indexOf(step) + 1] ?? nextStep(progress.done, verse.id) ?? 'done'
   }
 </script>

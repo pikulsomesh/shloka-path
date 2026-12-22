@@ -6,6 +6,8 @@ export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
   meanings: Object.keys(languages) as Language[],
+  /** How much is said about a meaning. */
+  depth: ['short', 'full', 'simple'],
   second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
@@ -16,7 +18,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -33,9 +35,14 @@ export function readSettings(saved: string | null): Settings {
   return result as Settings
 }
 
+/** Whether this device had choices of its own when the page opened. */
+export let remembered = false
+
 function load(): Settings {
   try {
-    return readSettings(localStorage.getItem(KEY))
+    const saved = localStorage.getItem(KEY)
+    remembered = saved !== null
+    return readSettings(saved)
   } catch {
     return { ...defaults } // Storage is blocked.
   }

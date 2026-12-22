@@ -285,7 +285,8 @@
   h2 { margin-top: 0.5rem; }
   .notes { margin-top: 1rem; color: var(--muted); }
   .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
-  .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+  /* The column may be narrower than the longest word beside a meaning. Safari would widen the page instead. */
+  .choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; min-width: 0; }
   .voices { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
