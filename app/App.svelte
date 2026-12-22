@@ -1,10 +1,12 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Lotus from './lib/Lotus.svelte'
+  import LanguageButton from './lib/LanguageButton.svelte'
+  import ScriptButton from './lib/ScriptButton.svelte'
   import ThemeButton from './lib/ThemeButton.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
   import { fetchVerses } from './lib/chapters'
-  import { book } from './lib/icons'
+  import { book, gear } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, fetchPage, fetchPages, pageAt, pluginPages } from './lib/plugins'
   import { findText, textAt } from './lib/text'
@@ -12,6 +14,7 @@
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
+  import Footer from './pages/Footer.svelte'
   import AccountButton from './sync/AccountButton.svelte'
   import { syncEnabled } from './sync/config'
   import UpdateNotice from './offline/UpdateNotice.svelte'
@@ -23,7 +26,7 @@
   import Today from './pages/Today.svelte'
 
   const links = [
-    { page: 'today', label: 'Today', order: 10, icon: 'M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z' },
+    { page: 'today', label: 'Home', order: 10, icon: 'M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z' },
     { page: 'read', label: 'Read', order: 20, icon: book },
     ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
   ].sort((a, b) => a.order - b.order)
@@ -143,12 +146,6 @@
 {#if !quiet}
   <header>
     <a class="name" href="#/today"><Lotus />Shloka Path</a>
-    <ThemeButton />
-    <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 5.5L10.7 2.9L13.3 2.9L13.5 5.5L15.6 6.3L17.5 4.7L19.3 6.5L17.7 8.4L18.5 10.5L21.1 10.7L21.1 13.3L18.5 13.5L17.7 15.6L19.3 17.5L17.5 19.3L15.6 17.7L13.5 18.5L13.3 21.1L10.7 21.1L10.5 18.5L8.4 17.7L6.5 19.3L4.7 17.5L6.3 15.6L5.5 13.5L2.9 13.3L2.9 10.7L5.5 10.5L6.3 8.4L4.7 6.5L6.5 4.7L8.4 6.3z" /><circle cx="12" cy="12" r="2.75" /></svg>
-      <span>Settings</span>
-    </a>
-    {#if syncEnabled}<AccountButton />{/if}
     <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
@@ -157,6 +154,15 @@
         </a>
       {/each}
     </nav>
+    <div class="tools">
+      <LanguageButton named />
+      <ScriptButton named />
+      <ThemeButton />
+      <a class="settings" href="#/settings" aria-label="Settings" title="Settings" aria-current={route.page === 'settings' ? 'page' : undefined}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={gear} /></svg>
+      </a>
+      {#if syncEnabled}<AccountButton />{/if}
+    </div>
   </header>
 {/if}
 <!-- Always here, so that no release is missed, but out of sight during a full reading or a drive. -->
@@ -174,7 +180,7 @@
   {:else if route.page === 'read'}
     <Read rest={route.rest} />
   {:else if route.page === 'settings'}
-    <Settings />
+    <Settings rest={route.rest} />
   {:else if route.page === 'status'}
     <Status />
   {:else if route.page === 'credits'}
@@ -185,6 +191,7 @@
 </main>
 
 {#if !quiet}
+  <Footer page={route.page} />
   {#each bars.filter(({ hideOn }) => !hideOn.includes(route.page)) as { component: Bar }, i (i)}
     <div class="bar"><Bar /></div>
   {/each}
@@ -203,21 +210,18 @@
     padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
   header a { line-height: 2.75rem; color: var(--muted); }
-  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
-  .name :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
+  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); display: flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
+  .name > :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
   header a[aria-current] { color: var(--accent); }
   nav { display: flex; gap: 0 0.25rem; }
-  nav a { display: flex; align-items: center; gap: 0.4rem; padding: 0 0.7rem; border-radius: 1.4rem; }
+  nav a { display: flex; align-items: center; gap: 0.4rem; padding: 0 0.7rem; border-radius: 1.4rem; white-space: nowrap; }
   nav a[aria-current] { background: var(--accent-wash); }
-  nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-  .settings { order: 1; }
-  .settings svg { display: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-  /* The header has room for the word only on a wide screen. Screen readers still say it. */
-  @media (max-width: 71.99rem) {
-    .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: 0 -0.75rem; }
-    .settings svg { display: block; }
-    .settings span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
-  }
+  nav svg, .settings svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  /* Everything that is not a place to go stands together at the far end. */
+  .tools { display: flex; align-items: center; margin-left: auto; }
+  .tools > :global(.language), .tools > :global(.script) { padding: 0 0.5rem; color: var(--muted); }
+  .tools > :global(.account) { margin-left: 0.5rem; }
+  .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; }
   main {
     max-width: var(--page);
     margin: 0 auto;
@@ -229,21 +233,20 @@
 
   /* On a phone the row keeps room to spare, or it would take a second row, and push the page down, until our own
      letters arrive: the device's letters can be a quarter wider. */
-  @media (max-width: 26.99rem) {
-    header { column-gap: 1rem; padding-inline: 1rem; }
-  }
-  /* On the smallest phones the name needs the room of the flower. */
-  @media (max-width: 23.99rem) {
-    .settings { width: 2.25rem; margin: 0 -0.5rem; }
-    header :global(button.theme) { min-width: 2.25rem; margin: 0 -0.5rem; }
-    .name :global(svg) { display: none; }
-  }
-  @media (max-width: 21.99rem) {
-    header { column-gap: 0.5rem; }
+  @media (max-width: 29.99rem) {
+    header { column-gap: 0.25rem; padding-inline: 1rem; }
     header .name { font-size: 1.1rem; }
+    .name > :global(svg) { display: none; }
+    .tools > :global(.language), .tools > :global(.script) { min-width: 2.4rem; padding: 0; }
+    .tools > :global(button.theme), .settings { width: 2.25rem; min-width: 2.25rem; }
+    .tools > :global(.account) { margin-left: 0.25rem; }
+  }
+  /* The gear gives way first, because Settings is at the foot of every page too. */
+  @media (max-width: 24.99rem) {
+    .settings { display: none; }
   }
   @media print {
-    header, .bar { display: none; }
+    header, .bar, :global(footer.site) { display: none; }
   }
   @media (max-width: 47.99rem) {
     /* Within reach of the thumb. It wraps onto two rows when the letters are very large. */
@@ -272,7 +275,7 @@
     nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
     nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
-    main:not(.quiet) { padding-bottom: calc(6rem + var(--below)); }
+    :global(footer.site) { padding-bottom: calc(5rem + var(--below)); }
     .bar {
       --under: 0px;
       position: fixed;
@@ -282,15 +285,22 @@
   /* On a short screen, such as a phone on its side, the menu scrolls away and leaves the room to the text. */
   @media (max-width: 47.99rem) and (max-height: 24rem) {
     nav { position: static; width: 100%; padding-bottom: 0; }
-    main:not(.quiet) { padding-bottom: 2.5rem; }
+    :global(footer.site) { padding-bottom: 1.5rem; }
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
   /* Keeps everything on one row of a narrow window. The words of the menu are enough there. */
-  @media (min-width: 48rem) and (max-width: 62rem) {
-    header { column-gap: 1rem; }
+  @media (min-width: 48rem) and (max-width: 71.99rem) {
+    header { column-gap: 0.75rem; }
     nav { column-gap: 0; }
     nav a { padding: 0 0.5rem; }
     nav svg { display: none; }
+    .tools :global(.name) { display: none; }
+  }
+  @media (min-width: 48rem) and (max-width: 57.99rem) {
+    .name > :global(svg) { display: none; }
+    .tools > :global(*) { min-width: 2.25rem; }
+    .tools > :global(.language), .tools > :global(.script) { padding: 0; }
+    .settings { width: 2.25rem; }
   }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
      docs/devices/tablets.md says why these widths. */
@@ -300,7 +310,7 @@
     nav svg { display: block; padding: 0; }
     nav a[aria-current] { background: none; font-weight: 600; }
     nav a[aria-current] svg { background: none; }
-    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    :global(footer.site) { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
     .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
     :global(:root) { --menu-foot: calc(3.5rem + 1px + env(safe-area-inset-bottom)); scroll-padding-bottom: calc(var(--menu-foot) + 1rem); }
   }

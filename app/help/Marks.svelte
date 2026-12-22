@@ -47,7 +47,7 @@
       <dd>The end of a line, and the end of a verse. Breathe here.</dd>
     </div>
   </dl>
-  <p><a class="go" href="#/settings">Turn the underlines and shading on or off</a></p>
+  <p><a class="go" href="#/settings/marks">Turn the underlines and shading on or off</a></p>
 </div>
 
 <style>

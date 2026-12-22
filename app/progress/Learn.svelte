@@ -36,7 +36,7 @@
     {#if progress.state === 'unsaved'}
       <p role="alert">This browser is not letting the app save, so your progress will be lost when you close it. A private window can cause this.</p>
     {:else if remind}
-      <p>Browsers can clear saved progress. <a class="go" href="#/settings">Export a copy to keep it safe</a></p>
+      <p>Browsers can clear saved progress. <a class="go" href="#/settings/data">Export a copy to keep it safe</a></p>
     {/if}
   </section>
 {/if}

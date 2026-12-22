@@ -7,18 +7,18 @@ import type { Text } from './text'
  *
  *   export default { pages: [{ route: 'listen', load: () => import('./Listen.svelte'), nav: { label: 'Listen', order: 30 } }] } satisfies Plugin
  *
- * Nothing else has to change. Lower orders come first: Today 10, Read 20, Listen 30, Practise 40,
+ * Nothing else has to change. Lower orders come first: Home 10, Read 20, Listen 30, Practise 40,
  * and nothing more. The menu is full, so link a new page from Settings or from the page it belongs to.
  */
 export interface Plugin {
   pages?: PluginPage[]
-  /** Blocks on the Today screen. They take no props. */
+  /** Blocks on Home, the page at #/today. They take no props. */
   today?: Panel[]
   /** Blocks on the Settings page. They take no props. */
-  settings?: Panel[]
+  settings?: SettingsPanel[]
   /** A small bar above the menu, such as what is playing. It takes no props and shows nothing when it has nothing to say. */
   bar?: Bar
-  /** Choices behind the gear of a reading page and in Settings. They take no props. */
+  /** Choices in the panel of a reading page and in Settings, under "More choices". They take no props. */
   display?: Panel[]
   /** Something in every verse on Read. The page holds more than a hundred verses, so draw little until it is tapped. */
   verse?: VersePanel[]
@@ -79,8 +79,15 @@ export interface PluginPage {
 
 export interface Panel {
   component: Component
-  /** Lowest first. A function can move a block, such as to the top of Today on a certain day. */
+  /** Lowest first. A function can move a block, such as to the top of Home on a certain day. */
   order: number | (() => number)
+}
+
+/** The parts of Settings, besides the choices about reading, which come first. */
+export type SettingsPart = 'sound' | 'device' | 'data'
+
+export interface SettingsPanel extends Panel {
+  part: SettingsPart
 }
 
 export interface Bar {

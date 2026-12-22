@@ -24,7 +24,7 @@
       more: [...linksOn('practise'), { label: 'The names, one by one', about: 'Say each of the thousand names as an offering, at your own pace.', href: '#/offering' }],
     },
     { title: 'Ekadashi', href: '#/ekadashi', about: 'The next dates for your city, and the whole text on one page.', more: linksOn('ekadashi') },
-    { title: 'Settings', href: '#/settings', about: 'Language, script, size of the verses, light or dark, and sync between your devices.', more: [] },
+    { title: 'Settings', href: '#/settings', about: 'Language, script, size of the verses, light or dark, saved audio, and your data.', more: [] },
   ]
 </script>
 

@@ -1,6 +1,5 @@
 <script lang="ts">
   import { tick } from 'svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import { names as vishnu, namesOf } from '../lib/text'
   import { nameSource, type Piece } from '../meanings/sources'
@@ -58,7 +57,7 @@
 </script>
 
 {#if page}<p class="back"><a href={themesPage(textId)}>All themes</a></p>{/if}
-<div class="top"><h1>{title}</h1><ScriptButton /></div>
+<h1>{title}</h1>
 
 {#if page === 'repeats'}
   <p>{same.length} of the names are printed more than once. Open one to see how Śaṅkara’s commentary explains it in each place.</p>
@@ -171,7 +170,6 @@
 {/if}
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
   
   .quiet { color: var(--muted); }

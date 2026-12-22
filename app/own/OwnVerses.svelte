@@ -5,7 +5,6 @@
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import type { PlayerVerse } from '../player/catalog'
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -119,7 +118,6 @@
       {#each reading.notes as note, i (i)}<p class="note">{note}</p>{/each}
       <div class="view">
         <Choice label="View" hideLabel options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} bind:value={view} />
-        <ScriptButton />
       </div>
       {#if view === 'easy'}<MarksKey />{/if}
       {#each reading.verses as own, i (own.verse.id)}

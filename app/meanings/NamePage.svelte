@@ -1,6 +1,5 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings, show } from '../lib/settings.svelte'
   import { namesOf, pageOfName, texts } from '../lib/text'
   import WordEntry from '../reader/WordEntry.svelte'
@@ -17,10 +16,7 @@
 </script>
 
 {#if name && verse && word}
-  <header data-script={settings.script}>
-    <h1 lang="sa">{show(word.form)}</h1>
-    <ScriptButton />
-  </header>
+  <h1 lang="sa" data-script={settings.script}>{show(word.form)}</h1>
   {#if textId !== 'vsn'}<p class="place">{text?.title}</p>{/if}
   <p class="place">Name {name.n} of {names.length}, in <a class="within" href="#/read/{verse.id}/{name.n}">verse {name.verse}</a></p>
   {#key name.n}<WordEntry {word} page />{/key}
@@ -34,7 +30,6 @@
 {/if}
 
 <style>
-  header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   h1 { margin: 0; min-width: 0; overflow-wrap: anywhere; font-family: var(--script); }
   .place { margin: 0.25rem 0 0; }
   .place:has(+ :not(.place)) { margin-bottom: 1rem; }
