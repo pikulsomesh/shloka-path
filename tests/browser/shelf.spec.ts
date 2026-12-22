@@ -12,7 +12,7 @@ test('Read, Listen and Practise each open on all the texts, and a chosen one ope
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
     await expect(shelf(page, 'Thousand names').getByRole('listitem')).toContainText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
-    if (name === 'Listen') await expect(shelf(page, 'Thousand names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*No chanting yet/)
+    if (name === 'Listen') await expect(shelf(page, 'Thousand names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*Ready/)
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
     if (name === 'Listen') await expect(shelf(page, 'Hymns').getByRole('listitem').filter({ hasText: 'Madhurāṣṭakam' })).toContainText('No chanting yet')
     const text = name === 'Listen' ? 'Śrī Pañcāyudha Stotram' : 'Madhurāṣṭakam'

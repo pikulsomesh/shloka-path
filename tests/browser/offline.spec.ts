@@ -312,6 +312,19 @@ test('all the chanting can be saved, and then plays without a connection', async
   await expect(page.locator('.heard')).toHaveCount(1)
 })
 
+test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
+  page.on('dialog', (dialog) => dialog.accept())
+  await page.goto('./#/settings')
+  await page.getByText('Choose by book').click()
+  const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
+  await book.getByRole('button', { name: /^Save/ }).click()
+  await expect(page.getByText('Done. It is saved on this device.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByRole('button', { name: /^Save the rest/ })).toBeVisible()
+  await book.getByRole('button', { name: /^Remove/ }).click()
+  await expect(page.getByText('Saved audio removed.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Save all audio/ })).toBeVisible()
+})
+
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
   test.slow()
   const kept = () =>
