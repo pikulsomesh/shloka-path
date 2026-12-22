@@ -22,7 +22,7 @@ jobs:
               for wait in (0, 5, 15, 30):
                   time.sleep(wait)
                   try:
-                      req = urllib.request.Request(f'https://{site}/w/api.php?' + urllib.parse.urlencode(q), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'})
+                      req = urllib.request.Request(f'https://{site}/w/api.php', data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'})
                       with urllib.request.urlopen(req, timeout=60) as r:
                           data = r.read()
                           if r.headers.get('Content-Encoding') == 'gzip': data = gzip.decompress(data)
