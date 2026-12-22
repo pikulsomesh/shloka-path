@@ -14,8 +14,6 @@ const pages = [
   'festivals',
   'by-heart',
   'by-heart/vsn-names-43',
-  'ekadashi/city',
-  'ekadashi/calendar',
   'my-verses',
   'japa',
   'japa/count',
