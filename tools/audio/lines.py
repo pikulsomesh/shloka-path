@@ -133,7 +133,8 @@ def merge(a):
         new["screen"] = rescreen(new["text"], new["screen"])
         new |= {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
         old = index.get(new["id"])
-        rank = lambda c: (c["screen"]["result"] == "pass", c["screen"]["score"])  # noqa: E731
+        # A clip whose oṃ is still to be judged by om.py comes before one with other mistakes or without the oṃ.
+        rank = lambda c: (c["screen"]["result"] == "pass", c["screen"]["problems"] == ["om"] and "om" not in c["screen"], c["screen"]["score"])  # noqa: E731
         if old and old["text"] == new["text"] and rank(old) >= rank(new):
             continue
         index[new["id"]] = new
