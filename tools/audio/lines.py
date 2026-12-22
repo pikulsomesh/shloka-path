@@ -136,8 +136,8 @@ def manifest(a):
             clips.append({k: entry[k] for k in FIELDS})
     write(os.path.join(CONTENT, "audio", "clips.json"), {"clips": clips})
     names = [c["id"] + ".mp3" for c in clips]
-    pieces = read(os.path.join(CONTENT, "audio", "comparisons.json"), {"comparisons": []})
-    names += [os.path.basename(o["src"]) for c in pieces["comparisons"] for o in c["options"]]
+    words = read(os.path.join(CONTENT, "audio", "words.json"), {"words": []})["words"]
+    names += [os.path.basename(w["src"]) for w in words]
     with zipfile.ZipFile(a.zip, "w") as z:  # MP3s are already compressed
         z.write(a.index, "index.json")
         for name in names:

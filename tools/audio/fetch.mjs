@@ -23,8 +23,8 @@ async function read(path, otherwise) {
 }
 
 /** Every clip the app may ask for, with the checksum it must have. */
-export function wanted(clips, comparisons) {
-  const all = [...(clips.clips ?? []), ...(comparisons.comparisons ?? []).flatMap((c) => c.options)]
+export function wanted(clips, words) {
+  const all = [...(clips.clips ?? []), ...(words.words ?? [])]
   return all.map(({ src, sha256 }) => {
     if (!/^audio\/[a-z0-9-]+\.mp3$/.test(src)) throw new Error(`Unexpected clip path: ${src}`)
     if (!/^[0-9a-f]{64}$/.test(sha256)) throw new Error(`No checksum for ${src}`)
@@ -63,7 +63,7 @@ export async function place(files, clips, folder, get = download) {
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { files } = await read('content/audio/release.json', { files: [] })
   if (files.length) {
-    const clips = wanted(await read('content/audio/clips.json', {}), await read('content/audio/comparisons.json', {}))
+    const clips = wanted(await read('content/audio/clips.json', {}), await read('content/audio/words.json', {}))
     await place(files, clips, process.argv[2] ?? 'dist/audio')
     console.log(`${clips.length} clips in place`)
   } else {

@@ -17,12 +17,12 @@ function zipped() {
   return readFileSync(join(folder, 'clips-1.zip'))
 }
 
-test('lists chanting clips and comparison pieces', () => {
+test('lists chanting clips and single words', () => {
   const found = wanted(
     { clips: [{ src: 'audio/vsn-names-1-1.mp3', sha256 }] },
-    { comparisons: [{ options: [{ src: 'audio/piece-001-ninada.mp3', sha256 }] }] },
+    { words: [{ src: 'audio/word-vsn-names-1-1-2.mp3', sha256 }] },
   )
-  expect(found.map((f) => f.file)).toEqual(['vsn-names-1-1.mp3', 'piece-001-ninada.mp3'])
+  expect(found.map((f) => f.file)).toEqual(['vsn-names-1-1.mp3', 'word-vsn-names-1-1-2.mp3'])
   expect(wanted({}, {})).toEqual([])
 })
 
