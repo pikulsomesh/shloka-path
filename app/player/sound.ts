@@ -145,12 +145,13 @@ function soften(piece: Float32Array, rate = SAMPLE_RATE): Float32Array {
   return piece
 }
 
-export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
-  const buffer = new ArrayBuffer(44 + samples.length * 2)
+/** The start of a sound file that holds this many samples. */
+function wavHeader(length: number, rate: number): ArrayBuffer {
+  const buffer = new ArrayBuffer(44)
   const view = new DataView(buffer)
   const text = (at: number, value: string) => [...value].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)))
   text(0, 'RIFF')
-  view.setUint32(4, 36 + samples.length * 2, true)
+  view.setUint32(4, 36 + length * 2, true)
   text(8, 'WAVEfmt ')
   view.setUint32(16, 16, true)
   view.setUint16(20, 1, true)
@@ -160,11 +161,19 @@ export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffe
   view.setUint16(32, 2, true)
   view.setUint16(34, 16, true)
   text(36, 'data')
-  view.setUint32(40, samples.length * 2, true)
-  const out = new Int16Array(buffer, 44)
-  for (let i = 0; i < samples.length; i++) out[i] = Math.max(-1, Math.min(1, samples[i]!)) * 32767
+  view.setUint32(40, length * 2, true)
   return buffer
 }
+
+function toPcm(samples: Float32Array): Int16Array<ArrayBuffer> {
+  const out = new Int16Array(samples.length)
+  for (let i = 0; i < samples.length; i++) out[i] = Math.max(-1, Math.min(1, samples[i]!)) * 32767
+  return out
+}
+
+/** One sound file from pieces that follow each other without a gap. */
+export const wavOf = (pieces: Int16Array<ArrayBuffer>[], rate = SAMPLE_RATE): Blob =>
+  new Blob([wavHeader(pieces.reduce((sum, { length }) => sum + length, 0), rate), ...pieces], { type: 'audio/wav' })
 
 /** Soft notes, one for each syllable. They stand in for chanting that has not been made and cannot be mistaken for it. */
 export function placeholderTones(syllables: number, rate = SAMPLE_RATE): Float32Array {
@@ -212,13 +221,22 @@ async function lineSamples({ source }: PlayerLine): Promise<Float32Array> {
   return decoded.getChannelData(0)
 }
 
+/** Where one verse lies in a track that holds several. */
+export interface Span {
+  /** Counted from the first verse that was asked for. */
+  index: number
+  start: number
+  end: number
+}
+
 export interface Track {
   url: string
   cues: Cue[]
+  /** Only in a track of several verses. A verse that could not be loaded has none. */
+  spans?: Span[]
 }
 
-/** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
-export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
+async function render(item: PlayerItem, pause: PauseMode): Promise<{ samples: Float32Array; cues: Cue[] }> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
     item.lines.map(({ line, words, half }, index) => {
@@ -238,9 +256,60 @@ export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Tra
     const piece = cue.part ? soften(sound.slice(from, from + Math.round((cue.end - cue.start) * SAMPLE_RATE))) : sound
     samples.set(piece, Math.round(cue.start * SAMPLE_RATE))
   }
-  return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
+  return { samples, cues }
+}
+
+/** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
+export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
+  const { samples, cues } = await render(item, pause)
+  return { url: URL.createObjectURL(wavOf([toPcm(samples)])), cues }
+}
+
+/** Verses made at the same time. More would hold too much unpacked sound in memory. */
+const TOGETHER = 4
+/** Stop trying when this many verses failed and none was loaded. */
+const HOPELESS = 3
+
+/** Lays rendered verses end to end, each with its own place and its cues on the shared clock. */
+export function joinVerses(verses: { index: number; length: number; cues: Cue[] }[]): { cues: Cue[]; spans: Span[] } {
+  let samples = 0
+  const cues: Cue[] = []
+  const spans = verses.map(({ index, length, cues: own }) => {
+    // Counted in samples, so that the words of the last verse are as exact as those of the first.
+    const start = samples / SAMPLE_RATE
+    samples += length
+    for (const cue of own) {
+      cues.push({ ...cue, start: cue.start + start, end: cue.end + start, ...(cue.words && { words: cue.words.map((time) => time + start) }) })
+    }
+    return { index, start, end: samples / SAMPLE_RATE }
+  })
+  return { cues, spans }
+}
+
+/** Makes one track from several verses, leaving out those that cannot be loaded. It fails when none can. */
+export async function makeLongTrack(items: PlayerItem[], pause: PauseMode): Promise<Track> {
+  const made: { index: number; length: number; cues: Cue[]; pcm: Int16Array<ArrayBuffer> }[] = []
+  let next = 0
+  let failed = 0
+  let reason: unknown
+  const work = async () => {
+    while (next < items.length && !(failed >= HOPELESS && made.length === 0)) {
+      const index = next++
+      try {
+        const { samples, cues } = await render(items[index]!, pause)
+        made.push({ index, length: samples.length, cues, pcm: toPcm(samples) })
+      } catch (error) {
+        failed++
+        reason = error
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: TOGETHER }, work))
+  if (made.length === 0) throw reason
+  made.sort((a, b) => a.index - b.index)
+  return { url: URL.createObjectURL(wavOf(made.map(({ pcm }) => pcm))), ...joinVerses(made) }
 }
 
 /** Ten seconds of nothing. It keeps the phone's sound going while a verse is still loading. */
 export const makeSilence = () =>
-  URL.createObjectURL(new Blob([encodeWav(new Float32Array(80000), 8000)], { type: 'audio/wav' }))
+  URL.createObjectURL(wavOf([new Int16Array(80000)], 8000))

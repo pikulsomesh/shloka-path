@@ -1,6 +1,7 @@
 import type { PlayerItem } from './catalog'
 import { chanting } from '../lib/chanting.svelte'
-import { cueAt, makeSilence, makeTrack, wordAt, type Cue, type PauseMode, type Track } from './sound'
+import { thisDevice } from '../lib/this-device.svelte'
+import { cueAt, makeLongTrack, makeSilence, makeTrack, playingSeconds, wordAt, type Cue, type PauseMode, type Span, type Track } from './sound'
 
 export type PlayerState = 'idle' | 'playing' | 'paused' | 'finished' | 'failed' | 'asleep'
 
@@ -16,6 +17,9 @@ export interface PlayerOptions {
 interface Upcoming {
   promise: Promise<Track>
   track?: Track
+  /** Index of the last verse that was asked for. */
+  last: number
+  pause: PauseMode
 }
 
 /** Stop when this many verses in a row cannot be loaded. */
@@ -24,9 +28,21 @@ const GIVE_UP_AFTER = 3
 const TRIES = 3
 const TRY_AGAIN_MS = 300
 
+/** About how much one track holds on an iPhone or iPad, in seconds. Five minutes take about 14 MB and load in a few seconds. */
+const LONG = 300
+/** How long before the end of a verse the player acts, in seconds. Every verse ends in at least 1.2 seconds of silence. */
+const BEFORE_END = 0.5
+
+/** iPhones and iPads. A choice in Settings counts, so that a wrong guess can be corrected. */
+export const onApple = () => thisDevice.now.system === 'iphone' || thisDevice.now.system === 'ipad'
+
 /**
  * Plays a list of verses through one ordinary audio element, which phones allow to continue with the screen locked.
  * The element is never left empty between verses: a phone may suspend a page that has gone quiet.
+ *
+ * On an iPhone or iPad one track holds several verses, and it never plays to its end. When a sound ends there while the
+ * screen is off, iOS may close the app's sound, and only opening the app starts it again (webkit.org/b/261858). So
+ * repeating, starting again and changing tracks all happen in the silence just before the end.
  */
 export class Player {
   state = $state<PlayerState>('idle')
@@ -49,6 +65,11 @@ export class Player {
   private tracks = new Map<number, Upcoming>()
   /** The track in the audio element. Its address must stay valid until another takes its place. */
   private current: Track | undefined
+  /** Index of the last verse in the current track, and whether that track is no longer the right one to go on with. */
+  private last = 0
+  private stale = false
+  /** Where the sound was when it was last looked at. */
+  private before = 0
   private failures = 0
   /** How often the browser has refused the current track. */
   private refusals = 0
@@ -62,6 +83,8 @@ export class Player {
   constructor(
     audio: HTMLAudioElement = new Audio(),
     private make: (item: PlayerItem, pause: PauseMode) => Promise<Track> = makeTrack,
+    private makeLong: (items: PlayerItem[], pause: PauseMode) => Promise<Track> = makeLongTrack,
+    private long: () => boolean = onApple,
   ) {
     this.audio = audio
     audio.preload = 'auto'
@@ -75,6 +98,8 @@ export class Player {
     audio.addEventListener('play', () => {
       if (!audio.paused && this.state === 'paused') this.setState('playing')
     })
+    // iOS forgets what the lock screen should do if it is told before any sound has begun, and shows other buttons.
+    audio.addEventListener('playing', () => this.long() && this.connectLockScreen())
     this.connectLockScreen()
     chanting.playFrom = (line, word) => {
       const index = this.item?.verse.lines.findIndex((own) => own === line) ?? -1
@@ -96,6 +121,7 @@ export class Player {
    */
   start(items: PlayerItem[], index = 0, onplace?: (item: PlayerItem | undefined) => void): void {
     this.clearTracks()
+    this.stale = true
     this.items = items.filter((item) => item.lines.length > 0)
     this.onplace = onplace
     this.skipped = []
@@ -131,7 +157,7 @@ export class Player {
   /** Goes back to the start of this verse, or to the one before if this one has only just begun. */
   previous(): void {
     if (!this.active) return
-    const justBegun = this.round === 1 && this.audio.currentTime < 3
+    const justBegun = this.round === 1 && this.audio.currentTime - (this.span?.start ?? 0) < 3
     this.open(justBegun ? Math.max(0, this.index - 1) : this.index)
   }
 
@@ -167,6 +193,7 @@ export class Player {
     this.setSpeed()
     if (pauseChanged && this.active) {
       this.clearTracks()
+      this.stale = this.current?.spans !== undefined
       if (!this.loading) this.prepareAhead()
     }
   }
@@ -182,47 +209,125 @@ export class Player {
     this.setState('playing')
     this.describe()
     this.onplace?.(this.items[index])
+    const span = this.stale ? undefined : this.spanOf(index)
+    if (span) {
+      this.loading = false
+      this.moveTo(span.start)
+      return this.playElement()
+    }
     const upcoming = this.upcoming(index)
-    if (upcoming.track) return this.begin(upcoming.track)
+    if (upcoming.track) return this.begin(upcoming.track, upcoming)
     this.loading = true
     this.replaceCurrent(undefined)
     this.audio.loop = true
     this.audio.src = this.silence ??= makeSilence()
     this.playElement()
     upcoming.promise.then(
-      (track) => request === this.request && this.begin(track),
+      (track) => request === this.request && this.begin(track, upcoming),
       () => request === this.request && this.passOver(),
     )
   }
 
-  private begin(track: Track): void {
+  private begin(track: Track, { last, pause }: Upcoming): void {
     this.failures = 0
     this.refusals = 0
     this.loading = false
-    this.audio.loop = false
+    this.stale = track.spans !== undefined && pause !== this.options.pause
+    this.last = last
+    // A long track is left before its end. If the phone was too slow for that, it starts over instead of ending.
+    this.audio.loop = track.spans !== undefined
     this.audio.src = track.url
     this.replaceCurrent(track)
-    this.show(track.cues[0], 0)
+    if (track.spans) {
+      this.noteMissing(track.spans)
+      const span = this.span ?? track.spans.find(({ index }) => index > this.index)
+      if (!span) return this.advance()
+      if (span.index !== this.index) this.enter(span.index)
+      this.moveTo(span.start)
+    } else this.show(track.cues[0], 0)
     this.seek(track)
     this.setSpeed()
     if (this.state === 'playing') this.playElement()
     this.prepareAhead()
   }
 
+  /** Where the current verse lies in a track of several. */
+  private get span(): Span | undefined {
+    return this.spanOf(this.index)
+  }
+
+  private spanOf(index: number): Span | undefined {
+    return this.current?.spans?.find((span) => span.index === index)
+  }
+
+  /** The verse after this one, passing over any that are missing from the current track. */
+  private get following(): number {
+    if (!this.current?.spans || this.stale) return this.index + 1
+    return this.current.spans.find(({ index }) => index > this.index)?.index ?? this.last + 1
+  }
+
+  /** Another verse of the current track has begun. */
+  private enter(index: number): void {
+    this.index = index
+    this.round = 1
+    const { verse, lines } = this.items[index]!
+    chanting.lines = lines.map(({ line }) => verse.lines[line]!)
+    this.describe()
+    this.onplace?.(this.items[index])
+  }
+
+  private moveTo(time: number): void {
+    this.audio.currentTime = time
+    this.before = time
+    this.show(cueAt(this.current!.cues, time), time)
+  }
+
+  /** Says which verses of a long track could not be loaded. */
+  private noteMissing(spans: Span[]): void {
+    const missing = this.items.slice(this.index, this.last + 1).filter((_, step) => !spans.some(({ index }) => index === this.index + step))
+    const labels = missing.map(({ verse }) => verse.label).filter((label) => !this.skipped.includes(label))
+    if (labels.length) this.skipped = [...this.skipped, ...labels]
+  }
+
   private ended(): void {
     if (!this.current || this.state !== 'playing') return
     if (this.sleepAt !== undefined && Date.now() >= this.sleepAt) {
-      this.onplace?.(this.items[this.index + 1])
+      this.onplace?.(this.items[this.following])
       this.finish('asleep')
     } else if (this.round < this.options.repeats) {
       this.round++
-      this.audio.currentTime = 0
+      this.moveTo(this.span?.start ?? 0)
       this.playElement()
     } else this.advance()
   }
 
+  /** Keeps to the right verse in a track of several. True when it moved the sound, so that there is nothing to show yet. */
+  private keepPlace(time: number): boolean {
+    const { span, before } = this
+    const spans = this.current?.spans
+    if (!spans || !span) return false
+    this.before = time
+    if (this.state === 'playing') {
+      const final = span === spans.at(-1)
+      // The sound started over before anyone noticed that its end was near.
+      const wrapped = final && before > span.end - 2 && time < 2
+      const over = wrapped || (time >= span.end - BEFORE_END && time < span.end + 1)
+      const asleep = this.sleepAt !== undefined && Date.now() >= this.sleepAt
+      if (over && (final || asleep || this.stale || this.round < this.options.repeats)) {
+        this.ended()
+        return true
+      }
+    }
+    if (time < span.start || time >= span.end) {
+      const heard = spans.find(({ end }) => time < end)
+      if (heard && heard !== span) this.enter(heard.index)
+    }
+    return false
+  }
+
   private advance(): void {
-    if (this.index + 1 < this.items.length) this.open(this.index + 1)
+    const next = this.following
+    if (next < this.items.length) this.open(next)
     else if (this.options.loop) this.open(0)
     else {
       this.onplace?.(undefined)
@@ -246,6 +351,7 @@ export class Player {
   }
 
   private passOver(): void {
+    this.stale = true
     const label = this.item?.verse.label
     if (label && !this.skipped.includes(label)) this.skipped = [...this.skipped, label]
     // Forget the failed attempt, so that coming back to this verse tries again.
@@ -267,6 +373,7 @@ export class Player {
   private follow(): void {
     if (!this.current || this.loading || !this.active) return
     const time = this.audio.currentTime
+    if (this.keepPlace(time)) return
     this.show(cueAt(this.current.cues, time), time)
   }
 
@@ -281,7 +388,8 @@ export class Player {
     const { startAt } = this
     this.startAt = undefined
     if (!startAt) return
-    const sung = track.cues.filter(({ kind, line }) => kind === 'line' && line === startAt.line)
+    const { start: from, end: to } = this.span ?? { start: 0, end: Infinity }
+    const sung = track.cues.filter(({ kind, line, start }) => kind === 'line' && line === startAt.line && start >= from && start < to)
     // Learning by ear also sings half a line, which may not hold this word.
     const cue = sung.find(({ start, end, words }) => {
       const time = words?.[startAt.word] ?? start
@@ -291,6 +399,7 @@ export class Player {
     // The first word starts with its line, so that its opening sound is never cut.
     const time = (startAt.word > 0 && cue.words?.[startAt.word]) || cue.start
     this.audio.currentTime = time
+    this.before = time
     this.show(cue, time)
   }
 
@@ -307,12 +416,33 @@ export class Player {
   }
 
   private upcoming(index: number): Upcoming {
-    const known = this.tracks.get(index)
-    if (known) return known
-    const made: Upcoming = { promise: this.make(this.items[index]!, this.options.pause) }
+    for (const [first, known] of this.tracks) {
+      const holds = known.track?.spans?.some((span) => span.index === index) ?? (first <= index && index <= known.last)
+      if (first === index || holds) return known
+    }
+    const last = this.long() ? this.lastTogether(index) : index
+    const promise = this.long() ? this.makeSeveral(index, last) : this.make(this.items[index]!, this.options.pause)
+    const made: Upcoming = { promise, last, pause: this.options.pause }
     made.promise.then((track) => (made.track = track), () => {})
     this.tracks.set(index, made)
     return made
+  }
+
+  private async makeSeveral(first: number, last: number): Promise<Track> {
+    const track = await this.makeLong(this.items.slice(first, last + 1), this.options.pause)
+    return { ...track, spans: track.spans?.map((span) => ({ ...span, index: span.index + first })) }
+  }
+
+  /** The last verse of a long track that begins with this one. */
+  private lastTogether(first: number): number {
+    const { pause } = this.options
+    let seconds = 0
+    let last = first
+    for (; last < this.items.length; last++) {
+      seconds += playingSeconds([this.items[last]!], { pause, repeats: 1, speed: 1 }) ?? 15
+      if (seconds > LONG) break
+    }
+    return Math.max(first, last - 1)
   }
 
   private replaceCurrent(track: Track | undefined): void {
@@ -322,10 +452,14 @@ export class Player {
     if (old && old !== track && !stillListed) URL.revokeObjectURL(old.url)
   }
 
-  /** Keeps the next two verses ready and lets go of the rest. */
+  /** Keeps the next two verses ready, or the next long track, and lets go of the rest. */
   private prepareAhead(): void {
     const keep: number[] = []
-    for (let step = 1; step <= 2; step++) {
+    if (this.current?.spans) {
+      const next = this.stale ? this.index + 1 : this.last + 1
+      if (next < this.items.length) keep.push(next)
+      else if (this.options.loop && (this.stale || !this.spanOf(0))) keep.push(0)
+    } else for (let step = 1; step <= 2; step++) {
       const next = this.index + step
       if (next < this.items.length) keep.push(next)
       else if (this.options.loop) keep.push(next % this.items.length)
@@ -390,6 +524,9 @@ export class Player {
       ['stop', () => this.stop()], // A key of its own on many Windows keyboards.
     ]
     for (const [action, handler] of actions) navigator.mediaSession.setActionHandler(action, handler)
+    if (!this.long()) return
+    // Otherwise iOS may show skipping by ten seconds in place of the next and previous verse.
+    for (const action of ['seekbackward', 'seekforward'] as const) navigator.mediaSession.setActionHandler(action, null)
   }
 }
 

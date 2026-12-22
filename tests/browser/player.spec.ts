@@ -211,12 +211,12 @@ test('learning by ear asks for each half line twice, then the lines together, al
   await openChoices(page)
   await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
   await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
-  // Notes when the chanting itself is heard, not the silence that plays while it is made ready.
+  // Notes when the chanting itself is heard, not the ten seconds of silence that play while it is made ready.
   await page.evaluate(() => {
     const play = HTMLMediaElement.prototype.play
     HTMLMediaElement.prototype.play = function () {
       Object.assign(window, { sound: this })
-      if (!this.loop) this.addEventListener('timeupdate', () => { if (this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
+      this.addEventListener('timeupdate', () => { if (this.duration !== 10 && this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
       return play.call(this)
     }
   })
@@ -240,4 +240,36 @@ test('learning by ear asks for each half line twice, then the lines together, al
   await page.goto('./#/drive')
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText(/learning by ear/i)).toBeVisible()
+})
+
+test('on an iPhone ten verses share one sound that never ends, and the words still light up', async ({ page }) => {
+  test.setTimeout(90_000)
+  await page.addInitScript(() => {
+    localStorage.setItem('shloka-path-device', 'iphone')
+    const seen = { sources: [] as string[], ends: 0 }
+    Object.assign(window, { seen })
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      if (!seen.sources.length) this.addEventListener('ended', () => seen.ends++)
+      if (seen.sources.at(-1) !== this.src) seen.sources.push(this.src)
+      return play.call(this)
+    }
+  })
+  await hurry(page)
+  await chooseTen(page)
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('1 of 10')
+  await expect(page.locator('.heard')).toBeVisible()
+  await expect(place(page)).toHaveText('3 of 10', { timeout: 30_000 })
+  // The word on the page belongs to the verse on the page.
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await page.getByTitle('Play from here').nth(2).click()
+  await expect(place(page)).toHaveText('3 of 10')
+  await expect(page.getByRole('region', { name: 'Now playing' }).locator('.heard')).toBeVisible()
+  await expect(place(page)).toHaveText('10 of 10', { timeout: 60_000 })
+  await expect(page.getByText('Finished.')).toBeVisible({ timeout: 20_000 })
+  const seen = await page.evaluate(() => (window as unknown as { seen: { sources: string[]; ends: number } }).seen)
+  // Silence while it loads, then the one long sound.
+  expect(seen.sources).toHaveLength(2)
+  expect(seen.ends).toBe(0)
 })
