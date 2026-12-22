@@ -147,3 +147,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Opening the installed app again on a computer brings its window forward | A second window would stop the sound and lose the place |
 | 2026-12-22 | Listen does not offer Drive mode to someone with a mouse and a wide window. Its address still works | Nobody drives with a laptop |
 | 2026-12-22 | Search reads every script the app can show, and puts the text being read first. Tamil is matched by rows of sounds, because it has one letter for k, kh, g and gh | Several texts number their verses from 1, so a bare number has to mean the open one |
+| 2026-12-22 | Each kind of device gets its own setup for the listening model, and devices with 2 GB of memory or less are told "not on this device" | A failed 200 MB download is worse than a clear no. The rules and what is still unmeasured are in `docs/devices/speech.md` |
