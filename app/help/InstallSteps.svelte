@@ -3,10 +3,9 @@
   import { guideFor, systemNames, usualBrowser } from './guides'
   import { install } from './install.svelte'
 
-  const { device } = install
   let other = $state<System | ''>('')
 
-  const guide = $derived(guideFor(other ? { system: other, browser: usualBrowser[other], insideApp: false } : device))
+  const guide = $derived(guideFor(other ? { system: other, browser: usualBrowser[other], insideApp: false } : install.device))
   const own = $derived(other === '')
 </script>
 
