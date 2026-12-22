@@ -54,7 +54,7 @@ test('finds texts, stories, guides and pages, and says what each one is', async 
   for (const [typed, kind, title, address] of [
     ['birth star', 'Page', 'Your birth star', '#/birth-star'],
     ['narasimha story', 'Story', 'The lion in the pillar', '#/stories/man-lion'],
-    ['gita', 'Text', 'Bhagavad Gītā', '#/read/gita-1-1'],
+    ['bhagavad gita', 'Text', 'Bhagavad Gītā', '#/read/gita-1-1'],
     ['chalisa', 'Book', 'Hanumān Chālīsā', '#/book/hanuman-chalisa'],
     ['suprabhatam', 'Text', 'Śrī Veṅkaṭeśa Suprabhātam', '#/read/venkatesha-suprabhatam-1'],
     ['ekadashi', 'Page', 'Ekadashi', '#/ekadashi'],

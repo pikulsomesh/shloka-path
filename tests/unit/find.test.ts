@@ -59,6 +59,13 @@ describe('also in the list', () => {
   ])('%s', (query, href) => expect(results(query).slice(0, 5)).toContain(href))
 })
 
+test('what bears the name comes before what is only about it', () => {
+  const hanuman = results('hanuman')
+  expect(hanuman.indexOf('#/book/hanuman-chalisa')).toBeLessThan(hanuman.indexOf('#/book/ramayana'))
+  const krishna = results('krishna')
+  expect(krishna.indexOf('#/read/krishnashtakam-1')).toBeLessThan(krishna.indexOf('#/read/bhaja-govindam-1'))
+})
+
 test('a text and a number go to the verse', () => {
   expect(results('vsn 43')[0]).toBe('vsn-names-43')
   expect(results('gita 12.5')).toContain('gita-12-5')

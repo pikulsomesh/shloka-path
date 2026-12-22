@@ -123,7 +123,8 @@ const WEAK = 4
 function rankPlace({ place, titles, phrases, of, kind, about, body }: Entry, typed: Typed[], joined: string): Scored<PlaceHit> | null {
   const hit = (score: number, quote?: string): Scored<PlaceHit> => ({ hit: { kind: 'place', place, ...(quote && { quote }) }, score })
   if (titles.some((title) => isWhole(title, typed))) return hit(1.5)
-  if (phrases.some((phrase) => isWhole(phrase, typed))) return hit(1.6)
+  // What bears the name comes before what is only about it: a hymn to Hanumān before the Rāmāyaṇa.
+  if (phrases.some((phrase) => isWhole(phrase, typed))) return hit(typed.every((word) => titles.some((title) => has(title, word))) ? 1.6 : 1.7)
   // Written as one word: vishnusahasranama.
   if (joined.length > 6 && [...place.titles, ...place.words].some((title) => looseKey(title).includes(joined))) return hit(2.2)
 

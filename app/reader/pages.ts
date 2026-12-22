@@ -70,7 +70,7 @@ export const bookWords: Record<string, string> = {
   'ramcharitmanas/sundara': 'sundara kanda, sundar kand, sunderkand, sundarkand path, hanuman, lanka, ramcharitmanas, tulsidas, awadhi, hindi',
   'ramayana/5': 'sundarakanda, sundara kand, sundar kand, hanuman, lanka, ramayana, ramayan, valmiki',
   ramcharitmanas: 'ramcharitamanas, ramacharitamanasa, ramayan, tulsidas, tulasidasa, manas, sundar kand, chaupai, awadhi, hindi',
-  'hanuman-chalisa': 'chalisa, hanuman chalisa, tulsidas, tulasidasa, bajrangbali, anjaneya, awadhi, hindi',
+  'hanuman-chalisa': 'hanuman, chalisa, hanuman chalisa, tulsidas, tulasidasa, bajrangbali, anjaneya, awadhi, hindi',
   'devi-mahatmyam': 'chandi, chandi path, durga saptashati, saptasati, durga, devi, markandeya purana, navaratri',
   'odia-bhagabata': 'bhagavata, bhagavatam, bhagwat, bhagabat, jagannatha dasa, jagannath das, bhagabata tungi, krishna, odisha',
   'lakshmi-purana': 'laxmi purana, lakshmi puran, mahalakshmi, manabasa gurubar, balarama dasa, jagannath, odisha',

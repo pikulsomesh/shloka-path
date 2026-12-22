@@ -68,7 +68,8 @@
   li a { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.5rem 0.25rem; color: var(--ink); text-decoration: none; }
   li a[aria-current] { background: var(--accent-wash); border-radius: 0.5rem; }
   .number { flex: none; min-width: 2.25rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .line { min-width: 0; overflow: hidden; font: 1.2rem/1.7 var(--script); text-overflow: ellipsis; white-space: nowrap; }
+  /* It keeps its height while its chapter is fetched. */
+  .line { min-width: 0; min-height: 1.7em; overflow: hidden; font: 1.2rem/1.7 var(--script); text-overflow: ellipsis; white-space: nowrap; }
   .jumps { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: none; }
   .jumps button { min-width: 2.75rem; padding: 0 0.6rem; }
   .end { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.5rem; }
