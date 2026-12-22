@@ -15,8 +15,12 @@ async function finishVerse(page: Page, hardWord?: string) {
   await expect(page.getByRole('button', { name: /Whole lines/ })).toHaveAttribute('aria-current', 'step')
   await rate(page, 'Easy')
   await expect(page.getByRole('button', { name: /From memory/ })).toHaveAttribute('aria-current', 'step')
-  await expect(page.getByTestId('verse')).toBeHidden()
-  await page.getByRole('button', { name: 'Show the verse' }).click()
+  await page.getByRole('button', { name: 'Hide some words' }).click()
+  while (await page.getByRole('button', { name: 'Hide more words' }).isVisible()) {
+    await page.getByRole('button', { name: 'Hide more words' }).click()
+  }
+  await expect(page.getByText('Every word is hidden.')).toBeVisible()
+  await page.getByRole('button', { name: 'I have said it' }).click()
   await rate(page, 'Easy')
   await expect(page.getByText('You have finished this verse.')).toBeVisible()
 }
@@ -27,6 +31,7 @@ const noSideways = (page: Page) =>
 test('a verse is learned in four steps, and Today carries on from there', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Not now' }).click()
+  await page.getByRole('main').getByRole('link', { name: /^Practise/ }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
   await expect(page.getByText('These word breaks have not been checked by a person yet.')).toBeVisible()
@@ -60,7 +65,9 @@ test('a level can be finished', async ({ page }) => {
     if (verse < 10) await page.getByRole('link', { name: /^Next: / }).click()
   }
   await page.getByRole('link', { name: 'All levels' }).click()
-  await expect(page.locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
+  await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
+  // Another list of names has a Level 1 of its own, under its own heading, and it is untouched.
+  await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)
 })
 
@@ -118,7 +125,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
   await page.getByRole('link', { name: 'Today' }).click()
   await page.getByRole('button', { name: 'Not now' }).click()
-  await expect(page.getByRole('link', { name: 'Start learning: Verse 1' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Start reading: Verse 1' })).toBeVisible()
 
   await page.getByRole('link', { name: 'Settings' }).click()
   const picker = page.getByLabel('Progress file', { exact: true })
@@ -149,6 +156,7 @@ test('says so when the browser will not save, and still works', async ({ page })
   await page.goto('./')
   await expect(page.getByText('your progress will be lost when you close it')).toBeVisible()
   await page.getByRole('button', { name: 'Not now' }).click()
+  await page.getByRole('main').getByRole('link', { name: /^Practise/ }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await finishVerse(page)
 })

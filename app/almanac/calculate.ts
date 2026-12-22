@@ -1,6 +1,7 @@
-// Works out Ekadashi fasting days for one place. The rules are explained in docs/ekadashi.md.
+// Works out Ekadashi fasting days for one place, on the device or for the stored files. The rules are explained in docs/ekadashi.md.
+// This is large, so the app loads it with import() and only when it is needed.
 import * as Astronomy from 'astronomy-engine'
-import type { Ekadashi, Reason, Window } from '../../app/ekadashi/calendar.ts'
+import type { Ekadashi, Reason, Window } from '../ekadashi/calendar.ts'
 
 const MINUTE = 60_000
 const DAY = 86_400_000
@@ -32,25 +33,25 @@ const NAMES: [string, string][] = [
 const EXTRA_MONTH_NAMES: [string, string] = ['Padminī', 'Paramā']
 
 /** Moon minus sun, in degrees from 0 to 360. Each tithi is 12 degrees. */
-const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
+export const elongation = (time: number) => Astronomy.MoonPhase(new Date(time))
 
 /** Tithi at an instant, counted within its half of the month, from 1 to 15. */
 export const tithiAt = (time: number) => (Math.floor(elongation(time) / 12) % 15) + 1
 
-function whenElongation(degrees: number, from: number, days: number): number {
+export function whenElongation(degrees: number, from: number, days: number): number {
   const found = Astronomy.SearchMoonPhase(degrees, new Date(from), days)
   if (!found) throw new Error(`The moon does not reach ${degrees} degrees within ${days} days of ${new Date(from).toISOString()}`)
   return found.date.getTime()
 }
 
 /** Lahiri ayanamsa, to well under a minute of arc in this century. */
-function ayanamsa(time: number): number {
+export function ayanamsa(time: number): number {
   const centuries = (time - Date.UTC(2000, 0, 1, 12)) / (36525 * DAY)
   return 23.85709 + 1.396971 * centuries + 0.0003086 * centuries ** 2
 }
 
 /** Sidereal sign of the sun, 0 for Mesha to 11 for Mina. */
-function sunSign(time: number): number {
+export function sunSign(time: number): number {
   const longitude = Astronomy.SunPosition(new Date(time)).elon - ayanamsa(time)
   return Math.floor((((longitude % 360) + 360) % 360) / 30)
 }
@@ -63,15 +64,25 @@ export function lunarMonth(time: number): { index: number; extra: boolean } {
   return { index: (sign + 1) % 12, extra: sign === sunSign(end) }
 }
 
-/** Calendar date at a place, as YYYY-MM-DD. */
-export const localDate = (time: number, place: Place): string =>
-  new Intl.DateTimeFormat('en-CA', { timeZone: place.timeZone, dateStyle: 'short' }).format(new Date(time))
+const clocks = new Map<string, Intl.DateTimeFormat>()
 
 /** Local date and time to the minute, as YYYY-MM-DDTHH:MM. */
-const localTime = (time: number, place: Place): string =>
-  `${localDate(time, place)}T${new Intl.DateTimeFormat('en-GB', { timeZone: place.timeZone, timeStyle: 'short' }).format(new Date(time))}`
+function localTime(time: number, { timeZone }: Place): string {
+  let clock = clocks.get(timeZone)
+  if (!clock) {
+    clock = new Intl.DateTimeFormat('en-US', {
+      timeZone, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+    })
+    clocks.set(timeZone, clock)
+  }
+  const part = Object.fromEntries(clock.formatToParts(time).map(({ type, value }) => [type, value]))
+  return `${part['year']}-${part['month']}-${part['day']}T${part['hour']}:${part['minute']}`
+}
 
-function sunsetAfter(time: number, place: Place): number {
+/** Calendar date at a place, as YYYY-MM-DD. */
+export const localDate = (time: number, place: Place): string => localTime(time, place).slice(0, 10)
+
+export function sunsetAfter(time: number, place: Place): number {
   const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
   const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, -1, new Date(time), 2)
   if (!found) throw new Error('No sunset')
@@ -79,7 +90,7 @@ function sunsetAfter(time: number, place: Place): number {
 }
 
 /** First sunrise after an instant: upper edge of the sun, with refraction, level horizon. */
-function sunriseAfter(time: number, place: Place): number {
+export function sunriseAfter(time: number, place: Place): number {
   const observer = new Astronomy.Observer(place.latitude, place.longitude, 0)
   const shift = place.sunriseShift ?? 0
   const found = Astronomy.SearchRiseSet(Astronomy.Body.Sun, observer, +1, new Date(time - shift), 2)
@@ -110,9 +121,14 @@ export function observe(begins: number, ends: number, place: Place): Observance 
     vaishnava = next
     reason = 'no-sunrise'
   } else if (ends > following) {
-    smarta = next
+    // Both fast on the second day, unless Dvadashi would be over before that fast can be broken.
     vaishnava = following
-    reason = 'two-sunrises'
+    if (tithiAt(third) === DVADASHI) {
+      smarta = following
+    } else {
+      smarta = next
+      reason = 'two-sunrises'
+    }
   } else if (begins > next - ARUNODAYA) {
     smarta = next
     vaishnava = following
@@ -173,6 +189,17 @@ function isClose(begins: number, ends: number, place: Place, chosen: Observance)
   })
 }
 
+/**
+ * True when the full or new moon day that follows covers two sunrises (Pakshavardhini). ISKCON then moves the fast to the
+ * day after Ekadashi. Other Vaishnava calendars we read do not.
+ */
+function longMoonDay(ends: number, place: Place): boolean {
+  const moon = (Math.round(elongation(ends) / 12) * 12 + 36) % 360
+  const from = whenElongation(moon, ends + DAY, 4)
+  const first = sunriseAfter(from, place)
+  return whenElongation((moon + 12) % 360, from + DAY / 2, 2) > sunriseAfter(first + DAY / 2, place)
+}
+
 /** Every Ekadashi whose tithi begins in the given years. */
 export function* ekadashis(firstYear: number, lastYear: number, place: Place): Generator<Ekadashi> {
   const stop = Date.UTC(lastYear + 1, 0, 1)
@@ -187,15 +214,19 @@ export function* ekadashis(firstYear: number, lastYear: number, place: Place): G
     const month = lunarMonth(begins)
     const dark = target >= 180 ? 1 : 0
     const chosen = observe(begins, ends, place)
+    const vaishnava = localDate(chosen.vaishnava, place)
     yield {
       name: month.extra ? EXTRA_MONTH_NAMES[dark] : NAMES[month.index]![dark],
       smarta: localDate(chosen.smarta, place),
-      vaishnava: localDate(chosen.vaishnava, place),
+      vaishnava,
       breakFast: {
         smarta: breakFast(chosen.smarta, ends, place, 'smarta'),
         vaishnava: breakFast(chosen.vaishnava, ends, place, 'vaishnava'),
       },
       ...(chosen.reason && { reason: chosen.reason }),
+      ...(tithiAt(chosen.vaishnava) === EKADASHI && longMoonDay(ends, place) && {
+        iskcon: localDate(sunriseAfter(chosen.vaishnava + DAY / 2, place), place),
+      }),
       ...(isClose(begins, ends, place, chosen) && { close: true }),
     }
     time = ends + DAY

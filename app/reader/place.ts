@@ -1,3 +1,6 @@
+import { noteChange } from '../lib/local'
+import { holdInView } from '../lib/scroll'
+
 /** Where the learner is: the verse at the top of the screen, and how far down the screen it starts. */
 export interface Place {
   id: string
@@ -19,10 +22,13 @@ export function currentPlace(barHeight: number): Place | null {
 
 export function returnTo(place: Place | null): void {
   const article = place && document.getElementById(place.id)
-  if (article) window.scrollBy({ top: article.getBoundingClientRect().top - place.top, behavior: 'instant' })
+  if (article) void holdInView(article, place.top)
 }
 
-const KEY = 'shloka-path-reading-place'
+/** Pixels. Room for the row of choices above the text. */
+const BELOW_BAR = 80
+
+export const KEY = 'shloka-path-reading-place'
 
 const isPlace = (value: unknown): value is Place =>
   typeof (value as Place | null)?.id === 'string' && typeof (value as Place).top === 'number'
@@ -31,10 +37,17 @@ const isPlace = (value: unknown): value is Place =>
 export function savePlace(place: Place | null): void {
   history.replaceState({ ...history.state, place }, '')
   try {
+    const before = lastPlace()?.id
     localStorage.setItem(KEY, JSON.stringify(place))
+    if (place?.id !== before) noteChange()
   } catch {
     // Storage is blocked. Back still works.
   }
+}
+
+/** Keeps a verse reached on another device. How far down the screen it was there means nothing here. */
+export function keepPlace(id: string | null): void {
+  localStorage.setItem(KEY, JSON.stringify(id && { id, top: BELOW_BAR }))
 }
 
 export function placeInHistory(): Place | null {

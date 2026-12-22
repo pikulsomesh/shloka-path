@@ -12,7 +12,31 @@
     <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon.png" />
   </head>
   <body>
-    <div id="app"></div>
+    <!-- What a first visitor sees while the app loads. app/main.ts takes it away, and app/app.css styles it.
+         Its words are those of app/pages/Opening.svelte, which tests/browser/speed.spec.ts compares. -->
+    <div id="app">
+      <div class="arriving" hidden>
+        <p class="name">Shloka Path</p>
+        <div class="welcome" hidden>
+          <p class="today">Today</p>
+          <section>
+            <p class="words" lang="sa">विश्वं विष्णुर्वषट्कारो</p>
+            <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
+            <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
+          </section>
+        </div>
+        <p role="status">Opening…</p>
+      </div>
+    </div>
+    <script>
+      // Somebody who has been here before has the app on the device, where it opens at once.
+      try {
+        if (localStorage.length === 0) {
+          document.querySelector('.arriving').hidden = false
+          document.querySelector('.welcome').hidden = !/^(#\/?(today)?)?$/.test(location.hash)
+        }
+      } catch {}
+    </script>
     <noscript>Shloka Path needs JavaScript to run.</noscript>
     <script type="module" src="/app/main.ts"></script>
   </body>

@@ -4,6 +4,9 @@ name: Devices
 # It is slow, so it runs once a week and by hand, and never holds up a change.
 on:
   workflow_dispatch:
+    inputs:
+      tests:
+        description: Only the test files with this in their name, such as "tablet". Leave empty for all.
   schedule:
     - cron: '20 9 * * 1'
 
@@ -11,17 +14,17 @@ permissions:
   contents: read
 
 concurrency:
-  group: devices
+  group: devices-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   devices:
     name: ${{ matrix.name }}
     runs-on: ${{ matrix.machine }}
-    timeout-minutes: 30
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 1 # Leaves GitHub's other machines to the checks.
+      max-parallel: 1 # Leaves GitHub's other machines to the changes that wait for their checks.
       matrix:
         include:
           - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
@@ -36,8 +39,10 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npx playwright install ${{ matrix.install }}
-      - run: npx playwright test --config playwright.devices.config.ts
+      - run: npx playwright test $TESTS --config playwright.devices.config.ts
+        shell: bash # Windows would otherwise not know $TESTS.
         env:
+          TESTS: ${{ inputs.tests }}
           PW_BROWSERS: ${{ matrix.browsers }}
       - uses: actions/upload-artifact@v7
         if: failure()

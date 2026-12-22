@@ -1,5 +1,8 @@
+import { METRES } from '../lib/metre'
 import { texts } from '../lib/text'
-import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse } from './catalog'
+import { inText } from '../lib/titles'
+import { voices, voiceSamples } from '../voice/voices.svelte'
+import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse, type Timings } from './catalog'
 
 const opening = (printed: string) => {
   const words = printed.split(' ')
@@ -12,7 +15,10 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       id: verse.id,
       label: verse.number ? `Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title),
       number: verse.number,
-      section: section.title,
+      text: { id: text.id, title: text.title },
+      sectionId: section.id,
+      section: inText(text, section.title),
+      quarter: METRES[verse.metre],
       lines: verse.lines,
       audioReview: verse.review.audio,
     })),
@@ -26,8 +32,30 @@ export const firstVerse = texts.flatMap((text) => text.verses).find((verse) => v
 const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
 const clips = Object.values(lists).flatMap((list) => list.clips)
 
-export const catalog = buildCatalog(verses, clips)
+/** Word times are kept apart from the clips, because they are worked out later. */
+const times = import.meta.glob<{ lines: Timings }>('../../content/audio/timings.json', { eager: true, import: 'default' })
+const timings: Timings = Object.assign({}, ...Object.values(times).map(({ lines }) => lines))
+
+export const catalog = buildCatalog(verses, clips, timings)
+
+/** The verse in the voice the listener chose, if that voice has recorded it. Otherwise the verse as it was. */
+export function inChosenVoice(item: PlayerItem): PlayerItem {
+  const voice = voices.chosen ? voices.find(voices.chosen) : undefined
+  const take = voice && voices.take(voice.id, item.verse.id)
+  if (!take || take.lines.length !== item.verse.lines.length) return item
+  return {
+    verse: item.verse,
+    voice: voice.name,
+    lines: take.lines.map(({ from, to }, line) => ({
+      line,
+      source: { kind: 'own', seconds: to - from, load: () => voiceSamples(voice.id, item.verse.id, line) },
+    })),
+  }
+}
 
 /** The verse, if any of it can be heard as real chanting. */
-export const recordedVerse = (id: string): PlayerItem | undefined =>
-  catalog.placeholder ? undefined : catalog.items.find((item) => item.verse.id === id && item.lines.length > 0)
+export function recordedVerse(id: string): PlayerItem | undefined {
+  const known = catalog.items.find((item) => item.verse.id === id)
+  const item = known && inChosenVoice(known)
+  return item && (item.voice || !catalog.placeholder) && item.lines.length > 0 ? item : undefined
+}

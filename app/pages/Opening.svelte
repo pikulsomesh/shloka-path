@@ -5,12 +5,15 @@
   import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
   import Lotus from '../lib/Lotus.svelte'
+  import { onArrival } from '../lib/local'
+  import { linksOn } from '../lib/plugins'
   import { toDevanagari } from '../lib/sanskrit'
-  import { texts } from '../lib/text'
+  import { findVerse, texts } from '../lib/text'
   import type { Step } from '../progress/format'
   import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
   import { path, titleOf } from '../progress/verses'
+  import { KEY as PLACE, lastPlace } from '../reader/place'
 
   const doing: Record<Step, string> = {
     hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
@@ -22,6 +25,9 @@
   const lesson = $derived(nextLesson(path, progress.done))
   const started = $derived(progress.done.size > 0)
   const first = texts[0]!.verses.find((verse) => verse.id === 'vsn-names-1')!
+  let place = $state(lastPlace()?.id)
+  $effect(() => onArrival([PLACE], () => (place = lastPlace()?.id)))
+  const reading = $derived(findVerse(place ?? '') ?? { verse: first, text: texts[0]! })
   const words = toDevanagari(first.lines[0]!.printed.split(' ').slice(0, 2).join(' '))
 </script>
 
@@ -33,21 +39,27 @@
     <h2>{ekadashi.name} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
     <Days date={ekadashi} />
     <a class="filled" href="#/ekadashi/read">Start the full reading</a>
+    <span class="more">{#each linksOn('ekadashi') as { href, label } (href)}<a {href}>{label}</a>{/each}</span>
   {:else if welcome.open && !started}
     <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
     <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
     <a class="filled" href="#/read/{first.id}" onclick={() => welcome.close()}>Start with verse 1</a>
     <span class="more">
       <a href="#/help/marks">How to read the marks</a>
-      {#if !install.installed && install.device !== 'computer'}<a href="#/help/install">Put it on your phone</a>{/if}
+      {#if !install.installed}<a href="#/help/install">Install the app</a>{/if}
       <button type="button" onclick={() => welcome.close()}>Not now</button>
     </span>
   {:else if progress.state === 'loading'}
-    <h2>Your next lesson</h2>
+    <h2>{reading.text.title}</h2>
+  {:else if !started}
+    <!-- Lessons are offered below, but nobody is pushed towards them. -->
+    <h2>{reading.text.title}</h2>
+    <p>Every verse in easy pieces. Tap a word for its meaning.</p>
+    <a class="filled" href="#/read/{reading.verse.id}">{reading.verse === first ? 'Start reading' : 'Continue reading'}{reading.verse.number ? `: Verse ${reading.verse.number}` : ''}</a>
   {:else if lesson}
-    <h2>{started ? 'Your next lesson' : 'Your first lesson'}</h2>
+    <h2>Your next lesson</h2>
     <p>Next step: {doing[lesson.step]}.</p>
-    <a class="filled" href="#/practise/{lesson.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(lesson.verse)}</a>
+    <a class="filled" href="#/practise/{lesson.verse.id}">Continue: {titleOf(lesson.verse)}</a>
   {:else}
     <h2>You have finished every lesson</h2>
     <a class="filled" href="#/ekadashi/read">Start the full reading</a>

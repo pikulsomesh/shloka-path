@@ -1,11 +1,12 @@
+import { startCarrying } from '../carry/carry'
 import { dayOf } from './days'
-import { emptyProgress, type Day, type SavedEvent, type SavedProgress } from './format'
-import { dueWords } from './schedule'
+import { emptyProgress, isKnown, type Day, type SavedEvent, type SavedProgress } from './format'
+import { dueVerses, dueWords } from './schedule'
 import { linkSettings } from './settings-link.svelte'
 import { openStore, requestPersistence, stamp, type NewEvent, type ProgressStore } from './store'
 import { stepsDone } from './path'
 import { streak } from './streak'
-import { findWord } from './verses'
+import { findWord, lessonFor } from './verses'
 
 const BACKUP_KEY = 'shloka-path-exported'
 
@@ -20,8 +21,10 @@ class Progress {
   done = $derived(stepsDone(this.saved.events))
   /** Words the text no longer has are left out. */
   due = $derived(dueWords(this.saved.events, this.today).filter(findWord))
+  /** Verses to recite from memory again. They are listed on the page for learning by heart, not counted in `due`. */
+  dueVerses = $derived(dueVerses(this.saved.events, this.today).filter(lessonFor))
   streak = $derived(streak(this.saved.events, this.today))
-  readings = $derived(this.saved.events.filter((event) => event.kind === 'reading').length)
+  readings = $derived(this.saved.events.filter((event) => event.kind === 'reading' && event.text === 'vsn').length)
 
   #opening: Promise<void> | undefined
   #askedToKeep = false
@@ -42,6 +45,7 @@ class Progress {
       this.store = store
       this.state = 'ready'
       linkSettings(store, () => this.saved.settings)
+      startCarrying(store)
     } catch {
       this.state = 'unsaved'
     }
@@ -71,7 +75,7 @@ const DAYS_BEFORE_REMINDER = 7
 
 /** Whether to remind the learner to export: a week of practice that no recent file holds. */
 export function needsBackup(events: readonly SavedEvent[], exportedAt: number): boolean {
-  return new Set(events.filter((event) => event.at > exportedAt).map((event) => event.day)).size >= DAYS_BEFORE_REMINDER
+  return new Set(events.filter((event) => isKnown(event) && event.at > exportedAt).map((event) => event.day)).size >= DAYS_BEFORE_REMINDER
 }
 
 /** When this browser last exported a file. It is about this device, so it is not part of the progress itself. */

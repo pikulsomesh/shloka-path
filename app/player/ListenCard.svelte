@@ -1,0 +1,38 @@
+<script lang="ts">
+  import { playerSession, texts } from './session.svelte'
+  import { catalog } from './source'
+
+  /** For people who only want to hear the chanting: one button that plays the first text, from where they stopped. */
+  const session = playerSession()
+  const { player } = session
+  const text = texts[0]
+  const items = catalog.items.filter((item) => item.verse.text.id === text?.id && item.lines.length > 0)
+  const place = $derived(items.findIndex((item) => item.verse.id === session.preferences.places[text?.id ?? '']))
+  const at = $derived(player.active ? player.item : place > 0 ? items[place] : undefined)
+  const label = $derived(player.state === 'playing' ? 'Pause' : player.state === 'paused' ? 'Resume' : place > 0 ? 'Continue' : 'Play')
+</script>
+
+{#if text && items.length}
+  <section class="card" aria-labelledby="listen-card">
+    <h2 id="listen-card">Listen</h2>
+    <p>
+      {#if at}{at.verse.section}, {at.verse.label}{:else}{text.title}, from beginning to end{/if}
+    </p>
+    <button type="button" onclick={() => (player.active ? player.toggle() : session.playWhole(text.id))}>{label}</button>
+  </section>
+{/if}
+
+<style>
+  h2 { margin: 0; }
+  button {
+    min-width: 7rem;
+    min-height: 2.75rem;
+    padding: 0 1.25rem;
+    border: 1px solid var(--accent);
+    border-radius: 1.4rem;
+    background: none;
+    color: var(--accent);
+    font-weight: 600;
+    cursor: pointer;
+  }
+</style>

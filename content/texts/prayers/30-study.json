@@ -1,0 +1,431 @@
+{
+  "section": "study",
+  "title": "Before study",
+  "verses": [
+    {
+      "id": "prayers-5",
+      "section": "study",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sarasvati namastubhyaṃ varade kāmarūpiṇi",
+          "easy": "sarasvati namas-tubhyaṃ varade kāma-rūpiṇi",
+          "words": [
+            {
+              "form": "sarasvati",
+              "parts": [
+                "sarasvati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Sarasvatī",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "varade",
+              "parts": [
+                "vara",
+                "de"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "O giver of gifts",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmarūpiṇi",
+              "parts": [
+                "kāma",
+                "rūpiṇi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you who take any form at will",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vidyārambhaṃ kariṣyāmi siddhirbhavatu me sadā",
+          "easy": "vidyā-rambhaṃ kariṣyāmi siddhir-bhavatu me sadā",
+          "words": [
+            {
+              "form": "vidyārambham",
+              "parts": [
+                "vidyā",
+                "ārambham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "the beginning of study",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyāmi",
+              "parts": [
+                "kariṣyāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I will make",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhiḥ",
+              "parts": [
+                "siddhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "success",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "may there be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "for me",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Sarasvatī, giver of gifts, who takes any form you wish, I bow to you. I am about to begin my study. May I always succeed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "prayers-6",
+      "section": "study",
+      "number": 6,
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "oṃ saha nāvavatu saha nau bhunaktu",
+          "easy": "oṃ saha nāva-vatu saha nau bhunaktu",
+          "words": [
+            {
+              "form": "om",
+              "parts": [
+                "om"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Om",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "nau",
+              "parts": [
+                "nau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "us two",
+              "confidence": "high"
+            },
+            {
+              "form": "avatu",
+              "parts": [
+                "avatu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "au before a becomes āv",
+              "meaning": "may it protect",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "nau",
+              "parts": [
+                "nau"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "us two",
+              "confidence": "high"
+            },
+            {
+              "form": "bhunaktu",
+              "parts": [
+                "bhunaktu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may it nourish",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saha vīryaṃ karavāvahai",
+          "easy": "saha vīryaṃ karavā-vahai",
+          "words": [
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "together",
+              "confidence": "high"
+            },
+            {
+              "form": "vīryam",
+              "parts": [
+                "vīryam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "strength, strong effort",
+              "confidence": "high"
+            },
+            {
+              "form": "karavāvahai",
+              "parts": [
+                "karavāvahai"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "let us two make",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tejasvi nāvadhītamastu mā vidviṣāvahai",
+          "easy": "tejasvi nāva-dhīta-mastu mā vidviṣā-vahai",
+          "words": [
+            {
+              "form": "tejasvi",
+              "parts": [
+                "tejasvi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "full of light",
+              "confidence": "medium",
+              "note": "Taken here with \"what is studied\".",
+              "alternatives": [
+                "Joined to the next word as tejasvinau, it means \"of us two, who are full of light\"."
+              ]
+            },
+            {
+              "form": "nau",
+              "parts": [
+                "nau"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of us two",
+              "confidence": "high"
+            },
+            {
+              "form": "adhītam",
+              "parts": [
+                "adhītam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "au before a becomes āv",
+              "meaning": "what is studied",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may it be",
+              "confidence": "high"
+            },
+            {
+              "form": "mā",
+              "parts": [
+                "mā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vidviṣāvahai",
+              "parts": [
+                "vi",
+                "dviṣāvahai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "let us two dislike each other",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "oṃ śāntiḥ śāntiḥ śāntiḥ",
+          "easy": "oṃ śāntiḥ śāntiḥ śāntiḥ",
+          "words": [
+            {
+              "form": "om",
+              "parts": [
+                "om"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Om",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntiḥ",
+              "parts": [
+                "śāntiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "peace",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntiḥ",
+              "parts": [
+                "śāntiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "peace",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntiḥ",
+              "parts": [
+                "śāntiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "peace",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May it protect us both. May it nourish us both. May we work together with strength. May what we have studied be full of light. May we not dislike each other. Peace, peace, peace.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

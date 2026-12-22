@@ -29,10 +29,19 @@ test('a number and Enter jump to the verse, also a second time', async ({ page }
 
 test('results follow the chosen script', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByRole('radio', { name: 'Devanagari' }).check()
+  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
   await page.goto('./#/read')
   await page.getByRole('searchbox').fill('विष्णु')
   await expect(page.getByRole('search').getByRole('listitem').first()).toContainText('विष्णुः')
   await page.getByRole('searchbox').fill('zzzz')
   await expect(page.getByRole('search').getByRole('status')).toContainText('Nothing found')
+})
+
+test('a number opens the verse of the text being read, and results name their text', async ({ page }) => {
+  await page.goto('./#/read/lsn-names-1')
+  const box = page.getByRole('searchbox')
+  await box.fill('9')
+  await expect(page.getByRole('search').getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()).toBeVisible()
+  await box.press('Enter')
+  await expect(page).toHaveURL(/#\/read\/lsn-names-9$/)
 })

@@ -1,5 +1,8 @@
 import { countSyllables } from '../lib/sanskrit'
 
+/** Length of one test tone, in seconds. */
+export const TONE = 0.28
+
 /** What the player needs to know about a verse. The content files hold more than this. */
 export interface PlayerVerse {
   id: string
@@ -7,8 +10,13 @@ export interface PlayerVerse {
   label: string
   /** The printed verse number, if it has one. */
   number?: number
+  /** The text it belongs to. */
+  text: { id: string; title: string }
+  sectionId: string
   /** Title of the section it belongs to. */
   section: string
+  /** Syllables in a quarter of the verse, where its metre fixes them. */
+  quarter?: number
   lines: { printed: string; easy: string }[]
   audioReview: string
 }
@@ -19,23 +27,40 @@ export interface Clip {
   verse: string
   line: number
   src: string
+  seconds?: number
   text?: string
   sha256?: string
   screen?: { result: string }
 }
 
-export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number }
+/** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
+export type Timings = Record<string, { sha256: string; words: number[] }>
+
+export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number } | OwnSound
+
+/** A line in a voice that was recorded on this device. */
+export interface OwnSound {
+  kind: 'own'
+  seconds: number
+  load: () => Promise<Float32Array>
+}
 
 export interface PlayerLine {
   /** Index in the verse's lines. */
   line: number
   source: SoundSource
+  /** When each printed word starts, in seconds from the start of the line. Missing when that is not known. */
+  words?: number[]
+  /** The printed word that begins the second half. Missing when the half falls inside a word or the words are not timed. */
+  half?: number
 }
 
 export interface PlayerItem {
   verse: PlayerVerse
   /** Only the lines that can be heard. */
   lines: PlayerLine[]
+  /** Whose voice it is, when it was recorded on this device. */
+  voice?: string
 }
 
 export interface Catalog {
@@ -49,14 +74,44 @@ export function isPlayable(clip: Clip, printed: string): boolean {
   return clip.screen?.result !== 'mismatch' && (clip.text === undefined || clip.text === printed)
 }
 
-export function buildCatalog(verses: PlayerVerse[], clips: Clip[]): Catalog {
+/** Times that belong to this very clip. A clip that was made again has other times, and its line lights up whole. */
+function wordTimes(clip: Clip, printed: string, timings: Timings): number[] | undefined {
+  const known = timings[clip.id]
+  if (!known || !clip.sha256?.startsWith(known.sha256) || known.words.length !== printed.split(' ').length) return undefined
+  return known.words
+}
+
+function toneTimes(printed: string): number[] {
+  let syllables = 0
+  return printed.split(' ').map((word) => {
+    const start = syllables * TONE
+    syllables += countSyllables(word)
+    return start
+  })
+}
+
+/** The word that begins the second quarter of a line, if the line holds two and a word begins there. */
+export function halfWord(printed: string, quarter: number | undefined): number | undefined {
+  if (!quarter || countSyllables(printed) !== 2 * quarter) return undefined
+  let syllables = 0
+  const word = printed.split(' ').findIndex((each) => {
+    if (syllables === quarter) return true
+    syllables += countSyllables(each)
+    return false
+  })
+  return word > 0 ? word : undefined
+}
+
+export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timings = {}): Catalog {
   const byLine = new Map(clips.map((clip) => [`${clip.verse}/${clip.line}`, clip]))
   let found = 0
   const items = verses.map((verse) => {
     const lines: PlayerLine[] = []
     verse.lines.forEach(({ printed }, line) => {
       const clip = byLine.get(`${verse.id}/${line}`)
-      if (clip && isPlayable(clip, printed)) lines.push({ line, source: { kind: 'clip', clip } })
+      if (!clip || !isPlayable(clip, printed)) return
+      const words = wordTimes(clip, printed, timings)
+      lines.push({ line, source: { kind: 'clip', clip }, words, half: words && halfWord(printed, verse.quarter) })
     })
     found += lines.length
     return { verse, lines }
@@ -69,6 +124,8 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[]): Catalog {
       lines: verse.lines.map(({ printed }, line) => ({
         line,
         source: { kind: 'tones', syllables: Math.max(1, countSyllables(printed)) },
+        words: toneTimes(printed),
+        half: halfWord(printed, verse.quarter),
       })),
     })),
   }
