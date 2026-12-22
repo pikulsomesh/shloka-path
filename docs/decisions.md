@@ -114,3 +114,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
+| 2026-12-22 | Install steps are chosen from the reader's device and browser, with a list to look up another device | One long page for all devices hid the steps that mattered. The table and its sources are in `docs/installing.md` |

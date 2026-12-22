@@ -1,13 +1,6 @@
-export type Device = 'iphone' | 'android' | 'computer'
+import { deviceOf } from '../lib/device'
 
-export function deviceOf(userAgent: string, touchPoints: number): Device {
-  if (/iPhone|iPad|iPod/.test(userAgent)) return 'iphone'
-  // An iPad calls itself a Mac, but a Mac has no touch screen.
-  if (/Macintosh/.test(userAgent) && touchPoints > 1) return 'iphone'
-  return /Android/.test(userAgent) ? 'android' : 'computer'
-}
-
-/** Only Chrome and browsers built on it have this event, so TypeScript does not know it. */
+/** Only browsers built on Chrome have this event, so TypeScript does not know it. */
 interface InstallEvent extends Event {
   prompt(): Promise<unknown>
 }
@@ -34,7 +27,7 @@ class Install {
 
   async ask() {
     const event = this.#event
-    this.#event = null // It works once.
+    this.#event = null // It works once. After that the page shows the steps.
     await event?.prompt()
   }
 }

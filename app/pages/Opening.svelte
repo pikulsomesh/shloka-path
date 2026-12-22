@@ -43,7 +43,7 @@
     <a class="filled" href="#/read/{first.id}" onclick={() => welcome.close()}>Start with verse 1</a>
     <span class="more">
       <a href="#/help/marks">How to read the marks</a>
-      {#if !install.installed && install.device !== 'computer'}<a href="#/help/install">Put it on your phone</a>{/if}
+      {#if !install.installed}<a href="#/help/install">Install the app</a>{/if}
       <button type="button" onclick={() => welcome.close()}>Not now</button>
     </span>
   {:else if progress.state === 'loading'}
