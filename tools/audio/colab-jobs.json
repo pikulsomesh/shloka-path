@@ -52864,6 +52864,4977 @@
 },
 "tries": 3
 }
+],
+[
+{
+"id": "tone-test-1-marked",
+"text": "sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt",
+"verse_text": "sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-1",
+"line": 0
+},
+"tries": 1,
+"say": "स॒हस्र॑शीर्षा॒ पुरु॑षः सहस्रा॒क्षः स॒हस्र॑पात्"
+},
+{
+"id": "tone-test-1-plain",
+"text": "sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt",
+"verse_text": "sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-1",
+"line": 0
+},
+"tries": 1,
+"say": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्"
+},
+{
+"id": "tone-test-2-marked",
+"text": "sa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam",
+"verse_text": "sa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-2",
+"line": 0
+},
+"tries": 1,
+"say": "स भूमिं॑ वि॒श्वतो॑ वृ॒त्वात्य॑तिष्ठद्दशाङ्गु॒लम्"
+},
+{
+"id": "tone-test-2-plain",
+"text": "sa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam",
+"verse_text": "sa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-2",
+"line": 0
+},
+"tries": 1,
+"say": "स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम्"
+},
+{
+"id": "tone-test-3-marked",
+"text": "puruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam",
+"verse_text": "puruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-3",
+"line": 0
+},
+"tries": 1,
+"say": "पुरु॑ष ए॒वेदं सर्वं॒ यद्भू॒तं यच्च॒ भव्य॑म्"
+},
+{
+"id": "tone-test-3-plain",
+"text": "puruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam",
+"verse_text": "puruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam",
+"metre": "anushtubh",
+"extra": {
+"verse": "tone-test-3",
+"line": 0
+},
+"tries": 1,
+"say": "पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम्"
+}
+],
+[
+{
+"id": "soundarya-lahari-29-1",
+"text": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ",
+"verse_text": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ । kaṭhore koṭīre skhalasi jahi jambhārimakuṭam । praṇamreṣveteṣu prasabhamupayātasya bhavanam । bhavasyābhyutthāne tava parijanoktirvijayate",
+"metre": "shikharini",
+"extra": {
+"verse": "soundarya-lahari-29",
+"line": 0
+},
+"tries": 3,
+"again": true
+},
+{
+"id": "soundarya-lahari-29-2",
+"text": "kaṭhore koṭīre skhalasi jahi jambhārimakuṭam",
+"verse_text": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ । kaṭhore koṭīre skhalasi jahi jambhārimakuṭam । praṇamreṣveteṣu prasabhamupayātasya bhavanam । bhavasyābhyutthāne tava parijanoktirvijayate",
+"metre": "shikharini",
+"extra": {
+"verse": "soundarya-lahari-29",
+"line": 1
+},
+"tries": 3,
+"again": true
+},
+{
+"id": "soundarya-lahari-29-3",
+"text": "praṇamreṣveteṣu prasabhamupayātasya bhavanam",
+"verse_text": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ । kaṭhore koṭīre skhalasi jahi jambhārimakuṭam । praṇamreṣveteṣu prasabhamupayātasya bhavanam । bhavasyābhyutthāne tava parijanoktirvijayate",
+"metre": "shikharini",
+"extra": {
+"verse": "soundarya-lahari-29",
+"line": 2
+},
+"tries": 3,
+"again": true
+},
+{
+"id": "soundarya-lahari-29-4",
+"text": "bhavasyābhyutthāne tava parijanoktirvijayate",
+"verse_text": "kirīṭaṃ vairiñcaṃ parihara puraḥ kaiṭabhabhidaḥ । kaṭhore koṭīre skhalasi jahi jambhārimakuṭam । praṇamreṣveteṣu prasabhamupayātasya bhavanam । bhavasyābhyutthāne tava parijanoktirvijayate",
+"metre": "shikharini",
+"extra": {
+"verse": "soundarya-lahari-29",
+"line": 3
+},
+"tries": 3,
+"again": true
+},
+{
+"id": "shiva-sahasranama-102-2",
+"text": "amareśo mahādevo viśvadevaḥ surārihā",
+"verse_text": "bahudhā ninditaḥ śarvaḥ śaṅkaraḥ śaṅkaro’dhanaḥ । amareśo mahādevo viśvadevaḥ surārihā",
+"metre": "anushtubh",
+"extra": {
+"verse": "shiva-sahasranama-102",
+"line": 1
+},
+"tries": 3,
+"again": true
+},
+{
+"id": "sankata-nashana-1-1",
+"text": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam",
+"verse_text": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam । bhaktāvāsaṃ smarennityamāyuḥkāmārthasiddhaye",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-1-2",
+"text": "bhaktāvāsaṃ smarennityamāyuḥkāmārthasiddhaye",
+"verse_text": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam । bhaktāvāsaṃ smarennityamāyuḥkāmārthasiddhaye",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-2-1",
+"text": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
+"verse_text": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam । tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-2-2",
+"text": "tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
+"verse_text": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam । tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-3-1",
+"text": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭameva ca",
+"verse_text": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭameva ca । saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-3-2",
+"text": "saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
+"verse_text": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭameva ca । saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-4-1",
+"text": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
+"verse_text": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam । ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-4-2",
+"text": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
+"verse_text": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam । ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-5-1",
+"text": "dvādaśaitāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ",
+"verse_text": "dvādaśaitāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ । na ca vighnabhayaṃ tasya sarvasiddhikaraṃ prabho",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-5-2",
+"text": "na ca vighnabhayaṃ tasya sarvasiddhikaraṃ prabho",
+"verse_text": "dvādaśaitāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ । na ca vighnabhayaṃ tasya sarvasiddhikaraṃ prabho",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-6-1",
+"text": "vidyārthī labhate vidyāṃ dhanārthī labhate dhanam",
+"verse_text": "vidyārthī labhate vidyāṃ dhanārthī labhate dhanam । putrārthī labhate putrānmokṣārthī labhate gatim",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-6-2",
+"text": "putrārthī labhate putrānmokṣārthī labhate gatim",
+"verse_text": "vidyārthī labhate vidyāṃ dhanārthī labhate dhanam । putrārthī labhate putrānmokṣārthī labhate gatim",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-7-1",
+"text": "japedgaṇapatistotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet",
+"verse_text": "japedgaṇapatistotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet । saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-7-2",
+"text": "saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+"verse_text": "japedgaṇapatistotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet । saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-8-1",
+"text": "aṣṭabhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet",
+"verse_text": "aṣṭabhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet । tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "sankata-nashana-8-2",
+"text": "tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
+"verse_text": "aṣṭabhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet । tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "sankata-nashana-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-1-1",
+"text": "mudā karāttamodakaṃ sadā vimuktisādhakaṃ",
+"verse_text": "mudā karāttamodakaṃ sadā vimuktisādhakaṃ । kalādharāvataṃsakaṃ vilāsilokarakṣakam । anāyakaikanāyakaṃ vināśitebhadaityakaṃ । natāśubhāśunāśakaṃ namāmi taṃ vināyakam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-1-2",
+"text": "kalādharāvataṃsakaṃ vilāsilokarakṣakam",
+"verse_text": "mudā karāttamodakaṃ sadā vimuktisādhakaṃ । kalādharāvataṃsakaṃ vilāsilokarakṣakam । anāyakaikanāyakaṃ vināśitebhadaityakaṃ । natāśubhāśunāśakaṃ namāmi taṃ vināyakam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-1-3",
+"text": "anāyakaikanāyakaṃ vināśitebhadaityakaṃ",
+"verse_text": "mudā karāttamodakaṃ sadā vimuktisādhakaṃ । kalādharāvataṃsakaṃ vilāsilokarakṣakam । anāyakaikanāyakaṃ vināśitebhadaityakaṃ । natāśubhāśunāśakaṃ namāmi taṃ vināyakam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-1",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-1-4",
+"text": "natāśubhāśunāśakaṃ namāmi taṃ vināyakam",
+"verse_text": "mudā karāttamodakaṃ sadā vimuktisādhakaṃ । kalādharāvataṃsakaṃ vilāsilokarakṣakam । anāyakaikanāyakaṃ vināśitebhadaityakaṃ । natāśubhāśunāśakaṃ namāmi taṃ vināyakam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-1",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-2-1",
+"text": "natetarātibhīkaraṃ navoditārkabhāsvaraṃ",
+"verse_text": "natetarātibhīkaraṃ navoditārkabhāsvaraṃ । namatsurārinirjaraṃ natādhikāpaduddharam । sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ । maheśvaraṃ tamāśraye parātparaṃ nirantaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-2-2",
+"text": "namatsurārinirjaraṃ natādhikāpaduddharam",
+"verse_text": "natetarātibhīkaraṃ navoditārkabhāsvaraṃ । namatsurārinirjaraṃ natādhikāpaduddharam । sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ । maheśvaraṃ tamāśraye parātparaṃ nirantaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-2-3",
+"text": "sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ",
+"verse_text": "natetarātibhīkaraṃ navoditārkabhāsvaraṃ । namatsurārinirjaraṃ natādhikāpaduddharam । sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ । maheśvaraṃ tamāśraye parātparaṃ nirantaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-2",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-2-4",
+"text": "maheśvaraṃ tamāśraye parātparaṃ nirantaram",
+"verse_text": "natetarātibhīkaraṃ navoditārkabhāsvaraṃ । namatsurārinirjaraṃ natādhikāpaduddharam । sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ । maheśvaraṃ tamāśraye parātparaṃ nirantaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-2",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-3-1",
+"text": "samastalokaśaṅkaraṃ nirastadaityakuñjaraṃ",
+"verse_text": "samastalokaśaṅkaraṃ nirastadaityakuñjaraṃ । daretarodaraṃ varaṃ varebhavaktramakṣaram । kṛpākaraṃ kṣamākaraṃ mudākaraṃ yaśaskaraṃ । manaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-3-2",
+"text": "daretarodaraṃ varaṃ varebhavaktramakṣaram",
+"verse_text": "samastalokaśaṅkaraṃ nirastadaityakuñjaraṃ । daretarodaraṃ varaṃ varebhavaktramakṣaram । kṛpākaraṃ kṣamākaraṃ mudākaraṃ yaśaskaraṃ । manaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-3-3",
+"text": "kṛpākaraṃ kṣamākaraṃ mudākaraṃ yaśaskaraṃ",
+"verse_text": "samastalokaśaṅkaraṃ nirastadaityakuñjaraṃ । daretarodaraṃ varaṃ varebhavaktramakṣaram । kṛpākaraṃ kṣamākaraṃ mudākaraṃ yaśaskaraṃ । manaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-3",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-3-4",
+"text": "manaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+"verse_text": "samastalokaśaṅkaraṃ nirastadaityakuñjaraṃ । daretarodaraṃ varaṃ varebhavaktramakṣaram । kṛpākaraṃ kṣamākaraṃ mudākaraṃ yaśaskaraṃ । manaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-3",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-4-1",
+"text": "akiñcanārtimārjanaṃ cirantanoktibhājanaṃ",
+"verse_text": "akiñcanārtimārjanaṃ cirantanoktibhājanaṃ । purāripūrvanandanaṃ surārigarvacarvaṇam । prapañcanāśabhīṣaṇaṃ dhanañjayādibhūṣaṇaṃ । kapoladānavāraṇaṃ bhaje purāṇavāraṇam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-4-2",
+"text": "purāripūrvanandanaṃ surārigarvacarvaṇam",
+"verse_text": "akiñcanārtimārjanaṃ cirantanoktibhājanaṃ । purāripūrvanandanaṃ surārigarvacarvaṇam । prapañcanāśabhīṣaṇaṃ dhanañjayādibhūṣaṇaṃ । kapoladānavāraṇaṃ bhaje purāṇavāraṇam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-4-3",
+"text": "prapañcanāśabhīṣaṇaṃ dhanañjayādibhūṣaṇaṃ",
+"verse_text": "akiñcanārtimārjanaṃ cirantanoktibhājanaṃ । purāripūrvanandanaṃ surārigarvacarvaṇam । prapañcanāśabhīṣaṇaṃ dhanañjayādibhūṣaṇaṃ । kapoladānavāraṇaṃ bhaje purāṇavāraṇam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-4",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-4-4",
+"text": "kapoladānavāraṇaṃ bhaje purāṇavāraṇam",
+"verse_text": "akiñcanārtimārjanaṃ cirantanoktibhājanaṃ । purāripūrvanandanaṃ surārigarvacarvaṇam । prapañcanāśabhīṣaṇaṃ dhanañjayādibhūṣaṇaṃ । kapoladānavāraṇaṃ bhaje purāṇavāraṇam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-4",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-5-1",
+"text": "nitāntakāntadantakāntimantakāntakātmajam",
+"verse_text": "nitāntakāntadantakāntimantakāntakātmajam । acintyarūpamantahīnamantarāyakṛntanam । hṛdantare nirantaraṃ vasantameva yogināṃ । tamekadantameva taṃ vicintayāmi santatam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-5-2",
+"text": "acintyarūpamantahīnamantarāyakṛntanam",
+"verse_text": "nitāntakāntadantakāntimantakāntakātmajam । acintyarūpamantahīnamantarāyakṛntanam । hṛdantare nirantaraṃ vasantameva yogināṃ । tamekadantameva taṃ vicintayāmi santatam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-5-3",
+"text": "hṛdantare nirantaraṃ vasantameva yogināṃ",
+"verse_text": "nitāntakāntadantakāntimantakāntakātmajam । acintyarūpamantahīnamantarāyakṛntanam । hṛdantare nirantaraṃ vasantameva yogināṃ । tamekadantameva taṃ vicintayāmi santatam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-5",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-5-4",
+"text": "tamekadantameva taṃ vicintayāmi santatam",
+"verse_text": "nitāntakāntadantakāntimantakāntakātmajam । acintyarūpamantahīnamantarāyakṛntanam । hṛdantare nirantaraṃ vasantameva yogināṃ । tamekadantameva taṃ vicintayāmi santatam",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-5",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-6-1",
+"text": "mahāgaṇeśapañcaratnamādareṇa yo’nvahaṃ",
+"verse_text": "mahāgaṇeśapañcaratnamādareṇa yo’nvahaṃ । prajalpati prabhātake hṛdi smarangaṇeśvaram । arogatāmadoṣatāṃ susāhitīṃ suputratāṃ । samāhitāyuraṣṭabhūtimabhyupaiti so’cirāt",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-6-2",
+"text": "prajalpati prabhātake hṛdi smarangaṇeśvaram",
+"verse_text": "mahāgaṇeśapañcaratnamādareṇa yo’nvahaṃ । prajalpati prabhātake hṛdi smarangaṇeśvaram । arogatāmadoṣatāṃ susāhitīṃ suputratāṃ । samāhitāyuraṣṭabhūtimabhyupaiti so’cirāt",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-6-3",
+"text": "arogatāmadoṣatāṃ susāhitīṃ suputratāṃ",
+"verse_text": "mahāgaṇeśapañcaratnamādareṇa yo’nvahaṃ । prajalpati prabhātake hṛdi smarangaṇeśvaram । arogatāmadoṣatāṃ susāhitīṃ suputratāṃ । samāhitāyuraṣṭabhūtimabhyupaiti so’cirāt",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-6",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-pancharatnam-6-4",
+"text": "samāhitāyuraṣṭabhūtimabhyupaiti so’cirāt",
+"verse_text": "mahāgaṇeśapañcaratnamādareṇa yo’nvahaṃ । prajalpati prabhātake hṛdi smarangaṇeśvaram । arogatāmadoṣatāṃ susāhitīṃ suputratāṃ । samāhitāyuraṣṭabhūtimabhyupaiti so’cirāt",
+"metre": "panchachamara",
+"extra": {
+"verse": "ganesha-pancharatnam-6",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-1-1",
+"text": "japākusumasaṅkāśaṃ kāśyapeyaṃ mahādyutim",
+"verse_text": "japākusumasaṅkāśaṃ kāśyapeyaṃ mahādyutim । tamo’riṃ sarvapāpaghnaṃ praṇato’smi divākaram",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-1-2",
+"text": "tamo’riṃ sarvapāpaghnaṃ praṇato’smi divākaram",
+"verse_text": "japākusumasaṅkāśaṃ kāśyapeyaṃ mahādyutim । tamo’riṃ sarvapāpaghnaṃ praṇato’smi divākaram",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-2-1",
+"text": "dadhiśaṅkhatuṣārābhaṃ kṣīrodārṇavasambhavam",
+"verse_text": "dadhiśaṅkhatuṣārābhaṃ kṣīrodārṇavasambhavam । namāmi śaśinaṃ somaṃ śambhormukuṭabhūṣaṇam",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-2-2",
+"text": "namāmi śaśinaṃ somaṃ śambhormukuṭabhūṣaṇam",
+"verse_text": "dadhiśaṅkhatuṣārābhaṃ kṣīrodārṇavasambhavam । namāmi śaśinaṃ somaṃ śambhormukuṭabhūṣaṇam",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-3-1",
+"text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham",
+"verse_text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham । kumāraṃ śaktihastaṃ taṃ maṅgalaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-3-2",
+"text": "kumāraṃ śaktihastaṃ taṃ maṅgalaṃ praṇamāmyaham",
+"verse_text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham । kumāraṃ śaktihastaṃ taṃ maṅgalaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-4-1",
+"text": "priyaṅgukalikāśyāmaṃ rūpeṇāpratimaṃ budham",
+"verse_text": "priyaṅgukalikāśyāmaṃ rūpeṇāpratimaṃ budham । saumyaṃ saumyaguṇopetaṃ taṃ budhaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-4-2",
+"text": "saumyaṃ saumyaguṇopetaṃ taṃ budhaṃ praṇamāmyaham",
+"verse_text": "priyaṅgukalikāśyāmaṃ rūpeṇāpratimaṃ budham । saumyaṃ saumyaguṇopetaṃ taṃ budhaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-5-1",
+"text": "devānāṃ ca ṛṣīṇāṃ ca guruṃ kāñcanasannibham",
+"verse_text": "devānāṃ ca ṛṣīṇāṃ ca guruṃ kāñcanasannibham । buddhibhūtaṃ trilokeśaṃ taṃ namāmi bṛhaspatim",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-5-2",
+"text": "buddhibhūtaṃ trilokeśaṃ taṃ namāmi bṛhaspatim",
+"verse_text": "devānāṃ ca ṛṣīṇāṃ ca guruṃ kāñcanasannibham । buddhibhūtaṃ trilokeśaṃ taṃ namāmi bṛhaspatim",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-6-1",
+"text": "himakundamṛṇālābhaṃ daityānāṃ paramaṃ gurum",
+"verse_text": "himakundamṛṇālābhaṃ daityānāṃ paramaṃ gurum । sarvaśāstrapravaktāraṃ bhārgavaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-6-2",
+"text": "sarvaśāstrapravaktāraṃ bhārgavaṃ praṇamāmyaham",
+"verse_text": "himakundamṛṇālābhaṃ daityānāṃ paramaṃ gurum । sarvaśāstrapravaktāraṃ bhārgavaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-7-1",
+"text": "nīlāñjanasamābhāsaṃ raviputraṃ yamāgrajam",
+"verse_text": "nīlāñjanasamābhāsaṃ raviputraṃ yamāgrajam । chāyāmārtaṇḍasambhūtaṃ taṃ namāmi śanaiścaram",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-7-2",
+"text": "chāyāmārtaṇḍasambhūtaṃ taṃ namāmi śanaiścaram",
+"verse_text": "nīlāñjanasamābhāsaṃ raviputraṃ yamāgrajam । chāyāmārtaṇḍasambhūtaṃ taṃ namāmi śanaiścaram",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-8-1",
+"text": "ardhakāyaṃ mahāvīryaṃ candrādityavimardanam",
+"verse_text": "ardhakāyaṃ mahāvīryaṃ candrādityavimardanam । siṃhikāgarbhasambhūtaṃ taṃ rāhuṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-8-2",
+"text": "siṃhikāgarbhasambhūtaṃ taṃ rāhuṃ praṇamāmyaham",
+"verse_text": "ardhakāyaṃ mahāvīryaṃ candrādityavimardanam । siṃhikāgarbhasambhūtaṃ taṃ rāhuṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-9-1",
+"text": "palāśapuṣpasaṅkāśaṃ tārakāgrahamastakam",
+"verse_text": "palāśapuṣpasaṅkāśaṃ tārakāgrahamastakam । raudraṃ raudrātmakaṃ ghoraṃ taṃ ketuṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-9-2",
+"text": "raudraṃ raudrātmakaṃ ghoraṃ taṃ ketuṃ praṇamāmyaham",
+"verse_text": "palāśapuṣpasaṅkāśaṃ tārakāgrahamastakam । raudraṃ raudrātmakaṃ ghoraṃ taṃ ketuṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-10-1",
+"text": "iti vyāsamukhodgītaṃ yaḥ paṭhetsusamāhitaḥ",
+"verse_text": "iti vyāsamukhodgītaṃ yaḥ paṭhetsusamāhitaḥ । divā vā yadi vā rātrau vighnaśāntirbhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-10-2",
+"text": "divā vā yadi vā rātrau vighnaśāntirbhaviṣyati",
+"verse_text": "iti vyāsamukhodgītaṃ yaḥ paṭhetsusamāhitaḥ । divā vā yadi vā rātrau vighnaśāntirbhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-11-1",
+"text": "naranārīnṛpāṇāṃ ca bhavedduḥsvapnanāśanam",
+"verse_text": "naranārīnṛpāṇāṃ ca bhavedduḥsvapnanāśanam । aiśvaryamatulaṃ teṣāmārogyaṃ puṣṭivardhanam",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-11-2",
+"text": "aiśvaryamatulaṃ teṣāmārogyaṃ puṣṭivardhanam",
+"verse_text": "naranārīnṛpāṇāṃ ca bhavedduḥsvapnanāśanam । aiśvaryamatulaṃ teṣāmārogyaṃ puṣṭivardhanam",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-12-1",
+"text": "grahanakṣatrajāḥ pīḍāstaskarāgnisamudbhavāḥ",
+"verse_text": "grahanakṣatrajāḥ pīḍāstaskarāgnisamudbhavāḥ । tāḥ sarvāḥ praśamaṃ yānti vyāso brūte na saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-12",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-stotram-12-2",
+"text": "tāḥ sarvāḥ praśamaṃ yānti vyāso brūte na saṃśayaḥ",
+"verse_text": "grahanakṣatrajāḥ pīḍāstaskarāgnisamudbhavāḥ । tāḥ sarvāḥ praśamaṃ yānti vyāso brūte na saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-stotram-12",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-1-1",
+"text": "akhaṇḍamaṇḍalākāraṃ vyāptaṃ yena carācaram",
+"verse_text": "akhaṇḍamaṇḍalākāraṃ vyāptaṃ yena carācaram । tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-1-2",
+"text": "tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"verse_text": "akhaṇḍamaṇḍalākāraṃ vyāptaṃ yena carācaram । tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-2-1",
+"text": "ajñānatimirāndhasya jñānāñjanaśalākayā",
+"verse_text": "ajñānatimirāndhasya jñānāñjanaśalākayā । cakṣurunmīlitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-2-2",
+"text": "cakṣurunmīlitaṃ yena tasmai śrīgurave namaḥ",
+"verse_text": "ajñānatimirāndhasya jñānāñjanaśalākayā । cakṣurunmīlitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-3-1",
+"text": "gururbrahmā gururviṣṇurgururdevo maheśvaraḥ",
+"verse_text": "gururbrahmā gururviṣṇurgururdevo maheśvaraḥ । gurureva paraṃ brahma tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-3-2",
+"text": "gurureva paraṃ brahma tasmai śrīgurave namaḥ",
+"verse_text": "gururbrahmā gururviṣṇurgururdevo maheśvaraḥ । gurureva paraṃ brahma tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-4-1",
+"text": "sthāvaraṃ jaṅgamaṃ vyāptaṃ yatkiñcitsacarācaram",
+"verse_text": "sthāvaraṃ jaṅgamaṃ vyāptaṃ yatkiñcitsacarācaram । tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-4-2",
+"text": "tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"verse_text": "sthāvaraṃ jaṅgamaṃ vyāptaṃ yatkiñcitsacarācaram । tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-5-1",
+"text": "cinmayaṃ vyāpitaṃ sarvaṃ trailokyaṃ sacarācaram",
+"verse_text": "cinmayaṃ vyāpitaṃ sarvaṃ trailokyaṃ sacarācaram । asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-5-2",
+"text": "asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"verse_text": "cinmayaṃ vyāpitaṃ sarvaṃ trailokyaṃ sacarācaram । asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-6-1",
+"text": "sarvaśrutiśiroratnavirājitapadāmbujaḥ",
+"verse_text": "sarvaśrutiśiroratnavirājitapadāmbujaḥ । vedāntāmbujasūryo yastasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-6-2",
+"text": "vedāntāmbujasūryo yastasmai śrīgurave namaḥ",
+"verse_text": "sarvaśrutiśiroratnavirājitapadāmbujaḥ । vedāntāmbujasūryo yastasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-7-1",
+"text": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam",
+"verse_text": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam । nādabindukalātītaṃ tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-7-2",
+"text": "nādabindukalātītaṃ tasmai śrīgurave namaḥ",
+"verse_text": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam । nādabindukalātītaṃ tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-8-1",
+"text": "jñānaśaktisamārūḍhastattvamālāvibhūṣitaḥ",
+"verse_text": "jñānaśaktisamārūḍhastattvamālāvibhūṣitaḥ । bhuktimuktipradātā yastasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-8-2",
+"text": "bhuktimuktipradātā yastasmai śrīgurave namaḥ",
+"verse_text": "jñānaśaktisamārūḍhastattvamālāvibhūṣitaḥ । bhuktimuktipradātā yastasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-9-1",
+"text": "anekajanmasamprāptasarvakarmavidāhine",
+"verse_text": "anekajanmasamprāptasarvakarmavidāhine । svātmajñānaprabhāveṇa tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-9-2",
+"text": "svātmajñānaprabhāveṇa tasmai śrīgurave namaḥ",
+"verse_text": "anekajanmasamprāptasarvakarmavidāhine । svātmajñānaprabhāveṇa tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-10-1",
+"text": "śoṣaṇaṃ bhavasindhośca dīpanaṃ kṣarasampadām",
+"verse_text": "śoṣaṇaṃ bhavasindhośca dīpanaṃ kṣarasampadām । guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-10-2",
+"text": "guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
+"verse_text": "śoṣaṇaṃ bhavasindhośca dīpanaṃ kṣarasampadām । guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-11-1",
+"text": "na guroradhikaṃ tattvaṃ na guroradhikaṃ tapaḥ",
+"verse_text": "na guroradhikaṃ tattvaṃ na guroradhikaṃ tapaḥ । na guroradhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-11-2",
+"text": "na guroradhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
+"verse_text": "na guroradhikaṃ tattvaṃ na guroradhikaṃ tapaḥ । na guroradhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-12-1",
+"text": "mannāthaḥ śrījagannātho madguruḥ śrījagadguruḥ",
+"verse_text": "mannāthaḥ śrījagannātho madguruḥ śrījagadguruḥ । mamātmā sarvabhūtātmā tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-12",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-12-2",
+"text": "mamātmā sarvabhūtātmā tasmai śrīgurave namaḥ",
+"verse_text": "mannāthaḥ śrījagannātho madguruḥ śrījagadguruḥ । mamātmā sarvabhūtātmā tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-12",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-13-1",
+"text": "gururādiranādiśca guruḥ paramadaivatam",
+"verse_text": "gururādiranādiśca guruḥ paramadaivatam । gurumantrasamo nāsti tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-13",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-13-2",
+"text": "gurumantrasamo nāsti tasmai śrīgurave namaḥ",
+"verse_text": "gururādiranādiśca guruḥ paramadaivatam । gurumantrasamo nāsti tasmai śrīgurave namaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "guru-stotram-13",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-14-1",
+"text": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ",
+"verse_text": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ । dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam । ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ । bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+"metre": "mandakranta",
+"extra": {
+"verse": "guru-stotram-14",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-14-2",
+"text": "dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam",
+"verse_text": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ । dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam । ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ । bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+"metre": "mandakranta",
+"extra": {
+"verse": "guru-stotram-14",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-14-3",
+"text": "ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ",
+"verse_text": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ । dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam । ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ । bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+"metre": "mandakranta",
+"extra": {
+"verse": "guru-stotram-14",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-stotram-14-4",
+"text": "bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+"verse_text": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ । dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam । ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ । bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+"metre": "mandakranta",
+"extra": {
+"verse": "guru-stotram-14",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-1-1",
+"text": "he svāminātha karuṇākara dīnabandho",
+"verse_text": "he svāminātha karuṇākara dīnabandho । śrīpārvatīśamukhapaṅkajapadmabandho । śrīśādidevagaṇapūjitapādapadma । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-1-2",
+"text": "śrīpārvatīśamukhapaṅkajapadmabandho",
+"verse_text": "he svāminātha karuṇākara dīnabandho । śrīpārvatīśamukhapaṅkajapadmabandho । śrīśādidevagaṇapūjitapādapadma । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-1-3",
+"text": "śrīśādidevagaṇapūjitapādapadma",
+"verse_text": "he svāminātha karuṇākara dīnabandho । śrīpārvatīśamukhapaṅkajapadmabandho । śrīśādidevagaṇapūjitapādapadma । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-1",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-1-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "he svāminātha karuṇākara dīnabandho । śrīpārvatīśamukhapaṅkajapadmabandho । śrīśādidevagaṇapūjitapādapadma । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-1",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-2-1",
+"text": "devādhidevasuta devagaṇādhinātha",
+"verse_text": "devādhidevasuta devagaṇādhinātha । devendravandyamṛdupaṅkajamañjupāda । devarṣināradamunīndrasugītakīrte । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-2-2",
+"text": "devendravandyamṛdupaṅkajamañjupāda",
+"verse_text": "devādhidevasuta devagaṇādhinātha । devendravandyamṛdupaṅkajamañjupāda । devarṣināradamunīndrasugītakīrte । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-2-3",
+"text": "devarṣināradamunīndrasugītakīrte",
+"verse_text": "devādhidevasuta devagaṇādhinātha । devendravandyamṛdupaṅkajamañjupāda । devarṣināradamunīndrasugītakīrte । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-2",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-2-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "devādhidevasuta devagaṇādhinātha । devendravandyamṛdupaṅkajamañjupāda । devarṣināradamunīndrasugītakīrte । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-2",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-3-1",
+"text": "nityānnadānaniratākhilarogahārin",
+"verse_text": "nityānnadānaniratākhilarogahārin । bhāgyapradātaparipūritabhaktakāma । śrutyāgamapraṇavavācyanijasvarūpa । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-3-2",
+"text": "bhāgyapradātaparipūritabhaktakāma",
+"verse_text": "nityānnadānaniratākhilarogahārin । bhāgyapradātaparipūritabhaktakāma । śrutyāgamapraṇavavācyanijasvarūpa । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-3-3",
+"text": "śrutyāgamapraṇavavācyanijasvarūpa",
+"verse_text": "nityānnadānaniratākhilarogahārin । bhāgyapradātaparipūritabhaktakāma । śrutyāgamapraṇavavācyanijasvarūpa । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-3",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-3-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "nityānnadānaniratākhilarogahārin । bhāgyapradātaparipūritabhaktakāma । śrutyāgamapraṇavavācyanijasvarūpa । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-3",
+"line": 3
+},
+"tries": 3
+}
+],
+[
+{
+"id": "subrahmanya-ashtakam-4-1",
+"text": "krauñcāsurendraparikhaṇḍana śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe",
+"verse_text": "krauñcāsurendraparikhaṇḍana śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe । śrīkuṇḍalīśadharatuṇḍaśikhīndravāha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-4-2",
+"text": "śrīkuṇḍalīśadharatuṇḍaśikhīndravāha",
+"verse_text": "krauñcāsurendraparikhaṇḍana śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe । śrīkuṇḍalīśadharatuṇḍaśikhīndravāha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-4-3",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "krauñcāsurendraparikhaṇḍana śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe । śrīkuṇḍalīśadharatuṇḍaśikhīndravāha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-4",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-5-1",
+"text": "devādhidevarathamaṇḍalamadhyavedya",
+"verse_text": "devādhidevarathamaṇḍalamadhyavedya । devendrapīṭhanagaraṃ dṛḍhacāpahastam । śūraṃ nihatya surakoṭibhirīḍyamāna । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-5-2",
+"text": "devendrapīṭhanagaraṃ dṛḍhacāpahastam",
+"verse_text": "devādhidevarathamaṇḍalamadhyavedya । devendrapīṭhanagaraṃ dṛḍhacāpahastam । śūraṃ nihatya surakoṭibhirīḍyamāna । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-5-3",
+"text": "śūraṃ nihatya surakoṭibhirīḍyamāna",
+"verse_text": "devādhidevarathamaṇḍalamadhyavedya । devendrapīṭhanagaraṃ dṛḍhacāpahastam । śūraṃ nihatya surakoṭibhirīḍyamāna । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-5",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-5-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "devādhidevarathamaṇḍalamadhyavedya । devendrapīṭhanagaraṃ dṛḍhacāpahastam । śūraṃ nihatya surakoṭibhirīḍyamāna । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-5",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-6-1",
+"text": "hārādiratnamaṇiyuktakirīṭahāra",
+"verse_text": "hārādiratnamaṇiyuktakirīṭahāra । keyūrakuṇḍalalasatkavacābhirāma । he vīra tārakajayāmaravṛndavandya । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-6-2",
+"text": "keyūrakuṇḍalalasatkavacābhirāma",
+"verse_text": "hārādiratnamaṇiyuktakirīṭahāra । keyūrakuṇḍalalasatkavacābhirāma । he vīra tārakajayāmaravṛndavandya । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-6-3",
+"text": "he vīra tārakajayāmaravṛndavandya",
+"verse_text": "hārādiratnamaṇiyuktakirīṭahāra । keyūrakuṇḍalalasatkavacābhirāma । he vīra tārakajayāmaravṛndavandya । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-6",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-6-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "hārādiratnamaṇiyuktakirīṭahāra । keyūrakuṇḍalalasatkavacābhirāma । he vīra tārakajayāmaravṛndavandya । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-6",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-7-1",
+"text": "pañcākṣarādimanumantritagāṅgatoyaiḥ",
+"verse_text": "pañcākṣarādimanumantritagāṅgatoyaiḥ । pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ । paṭṭābhiṣikta hariyukta parāsanātha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-7-2",
+"text": "pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ",
+"verse_text": "pañcākṣarādimanumantritagāṅgatoyaiḥ । pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ । paṭṭābhiṣikta hariyukta parāsanātha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-7-3",
+"text": "paṭṭābhiṣikta hariyukta parāsanātha",
+"verse_text": "pañcākṣarādimanumantritagāṅgatoyaiḥ । pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ । paṭṭābhiṣikta hariyukta parāsanātha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-7",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-7-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "pañcākṣarādimanumantritagāṅgatoyaiḥ । pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ । paṭṭābhiṣikta hariyukta parāsanātha । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-7",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-8-1",
+"text": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā",
+"verse_text": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā । kāmādirogakaluṣīkṛtaduṣṭacittam । siktvā tu māmava kalādharakāntikāntyā । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-8-2",
+"text": "kāmādirogakaluṣīkṛtaduṣṭacittam",
+"verse_text": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā । kāmādirogakaluṣīkṛtaduṣṭacittam । siktvā tu māmava kalādharakāntikāntyā । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-8-3",
+"text": "siktvā tu māmava kalādharakāntikāntyā",
+"verse_text": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā । kāmādirogakaluṣīkṛtaduṣṭacittam । siktvā tu māmava kalādharakāntikāntyā । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-8",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-8-4",
+"text": "vallīsanātha mama dehi karāvalambam",
+"verse_text": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā । kāmādirogakaluṣīkṛtaduṣṭacittam । siktvā tu māmava kalādharakāntikāntyā । vallīsanātha mama dehi karāvalambam",
+"metre": "vasantatilaka",
+"extra": {
+"verse": "subrahmanya-ashtakam-8",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-9-1",
+"text": "subrahmaṇyāṣṭakaṃ puṇyaṃ ye paṭhanti dvijottamāḥ",
+"verse_text": "subrahmaṇyāṣṭakaṃ puṇyaṃ ye paṭhanti dvijottamāḥ । te sarve muktimāyānti subrahmaṇyaprasādataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "subrahmanya-ashtakam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-9-2",
+"text": "te sarve muktimāyānti subrahmaṇyaprasādataḥ",
+"verse_text": "subrahmaṇyāṣṭakaṃ puṇyaṃ ye paṭhanti dvijottamāḥ । te sarve muktimāyānti subrahmaṇyaprasādataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "subrahmanya-ashtakam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-10-1",
+"text": "subrahmaṇyāṣṭakamidaṃ prātarutthāya yaḥ paṭhet",
+"verse_text": "subrahmaṇyāṣṭakamidaṃ prātarutthāya yaḥ paṭhet । koṭijanmakṛtaṃ pāpaṃ tatkṣaṇādeva naśyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "subrahmanya-ashtakam-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-ashtakam-10-2",
+"text": "koṭijanmakṛtaṃ pāpaṃ tatkṣaṇādeva naśyati",
+"verse_text": "subrahmaṇyāṣṭakamidaṃ prātarutthāya yaḥ paṭhet । koṭijanmakṛtaṃ pāpaṃ tatkṣaṇādeva naśyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "subrahmanya-ashtakam-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-1-1",
+"text": "vītākhilaviṣayecchaṃ jātānandāśrupulakamatyaccham",
+"verse_text": "vītākhilaviṣayecchaṃ jātānandāśrupulakamatyaccham । sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-1-2",
+"text": "sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam",
+"verse_text": "vītākhilaviṣayecchaṃ jātānandāśrupulakamatyaccham । sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-2-1",
+"text": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam",
+"verse_text": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam । sañjīvanamāśāse mañjulamahimānamañjanābhāgyam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-2-2",
+"text": "sañjīvanamāśāse mañjulamahimānamañjanābhāgyam",
+"verse_text": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam । sañjīvanamāśāse mañjulamahimānamañjanābhāgyam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-3-1",
+"text": "śambaravairiśarātigamambujadalavipulalocanodāram",
+"verse_text": "śambaravairiśarātigamambujadalavipulalocanodāram । kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambe",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-3-2",
+"text": "kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambe",
+"verse_text": "śambaravairiśarātigamambujadalavipulalocanodāram । kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambe",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-4-1",
+"text": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+"verse_text": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ । dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-4-2",
+"text": "dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+"verse_text": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ । dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-5-1",
+"text": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam",
+"verse_text": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam । dīnajanāvanadīkṣaṃ pavanatapaḥpākapuñjamadrākṣam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-5-2",
+"text": "dīnajanāvanadīkṣaṃ pavanatapaḥpākapuñjamadrākṣam",
+"verse_text": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam । dīnajanāvanadīkṣaṃ pavanatapaḥpākapuñjamadrākṣam",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-6-1",
+"text": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam",
+"verse_text": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam । ciramiha nikhilānbhogānbhuktvā śrīrāmabhaktibhāgbhavati",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanumat-pancharatnam-6-2",
+"text": "ciramiha nikhilānbhogānbhuktvā śrīrāmabhaktibhāgbhavati",
+"verse_text": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam । ciramiha nikhilānbhogānbhuktvā śrīrāmabhaktibhāgbhavati",
+"metre": "giti",
+"extra": {
+"verse": "hanumat-pancharatnam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-1-1",
+"text": "hanumānañjanāsūnurvāyuputro mahābalaḥ",
+"verse_text": "hanumānañjanāsūnurvāyuputro mahābalaḥ । rāmeṣṭaḥ phālgunasakhaḥ piṅgākṣo’mitavikramaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-1-2",
+"text": "rāmeṣṭaḥ phālgunasakhaḥ piṅgākṣo’mitavikramaḥ",
+"verse_text": "hanumānañjanāsūnurvāyuputro mahābalaḥ । rāmeṣṭaḥ phālgunasakhaḥ piṅgākṣo’mitavikramaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-2-1",
+"text": "udadhikramaṇaścaiva sītāśokavināśanaḥ",
+"verse_text": "udadhikramaṇaścaiva sītāśokavināśanaḥ । lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-2-2",
+"text": "lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā",
+"verse_text": "udadhikramaṇaścaiva sītāśokavināśanaḥ । lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-3-1",
+"text": "evaṃ dvādaśa nāmāni kapīndrasya mahātmanaḥ",
+"verse_text": "evaṃ dvādaśa nāmāni kapīndrasya mahātmanaḥ । svāpakāle prabodhe ca yātrākāle ca yaḥ paṭhet",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-3-2",
+"text": "svāpakāle prabodhe ca yātrākāle ca yaḥ paṭhet",
+"verse_text": "evaṃ dvādaśa nāmāni kapīndrasya mahātmanaḥ । svāpakāle prabodhe ca yātrākāle ca yaḥ paṭhet",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-4-1",
+"text": "tasya sarvabhayaṃ nāsti raṇe ca vijayī bhavet",
+"verse_text": "tasya sarvabhayaṃ nāsti raṇe ca vijayī bhavet । rājadvāre gahvare ca bhayaṃ nāsti kadācana",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "hanuman-twelve-names-4-2",
+"text": "rājadvāre gahvare ca bhayaṃ nāsti kadācana",
+"verse_text": "tasya sarvabhayaṃ nāsti raṇe ca vijayī bhavet । rājadvāre gahvare ca bhayaṃ nāsti kadācana",
+"metre": "anushtubh",
+"extra": {
+"verse": "hanuman-twelve-names-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-1-1",
+"text": "sumukhaścaikadantaśca kapilo gajakarṇakaḥ",
+"verse_text": "sumukhaścaikadantaśca kapilo gajakarṇakaḥ । lambodaraśca vikaṭo vighnanāśo gaṇādhipaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-1-2",
+"text": "lambodaraśca vikaṭo vighnanāśo gaṇādhipaḥ",
+"verse_text": "sumukhaścaikadantaśca kapilo gajakarṇakaḥ । lambodaraśca vikaṭo vighnanāśo gaṇādhipaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-2-1",
+"text": "dhūmraketurgaṇādhyakṣo bhālacandro gajānanaḥ",
+"verse_text": "dhūmraketurgaṇādhyakṣo bhālacandro gajānanaḥ । dvādaśaitāni nāmāni yaḥ paṭhecchṛṇuyādapi",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-2-2",
+"text": "dvādaśaitāni nāmāni yaḥ paṭhecchṛṇuyādapi",
+"verse_text": "dhūmraketurgaṇādhyakṣo bhālacandro gajānanaḥ । dvādaśaitāni nāmāni yaḥ paṭhecchṛṇuyādapi",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-3-1",
+"text": "vidyārambhe vivāhe ca praveśe nirgame tathā",
+"verse_text": "vidyārambhe vivāhe ca praveśe nirgame tathā । saṅgrāme saṅkaṭe caiva vighnastasya na jāyate",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-3-2",
+"text": "saṅgrāme saṅkaṭe caiva vighnastasya na jāyate",
+"verse_text": "vidyārambhe vivāhe ca praveśe nirgame tathā । saṅgrāme saṅkaṭe caiva vighnastasya na jāyate",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-4-1",
+"text": "śuklāmbaradharaṃ devaṃ śaśivarṇaṃ caturbhujam",
+"verse_text": "śuklāmbaradharaṃ devaṃ śaśivarṇaṃ caturbhujam । prasannavadanaṃ dhyāyetsarvavighnopaśāntaye",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-twelve-names-4-2",
+"text": "prasannavadanaṃ dhyāyetsarvavighnopaśāntaye",
+"verse_text": "śuklāmbaradharaṃ devaṃ śaśivarṇaṃ caturbhujam । prasannavadanaṃ dhyāyetsarvavighnopaśāntaye",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-twelve-names-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-1-1",
+"text": "ādideva namastubhyaṃ prasīda mama bhāskara",
+"verse_text": "ādideva namastubhyaṃ prasīda mama bhāskara । divākara namastubhyaṃ prabhākara namo’stu te",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-1-2",
+"text": "divākara namastubhyaṃ prabhākara namo’stu te",
+"verse_text": "ādideva namastubhyaṃ prasīda mama bhāskara । divākara namastubhyaṃ prabhākara namo’stu te",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-2-1",
+"text": "saptāśvarathamārūḍhaṃ pracaṇḍaṃ kaśyapātmajam",
+"verse_text": "saptāśvarathamārūḍhaṃ pracaṇḍaṃ kaśyapātmajam । śvetapadmadharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-2-2",
+"text": "śvetapadmadharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "saptāśvarathamārūḍhaṃ pracaṇḍaṃ kaśyapātmajam । śvetapadmadharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-3-1",
+"text": "lohitaṃ rathamārūḍhaṃ sarvalokapitāmaham",
+"verse_text": "lohitaṃ rathamārūḍhaṃ sarvalokapitāmaham । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-3-2",
+"text": "mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "lohitaṃ rathamārūḍhaṃ sarvalokapitāmaham । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-4-1",
+"text": "traiguṇyaṃ ca mahāśūraṃ brahmaviṣṇumaheśvaram",
+"verse_text": "traiguṇyaṃ ca mahāśūraṃ brahmaviṣṇumaheśvaram । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-4-2",
+"text": "mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "traiguṇyaṃ ca mahāśūraṃ brahmaviṣṇumaheśvaram । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-5-1",
+"text": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumākāśameva ca",
+"verse_text": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumākāśameva ca । prabhuṃ ca sarvalokānāṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-5-2",
+"text": "prabhuṃ ca sarvalokānāṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumākāśameva ca । prabhuṃ ca sarvalokānāṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-6-1",
+"text": "bandhūkapuṣpasaṅkāśaṃ hārakuṇḍalabhūṣitam",
+"verse_text": "bandhūkapuṣpasaṅkāśaṃ hārakuṇḍalabhūṣitam । ekacakradharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-6-2",
+"text": "ekacakradharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "bandhūkapuṣpasaṅkāśaṃ hārakuṇḍalabhūṣitam । ekacakradharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-7-1",
+"text": "taṃ sūryaṃ jagatkartāraṃ mahātejaḥpradīpanam",
+"verse_text": "taṃ sūryaṃ jagatkartāraṃ mahātejaḥpradīpanam । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-7-2",
+"text": "mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "taṃ sūryaṃ jagatkartāraṃ mahātejaḥpradīpanam । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-8-1",
+"text": "taṃ sūryaṃ jagatāṃ nāthaṃ jñānavijñānamokṣadam",
+"verse_text": "taṃ sūryaṃ jagatāṃ nāthaṃ jñānavijñānamokṣadam । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-8-2",
+"text": "mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"verse_text": "taṃ sūryaṃ jagatāṃ nāthaṃ jñānavijñānamokṣadam । mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-9-1",
+"text": "sūryāṣṭakaṃ paṭhennityaṃ grahapīḍāpraṇāśanam",
+"verse_text": "sūryāṣṭakaṃ paṭhennityaṃ grahapīḍāpraṇāśanam । aputro labhate putraṃ daridro dhanavānbhavet",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-9-2",
+"text": "aputro labhate putraṃ daridro dhanavānbhavet",
+"verse_text": "sūryāṣṭakaṃ paṭhennityaṃ grahapīḍāpraṇāśanam । aputro labhate putraṃ daridro dhanavānbhavet",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-10-1",
+"text": "āmiṣaṃ madhupānaṃ ca yaḥ karoti raverdine",
+"verse_text": "āmiṣaṃ madhupānaṃ ca yaḥ karoti raverdine । saptajanma bhavedrogī janmajanma daridratā",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-10-2",
+"text": "saptajanma bhavedrogī janmajanma daridratā",
+"verse_text": "āmiṣaṃ madhupānaṃ ca yaḥ karoti raverdine । saptajanma bhavedrogī janmajanma daridratā",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-11-1",
+"text": "strītailamadhumāṃsāni yastyajettu raverdine",
+"verse_text": "strītailamadhumāṃsāni yastyajettu raverdine । na vyādhiḥ śokadāridryaṃ sūryalokaṃ sa gacchati",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "surya-ashtakam-11-2",
+"text": "na vyādhiḥ śokadāridryaṃ sūryalokaṃ sa gacchati",
+"verse_text": "strītailamadhumāṃsāni yastyajettu raverdine । na vyādhiḥ śokadāridryaṃ sūryalokaṃ sa gacchati",
+"metre": "anushtubh",
+"extra": {
+"verse": "surya-ashtakam-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-1-1",
+"text": "śarīraṃ surūpaṃ tathā vā kalatraṃ",
+"verse_text": "śarīraṃ surūpaṃ tathā vā kalatraṃ । yaśaścāru citraṃ dhanaṃ merutulyam । manaścenna lagnaṃ hareraṅghripadme । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-1-2",
+"text": "yaśaścāru citraṃ dhanaṃ merutulyam",
+"verse_text": "śarīraṃ surūpaṃ tathā vā kalatraṃ । yaśaścāru citraṃ dhanaṃ merutulyam । manaścenna lagnaṃ hareraṅghripadme । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-1-3",
+"text": "manaścenna lagnaṃ hareraṅghripadme",
+"verse_text": "śarīraṃ surūpaṃ tathā vā kalatraṃ । yaśaścāru citraṃ dhanaṃ merutulyam । manaścenna lagnaṃ hareraṅghripadme । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-1",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-1-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "śarīraṃ surūpaṃ tathā vā kalatraṃ । yaśaścāru citraṃ dhanaṃ merutulyam । manaścenna lagnaṃ hareraṅghripadme । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-1",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-2-1",
+"text": "kalatraṃ dhanaṃ putrapautrādi sarvaṃ",
+"verse_text": "kalatraṃ dhanaṃ putrapautrādi sarvaṃ । gṛhaṃ bāndhavāḥ sarvametaddhi jātam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-2-2",
+"text": "gṛhaṃ bāndhavāḥ sarvametaddhi jātam",
+"verse_text": "kalatraṃ dhanaṃ putrapautrādi sarvaṃ । gṛhaṃ bāndhavāḥ sarvametaddhi jātam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-2-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "kalatraṃ dhanaṃ putrapautrādi sarvaṃ । gṛhaṃ bāndhavāḥ sarvametaddhi jātam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-2",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-2-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "kalatraṃ dhanaṃ putrapautrādi sarvaṃ । gṛhaṃ bāndhavāḥ sarvametaddhi jātam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-2",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-3-1",
+"text": "ṣaḍaṅgādivedo mukhe śāstravidyā",
+"verse_text": "ṣaḍaṅgādivedo mukhe śāstravidyā । kavitvādi gadyaṃ supadyaṃ karoti । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-3-2",
+"text": "kavitvādi gadyaṃ supadyaṃ karoti",
+"verse_text": "ṣaḍaṅgādivedo mukhe śāstravidyā । kavitvādi gadyaṃ supadyaṃ karoti । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-3-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "ṣaḍaṅgādivedo mukhe śāstravidyā । kavitvādi gadyaṃ supadyaṃ karoti । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-3",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-3-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "ṣaḍaṅgādivedo mukhe śāstravidyā । kavitvādi gadyaṃ supadyaṃ karoti । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-3",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-4-1",
+"text": "videśeṣu mānyaḥ svadeśeṣu dhanyaḥ",
+"verse_text": "videśeṣu mānyaḥ svadeśeṣu dhanyaḥ । sadācāravṛtteṣu matto na cānyaḥ । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-4-2",
+"text": "sadācāravṛtteṣu matto na cānyaḥ",
+"verse_text": "videśeṣu mānyaḥ svadeśeṣu dhanyaḥ । sadācāravṛtteṣu matto na cānyaḥ । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-4-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "videśeṣu mānyaḥ svadeśeṣu dhanyaḥ । sadācāravṛtteṣu matto na cānyaḥ । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-4",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-4-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "videśeṣu mānyaḥ svadeśeṣu dhanyaḥ । sadācāravṛtteṣu matto na cānyaḥ । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-4",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-5-1",
+"text": "kṣamāmaṇḍale bhūpabhūpālavṛndaiḥ",
+"verse_text": "kṣamāmaṇḍale bhūpabhūpālavṛndaiḥ । sadā sevitaṃ yasya pādāravindam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-5-2",
+"text": "sadā sevitaṃ yasya pādāravindam",
+"verse_text": "kṣamāmaṇḍale bhūpabhūpālavṛndaiḥ । sadā sevitaṃ yasya pādāravindam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-5-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "kṣamāmaṇḍale bhūpabhūpālavṛndaiḥ । sadā sevitaṃ yasya pādāravindam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-5",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-5-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "kṣamāmaṇḍale bhūpabhūpālavṛndaiḥ । sadā sevitaṃ yasya pādāravindam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-5",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-6-1",
+"text": "yaśo me gataṃ dikṣu dānapratāpāj",
+"verse_text": "yaśo me gataṃ dikṣu dānapratāpāj । jagadvastu sarvaṃ kare yatprasādāt । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-6-2",
+"text": "jagadvastu sarvaṃ kare yatprasādāt",
+"verse_text": "yaśo me gataṃ dikṣu dānapratāpāj । jagadvastu sarvaṃ kare yatprasādāt । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-6-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "yaśo me gataṃ dikṣu dānapratāpāj । jagadvastu sarvaṃ kare yatprasādāt । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-6",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-6-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "yaśo me gataṃ dikṣu dānapratāpāj । jagadvastu sarvaṃ kare yatprasādāt । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-6",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-7-1",
+"text": "na bhoge na yoge na vā vājirājau",
+"verse_text": "na bhoge na yoge na vā vājirājau । na kāntāmukhe naiva vitteṣu cittam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-7-2",
+"text": "na kāntāmukhe naiva vitteṣu cittam",
+"verse_text": "na bhoge na yoge na vā vājirājau । na kāntāmukhe naiva vitteṣu cittam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-7-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "na bhoge na yoge na vā vājirājau । na kāntāmukhe naiva vitteṣu cittam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-7",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-7-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "na bhoge na yoge na vā vājirājau । na kāntāmukhe naiva vitteṣu cittam । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-7",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-8-1",
+"text": "araṇye na vā svasya gehe na kārye",
+"verse_text": "araṇye na vā svasya gehe na kārye । na dehe mano vartate me tvanarghye । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-8-2",
+"text": "na dehe mano vartate me tvanarghye",
+"verse_text": "araṇye na vā svasya gehe na kārye । na dehe mano vartate me tvanarghye । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-8-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "araṇye na vā svasya gehe na kārye । na dehe mano vartate me tvanarghye । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-8",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-8-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "araṇye na vā svasya gehe na kārye । na dehe mano vartate me tvanarghye । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-8",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-9-1",
+"text": "anarghyāṇi ratnāni muktāni samyak",
+"verse_text": "anarghyāṇi ratnāni muktāni samyak । samāliṅgitā kāminī yāminīṣu । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-9-2",
+"text": "samāliṅgitā kāminī yāminīṣu",
+"verse_text": "anarghyāṇi ratnāni muktāni samyak । samāliṅgitā kāminī yāminīṣu । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-9-3",
+"text": "guroraṅghripadme manaścenna lagnaṃ",
+"verse_text": "anarghyāṇi ratnāni muktāni samyak । samāliṅgitā kāminī yāminīṣu । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-9",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-9-4",
+"text": "tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"verse_text": "anarghyāṇi ratnāni muktāni samyak । samāliṅgitā kāminī yāminīṣu । guroraṅghripadme manaścenna lagnaṃ । tataḥ kiṃ tataḥ kiṃ tataḥ kiṃ tataḥ kim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-9",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-10-1",
+"text": "guroraṣṭakaṃ yaḥ paṭhetpuṇyadehī",
+"verse_text": "guroraṣṭakaṃ yaḥ paṭhetpuṇyadehī । yatirbhūpatirbrahmacārī ca gehī । labhedvāñchitārthaṃ padaṃ brahmasaṃjñaṃ । guroruktavākye mano yasya lagnam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-10-2",
+"text": "yatirbhūpatirbrahmacārī ca gehī",
+"verse_text": "guroraṣṭakaṃ yaḥ paṭhetpuṇyadehī । yatirbhūpatirbrahmacārī ca gehī । labhedvāñchitārthaṃ padaṃ brahmasaṃjñaṃ । guroruktavākye mano yasya lagnam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-10",
+"line": 1
+},
+"tries": 3
+}
+],
+[
+{
+"id": "guru-ashtakam-10-3",
+"text": "labhedvāñchitārthaṃ padaṃ brahmasaṃjñaṃ",
+"verse_text": "guroraṣṭakaṃ yaḥ paṭhetpuṇyadehī । yatirbhūpatirbrahmacārī ca gehī । labhedvāñchitārthaṃ padaṃ brahmasaṃjñaṃ । guroruktavākye mano yasya lagnam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-10",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "guru-ashtakam-10-4",
+"text": "guroruktavākye mano yasya lagnam",
+"verse_text": "guroraṣṭakaṃ yaḥ paṭhetpuṇyadehī । yatirbhūpatirbrahmacārī ca gehī । labhedvāñchitārthaṃ padaṃ brahmasaṃjñaṃ । guroruktavākye mano yasya lagnam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "guru-ashtakam-10",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-1-1",
+"text": "koṇo’ntako raudrayamo’tha babhruḥ",
+"verse_text": "koṇo’ntako raudrayamo’tha babhruḥ । kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ । nityaṃ smṛto yo harate ca pīḍāṃ । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-1-2",
+"text": "kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ",
+"verse_text": "koṇo’ntako raudrayamo’tha babhruḥ । kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ । nityaṃ smṛto yo harate ca pīḍāṃ । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-1-3",
+"text": "nityaṃ smṛto yo harate ca pīḍāṃ",
+"verse_text": "koṇo’ntako raudrayamo’tha babhruḥ । kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ । nityaṃ smṛto yo harate ca pīḍāṃ । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-1",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-1-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "koṇo’ntako raudrayamo’tha babhruḥ । kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ । nityaṃ smṛto yo harate ca pīḍāṃ । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-1",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-2-1",
+"text": "surāsurāḥ kiṃpuruṣoragendrā",
+"verse_text": "surāsurāḥ kiṃpuruṣoragendrā । gandharvavidyādharapannagāśca । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-2-2",
+"text": "gandharvavidyādharapannagāśca",
+"verse_text": "surāsurāḥ kiṃpuruṣoragendrā । gandharvavidyādharapannagāśca । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-2-3",
+"text": "pīḍyanti sarve viṣamasthitena",
+"verse_text": "surāsurāḥ kiṃpuruṣoragendrā । gandharvavidyādharapannagāśca । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-2",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-2-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "surāsurāḥ kiṃpuruṣoragendrā । gandharvavidyādharapannagāśca । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-2",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-3-1",
+"text": "narā narendrāḥ paśavo mṛgendrā",
+"verse_text": "narā narendrāḥ paśavo mṛgendrā । vanyāśca ye kīṭapataṅgabhṛṅgāḥ । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-3-2",
+"text": "vanyāśca ye kīṭapataṅgabhṛṅgāḥ",
+"verse_text": "narā narendrāḥ paśavo mṛgendrā । vanyāśca ye kīṭapataṅgabhṛṅgāḥ । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-3-3",
+"text": "pīḍyanti sarve viṣamasthitena",
+"verse_text": "narā narendrāḥ paśavo mṛgendrā । vanyāśca ye kīṭapataṅgabhṛṅgāḥ । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-3",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-3-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "narā narendrāḥ paśavo mṛgendrā । vanyāśca ye kīṭapataṅgabhṛṅgāḥ । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-3",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-4-1",
+"text": "deśāśca durgāṇi vanāni yatra",
+"verse_text": "deśāśca durgāṇi vanāni yatra । senāniveśāḥ purapattanāni । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-4-2",
+"text": "senāniveśāḥ purapattanāni",
+"verse_text": "deśāśca durgāṇi vanāni yatra । senāniveśāḥ purapattanāni । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-4-3",
+"text": "pīḍyanti sarve viṣamasthitena",
+"verse_text": "deśāśca durgāṇi vanāni yatra । senāniveśāḥ purapattanāni । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-4",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-4-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "deśāśca durgāṇi vanāni yatra । senāniveśāḥ purapattanāni । pīḍyanti sarve viṣamasthitena । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-4",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-5-1",
+"text": "tilairyavairmāṣaguḍānnadānair",
+"verse_text": "tilairyavairmāṣaguḍānnadānair । lohena nīlāmbaradānato vā । prīṇāti mantrairnijavāsare ca । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-5-2",
+"text": "lohena nīlāmbaradānato vā",
+"verse_text": "tilairyavairmāṣaguḍānnadānair । lohena nīlāmbaradānato vā । prīṇāti mantrairnijavāsare ca । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-5-3",
+"text": "prīṇāti mantrairnijavāsare ca",
+"verse_text": "tilairyavairmāṣaguḍānnadānair । lohena nīlāmbaradānato vā । prīṇāti mantrairnijavāsare ca । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-5",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-5-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "tilairyavairmāṣaguḍānnadānair । lohena nīlāmbaradānato vā । prīṇāti mantrairnijavāsare ca । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-5",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-6-1",
+"text": "prayāgakūle yamunātaṭe ca",
+"verse_text": "prayāgakūle yamunātaṭe ca । sarasvatīpuṇyajale guhāyām । yo yogināṃ dhyānagato’pi sūkṣmas । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-6-2",
+"text": "sarasvatīpuṇyajale guhāyām",
+"verse_text": "prayāgakūle yamunātaṭe ca । sarasvatīpuṇyajale guhāyām । yo yogināṃ dhyānagato’pi sūkṣmas । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-6-3",
+"text": "yo yogināṃ dhyānagato’pi sūkṣmas",
+"verse_text": "prayāgakūle yamunātaṭe ca । sarasvatīpuṇyajale guhāyām । yo yogināṃ dhyānagato’pi sūkṣmas । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-6",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-6-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "prayāgakūle yamunātaṭe ca । sarasvatīpuṇyajale guhāyām । yo yogināṃ dhyānagato’pi sūkṣmas । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-6",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-7-1",
+"text": "anyapradeśātsvagṛhaṃ praviṣṭas",
+"verse_text": "anyapradeśātsvagṛhaṃ praviṣṭas । tadīyavāre sa naraḥ sukhī syāt । gṛhādgato yo na punaḥ prayāti । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-7-2",
+"text": "tadīyavāre sa naraḥ sukhī syāt",
+"verse_text": "anyapradeśātsvagṛhaṃ praviṣṭas । tadīyavāre sa naraḥ sukhī syāt । gṛhādgato yo na punaḥ prayāti । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-7-3",
+"text": "gṛhādgato yo na punaḥ prayāti",
+"verse_text": "anyapradeśātsvagṛhaṃ praviṣṭas । tadīyavāre sa naraḥ sukhī syāt । gṛhādgato yo na punaḥ prayāti । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-7",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-7-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "anyapradeśātsvagṛhaṃ praviṣṭas । tadīyavāre sa naraḥ sukhī syāt । gṛhādgato yo na punaḥ prayāti । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-7",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-8-1",
+"text": "sraṣṭā svayambhūrbhuvanatrayasya",
+"verse_text": "sraṣṭā svayambhūrbhuvanatrayasya । trātā harīśo harate pinākī । ekastridhā ṛgyajuḥsāmamūrtis । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-8-2",
+"text": "trātā harīśo harate pinākī",
+"verse_text": "sraṣṭā svayambhūrbhuvanatrayasya । trātā harīśo harate pinākī । ekastridhā ṛgyajuḥsāmamūrtis । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-8-3",
+"text": "ekastridhā ṛgyajuḥsāmamūrtis",
+"verse_text": "sraṣṭā svayambhūrbhuvanatrayasya । trātā harīśo harate pinākī । ekastridhā ṛgyajuḥsāmamūrtis । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-8",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-8-4",
+"text": "tasmai namaḥ śrīravinandanāya",
+"verse_text": "sraṣṭā svayambhūrbhuvanatrayasya । trātā harīśo harate pinākī । ekastridhā ṛgyajuḥsāmamūrtis । tasmai namaḥ śrīravinandanāya",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-8",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-9-1",
+"text": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte",
+"verse_text": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte । nityaṃ suputraiḥ paśubāndhavaiśca । paṭhettu saukhyaṃ bhuvi bhogayuktaḥ । prāpnoti nirvāṇapadaṃ tadante",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-9-2",
+"text": "nityaṃ suputraiḥ paśubāndhavaiśca",
+"verse_text": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte । nityaṃ suputraiḥ paśubāndhavaiśca । paṭhettu saukhyaṃ bhuvi bhogayuktaḥ । prāpnoti nirvāṇapadaṃ tadante",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-9-3",
+"text": "paṭhettu saukhyaṃ bhuvi bhogayuktaḥ",
+"verse_text": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte । nityaṃ suputraiḥ paśubāndhavaiśca । paṭhettu saukhyaṃ bhuvi bhogayuktaḥ । prāpnoti nirvāṇapadaṃ tadante",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-9",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-9-4",
+"text": "prāpnoti nirvāṇapadaṃ tadante",
+"verse_text": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte । nityaṃ suputraiḥ paśubāndhavaiśca । paṭhettu saukhyaṃ bhuvi bhogayuktaḥ । prāpnoti nirvāṇapadaṃ tadante",
+"metre": "upajati",
+"extra": {
+"verse": "shani-stotram-9",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-10-1",
+"text": "koṇasthaḥ piṅgalo babhruḥ kṛṣṇo raudro’ntako yamaḥ",
+"verse_text": "koṇasthaḥ piṅgalo babhruḥ kṛṣṇo raudro’ntako yamaḥ । sauriḥ śanaiścaro mandaḥ pippalādena saṃstutaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "shani-stotram-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-10-2",
+"text": "sauriḥ śanaiścaro mandaḥ pippalādena saṃstutaḥ",
+"verse_text": "koṇasthaḥ piṅgalo babhruḥ kṛṣṇo raudro’ntako yamaḥ । sauriḥ śanaiścaro mandaḥ pippalādena saṃstutaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "shani-stotram-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-11-1",
+"text": "etāni daśa nāmāni prātarutthāya yaḥ paṭhet",
+"verse_text": "etāni daśa nāmāni prātarutthāya yaḥ paṭhet । śanaiścarakṛtā pīḍā na kadācidbhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "shani-stotram-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "shani-stotram-11-2",
+"text": "śanaiścarakṛtā pīḍā na kadācidbhaviṣyati",
+"verse_text": "etāni daśa nāmāni prātarutthāya yaḥ paṭhet । śanaiścarakṛtā pīḍā na kadācidbhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "shani-stotram-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-1-1",
+"text": "maṅgalo bhūmiputraśca ṛṇahartā dhanapradaḥ",
+"verse_text": "maṅgalo bhūmiputraśca ṛṇahartā dhanapradaḥ । sthirāsano mahākāyaḥ sarvakarmavirodhakaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-1-2",
+"text": "sthirāsano mahākāyaḥ sarvakarmavirodhakaḥ",
+"verse_text": "maṅgalo bhūmiputraśca ṛṇahartā dhanapradaḥ । sthirāsano mahākāyaḥ sarvakarmavirodhakaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-2-1",
+"text": "lohito lohitākṣaśca sāmagānāṃ kṛpākaraḥ",
+"verse_text": "lohito lohitākṣaśca sāmagānāṃ kṛpākaraḥ । dharātmajaḥ kujo bhaumo bhūtido bhūminandanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-2-2",
+"text": "dharātmajaḥ kujo bhaumo bhūtido bhūminandanaḥ",
+"verse_text": "lohito lohitākṣaśca sāmagānāṃ kṛpākaraḥ । dharātmajaḥ kujo bhaumo bhūtido bhūminandanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-3-1",
+"text": "aṅgārako yamaścaiva sarvarogāpahārakaḥ",
+"verse_text": "aṅgārako yamaścaiva sarvarogāpahārakaḥ । vṛṣṭeḥ kartāpahartā ca sarvakāmaphalapradaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-3-2",
+"text": "vṛṣṭeḥ kartāpahartā ca sarvakāmaphalapradaḥ",
+"verse_text": "aṅgārako yamaścaiva sarvarogāpahārakaḥ । vṛṣṭeḥ kartāpahartā ca sarvakāmaphalapradaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-4-1",
+"text": "etāni kujanāmāni nityaṃ yaḥ śraddhayā paṭhet",
+"verse_text": "etāni kujanāmāni nityaṃ yaḥ śraddhayā paṭhet । ṛṇaṃ na jāyate tasya dhanaṃ śīghramavāpnuyāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-4-2",
+"text": "ṛṇaṃ na jāyate tasya dhanaṃ śīghramavāpnuyāt",
+"verse_text": "etāni kujanāmāni nityaṃ yaḥ śraddhayā paṭhet । ṛṇaṃ na jāyate tasya dhanaṃ śīghramavāpnuyāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-5-1",
+"text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham",
+"verse_text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham । kumāraṃ śaktihastaṃ ca maṅgalaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-5-2",
+"text": "kumāraṃ śaktihastaṃ ca maṅgalaṃ praṇamāmyaham",
+"verse_text": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham । kumāraṃ śaktihastaṃ ca maṅgalaṃ praṇamāmyaham",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-6-1",
+"text": "stotramaṅgārakasyaitatpaṭhanīyaṃ sadā nṛbhiḥ",
+"verse_text": "stotramaṅgārakasyaitatpaṭhanīyaṃ sadā nṛbhiḥ । na teṣāṃ bhaumajā pīḍā svalpāpi bhavati kvacit",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-6-2",
+"text": "na teṣāṃ bhaumajā pīḍā svalpāpi bhavati kvacit",
+"verse_text": "stotramaṅgārakasyaitatpaṭhanīyaṃ sadā nṛbhiḥ । na teṣāṃ bhaumajā pīḍā svalpāpi bhavati kvacit",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-7-1",
+"text": "aṅgāraka mahābhāga bhagavanbhaktavatsala",
+"verse_text": "aṅgāraka mahābhāga bhagavanbhaktavatsala । tvāṃ namāmi mamāśeṣamṛṇamāśu vināśaya",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-7-2",
+"text": "tvāṃ namāmi mamāśeṣamṛṇamāśu vināśaya",
+"verse_text": "aṅgāraka mahābhāga bhagavanbhaktavatsala । tvāṃ namāmi mamāśeṣamṛṇamāśu vināśaya",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-8-1",
+"text": "ṛṇarogādidāridryaṃ ye cānye hyapamṛtyavaḥ",
+"verse_text": "ṛṇarogādidāridryaṃ ye cānye hyapamṛtyavaḥ । bhayakleśamanastāpā naśyantu mama sarvadā",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-8-2",
+"text": "bhayakleśamanastāpā naśyantu mama sarvadā",
+"verse_text": "ṛṇarogādidāridryaṃ ye cānye hyapamṛtyavaḥ । bhayakleśamanastāpā naśyantu mama sarvadā",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-9-1",
+"text": "ativakra durārādhya bhogamuktajitātmanaḥ",
+"verse_text": "ativakra durārādhya bhogamuktajitātmanaḥ । tuṣṭo dadāsi sāmrājyaṃ ruṣṭo harasi tatkṣaṇāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-9-2",
+"text": "tuṣṭo dadāsi sāmrājyaṃ ruṣṭo harasi tatkṣaṇāt",
+"verse_text": "ativakra durārādhya bhogamuktajitātmanaḥ । tuṣṭo dadāsi sāmrājyaṃ ruṣṭo harasi tatkṣaṇāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-10-1",
+"text": "viriñciśakraviṣṇūnāṃ manuṣyāṇāṃ tu kā kathā",
+"verse_text": "viriñciśakraviṣṇūnāṃ manuṣyāṇāṃ tu kā kathā । tena tvaṃ sarvasattvena graharājo mahābalaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-10-2",
+"text": "tena tvaṃ sarvasattvena graharājo mahābalaḥ",
+"verse_text": "viriñciśakraviṣṇūnāṃ manuṣyāṇāṃ tu kā kathā । tena tvaṃ sarvasattvena graharājo mahābalaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-11-1",
+"text": "putrāndehi dhanaṃ dehi tvāmasmi śaraṇaṃ gataḥ",
+"verse_text": "putrāndehi dhanaṃ dehi tvāmasmi śaraṇaṃ gataḥ । ṛṇadāridryaduḥkhena śatrūṇāṃ ca bhayāttataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-11-2",
+"text": "ṛṇadāridryaduḥkhena śatrūṇāṃ ca bhayāttataḥ",
+"verse_text": "putrāndehi dhanaṃ dehi tvāmasmi śaraṇaṃ gataḥ । ṛṇadāridryaduḥkhena śatrūṇāṃ ca bhayāttataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-12-1",
+"text": "ebhirdvādaśabhiḥ ślokairyaḥ stauti ca dharāsutam",
+"verse_text": "ebhirdvādaśabhiḥ ślokairyaḥ stauti ca dharāsutam । mahatīṃ śriyamāpnoti hyaparo dhanado yuvā",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-12",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "mangala-stotram-12-2",
+"text": "mahatīṃ śriyamāpnoti hyaparo dhanado yuvā",
+"verse_text": "ebhirdvādaśabhiḥ ślokairyaḥ stauti ca dharāsutam । mahatīṃ śriyamāpnoti hyaparo dhanado yuvā",
+"metre": "anushtubh",
+"extra": {
+"verse": "mangala-stotram-12",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-1-1",
+"text": "grahāṇāmādirādityo lokarakṣaṇakārakaḥ",
+"verse_text": "grahāṇāmādirādityo lokarakṣaṇakārakaḥ । viṣamasthānasambhūtāṃ pīḍāṃ haratu me raviḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-1-2",
+"text": "viṣamasthānasambhūtāṃ pīḍāṃ haratu me raviḥ",
+"verse_text": "grahāṇāmādirādityo lokarakṣaṇakārakaḥ । viṣamasthānasambhūtāṃ pīḍāṃ haratu me raviḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-2-1",
+"text": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ",
+"verse_text": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ । viṣamasthānasambhūtāṃ pīḍāṃ haratu me vidhuḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-2-2",
+"text": "viṣamasthānasambhūtāṃ pīḍāṃ haratu me vidhuḥ",
+"verse_text": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ । viṣamasthānasambhūtāṃ pīḍāṃ haratu me vidhuḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-3-1",
+"text": "bhūmiputro mahātejā jagatāṃ bhayakṛtsadā",
+"verse_text": "bhūmiputro mahātejā jagatāṃ bhayakṛtsadā । vṛṣṭikṛdvṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-3-2",
+"text": "vṛṣṭikṛdvṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
+"verse_text": "bhūmiputro mahātejā jagatāṃ bhayakṛtsadā । vṛṣṭikṛdvṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-4-1",
+"text": "utpātarūpo jagatāṃ candraputro mahādyutiḥ",
+"verse_text": "utpātarūpo jagatāṃ candraputro mahādyutiḥ । sūryapriyakaro vidvānpīḍāṃ haratu me budhaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-4-2",
+"text": "sūryapriyakaro vidvānpīḍāṃ haratu me budhaḥ",
+"verse_text": "utpātarūpo jagatāṃ candraputro mahādyutiḥ । sūryapriyakaro vidvānpīḍāṃ haratu me budhaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-5-1",
+"text": "devamantrī viśālākṣaḥ sadā lokahite rataḥ",
+"verse_text": "devamantrī viśālākṣaḥ sadā lokahite rataḥ । anekaśiṣyasampūrṇaḥ pīḍāṃ haratu me guruḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-5-2",
+"text": "anekaśiṣyasampūrṇaḥ pīḍāṃ haratu me guruḥ",
+"verse_text": "devamantrī viśālākṣaḥ sadā lokahite rataḥ । anekaśiṣyasampūrṇaḥ pīḍāṃ haratu me guruḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-6-1",
+"text": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ",
+"verse_text": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ । prabhustārāgrahāṇāṃ ca pīḍāṃ haratu me bhṛguḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-6-2",
+"text": "prabhustārāgrahāṇāṃ ca pīḍāṃ haratu me bhṛguḥ",
+"verse_text": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ । prabhustārāgrahāṇāṃ ca pīḍāṃ haratu me bhṛguḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-7-1",
+"text": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ",
+"verse_text": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ । dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-7-2",
+"text": "dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+"verse_text": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ । dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-8-1",
+"text": "anekarūpavarṇaiśca śataśo’tha sahasradṛk",
+"verse_text": "anekarūpavarṇaiśca śataśo’tha sahasradṛk । utpātarūpo jagatāṃ pīḍāṃ haratu me tamaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-8-2",
+"text": "utpātarūpo jagatāṃ pīḍāṃ haratu me tamaḥ",
+"verse_text": "anekarūpavarṇaiśca śataśo’tha sahasradṛk । utpātarūpo jagatāṃ pīḍāṃ haratu me tamaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-9-1",
+"text": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ",
+"verse_text": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ । atanuścordhvakeśaśca pīḍāṃ haratu me śikhī",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "navagraha-pidahara-9-2",
+"text": "atanuścordhvakeśaśca pīḍāṃ haratu me śikhī",
+"verse_text": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ । atanuścordhvakeśaśca pīḍāṃ haratu me śikhī",
+"metre": "anushtubh",
+"extra": {
+"verse": "navagraha-pidahara-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-1-1",
+"text": "yogīśvaro mahāsenaḥ kārtikeyo’gninandanaḥ",
+"verse_text": "yogīśvaro mahāsenaḥ kārtikeyo’gninandanaḥ । skandaḥ kumāraḥ senānīḥ svāmī śaṅkarasambhavaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-1-2",
+"text": "skandaḥ kumāraḥ senānīḥ svāmī śaṅkarasambhavaḥ",
+"verse_text": "yogīśvaro mahāsenaḥ kārtikeyo’gninandanaḥ । skandaḥ kumāraḥ senānīḥ svāmī śaṅkarasambhavaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-2-1",
+"text": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ",
+"verse_text": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ । tārakārirumāputraḥ krauñcāriśca ṣaḍānanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-2-2",
+"text": "tārakārirumāputraḥ krauñcāriśca ṣaḍānanaḥ",
+"verse_text": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ । tārakārirumāputraḥ krauñcāriśca ṣaḍānanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-3-1",
+"text": "śabdabrahmasamudraśca siddhaḥ sārasvato guhaḥ",
+"verse_text": "śabdabrahmasamudraśca siddhaḥ sārasvato guhaḥ । sanatkumāro bhagavānbhogamokṣaphalapradaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-3-2",
+"text": "sanatkumāro bhagavānbhogamokṣaphalapradaḥ",
+"verse_text": "śabdabrahmasamudraśca siddhaḥ sārasvato guhaḥ । sanatkumāro bhagavānbhogamokṣaphalapradaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-4-1",
+"text": "śarajanmā gaṇādhīśapūrvajo muktimārgakṛt",
+"verse_text": "śarajanmā gaṇādhīśapūrvajo muktimārgakṛt । sarvāgamapraṇetā ca vāñchitārthapradarśanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-4-2",
+"text": "sarvāgamapraṇetā ca vāñchitārthapradarśanaḥ",
+"verse_text": "śarajanmā gaṇādhīśapūrvajo muktimārgakṛt । sarvāgamapraṇetā ca vāñchitārthapradarśanaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-5-1",
+"text": "aṣṭāviṃśati nāmāni madīyānīti yaḥ paṭhet",
+"verse_text": "aṣṭāviṃśati nāmāni madīyānīti yaḥ paṭhet । pratyūṣaṃ śraddhayā yukto mūko vācaspatirbhavet",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-5-2",
+"text": "pratyūṣaṃ śraddhayā yukto mūko vācaspatirbhavet",
+"verse_text": "aṣṭāviṃśati nāmāni madīyānīti yaḥ paṭhet । pratyūṣaṃ śraddhayā yukto mūko vācaspatirbhavet",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-6-1",
+"text": "mahāmantramayānīti mama nāmānukīrtanam",
+"verse_text": "mahāmantramayānīti mama nāmānukīrtanam । mahāprajñāmavāpnoti nātra kāryā vicāraṇā",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "karttikeya-stotram-6-2",
+"text": "mahāprajñāmavāpnoti nātra kāryā vicāraṇā",
+"verse_text": "mahāmantramayānīti mama nāmānukīrtanam । mahāprajñāmavāpnoti nātra kāryā vicāraṇā",
+"metre": "anushtubh",
+"extra": {
+"verse": "karttikeya-stotram-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-1-1",
+"text": "raṇatkṣudraghaṇṭāninādābhirāmaṃ calattāṇḍavoddaṇḍavatpadmatālam",
+"verse_text": "raṇatkṣudraghaṇṭāninādābhirāmaṃ calattāṇḍavoddaṇḍavatpadmatālam । lasattundilāṅgoparivyālahāraṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-1-2",
+"text": "lasattundilāṅgoparivyālahāraṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "raṇatkṣudraghaṇṭāninādābhirāmaṃ calattāṇḍavoddaṇḍavatpadmatālam । lasattundilāṅgoparivyālahāraṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-2-1",
+"text": "dhvanidhvaṃsavīṇālayollāsivaktraṃ sphuracchuṇḍadaṇḍollasadbījapūram",
+"verse_text": "dhvanidhvaṃsavīṇālayollāsivaktraṃ sphuracchuṇḍadaṇḍollasadbījapūram । galaddarpasaugandhyalolālimālaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-2-2",
+"text": "galaddarpasaugandhyalolālimālaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "dhvanidhvaṃsavīṇālayollāsivaktraṃ sphuracchuṇḍadaṇḍollasadbījapūram । galaddarpasaugandhyalolālimālaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-3-1",
+"text": "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotirekam",
+"verse_text": "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotirekam । pralambodaraṃ vakratuṇḍaikadantaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-3-2",
+"text": "pralambodaraṃ vakratuṇḍaikadantaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotirekam । pralambodaraṃ vakratuṇḍaikadantaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-4-1",
+"text": "vicitrasphuradratnamālākirīṭaṃ kirīṭollasaccandrarekhāvibhūṣam",
+"verse_text": "vicitrasphuradratnamālākirīṭaṃ kirīṭollasaccandrarekhāvibhūṣam । vibhūṣaikabhūṣaṃ bhavadhvaṃsahetuṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-4-2",
+"text": "vibhūṣaikabhūṣaṃ bhavadhvaṃsahetuṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "vicitrasphuradratnamālākirīṭaṃ kirīṭollasaccandrarekhāvibhūṣam । vibhūṣaikabhūṣaṃ bhavadhvaṃsahetuṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-5-1",
+"text": "udañcadbhujāvallarīdṛśyamūloccaladbhrūlatāvibhramabhrājadakṣam",
+"verse_text": "udañcadbhujāvallarīdṛśyamūloccaladbhrūlatāvibhramabhrājadakṣam । marutsundarīcāmaraiḥ sevyamānaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-5-2",
+"text": "marutsundarīcāmaraiḥ sevyamānaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "udañcadbhujāvallarīdṛśyamūloccaladbhrūlatāvibhramabhrājadakṣam । marutsundarīcāmaraiḥ sevyamānaṃ gaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-6-1",
+"text": "sphuranniṣṭhurālolapiṅgākṣitāraṃ kṛpākomalodāralīlāvatāram",
+"verse_text": "sphuranniṣṭhurālolapiṅgākṣitāraṃ kṛpākomalodāralīlāvatāram । kalābindugaṃ gīyate yogivaryairgaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-6-2",
+"text": "kalābindugaṃ gīyate yogivaryairgaṇādhīśamīśānasūnuṃ tamīḍe",
+"verse_text": "sphuranniṣṭhurālolapiṅgākṣitāraṃ kṛpākomalodāralīlāvatāram । kalābindugaṃ gīyate yogivaryairgaṇādhīśamīśānasūnuṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-7-1",
+"text": "yamekākṣaraṃ nirmalaṃ nirvikalpaṃ guṇātītamānandamākāraśūnyam",
+"verse_text": "yamekākṣaraṃ nirmalaṃ nirvikalpaṃ guṇātītamānandamākāraśūnyam । paraṃ pāramoṃkāramāmnāyagarbhaṃ vadanti pragalbhaṃ purāṇaṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-7-2",
+"text": "paraṃ pāramoṃkāramāmnāyagarbhaṃ vadanti pragalbhaṃ purāṇaṃ tamīḍe",
+"verse_text": "yamekākṣaraṃ nirmalaṃ nirvikalpaṃ guṇātītamānandamākāraśūnyam । paraṃ pāramoṃkāramāmnāyagarbhaṃ vadanti pragalbhaṃ purāṇaṃ tamīḍe",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-8-1",
+"text": "cidānandasāndrāya śāntāya tubhyaṃ namo viśvakartre ca hartre ca tubhyam",
+"verse_text": "cidānandasāndrāya śāntāya tubhyaṃ namo viśvakartre ca hartre ca tubhyam । namo’nantalīlāya kaivalyabhāse namo viśvabīja prasīdeśasūno",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-8",
+"line": 0
+},
+"tries": 3
+}
+],
+[
+{
+"id": "ganesha-bhujangam-8-2",
+"text": "namo’nantalīlāya kaivalyabhāse namo viśvabīja prasīdeśasūno",
+"verse_text": "cidānandasāndrāya śāntāya tubhyaṃ namo viśvakartre ca hartre ca tubhyam । namo’nantalīlāya kaivalyabhāse namo viśvabīja prasīdeśasūno",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-9-1",
+"text": "imaṃ sustavaṃ prātarutthāya bhaktyā paṭhedyastu martyo labhetsarvakāmān",
+"verse_text": "imaṃ sustavaṃ prātarutthāya bhaktyā paṭhedyastu martyo labhetsarvakāmān । gaṇeśaprasādena sidhyanti vāco gaṇeśe vibhau durlabhaṃ kiṃ prasanne",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-bhujangam-9-2",
+"text": "gaṇeśaprasādena sidhyanti vāco gaṇeśe vibhau durlabhaṃ kiṃ prasanne",
+"verse_text": "imaṃ sustavaṃ prātarutthāya bhaktyā paṭhedyastu martyo labhetsarvakāmān । gaṇeśaprasādena sidhyanti vāco gaṇeśe vibhau durlabhaṃ kiṃ prasanne",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-bhujangam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-1-1",
+"text": "yato’nantaśakteranantāśca jīvā",
+"verse_text": "yato’nantaśakteranantāśca jīvā । yato nirguṇādaprameyā guṇāste । yato bhāti sarvaṃ tridhā bhedabhinnaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-1-2",
+"text": "yato nirguṇādaprameyā guṇāste",
+"verse_text": "yato’nantaśakteranantāśca jīvā । yato nirguṇādaprameyā guṇāste । yato bhāti sarvaṃ tridhā bhedabhinnaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-1-3",
+"text": "yato bhāti sarvaṃ tridhā bhedabhinnaṃ",
+"verse_text": "yato’nantaśakteranantāśca jīvā । yato nirguṇādaprameyā guṇāste । yato bhāti sarvaṃ tridhā bhedabhinnaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-1",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-1-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato’nantaśakteranantāśca jīvā । yato nirguṇādaprameyā guṇāste । yato bhāti sarvaṃ tridhā bhedabhinnaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-1",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-2-1",
+"text": "yataścāvirāsījjagatsarvametat",
+"verse_text": "yataścāvirāsījjagatsarvametat । tathābjāsano viśvago viśvagoptā । tathendrādayo devasaṅghā manuṣyāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-2-2",
+"text": "tathābjāsano viśvago viśvagoptā",
+"verse_text": "yataścāvirāsījjagatsarvametat । tathābjāsano viśvago viśvagoptā । tathendrādayo devasaṅghā manuṣyāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-2-3",
+"text": "tathendrādayo devasaṅghā manuṣyāḥ",
+"verse_text": "yataścāvirāsījjagatsarvametat । tathābjāsano viśvago viśvagoptā । tathendrādayo devasaṅghā manuṣyāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-2",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-2-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yataścāvirāsījjagatsarvametat । tathābjāsano viśvago viśvagoptā । tathendrādayo devasaṅghā manuṣyāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-2",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-3-1",
+"text": "yato vahnibhānū bhavo bhūrjalaṃ ca",
+"verse_text": "yato vahnibhānū bhavo bhūrjalaṃ ca । yataḥ sāgarāścandramā vyoma vāyuḥ । yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-3-2",
+"text": "yataḥ sāgarāścandramā vyoma vāyuḥ",
+"verse_text": "yato vahnibhānū bhavo bhūrjalaṃ ca । yataḥ sāgarāścandramā vyoma vāyuḥ । yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-3-3",
+"text": "yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ",
+"verse_text": "yato vahnibhānū bhavo bhūrjalaṃ ca । yataḥ sāgarāścandramā vyoma vāyuḥ । yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-3",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-3-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato vahnibhānū bhavo bhūrjalaṃ ca । yataḥ sāgarāścandramā vyoma vāyuḥ । yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-3",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-4-1",
+"text": "yato dānavāḥ kinnarā yakṣasaṅghā",
+"verse_text": "yato dānavāḥ kinnarā yakṣasaṅghā । yataścāraṇā vāraṇāḥ śvāpadāśca । yataḥ pakṣikīṭā yato vīrudhaśca । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-4-2",
+"text": "yataścāraṇā vāraṇāḥ śvāpadāśca",
+"verse_text": "yato dānavāḥ kinnarā yakṣasaṅghā । yataścāraṇā vāraṇāḥ śvāpadāśca । yataḥ pakṣikīṭā yato vīrudhaśca । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-4-3",
+"text": "yataḥ pakṣikīṭā yato vīrudhaśca",
+"verse_text": "yato dānavāḥ kinnarā yakṣasaṅghā । yataścāraṇā vāraṇāḥ śvāpadāśca । yataḥ pakṣikīṭā yato vīrudhaśca । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-4",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-4-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato dānavāḥ kinnarā yakṣasaṅghā । yataścāraṇā vāraṇāḥ śvāpadāśca । yataḥ pakṣikīṭā yato vīrudhaśca । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-4",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-5-1",
+"text": "yato buddhirajñānanāśo mumukṣor",
+"verse_text": "yato buddhirajñānanāśo mumukṣor । yataḥ sampado bhaktasantoṣakāḥ syuḥ । yato vighnanāśo yataḥ kāryasiddhiḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-5-2",
+"text": "yataḥ sampado bhaktasantoṣakāḥ syuḥ",
+"verse_text": "yato buddhirajñānanāśo mumukṣor । yataḥ sampado bhaktasantoṣakāḥ syuḥ । yato vighnanāśo yataḥ kāryasiddhiḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-5-3",
+"text": "yato vighnanāśo yataḥ kāryasiddhiḥ",
+"verse_text": "yato buddhirajñānanāśo mumukṣor । yataḥ sampado bhaktasantoṣakāḥ syuḥ । yato vighnanāśo yataḥ kāryasiddhiḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-5",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-5-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato buddhirajñānanāśo mumukṣor । yataḥ sampado bhaktasantoṣakāḥ syuḥ । yato vighnanāśo yataḥ kāryasiddhiḥ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-5",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-6-1",
+"text": "yataḥ putrasampadyato vāñchitārtho",
+"verse_text": "yataḥ putrasampadyato vāñchitārtho । yato’bhaktavighnāstathānekarūpāḥ । yataḥ śokamohau yataḥ kāma eva । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-6-2",
+"text": "yato’bhaktavighnāstathānekarūpāḥ",
+"verse_text": "yataḥ putrasampadyato vāñchitārtho । yato’bhaktavighnāstathānekarūpāḥ । yataḥ śokamohau yataḥ kāma eva । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-6-3",
+"text": "yataḥ śokamohau yataḥ kāma eva",
+"verse_text": "yataḥ putrasampadyato vāñchitārtho । yato’bhaktavighnāstathānekarūpāḥ । yataḥ śokamohau yataḥ kāma eva । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-6",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-6-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yataḥ putrasampadyato vāñchitārtho । yato’bhaktavighnāstathānekarūpāḥ । yataḥ śokamohau yataḥ kāma eva । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-6",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-7-1",
+"text": "yato’nantaśaktiḥ sa śeṣo babhūva",
+"verse_text": "yato’nantaśaktiḥ sa śeṣo babhūva । dharādhāraṇe’nekarūpe ca śaktaḥ । yato’nekadhā svargalokā hi nānā । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-7-2",
+"text": "dharādhāraṇe’nekarūpe ca śaktaḥ",
+"verse_text": "yato’nantaśaktiḥ sa śeṣo babhūva । dharādhāraṇe’nekarūpe ca śaktaḥ । yato’nekadhā svargalokā hi nānā । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-7-3",
+"text": "yato’nekadhā svargalokā hi nānā",
+"verse_text": "yato’nantaśaktiḥ sa śeṣo babhūva । dharādhāraṇe’nekarūpe ca śaktaḥ । yato’nekadhā svargalokā hi nānā । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-7",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-7-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato’nantaśaktiḥ sa śeṣo babhūva । dharādhāraṇe’nekarūpe ca śaktaḥ । yato’nekadhā svargalokā hi nānā । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-7",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-8-1",
+"text": "yato vedavāco vikuṇṭhā manobhiḥ",
+"verse_text": "yato vedavāco vikuṇṭhā manobhiḥ । sadā neti netīti tā yaṃ gṛṇanti । parabrahmarūpaṃ cidānandabhūtaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-8-2",
+"text": "sadā neti netīti tā yaṃ gṛṇanti",
+"verse_text": "yato vedavāco vikuṇṭhā manobhiḥ । sadā neti netīti tā yaṃ gṛṇanti । parabrahmarūpaṃ cidānandabhūtaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-8-3",
+"text": "parabrahmarūpaṃ cidānandabhūtaṃ",
+"verse_text": "yato vedavāco vikuṇṭhā manobhiḥ । sadā neti netīti tā yaṃ gṛṇanti । parabrahmarūpaṃ cidānandabhūtaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-8",
+"line": 2
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-8-4",
+"text": "sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"verse_text": "yato vedavāco vikuṇṭhā manobhiḥ । sadā neti netīti tā yaṃ gṛṇanti । parabrahmarūpaṃ cidānandabhūtaṃ । sadā taṃ gaṇeśaṃ namāmo bhajāmaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "ganesha-ashtakam-8",
+"line": 3
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-9-1",
+"text": "punarūce gaṇādhīśaḥ stotrametatpaṭhennaraḥ",
+"verse_text": "punarūce gaṇādhīśaḥ stotrametatpaṭhennaraḥ । trisandhyaṃ tridinaṃ tasya sarvakāryaṃ bhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-9-2",
+"text": "trisandhyaṃ tridinaṃ tasya sarvakāryaṃ bhaviṣyati",
+"verse_text": "punarūce gaṇādhīśaḥ stotrametatpaṭhennaraḥ । trisandhyaṃ tridinaṃ tasya sarvakāryaṃ bhaviṣyati",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-10-1",
+"text": "yo japedaṣṭadivasaṃ ślokāṣṭakamidaṃ śubham",
+"verse_text": "yo japedaṣṭadivasaṃ ślokāṣṭakamidaṃ śubham । aṣṭavāraṃ caturthyāṃ tu so’ṣṭasiddhīravāpnuyāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-10-2",
+"text": "aṣṭavāraṃ caturthyāṃ tu so’ṣṭasiddhīravāpnuyāt",
+"verse_text": "yo japedaṣṭadivasaṃ ślokāṣṭakamidaṃ śubham । aṣṭavāraṃ caturthyāṃ tu so’ṣṭasiddhīravāpnuyāt",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-11-1",
+"text": "yaḥ paṭhenmāsamātraṃ tu daśavāraṃ dine dine",
+"verse_text": "yaḥ paṭhenmāsamātraṃ tu daśavāraṃ dine dine । sa mocayedbandhagataṃ rājavadhyaṃ na saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-11-2",
+"text": "sa mocayedbandhagataṃ rājavadhyaṃ na saṃśayaḥ",
+"verse_text": "yaḥ paṭhenmāsamātraṃ tu daśavāraṃ dine dine । sa mocayedbandhagataṃ rājavadhyaṃ na saṃśayaḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-12-1",
+"text": "vidyākāmo labhedvidyāṃ putrārthī putramāpnuyāt",
+"verse_text": "vidyākāmo labhedvidyāṃ putrārthī putramāpnuyāt । vāñchitaṃ labhate sarvamekaviṃśativārataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-12",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-12-2",
+"text": "vāñchitaṃ labhate sarvamekaviṃśativārataḥ",
+"verse_text": "vidyākāmo labhedvidyāṃ putrārthī putramāpnuyāt । vāñchitaṃ labhate sarvamekaviṃśativārataḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-12",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-13-1",
+"text": "yo japetparayā bhaktyā gajānanaparo naraḥ",
+"verse_text": "yo japetparayā bhaktyā gajānanaparo naraḥ । evamuktvā tato devaścāntardhānaṃ gataḥ prabhuḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-13",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "ganesha-ashtakam-13-2",
+"text": "evamuktvā tato devaścāntardhānaṃ gataḥ prabhuḥ",
+"verse_text": "yo japetparayā bhaktyā gajānanaparo naraḥ । evamuktvā tato devaścāntardhānaṃ gataḥ prabhuḥ",
+"metre": "anushtubh",
+"extra": {
+"verse": "ganesha-ashtakam-13",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-1-1",
+"text": "sadā bālarūpāpi vighnādrihantrī mahādantivaktrāpi pañcāsyamānyā",
+"verse_text": "sadā bālarūpāpi vighnādrihantrī mahādantivaktrāpi pañcāsyamānyā । vidhīndrādimṛgyā gaṇeśābhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇamūrtiḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-1",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-1-2",
+"text": "vidhīndrādimṛgyā gaṇeśābhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇamūrtiḥ",
+"verse_text": "sadā bālarūpāpi vighnādrihantrī mahādantivaktrāpi pañcāsyamānyā । vidhīndrādimṛgyā gaṇeśābhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇamūrtiḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-1",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-2-1",
+"text": "na jānāmi śabdaṃ na jānāmi cārthaṃ na jānāmi padyaṃ na jānāmi gadyam",
+"verse_text": "na jānāmi śabdaṃ na jānāmi cārthaṃ na jānāmi padyaṃ na jānāmi gadyam । cidekā ṣaḍāsyā hṛdi dyotate me mukhānniḥsarante giraścāpi citram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-2",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-2-2",
+"text": "cidekā ṣaḍāsyā hṛdi dyotate me mukhānniḥsarante giraścāpi citram",
+"verse_text": "na jānāmi śabdaṃ na jānāmi cārthaṃ na jānāmi padyaṃ na jānāmi gadyam । cidekā ṣaḍāsyā hṛdi dyotate me mukhānniḥsarante giraścāpi citram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-2",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-3-1",
+"text": "mayūrādhirūḍhaṃ mahāvākyagūḍhaṃ manohāridehaṃ mahaccittageham",
+"verse_text": "mayūrādhirūḍhaṃ mahāvākyagūḍhaṃ manohāridehaṃ mahaccittageham । mahīdevadevaṃ mahāvedabhāvaṃ mahādevabālaṃ bhaje lokapālam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-3",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-3-2",
+"text": "mahīdevadevaṃ mahāvedabhāvaṃ mahādevabālaṃ bhaje lokapālam",
+"verse_text": "mayūrādhirūḍhaṃ mahāvākyagūḍhaṃ manohāridehaṃ mahaccittageham । mahīdevadevaṃ mahāvedabhāvaṃ mahādevabālaṃ bhaje lokapālam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-3",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-4-1",
+"text": "yadā sannidhānaṃ gatā mānavā me bhavāmbhodhipāraṃ gatāste tadaiva",
+"verse_text": "yadā sannidhānaṃ gatā mānavā me bhavāmbhodhipāraṃ gatāste tadaiva । iti vyañjayansindhutīre ya āste tamīḍe pavitraṃ parāśaktiputram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-4",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-4-2",
+"text": "iti vyañjayansindhutīre ya āste tamīḍe pavitraṃ parāśaktiputram",
+"verse_text": "yadā sannidhānaṃ gatā mānavā me bhavāmbhodhipāraṃ gatāste tadaiva । iti vyañjayansindhutīre ya āste tamīḍe pavitraṃ parāśaktiputram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-4",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-5-1",
+"text": "yathābdhestaraṅgā layaṃ yānti tuṅgāstathaivāpadaḥ sannidhau sevatāṃ me",
+"verse_text": "yathābdhestaraṅgā layaṃ yānti tuṅgāstathaivāpadaḥ sannidhau sevatāṃ me । itīvormipaṅktīrnṛṇāṃ darśayantaṃ sadā bhāvaye hṛtsaroje guhaṃ tam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-5",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-5-2",
+"text": "itīvormipaṅktīrnṛṇāṃ darśayantaṃ sadā bhāvaye hṛtsaroje guhaṃ tam",
+"verse_text": "yathābdhestaraṅgā layaṃ yānti tuṅgāstathaivāpadaḥ sannidhau sevatāṃ me । itīvormipaṅktīrnṛṇāṃ darśayantaṃ sadā bhāvaye hṛtsaroje guhaṃ tam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-5",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-6-1",
+"text": "girau mannivāse narā ye’dhirūḍhāstadā parvate rājate te’dhirūḍhāḥ",
+"verse_text": "girau mannivāse narā ye’dhirūḍhāstadā parvate rājate te’dhirūḍhāḥ । itīva bruvangandhaśailādhirūḍhaḥ sa devo mude me sadā ṣaṇmukho’stu",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-6",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-6-2",
+"text": "itīva bruvangandhaśailādhirūḍhaḥ sa devo mude me sadā ṣaṇmukho’stu",
+"verse_text": "girau mannivāse narā ye’dhirūḍhāstadā parvate rājate te’dhirūḍhāḥ । itīva bruvangandhaśailādhirūḍhaḥ sa devo mude me sadā ṣaṇmukho’stu",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-6",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-7-1",
+"text": "mahāmbhodhitīre mahāpāpacore munīndrānukūle sugandhākhyaśaile",
+"verse_text": "mahāmbhodhitīre mahāpāpacore munīndrānukūle sugandhākhyaśaile । guhāyāṃ vasantaṃ svabhāsā lasantaṃ janārtiṃ harantaṃ śrayāmo guhaṃ tam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-7",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-7-2",
+"text": "guhāyāṃ vasantaṃ svabhāsā lasantaṃ janārtiṃ harantaṃ śrayāmo guhaṃ tam",
+"verse_text": "mahāmbhodhitīre mahāpāpacore munīndrānukūle sugandhākhyaśaile । guhāyāṃ vasantaṃ svabhāsā lasantaṃ janārtiṃ harantaṃ śrayāmo guhaṃ tam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-7",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-8-1",
+"text": "lasatsvarṇagehe nṛṇāṃ kāmadohe sumastomasañchannamāṇikyamañce",
+"verse_text": "lasatsvarṇagehe nṛṇāṃ kāmadohe sumastomasañchannamāṇikyamañce । samudyatsahasrārkatulyaprakāśaṃ sadā bhāvaye kārtikeyaṃ sureśam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-8",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-8-2",
+"text": "samudyatsahasrārkatulyaprakāśaṃ sadā bhāvaye kārtikeyaṃ sureśam",
+"verse_text": "lasatsvarṇagehe nṛṇāṃ kāmadohe sumastomasañchannamāṇikyamañce । samudyatsahasrārkatulyaprakāśaṃ sadā bhāvaye kārtikeyaṃ sureśam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-8",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-9-1",
+"text": "raṇaddhaṃsake mañjule’tyantaśoṇe manohārilāvaṇyapīyūṣapūrṇe",
+"verse_text": "raṇaddhaṃsake mañjule’tyantaśoṇe manohārilāvaṇyapīyūṣapūrṇe । manaḥṣaṭpado me bhavakleśataptaḥ sadā modatāṃ skanda te pādapadme",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-9",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-9-2",
+"text": "manaḥṣaṭpado me bhavakleśataptaḥ sadā modatāṃ skanda te pādapadme",
+"verse_text": "raṇaddhaṃsake mañjule’tyantaśoṇe manohārilāvaṇyapīyūṣapūrṇe । manaḥṣaṭpado me bhavakleśataptaḥ sadā modatāṃ skanda te pādapadme",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-9",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-10-1",
+"text": "suvarṇābhadivyāmbarairbhāsamānāṃ kvaṇatkiṅkiṇīmekhalāśobhamānām",
+"verse_text": "suvarṇābhadivyāmbarairbhāsamānāṃ kvaṇatkiṅkiṇīmekhalāśobhamānām । lasaddhemapaṭṭena vidyotamānāṃ kaṭiṃ bhāvaye skanda te dīpyamānām",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-10",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-10-2",
+"text": "lasaddhemapaṭṭena vidyotamānāṃ kaṭiṃ bhāvaye skanda te dīpyamānām",
+"verse_text": "suvarṇābhadivyāmbarairbhāsamānāṃ kvaṇatkiṅkiṇīmekhalāśobhamānām । lasaddhemapaṭṭena vidyotamānāṃ kaṭiṃ bhāvaye skanda te dīpyamānām",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-10",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-11-1",
+"text": "pulindeśakanyāghanābhogatuṅgastanāliṅganāsaktakāśmīrarāgam",
+"verse_text": "pulindeśakanyāghanābhogatuṅgastanāliṅganāsaktakāśmīrarāgam । namasyāmyahaṃ tārakāre tavoraḥ svabhaktāvane sarvadā sānurāgam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-11",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-11-2",
+"text": "namasyāmyahaṃ tārakāre tavoraḥ svabhaktāvane sarvadā sānurāgam",
+"verse_text": "pulindeśakanyāghanābhogatuṅgastanāliṅganāsaktakāśmīrarāgam । namasyāmyahaṃ tārakāre tavoraḥ svabhaktāvane sarvadā sānurāgam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-11",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-12-1",
+"text": "vidhau kḷptadaṇḍānsvalīlādhṛtāṇḍānnirastebhaśuṇḍāndviṣatkāladaṇḍān",
+"verse_text": "vidhau kḷptadaṇḍānsvalīlādhṛtāṇḍānnirastebhaśuṇḍāndviṣatkāladaṇḍān । hatendrāriṣaṇḍāñjagattrāṇaśauṇḍānsadā te pracaṇḍāñśraye bāhudaṇḍān",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-12",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-12-2",
+"text": "hatendrāriṣaṇḍāñjagattrāṇaśauṇḍānsadā te pracaṇḍāñśraye bāhudaṇḍān",
+"verse_text": "vidhau kḷptadaṇḍānsvalīlādhṛtāṇḍānnirastebhaśuṇḍāndviṣatkāladaṇḍān । hatendrāriṣaṇḍāñjagattrāṇaśauṇḍānsadā te pracaṇḍāñśraye bāhudaṇḍān",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-12",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-13-1",
+"text": "sadā śāradāḥ ṣaṇmṛgāṅkā yadi syuḥ samudyanta eva sthitāścetsamantāt",
+"verse_text": "sadā śāradāḥ ṣaṇmṛgāṅkā yadi syuḥ samudyanta eva sthitāścetsamantāt । sadā pūrṇabimbāḥ kalaṅkaiśca hīnāstadā tvanmukhānāṃ bruve skanda sāmyam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-13",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-13-2",
+"text": "sadā pūrṇabimbāḥ kalaṅkaiśca hīnāstadā tvanmukhānāṃ bruve skanda sāmyam",
+"verse_text": "sadā śāradāḥ ṣaṇmṛgāṅkā yadi syuḥ samudyanta eva sthitāścetsamantāt । sadā pūrṇabimbāḥ kalaṅkaiśca hīnāstadā tvanmukhānāṃ bruve skanda sāmyam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-13",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-14-1",
+"text": "sphuranmandahāsaiḥ sahaṃsāni cañcatkaṭākṣāvalībhṛṅgasaṅghojjvalāni",
+"verse_text": "sphuranmandahāsaiḥ sahaṃsāni cañcatkaṭākṣāvalībhṛṅgasaṅghojjvalāni । sudhāsyandibimbādharāṇīśasūno tavālokaye ṣaṇmukhāmbhoruhāṇi",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-14",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-14-2",
+"text": "sudhāsyandibimbādharāṇīśasūno tavālokaye ṣaṇmukhāmbhoruhāṇi",
+"verse_text": "sphuranmandahāsaiḥ sahaṃsāni cañcatkaṭākṣāvalībhṛṅgasaṅghojjvalāni । sudhāsyandibimbādharāṇīśasūno tavālokaye ṣaṇmukhāmbhoruhāṇi",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-14",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-15-1",
+"text": "viśāleṣu karṇāntadīrgheṣvajasraṃ dayāsyandiṣu dvādaśasvīkṣaṇeṣu",
+"verse_text": "viśāleṣu karṇāntadīrgheṣvajasraṃ dayāsyandiṣu dvādaśasvīkṣaṇeṣu । mayīṣatkaṭākṣaḥ sakṛtpātitaścedbhavette dayāśīla kā nāma hāniḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-15",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-15-2",
+"text": "mayīṣatkaṭākṣaḥ sakṛtpātitaścedbhavette dayāśīla kā nāma hāniḥ",
+"verse_text": "viśāleṣu karṇāntadīrgheṣvajasraṃ dayāsyandiṣu dvādaśasvīkṣaṇeṣu । mayīṣatkaṭākṣaḥ sakṛtpātitaścedbhavette dayāśīla kā nāma hāniḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-15",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-16-1",
+"text": "sutāṅgodbhavo me’si jīveti ṣaḍdhā japanmantramīśo mudā jighrate yān",
+"verse_text": "sutāṅgodbhavo me’si jīveti ṣaḍdhā japanmantramīśo mudā jighrate yān । jagadbhārabhṛdbhyo jagannātha tebhyaḥ kirīṭojjvalebhyo namo mastakebhyaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-16",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-16-2",
+"text": "jagadbhārabhṛdbhyo jagannātha tebhyaḥ kirīṭojjvalebhyo namo mastakebhyaḥ",
+"verse_text": "sutāṅgodbhavo me’si jīveti ṣaḍdhā japanmantramīśo mudā jighrate yān । jagadbhārabhṛdbhyo jagannātha tebhyaḥ kirīṭojjvalebhyo namo mastakebhyaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-16",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-17-1",
+"text": "sphuradratnakeyūrahārābhirāmaścalatkuṇḍalaśrīlasadgaṇḍabhāgaḥ",
+"verse_text": "sphuradratnakeyūrahārābhirāmaścalatkuṇḍalaśrīlasadgaṇḍabhāgaḥ । kaṭau pītavāsāḥ kare cāruśaktiḥ purastānmamāstāṃ purārestanūjaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-17",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-17-2",
+"text": "kaṭau pītavāsāḥ kare cāruśaktiḥ purastānmamāstāṃ purārestanūjaḥ",
+"verse_text": "sphuradratnakeyūrahārābhirāmaścalatkuṇḍalaśrīlasadgaṇḍabhāgaḥ । kaṭau pītavāsāḥ kare cāruśaktiḥ purastānmamāstāṃ purārestanūjaḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-17",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-18-1",
+"text": "ihāyāhi vatseti hastānprasāryāhvayatyādarācchaṅkare māturaṅkāt",
+"verse_text": "ihāyāhi vatseti hastānprasāryāhvayatyādarācchaṅkare māturaṅkāt । samutpatya tātaṃ śrayantaṃ kumāraṃ harāśliṣṭagātraṃ bhaje bālamūrtim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-18",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-18-2",
+"text": "samutpatya tātaṃ śrayantaṃ kumāraṃ harāśliṣṭagātraṃ bhaje bālamūrtim",
+"verse_text": "ihāyāhi vatseti hastānprasāryāhvayatyādarācchaṅkare māturaṅkāt । samutpatya tātaṃ śrayantaṃ kumāraṃ harāśliṣṭagātraṃ bhaje bālamūrtim",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-18",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-19-1",
+"text": "kumāreśasūno guha skanda senāpate śaktipāṇe mayūrādhirūḍha",
+"verse_text": "kumāreśasūno guha skanda senāpate śaktipāṇe mayūrādhirūḍha । pulindātmajākānta bhaktārtihārinprabho tārakāre sadā rakṣa māṃ tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-19",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-19-2",
+"text": "pulindātmajākānta bhaktārtihārinprabho tārakāre sadā rakṣa māṃ tvam",
+"verse_text": "kumāreśasūno guha skanda senāpate śaktipāṇe mayūrādhirūḍha । pulindātmajākānta bhaktārtihārinprabho tārakāre sadā rakṣa māṃ tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-19",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-20-1",
+"text": "praśāntendriye naṣṭasaṃjñe viceṣṭe kaphodgārivaktre bhayotkampigātre",
+"verse_text": "praśāntendriye naṣṭasaṃjñe viceṣṭe kaphodgārivaktre bhayotkampigātre । prayāṇonmukhe mayyanāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-20",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-20-2",
+"text": "prayāṇonmukhe mayyanāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
+"verse_text": "praśāntendriye naṣṭasaṃjñe viceṣṭe kaphodgārivaktre bhayotkampigātre । prayāṇonmukhe mayyanāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-20",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-21-1",
+"text": "kṛtāntasya dūteṣu caṇḍeṣu kopāddaha cchinddhi bhinddhīti māṃ tarjayatsu",
+"verse_text": "kṛtāntasya dūteṣu caṇḍeṣu kopāddaha cchinddhi bhinddhīti māṃ tarjayatsu । mayūraṃ samāruhya mā bhairiti tvaṃ puraḥ śaktipāṇirmamāyāhi śīghram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-21",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-21-2",
+"text": "mayūraṃ samāruhya mā bhairiti tvaṃ puraḥ śaktipāṇirmamāyāhi śīghram",
+"verse_text": "kṛtāntasya dūteṣu caṇḍeṣu kopāddaha cchinddhi bhinddhīti māṃ tarjayatsu । mayūraṃ samāruhya mā bhairiti tvaṃ puraḥ śaktipāṇirmamāyāhi śīghram",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-21",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-22-1",
+"text": "praṇamyāsakṛtpādayoste patitvā prasādya prabho prārthaye’nekavāram",
+"verse_text": "praṇamyāsakṛtpādayoste patitvā prasādya prabho prārthaye’nekavāram । na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryāntakāle manāgapyupekṣā",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-22",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-22-2",
+"text": "na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryāntakāle manāgapyupekṣā",
+"verse_text": "praṇamyāsakṛtpādayoste patitvā prasādya prabho prārthaye’nekavāram । na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryāntakāle manāgapyupekṣā",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-22",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-23-1",
+"text": "sahasrāṇḍabhoktā tvayā śūranāmā hatastārakaḥ siṃhavaktraśca daityaḥ",
+"verse_text": "sahasrāṇḍabhoktā tvayā śūranāmā hatastārakaḥ siṃhavaktraśca daityaḥ । mamāntarhṛdisthaṃ manaḥkleśamekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-23",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-23-2",
+"text": "mamāntarhṛdisthaṃ manaḥkleśamekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
+"verse_text": "sahasrāṇḍabhoktā tvayā śūranāmā hatastārakaḥ siṃhavaktraśca daityaḥ । mamāntarhṛdisthaṃ manaḥkleśamekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-23",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-24-1",
+"text": "ahaṃ sarvadā duḥkhabhārāvasanno bhavāndīnabandhustvadanyaṃ na yāce",
+"verse_text": "ahaṃ sarvadā duḥkhabhārāvasanno bhavāndīnabandhustvadanyaṃ na yāce । bhavadbhaktirodhaṃ sadā kḷptabādhaṃ mamādhiṃ drutaṃ nāśayomāsuta tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-24",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-24-2",
+"text": "bhavadbhaktirodhaṃ sadā kḷptabādhaṃ mamādhiṃ drutaṃ nāśayomāsuta tvam",
+"verse_text": "ahaṃ sarvadā duḥkhabhārāvasanno bhavāndīnabandhustvadanyaṃ na yāce । bhavadbhaktirodhaṃ sadā kḷptabādhaṃ mamādhiṃ drutaṃ nāśayomāsuta tvam",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-24",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-25-1",
+"text": "apasmārakuṣṭhakṣayārśaḥpramehajvaronmādagulmādirogā mahāntaḥ",
+"verse_text": "apasmārakuṣṭhakṣayārśaḥpramehajvaronmādagulmādirogā mahāntaḥ । piśācāśca sarve bhavatpatrabhūtiṃ vilokya kṣaṇāttārakāre dravante",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-25",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-25-2",
+"text": "piśācāśca sarve bhavatpatrabhūtiṃ vilokya kṣaṇāttārakāre dravante",
+"verse_text": "apasmārakuṣṭhakṣayārśaḥpramehajvaronmādagulmādirogā mahāntaḥ । piśācāśca sarve bhavatpatrabhūtiṃ vilokya kṣaṇāttārakāre dravante",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-25",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-26-1",
+"text": "dṛśi skandamūrtiḥ śrutau skandakīrtirmukhe me pavitraṃ sadā taccaritram",
+"verse_text": "dṛśi skandamūrtiḥ śrutau skandakīrtirmukhe me pavitraṃ sadā taccaritram । kare tasya kṛtyaṃ vapustasya bhṛtyaṃ guhe santu līnā mamāśeṣabhāvāḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-26",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-26-2",
+"text": "kare tasya kṛtyaṃ vapustasya bhṛtyaṃ guhe santu līnā mamāśeṣabhāvāḥ",
+"verse_text": "dṛśi skandamūrtiḥ śrutau skandakīrtirmukhe me pavitraṃ sadā taccaritram । kare tasya kṛtyaṃ vapustasya bhṛtyaṃ guhe santu līnā mamāśeṣabhāvāḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-26",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-27-1",
+"text": "munīnāmutāho nṛṇāṃ bhaktibhājāmabhīṣṭapradāḥ santi sarvatra devāḥ",
+"verse_text": "munīnāmutāho nṛṇāṃ bhaktibhājāmabhīṣṭapradāḥ santi sarvatra devāḥ । nṛṇāmantyajānāmapi svārthadāne guhāddevamanyaṃ na jāne na jāne",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-27",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-27-2",
+"text": "nṛṇāmantyajānāmapi svārthadāne guhāddevamanyaṃ na jāne na jāne",
+"verse_text": "munīnāmutāho nṛṇāṃ bhaktibhājāmabhīṣṭapradāḥ santi sarvatra devāḥ । nṛṇāmantyajānāmapi svārthadāne guhāddevamanyaṃ na jāne na jāne",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-27",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-28-1",
+"text": "kalatraṃ sutā bandhuvargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ",
+"verse_text": "kalatraṃ sutā bandhuvargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ । yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-28",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-28-2",
+"text": "yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
+"verse_text": "kalatraṃ sutā bandhuvargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ । yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-28",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-29-1",
+"text": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭāstathā vyādhayo bādhakā ye madaṅge",
+"verse_text": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭāstathā vyādhayo bādhakā ye madaṅge । bhavacchaktitīkṣṇāgrabhinnāḥ sudūre vinaśyantu te cūrṇitakrauñcaśaila",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-29",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-29-2",
+"text": "bhavacchaktitīkṣṇāgrabhinnāḥ sudūre vinaśyantu te cūrṇitakrauñcaśaila",
+"verse_text": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭāstathā vyādhayo bādhakā ye madaṅge । bhavacchaktitīkṣṇāgrabhinnāḥ sudūre vinaśyantu te cūrṇitakrauñcaśaila",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-29",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-30-1",
+"text": "janitrī pitā ca svaputrāparādhaṃ sahete na kiṃ devasenādhinātha",
+"verse_text": "janitrī pitā ca svaputrāparādhaṃ sahete na kiṃ devasenādhinātha । ahaṃ cātibālo bhavānlokatātaḥ kṣamasvāparādhaṃ samastaṃ maheśa",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-30",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-30-2",
+"text": "ahaṃ cātibālo bhavānlokatātaḥ kṣamasvāparādhaṃ samastaṃ maheśa",
+"verse_text": "janitrī pitā ca svaputrāparādhaṃ sahete na kiṃ devasenādhinātha । ahaṃ cātibālo bhavānlokatātaḥ kṣamasvāparādhaṃ samastaṃ maheśa",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-30",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-31-1",
+"text": "namaḥ kekine śaktaye cāpi tubhyaṃ namaśchāga tubhyaṃ namaḥ kukkuṭāya",
+"verse_text": "namaḥ kekine śaktaye cāpi tubhyaṃ namaśchāga tubhyaṃ namaḥ kukkuṭāya । namaḥ sindhave sindhudeśāya tubhyaṃ punaḥ skandamūrte namaste namo’stu",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-31",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-31-2",
+"text": "namaḥ sindhave sindhudeśāya tubhyaṃ punaḥ skandamūrte namaste namo’stu",
+"verse_text": "namaḥ kekine śaktaye cāpi tubhyaṃ namaśchāga tubhyaṃ namaḥ kukkuṭāya । namaḥ sindhave sindhudeśāya tubhyaṃ punaḥ skandamūrte namaste namo’stu",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-31",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-32-1",
+"text": "jayānandabhūmañjayāpāradhāmañjayāmoghakīrte jayānandamūrte",
+"verse_text": "jayānandabhūmañjayāpāradhāmañjayāmoghakīrte jayānandamūrte । jayānandasindho jayāśeṣabandho jaya tvaṃ sadā muktidāneśasūno",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-32",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-32-2",
+"text": "jayānandasindho jayāśeṣabandho jaya tvaṃ sadā muktidāneśasūno",
+"verse_text": "jayānandabhūmañjayāpāradhāmañjayāmoghakīrte jayānandamūrte । jayānandasindho jayāśeṣabandho jaya tvaṃ sadā muktidāneśasūno",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-32",
+"line": 1
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-33-1",
+"text": "bhujaṅgākhyavṛttena kḷptaṃ stavaṃ yaḥ paṭhedbhaktiyukto guhaṃ sampraṇamya",
+"verse_text": "bhujaṅgākhyavṛttena kḷptaṃ stavaṃ yaḥ paṭhedbhaktiyukto guhaṃ sampraṇamya । sa putrānkalatraṃ dhanaṃ dīrghamāyurlabhetskandasāyujyamante naraḥ saḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-33",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "subrahmanya-bhujangam-33-2",
+"text": "sa putrānkalatraṃ dhanaṃ dīrghamāyurlabhetskandasāyujyamante naraḥ saḥ",
+"verse_text": "bhujaṅgākhyavṛttena kḷptaṃ stavaṃ yaḥ paṭhedbhaktiyukto guhaṃ sampraṇamya । sa putrānkalatraṃ dhanaṃ dīrghamāyurlabhetskandasāyujyamante naraḥ saḥ",
+"metre": "bhujangaprayata",
+"extra": {
+"verse": "subrahmanya-bhujangam-33",
+"line": 1
+},
+"tries": 3
+}
 ]
 ]
 }
