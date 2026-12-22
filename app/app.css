@@ -29,15 +29,16 @@
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
 
-:root[data-script='devanagari'] { --script: var(--deva); }
-:root[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Noto Serif Bengali', serif; }
-:root[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', serif; }
-:root[data-script='kannada'] { --script: 'Tiro Kannada', 'Noto Serif Kannada', serif; }
-:root[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Noto Serif Malayalam', serif; }
-:root[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', serif; }
+[data-script='roman'] { --script: var(--verse); }
+[data-script='devanagari'] { --script: var(--deva); }
+[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Noto Serif Bengali', serif; }
+[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', serif; }
+[data-script='kannada'] { --script: 'Tiro Kannada', 'Noto Serif Kannada', serif; }
+[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Noto Serif Malayalam', serif; }
+[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
-:root[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva); }
-:root[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Noto Serif Telugu', serif; }
+[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva); }
+[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Noto Serif Telugu', serif; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }

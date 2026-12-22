@@ -66,11 +66,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The opening and closing sections use the PDF's wording, and each line that reads differently in the open data records that reading | Default in the plan. Differences that are only spelling or spacing are not recorded |
 | 2026-12-21 | The short refrains and the salutations "oṃ namo viṣṇave" and "oṃ namo bhagavate" are included, as entries of their own | They are printed in the PDF and recited. The open data has the refrains but not the two salutations |
 | 2026-12-21 | Three irregular joins are listed by name in `tools/sandhi.ts`: vartatedaṃ, śiroru and the pause before oṃ | A general rule for them would let real mistakes through |
-| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
-| 2026-12-21 | The menu has five entries: Today, Read, Listen, Practise, Ekadashi. It sits at the bottom on phones. Settings is at the top right, and other pages are linked from Settings | Six or more entries wrapped onto two lines on a phone |
-| 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
-| 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
-| 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
 | 2026-12-21 | Sync keeps one Firestore record per practice day, and two devices combine by taking every event from both | A device only fetches and sends the days that changed, which stays far inside the free plan |
 | 2026-12-21 | Sync uses the small "lite" Firestore library and syncs when the app opens, returns to view or reconnects, two seconds after a change, and every five minutes | Live updates would need a much larger library, and progress is already saved on the device |
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
@@ -85,3 +80,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
 | 2026-12-22 | While a verse plays, the word being chanted lights up in every script. Word times come from our own clips, by two separate methods in `tools/timings/align.py`, and a line gets them only where both agree to 0.15 seconds on each word after the first. Other lines light up whole | A light on the wrong word would teach a mistake. The times are estimates that no person has checked |
 | 2026-12-22 | In Listen and lessons a tapped word plays from there while its verse is on. In Read a tap still explains the word, and each recorded verse has a play button | One tap should not mean two things on the same page |
+| 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
+| 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
+| 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
