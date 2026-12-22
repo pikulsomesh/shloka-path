@@ -24,6 +24,8 @@ export interface Division {
   /** The name of the folder, and part of every address. */
   id: string
   title: string
+  /** For a part that many people read by itself. It gets its own place on the shelf and its own page, #/book/<book>/<division>. */
+  alone?: { title: string; about: string; order: number }
   chapters: Chapter[]
 }
 

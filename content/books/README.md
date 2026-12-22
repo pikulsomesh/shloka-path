@@ -26,4 +26,6 @@ One block for each verse, with a blank line between blocks:
 
 A book in another language names it in `book.json` with `language` and `script`. Its lines are then kept exactly as written, in its own letters, and shown without the Sanskrit reading marks.
 
+A part that many people read by itself, such as the Sundara Kāṇḍa, gets `alone` in `book.json`, with a title, a line about it and an order. It then has its own place on the shelf, its own page and its own saving, and its text is stored once.
+
 Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.
