@@ -11,6 +11,7 @@ const ROOT = self.registration.scope
 const INDEX = ROOT + 'index.html'
 
 self.addEventListener('install', (event) => {
+  event.waitUntil(openWithoutWorker(event).catch(() => {}))
   event.waitUntil(saveRelease().then(renewChosen).then(() => self.skipWaiting()))
 })
 
@@ -40,6 +41,19 @@ async function repair() {
   if (!Object.keys(FILES).every((path) => saved.has(new URL(ROOT + path).href))) await saveRelease()
 }
 
+/**
+ * Lets the browser take the page and its files straight from this release's cache, without the code below. While Chrome
+ * replaces one worker with the next, it can stop the old one without answering, and a page that asked it would hang.
+ * Everything else, and browsers without addRoutes, still go through the fetch event.
+ */
+async function openWithoutWorker(event) {
+  const at = (path) => ({ urlPattern: { pathname: new URL(ROOT + path).pathname.replace(/[^\w/-]/g, '\\$&'), search: '' } })
+  await event.addRoutes?.([
+    { condition: { requestDestination: 'worker' }, source: 'fetch-event' }, // openFile adds a header
+    { condition: { or: ['', ...Object.keys(FILES)].map(at) }, source: { cacheName: CACHE } },
+  ])
+}
+
 /** Saves every file of this release, or fails and is tried again at the next visit. */
 async function saveRelease() {
   const cache = await caches.open(CACHE)
@@ -49,6 +63,8 @@ async function saveRelease() {
   await Promise.all(Object.entries(rest).map(([path, hash]) => saveFile(cache, older, path, hash)))
   // The page goes in last, so a release that has one is complete.
   await saveFile(cache, older, 'index.html', index)
+  // openWithoutWorker looks for the exact address.
+  await cache.put(ROOT, await cache.match(INDEX))
 }
 
 async function saveFile(cache, older, path, hash) {

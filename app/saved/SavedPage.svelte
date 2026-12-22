@@ -43,7 +43,7 @@
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
-          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p><TranslationNote />{/if}
+          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p><TranslationNote of={[[nameSource(subject.name.about), subject.name.about.meaning]]} />{/if}
           <KeepButtons {id} what={subject.name ? 'name' : 'verse'} />
         {:else}
           <p>This verse is no longer in the app.</p>
