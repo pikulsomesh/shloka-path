@@ -8,13 +8,13 @@ Spelling was made regular everywhere: ḥ stays before s, ś and ṣ (śivaḥ �
 
 | List | Source | Compared with |
 |---|---|---|
-| Gaṇeśa | *Bṛhat Stotra Ratnākara*, part 1 (Vavilla, Madras, 1952), scanned pages 11 to 13, revisions 318630, 318620 and 318629. The pages themselves were read, because the typed text has many slips | A typed copy, revision 54872, only to confirm damaged words |
+| Gaṇeśa | *Bṛhat Stotra Ratnākara*, part 1 (Vavilla, Madras, 1952), scanned pages 11 to 13, revisions 318630, 318620 and 318629. The pages themselves were read, because the typed text has many slips | Nothing |
 | Śiva | The same book, scanned pages 163 to 165, revisions 318708, 318711 and 318690 | Page 164 was read in the scan |
 | Subrahmaṇya | The same book, scanned pages 103 to 105, revisions 318637, 318680 and 318641 | The pages were read in the scan |
 | Kṛṣṇa | Brahmāṇḍa Purāṇa, middle part, chapter 36, verses 21 to 42 and 48 to 49, revision 48612 | *Bṛhat Stotra Ratnākara* (1912), revisions 377969, 378068 and 377971; *Prāṇatoṣiṇī*, revision 415875 |
 | Rāma | Padma Purāṇa, Uttara Khaṇḍa, chapter 254, verses 30 to 47 and 55, revision 336714 | *Bṛhat Tantrasāra*, chapter 4, revision 409061 |
 | Durgā | *Bṛhat Tantrasāra*, chapter 4, quoting the Viśvasāra Tantra, revision 409061 | The first verse, as quoted in the *Śabdakalpadruma*, revision 316108 |
-| Viṣṇu | *Bṛhat Stotra Ratnākara* (1912), revisions 377741 and 377742 | A typed copy, revision 32654 |
+| Viṣṇu | *Bṛhat Stotra Ratnākara* (1912), revisions 377741 and 377742 | Nothing |
 | Sūrya | Mahābhārata, Vana Parva, chapter 3, revision 402762 | Skanda Purāṇa, Prabhāsa Khaṇḍa, chapter 279, revision 69559 |
 | Lakṣmī | Telugu Wikisource, revision 24584 | The separate list of her names there, revision 25820 |
 | Hanumān | Telugu Wikisource, revision 625521 | Nothing |
@@ -33,8 +33,8 @@ Revisions are on [Sanskrit Wikisource](https://sa.wikisource.org) unless Telugu 
 
 | Where | Printed in the source | In the app | Why |
 |---|---|---|---|
-| Gaṇeśa 11 | The top of the line is damaged in print | pramattadaityabhayadaḥ śrīkaṇṭho | What is left of the letters fits, and the typed copy has it |
-| Gaṇeśa 13 | khalenātsuka (print unclear) | khelanotsuka | Sense, and the typed copy |
+| Gaṇeśa 11 | The top of the line is damaged in print | pramattadaityabhayadaḥ śrīkaṇṭho | Read from the lower half of the letters, which is still there |
+| Gaṇeśa 13 | khalenātsuka (print unclear) | khelanotsuka | Sense |
 | Śiva 7 | pañcavaktrasadāśivaḥ in the typed text | pañcavaktraḥ sadāśivaḥ | The scan has it |
 | Subrahmaṇya 6 | śarodbhūtaṃ | śarodbhūta(ḥ) | Grammar |
 | Subrahmaṇya 13 | kāraṇānītavigrahaḥ | kāraṇātītavigrahaḥ | The printed form gives no sense |
@@ -68,4 +68,9 @@ A second reading by Claude on 22 December 2026 asked about four more lines. Each
 - **Veṅkaṭeśa**: the copy on Telugu Wikisource says that it was typed from a modern temple book, so its rights are unclear.
 - **Gaurī, Sītā, Ayyappa** and others were not looked at closely.
 
-Nothing here comes from sanskritdocuments.org.
+## Checked for copies from sanskritdocuments.org
+
+On 22 December 2026 every source page above was looked at for a link to that site, stray typing codes and the misspelling च्ह for च्छ, in the revision used and in the first one. None showed any. Most are typed from scanned books or are chapters of a Purāṇa, a Tantra or the Mahābhārata.
+
+- Two typed copies on Sanskrit Wikisource, revisions 54872 (Gaṇeśa) and 32654 (Viṣṇu), name no source, and their punctuation could come from such a site. They had been used for comparison only. One other wording for Viṣṇu 5 that came from the second was taken out, and nothing rests on either of them now.
+- The Telugu pages (Lakṣmī, Hanumān, Sarasvatī) show no such sign, but they do not name a source either, so where they come from is not known.
