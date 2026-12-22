@@ -1,5 +1,8 @@
 <script lang="ts">
+  import '../progress/buttons.css'
   import { onMount } from 'svelte'
+  import LanguageTag from '../lib/LanguageTag.svelte'
+  import { textLanguages } from '../lib/text-language'
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
@@ -45,6 +48,7 @@
 
 {#if book.division}<p class="whole"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
 <h1>{book.title}</h1>
+<LanguageTag language={book.language} />
 <p>{book.about}.</p>
 
 {#if failed}
@@ -58,8 +62,9 @@
     {:else if first}
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
+    <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. {index.state ?? (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise. No person has checked the text or the meanings yet.' : `The ${textLanguages[book.language]} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.`)}</p>
 
   {#each divisions as division (division.id)}
     <details bind:open={shown[division.id]}>
@@ -70,21 +75,21 @@
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
-              <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
-              {#if chapter.detailed}<span class="tag">With meanings</span>{/if}
+              <span class="n">{chapter.id}</span>{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
+              {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>
         {/each}
       </ol>
-      {#if !book.division && divisions.length > 1}<Keep book={book.id} division={division.id} name="This part" bytes={division.bytes} bind:changes />{/if}
+      {#if !book.division && divisions.length > 1}<Keep book={book.id} division={division.id} bytes={division.bytes} bind:changes />{/if}
       {/if}
     </details>
   {/each}
 
   <h2>Read without a connection</h2>
-  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1} To keep one part, open it above.{/if}</p>
-  <Keep book={book.id} division={book.division} name={book.division ? 'This part' : 'The whole book'} bytes={book.bytes} bind:changes />
+  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1}{' '}To keep one part, open it above.{/if}</p>
+  <Keep book={book.id} division={book.division} bytes={book.bytes} bind:changes />
 
   <h2>About this text</h2>
   <p>{index.edition}</p>

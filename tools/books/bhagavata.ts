@@ -196,7 +196,7 @@ function bookInfo(): BookInfo {
     about: 'The stories of Viṣṇu and Kṛṣṇa in twelve books, also called the Bhāgavata Purāṇa',
     order: 5,
     language: 'sa',
-    source: 'Sanskrit Wikisource, saved in December 2026',
+    source: 'Sanskrit Wikisource, where volunteers typed it. Saved in December 2026',
     licence: 'CC BY-SA 4.0',
     edition: 'All twelve books, with 335 chapters. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.',
     gaps: [
@@ -219,7 +219,7 @@ function bookInfo(): BookInfo {
 }
 
 if (process.argv[1]?.endsWith('bhagavata.ts')) {
-  const pages: { title: string; text: string }[] = gunzipSync(readFileSync(process.argv[2]!)).toString().trim().split('\n').map((row) => JSON.parse(row))
+  const pages: { title: string; text: string; rev: number; time: string; user?: string }[] = gunzipSync(readFileSync(process.argv[2]!)).toString().trim().split('\n').map((row) => JSON.parse(row))
   const find = (pattern: RegExp) => {
     const found = new Map<string, string>()
     for (const { title, text } of pages) {
@@ -261,5 +261,12 @@ if (process.argv[1]?.endsWith('bhagavata.ts')) {
     console.log(`\n${b + 1}: ${count} verses, jumps ${jumps.length}: ${jumps.join(' ')}`)
   }
   console.log('\nlengths', JSON.stringify(lengths), '\nspeakers', JSON.stringify(speakers))
+  // Every page used, with the version that was read. An address in place of a name is a person who gave none.
+  const nameless = /^(\d+\.){3}\d+$|:|^~/
+  const used = new Set([...first].filter(([key]) => key.includes('/')).map(([, text]) => text))
+  const rows = pages.filter(({ text }) => used.has(text)).map(({ title, rev, time, user }) => [title, rev, time, !user || nameless.test(user) ? 'an editor without a name' : user].join('\t'))
+  if (rows.length !== 335) throw new Error(`${rows.length} pages were used, not 335`)
+  mkdirSync(new URL('../../content/sources/bhagavata/', import.meta.url), { recursive: true })
+  writeFileSync(new URL('../../content/sources/bhagavata/pages.tsv', import.meta.url), rows.join('\n') + '\n')
   writeFileSync(new URL('book.json', OUT), JSON.stringify(bookInfo(), null, 2) + '\n')
 }

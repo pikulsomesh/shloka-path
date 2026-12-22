@@ -5,8 +5,8 @@
 </script>
 
 <dl>
-  <div><dt>Śaṅkara</dt><dd>{explained.shankara}</dd></div>
-  <div><dt>The Vyākhyā</dt><dd>{explained.vyakhya}</dd></div>
+  <div><dt>Śaṅkara</dt><dd lang="en">{explained.shankara}</dd></div>
+  <div><dt>The Vyākhyā</dt><dd lang="en">{explained.vyakhya}</dd></div>
 </dl>
 
 <style>

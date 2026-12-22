@@ -1,3 +1,4 @@
+import { t } from '../lib/labels.ts'
 import type { Part } from './day'
 
 export interface Source {
@@ -17,7 +18,7 @@ const PADMA = 'https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc'
 /** P. V. Kane, History of Dharmaśāstra, volume 5, part 1. The page says so once, below the parts. */
 const kane = (what: string, page: string): Source => ({ label: `${what} (Kane, ${page})`, href: KANE })
 /** Chapters 38 to 63 of the last part tell of one Ekadashi each, and stand in order on the site. */
-export const padma = (chapter: number): Source => ({ label: `Padma Purāṇa, Uttara Khaṇḍa ${chapter}`, href: `${PADMA}${365577 + chapter}.html` })
+export const padma = (chapter: number): Source => ({ label: t`Padma Purāṇa, Uttara Khaṇḍa ${chapter}`, href: `${PADMA}${365577 + chapter}.html` })
 
 const naradaRules: Source = { label: 'Nārada Purāṇa 1.120', href: 'https://www.wisdomlib.org/hinduism/book/narada-purana-english/d/doc1857985.html' }
 const skanda: Source = { label: 'Skanda Purāṇa, Mārgaśīrṣa Māhātmya 12', href: 'https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371691.html' }

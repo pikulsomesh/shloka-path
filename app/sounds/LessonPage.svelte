@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t as translate } from '../lib/labels'
   import { letterGroups } from '../help/letters'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { dandaAfter } from '../lib/metre'
@@ -33,22 +34,22 @@
 </script>
 
 <p class="back"><a href="#/sounds">All lessons</a></p>
-<div class="head"><h1>{lesson.title}</h1><ScriptButton /></div>
+<div class="head"><h1 lang="en">{lesson.title}</h1><ScriptButton /></div>
 <p class="quiet">Lesson {number} of {lessons.length} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
 
 {#each lesson.parts as part, p (p)}
   <section>
-    {#if part.title}<h2>{part.title}</h2>{/if}
-    {#each part.text as text, t (t)}<p>{text}</p>{/each}
+    {#if part.title}<h2 lang="en">{part.title}</h2>{/if}
+    {#each part.text as text, t (t)}<p lang="en">{text}</p>{/each}
     {#if part.list}
-      <ul class="points">{#each part.list as item, i (i)}<li>{item}</li>{/each}</ul>
+      <ul class="points" lang="en">{#each part.list as item, i (i)}<li>{item}</li>{/each}</ul>
     {/if}
     {#if part.letters}
       <ul class="letters">
         {#each rows(part.letters) as { letter, say, example } (letter)}
           <li>
             <span class="letter"><b lang="sa-Latn">{showIn('roman', letter)}</b> <span class="own" data-script={letterScript} lang={scripts[letterScript].lang}>{written(letter)}</span></span>
-            <span>{say}{#if example}<span class="sanskrit" {lang}>{show(example)}</span>{/if}</span>
+            <span>{translate(say)}{#if example}<span class="sanskrit" {lang}>{show(example)}</span>{/if}</span>
           </li>
         {/each}
       </ul>
@@ -56,12 +57,12 @@
     {#if part.words}
       <ul class="words">
         {#each part.words.map(wordExample) as { form, meaning, where, href } (href)}
-          <li><a {href}><span class="sanskrit" {lang}>{show(form)}</span> <span class="quiet">{meaning ? `${meaning} · ` : ''}{where}</span></a></li>
+          <li><a {href}><span class="sanskrit" {lang}>{show(form)}</span> <span class="quiet">{#if meaning}<span lang="en">{meaning}</span> · {/if}{where}</span></a></li>
         {/each}
       </ul>
     {/if}
     {#if part.ways}
-      <dl>
+      <dl lang="en">
         {#each part.ways as { who, say } (who)}<div><dt>{who}</dt><dd>{say}</dd></div>{/each}
       </dl>
     {/if}

@@ -6,6 +6,7 @@
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
+  import { textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
@@ -31,7 +32,7 @@
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
   const Plugin = $derived(plugin?.component)
-  const quiet = $derived(plugin?.quiet?.(route.rest) ?? false)
+  const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
   onMount(() => {
@@ -76,7 +77,11 @@
   async function follow() {
     const before = route.page
     route = parseRoute(location.hash, pages)
-    if (route.page === before) return tick().then(nameWindow)
+    if (route.page === before) {
+      // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
+      if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
+      return tick().then(nameWindow)
+    }
     window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
     nameWindow()

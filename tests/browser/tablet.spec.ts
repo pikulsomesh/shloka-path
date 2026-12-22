@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 // The layout follows the window, not the name of the device, so a few sizes stand for all tablets. docs/devices/tablets.md lists them.
 test.use({ viewport: { width: 820, height: 1180 }, hasTouch: true })
@@ -8,7 +9,7 @@ test.beforeEach(({ browserName }, { project }) => {
 
 const upright = [[744, 1133], [800, 1280], [820, 1180], [1032, 1376]] as const
 const sideways = [[1133, 744], [1180, 700], [1280, 670], [1480, 800]] as const
-const pages = ['today', 'read', 'listen', 'verse/vsn-names-7', 'practise', 'practise/vsn-names-7', 'ekadashi', 'ekadashi/read', 'settings']
+const pages = ['today', 'read', 'read/text/vsn', 'listen', 'listen/now', 'verse/vsn-names-7', 'practise', 'practise/text/vsn', 'practise/vsn-names-7', 'ekadashi', 'ekadashi/read', 'settings']
 
 async function open(page: Page, name: string, [width, height]: readonly [number, number]) {
   await page.setViewportSize({ width, height })
@@ -44,7 +45,7 @@ test('the menu is at the bottom when a tablet is upright and at the left when it
 
 test('half of a split screen looks like a phone', async ({ page }) => {
   for (const size of [[375, 1180], [590, 820], [688, 1032]] as const) {
-    await open(page, 'read', size)
+    await open(page, 'read/text/vsn', size)
     expect((await boxOf(page, menu)).y).toBeGreaterThan(size[1] - 100)
     const verse = await boxOf(page, 'article .line')
     expect((await boxOf(page, 'article > .meaning')).y, `${size}`).toBeGreaterThan(verse.y + verse.height)
@@ -53,7 +54,7 @@ test('half of a split screen looks like a phone', async ({ page }) => {
 
 test('the meaning is beside the verse on an upright tablet', async ({ page }) => {
   for (const size of upright) {
-    await open(page, 'read', size)
+    await open(page, 'read/text/vsn', size)
     const verse = await boxOf(page, 'article .line')
     const meaning = await boxOf(page, 'article > .meaning')
     expect(meaning.x, `${size}`).toBeGreaterThanOrEqual(verse.x + verse.width)
@@ -83,11 +84,11 @@ for (const size of ['small', 'huge']) {
 
 test('Play stays near the thumbs and covers nothing at the end of the page', async ({ page }) => {
   for (const size of [upright[2], sideways[1]]) {
-    await open(page, 'listen', size)
+    await open(page, 'listen/now', size)
     const play = page.getByRole('button', { name: 'Play', exact: true })
     expect((await play.boundingBox())!.y).toBeGreaterThan(size[1] * 0.75)
     await expect(page.getByRole('checkbox', { name: 'Show meanings' })).toBeChecked()
-    await page.locator('.choices details').evaluate((details: HTMLDetailsElement) => (details.open = true))
+    await page.locator('.choices details', { hasText: 'Choose what and how it plays' }).evaluate((details: HTMLDetailsElement) => (details.open = true))
     await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))
     const timer = (await page.getByLabel('Sleep timer').boundingBox())!
     expect(timer.y + timer.height, `${size}`).toBeLessThan((await boxOf(page, '.play')).y)
@@ -165,4 +166,19 @@ test('rating a try has large buttons, beside the verse when there is room', asyn
   const verse = await boxOf(page, '[data-testid=verse]')
   expect(easy.x).toBeGreaterThan(verse.x + verse.width)
   expect(easy.height).toBeGreaterThanOrEqual(56)
+})
+
+test('the closing mark of a verse never stands alone on a row', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'odia' })))
+  for (const width of [744, 800, 820, 834, 1032]) {
+    await open(page, 'read/jagannathashtakam-1', [width, 1180])
+    await page.evaluate(() => document.fonts.ready)
+    const alone = await page.locator('article .danda').evaluateAll((marks) =>
+      marks.filter((mark) => {
+        const row = mark.getBoundingClientRect()
+        const word = [...mark.closest('.quarter')!.querySelectorAll('[data-at]')].at(-1)!.getClientRects()
+        return row.top >= word[word.length - 1]!.bottom
+      }).map((mark) => mark.closest('article')!.id))
+    expect(alone, `${width}`).toEqual([])
+  }
 })

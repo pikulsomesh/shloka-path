@@ -1,8 +1,9 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 import AxeBuilder from '@axe-core/playwright'
 
 test('Read leads to the story behind a text, and its sources lead back to the verses', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.getByRole('link', { name: 'The story behind this text' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'The story behind this text' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'What the text says' })).toBeVisible()

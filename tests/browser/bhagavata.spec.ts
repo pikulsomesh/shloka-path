@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 
 test('the Bhagavatam opens, turns from one book to the next and remembers the place', async ({ page }) => {
   await page.goto('#/book/bhagavata')

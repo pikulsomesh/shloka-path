@@ -7,6 +7,7 @@
   import { ekadashiEvents } from './events'
   import { savedKeeps, saveKeeps } from './saved'
   import { currentDay } from './today.svelte'
+  import { t } from '../lib/labels'
 
   const day = currentDay()
   const city = $derived(chosen.place)
@@ -20,8 +21,8 @@
 
   function add() {
     const file = `ekadashi-${city.name.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.ics`
-    saveCalendar(calendarFile(ekadashiEvents(dates, keeps, city), `Ekadashi in ${city.name}`), file)
-    message = `Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
+    saveCalendar(calendarFile(ekadashiEvents(dates, keeps, city), t`Ekadashi in ${city.name}`), file)
+    message = t`Saved as ${file}. If your calendar does not open by itself, open the file from your downloads.`
   }
 </script>
 

@@ -6,7 +6,7 @@ import { linkSettings } from './settings-link.svelte'
 import { openStore, requestPersistence, stamp, type NewEvent, type ProgressStore } from './store'
 import { stepsDone } from './path'
 import { streak } from './streak'
-import { findWord, lessonFor } from './verses'
+import { findWord, lessonFor, practisedLast } from './verses'
 
 const BACKUP_KEY = 'shloka-path-exported'
 
@@ -23,6 +23,8 @@ class Progress {
   due = $derived(dueWords(this.saved.events, this.today).filter(findWord))
   /** Verses to recite from memory again. They are listed on the page for learning by heart, not counted in `due`. */
   dueVerses = $derived(dueVerses(this.saved.events, this.today).filter(lessonFor))
+  /** Id of the text practised last. */
+  text = $derived(practisedLast(this.saved.events))
   streak = $derived(streak(this.saved.events, this.today))
   readings = $derived(this.saved.events.filter((event) => event.kind === 'reading' && event.text === 'vsn').length)
 

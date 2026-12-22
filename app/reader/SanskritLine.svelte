@@ -53,6 +53,14 @@
     return piece.at === point ? `<strong>${html(q, p)}</strong>` : html(q, p)
   }
 
+  /** Whether the closing mark comes after this word. */
+  const closes = (q: number, p: number) => !!end && q === quarters.length - 1 && p === quarters[q]!.length - 1
+  const danda = $derived(`<span class="danda" aria-hidden="true">&nbsp;${end}</span>`)
+  /** A word drawn as a box. A browser may start a new row after one, even before a space that never breaks. */
+  const isBox = (piece: Piece) => !!hidden?.has(piece.at) || (!!(onpick || playable) && isShort(piece))
+  const closed = (html: string, piece: Piece, q: number, p: number) =>
+    !closes(q, p) ? html : isBox(piece) ? `<span class="closing">${html}${danda}</span>` : html + danda
+
   /** Words that light up or hide are drawn one by one, so that the keyboard keeps its place when one of them changes. */
   const changes = $derived(playable || heard || !!hidden?.size)
 
@@ -82,6 +90,22 @@
   }
 </script>
 
+{#snippet single(piece: Piece, q: number, p: number)}
+  {#if hidden?.has(piece.at)}{const start = $derived(hint(piece, q, p))}<button
+      type="button"
+      class="blank"
+      style:width={width(piece)}
+      data-at={piece.at}
+      aria-label={`Hidden word ${piece.at + 1}${start && `, starts with ${start}`}, show it`}>{start}</button
+    >{:else if onpick || playable}<span
+      class={{ word: true, short: isShort(piece), heard: isHeard(piece.at) }}
+      role="button"
+      tabindex="0"
+      data-at={piece.at}
+      title={onpick ? undefined : 'Play from here'}>{@html html(q, p)}</span
+    >{:else}{@html word(piece, q, p)}{/if}
+{/snippet}
+
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
 <p
@@ -92,19 +116,9 @@
 >
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
-      >{#if changes}{#each pieces as piece, p (p)}{p > 0 ? ' ' : ''}{#if hidden?.has(piece.at)}{const start = $derived(hint(piece, q, p))}<button
-              type="button"
-              class="blank"
-              style:width={width(piece)}
-              data-at={piece.at}
-              aria-label={`Hidden word ${piece.at + 1}${start && `, starts with ${start}`}, show it`}>{start}</button
-            >{:else if onpick || playable}<span
-              class={{ word: true, short: isShort(piece), heard: isHeard(piece.at) }}
-              role="button"
-              tabindex="0"
-              data-at={piece.at}
-              title={onpick ? undefined : 'Play from here'}>{@html html(q, p)}</span
-            >{:else}{@html word(piece, q, p)}{/if}{/each}{:else}{@html pieces.map((piece, p) => word(piece, q, p)).join(' ')}{/if}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+      >{#if changes}{#each pieces as piece, p (p)}{p > 0 ? ' ' : ''}{#if closes(q, p)}<span class={{ closing: isBox(piece) }}
+              >{@render single(piece, q, p)}{@html danda}</span
+            >{:else}{@render single(piece, q, p)}{/if}{/each}{:else}{@html pieces.map((piece, p) => closed(word(piece, q, p), piece, q, p)).join(' ')}{/if}</span
     >
   {/each}
 </p>
@@ -118,8 +132,10 @@
      for people who do not see the colour. */
   .heard { background: var(--heard); box-shadow: 0 0 0 0.12em var(--heard), 0 0.25em 0 0.06em var(--accent); }
   .line :global(.short) { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
-  .line :global(.short:first-child) { text-align: start; }
+  .line :global(:is(.quarter, .closing:first-child) > .short:first-child) { text-align: start; }
   .blank { max-width: 100%; min-width: 1.75rem; height: 1.6em; padding: 0 0.2em; border: 0; border-bottom: 2px solid var(--muted); border-radius: 0; background: none; color: inherit; font: inherit; line-height: 1.6; text-align: start; text-indent: 0; white-space: nowrap; vertical-align: baseline; cursor: pointer; }
+  /* Room for the closing mark beside it. */
+  .closing .blank { max-width: calc(100% - 1.5em); }
   /* An empty button would sit on its lower edge, below the words beside it. */
   .blank::after { content: '\200b'; }
   @media (hover: hover) {
@@ -136,7 +152,8 @@
   .line :global(.break) { color: var(--mark); font-weight: 700; padding: 0 0.06em; }
   .pointing { color: var(--muted); }
   .pointing :global(strong) { color: var(--ink); }
-  .danda { color: var(--muted); font-family: var(--deva); }
+  .line :global(.closing) { white-space: nowrap; }
+  .line :global(.danda) { color: var(--muted); font-family: var(--deva); }
   .marked :global(.long) { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
   .marked:not([data-script='roman']) :global(.long) { text-underline-offset: 0.42em; }
   .marked :global(.changed) { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }

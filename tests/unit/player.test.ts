@@ -1,10 +1,15 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
-import { between, buildCatalog, describeRange, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { between, buildCatalog, describeRange, soundOf, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { Drone, SA, droneRound } from '../../app/player/drone'
+import { forEnglishVoice, piecesOf, Teller, voiceFor } from '../../app/player/speak'
 import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wordAt, type Track } from '../../app/player/sound'
+import { cueAt, joinVerses, layOut, makeLongTrack, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wordAt, type Track } from '../../app/player/sound'
+import { wavOf } from '../../app/lib/wav'
+
+vi.mock('../../app/lib/this-device.svelte', () => ({ thisDevice: { now: { system: 'android' } } }))
 
 const verse = (id: string, section = 'Names'): PlayerVerse => ({
   id,
@@ -25,6 +30,14 @@ describe('catalog', () => {
     const some = buildCatalog([verse('a'), verse('b')], [clip('a', 0)])
     expect(some.placeholder).toBe(false)
     expect(some.items.map((item) => item.lines.length)).toEqual([1, 0])
+  })
+
+  test('says how much of a text can be heard, and never counts test tones', () => {
+    const [a, b] = [verse('a'), { ...verse('b'), text: { id: 'other', title: 'Another' } }]
+    expect(soundOf(buildCatalog([a, b], []), 'vsn')).toEqual({ heard: 0, all: 2 })
+    const some = buildCatalog([a, b], [clip('a', 0)])
+    expect([soundOf(some, 'vsn'), soundOf(some, 'other')]).toEqual([{ heard: 1, all: 2 }, { heard: 0, all: 2 }])
+    expect(soundOf(buildCatalog([a, b], [clip('a', 0), clip('a', 1)]), 'vsn')).toEqual({ heard: 2, all: 2 })
   })
 
   test('leaves out clips that failed their check or no longer match the text', () => {
@@ -156,12 +169,47 @@ describe('track layout', () => {
     expect(sung.map(({ start, words }) => words![1]! - start)).toEqual([2, 1, 2, 1].map((time) => expect.closeTo(time)))
   })
 
-  test('writes a valid sound file', () => {
+  test('writes a valid sound file', async () => {
     const samples = placeholderTones(16)
-    const view = new DataView(encodeWav(samples))
+    const pcm = Int16Array.from(samples, (sample) => sample * 32767)
+    const view = new DataView(await wavOf([pcm.slice(0, 1000), pcm.slice(1000)], 24000).arrayBuffer())
     expect(view.byteLength).toBe(44 + samples.length * 2)
+    expect(view.getUint32(40, true)).toBe(samples.length * 2)
+    expect(view.getInt16(44 + 2 * 1500, true)).toBe(pcm[1500])
     expect(view.getUint32(4, true)).toBe(view.byteLength - 8)
     expect(samples.some((sample) => Math.abs(sample) > 0.05)).toBe(true)
+  })
+})
+
+describe('a track of several verses', () => {
+  test('keeps every word at its own moment, to the sample', async () => {
+    const { items } = buildCatalog(['a', 'b', 'c'].map((id) => verse(id)), [])
+    let file: Blob | undefined
+    vi.spyOn(URL, 'createObjectURL').mockImplementation((blob) => ((file = blob as Blob), 'blob:long'))
+    const { cues, spans } = await makeLongTrack(items, 'none')
+    const samples = new Int16Array((await file!.arrayBuffer()).slice(44))
+    expect(spans!.map(({ index }) => index)).toEqual([0, 1, 2])
+    expect(samples.length).toBe(Math.round(spans!.at(-1)!.end * 24000))
+    const sung = cues.filter(({ kind }) => kind === 'line')
+    expect(sung.length).toBe(6)
+    for (const { start, words } of sung) {
+      for (const time of words!) {
+        // Each tone begins from silence, so there is sound just after the word's time and none exactly at it.
+        const at = Math.round(time * 24000)
+        expect(Math.abs(samples[at]!)).toBeLessThan(200)
+        expect(Math.max(...samples.slice(at + 600, at + 1200).map(Math.abs))).toBeGreaterThan(3000)
+      }
+      if (start > 0) expect(Math.max(...samples.slice(Math.round(start * 24000) - 6000, Math.round(start * 24000) - 10).map(Math.abs))).toBe(0)
+    }
+  })
+
+  test('leaves out a verse that cannot be loaded, and fails when none can', async () => {
+    const { items } = buildCatalog(['a', 'b', 'c'].map((id) => verse(id)), [])
+    const own = (load: () => Promise<Float32Array>): PlayerItem => ({ ...items[1]!, lines: [{ line: 0, source: { kind: 'own', seconds: 1, load } }] })
+    const broken = own(() => Promise.reject(new Error('gone')))
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:long')
+    expect((await makeLongTrack([items[0]!, broken, items[2]!], 'none')).spans!.map(({ index }) => index)).toEqual([0, 2])
+    await expect(makeLongTrack([broken, broken], 'none')).rejects.toThrow('gone')
   })
 })
 
@@ -443,5 +491,442 @@ describe('player', () => {
     audio.src = ''
     await settle()
     expect(new Set(revoked).size).toBeGreaterThanOrEqual(made.length - 1)
+  })
+})
+
+describe('spoken meanings', () => {
+  const settle = () => new Promise((done) => setTimeout(done))
+  const { items } = buildCatalog(['a', 'b'].map((id) => verse(id)), [])
+
+  test('have room at the end of a verse', () => {
+    const lines = [{ line: 0, seconds: 5 }]
+    const [plain, spoken] = [layOut(lines, 'none'), layOut(lines, 'none', true)]
+    expect(spoken.slice(0, -1)).toEqual(plain)
+    expect(spoken.at(-1)).toMatchObject({ kind: 'meaning', start: plain.at(-1)!.end })
+  })
+
+  test.each([['one verse a track', false], ['long tracks', true]])('are read after the last hearing, and the sound never stops (%s)', async (_, long) => {
+    const audio = new FakeAudio()
+    let ends = 0
+    audio.addEventListener('ended', () => ends++)
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:silence')
+    vi.spyOn(URL, 'revokeObjectURL').mockImplementation(() => {})
+    const cues = (pause: 'none', meaning: boolean) => layOut([{ line: 0, seconds: 5 }], pause, meaning)
+    const player = new Player(audio as unknown as HTMLAudioElement,
+      async (item, pause, meaning) => ({ url: `blob:${item.verse.id}`, cues: cues(pause as 'none', meaning) }),
+      async (asked, pause, meaning) => ({ url: 'blob:long', ...joinVerses(asked.map((_, index) => ({ index, length: 10.2 * 24000, cues: cues(pause as 'none', meaning) }))) }),
+      () => long)
+    const told: string[] = []
+    let hushed = 0
+    let finish = () => {}
+    player.configure({ speed: 1, repeats: 2, pause: 'none', loop: false })
+    player.readMeanings({ tell: (id, done) => {
+      told.push(id)
+      finish = done
+      return () => hushed++
+    } })
+    player.start(items)
+    await settle()
+    const tick = (seconds: number) => {
+      for (let i = 0; i < seconds * 4 && !audio.paused; i++) {
+        audio.currentTime += 0.25
+        audio.dispatchEvent(new Event('timeupdate'))
+      }
+    }
+    tick(6)
+    expect([player.round, told]).toEqual([1, []])
+    tick(0.25)
+    expect([player.round, audio.currentTime, told]).toEqual([2, 0, []])
+    tick(30) // Longer than the room for it.
+    expect([told, player.index, player.state, audio.paused, ends, hushed]).toEqual([['a'], 0, 'playing', false, 0, 0])
+    player.pause()
+    expect(hushed).toBe(1)
+    finish() // Too late: it was stopped.
+    expect(player.index).toBe(0)
+    player.play()
+    tick(0.25)
+    expect(told).toEqual(['a', 'a'])
+    finish()
+    await settle()
+    expect([player.index, player.round, player.cue!.kind]).toEqual([1, 1, 'line'])
+    tick(12.75)
+    expect([told.at(-1), player.round]).toEqual(['b', 2])
+    player.previous()
+    expect(hushed).toBe(2)
+    await settle()
+    tick(6)
+    player.readMeanings(undefined)
+    tick(10)
+    expect(player.state).toBe('finished')
+    expect(told).toHaveLength(3)
+  })
+
+  test('are cut into pieces at the ends of sentences, with names that a voice can say', () => {
+    const long = 'He is the source of the world. '.repeat(12)
+    expect(piecesOf(long).every((piece) => piece.length <= 180 && piece.endsWith('.'))).toBe(true)
+    expect(piecesOf(long).join(' ')).toBe(long.trim())
+    expect(piecesOf('वह सबका स्वामी है। वह शान्त है।')).toHaveLength(1)
+    expect(piecesOf('No full stop')).toEqual(['No full stop'])
+    expect(forEnglishVoice('Śrī Kṛṣṇa, Viṣṇu and Saṃkarṣaṇa')).toBe('Shri Krishna, Vishnu and Samkarshana')
+  })
+
+  test('use a voice of the right language, on the device if possible', () => {
+    const voice = (lang: string, localService: boolean, isDefault = false) => ({ lang, localService, default: isDefault })
+    const voices = [voice('en-US', false), voice('en-IN', true), voice('hi_IN', false)]
+    expect(voiceFor(voices, 'en')).toBe(voices[1])
+    expect(voiceFor(voices, 'hi')).toBe(voices[2])
+    expect(voiceFor(voices, 'or')).toBeUndefined()
+  })
+
+  describe('with the voice of the device', () => {
+    class Utterance {
+      lang = ''
+      onstart?: () => void
+      onend?: () => void
+      onerror?: () => void
+      constructor(public text: string) {}
+    }
+    let said: Utterance[]
+    let done: ReturnType<typeof vi.fn<() => void>>
+    const screen = Object.assign(new EventTarget(), { hidden: false })
+    const speech = { getVoices: () => [{ lang: 'en-GB', default: true, localService: true }], cancel: vi.fn(), speak: (words: Utterance) => void said.push(words) }
+    const tell = (lang = 'en') =>
+      new Teller(speech as unknown as SpeechSynthesis, async () => ({ text: `${'A long sentence. '.repeat(11)}The end.`, lang })).tell('a', done)
+
+    beforeEach(() => {
+      vi.useFakeTimers()
+      vi.stubGlobal('SpeechSynthesisUtterance', Utterance)
+      vi.stubGlobal('document', screen)
+      screen.hidden = false
+      said = []
+      done = vi.fn<() => void>()
+      return () => {
+        vi.useRealTimers()
+        vi.unstubAllGlobals()
+      }
+    })
+
+    test('the pieces follow each other, and then it is done once', async () => {
+      tell()
+      await vi.advanceTimersByTimeAsync(0)
+      for (let i = 0; i < said.length && i < 9; i++) {
+        said[i]!.onstart!()
+        said[i]!.onend!()
+      }
+      await vi.advanceTimersByTimeAsync(100_000)
+      expect(said).toHaveLength(2)
+      expect(done).toHaveBeenCalledTimes(1)
+    })
+
+    test('a voice that never begins, never ends or is missing does not hold up the chanting', async () => {
+      tell()
+      await vi.advanceTimersByTimeAsync(5000)
+      expect(done).toHaveBeenCalledTimes(1)
+      tell()
+      await vi.advanceTimersByTimeAsync(0)
+      said.at(-1)!.onstart!()
+      await vi.advanceTimersByTimeAsync(60_000)
+      expect(done).toHaveBeenCalledTimes(2)
+      const before = said.length
+      tell('or')
+      await vi.advanceTimersByTimeAsync(0)
+      expect([done.mock.calls.length, said.length]).toEqual([3, before])
+    })
+
+    test('it gives way when the screen of a phone goes off, and does not begin while it is off', async () => {
+      tell()
+      await vi.advanceTimersByTimeAsync(0)
+      said[0]!.onstart!()
+      screen.hidden = true
+      screen.dispatchEvent(new Event('visibilitychange'))
+      expect(done).toHaveBeenCalledTimes(1)
+      const before = said.length
+      tell()
+      await vi.advanceTimersByTimeAsync(0)
+      expect([done.mock.calls.length, said.length]).toEqual([2, before])
+    })
+
+    test('when it is stopped, nothing more is heard', async () => {
+      const stop = tell()
+      await vi.advanceTimersByTimeAsync(0)
+      stop()
+      said[0]!.onend!()
+      await vi.advanceTimersByTimeAsync(100_000)
+      expect([done.mock.calls.length, said.length]).toEqual([0, 1])
+    })
+  })
+})
+
+describe('drone', () => {
+  test('repeats without a jump, is soft, and is tuned to the voice', () => {
+    const rate = 12000
+    const round = droneRound(rate)
+    const steps = round.map((sample, i) => Math.abs(sample - round[(i + 1) % round.length]!))
+    expect(steps.at(-1)!).toBeLessThanOrEqual(steps.slice(0, -1).reduce((most, step) => Math.max(most, step)))
+    expect(round.reduce((most, sample) => Math.max(most, Math.abs(sample)), 0)).toBeLessThan(0.15)
+    /** How strong one pitch is in the sound. */
+    const strength = (pitch: number) => {
+      let [a, b] = [0, 0]
+      round.forEach((sample, i) => {
+        a += sample * Math.cos((2 * Math.PI * pitch * i) / rate)
+        b += sample * Math.sin((2 * Math.PI * pitch * i) / rate)
+      })
+      return Math.hypot(a, b)
+    }
+    for (const pitch of [SA, SA * 0.75, SA / 2]) {
+      expect(strength(pitch)).toBeGreaterThan(8 * strength(pitch * 1.06))
+      expect(strength(pitch)).toBeGreaterThan(8 * strength(pitch / 1.06))
+    }
+  })
+
+  test('sounds only while the chanting does', () => {
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:x')
+    const sound = new FakeAudio()
+    const drone = new Drone(sound as unknown as HTMLAudioElement)
+    const player = new Player(new FakeAudio() as unknown as HTMLAudioElement, () => new Promise(() => {}))
+    const { items } = buildCatalog([verse('a')], [])
+    player.accompany(drone)
+    expect(sound.paused).toBe(true)
+    player.start(items)
+    expect([sound.paused, sound.loop]).toEqual([false, true])
+    player.pause()
+    expect(sound.paused).toBe(true)
+    player.play()
+    expect(sound.paused).toBe(false)
+    player.accompany(undefined)
+    expect(sound.paused).toBe(true)
+    player.accompany(drone)
+    expect(sound.paused).toBe(false)
+    player.stop()
+    expect(sound.paused).toBe(true)
+  })
+})
+
+/** On an iPhone or iPad several verses share one track, and iOS must never see it end. */
+describe('player with long tracks', () => {
+  const settle = () => new Promise((done) => setTimeout(done))
+  const { items } = buildCatalog(['a', 'b', 'c', 'd', 'e'].map((id) => verse(id)), [])
+  const options = { speed: 1, repeats: 1, pause: 'none' as const, loop: false }
+  /** Each verse lasts ten seconds here, with its line in the first five. */
+  const LENGTH = 10
+  let audio: FakeAudio
+  let broken: Set<string>
+  let made: string[]
+  let places: (string | undefined)[]
+  let player: Player
+  let ends: number
+  /** Whether each track was asked for with room for a meaning. */
+  let rooms: boolean[]
+
+  beforeEach(() => {
+    audio = new FakeAudio()
+    ends = 0
+    audio.addEventListener('ended', () => ends++)
+    broken = new Set()
+    made = []
+    places = []
+    rooms = []
+    vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:silence')
+    vi.spyOn(URL, 'revokeObjectURL').mockImplementation(() => {})
+    const never = () => Promise.reject(new Error('one verse was asked for'))
+    player = new Player(audio as unknown as HTMLAudioElement, never, async (asked, pause, meaning) => {
+      rooms.push(meaning)
+      // Three verses at most, so that five verses need two tracks.
+      const names = asked.map(({ verse }) => verse.id)
+      const verses = names.flatMap((id, index) => (broken.has(id) ? [] : [{ index, length: LENGTH * 24000, cues: [
+        { kind: 'line' as const, line: 0, start: 0, end: 5, words: [0, 2] }, { kind: 'gap' as const, start: 5, end: meaning ? 6 : LENGTH },
+        ...(meaning ? [{ kind: 'meaning' as const, start: 6, end: LENGTH }] : []),
+      ] }]))
+      if (!verses.length) throw new Error('no connection')
+      const url = `blob:${names.join('')}/${pause}/${made.length}`
+      made.push(url)
+      return { url, ...joinVerses(verses) }
+    }, () => true)
+  })
+
+  const start = (list = items, from = 0) => player.start(list, from, (item) => places.push(item?.verse.id))
+  /** Lets the sound run on to a moment, looked at four times a second as a phone does with its screen off. */
+  const runTo = (time: number) => {
+    const { src } = audio
+    for (let at = audio.currentTime; at < time && audio.src === src && !audio.paused; at += 0.25) {
+      if (audio.currentTime > at) break
+      audio.currentTime = at
+      audio.dispatchEvent(new Event('timeupdate'))
+      if (audio.currentTime < at) break
+    }
+  }
+  const track = () => audio.src.replace('blob:', '').split('/')[0]
+  /** A list longer than one track holds. */
+  const longVerse = (id: string): PlayerItem => {
+    const { items: [item] } = buildCatalog([verse(id)], [])
+    return { ...item!, lines: [{ line: 0, source: { kind: 'own', seconds: 100, load: async () => new Float32Array(1) } }] }
+  }
+  const longList = ['a', 'b', 'c', 'd', 'e'].map(longVerse)
+
+  test('goes from verse to verse without touching the sound', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    expect(track()).toBe('abcde')
+    runTo(9.9)
+    expect([player.index, chanting.lines.length]).toEqual([0, 2])
+    runTo(12.5)
+    expect([player.index, player.word, audio.src]).toEqual([1, 1, src])
+    expect(chanting.line).toBe(items[1]!.verse.lines[0])
+    runTo(60)
+    expect(places).toEqual(['a', 'b', 'c', 'd', 'e', undefined])
+    expect([player.state, ends, audio.paused]).toEqual(['finished', 0, true])
+  })
+
+  test('changes to the next track before the first one ends', async () => {
+    start(longList)
+    await settle()
+    expect(track()).toBe('ab')
+    runTo(20)
+    expect(track()).toBe('cd')
+    expect([player.index, player.state, audio.paused, ends]).toEqual([2, 'playing', false, 0])
+    expect(audio.currentTime).toBe(0)
+  })
+
+  test('repeats each verse inside the track, and starts again without a new one', async () => {
+    player.configure({ ...options, repeats: 2, loop: true })
+    start(items.slice(0, 2))
+    await settle()
+    const { src } = audio
+    runTo(LENGTH)
+    expect([player.index, player.round, audio.currentTime]).toEqual([0, 2, 0])
+    runTo(12)
+    expect([player.index, player.round]).toEqual([1, 1])
+    runTo(20)
+    expect([player.index, player.round, audio.currentTime]).toEqual([1, 2, LENGTH])
+    runTo(20)
+    expect([player.index, player.round, audio.currentTime, audio.src === src, ends]).toEqual([0, 1, 0, true, 0])
+  })
+
+  test('counts the end even if the phone looked too late', async () => {
+    start(longList)
+    await settle()
+    expect(audio.loop).toBe(true)
+    runTo(19)
+    audio.currentTime = 0.1 // The sound started over by itself.
+    audio.dispatchEvent(new Event('timeupdate'))
+    expect([player.index, track()]).toEqual([2, 'cd'])
+  })
+
+  test('next, previous and a tapped word move inside the track', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    player.next()
+    expect([player.index, audio.currentTime]).toEqual([1, 10])
+    player.next()
+    chanting.playFrom(items[2]!.verse.lines[0]!, 1)
+    expect([audio.currentTime, player.word]).toEqual([22, 1])
+    runTo(25)
+    player.previous()
+    expect([player.index, audio.currentTime]).toEqual([2, 20])
+    player.previous()
+    expect([player.index, audio.currentTime, audio.src]).toEqual([1, 10, src])
+    audio.currentTime = 41 // Dragged on the lock screen.
+    audio.dispatchEvent(new Event('timeupdate'))
+    expect([player.index, player.round]).toEqual([4, 1])
+  })
+
+  test('starts in the middle, and goes back before the track', async () => {
+    start(items, 3)
+    await settle()
+    expect([track(), player.index, audio.currentTime]).toEqual(['de', 3, 0])
+    player.previous()
+    await settle()
+    expect([track(), player.index]).toEqual(['cde', 2])
+  })
+
+  test('passes over a verse that cannot be loaded, and says so', async () => {
+    broken.add('a').add('c')
+    start()
+    await settle()
+    expect([player.index, player.skipped]).toEqual([1, ['a', 'c']])
+    player.next()
+    expect(player.index).toBe(3)
+  })
+
+  test('gives up when nothing can be loaded, and can try again', async () => {
+    for (const { verse } of items) broken.add(verse.id)
+    start()
+    await settle()
+    expect([player.state, audio.paused]).toEqual(['failed', true])
+    broken.clear()
+    player.play()
+    await settle()
+    expect([player.state, player.index, track()]).toEqual(['playing', 0, 'abcde'])
+  })
+
+  test('uses a new pause setting from the next verse', async () => {
+    start()
+    await settle()
+    const before = audio.src
+    player.configure({ ...options, pause: 'half' })
+    await settle()
+    expect(audio.src).toBe(before)
+    runTo(LENGTH)
+    expect([audio.src, player.index]).toEqual(['blob:bcde/half/1', 1])
+  })
+
+  test('a refused sound is tried again where it was, and only the verse being heard is passed over', async () => {
+    start()
+    await settle()
+    const { src } = audio
+    vi.useFakeTimers()
+    try {
+      const refuse = async (meanwhile = () => {}) => {
+        audio.paused = true
+        audio.currentTime = 0 // A sound that failed has forgotten its place.
+        audio.dispatchEvent(new Event('error'))
+        meanwhile()
+        await vi.advanceTimersByTimeAsync(400)
+      }
+      player.next()
+      audio.currentTime = 13
+      audio.dispatchEvent(new Event('timeupdate'))
+      await refuse()
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([1, src, false, 13])
+      await refuse(() => player.next())
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([2, src, false, 20])
+      await refuse()
+      await refuse()
+      expect(player.index).toBe(2)
+      await refuse()
+      expect([player.index, audio.currentTime]).toEqual([3, 0])
+      expect(player.skipped).toEqual(['c'])
+      expect([track(), player.state]).toEqual(['de', 'playing'])
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  test('uses a pause setting chosen while the sound was loading', async () => {
+    start()
+    player.configure({ ...options, pause: 'half' })
+    await settle()
+    runTo(LENGTH)
+    expect(audio.src).toMatch(/^blob:bcde\/half/)
+  })
+
+  test('a new list never plays the old track', async () => {
+    start()
+    await settle()
+    player.start(items.slice(2, 4))
+    await settle()
+    expect([track(), player.index, player.item!.verse.id]).toEqual(['cd', 0, 'c'])
+  })
+
+  test('the sleep timer stops after the verse', async () => {
+    start()
+    await settle()
+    player.sleepAt = Date.now() - 1
+    runTo(9)
+    expect(player.state).toBe('playing')
+    runTo(11)
+    expect([player.state, places.at(-1), ends]).toEqual(['asleep', 'b', 0])
   })
 })

@@ -4,6 +4,7 @@ import { progress } from '../progress/progress.svelte'
 import { syncEnabled } from './config'
 import { AccountGone, join, newMemory, NewerVersion, sameProgress, sync, type Memory, type Store } from './engine'
 import type * as Firebase from './firebase'
+import { t } from '../lib/labels'
 
 /** About this device only. `uid` stays after signing out, to notice a different account next time. */
 interface Remembered {
@@ -45,15 +46,15 @@ function remember(value: Remembered): void {
 const codeOf = (error: unknown) => (error as { code?: string } | null)?.code ?? ''
 
 function explain(error: unknown): string {
-  if (error instanceof NewerVersion) return 'Your synced progress was saved by a newer version of the app. Reload the app to go on syncing.'
-  if (error instanceof FormatError) return 'Your synced progress could not be read, so nothing was changed on this device.'
-  if (error instanceof JoinFailed) return 'Sync could not start. Your progress is saved on this device. Check the connection, then sign in again.'
+  if (error instanceof NewerVersion) return t('Your synced progress was saved by a newer version of the app. Reload the app to go on syncing.')
+  if (error instanceof FormatError) return t('Your synced progress could not be read, so nothing was changed on this device.')
+  if (error instanceof JoinFailed) return t('Sync could not start. Your progress is saved on this device. Check the connection, then sign in again.')
   const code = codeOf(error)
-  if (code === 'permission-denied') return 'Your account refused the change. Check that the date and time on this device are right. The app will try again.'
-  if (!navigator.onLine || code.includes('network') || code === 'unavailable') return 'No connection. Your progress is saved on this device and will sync later.'
-  if (code === 'auth/popup-blocked') return 'The browser blocked Google’s window. Allow pop-ups for this site, then try again.'
-  if (code === 'resource-exhausted') return 'Syncing has reached its free limit for today. Your progress is saved on this device and will sync later.'
-  return 'Syncing did not work this time. Your progress is saved on this device, and the app will try again.'
+  if (code === 'permission-denied') return t('Your account refused the change. Check that the date and time on this device are right. The app will try again.')
+  if (!navigator.onLine || code.includes('network') || code === 'unavailable') return t('No connection. Your progress is saved on this device and will sync later.')
+  if (code === 'auth/popup-blocked') return t('The browser blocked Google’s window. Allow pop-ups for this site, then try again.')
+  if (code === 'resource-exhausted') return t('Syncing has reached its free limit for today. Your progress is saved on this device and will sync later.')
+  return t('Syncing did not work this time. Your progress is saved on this device, and the app will try again.')
 }
 
 /** Signing in worked, but the first sync did not. */
@@ -99,7 +100,7 @@ class Sync {
   async connect(): Promise<void> {
     if (this.#canSignIn()) return this.signIn()
     await this.prepare()
-    if (this.#canSignIn()) await this.signIn('Tap “Sign in with Google” once more to open Google’s window.')
+    if (this.#canSignIn()) await this.signIn(t('Tap “Sign in with Google” once more to open Google’s window.'))
   }
 
   #canSignIn = () => this.state === 'ready'
@@ -111,7 +112,7 @@ class Sync {
     this.message = ''
     try {
       await progress.open()
-      if (!progress.store) throw new Error('This browser does not save progress.')
+      if (!progress.store) throw new Error(t('This browser does not save progress.'))
       const firebase = await import('./firebase')
       this.#firebase = firebase
       progress.store.subscribe(() => void this.#localChange())
@@ -126,8 +127,8 @@ class Sync {
     } catch {
       this.state = 'off'
       this.message = progress.store
-        ? 'Sync could not be loaded. Check the connection, then try again.'
-        : 'This browser is not letting the app save, so there is nothing to sync.'
+        ? t('Sync could not be loaded. Check the connection, then try again.')
+        : t('This browser is not letting the app save, so there is nothing to sync.')
       if (remembered()?.signedIn) addEventListener('online', () => void this.prepare(), { once: true })
     }
   }
@@ -229,8 +230,8 @@ class Sync {
       await this.#firebase!.openCloud(user.uid).deleteEverything()
       await this.#firebase!.deleteSignIn(user)
       remember({ uid: user.uid, signedIn: false, joined: false })
-      this.#stop('Your account and your synced progress were deleted. Your progress is still on this device.')
-    }, 'Your account is not fully deleted yet. Check the connection, then try again.')
+      this.#stop(t('Your account and your synced progress were deleted. Your progress is still on this device.'))
+    }, t('Your account is not fully deleted yet. Check the connection, then try again.'))
   }
 
   syncNow = async () => {
@@ -324,6 +325,8 @@ class Sync {
       update: async (change) => { check(); return saved.update(change) },
     }
     try {
+      // Google's code would try again for a long time before it says so.
+      if (navigator.onLine === false) throw new Error('No connection.')
       const memory = await sync(store, this.#firebase!.openCloud(user.uid), check().memory ?? newMemory())
       check()
       await this.#finished(user.uid, memory)
@@ -331,7 +334,7 @@ class Sync {
       if (this.#user !== user) return
       if (error instanceof Switched) return this.#stop(SIGNED_OUT)
       if (error instanceof AccountGone) {
-        this.#stop('This account was deleted. Your progress is still on this device.')
+        this.#stop(t('This account was deleted. Your progress is still on this device.'))
         await this.#firebase!.leave()
         return
       }

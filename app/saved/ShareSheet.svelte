@@ -4,6 +4,7 @@
   import { settings } from '../lib/settings.svelte'
   import { drawPicture, toFile } from './picture'
   import { asText, findSubject, toShare } from './subject'
+  import { t } from '../lib/labels'
 
   let { id, onclose }: { id: string; onclose: () => void } = $props()
 
@@ -31,7 +32,7 @@
         address = URL.createObjectURL(file)
         picture = file
       })
-      .catch(() => { if (!old) message = 'The picture could not be made. You can still share the text.' })
+      .catch(() => { if (!old) message = t('The picture could not be made. You can still share the text.') })
     return () => { old = true }
   })
   $effect(() => () => { if (address) URL.revokeObjectURL(address) })
@@ -46,7 +47,7 @@
       await navigator.share(data)
     } catch (error) {
       // Closing the share sheet is not a failure.
-      if (!(error instanceof DOMException && error.name === 'AbortError')) message = 'It could not be shared. Try again.'
+      if (!(error instanceof DOMException && error.name === 'AbortError')) message = t('It could not be shared. Try again.')
     }
   }
 
@@ -55,15 +56,15 @@
     link.href = address
     link.download = picture!.name
     link.click()
-    message = `Saved to your downloads as ${picture!.name}.`
+    message = t`Saved to your downloads as ${picture!.name}.`
   }
 
   async function copy() {
     try {
       await navigator.clipboard.writeText(asText(share))
-      message = 'Copied.'
+      message = t('Copied.')
     } catch {
-      message = 'This browser did not let the app copy.'
+      message = t('This browser did not let the app copy.')
     }
   }
 
