@@ -105,7 +105,7 @@ test('Today shows the name of the day, its meaning and its verse', async ({ page
   await card.getByRole('link', { name: 'Repeat it 108 times' }).click()
   await expect(page.getByRole('region', { name: 'What you repeat' })).toContainText('kṛṣṇaḥ')
   await page.goBack()
-  await card.getByRole('link', { name: 'Name 58, in verse 7' }).click()
+  await card.getByRole('link', { name: 'Name 58 of the Viṣṇu Sahasranāma, verse 7' }).click()
   await expect(page.getByRole('dialog')).toContainText('Name 58')
   await page.getByRole('dialog').getByRole('link', { name: 'Repeat it 108 times' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
