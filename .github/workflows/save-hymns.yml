@@ -15,13 +15,13 @@ jobs:
       - run: |
           cat > "$RUNNER_TEMP/get.py" <<'P'
           import gzip, json, os, time, urllib.parse, urllib.request
-          API = 'https://sa.wikisource.org/w/api.php?'
+          API = 'https://sa.wikisource.org/w/api.php'
           def ask(**q):
               q.update(format='json', formatversion=2, action='query', maxlag=5)
               for wait in (0, 5, 15, 30):
                   time.sleep(wait)
                   try:
-                      with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
+                      with urllib.request.urlopen(urllib.request.Request(API, data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
                           data = r.read()
                           if r.headers.get('Content-Encoding') == 'gzip': data = gzip.decompress(data)
                       answer = json.loads(data)
