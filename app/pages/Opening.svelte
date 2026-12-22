@@ -12,12 +12,11 @@
   import { toDevanagari } from '../lib/sanskrit'
   import { findVerse, texts } from '../lib/text'
   import type { Step } from '../progress/format'
-  import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
   import { account } from '../sync/account-window.svelte'
   import { syncEnabled } from '../sync/config'
   import { syncing } from '../sync/sync.svelte'
-  import { path, titleOf } from '../progress/verses'
+  import { nextLessonIn, titleOf } from '../progress/verses'
   import { KEY as PLACE, lastPlace } from '../reader/place'
 
   // labels
@@ -28,7 +27,7 @@
   const day = currentDay()
   const ekadashi = $derived(upcoming(day.value)[0])
   const onTheDay = $derived(ekadashi && isOn(ekadashi, day.value))
-  const lesson = $derived(nextLesson(path, progress.done))
+  const lesson = $derived(nextLessonIn(progress.text, progress.done))
   const started = $derived(progress.done.size > 0)
   const first = texts[0]!.verses.find((verse) => verse.id === 'vsn-names-1')!
   let place = $state(lastPlace()?.id)

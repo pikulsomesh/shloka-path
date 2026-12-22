@@ -19,7 +19,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sitting', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sitting', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-texts', 'shloka-path-speech-trial']
 
   function clearDevice() {
     thisDevice.choose('auto')

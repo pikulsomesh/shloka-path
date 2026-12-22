@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
 
 test('finds a name from a loose spelling and opens it in its verse', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const box = page.getByRole('searchbox', { name: 'Find a verse, name or meaning' })
   await box.fill('hrushikesh')
   const first = page.getByRole('search').getByRole('listitem').first()
@@ -15,7 +15,7 @@ test('finds a name from a loose spelling and opens it in its verse', async ({ pa
 })
 
 test('a number and Enter jump to the verse, also a second time', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const box = page.getByRole('searchbox')
   for (let turn = 0; turn < 2; turn++) {
     await box.fill('9')
@@ -30,7 +30,7 @@ test('a number and Enter jump to the verse, also a second time', async ({ page }
 test('results follow the chosen script', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.getByRole('searchbox').fill('विष्णु')
   await expect(page.getByRole('search').getByRole('listitem').first()).toContainText('विष्णुः')
   await page.getByRole('searchbox').fill('zzzz')

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 
 test('shows a verse in three views, with its label', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const verse = page.locator('#vsn-names-1')
   await expect(verse.getByText('Unreviewed')).toBeVisible()
   await expect(verse).toContainText('viṣṇur-vaṣaṭ-kāro')
@@ -13,7 +13,7 @@ test('shows a verse in three views, with its label', async ({ page }) => {
 })
 
 test('a tapped word explains its names and can be reported', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.locator('#vsn-names-2').getByRole('button', { name: /jño/ }).click()
   const details = page.getByRole('dialog')
   await expect(details.getByRole('heading', { name: 'kṣetrajñaḥ' })).toBeVisible()
@@ -29,7 +29,7 @@ test('a tapped word explains its names and can be reported', async ({ page }) =>
 })
 
 test('a word opens from the keyboard and gets the focus back', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const word = page.locator('#vsn-names-2').getByRole('button', { name: /jño/ })
   await word.focus()
   await page.keyboard.press('Enter')
@@ -51,13 +51,14 @@ test('settings change the text and are remembered', async ({ page }) => {
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.getByRole('link', { name: 'Read', exact: true }).click()
+  await page.getByRole('link', { name: 'Start reading: Viṣṇu Sahasranāma' }).click()
   await expect(page.locator('#vsn-names-1')).toContainText('विष्णुर्-वषट्-कारो')
 })
 
 const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => Math.round(verse.getBoundingClientRect().top))
 
 test('Back returns to the place the learner had reached', async ({ page }) => {
-  for (const address of ['./#/read', './#/read/vsn-names-2']) {
+  for (const address of ['./#/read/text/vsn', './#/read/vsn-names-2']) {
     await page.goto('./#/today')
     await page.goto(address)
     await page.locator('#vsn-names-6').evaluate((verse) => window.scrollBy(0, verse.getBoundingClientRect().top - 100))
@@ -113,13 +114,13 @@ test('a verse opened by its address is not hidden behind the bar on a small phon
 })
 
 test('a word opens from the keyboard', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.locator('#vsn-names-1').getByRole('button', { name: /viśvaṃ/ }).press('Enter')
   await expect(page.getByRole('dialog')).toBeVisible()
 })
 
 test('contents lead to a section and to every tenth verse', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.getByText('Contents', { exact: true }).click()
   await page.getByRole('link', { name: 'Go to verse 41', exact: true }).click()
   await expect(page.locator('#vsn-names-41')).toBeInViewport()

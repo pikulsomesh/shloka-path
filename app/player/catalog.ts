@@ -132,6 +132,13 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timi
   }
 }
 
+/** How many lines of a text there are, and how many of them can be heard as real chanting. */
+export function soundOf({ items, placeholder }: Catalog, textId: string): { heard: number; all: number } {
+  const own = items.filter(({ verse }) => verse.text.id === textId)
+  const count = (lines: (item: PlayerItem) => unknown[]) => own.reduce((sum, item) => sum + lines(item).length, 0)
+  return { heard: placeholder ? 0 : count((item) => item.lines), all: count((item) => item.verse.lines) }
+}
+
 const place = (verse: PlayerVerse) => (verse.number ? t`verse ${verse.number}` : verse.label)
 
 /** Such as "The thousand names, verses 1 to 10". */

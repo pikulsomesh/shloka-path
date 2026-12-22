@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
-import { between, buildCatalog, describeRange, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { between, buildCatalog, describeRange, soundOf, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
 import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
@@ -28,6 +28,14 @@ describe('catalog', () => {
     const some = buildCatalog([verse('a'), verse('b')], [clip('a', 0)])
     expect(some.placeholder).toBe(false)
     expect(some.items.map((item) => item.lines.length)).toEqual([1, 0])
+  })
+
+  test('says how much of a text can be heard, and never counts test tones', () => {
+    const [a, b] = [verse('a'), { ...verse('b'), text: { id: 'other', title: 'Another' } }]
+    expect(soundOf(buildCatalog([a, b], []), 'vsn')).toEqual({ heard: 0, all: 2 })
+    const some = buildCatalog([a, b], [clip('a', 0)])
+    expect([soundOf(some, 'vsn'), soundOf(some, 'other')]).toEqual([{ heard: 1, all: 2 }, { heard: 0, all: 2 }])
+    expect(soundOf(buildCatalog([a, b], [clip('a', 0), clip('a', 1)]), 'vsn')).toEqual({ heard: 2, all: 2 })
   })
 
   test('leaves out clips that failed their check or no longer match the text', () => {

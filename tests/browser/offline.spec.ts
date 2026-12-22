@@ -66,7 +66,7 @@ test('the whole text can be read without a connection', async ({ page, context }
   await saved(page)
   await context.setOffline(true)
   await page.reload()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const unread = await page.evaluate(async (verses) => {
     const letters = (text: string) => text.replace(/[^\p{L}\p{M}]/gu, '')
     const unread: string[] = []

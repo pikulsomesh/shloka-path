@@ -1,5 +1,5 @@
 // Turns one file from texts/ into the files the app reads. The format is described in docs/adding-a-text.md.
-import type { Part, TextInfo, Verse } from '../../content/types.ts'
+import type { Kind, Part, TextInfo, Verse } from '../../content/types.ts'
 import { fitsMetre, METRES, TIMED_METRES } from '../../app/lib/metre.ts'
 import { countSyllables } from '../../app/lib/sanskrit.ts'
 import { draftLine, type Lexicon } from './breaks.ts'
@@ -19,7 +19,8 @@ interface Block { rows: Row[], prose: boolean, number?: number, fields: Record<s
 interface SourceSection { title: string, blocks: Block[] }
 
 const SCHEMES: Scheme[] = ['devanagari', 'iast', 'itrans', 'hk']
-const HEADER = ['title', 'source', 'licence', 'script', 'order']
+const HEADER = ['title', 'source', 'licence', 'script', 'order', 'kind']
+const KINDS: Kind[] = ['names', 'scripture', 'venkatesha', 'hymns', 'prayers']
 const VERSE_FIELDS = /^(meaning|metre|metre note):\s*(.+)$/i
 
 /** A name for addresses: "Dvādaśanāma Pañjara" becomes "dvadashanama-panjara". */
@@ -52,6 +53,7 @@ function readHeader(lines: string[]): { header: Record<string, string>, bodyStar
   if (/sanskritdocuments\.org/i.test(header.source!)) throw new Error('Text from sanskritdocuments.org may not be used: its terms do not allow copying it into other apps')
   if (header.script && !SCHEMES.includes(header.script.toLowerCase() as Scheme)) throw new Error(`"script:" must be one of ${SCHEMES.join(', ')}`)
   if (header.order && !Number.isFinite(Number(header.order))) throw new Error('"order:" must be a number')
+  if (header.kind && !KINDS.includes(header.kind.toLowerCase() as Kind)) throw new Error(`"kind:" must be one of ${KINDS.join(', ')}`)
   return { header, bodyStart: i }
 }
 
@@ -112,7 +114,7 @@ export function draftText(id: string, source: string, lexicon: Lexicon, nextOrde
   const { sections, scheme } = readBody(lines, bodyStart, title, header.script?.toLowerCase() as Scheme | undefined, warnings)
   if (!sections.length) throw new Error('There are no verses in this file')
 
-  const info: TextInfo = { id, title, order: header.order ? Number(header.order) : nextOrder, source: header.source!, licence: header.licence! }
+  const info: TextInfo = { id, title, order: header.order ? Number(header.order) : nextOrder, kind: (header.kind?.toLowerCase() ?? 'hymns') as Kind, source: header.source!, licence: header.licence! }
   const metreRows: string[] = []
   const mustFix: string[] = []
   const oddJoins: string[] = []

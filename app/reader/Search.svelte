@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { findText, findVerse, nameOf, texts, verseTitle } from '../lib/text'
   import { menuLanguage } from '../lib/language.svelte'
   import { sourceOf, verseSource, type Source } from '../meanings/sources'
   import { translate, translationsOf } from '../meanings/translations.svelte'
@@ -40,8 +40,11 @@
       ),
     )
 
-  /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
-  const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
+  /** The text on the page. Its address is #/read/<verse id> or #/read/text/<text id>. */
+  const reading = (): string => {
+    const [, , verse, text] = location.hash.split('/')
+    return (findVerse(verse ?? '')?.text ?? findText(text) ?? texts[0]!).id
+  }
 </script>
 
 <script lang="ts">

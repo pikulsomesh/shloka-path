@@ -1,12 +1,16 @@
 export type Confidence = 'high' | 'medium' | 'low'
 export type Review = 'unreviewed' | 'approved'
 
+/** The shelf a text stands on. Their names are in app/lib/shelves.svelte.ts. */
+export type Kind = 'names' | 'scripture' | 'venkatesha' | 'hymns' | 'prayers'
+
 /** content/texts/<id>/text.json */
 export interface TextInfo {
   id: string
   title: string
   /** Place in the list of texts, lowest first. */
   order: number
+  kind: Kind
   source: string
   licence: string
 }

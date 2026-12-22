@@ -26,7 +26,7 @@
   </nav>
 {:else}
   <h1>Name not found</h1>
-  <p>The names are numbered from 1 to {names.length}. <a href="#/read">Go to the text</a></p>
+  <p>The names are numbered from 1 to {names.length}. <a href="#/read/text/vsn">Go to the text</a></p>
 {/if}
 
 <style>

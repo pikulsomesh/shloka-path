@@ -96,7 +96,7 @@
 
   <p class="actions">
     <StartReading />
-    <a href="#/listen">Listen instead</a>
+    <a href="#/listen/text/vsn">Listen instead</a>
   </p>
 
   <Choice
