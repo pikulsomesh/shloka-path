@@ -40,6 +40,10 @@ const IRREGULAR = [
   // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
   ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
+  // The vowels that ai leaves behind. No other word in these texts needs it.
+  ['kasyai', 'unnatyai', 'kasyāunnatyai', 'ai before u becomes ā'],
+  ['mahimnaḥ', 'stavapāṭhasya', 'mahimnastavapāṭhasya', 'ḥ may drop before st'],
+  ['om', 'asya', 'oṃasya', 'oṃ keeps its ṃ, because of the pause'],
   ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
   // The edition writes n before st as it is written before t.
   ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
@@ -173,6 +177,7 @@ export function join(first: string, second: string, word = first): Join {
   if (soft) return isSoft(next) ? make(soft, next, `${last} before ${next} becomes ${soft}`) : same
   const plain = PLAIN[last]
   if (plain && isConsonant(next)) return make(plain, next, `${last} before ${next} becomes ${plain}`)
+  if (last === 'n' && next === 'j') return make('ñ', next, 'n before j becomes ñ')
   if (last === 'n' && (next === 'c' || next === 'ch')) return make('ṃś', next, `n before ${next} becomes ṃś`)
   // Not in compounds such as an + ādi, where the first part is no word of its own.
   if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
