@@ -4,7 +4,9 @@
   import stories from '../../content/ekadashi/stories.json'
   import type { Line } from '../../content/types'
   import BreakFast from '../ekadashi/BreakFast.svelte'
+  import { chosen } from '../almanac/place.svelte'
   import { daysBetween, endingsOf, whenIs, writeDate } from '../ekadashi/calendar'
+  import { ekadashiDays } from '../ekadashi/city-days.svelte'
   import Days from '../ekadashi/Days.svelte'
   import { savedPlace } from '../ekadashi/saved'
   import { currentDay } from '../ekadashi/today.svelte'
@@ -88,7 +90,7 @@
       <details open={id === now}>
         <summary><h2>{title}</h2><span>{when(from)}</span></summary>
         {#if id === 'after'}
-          <h3>When, in Dallas</h3>
+          <h3>When, in {chosen.place.name}</h3>
           <BreakFast endings={endingsOf(date).filter(({ tradition }) => keeps === 'both' || keeps === tradition)} dated />
           <p>We calculated these times. If your temple gives another, follow your temple.</p>
         {/if}
@@ -128,6 +130,10 @@
     <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     Claude wrote this guide, its translations and its retellings from the sources named. No person has checked them yet.
   </p>
+{:else if ekadashiDays.state === 'working'}
+  <p role="status">Working out the dates for {chosen.place.name}…</p>
+{:else if ekadashiDays.state === 'failed'}
+  <p role="alert">The dates for {chosen.place.name} could not be worked out. Close the app and open it again.</p>
 {:else}
   <p>The dates in this copy of the app have run out. Update the app to get more.</p>
 {/if}

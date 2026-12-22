@@ -84,7 +84,7 @@
 {/snippet}
 
 {#snippet reader(reading: Reading, zone: string)}
-  {@const close = edge(reading)}
+  {const close = $derived(edge(reading))}
   <StarVerse quarter={reading.quarter} />
   <h3>How sure is this?</h3>
   <ul>
@@ -136,8 +136,8 @@
 </form>
 
 {#if result}
-  {@const { answer, city, date } = result}
-  {@const zone = city.timeZone}
+  {const { answer, city, date } = $derived(result)}
+  {const zone = $derived(city.timeZone)}
   <section class="card" aria-labelledby="star-result">
     {#if answer.kind === 'known'}
       <h2 id="star-result" tabindex="-1" bind:this={heading}>{fullName(answer.reading.quarter)}</h2>
@@ -155,7 +155,7 @@
       <h2 id="star-result" tabindex="-1" bind:this={heading}>Please check the time</h2>
       <p>The clocks in {city.name} were moved forward past this time, so it never showed there on that date.</p>
     {:else}
-      {@const names = [...new Set(answer.stays.map(({ quarter }) => starName(quarter)))]}
+      {const names = $derived([...new Set(answer.stays.map(({ quarter }) => starName(quarter)))])}
       <h2 id="star-result" tabindex="-1" bind:this={heading}>{names.join(' or ')}</h2>
       <p>
         {names.length === 1

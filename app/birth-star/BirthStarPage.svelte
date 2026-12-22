@@ -1,3 +1,8 @@
+<script lang="ts">
+  /** Nothing follows this page's address. */
+  let {}: { rest: string[] } = $props()
+</script>
+
 <h1>Your birth star</h1>
 {#await import('./BirthStar.svelte')}
   <p>Opening…</p>
