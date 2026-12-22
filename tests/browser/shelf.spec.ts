@@ -18,6 +18,7 @@ test('Read, Listen and Practise each open on all the texts, and a chosen one ope
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
     await expect(shelf(page, 'Lists of names').getByRole('listitem')).toHaveText(name === 'Listen' ? lists.map((text) => new RegExp(`^${text}\\s+(No chanting yet|Ready)`)) : lists)
+    if (name === 'Listen') await expect(shelf(page, 'Lists of names')).toContainText(/Viṣṇu Sahasranāma\s*Ready.*Lalitā Sahasranāma\s*No chanting yet/)
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
     await shelf(page, 'Hymns').getByRole('link', { name: 'Madhurāṣṭakam' }).click()
     await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : 'Madhurāṣṭakam')
