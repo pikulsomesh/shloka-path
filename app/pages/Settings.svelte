@@ -1,39 +1,43 @@
 <script lang="ts">
   import DisplayOptions from '../lib/DisplayOptions.svelte'
-  import { inOrder, orderOf, settingsPanels } from '../lib/plugins'
+  import type { SettingsPart } from '../lib/plugin'
+  import { inOrder, settingsPanels } from '../lib/plugins'
+  import { t } from '../lib/labels'
 
-  /** Panels from here on grow after the page has opened, so nothing that can be tapped stands below them. */
-  const GROWS = 90
-  const panels = inOrder(settingsPanels)
-  /** For somebody who has just arrived, above the choices. */
-  const first = panels.filter((panel) => orderOf(panel) < 0)
-  const steady = panels.filter((panel) => orderOf(panel) >= 0 && orderOf(panel) < GROWS)
-  const growing = panels.filter((panel) => orderOf(panel) >= GROWS)
+  /** Nothing for the choices about reading, or the part to show. "marks" is the first part, with its last choices open. */
+  let { rest }: { rest: string[] } = $props()
+
+  // labels
+  const parts: { id: '' | SettingsPart; title: string }[] = [
+    { id: '', title: 'Reading' },
+    { id: 'sound', title: 'Sound and offline' },
+    { id: 'device', title: 'City and device' },
+    { id: 'data', title: 'Your data' },
+  ]
+  const part = $derived(parts.find(({ id }) => id === rest[0])?.id ?? '')
+  const panels = $derived(inOrder(settingsPanels.filter((panel) => panel.part === part)))
 </script>
 
 <h1>Settings</h1>
-{#each first as { component: Panel }, i (i)}
-  <Panel />
-{/each}
-<DisplayOptions />
-<p>These choices are kept on this device, and on your other devices if you turn on sync.</p>
-{#each steady as { component: Panel }, i (i)}
-  <Panel />
-{/each}
-
-<h2>About</h2>
-<ul>
-  <li><a class="opens" href="#/help">Help</a></li>
-  <li><a class="opens" href="#/credits">Credits</a></li>
-  <li><a class="opens" href="#/status">What is new and next</a></li>
-</ul>
-
-{#each growing as { component: Panel }, i (i)}
-  <Panel />
-{/each}
+<nav aria-label="Parts of Settings">
+  {#each parts as { id, title } (id)}
+    <a class="chip" href="#/settings{id && `/${id}`}" aria-current={part === id ? 'page' : undefined}>{t(title)}</a>
+  {/each}
+</nav>
+{#if part === ''}
+  <DisplayOptions more={rest[0] === 'marks'} />
+  <p class="quiet">These choices are kept on this device, and on your other devices if you sign in.</p>
+{:else}
+  <div class="panels">
+    {#each panels as { component: Panel } (Panel)}<div><Panel /></div>{/each}
+  </div>
+{/if}
 
 <style>
-  ul { max-width: 40rem; list-style: none; margin: 0.5rem 0; padding: 0; border-top: 1px solid var(--line); }
-  li { border-bottom: 1px solid var(--line); }
-  li a { display: block; font-weight: 600; line-height: 2.75rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+  nav a[aria-current] { border-color: var(--accent); background: var(--accent-wash); }
+  .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 2rem 3rem; align-items: start; }
+  .panels > div { min-width: 0; }
+  .panels :global(h2) { margin-top: 0; }
+  .quiet { color: var(--muted); }
 </style>

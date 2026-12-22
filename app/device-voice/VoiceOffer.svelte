@@ -43,7 +43,7 @@
     {:else if deviceVoice.state === 'downloading'}
       <Download />
     {:else if declined}
-      <p>No chanting for this verse yet. You can turn on the computer voice in <a href="#/settings" onclick={() => dialog.close()}>Settings</a>.</p>
+      <p>No chanting for this verse yet. You can turn on the computer voice in <a href="#/settings/sound" onclick={() => dialog.close()}>Settings</a>.</p>
       <button type="button" class="progress-button" onclick={() => dialog.close()}>Close</button>
     {:else}
       <p>

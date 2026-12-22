@@ -12,5 +12,5 @@ export default {
     { route: 'progress', load: () => import('./Reached.svelte'), parent: 'practise' },
   ],
   today: [{ component: Learn, order: 10 }],
-  settings: [{ component: Backup, order: 80 }],
+  settings: [{ component: Backup, part: 'data', order: 80 }],
 } satisfies Plugin

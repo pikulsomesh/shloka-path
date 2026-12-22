@@ -12,8 +12,10 @@
     sanskrit?: boolean
     /** Choices of a reading page alone, before the others. */
     page?: Snippet
+    /** Opens "More choices", for a link to one of them. */
+    more?: boolean
   }
-  let { sanskrit = true, page }: Props = $props()
+  let { sanskrit = true, page, more = false }: Props = $props()
 </script>
 
 <div class="groups">
@@ -52,7 +54,7 @@
   </section>
 </div>
 {#if sanskrit}
-  <details>
+  <details open={more}>
     <summary>More choices</summary>
     <div class="groups more">
       {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}

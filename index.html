@@ -13,12 +13,16 @@
   </head>
   <body>
     <!-- What a first visitor sees while the app loads. app/main.ts takes it away, and app/app.css styles it.
-         Its words are those of app/pages/Opening.svelte, which tests/browser/speed.spec.ts compares. -->
+         Its words are those of app/meanings/LanguageOffer.svelte and app/pages/Opening.svelte, which tests/browser/speed.spec.ts compares. -->
     <div id="app">
       <div class="arriving" hidden>
         <p class="name">Shloka Path</p>
         <div class="welcome" hidden>
-          <p class="today">Today</p>
+          <p class="today">Home</p>
+          <div class="languages" aria-hidden="true">
+            <p>Language · <span lang="hi">भाषा</span> · <span lang="or">ଭାଷା</span></p>
+            <div><span class="chip" lang="en">English</span><span class="chip" lang="hi">हिन्दी</span><span class="chip" lang="or">ଓଡ଼ିଆ</span><span class="chip" lang="bn">বাংলা</span><span class="chip" lang="gu">ગુજરાતી</span><span class="chip" lang="kn">ಕನ್ನಡ</span><span class="chip" lang="ml">മലയാളം</span><span class="chip" lang="ta">தமிழ்</span><span class="chip" lang="te">తెలుగు</span></div>
+          </div>
           <section>
             <p class="words" lang="sa">विश्वं विष्णुर्वषट्कारो</p>
             <p class="new">New here? Start with the button below.</p>

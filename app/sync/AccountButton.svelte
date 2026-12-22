@@ -32,8 +32,18 @@
     <div class="body">
       <h2 id="account-title">{syncing.signedIn ? 'Your account' : 'Sign in or sign up'}</h2>
       <Account />
+      <details>
+        <summary>What syncs and what stays here</summary>
+        <p>
+          <strong>On all your devices:</strong> practice history, finished lessons, japa rounds, your reading vow and the reason you wrote
+          for it, favourites, playlists, where you stopped reading and listening, your Ekadashi choices and the display settings.
+        </p>
+        <p>
+          <strong>Only on this device:</strong> your notes, recordings, verses you pasted, unfinished japa rounds, saved audio, your
+          birth star, the city you chose, playback speed and other playback choices, and answers from review mode.
+        </p>
+      </details>
       <p class="last">
-        <a class="chip" href="#/settings" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>What syncs, and more</a>
         <button type="button" class="chip" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
       </p>
     </div>
@@ -42,7 +52,6 @@
 
 <style>
   .account {
-    order: 1;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -61,7 +70,7 @@
   svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the words only on a wide screen. Screen readers still say them. */
   @media (max-width: 71.99rem) {
-    .in { width: 2.75rem; margin: 0 -0.75rem; }
+    .in { width: 2.75rem; }
     .in span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   }
   dialog {
@@ -84,5 +93,6 @@
   }
   .body { padding: 1.25rem 1.25rem max(1rem, env(safe-area-inset-bottom)); }
   h2 { margin: 0; }
+  summary { min-height: 2.75rem; line-height: 2.75rem; color: var(--accent); font-weight: 600; cursor: pointer; }
   .last { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0 0; }
 </style>
