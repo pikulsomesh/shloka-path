@@ -1,6 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
+  import Recall from '../by-heart/Recall.svelte'
   import type { Verse } from '../../content/types'
   import { sharedPlayer } from '../player/player.svelte'
   import { recordedVerse } from '../player/source'
@@ -12,24 +13,27 @@
   import Unreviewed from './Unreviewed.svelte'
   import VerseText from './VerseText.svelte'
   import { levelOf, titleOf, verseAfter } from './verses'
+  import { t } from '../lib/labels'
 
   let { verse }: { verse: Verse } = $props()
 
-  const names: Record<Step, string> = { hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory' }
+  // labels
+  const names: Record<Step, string> = {
+    hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory',
+  }
   const recorded = $derived(recordedVerse(verse.id)?.lines.length ?? 0)
   const hearing = $derived.by(() => {
-    if (recorded === 0) return 'There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.'
-    if (recorded < verse.lines.length) return 'Only part of this verse has a recording. Listen to that part, and read the rest slowly.'
-    return 'Listen and follow the pieces with your eyes. Hear it as often as you like.'
+    if (recorded === 0) return t('There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.')
+    if (recorded < verse.lines.length) return t('Only part of this verse has a recording. Listen to that part, and read the rest slowly.')
+    return t('Listen and follow the pieces with your eyes. Hear it as often as you like.')
   })
-  const advice: Record<Exclude<Step, 'hear'>, string> = {
+  // labels
+  const advice: Record<'pieces' | 'line', string> = {
     pieces: 'Say it aloud, pausing at each hyphen. Then join the pieces.',
     line: 'Say each line aloud in one breath, without pausing inside words.',
-    memory: 'Recite the verse aloud without looking. Then show it and compare.',
   }
 
   let step = $state<Step | 'done'>(untrack(() => nextStep(progress.done, verse.id) ?? 'done'))
-  let shown = $state(false)
   let message = $state('')
   let failed = $state(false)
 
@@ -46,21 +50,16 @@
     }
   })
 
-  function go(to: Step | 'done') {
-    step = to
-    shown = false
-  }
-
   function open(to: Step) {
     message = ''
-    go(to)
+    step = to
   }
 
   async function heard() {
     failed = false
     try {
       await progress.record({ kind: 'step', verse: verse.id, step: 'hear' })
-      go('pieces')
+      step = 'pieces'
     } catch {
       failed = true
     }
@@ -70,16 +69,18 @@
     if (step === 'done' || step === 'hear') return
     await progress.record({ kind: 'step', verse: verse.id, step, rating, ...(hard.length > 0 && { words: hard }) })
     if (rating === 'missed') {
-      message = 'Try this step once more, as slowly as you like.'
-      go(step)
+      // The exercise for the last step says what to do next by itself.
+      if (step !== 'memory') message = t('Try this step once more, as slowly as you like.')
       return
     }
-    message = ''
-    go(steps[steps.indexOf(step) + 1] ?? nextStep(progress.done, verse.id) ?? 'done')
+    // Only the last step leads back to one that was skipped, so only there does the learner need to be told.
+    const skipped = step === 'memory' && nextStep(progress.done, verse.id)
+    message = skipped ? t`Saved. “${t(names[skipped])}” is still to do.` : ''
+    step = steps[steps.indexOf(step) + 1] ?? nextStep(progress.done, verse.id) ?? 'done'
   }
 </script>
 
-<p class="back"><a href="#/practise">All levels</a></p>
+<p class="back"><a href="#/practise/text/{levelOf(verse)?.textId}">All levels</a></p>
 <div class="head"><h1>{titleOf(verse)}</h1><ScriptButton /></div>
 {#if !verse.number || levelOf(verse)?.number}<p class="level">{levelOf(verse)?.title}</p>{/if}
 
@@ -88,7 +89,7 @@
     <li>
       <button type="button" aria-current={step === name ? 'step' : undefined} onclick={() => open(name)}>
         <span aria-hidden="true">{finished?.has(name) ? '✓' : index + 1}</span>
-        {names[name]}{#if finished?.has(name)}<span class="hidden">, done</span>{/if}
+        {t(names[name])}{#if finished?.has(name)}<span class="hidden">, done</span>{/if}
       </button>
     </li>
   {/each}
@@ -100,24 +101,22 @@
   <VerseText {verse} view="whole" />
   <p>You have finished this verse. Open any step above to practise it again.</p>
   {#if next}<p><a class="progress-button main" href="#/practise/{next.id}">Next: {titleOf(next)}</a></p>{/if}
+{:else if step === 'memory'}
+  <Recall {verse} whole={finished?.has('memory')} save={rate} />
 {:else}
   <div class="work">
-    <p class="advice">{step === 'hear' ? hearing : advice[step]}</p>
-    {#if step === 'memory' && !shown}
-      <button type="button" class="progress-button main" onclick={() => (shown = true)}>Show the verse</button>
-    {:else}
-      <VerseText {verse} view={step === 'hear' || step === 'pieces' ? 'pieces' : 'whole'} />
-      {#if step === 'hear' || step === 'pieces'}<Unreviewed {verse} />{/if}
-      <div class="act">
-        {#if step === 'hear'}
-          {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
-          <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
-          {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
-        {:else}
-          {#key step}<Rate {words} save={rate} />{/key}
-        {/if}
-      </div>
-    {/if}
+    <p class="advice">{step === 'hear' ? hearing : t(advice[step])}</p>
+    <VerseText {verse} view={step === 'line' ? 'whole' : 'pieces'} />
+    {#if step !== 'line'}<Unreviewed {verse} />{/if}
+    <div class="act">
+      {#if step === 'hear'}
+        {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+        <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
+        {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+      {:else}
+        {#key step}<Rate {words} save={rate} />{/key}
+      {/if}
+    </div>
   </div>
 {/if}
 

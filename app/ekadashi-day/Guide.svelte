@@ -6,8 +6,10 @@
   import BreakFast from '../ekadashi/BreakFast.svelte'
   import { daysBetween, endingsOf, iskconReason, whenIs, writeDate } from '../ekadashi/calendar'
   import Days from '../ekadashi/Days.svelte'
+  import StartReading from '../ekadashi/StartReading.svelte'
   import { ekadashiDays } from '../ekadashi/city-days.svelte'
-  import { savedKeeps, savedPlace, saveKeeps, type Keeps } from '../ekadashi/saved'
+  import { KEEPS, savedKeeps, saveKeeps, type Keeps } from '../ekadashi/saved'
+  import { onArrival } from '../lib/local'
   import { currentDay } from '../ekadashi/today.svelte'
   import Choice from '../lib/Choice.svelte'
   import { findVerse } from '../lib/text'
@@ -15,6 +17,7 @@
   import { fastDays, fastToGuide, partNow, shiftDay, type Part } from './day'
   import Sources from './Sources.svelte'
   import Verse from './Verse.svelte'
+  import { t } from '../lib/labels'
 
   /** The part to open, such as "after". Without one, the part for this moment opens. */
   let { rest }: { rest: string[] } = $props()
@@ -44,6 +47,9 @@
   const day = currentDay()
   let keeps = $state<Keeps>(savedKeeps())
   $effect(() => saveKeeps(keeps))
+  $effect(() => onArrival([KEEPS], () => {
+    keeps = savedKeeps()
+  }))
 
   const date = $derived(fastToGuide(day.value, keeps))
   const days = $derived(date ? fastDays(date, keeps) : [])
@@ -53,8 +59,8 @@
   /** "is in 12 days", or that it was yesterday, on the day the fast is broken. */
   const heading = $derived.by(() => {
     if (!date) return ''
-    if (daysBetween(days.at(-1)!, day.value) > 0) return 'was yesterday'
-    return `is ${whenIs(keeps === 'both' ? date : { ...date, smarta: days[0]!, vaishnava: days[0]! }, day.value)}`
+    if (daysBetween(days.at(-1)!, day.value) > 0) return t('was yesterday')
+    return t`is ${whenIs(keeps === 'both' ? date : { ...date, smarta: days[0]!, vaishnava: days[0]! }, day.value)}`
   })
 
   // Chosen once, when the dates are there, so that a part never closes while someone is reading it.
@@ -63,9 +69,10 @@
     if (!now && date) now = parts.find(({ id }) => id === rest[0])?.id ?? partNow(date, keeps, day.value, new Date().getHours())
   })
 
-  const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(' or ')
+  const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(t(' or '))
 </script>
 
+<p><a class="back" href="#/ekadashi">Back to Ekadashi</a></p>
 <h1>Guide for the day</h1>
 <p class="quiet">Dates for {chosen.place.name}. <a href="#/ekadashi/city">Change city</a></p>
 <p class="quiet" role="status">
@@ -77,10 +84,10 @@
 </p>
 
 {#if date}
-  <h2>{date.name} Ekadashi {heading}</h2>
+  <h2>{t(date.name)} Ekadashi {heading}</h2>
   {#if keeps === 'both'}<Days {date} />{:else}<p>{writeDate(days[0]!)}</p>{/if}
   {#if date.iskcon && keeps !== 'smarta'}
-    <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {iskconReason} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
+    <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {t(iskconReason)} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
   {/if}
   <p>
     Ekadashi is the eleventh day of the waxing and the waning moon. It is kept for Viṣṇu, with a fast, reading and prayer.
@@ -88,8 +95,8 @@
   <p>Families, teachers and temples differ in how they keep it. Follow yours first. Each custom here says where it comes from.</p>
 
   <p class="actions">
-    <a class="filled" href="#/ekadashi/read">{savedPlace() ? 'Continue' : 'Start'} the full reading</a>
-    <a href="#/listen">Listen instead</a>
+    <StartReading />
+    <a href="#/listen/text/vsn">Listen instead</a>
   </p>
 
   <Choice
@@ -109,10 +116,10 @@
         {/if}
         <ul>
           {#each customs[id] as { text, from: sources } (text)}
-            <li>{text}<Sources from={sources} /></li>
+            <li>{t(text)}<Sources from={sources} /></li>
           {/each}
           {#if id === 'day' && story?.story && story.custom}
-            <li>For {date.name}: {story.custom}<Sources from={[story.source ?? padma(story.chapter)]} /></li>
+            <li>For {t(date.name)}: {t(story.custom)}<Sources from={[story.source ?? padma(story.chapter)]} /></li>
           {/if}
         </ul>
         {#if id === 'morning'}
@@ -126,12 +133,12 @@
     {/each}
     {#if story}
       <details>
-        <summary><h2>The story of {date.name}</h2></summary>
+        <summary><h2>The story of {t(date.name)}</h2></summary>
         {#if story.story}
-          <p>{story.story}</p>
+          <p>{t(story.story)}</p>
           <Sources from={[story.source ?? padma(story.chapter)]} />
         {:else}
-          <p>{story.custom}</p>
+          <p>{t(story.custom ?? '')}</p>
         {/if}
         {#if chapter}<p><a href="#/read/{chapter}">Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
       </details>
@@ -148,6 +155,7 @@
 {/if}
 
 <style>
+  .back { line-height: 2.75rem; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin: 1.25rem 0; }
   .actions a { line-height: 3rem; }
   .parts { margin: 1.5rem 0; border-top: 1px solid var(--line); }

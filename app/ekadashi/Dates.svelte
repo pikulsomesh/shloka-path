@@ -1,14 +1,17 @@
 <script lang="ts">
   import { isElsewhere } from '../almanac/clock'
   import { chosen } from '../almanac/place.svelte'
+  import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
   import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
   import Days from './Days.svelte'
   import { ekadashiDays } from './city-days.svelte'
-  import { savedPlace, savePlace } from './saved'
+  import { PLACE, savedPlace, savePlace } from './saved'
+  import StartReading from './StartReading.svelte'
   import { currentDay } from './today.svelte'
+  import { t } from '../lib/labels'
 
   const day = currentDay()
   let shown = $state(6)
@@ -16,7 +19,9 @@
   const next = $derived(dates[0])
   const endings = $derived(breaksOn(day.value))
   const city = $derived(chosen.place)
-  const place = findVerse(savedPlace() ?? '')?.verse
+  let placeId = $state(savedPlace())
+  $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
+  const place = $derived(findVerse(placeId ?? '')?.verse)
 </script>
 
 <h1>Ekadashi</h1>
@@ -38,21 +43,19 @@
 {/if}
 
 {#if next}
-  <h2>{next.name} Ekadashi is {whenIs(next, day.value)}</h2>
+  <h2>{t(next.name)} Ekadashi is {whenIs(next, day.value)}</h2>
   <Days date={next} />
-  {#if next.reason}<p class="quiet">{reasons[next.reason]}</p>{/if}
+  {#if next.reason}<p class="quiet">{t(reasons[next.reason])}</p>{/if}
   {#if next.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
-  {#if next.iskcon}<p class="quiet">ISKCON temples may fast a day later, on {writeDate(next.iskcon)}. {iskconReason}</p>{/if}
+  {#if next.iskcon}<p class="quiet">ISKCON temples may fast a day later, on {writeDate(next.iskcon)}. {t(iskconReason)}</p>{/if}
   <h3>When to break the fast</h3>
   <BreakFast endings={endingsOf(next)} dated />
 {/if}
 
 <p class="actions">
+  <StartReading />
   {#if place}
-    <a class="filled" href="#/ekadashi/read">Continue the full reading{place.section === 'names' ? ` from verse ${place.number}` : ''}</a>
     <a class="again" href="#/ekadashi/read" onclick={() => savePlace(null)}>Start from the beginning</a>
-  {:else}
-    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
   {/if}
 </p>
 <p class="quiet">The whole Sahasranāma on one page. Your place is kept if you stop.</p>
@@ -68,11 +71,11 @@
 <ul>
   {#each dates.slice(1, shown + 1) as date (date.smarta)}
     <li>
-      <strong>{date.name}</strong>
+      <strong>{t(date.name)}</strong>
       <div>
         <Days {date} style="short" />
-        {#if date.reason}<p class="quiet">{reasons[date.reason]}</p>{/if}
-        {#if date.iskcon}<p class="quiet">ISKCON temples may fast on {writeDate(date.iskcon, 'short')}. {iskconReason}</p>{/if}
+        {#if date.reason}<p class="quiet">{t(reasons[date.reason])}</p>{/if}
+        {#if date.iskcon}<p class="quiet">ISKCON temples may fast on {writeDate(date.iskcon, 'short')}. {t(iskconReason)}</p>{/if}
         {#if date.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
       </div>
     </li>

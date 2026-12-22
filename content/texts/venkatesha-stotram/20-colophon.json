@@ -1,0 +1,64 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "venkatesha-stotram-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the holy hymn to the Lord of Veṅkaṭa.",
+      "lines": [
+        {
+          "printed": "iti śrīveṅkaṭeśastotraṃ sampūrṇam",
+          "easy": "iti śrī-veṅkaṭeśa-stotraṃ sampūrṇam",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśastotram",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa",
+                "stotram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the holy hymn to the Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūrṇam",
+              "parts": [
+                "sampūrṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

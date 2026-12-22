@@ -31,7 +31,7 @@
 <style>
   nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.75rem; margin: 0 0 1.25rem; }
   nav :global(.card) { margin: 0; }
-  a { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 1rem; color: var(--ink); text-decoration: none; }
+  a { display: grid; grid-template-columns: auto 1fr; align-content: center; align-items: center; gap: 0 1rem; color: var(--ink); text-decoration: none; }
   svg { grid-row: span 2; width: 1.75rem; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   strong { font: 700 1.2rem/1.4 var(--verse); }
   span { color: var(--muted); }

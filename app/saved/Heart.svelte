@@ -2,13 +2,14 @@
   import type { Verse } from '../../content/types'
   import { findVerse, verseTitle } from '../lib/text'
   import { saved } from './saved.svelte'
+  import { t } from '../lib/labels'
 
   /** In Read, one heart beside each verse. The verse's own page has the full row of buttons instead. */
   let { verse, page = false }: { verse: Verse; page?: boolean } = $props()
 
   const on = $derived(!!saved.all[verse.id]?.favourite)
   const section = $derived(findVerse(verse.id)?.text.sections.find(({ id }) => id === verse.section))
-  const title = $derived(section ? verseTitle(verse, section) : 'this verse')
+  const title = $derived(section ? verseTitle(verse, section) : t('this verse'))
 </script>
 
 {#if !page}

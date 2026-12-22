@@ -1,4 +1,5 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test as base } from './scroll'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Part, Verse } from '../../content/types'
@@ -23,7 +24,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 /** The fonts that are saved only when their script is chosen. */
 const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
-const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
+const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
 
 /**
  * Opens the site again until it shows the title, as someone would over a few visits. Chrome looks for a new release only
@@ -66,7 +67,7 @@ test('the whole text can be read without a connection', async ({ page, context }
   await saved(page)
   await context.setOffline(true)
   await page.reload()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const unread = await page.evaluate(async (verses) => {
     const letters = (text: string) => text.replace(/[^\p{L}\p{M}]/gu, '')
     const unread: string[] = []
@@ -98,13 +99,14 @@ test('every file of the build is saved, apart from those left out on purpose', a
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !/^assets\/book-.*\.json$/.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
     return requests.map((request) => new URL(request.url).pathname.replace('/shloka-path/', ''))
   })
-  expect(kept.sort()).toEqual(built.sort())
+  // The page is there twice: as index.html, and under the address of the site.
+  expect(kept.sort()).toEqual(['', ...built].sort())
 })
 
 test('a first visit downloads each file once', async ({ page, site }) => {
@@ -160,6 +162,20 @@ test('a new release replaces the old copy and keeps progress and audio', async (
     }),
   ])
   expect(kept).toEqual(['kept', 'kept', 'kept'])
+})
+
+test('no visit hangs while a new release takes over', async ({ page, site }) => {
+  test.slow()
+  await page.goto(site.url)
+  await saved(page)
+  retitle(site, 'Second release')
+  site.release()
+  // Chrome stops the old worker a second or two after the new one is saved, so some of these visits fall in between.
+  for (let visit = 0; visit < 12 && !(await page.title()).endsWith('Second release'); visit++) {
+    await page.waitForTimeout(1_500)
+    await page.reload({ timeout: 10_000 })
+  }
+  await expect(page).toHaveTitle(/Second release$/)
 })
 
 test('a page left open through an update can still load its own files', async ({ page, context, site }) => {
@@ -280,6 +296,33 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
     ended: true,
     two: 'refused',
   })
+})
+
+test('all the chanting can be saved, and then plays without a connection', async ({ page, context }) => {
+  test.setTimeout(90_000)
+  await page.goto('./')
+  await saved(page)
+  await page.goto('./#/settings')
+  await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
+  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
+  await context.setOffline(true)
+  await page.goto('./#/listen/vsn-names-50')
+  await page.reload()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page.locator('.heard')).toHaveCount(1)
+})
+
+test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
+  page.on('dialog', (dialog) => dialog.accept())
+  await page.goto('./#/settings')
+  await page.getByText('Choose by book').click()
+  const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
+  await book.getByRole('button', { name: /^Save/ }).click()
+  await expect(page.getByText('Done. It is saved on this device.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByRole('button', { name: /^Save the rest/ })).toBeVisible()
+  await book.getByRole('button', { name: /^Remove/ }).click()
+  await expect(page.getByText('Saved audio removed.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Save all audio/ })).toBeVisible()
 })
 
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {

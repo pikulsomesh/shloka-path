@@ -1,16 +1,22 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Lotus from './lib/Lotus.svelte'
+  import ThemeButton from './lib/ThemeButton.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
+  import { fetchVerses } from './lib/chapters'
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
+  import { textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
+  import AccountButton from './sync/AccountButton.svelte'
+  import { syncEnabled } from './sync/config'
   import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
+  import { versesFor } from './reader/chapter'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
   import Status from './pages/Status.svelte'
@@ -23,17 +29,34 @@
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
 
-  let route = $state(parseRoute(location.hash, pages))
+  const first = parseRoute(location.hash, pages)
+  let route = $state(first)
+  /** What to say while the chapter of a long text is on its way. The page before it stays in sight. */
+  let fetching = $state<'slow' | 'failed' | ''>('')
+  const firstChapter = fetchVerses(versesFor(first))
+  let open = $state(!firstChapter)
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
   const Plugin = $derived(plugin?.component)
-  const quiet = $derived(plugin?.quiet?.(route.rest) ?? false)
+  const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
+
+  /** Waits for a chapter. False when it did not come, or when the reader has gone elsewhere in the meantime. */
+  async function arrival(chapter: Promise<unknown>): Promise<boolean> {
+    const { hash } = location
+    const patience = setTimeout(() => (fetching = 'slow'), 400)
+    const arrived = await chapter.then(() => true, () => false)
+    clearTimeout(patience)
+    if (location.hash !== hash) return false
+    fetching = arrived ? '' : 'failed'
+    return (open = arrived)
+  }
 
   onMount(() => {
     history.scrollRestoration = 'manual'
-    nameWindow()
+    if (firstChapter) void arrival(firstChapter).then(tick).then(nameWindow)
+    else nameWindow()
     followLaunches()
     prepareOffline((state) => (offline = state))
   })
@@ -71,9 +94,19 @@
   }
 
   async function follow() {
+    const next = parseRoute(location.hash, pages)
+    const chapter = fetchVerses(versesFor(next))
+    // Without a chapter to wait for there is no pause at all, because pages count on that.
+    if (chapter && !(await arrival(chapter))) return
+    open = true
+    fetching = ''
     const before = route.page
-    route = parseRoute(location.hash, pages)
-    if (route.page === before) return tick().then(nameWindow)
+    route = next
+    if (route.page === before) {
+      // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
+      if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
+      return tick().then(nameWindow)
+    }
     window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
     nameWindow()
@@ -102,7 +135,12 @@
 {#if !quiet}
   <header>
     <a class="name" href="#/today"><Lotus />Shloka Path</a>
-    <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>Settings</a>
+    <ThemeButton />
+    <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 5.5L10.7 2.9L13.3 2.9L13.5 5.5L15.6 6.3L17.5 4.7L19.3 6.5L17.7 8.4L18.5 10.5L21.1 10.7L21.1 13.3L18.5 13.5L17.7 15.6L19.3 17.5L17.5 19.3L15.6 17.7L13.5 18.5L13.3 21.1L10.7 21.1L10.5 18.5L8.4 17.7L6.5 19.3L4.7 17.5L6.3 15.6L5.5 13.5L2.9 13.3L2.9 10.7L5.5 10.5L6.3 8.4L4.7 6.5L6.5 4.7L8.4 6.3z" /><circle cx="12" cy="12" r="2.75" /></svg>
+      <span>Settings</span>
+    </a>
+    {#if syncEnabled}<AccountButton />{/if}
     <nav aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
@@ -117,7 +155,13 @@
 <div hidden={quiet}><UpdateNotice /></div>
 
 <main bind:this={main} tabindex="-1" class={{ quiet }}>
-  {#if Plugin}
+  {#if fetching === 'slow'}<p role="status">Fetching the chapter…</p>{/if}
+  {#if fetching === 'failed'}
+    <!-- Some browsers remember that a file failed until the page is loaded again. -->
+    <p role="alert">This chapter could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
+  {:else if !open}
+    <!-- Nothing yet: the chapter is on its way. -->
+  {:else if Plugin}
     <Plugin rest={route.rest} />
   {:else if route.page === 'read'}
     <Read rest={route.rest} />
@@ -159,6 +203,13 @@
   nav a[aria-current] { border-color: var(--accent); }
   nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .settings { order: 1; }
+  .settings svg { display: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  /* The header has room for the word only on a wide screen. Screen readers still say it. */
+  @media (max-width: 63.99rem) {
+    .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: 0 -0.75rem; }
+    .settings svg { display: block; }
+    .settings span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  }
   main {
     max-width: var(--page);
     margin: 0 auto;
@@ -168,6 +219,13 @@
   main.quiet { padding-top: max(0.75rem, var(--above)); }
   .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
+  /* On the smallest phones the name needs the room of the flower. */
+  @media (max-width: 23.99rem) {
+    header { column-gap: 1rem; padding-inline: 1rem; }
+    .settings { width: 2.25rem; margin: 0 -0.5rem; }
+    header :global(button[aria-label$='colours']) { min-width: 2.25rem; margin: 0 -0.5rem; }
+    .name :global(svg) { display: none; }
+  }
   @media print {
     header, .bar { display: none; }
   }
@@ -211,12 +269,17 @@
     main:not(.quiet) { padding-bottom: 2.5rem; }
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
+  /* Keeps everything on one row of a narrow window. The words of the menu are enough there. */
+  @media (min-width: 48rem) and (max-width: 56rem) {
+    header, nav { column-gap: 1rem; }
+    nav svg { display: none; }
+  }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
      docs/devices/tablets.md says why these widths. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
     nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }
-    nav svg { padding: 0; }
+    nav svg { display: block; padding: 0; }
     nav a[aria-current] { font-weight: 600; }
     nav a[aria-current] svg { background: none; }
     main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
@@ -226,7 +289,7 @@
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
     nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
     nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; border-bottom: 0; font-size: 0.85rem; line-height: 1.2; }
-    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
+    nav svg { display: block; box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
     nav a[aria-current] { font-weight: 600; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }

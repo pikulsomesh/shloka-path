@@ -1,30 +1,38 @@
 <script lang="ts">
-  import { isSoon, upcoming, whenIs } from '../ekadashi/calendar'
+  import { isOn, upcoming, whenIs } from '../ekadashi/calendar'
   import Days from '../ekadashi/Days.svelte'
+  import StartReading from '../ekadashi/StartReading.svelte'
   import { currentDay } from '../ekadashi/today.svelte'
   import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
+  import { t } from '../lib/labels'
   import Lotus from '../lib/Lotus.svelte'
+  import { onArrival } from '../lib/local'
   import { linksOn } from '../lib/plugins'
   import { toDevanagari } from '../lib/sanskrit'
   import { findVerse, texts } from '../lib/text'
   import type { Step } from '../progress/format'
-  import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
-  import { path, titleOf } from '../progress/verses'
-  import { lastPlace } from '../reader/place'
+  import { account } from '../sync/account-window.svelte'
+  import { syncEnabled } from '../sync/config'
+  import { syncing } from '../sync/sync.svelte'
+  import { nextLessonIn, titleOf } from '../progress/verses'
+  import { KEY as PLACE, lastPlace } from '../reader/place'
 
+  // labels
   const doing: Record<Step, string> = {
     hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
   }
 
   const day = currentDay()
   const ekadashi = $derived(upcoming(day.value)[0])
-  const soon = $derived(ekadashi && isSoon(ekadashi, day.value))
-  const lesson = $derived(nextLesson(path, progress.done))
+  const onTheDay = $derived(ekadashi && isOn(ekadashi, day.value))
+  const lesson = $derived(nextLessonIn(progress.text, progress.done))
   const started = $derived(progress.done.size > 0)
   const first = texts[0]!.verses.find((verse) => verse.id === 'vsn-names-1')!
-  const reading = findVerse(lastPlace()?.id ?? '') ?? { verse: first, text: texts[0]! }
+  let place = $state(lastPlace()?.id)
+  $effect(() => onArrival([PLACE], () => (place = lastPlace()?.id)))
+  const reading = $derived(findVerse(place ?? '') ?? { verse: first, text: texts[0]! })
   const words = toDevanagari(first.lines[0]!.printed.split(' ').slice(0, 2).join(' '))
 </script>
 
@@ -32,11 +40,11 @@
 <section aria-label="Start here">
   <div class="flower"><Lotus /></div>
   <p class="words" lang="sa">{words}</p>
-  {#if ekadashi && soon}
-    <h2>{ekadashi.name} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
+  {#if ekadashi && onTheDay}
+    <h2>{t(ekadashi.name)} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
     <Days date={ekadashi} />
-    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
-    <span class="more">{#each linksOn('ekadashi') as { href, label } (href)}<a {href}>{label}</a>{/each}</span>
+    <StartReading />
+    <span class="more"><a href="#/ekadashi">Dates and times</a>{#each linksOn('ekadashi') as { href, label } (href)}<a {href}>{label}</a>{/each}</span>
   {:else if welcome.open && !started}
     <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
     <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
@@ -46,20 +54,27 @@
       {#if !install.installed}<a href="#/help/install">Install the app</a>{/if}
       <button type="button" onclick={() => welcome.close()}>Not now</button>
     </span>
+    {#if syncEnabled && !syncing.signedIn}
+      <!-- Like the other things to press here, it comes once the app has loaded. index.html shows only the paragraphs. -->
+      <div class="account">
+        More than one device? <button type="button" onclick={() => account.show()}>Sign in or sign up</button> to use the same
+        progress on each. The app works without it too.
+      </div>
+    {/if}
   {:else if progress.state === 'loading'}
     <h2>{reading.text.title}</h2>
   {:else if !started}
     <!-- Lessons are offered below, but nobody is pushed towards them. -->
     <h2>{reading.text.title}</h2>
     <p>Every verse in easy pieces. Tap a word for its meaning.</p>
-    <a class="filled" href="#/read/{reading.verse.id}">{reading.verse === first ? 'Start reading' : 'Continue reading'}{reading.verse.number ? `: Verse ${reading.verse.number}` : ''}</a>
+    <a class="filled" href="#/read/{reading.verse.id}">{reading.verse.number ? (reading.verse === first ? `Start reading: Verse ${reading.verse.number}` : `Continue reading: Verse ${reading.verse.number}`) : reading.verse === first ? 'Start reading' : 'Continue reading'}</a>
   {:else if lesson}
     <h2>Your next lesson</h2>
-    <p>Next step: {doing[lesson.step]}.</p>
+    <p>Next step: {t(doing[lesson.step])}.</p>
     <a class="filled" href="#/practise/{lesson.verse.id}">Continue: {titleOf(lesson.verse)}</a>
   {:else}
     <h2>You have finished every lesson</h2>
-    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
+    <StartReading />
   {/if}
 </section>
 
@@ -78,7 +93,9 @@
   .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
   h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
   p { max-width: 30rem; margin: 0 0 1.1rem; }
-  .filled { margin-right: 1.25rem; }
+  section :global(.filled) { margin-right: 1.25rem; }
+  .account { max-width: 30rem; margin: 0.5rem 0 0; }
+  .account button { padding: 0; border: 0; background: none; color: var(--ink); line-height: inherit; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   .more { display: inline-flex; flex-wrap: wrap; gap: 0 1.25rem; }
   .more a, .more button { padding: 0; border: 0; background: none; color: var(--ink); line-height: 3rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>

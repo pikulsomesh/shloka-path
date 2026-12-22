@@ -1,0 +1,1855 @@
+{
+  "section": "hymn",
+  "title": "Śrī Veṅkaṭeśa Stotram",
+  "verses": [
+    {
+      "id": "venkatesha-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "totaka",
+      "meaning": "You whose matchless dark body is always reddened by the saffron from Kamalā’s breasts, you with eyes long as lotus petals, Lord of the world, Lord of Veṅkaṭa hill: be victorious.",
+      "lines": [
+        {
+          "printed": "kamalākucacūcukakuṅkumato niyatāruṇitātulanīlatano",
+          "easy": "kamalā-kuca-cūcuka-kuṅkumato niyatā-ruṇitā-tula-nīla-tano",
+          "words": [
+            {
+              "form": "kamalākucacūcukakuṅkumataḥ",
+              "parts": [
+                "kamalā",
+                "kuca",
+                "cūcuka",
+                "kuṅkumataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the saffron on Kamalā’s breasts",
+              "confidence": "high"
+            },
+            {
+              "form": "niyatāruṇitātulanīlatano",
+              "parts": [
+                "niyata",
+                "aruṇita",
+                "atula",
+                "nīla",
+                "tano"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "you whose matchless dark body is always reddened",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kamalāyatalocana lokapate vijayī bhava veṅkaṭaśailapate",
+          "easy": "kamalā-yata-locana loka-pate vijayī bhava veṅkaṭa-śaila-pate",
+          "words": [
+            {
+              "form": "kamalāyatalocana",
+              "parts": [
+                "kamala",
+                "āyata",
+                "locana"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "you with eyes long as lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "lokapate",
+              "parts": [
+                "loka",
+                "pate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayī",
+              "parts": [
+                "vijayī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "bhava",
+              "parts": [
+                "bhava"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭaśailapate",
+              "parts": [
+                "veṅkaṭa",
+                "śaila",
+                "pate"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Lord of Veṅkaṭa hill",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "totaka",
+      "meaning": "Crest jewel of all the gods, of whom Brahmā with four faces, Skanda with six and Śiva with five are the first, you who are tender to those who come for refuge, treasure of all that is best, Lord of Vṛṣa hill: protect me.",
+      "lines": [
+        {
+          "printed": "sacaturmukhaṣaṇmukhapañcamukhapramukhākhiladaivatamaulimaṇe",
+          "easy": "sa-caturmukha-ṣaṇmukha-pañca-mukha-pramukhā-khila-daivata-mauli-maṇe",
+          "words": [
+            {
+              "form": "sacaturmukhaṣaṇmukhapañcamukhapramukhākhiladaivatamaulimaṇe",
+              "parts": [
+                "sa",
+                "catuḥ",
+                "mukha",
+                "ṣaṭ",
+                "mukha",
+                "pañca",
+                "mukha",
+                "pramukha",
+                "akhila",
+                "daivata",
+                "mauli",
+                "maṇe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before m becomes r",
+                "ṭ before m becomes ṇ",
+                "a + a becomes ā"
+              ],
+              "meaning": "crest jewel of all the gods, led by the four-faced (Brahmā), the six-faced (Skanda) and the five-faced (Śiva)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śaraṇāgatavatsala sāranidhe paripālaya māṃ vṛṣaśailapate",
+          "easy": "śaraṇā-gata-vatsala sāra-nidhe pari-pālaya māṃ vṛṣa-śaila-pate",
+          "words": [
+            {
+              "form": "śaraṇāgatavatsala",
+              "parts": [
+                "śaraṇa",
+                "āgata",
+                "vatsala"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "tender to those who have come for refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "sāranidhe",
+              "parts": [
+                "sāra",
+                "nidhe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "treasure of what is best, of strength",
+              "confidence": "medium",
+              "note": "Sāra can mean the essence of things, or strength."
+            },
+            {
+              "form": "paripālaya",
+              "parts": [
+                "paripālaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣaśailapate",
+              "parts": [
+                "vṛṣa",
+                "śaila",
+                "pate"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Lord of Vṛṣa hill, one of the seven hills",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "totaka",
+      "meaning": "I am weighed down with hundreds of wrongs, committed at every moment, beyond all limit and hard for you to bear. Lord of Vṛṣa hill, Hari, protect me quickly with your highest compassion.",
+      "lines": [
+        {
+          "printed": "ativelatayā tava durviṣahairanuvelakṛtairaparādhaśataiḥ",
+          "easy": "ativela-tayā tava durviṣahai-ranuvela-kṛtai-raparādha-śataiḥ",
+          "words": [
+            {
+              "form": "ativelatayā",
+              "parts": [
+                "ativelatayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "through going beyond all limit",
+              "confidence": "medium",
+              "note": "It tells why the wrongs are hard to bear. The word is rare."
+            },
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "for you, your",
+              "confidence": "high"
+            },
+            {
+              "form": "durviṣahaiḥ",
+              "parts": [
+                "durviṣahaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "hard to bear",
+              "confidence": "high"
+            },
+            {
+              "form": "anuvelakṛtaiḥ",
+              "parts": [
+                "anuvela",
+                "kṛtaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "committed at every moment",
+              "confidence": "high"
+            },
+            {
+              "form": "aparādhaśataiḥ",
+              "parts": [
+                "aparādha",
+                "śataiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "with hundreds of wrongs",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bharitaṃ tvaritaṃ vṛṣaśailapate parayā kṛpayā paripāhi hare",
+          "easy": "bharitaṃ tvaritaṃ vṛṣa-śaila-pate parayā kṛpayā paripāhi hare",
+          "words": [
+            {
+              "form": "bharitam",
+              "parts": [
+                "bharitam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "filled, weighed down (me)",
+              "confidence": "medium",
+              "note": "\"Me\" is understood."
+            },
+            {
+              "form": "tvaritam",
+              "parts": [
+                "tvaritam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "quickly",
+              "confidence": "medium",
+              "note": "It could go with \"filled\" or with \"protect\"."
+            },
+            {
+              "form": "vṛṣaśailapate",
+              "parts": [
+                "vṛṣa",
+                "śaila",
+                "pate"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "Lord of Vṛṣa hill",
+              "confidence": "high"
+            },
+            {
+              "form": "parayā",
+              "parts": [
+                "parayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpayā",
+              "parts": [
+                "kṛpayā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "paripāhi",
+              "parts": [
+                "paripāhi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "totaka",
+      "meaning": "I know nothing higher than the beloved of Kamalā. On Veṅkaṭa hill he, the generous-hearted, delights in giving people more than they wish for, and the Vedas declare him the highest deity.",
+      "lines": [
+        {
+          "printed": "adhiveṅkaṭaśailamudāramaterjanatābhimatādhikadānaratāt",
+          "easy": "adhi-veṅkaṭa-śaila-mudāra-mater-janatā-bhimatā-dhika-dāna-ratāt",
+          "words": [
+            {
+              "form": "adhiveṅkaṭaśailam",
+              "parts": [
+                "adhi",
+                "veṅkaṭa",
+                "śailam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on Veṅkaṭa hill",
+              "confidence": "high"
+            },
+            {
+              "form": "udāramateḥ",
+              "parts": [
+                "udāra",
+                "mateḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "than the generous-hearted one",
+              "confidence": "medium",
+              "note": "Two copies read udāramate, \"O generous-hearted one\"."
+            },
+            {
+              "form": "janatābhimatādhikadānaratāt",
+              "parts": [
+                "janatā",
+                "abhimata",
+                "adhika",
+                "dāna",
+                "ratāt"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before j becomes r",
+              "meaning": "who delights in giving more than people wish for",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Wikisource, Stotra Samhita",
+              "reading": "adhiveṅkaṭaśailamudāramate janatābhimatādhikadānaratāt"
+            }
+          ]
+        },
+        {
+          "printed": "paradevatayā gaditānnigamaiḥ kamalādayitānna paraṃ kalaye",
+          "easy": "para-devatayā gaditān-nigamaiḥ kamalā-dayitān-na paraṃ kalaye",
+          "words": [
+            {
+              "form": "paradevatayā",
+              "parts": [
+                "para",
+                "devatayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "as the highest deity",
+              "confidence": "medium",
+              "note": "The case is \"with, by\", taken here as \"as\"."
+            },
+            {
+              "form": "gaditāt",
+              "parts": [
+                "gaditāt"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who is declared",
+              "confidence": "high"
+            },
+            {
+              "form": "nigamaiḥ",
+              "parts": [
+                "nigamaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "by the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalādayitāt",
+              "parts": [
+                "kamalā",
+                "dayitāt"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "than the beloved of Kamalā",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "anything higher",
+              "confidence": "high"
+            },
+            {
+              "form": "kalaye",
+              "parts": [
+                "kalaye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I think, I know",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "totaka",
+      "meaning": "I know nothing higher than the son of Vasudeva, surrounded by a thousand million cowherd women helpless at the sweet sound of his flute, equal to ten million gods of love, dear to each and every one of them, giver of joy.",
+      "lines": [
+        {
+          "printed": "kalaveṇuravāvaśagopavadhūśatakoṭivṛtātsmarakoṭisamāt",
+          "easy": "kala-veṇu-ravā-vaśa-gopa-vadhū-śata-koṭi-vṛtāt-smara-koṭi-samāt",
+          "words": [
+            {
+              "form": "kalaveṇuravāvaśagopavadhūśatakoṭivṛtāt",
+              "parts": [
+                "kala",
+                "veṇu",
+                "rava",
+                "avaśa",
+                "gopa",
+                "vadhū",
+                "śata",
+                "koṭi",
+                "vṛtāt"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "surrounded by a thousand million cowherd women, helpless at the sweet sound of the flute",
+              "confidence": "high"
+            },
+            {
+              "form": "smarakoṭisamāt",
+              "parts": [
+                "smara",
+                "koṭi",
+                "samāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "equal to ten million gods of love",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prativallavikābhimatātsukhadādvasudevasutānna paraṃ kalaye",
+          "easy": "prati-vallavikā-bhimatāt-sukha-dād-vasudeva-sutān-na paraṃ kalaye",
+          "words": [
+            {
+              "form": "prativallavikābhimatāt",
+              "parts": [
+                "prati",
+                "vallavikā",
+                "abhimatāt"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "dear to each cowherd woman",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhadāt",
+              "parts": [
+                "sukha",
+                "dāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "giver of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "vasudevasutāt",
+              "parts": [
+                "vasudeva",
+                "sutāt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before v becomes d",
+              "meaning": "than the son of Vasudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "anything higher",
+              "confidence": "high"
+            },
+            {
+              "form": "kalaye",
+              "parts": [
+                "kalaye"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I think, I know",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "totaka",
+      "meaning": "Mine of lovely virtues, son of Daśaratha, the one great archer of the world, steady of mind, leader of the Raghus, Rāma, Lord of Ramā, all-pervading one, God, ocean of compassion: grant me my wish.",
+      "lines": [
+        {
+          "printed": "abhirāmaguṇākara dāśarathe jagadekadhanurdhara dhīramate",
+          "easy": "abhirāma-guṇā-kara dāśarathe jagadeka-dhanurdhara dhīra-mate",
+          "words": [
+            {
+              "form": "abhirāmaguṇākara",
+              "parts": [
+                "abhirāma",
+                "guṇa",
+                "ākara"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "mine of lovely virtues",
+              "confidence": "high"
+            },
+            {
+              "form": "dāśarathe",
+              "parts": [
+                "dāśarathe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "son of Daśaratha",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadekadhanurdhara",
+              "parts": [
+                "jagat",
+                "eka",
+                "dhanuḥ",
+                "dhara"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before e becomes d",
+                "ḥ before dh becomes r"
+              ],
+              "meaning": "the one archer of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "dhīramate",
+              "parts": [
+                "dhīra",
+                "mate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "steady of mind",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "raghunāyaka rāma rameśa vibho varado bhava deva dayājaladhe",
+          "easy": "raghu-nāyaka rāma rameśa vibho varado bhava deva dayā-jaladhe",
+          "words": [
+            {
+              "form": "raghunāyaka",
+              "parts": [
+                "raghu",
+                "nāyaka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "leader of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rameśa",
+              "parts": [
+                "ramā",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "Lord of Ramā (Lakṣmī)",
+              "confidence": "high"
+            },
+            {
+              "form": "vibho",
+              "parts": [
+                "vibho"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "all-pervading Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "varadaḥ",
+              "parts": [
+                "vara",
+                "daḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "giver of boons",
+              "confidence": "high"
+            },
+            {
+              "form": "bhava",
+              "parts": [
+                "bhava"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "be",
+              "confidence": "high"
+            },
+            {
+              "form": "deva",
+              "parts": [
+                "deva"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "O God",
+              "confidence": "high"
+            },
+            {
+              "form": "dayājaladhe",
+              "parts": [
+                "dayā",
+                "jaladhe"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "ocean of compassion",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "totaka",
+      "meaning": "I go for refuge to the adorable Rāma of the Raghus. The daughter of the earth longs for his hand, his lotus face is lovely as the moon, and he is the sun to the darkness that is the king of the night-wanderers.",
+      "lines": [
+        {
+          "printed": "avanītanayākamanīyakaraṃ rajanīkaracārumukhāmburuham",
+          "easy": "avanī-tanayā-kamanīya-karaṃ rajanī-kara-cāru-mukhāmbu-ruham",
+          "words": [
+            {
+              "form": "avanītanayākamanīyakaram",
+              "parts": [
+                "avanī",
+                "tanayā",
+                "kamanīya",
+                "karam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose hand is lovely to the daughter of the earth (Sītā)",
+              "confidence": "medium",
+              "note": "It could also mean one whose lovely hand is Sītā’s, or one who makes Sītā lovely."
+            },
+            {
+              "form": "rajanīkaracārumukhāmburuham",
+              "parts": [
+                "rajanī",
+                "kara",
+                "cāru",
+                "mukha",
+                "amburuham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "whose lotus face is lovely as the moon, the night-maker",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rajanīcararājatamomihiraṃ mahanīyamahaṃ raghurāmamaye",
+          "easy": "rajanī-cara-rāja-tamo-mihiraṃ mahanīya-mahaṃ raghu-rāma-maye",
+          "words": [
+            {
+              "form": "rajanīcararājatamomihiram",
+              "parts": [
+                "rajanī",
+                "cara",
+                "rāja",
+                "tamas",
+                "mihiram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before m becomes o"
+              ],
+              "meaning": "the sun to the darkness that is the king of the night-wanderers (Rāvaṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "mahanīyam",
+              "parts": [
+                "mahanīyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "adorable",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "raghurāmam",
+              "parts": [
+                "raghu",
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "aye",
+              "parts": [
+                "aye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "go to, resort to",
+              "confidence": "medium",
+              "note": "The copies print the letters as raghurāma maye. Divided as raghurāmam aye they give a verb."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "totaka",
+      "meaning": "Leaving aside the best of the Raghus, fair of face, kind of heart, easy to reach, giver of joy, with a good younger brother, handsome of body, his arrows never failing, I never worship anyone else at all.",
+      "lines": [
+        {
+          "printed": "sumukhaṃ suhṛdaṃ sulabhaṃ sukhadaṃ svanujaṃ ca sukāyamamoghaśaram",
+          "easy": "sumukhaṃ suhṛdaṃ sulabhaṃ sukha-daṃ svanujaṃ ca sukāya-mamogha-śaram",
+          "words": [
+            {
+              "form": "sumukham",
+              "parts": [
+                "su",
+                "mukham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fair of face",
+              "confidence": "high"
+            },
+            {
+              "form": "suhṛdam",
+              "parts": [
+                "su",
+                "hṛdam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "kind of heart, a friend",
+              "confidence": "high"
+            },
+            {
+              "form": "sulabham",
+              "parts": [
+                "su",
+                "labham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "easy to reach",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhadam",
+              "parts": [
+                "sukha",
+                "dam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "giver of joy",
+              "confidence": "high"
+            },
+            {
+              "form": "svanujam",
+              "parts": [
+                "su",
+                "anujam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "u + a becomes va"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who has a good younger brother",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sukāyam",
+              "parts": [
+                "su",
+                "kāyam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "handsome of body",
+              "confidence": "medium",
+              "note": "Two copies read sukhāyam."
+            },
+            {
+              "form": "amoghaśaram",
+              "parts": [
+                "amogha",
+                "śaram"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "whose arrows never fail",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Wikisource, Stotra Samhita",
+              "reading": "sumukhaṃ suhṛdaṃ sulabhaṃ sukhadaṃ svanujaṃ ca sukhāyamamoghaśaram"
+            }
+          ]
+        },
+        {
+          "printed": "apahāya raghūdvahamanyamahaṃ na kathañcana kañcana jātu bhaje",
+          "easy": "apahāya raghū-dvaha-manya-mahaṃ na kathañ-cana kañcana jātu bhaje",
+          "words": [
+            {
+              "form": "apahāya",
+              "parts": [
+                "apahāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "leaving aside",
+              "confidence": "high"
+            },
+            {
+              "form": "raghūdvaham",
+              "parts": [
+                "raghu",
+                "udvaham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "u + u becomes ū"
+              ],
+              "meaning": "the best of the Raghus, Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "anyam",
+              "parts": [
+                "anyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "another",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kathañcana",
+              "parts": [
+                "katham",
+                "cana"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "m before c becomes ṃ"
+              ],
+              "meaning": "in any way",
+              "confidence": "high"
+            },
+            {
+              "form": "kañcana",
+              "parts": [
+                "kam",
+                "cana"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "m before c becomes ṃ"
+              ],
+              "meaning": "anyone",
+              "confidence": "high"
+            },
+            {
+              "form": "jātu",
+              "parts": [
+                "jātu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "ever",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "bhujangaprayata",
+      "meaning": "Without the Lord of Veṅkaṭa there is no protector, no protector. Always I remember the Lord of Veṅkaṭa, I remember. Hari, Lord of Veṅkaṭa, be gracious, be gracious. Lord of Veṅkaṭa, grant what is dear, grant it.",
+      "lines": [
+        {
+          "printed": "vinā veṅkaṭeśaṃ na nātho na nāthaḥ sadā veṅkaṭeśaṃ smarāmi smarāmi",
+          "easy": "vinā veṅkaṭeśaṃ na nātho na nāthaḥ sadā veṅkaṭeśaṃ smarāmi smarāmi",
+          "words": [
+            {
+              "form": "vinā",
+              "parts": [
+                "vinā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭeśam",
+              "parts": [
+                "veṅkaṭa",
+                "īśam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "nāthaḥ",
+              "parts": [
+                "nāthaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a protector",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "nāthaḥ",
+              "parts": [
+                "nāthaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a protector",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭeśam",
+              "parts": [
+                "veṅkaṭa",
+                "īśam"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "smarāmi",
+              "parts": [
+                "smarāmi"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "I remember",
+              "confidence": "high"
+            },
+            {
+              "form": "smarāmi",
+              "parts": [
+                "smarāmi"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "I remember",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hare veṅkaṭeśa prasīda prasīda priyaṃ veṅkaṭeśa prayaccha prayaccha",
+          "easy": "hare veṅkaṭeśa prasīda prasīda priyaṃ veṅkaṭeśa prayaccha prayaccha",
+          "words": [
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭeśa",
+              "parts": [
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīda",
+              "parts": [
+                "prasīda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "be gracious",
+              "confidence": "high"
+            },
+            {
+              "form": "priyam",
+              "parts": [
+                "priyam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "what is dear, what is good for me",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭeśa",
+              "parts": [
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "O Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "prayaccha",
+              "parts": [
+                "prayaccha"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "grant",
+              "confidence": "high"
+            },
+            {
+              "form": "prayaccha",
+              "parts": [
+                "prayaccha"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "grant",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "bhujangaprayata",
+      "meaning": "From far away I have come, wishing to bow at your two lotus feet, and I serve you. For this serving once, Lord of Veṅkaṭa, grant me, grant me the fruit of serving you always.",
+      "lines": [
+        {
+          "printed": "ahaṃ dūrataste padāmbhojayugmapraṇāmecchayāgatya sevāṃ karomi",
+          "easy": "ahaṃ dūra-taste padāmbhoja-yugma-praṇāmec-chayāgatya sevāṃ karomi",
+          "words": [
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "dūrataḥ",
+              "parts": [
+                "dūrataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "from far away",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "padāmbhojayugmapraṇāmecchayā",
+              "parts": [
+                "pada",
+                "ambhoja",
+                "yugma",
+                "praṇāma",
+                "icchayā"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + i becomes e"
+              ],
+              "meaning": "with the wish to bow at the two lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "āgatya",
+              "parts": [
+                "āgatya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "having come",
+              "confidence": "high"
+            },
+            {
+              "form": "sevām",
+              "parts": [
+                "sevām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "service",
+              "confidence": "high"
+            },
+            {
+              "form": "karomi",
+              "parts": [
+                "karomi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I do",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sakṛtsevayā nityasevāphalaṃ tvaṃ prayaccha prayaccha prabho veṅkaṭeśa",
+          "easy": "sakṛt-sevayā nitya-sevā-phalaṃ tvaṃ prayaccha prayaccha prabho veṅkaṭeśa",
+          "words": [
+            {
+              "form": "sakṛtsevayā",
+              "parts": [
+                "sakṛt",
+                "sevayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by serving once",
+              "confidence": "high"
+            },
+            {
+              "form": "nityasevāphalam",
+              "parts": [
+                "nitya",
+                "sevā",
+                "phalam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the fruit of constant service",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "prayaccha",
+              "parts": [
+                "prayaccha"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "grant",
+              "confidence": "high"
+            },
+            {
+              "form": "prayaccha",
+              "parts": [
+                "prayaccha"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "grant",
+              "confidence": "high"
+            },
+            {
+              "form": "prabho",
+              "parts": [
+                "prabho"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "veṅkaṭeśa",
+              "parts": [
+                "veṅkaṭa",
+                "īśa"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O Lord of Veṅkaṭa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "venkatesha-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "meaning": "Hari, forgive, forgive all the wrongs that I have done in my ignorance, crest jewel of Śeṣa hill.",
+      "lines": [
+        {
+          "printed": "ajñāninā mayā doṣānaśeṣānvihitān hare",
+          "easy": "ajñāninā mayā doṣā-naśeṣān-vihitān hare",
+          "words": [
+            {
+              "form": "ajñāninā",
+              "parts": [
+                "a",
+                "jñāninā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ignorant, not knowing (with \"by me\")",
+              "confidence": "high"
+            },
+            {
+              "form": "mayā",
+              "parts": [
+                "mayā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by me",
+              "confidence": "high"
+            },
+            {
+              "form": "doṣān",
+              "parts": [
+                "doṣān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "wrongs",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣān",
+              "parts": [
+                "a",
+                "śeṣān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all, without remainder",
+              "confidence": "high"
+            },
+            {
+              "form": "vihitān",
+              "parts": [
+                "vihitān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "done",
+              "confidence": "high"
+            },
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Hari",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṣamasva tvaṃ kṣamasva tvaṃ śeṣaśailaśikhāmaṇe",
+          "easy": "kṣamasva tvaṃ kṣamasva tvaṃ śeṣa-śaila-śikhā-maṇe",
+          "words": [
+            {
+              "form": "kṣamasva",
+              "parts": [
+                "kṣamasva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "forgive",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamasva",
+              "parts": [
+                "kṣamasva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "forgive",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "śeṣaśailaśikhāmaṇe",
+              "parts": [
+                "śeṣa",
+                "śaila",
+                "śikhā",
+                "maṇe"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "crest jewel of Śeṣa hill",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

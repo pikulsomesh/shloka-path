@@ -5,7 +5,7 @@ const rate = (page: Page, name: string) => page.getByRole('button', { name, exac
 
 /** Goes through all four steps of the open lesson. */
 async function finishVerse(page: Page, hardWord?: string) {
-  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
+  await page.getByRole('button', { name: 'I have heard it' }).click()
   await expect(page.getByRole('button', { name: /In pieces/ })).toHaveAttribute('aria-current', 'step')
   if (hardWord) {
     await rate(page, 'Shaky')
@@ -15,8 +15,12 @@ async function finishVerse(page: Page, hardWord?: string) {
   await expect(page.getByRole('button', { name: /Whole lines/ })).toHaveAttribute('aria-current', 'step')
   await rate(page, 'Easy')
   await expect(page.getByRole('button', { name: /From memory/ })).toHaveAttribute('aria-current', 'step')
-  await expect(page.getByTestId('verse')).toBeHidden()
-  await page.getByRole('button', { name: 'Show the verse' }).click()
+  await page.getByRole('button', { name: 'Hide some words' }).click()
+  while (await page.getByRole('button', { name: 'Hide more words' }).isVisible()) {
+    await page.getByRole('button', { name: 'Hide more words' }).click()
+  }
+  await expect(page.getByText('Every word is hidden.')).toBeVisible()
+  await page.getByRole('button', { name: 'I have said it' }).click()
   await rate(page, 'Easy')
   await expect(page.getByText('You have finished this verse.')).toBeVisible()
 }
@@ -46,7 +50,7 @@ test('a verse is learned in four steps, and Today carries on from there', async 
 
 test('a missed step is repeated before the next one', async ({ page }) => {
   await page.goto('./#/practise/vsn-names-1')
-  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
+  await page.getByRole('button', { name: 'I have heard it' }).click()
   await rate(page, 'Missed')
   await page.getByRole('button', { name: 'Go on without choosing' }).click()
   await expect(page.getByText('Try this step once more')).toBeVisible()
@@ -62,7 +66,10 @@ test('a level can be finished', async ({ page }) => {
   }
   await page.getByRole('link', { name: 'All levels' }).click()
   await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
-  // Another list of names has a Level 1 of its own, under its own heading, and it is untouched.
+  // Another list of names has a Level 1 of its own, and it is untouched.
+  await page.getByRole('main').getByRole('link', { name: 'Practise' }).click()
+  await expect(page.getByRole('list', { name: 'Thousand names' }).getByRole('listitem').first()).toContainText(/Viṣṇu Sahasranāma\s*10 of \d+ done/)
+  await page.getByRole('link', { name: 'Lalitā Sahasranāma' }).click()
   await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)
 })
@@ -96,7 +103,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.goto('./#/practise/vsn-names-1')
   await finishVerse(page)
   await page.getByRole('link', { name: 'Settings' }).click()
-  await page.getByLabel('Night').check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
 
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export my progress' }).click()
@@ -111,6 +118,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.evaluate(() => {
     localStorage.setItem('shloka-path-ekadashi-place', 'x')
     localStorage.setItem('shloka-path-review', 'kept')
+    localStorage.setItem('shloka-path-texts', '["gita"]')
   })
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Keep my data' }).click()
@@ -118,7 +126,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
   await expect(page.getByLabel('Same as device')).toBeChecked()
-  expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
+  expect(await page.evaluate(() => ['shloka-path-ekadashi-place', 'shloka-path-review', 'shloka-path-texts'].map((key) => localStorage.getItem(key)))).toEqual([null, 'kept', null])
   await page.getByRole('link', { name: 'Today' }).click()
   await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('link', { name: 'Start reading: Verse 1' })).toBeVisible()
@@ -129,12 +137,30 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await expect(page.getByText('This is not a Shloka Path progress file.')).toBeVisible()
   await picker.setInputFiles(file)
   await expect(page.getByText('4 new entries were added')).toBeVisible()
-  await expect(page.getByLabel('Night')).toBeChecked()
+  await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked()
   await picker.setInputFiles(file)
   await expect(page.getByText('was already here')).toBeVisible()
   await page.reload()
   await page.getByRole('link', { name: 'Today' }).click()
   await expect(page.getByRole('link', { name: 'Continue: Verse 2' })).toBeVisible()
+})
+
+test('a choice made just before the app closes is kept', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByRole('radio', { name: 'Light', exact: true }).check()
+  const saved = () => page.evaluate(() => new Promise((done) => {
+    const request = indexedDB.open('shloka-path')
+    request.onsuccess = () => {
+      const all = request.result.transaction('settings').objectStore('settings').getAll()
+      all.onsuccess = () => { request.result.close(); done(JSON.stringify(all.result)) }
+    }
+  }))
+  await expect.poll(saved).toContain('"light"')
+  // The page's own copy is saved at once. Here the app closed before the saved progress had it too.
+  await page.evaluate(() => localStorage.setItem('shloka-path-settings', '{"theme":"dark"}'))
+  await page.reload()
+  await expect.poll(saved).toContain('"dark"')
+  await expect(page.getByRole('radio', { name: 'Dark', exact: true })).toBeChecked()
 })
 
 test('a second tab keeps up', async ({ page, context }) => {
@@ -155,4 +181,27 @@ test('says so when the browser will not save, and still works', async ({ page })
   await page.getByRole('main').getByRole('link', { name: /^Practise/ }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await finishVerse(page)
+})
+
+test('a choice this version did not know before an update is taken from the other device', async ({ page }) => {
+  await page.goto('./#/settings')
+  const kept = () => page.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-settings')!) as Record<string, string>)
+  await expect.poll(async () => (await kept()).depth).toBe('full')
+  await page.evaluate(async () => {
+    // As an earlier version leaves it, after sync brought a choice that it could not use.
+    const { depth: _, ...older } = JSON.parse(localStorage.getItem('shloka-path-settings')!)
+    localStorage.setItem('shloka-path-settings', JSON.stringify({ ...older, theme: 'dark' }))
+    await new Promise<void>((done) => {
+      indexedDB.open('shloka-path').onsuccess = ({ target }) => {
+        const transaction = (target as IDBOpenDBRequest).result.transaction('settings', 'readwrite')
+        transaction.objectStore('settings').put({ value: 'simple', at: Date.now() }, 'depth')
+        transaction.objectStore('settings').put({ value: 'light', at: Date.now() - 1000 }, 'theme')
+        transaction.oncomplete = () => done()
+      }
+    })
+  })
+  await page.reload()
+  await expect.poll(async () => (await kept()).depth).toBe('simple')
+  // One that was made here just before the page closed still counts.
+  expect((await kept()).theme).toBe('dark')
 })

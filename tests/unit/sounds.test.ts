@@ -1,9 +1,10 @@
-import { expect, test } from 'vitest'
+import { expect, test, vi } from 'vitest'
 import { letterGroups } from '../../app/help/letters'
 import { texts } from '../../app/lib/text'
-import { notesFor } from '../../app/sounds/beat'
+import { judgeTaps, notesFor } from '../../app/sounds/beat'
 import { inside, lineOf, meeting, wordExample } from '../../app/sounds/examples'
-import { readFinished } from '../../app/sounds/finished.svelte'
+import { CHANGED } from '../../app/lib/local'
+import { finished, readFinished } from '../../app/sounds/finished.svelte'
 import { lessons } from '../../app/sounds/lessons'
 import { syllablesOf } from '../../app/sounds/syllables'
 import { weights } from '../../tools/newtext/metre'
@@ -67,7 +68,54 @@ test('a heavy syllable lasts two beats', () => {
   expect(notesFor([{ heavy: false }, { heavy: true }, { heavy: false }], 0.5).map(({ at, seconds }) => [at, seconds])).toEqual([[0, 0.5], [0.5, 1], [1.5, 0.5]])
 })
 
+/** The moments of taps that last the given milliseconds each. */
+const tapsFor = (lengths: number[]) => lengths.map((_, i) => 1000 + lengths.slice(0, i).reduce((sum, length) => sum + length, 0))
+const verseSyllables = (n: number) => lineOf(`vsn-names-${n}`, 0).verse.lines.flatMap(({ printed }) => syllablesOf(printed))
+
+test('taps that keep the beat pass at any pace, in every verse offered, with breaths and an unsteady hand', () => {
+  for (let n = 1; n <= 107; n++) {
+    if (n === 54 || n === 92) continue
+    const syllables = verseSyllables(n)
+    expect(syllables, `verse ${n}`).toHaveLength(32)
+    // The light syllables set the pace, so there must be several to go by.
+    expect(syllables.filter(({ heavy }, i) => !heavy && i % 8 < 7).length, `verse ${n}`).toBeGreaterThanOrEqual(4)
+    for (const beat of [150, 400, 900]) {
+      const lengths = syllables.map(({ heavy }, i) => (i % 8 === 7 ? beat * 5 : beat * (heavy ? 2 : 1) * [0.9, 1.1, 1][i % 3]!))
+      expect(judgeTaps(syllables, tapsFor(lengths)), `verse ${n}`).toEqual({ verdicts: Array(32).fill(undefined), even: false })
+    }
+  }
+})
+
+test('one rushed heavy syllable and one drawn-out light one are found where they are', () => {
+  const syllables = verseSyllables(1)
+  const lengths: number[] = syllables.map(({ heavy }) => (heavy ? 600 : 300))
+  const heavy = syllables.findIndex((one, i) => one.heavy && i > 8 && i % 8 < 7)
+  const light = syllables.findIndex((one, i) => !one.heavy && i > 16 && i % 8 < 7)
+  lengths[heavy] = 330
+  lengths[light] = 650
+  const { verdicts, even } = judgeTaps(syllables, tapsFor(lengths))
+  expect(verdicts.flatMap((verdict, i) => (verdict ? [[i, verdict]] : []))).toEqual([[heavy, 'rushed'], [light, 'held']])
+  expect(even).toBe(false)
+})
+
+test('even tapping is called even, and the last syllable of a quarter is never judged', () => {
+  const syllables = verseSyllables(1)
+  const { verdicts, even } = judgeTaps(syllables, tapsFor(syllables.map(() => 300)))
+  expect(even).toBe(true)
+  expect(verdicts).toEqual(syllables.map(({ heavy }, i) => (heavy && i % 8 < 7 ? 'rushed' : undefined)))
+})
+
 test('damaged records start the course again', () => {
   expect(readFinished('["breath", 3]')).toEqual(['breath'])
   for (const text of [null, '{', '{}', 'null']) expect(readFinished(text)).toEqual([])
+})
+
+test('a finished lesson is announced, so that it can follow the learner to other devices', () => {
+  const told: string[] = []
+  const kept = new Map<string, string>()
+  vi.stubGlobal('localStorage', { getItem: (key: string) => kept.get(key) ?? null, setItem: (key: string, value: string) => kept.set(key, value) })
+  vi.stubGlobal('dispatchEvent', (event: Event) => told.push(event.type))
+  finished.add('vowels')
+  vi.unstubAllGlobals()
+  expect(told).toEqual([CHANGED])
 })

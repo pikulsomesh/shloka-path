@@ -1,173 +1,50 @@
 <script lang="ts">
-  import { onMount, tick } from 'svelte'
-  import { MediaQuery } from 'svelte/reactivity'
-  import type { Verse, Word } from '../../content/types'
-  import Choice from '../lib/Choice.svelte'
-  import DisplayButton from '../lib/DisplayButton.svelte'
-  import { stepVerse } from '../lib/keys'
-  import { textPanels } from '../lib/plugins'
-  import { holdInView } from '../lib/scroll'
-  import ScriptButton from '../lib/ScriptButton.svelte'
-  import { settings } from '../lib/settings.svelte'
-  import { findVerse, texts, verseTitle } from '../lib/text'
-  import { currentPlace, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
-  import Contents from '../reader/Contents.svelte'
+  import '../progress/buttons.css'
+  import StartReading from '../ekadashi/StartReading.svelte'
+  import { onArrival } from '../lib/local'
+  import MoreLinks from '../lib/MoreLinks.svelte'
+  import Shelf from '../lib/Shelf.svelte'
+  import { findVerse, textAt, texts, verseTitle } from '../lib/text'
+  import { KEY as PLACE, lastPlace } from '../reader/place'
   import Search from '../reader/Search.svelte'
-  import MarksKey from '../reader/MarksKey.svelte'
-  import VerseView from '../reader/VerseView.svelte'
-  import WordDetails from '../reader/WordDetails.svelte'
+  import { settings } from '../lib/settings.svelte'
+  import ReadPages from '../reader/ReadPages.svelte'
+  import ReadText from './ReadText.svelte'
 
-  /** Nothing, a verse id, or a verse id and a name number. */
+  /** Nothing for the shelf, "text" and the id of a text, a verse id, or a verse id and a name number. */
   let { rest }: { rest: string[] } = $props()
 
-  const target = $derived(findVerse(rest[0] ?? ''))
-  const text = $derived(target?.text ?? texts[0]!)
+  const chosen = $derived(textAt(rest))
 
-  let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
-
-  const views = [
-    { value: 'easy' as const, label: 'Easy to say' },
-    { value: 'printed' as const, label: 'As printed' },
-    { value: 'meaning' as const, label: 'By meaning' },
-  ]
-
-  /** Room for a second column. The same width is in the styles below. */
-  const wide = new MediaQuery('(min-width: 68rem)')
-  let side: HTMLElement
-
-  function pick(verse: Verse, line: number, words: Word[]) {
-    picked = { verse, line, words }
-    side.scrollTop = 0
-  }
-
-  let bar = $state(0)
-  let row: HTMLElement
-  /** Where the row of buttons ends while it is held at the top, below the phone's clock. */
-  const barEnd = () => bar + (parseFloat(getComputedStyle(row).top) || 0)
-  let waiting: ReturnType<typeof setTimeout> | undefined
-
-  function noteScroll() {
-    clearTimeout(waiting)
-    waiting = setTimeout(() => savePlace(currentPlace(barEnd())), 150)
-  }
-
-  /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
-  let width = window.innerWidth
-  function noteResize() {
-    if (window.innerWidth === width) return
-    width = window.innerWidth
-    const place = window.scrollY > 0 && placeInHistory()
-    if (place) returnTo({ ...place, top: Math.min(place.top, window.innerHeight / 2) })
-  }
-
-  async function changeView(view: typeof settings.view) {
-    const place = currentPlace(barEnd())
-    settings.view = view
-    await tick()
-    returnTo(place)
-  }
-
-  /** Keeps the same verse in place when a display choice changes the length of the lines. */
-  let drawn = false
-  $effect.pre(() => {
-    void [settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
-    if (!drawn) {
-      drawn = true
-      return
-    }
-    const place = currentPlace(barEnd())
-    tick().then(() => requestAnimationFrame(() => returnTo(place)))
-  })
-
-  onMount(() => {
-    // An address with a verse opens there, unless the learner had already moved on from it.
-    const place = placeInHistory() ?? (target ? null : lastPlace())
-    if (place) tick().then(() => returnTo(place))
-    return () => clearTimeout(waiting)
-  })
-
+  let place = $state.raw(lastPlace()?.id)
   $effect(() => {
-    if (!target || placeInHistory()) return
-    const { verse } = target
-    const name = Number(rest[1])
-    tick().then(() => {
-      const article = document.getElementById(verse.id)
-      if (article) void holdInView(article)
-    })
-    const line = verse.lines.findIndex(({ words }) => words.some((word) => word.name === name))
-    if (line >= 0) pick(verse, line, verse.lines[line]!.words.filter((word) => word.name === name))
+    void rest
+    place = lastPlace()?.id
   })
+  $effect(() => onArrival([PLACE], () => (place = lastPlace()?.id)))
+  const last = $derived(findVerse(place ?? ''))
+  const where = $derived(last && verseTitle(last.verse, last.text.sections.find(({ id }) => id === last.verse.section)!))
 </script>
 
-<svelte:window onscroll={noteScroll} onresize={noteResize} onkeydown={stepVerse} />
-
-<div class="columns">
-<div>
-<h1>{text.title}</h1>
-<p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
-{#if text.id === 'vsn'}<p class="start"><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
-{#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
-
-</div>
-
-<!-- Above the text on a narrow screen. Beside it on a wide one, where it stays in view. -->
-<div class="side" bind:this={side}>
+{#if chosen && settings.pages === 'scroll'}
+  <ReadText {rest} />
+{:else if chosen}
+  <ReadPages {rest} text={chosen} />
+{:else}
+  <h1>Read</h1>
+  <p>
+    {#if last}
+      <a class="progress-button main" href="#/read/{last.verse.id}">Continue: {last.text.title}, {where}</a>
+    {:else}
+      <a class="progress-button main" href="#/read/text/{texts[0]!.id}">Start reading: {texts[0]!.title}</a>
+    {/if}
+  </p>
+  <p class="reading"><StartReading outlined /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>
   <Search />
-  {#if picked}
-    {#key [picked, wide.current]}<WordDetails {...picked} beside={wide.current} onclose={() => (picked = null)} />{/key}
-  {/if}
-  {#if !picked || !wide.current}<Contents {text} beside={wide.current} />{/if}
-</div>
-
-<div class="text">
-{#if settings.view === 'easy'}<MarksKey />{/if}
-
-<div class="views" bind:this={row} bind:offsetHeight={bar}>
-  <div class="row">
-    <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
-    <span class="tools">
-      <ScriptButton />
-      <DisplayButton />
-    </span>
-  </div>
-</div>
-
-<div style:--bar="{bar}px">
-
-{#each text.sections as section (section.id)}
-  {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
-  {#each section.verses as verse (verse.id)}
-    <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => pick(verse, line, words)} />
-  {/each}
-{/each}
-</div>
-</div>
-</div>
+  <MoreLinks on="read" title="More to read" brief />
+  <Shelf href={({ id }) => `#/read/text/${id}`}><a class="go" href="#/my-verses">Read your own verse</a></Shelf>
+{/if}
 
 <style>
-  .review { color: var(--muted); }
-  h2 { margin-bottom: 0.75rem; }
-  .views { position: sticky; top: var(--above); z-index: 1; margin: 1rem 0 0; padding: 0.5rem 0; background: var(--paper); }
-  .row { display: flex; align-items: center; justify-content: space-between; }
-  /* The three choices and the button share one row, down to a small phone with wide letters. */
-  .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
-  /* The outer screen of a folding phone. */
-  @media (max-width: 21.5rem) {
-    .row { margin: 0 -0.5rem; }
-    .row :global(.options span) { padding: 0 0.2rem; font-size: 0.7rem; }
-    .tools :global(button) { min-width: 2rem; }
-  }
-  .tools { display: flex; flex: none; }
-  .tools :global(.script) { min-width: 2.25rem; }
-  @media (min-width: 68rem) {
-    .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }
-    .text { grid-area: 2 / 1; min-width: 0; }
-    /* Room at the edges for the rings around what has the focus, and below for the bar that shows what is playing. */
-    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: var(--above); align-self: start; max-height: calc(100dvh - var(--above)); margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
-    .side :global(search) { margin-top: 0.5rem; }
-  }
-  @media print {
-    .side, .views, .review, .start { display: none; }
-    .columns { display: block; }
-  }
+  .reading { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; line-height: 2.75rem; }
 </style>

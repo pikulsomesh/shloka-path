@@ -9,6 +9,7 @@
   import { progress } from '../progress/progress.svelte'
   import { levelOf, titleOf } from '../progress/verses'
   import VerseText from '../progress/VerseText.svelte'
+  import { joinAfter } from './joins'
   import { nextToLearn, toSayAgain } from './next'
   import Recall from './Recall.svelte'
 
@@ -48,6 +49,7 @@
     {#if next}<a class="progress-button main" href="#/by-heart/{next.id}">{again ? 'Say again' : 'Next'}: {titleOf(next)}</a>{/if}
     <button type="button" class="progress-button" onclick={repeat}>Say it once more</button>
   </div>
+  {#if joinAfter(verse.id)}<p><a href="#/what-next/{verse.id}">What comes next after this verse?</a></p>{/if}
 {:else}
   <Recall {verse} {whole} {save}>
     {#snippet whileWhole()}

@@ -17,3 +17,5 @@ dist-sync/
 # Saved by hand or by the speech page workflow. Never published.
 speech-model-cache/
 __pycache__/
+# Made from content/books by tools/books/pack.ts.
+app/books/packed/

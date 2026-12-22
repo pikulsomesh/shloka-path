@@ -1,21 +1,23 @@
 <script lang="ts">
   import './buttons.css'
   import { welcome } from '../help/welcome.svelte'
+  import { isKnown } from './format'
   import { lastExport, needsBackup, progress } from './progress.svelte'
+  import { t } from '../lib/labels'
 
-  const days = (count: number) => (count === 1 ? '1 day' : `${count} days`)
+  const days = (count: number) => (count === 1 ? t('1 day') : t`${count} days`)
 
   const remind = $derived(progress.state === 'ready' && needsBackup(progress.saved.events, lastExport()))
   const rest = $derived.by(() => {
     const { days: count, restDaysLeft: left, practisedToday } = progress.streak
     if (count === 0) return ''
-    if (left === 0) return practisedToday ? 'Practise tomorrow to keep it going.' : 'Practise today to keep it going.'
-    return `You can rest for ${days(left)} and keep it.`
+    if (left === 0) return practisedToday ? t('Practise tomorrow to keep it going.') : t('Practise today to keep it going.')
+    return t`You can rest for ${days(left)} and keep it.`
   })
 
   // Someone who has practised, here or on a synced device, needs no welcome.
   $effect(() => {
-    if (progress.saved.events.length > 0 && welcome.open) welcome.close()
+    if (progress.saved.events.some(isKnown) && welcome.open) welcome.close()
   })
 </script>
 

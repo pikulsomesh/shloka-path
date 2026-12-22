@@ -1,8 +1,10 @@
+import { carryNow } from '../carry/carry'
 import { FormatError } from '../progress/format'
 import { progress } from '../progress/progress.svelte'
 import { syncEnabled } from './config'
 import { AccountGone, join, newMemory, NewerVersion, sameProgress, sync, type Memory, type Store } from './engine'
 import type * as Firebase from './firebase'
+import { t } from '../lib/labels'
 
 /** About this device only. `uid` stays after signing out, to notice a different account next time. */
 interface Remembered {
@@ -21,6 +23,8 @@ const KEY = 'shloka-path-sync'
 const SOON = 2_000
 const RETRY = 60_000
 const REGULARLY = 5 * 60_000
+/** Someone who comes back to a page after this long may have used another device in between. */
+const AWAY = 30_000
 
 function remembered(): Remembered | undefined {
   try {
@@ -42,15 +46,15 @@ function remember(value: Remembered): void {
 const codeOf = (error: unknown) => (error as { code?: string } | null)?.code ?? ''
 
 function explain(error: unknown): string {
-  if (error instanceof NewerVersion) return 'Your synced progress was saved by a newer version of the app. Reload the app to go on syncing.'
-  if (error instanceof FormatError) return 'Your synced progress could not be read, so nothing was changed on this device.'
-  if (error instanceof JoinFailed) return 'Sync could not start. Your progress is saved on this device. Check the connection, then sign in again.'
+  if (error instanceof NewerVersion) return t('Your synced progress was saved by a newer version of the app. Reload the app to go on syncing.')
+  if (error instanceof FormatError) return t('Your synced progress could not be read, so nothing was changed on this device.')
+  if (error instanceof JoinFailed) return t('Sync could not start. Your progress is saved on this device. Check the connection, then sign in again.')
   const code = codeOf(error)
-  if (code === 'permission-denied') return 'Your account refused the change. Check that the date and time on this device are right. The app will try again.'
-  if (!navigator.onLine || code.includes('network') || code === 'unavailable') return 'No connection. Your progress is saved on this device and will sync later.'
-  if (code === 'auth/popup-blocked') return 'The browser blocked Google’s window. Allow pop-ups for this site, then try again.'
-  if (code === 'resource-exhausted') return 'Syncing has reached its free limit for today. Your progress is saved on this device and will sync later.'
-  return 'Syncing did not work this time. Your progress is saved on this device, and the app will try again.'
+  if (code === 'permission-denied') return t('Your account refused the change. Check that the date and time on this device are right. The app will try again.')
+  if (!navigator.onLine || code.includes('network') || code === 'unavailable') return t('No connection. Your progress is saved on this device and will sync later.')
+  if (code === 'auth/popup-blocked') return t('The browser blocked Google’s window. Allow pop-ups for this site, then try again.')
+  if (code === 'resource-exhausted') return t('Syncing has reached its free limit for today. Your progress is saved on this device and will sync later.')
+  return t('Syncing did not work this time. Your progress is saved on this device, and the app will try again.')
 }
 
 /** Signing in worked, but the first sync did not. */
@@ -71,6 +75,12 @@ class Sync {
   syncedAt = $state(0)
   message = $state('')
 
+  /** Signed in, or signed in last time and still finding out. */
+  get signedIn(): boolean {
+    return this.state === 'on' || this.state === 'deleting' || (this.#expected && (this.state === 'off' || this.state === 'loading'))
+  }
+
+  readonly #expected = remembered()?.signedIn ?? false
   #firebase: typeof Firebase | undefined
   #user: Firebase.User | undefined
   #running: Promise<void> | undefined
@@ -83,26 +93,42 @@ class Sync {
     if (syncEnabled && remembered()?.signedIn) void this.prepare()
   }
 
-  /** Loads the sign-in code first, because a phone only opens Google's window straight after a tap. */
+  /**
+   * One tap to Google's window. The sign-in code is loaded first, and a browser that no longer counts the window as
+   * coming from the tap refuses it. The learner then taps once more, with everything ready.
+   */
+  async connect(): Promise<void> {
+    if (this.#canSignIn()) return this.signIn()
+    await this.prepare()
+    if (this.#canSignIn()) await this.signIn(t('Tap “Sign in with Google” once more to open Google’s window.'))
+  }
+
+  #canSignIn = () => this.state === 'ready'
+
+  /** Loads the sign-in code, and finds out who signed in earlier. */
   async prepare(): Promise<void> {
     if (this.state !== 'off') return
     this.state = 'loading'
     this.message = ''
     try {
       await progress.open()
-      if (!progress.store) throw new Error('This browser does not save progress.')
+      if (!progress.store) throw new Error(t('This browser does not save progress.'))
       const firebase = await import('./firebase')
       this.#firebase = firebase
       progress.store.subscribe(() => void this.#localChange())
       addEventListener('online', () => this.#soon(0))
       document.addEventListener('visibilitychange', () => this.#soon(0))
+      this.#watchReturn()
       setInterval(() => { if (document.visibilityState === 'visible') this.#soon(0) }, REGULARLY)
-      firebase.watchUser((user) => this.#restore(user))
+      await new Promise<void>((known) => firebase.watchUser((user) => {
+        this.#restore(user)
+        known()
+      }))
     } catch {
       this.state = 'off'
       this.message = progress.store
-        ? 'Sync could not be loaded. Check the connection, then try again.'
-        : 'This browser is not letting the app save, so there is nothing to sync.'
+        ? t('Sync could not be loaded. Check the connection, then try again.')
+        : t('This browser is not letting the app save, so there is nothing to sync.')
       if (remembered()?.signedIn) addEventListener('online', () => void this.prepare(), { once: true })
     }
   }
@@ -127,13 +153,14 @@ class Sync {
   }
 
   /** Google's window can be opened again at any time, because some phones never report that it was closed. */
-  async signIn(): Promise<void> {
+  async signIn(blocked?: string): Promise<void> {
     this.message = ''
     let user: Firebase.User
     try {
       user = await this.#firebase!.signIn()
     } catch (error) {
-      if (!cancelled(error)) this.message = explain(error)
+      if (blocked && codeOf(error) === 'auth/popup-blocked') this.message = blocked
+      else if (!cancelled(error)) this.message = explain(error)
       return
     }
     await this.#attempt(async () => {
@@ -173,10 +200,17 @@ class Sync {
     await this.#attempt(async () => {
       clearTimeout(this.#timer)
       // Sends the last changes if that is quick. Otherwise they stay here for the next time.
-      if (this.state === 'on') await Promise.race([this.#run(), new Promise((done) => setTimeout(done, 5_000))])
+      if (this.state === 'on') await Promise.race([this.#sendLast(), new Promise((done) => setTimeout(done, 5_000))])
       this.#stop('')
       await this.#firebase!.leave()
     })
+  }
+
+  /** A place that has only just moved is not in the saved progress yet, and a sync that is already running may have missed it. */
+  async #sendLast() {
+    await carryNow()
+    await this.#running
+    await this.#run()
   }
 
   async deleteAccount(): Promise<void> {
@@ -196,11 +230,25 @@ class Sync {
       await this.#firebase!.openCloud(user.uid).deleteEverything()
       await this.#firebase!.deleteSignIn(user)
       remember({ uid: user.uid, signedIn: false, joined: false })
-      this.#stop('Your account and your synced progress were deleted. Your progress is still on this device.')
-    }, 'Your account is not fully deleted yet. Check the connection, then try again.')
+      this.#stop(t('Your account and your synced progress were deleted. Your progress is still on this device.'))
+    }, t('Your account is not fully deleted yet. Check the connection, then try again.'))
   }
 
-  syncNow = () => this.#soon(0)
+  syncNow = async () => {
+    await carryNow()
+    this.#soon(0)
+  }
+
+  /** On a computer the page can stay in view while the learner is on their phone, so coming back shows only as a touch. */
+  #watchReturn() {
+    let last = Date.now()
+    const active = () => {
+      const now = Date.now()
+      if (now - last > AWAY) this.#soon(0)
+      last = now
+    }
+    for (const type of ['pointermove', 'pointerdown', 'keydown', 'wheel', 'focus']) addEventListener(type, active, { passive: true })
+  }
 
   #stop(message: string) {
     clearTimeout(this.#timer)
@@ -234,7 +282,12 @@ class Sync {
   async #localChange() {
     if (this.state !== 'on') return
     const saved = await progress.store!.read()
-    if (!this.#lastSaved || !sameProgress(saved, this.#lastSaved)) this.#soon(SOON)
+    if (!this.#lastSaved || !sameProgress(saved, this.#lastSaved)) this.#soon(this.#wait)
+  }
+
+  /** A page that is out of sight may be stopped at any moment. */
+  get #wait() {
+    return document.visibilityState === 'hidden' ? 0 : SOON
   }
 
   #soon(wait: number) {
@@ -251,7 +304,7 @@ class Sync {
     }
     return (this.#running = this.#syncOnce().finally(() => {
       this.#running = undefined
-      if (this.#again) this.#soon(SOON)
+      if (this.#again) this.#soon(this.#wait)
       this.#again = false
     }))
   }
@@ -272,6 +325,8 @@ class Sync {
       update: async (change) => { check(); return saved.update(change) },
     }
     try {
+      // Google's code would try again for a long time before it says so.
+      if (navigator.onLine === false) throw new Error('No connection.')
       const memory = await sync(store, this.#firebase!.openCloud(user.uid), check().memory ?? newMemory())
       check()
       await this.#finished(user.uid, memory)
@@ -279,7 +334,7 @@ class Sync {
       if (this.#user !== user) return
       if (error instanceof Switched) return this.#stop(SIGNED_OUT)
       if (error instanceof AccountGone) {
-        this.#stop('This account was deleted. Your progress is still on this device.')
+        this.#stop(t('This account was deleted. Your progress is still on this device.'))
         await this.#firebase!.leave()
         return
       }

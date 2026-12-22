@@ -1,3 +1,4 @@
+import { noteChange } from '../lib/local'
 import { holdInView } from '../lib/scroll'
 
 /** Where the learner is: the verse at the top of the screen, and how far down the screen it starts. */
@@ -24,7 +25,10 @@ export function returnTo(place: Place | null): void {
   if (article) void holdInView(article, place.top)
 }
 
-const KEY = 'shloka-path-reading-place'
+/** Pixels. Room for the row of choices above the text. */
+const BELOW_BAR = 80
+
+export const KEY = 'shloka-path-reading-place'
 
 const isPlace = (value: unknown): value is Place =>
   typeof (value as Place | null)?.id === 'string' && typeof (value as Place).top === 'number'
@@ -33,10 +37,17 @@ const isPlace = (value: unknown): value is Place =>
 export function savePlace(place: Place | null): void {
   history.replaceState({ ...history.state, place }, '')
   try {
+    const before = lastPlace()?.id
     localStorage.setItem(KEY, JSON.stringify(place))
+    if (place?.id !== before) noteChange()
   } catch {
     // Storage is blocked. Back still works.
   }
+}
+
+/** Keeps a verse reached on another device. How far down the screen it was there means nothing here. */
+export function keepPlace(id: string | null): void {
+  localStorage.setItem(KEY, JSON.stringify(id && { id, top: BELOW_BAR }))
 }
 
 export function placeInHistory(): Place | null {
@@ -52,3 +63,31 @@ export function lastPlace(): Place | null {
     return null
   }
 }
+
+const IN_TEXTS = 'shloka-path-text-places'
+
+function placesInTexts(): Record<string, unknown> {
+  try {
+    return (JSON.parse(localStorage.getItem(IN_TEXTS) ?? '{}') as Record<string, unknown> | null) ?? {}
+  } catch {
+    return {} // Storage is blocked or damaged.
+  }
+}
+
+/** The verse where each text was left on this device, so that every book opens at its own page. */
+export function placeIn(text: string): string | undefined {
+  const id = placesInTexts()[text]
+  return typeof id === 'string' ? id : undefined
+}
+
+export function keepPlaceIn(text: string, verse: string): void {
+  if (placeIn(text) === verse) return
+  try {
+    localStorage.setItem(IN_TEXTS, JSON.stringify({ ...placesInTexts(), [text]: verse }))
+  } catch {
+    // Storage is blocked. The book then opens at its start next time.
+  }
+}
+
+/** A place for a page that shows whole verses, which starts at the top of the screen. */
+export const placeAt = (id: string): Place => ({ id, top: BELOW_BAR })

@@ -1,3 +1,4 @@
+import { noteChange } from '../lib/local'
 import type { PlayList } from './lists'
 import type { PlayerOptions } from './player.svelte'
 import type { PauseMode } from './sound'
@@ -21,6 +22,10 @@ export interface Preferences extends PlayerOptions {
   lesson: PlayerOptions
   /** Whether to list the meanings of the verse being heard. */
   meanings: boolean
+  /** Whether a drone sounds under the chanting. */
+  drone: boolean
+  /** Whether the device reads the meaning aloud after each verse. */
+  spoken: boolean
 }
 
 export const speeds = [0.6, 0.75, 0.9, 1, 1.2]
@@ -31,9 +36,9 @@ export const pauses: { value: PauseMode; label: string }[] = [
   { value: 'shloka', label: 'After each verse' },
 ]
 
-const KEY = 'shloka-path.player'
+export const KEY = 'shloka-path.player'
 export const plain: PlayerOptions = { speed: 1, repeats: 1, pause: 'none', loop: false }
-const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, ...plain }
+const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, drone: false, spoken: false, ...plain }
 
 /** On a tablet or laptop the meanings have a place of their own, so they are shown until someone turns them off. */
 const hasRoom = () => typeof matchMedia === 'function' && matchMedia('(min-width: 46rem) and (min-height: 30rem)').matches
@@ -44,7 +49,7 @@ export const sleepTimes = [0, 15, 30, 45, 60]
 const oneOf = <T>(allowed: readonly T[], value: unknown, fallback: T): T =>
   allowed.includes(value as T) ? (value as T) : fallback
 
-const placesIn = (value: unknown): Record<string, string> =>
+export const placesIn = (value: unknown): Record<string, string> =>
   value && typeof value === 'object'
     ? Object.fromEntries(Object.entries(value).filter((entry): entry is [string, string] => typeof entry[1] === 'string'))
     : {}
@@ -61,7 +66,7 @@ function optionsIn(value: unknown): PlayerOptions {
   }
 }
 
-const listsIn = (value: unknown): PlayList[] =>
+export const listsIn = (value: unknown): PlayList[] =>
   (Array.isArray(value) ? value : []).flatMap((list) => {
     if (!isObject(list) || typeof list.id !== 'string' || typeof list.name !== 'string' || !Array.isArray(list.parts)) return []
     const parts = list.parts.flatMap((part) =>
@@ -85,6 +90,8 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
     to: typeof saved.to === 'string' ? saved.to : '',
     places: placesIn(saved.places),
     meanings: typeof saved.meanings === 'boolean' ? saved.meanings : hasRoom(),
+    drone: saved.drone === true,
+    spoken: saved.spoken === true,
     list: typeof saved.list === 'string' ? saved.list : '',
     lists: listsIn(saved.lists),
     lesson: optionsIn(saved.lesson),
@@ -95,6 +102,7 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
 export function savePreferences(preferences: Preferences): void {
   try {
     localStorage.setItem(KEY, JSON.stringify(preferences))
+    noteChange()
   } catch {
     // The choices still work until the page is closed.
   }

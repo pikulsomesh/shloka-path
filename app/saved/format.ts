@@ -1,4 +1,7 @@
 import { FormatError } from '../progress/format'
+import { t } from '../lib/labels'
+
+export const KEY = 'shloka-path-saved'
 
 /** A favourite, a private note, or both. */
 export interface Kept {
@@ -50,7 +53,7 @@ export function readKept(saved: string | null): AllKept {
 export function keptInFile(file: unknown): AllKept {
   const all = isObject(file) ? file.kept : undefined
   if (all === undefined) return {}
-  if (!isObject(all) || !Object.values(all).every(isKept)) throw new FormatError('This progress file is damaged.')
+  if (!isObject(all) || !Object.values(all).every(isKept)) throw new FormatError(t('This progress file is damaged.'))
   return all as AllKept
 }
 

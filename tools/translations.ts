@@ -5,6 +5,7 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { fingerprint } from '../app/meanings/fingerprint.ts'
+import type { StoryFile } from '../app/stories/stories.ts'
 import type { Meanings, Name, Part, Translations } from '../content/types.ts'
 
 export interface English { text: string; kind: 'verses' | 'names' | 'words'; key: string; field: string; sanskrit: string; english: string }
@@ -14,10 +15,12 @@ const readIf = <T>(path: string, other: T): T => (existsSync(path) ? read<T>(pat
 
 /** Every English meaning and explanation of a text, in reading order. */
 export function englishOf(text: string): English[] {
+  if (text === 'stories') return englishOfStories()
   const folder = `content/texts/${text}`
   const found: English[] = []
   const words = new Set<string>()
   const extra = readIf<Meanings>(`content/meanings/en/${text}.json`, { verses: {} })
+  const simple = readIf<{ verses: Record<string, string> }>(`content/simple/${text}.json`, { verses: {} }).verses
   const add = (kind: English['kind'], key: string, field: string, sanskrit: string, english?: string) => {
     if (english) found.push({ text, kind, key, field, sanskrit, english })
   }
@@ -34,6 +37,7 @@ export function englishOf(text: string): English[] {
   for (const file of readdirSync(folder).filter((name) => name !== 'text.json' && !name.endsWith('.data.json')).sort()) {
     for (const verse of read<Part>(`${folder}/${file}`).verses) {
       addAll('verses', verse.id, verse.lines.map((line) => line.printed).join(' / '), verse.meaning)
+      add('verses', verse.id, 'simple', verse.lines.map((line) => line.printed).join(' / '), simple[verse.id])
       for (const { name, form, meaning } of verse.lines.flatMap((line) => line.words)) {
         const key = `${form} | ${meaning}`
         if (name || !meaning || words.has(key)) continue
@@ -45,6 +49,14 @@ export function englishOf(text: string): English[] {
   return found
 }
 
+/** The stories are kept like the verses of a text, with a line for each title, paragraph and note. */
+function englishOfStories(): English[] {
+  const { stories } = read<StoryFile>('content/stories/vsn.json')
+  return stories.flatMap(({ id, title, text, note }) =>
+    [['title', title], ...text.map((paragraph, i) => [i + 1, paragraph]), ...(note ? [['note', note]] : [])].map(([part, english]) => (
+      { text: 'stories', kind: 'verses' as const, key: `${id}-${part}`, field: 'meaning', sanskrit: '', english: String(english) })))
+}
+
 export const translationOf = (all: Translations, { kind, key, field, english }: English): string | undefined => {
   if (kind === 'words') return all.words[key]
   const entry = all[kind][key]
@@ -52,7 +64,8 @@ export const translationOf = (all: Translations, { kind, key, field, english }: 
   return entry?.of[name] === fingerprint(english) ? entry[name] : undefined
 }
 
-export const textIds = (): string[] => readdirSync('content/texts')
+/** The texts, and the stories behind the names. */
+export const textIds = (): string[] => [...readdirSync('content/texts'), 'stories']
 const pathOf = (language: string, text: string) => `content/meanings/${language}/${text}.json`
 export const translationsOf = (language: string, text: string): Translations =>
   readIf(pathOf(language, text), { verses: {}, names: {}, words: {} })

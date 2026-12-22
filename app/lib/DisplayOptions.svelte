@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LanguageChoice from '../meanings/LanguageChoice.svelte'
   import Choice from './Choice.svelte'
   import ScriptChoice from './ScriptChoice.svelte'
   import { displayPanels } from './plugins'
@@ -6,6 +7,8 @@
 </script>
 
 <div class="list">
+  <!-- First, so that somebody who does not read English finds it. -->
+  <LanguageChoice />
   <Choice
     label="Verse size"
     bind:value={settings.size}
@@ -31,12 +34,12 @@
   />
   {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}
   <Choice
-    label="Colours"
+    label="Light or dark"
     bind:value={settings.theme}
     options={[
       { value: 'auto', label: 'Same as device' },
-      { value: 'light', label: 'Day' },
-      { value: 'dark', label: 'Night' },
+      { value: 'light', label: 'Light' },
+      { value: 'dark', label: 'Dark' },
     ]}
   />
 </div>

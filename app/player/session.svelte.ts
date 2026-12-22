@@ -1,9 +1,13 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
+import { Drone } from './drone'
+import { canSpeak, Teller } from './speak'
 import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
-import { loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
+import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
 import { playingSeconds } from './sound'
-import { catalog, firstVerse } from './source'
+import { voices } from '../voice/voices.svelte'
+import { catalog, firstVerse, inChosenVoice } from './source'
+import { t } from '../lib/labels'
 
 const { items } = catalog
 /** The texts that can be played whole, in reading order. */
@@ -22,14 +26,27 @@ class Session {
   sleep = $state(0)
 
   /** Whose playlist is in the player. A lesson has its own way of playing. */
-  private owner: 'listen' | 'lesson' = 'listen'
+  private owner: 'listen' | 'lesson' | 'book' = 'listen'
+  private drone: Drone | undefined
+  private voice: Teller | undefined
 
   constructor() {
     this.player.configure(this.how)
+    // Another tab or another device changed the lists or the places, or everything was deleted.
+    addEventListener('storage', ({ key }) => {
+      if (key !== KEY && key !== null) return
+      const { lists, places } = loadPreferences()
+      this.preferences = this.repair({ ...this.preferences, lists, places })
+    })
   }
 
   // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.
   get chosen(): PlayerItem[] {
+    const verses = this.chosenVerses
+    return voices.chosen ? verses.map(inChosenVoice) : verses
+  }
+
+  private get chosenVerses(): PlayerItem[] {
     const { kind, text, from, to } = this.preferences
     if (kind === 'list') return this.list ? listItems(items, this.list) : []
     return kind === 'whole' ? items.filter((item) => item.verse.text.id === text) : between(items, from, to)
@@ -70,6 +87,8 @@ class Session {
 
   /** Seconds left to hear from there. */
   get length(): number | undefined {
+    // Nobody can say how long the device's voice takes.
+    if (this.preferences.spoken) return undefined
     return playingSeconds(this.playable.slice(this.place), this.how)
   }
 
@@ -78,6 +97,9 @@ class Session {
     const asleepAt = this.player.active ? this.player.sleepAt : undefined
     this.owner = 'listen'
     this.player.configure(this.how)
+    this.player.accompany(this.company)
+    this.player.readMeanings(this.teller)
+    this.teller?.prepare()
     this.player.start(this.playable, from, kind === 'whole' ? (item) => this.remember(text, item) : undefined)
     this.player.sleepAfter(this.sleep)
     // Starting a verse again must not give the timer a new full length.
@@ -88,7 +110,19 @@ class Session {
   startLesson(item: PlayerItem): void {
     this.owner = 'lesson'
     this.player.configure(this.preferences.lesson)
+    this.player.accompany(undefined)
+    this.player.readMeanings(undefined)
     this.player.start([item])
+  }
+
+  /** Plays part of a long book, at the speed and with the pauses chosen in Listen. It leaves what was chosen there alone. */
+  startChapter(chapter: PlayerItem[], from: number): void {
+    const { speed, repeats, pause } = this.preferences
+    this.owner = 'book'
+    this.player.configure({ speed, repeats, pause, loop: false })
+    this.player.accompany(undefined)
+    this.player.readMeanings(undefined)
+    this.player.start(chapter, from)
   }
 
   /** Plays a whole text, whatever was chosen before. Without an id it is the first text. */
@@ -103,8 +137,36 @@ class Session {
     if (this.player.active) this.player.sleepAfter(minutes)
   }
 
+  /** Whose voice plays. What is playing stops, because it is in another voice. */
+  chooseVoice(id: string): void {
+    this.player.stop()
+    voices.choose(id)
+  }
+
   showMeanings(meanings: boolean): void {
     this.save({ ...this.preferences, meanings })
+  }
+
+  private get company(): Drone | undefined {
+    return this.preferences.drone ? (this.drone ??= new Drone()) : undefined
+  }
+
+  /** The drone starts and stops at once. Must be called from a tap. */
+  useDrone(drone: boolean): void {
+    this.save({ ...this.preferences, drone })
+    if (this.owner === 'listen') this.player.accompany(this.company)
+  }
+
+  private get teller(): Teller | undefined {
+    return this.preferences.spoken && canSpeak() ? (this.voice ??= new Teller()) : undefined
+  }
+
+  /** Meanings are read from the next verse on. Must be called from a tap. */
+  speakMeanings(spoken: boolean): void {
+    this.save({ ...this.preferences, spoken })
+    if (this.owner !== 'listen') return
+    this.player.readMeanings(this.teller)
+    if (this.player.active) this.teller?.prepare()
   }
 
   chooseText(text: string): void {
@@ -144,7 +206,7 @@ class Session {
   /** Makes an empty list and chooses it. */
   newList(): void {
     const { lists } = this.preferences
-    const list: PlayList = { id: `own-${Date.now()}`, name: `My list ${lists.length + 1}`, parts: [], how: plain }
+    const list: PlayList = { id: `own-${Date.now()}`, name: t`My list ${lists.length + 1}`, parts: [], how: plain }
     this.player.stop()
     this.save({ ...this.preferences, kind: 'list', list: list.id, lists: [...lists, list] })
   }

@@ -11,7 +11,7 @@ export interface ReviewState {
   due: Day | null
 }
 
-const stateAt = (stage: number, from: Day): ReviewState => {
+export const stateAt = (stage: number, from: Day): ReviewState => {
   const wait = intervals[stage]
   return { stage, due: wait === undefined ? null : addDays(from, wait) }
 }
@@ -53,6 +53,19 @@ export function verseStates(events: readonly SavedEvent[]): Map<string, ReviewSt
   return states
 }
 
+/**
+ * Replays the history to find where each join between two verses stands, by the verse that ends. Every try counts, also
+ * a first one that was missed: that join is weak and comes back the next day. One that was easy at once waits longer.
+ */
+export function joinStates(events: readonly SavedEvent[]): Map<string, ReviewState> {
+  const states = new Map<string, ReviewState>()
+  for (const event of inOrder(events)) {
+    if (event.kind !== 'join') continue
+    states.set(event.after, afterTry(states.get(event.after) ?? { stage: 0, due: event.day }, event.rating, event.day))
+  }
+  return states
+}
+
 function dueFirst(states: ReadonlyMap<string, ReviewState>, today: Day): string[] {
   const due: { key: string; day: Day }[] = []
   for (const [key, state] of states) if (state.due !== null && state.due <= today) due.push({ key, day: state.due })
@@ -64,3 +77,6 @@ export const dueWords = (events: readonly SavedEvent[], today: Day): WordKey[] =
 
 /** Verses to recite from memory again today, longest overdue first. */
 export const dueVerses = (events: readonly SavedEvent[], today: Day): string[] => dueFirst(verseStates(events), today)
+
+/** Joins to practise again today, longest overdue first. */
+export const dueJoins = (events: readonly SavedEvent[], today: Day): string[] => dueFirst(joinStates(events), today)

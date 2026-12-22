@@ -12,6 +12,13 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons into Hindi and Odia. No reader
+  of those languages has checked them yet.
+</p>
+<p>
+  Claude also wrote the simple meanings and retold the stories behind the names. The stories follow H. H. Wilson’s Viṣṇu Purāṇa
+  (1840), K. M. Ganguli’s Mahābhārata (1883–1896), R. T. H. Griffith’s Rāmāyaṇa (1870–1874) and the Bhāgavata Purāṇa. Each one
+  names its chapter.
 </p>
 <p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in
@@ -27,14 +34,29 @@
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
 <p>
-  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is
-  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
-  yet.
+  The Sanskrit of the Bhagavad Gītā comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is in the public
+  domain. The word breaks of sixteen chapters were worked out with the help of the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app by Claude and have not been checked by a person yet.
 </p>
 <p>
   The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
   five public copies, among them the Tirumala temple's worship book, V. Sadagopan's copy and
   <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>. The English meanings were written for this app.
+</p>
+<p>
+  The Veṅkaṭeśa Stotram, Prapatti and Maṅgalāśāsanam, the Acyutāṣṭakam and the Madhurāṣṭakam are from Sanskrit Wikisource,
+  shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling and
+  compared the wording with other public copies. No openly licensed copy of the Jagannāthāṣṭakam was found, so its
+  traditional wording was settled by comparing six public copies.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
+</p>
+<p>
+  The Lalitā Sahasranāma is from
+  <a href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
+  there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared
+  under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected the spelling, restored
+  damaged words, and added the word breaks and meanings.
 </p>
 <p>
   The Padma Purāṇa chapter is from
@@ -78,7 +100,7 @@
   <a href="#/settings">Settings</a>.
 </p>
 <p>
-  With sync on, you sign in with Google, and your practice history and settings are also kept in this app’s Google Firebase
+  With sync on, you sign in with Google, and your practice history, favourites, playlists, reading places and settings are also kept in this app’s Google Firebase
   project. Other learners can’t open them. The person who runs the app could, because they manage that project. Your email
   address is kept by the sign-in service and is not copied into your progress. Deleting your account in Settings removes
   all of it.
