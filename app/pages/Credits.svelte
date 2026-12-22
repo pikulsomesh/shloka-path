@@ -80,6 +80,12 @@
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
 </p>
 <p>
+  The complete Śrīmad Bhāgavatam was typed by the volunteers of
+  <a class="within" href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
   The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
   the volunteers of <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
