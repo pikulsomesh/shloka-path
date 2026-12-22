@@ -24,6 +24,7 @@
   import { hasTones } from '../lib/tones'
   import { writeLine } from './write'
   import { chapterName, kindName } from './names'
+  import { sayAbout, sayName, sayNote } from './words'
   import { languageName } from '../lib/text-language'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
@@ -136,14 +137,14 @@
       {#if blocks?.some(({ language }) => language === 'sa')}This is in {languageName(bookLanguage)}, except the verses marked “in Sanskrit”.{:else}This is in {languageName(bookLanguage)}.{/if}
     </p>
   {/if}
-  {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
-  {#if detailedAt(entry)}<p><a class="go" href={detailedAt(entry)}>Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
-  {#if here?.part.note}<p class="part">{here.part.note}</p>{/if}
-  {#if entry.note}<p class="note">{entry.note}</p>{/if}
+  {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : undefined}>{sayName(entry.title)}</p>{/if}
+  {#if detailedAt(entry)}<p><a class="go" href={detailedAt(entry)}>Read {t(entry.detailedPart ?? 'this chapter')} with word breaks and meanings</a></p>{/if}
+  {#if here?.part.note}<p class="part">{sayNote(here.part.note)}</p>{/if}
+  {#if entry.note}<p class="note">{sayNote(entry.note)}</p>{/if}
   {#if divided}
     <p class="note">
       {#if divided < verseLines}{divided} of the {verseLines} lines here have word breaks.{:else}Every line here has word breaks.{/if}
-      {index?.breaks}
+      {sayAbout(index?.breaks ?? '')}
       <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     </p>
   {/if}
@@ -162,8 +163,8 @@
     {const sanskrit = $derived(language === 'sa')}
     <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
       {#if isSong(block.kind)}
-        {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
-      {:else if block.kind}<p class="speaker" lang="en">{#if sanskrit && bookLanguage !== 'sa'}{kindName(block.kind)}, in Sanskrit{:else}{kindName(block.kind)}{/if}</p>{/if}
+        {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{sayName(block.kind!)}</h2>{/if}
+      {:else if block.kind}<p class="speaker">{#if sanskrit && bookLanguage !== 'sa'}{kindName(block.kind)}, in Sanskrit{:else}{kindName(block.kind)}{/if}</p>{/if}
       {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
       {#each block.lines as line, l (l)}
       {#if sanskrit}
@@ -185,7 +186,7 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
@@ -198,8 +199,8 @@
     {/snippet}
   </Pages>
 {:else}
-<p class="book"><a class="back" href="#/book/{book.id}">{book.title}</a> <LanguageTag language={bookLanguage} /></p>
-<h1>{here ? chapterName(here.entry, here.part) : book.title}</h1>
+<p class="book"><a class="back" href="#/book/{book.id}">{sayName(book.title)}</a> <LanguageTag language={bookLanguage} /></p>
+<h1>{here ? chapterName(here.entry, here.part) : sayName(book.title)}</h1>
 
 {#if problem === 'missing'}
   <p>This chapter is not in the book. <a class="within" href="#/book/{book.id}">See all chapters</a>.</p>
@@ -238,10 +239,12 @@
   .plain span { display: inline-block; }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
-    .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+    /* Only on the long page. A page of verses measures each one, and a guessed height would make it start again. */
+    .text .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
-    .block { --rows: 2; padding-left: 2.4rem; }
+    .block { padding-left: 2.4rem; }
+    .text .block { --rows: 2; }
   }
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

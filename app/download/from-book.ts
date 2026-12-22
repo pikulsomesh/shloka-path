@@ -1,6 +1,8 @@
 import { loadChapter } from '../books/load'
 import { bookMeaning, loadBookMeanings, nameOfBlock } from '../books/meanings.svelte'
 import type { BookIndex, IndexedChapter, PackedChapter } from '../books/types'
+import { kindName } from '../books/names'
+import { sayAbout, sayName, sayNote } from '../books/words'
 import { writeLine } from '../books/write'
 import { t } from '../lib/labels'
 import { menuLanguage } from '../lib/language.svelte'
@@ -30,8 +32,8 @@ function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, ad
   return chapter.map((block, b) => {
     const language = block.language ?? bookLanguage
     const out: Block[] = []
-    const label = [block.number, block.kind].filter(Boolean).join(' · ')
-    if (label) out.push({ kind: 'number', lang: 'en', text: label })
+    const label = [block.number, block.kind && kindName(block.kind)].filter(Boolean).join(' · ')
+    if (label) out.push({ kind: 'number', lang: menuLanguage(), text: label })
     if (block.speaker) {
       const text = writeLine(block.speaker, language, settings.script)
       out.push({ kind: 'speaker', lang: langIn(language, text), text })
@@ -65,19 +67,21 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
   const language = index.language ?? 'sa'
   const wanted = chaptersIn(index, part)
   const division = part.division && index.divisions.find(({ id }) => id === part.division)?.title
-  const title = [index.title, division && [division, part.chapter].filter(Boolean).join(' ')].filter(Boolean).join(', ')
+  const titleWith = (say: (name: string) => string) =>
+    [say(index.title), division && [say(division), part.chapter].filter(Boolean).join(' ')].filter(Boolean).join(', ')
+  const title = titleWith(sayName)
   const chapters = wanted.map(({ group, division, chapter }): Chapter => ({
-    group,
-    title: [t`Chapter ${chapter.id}`, chapter.title].filter(Boolean).join(': '),
+    group: sayName(group),
+    title: [t`Chapter ${chapter.id}`, chapter.title && sayName(chapter.title)].filter(Boolean).join(': '),
     load: async () => {
       await loadBookMeanings(index.id)
       const verses = versesOf(await loadChapter(index.id, division, chapter), language, index.id, `${division}/${chapter.id}`)
-      return chapter.note ? [[{ kind: 'note', lang: 'en', text: chapter.note }], ...verses] : verses
+      return chapter.note ? [[{ kind: 'note', lang: menuLanguage(), text: sayNote(chapter.note) }], ...verses] : verses
     },
   }))
   return {
     title,
-    titleInScript: language === 'sa' ? titleInScript(title) : undefined,
+    titleInScript: language === 'sa' ? titleInScript(titleWith((name) => name)) : undefined,
     language: languageName(language),
     lang: langIn(language, writeLine('', language, settings.script)),
     notesLang: menuLanguage(),
@@ -87,9 +91,9 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
     ],
     chapters,
     credits: [
-      index.edition,
-      ...index.gaps,
-      t`Source: ${index.source}. Licence: ${index.licence}.`,
+      sayAbout(index.edition),
+      ...index.gaps.map(sayAbout),
+      t`Source: ${sayAbout(index.source)}. Licence: ${sayAbout(index.licence)}.`,
       madeOn(),
     ],
     unreviewed: t('Unreviewed'),

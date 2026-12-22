@@ -59,3 +59,14 @@ test('missing letters are reported and other marks of the print are taken out', 
   expect(cleanLine('न शक्नुवन्ति ते (ये) सर्वे')).toBe('न शक्नुवन्ति ते सर्वे')
   expect(cleanLine('राजेनद््र षट््सु')).toBe('राजेन्द्र षट्सु')
 })
+
+test('five well-known parts have an English meaning for every verse, the same as in the file it was written in', () => {
+  const span = (book: number, first: number, last: number) => Array.from({ length: last - first + 1 }, (_, i) => `${book}/${first + i}`)
+  const wanted = [...span(3, 49, 77), ...span(3, 294, 300), ...span(3, 312, 315), ...span(5, 33, 46)]
+  expect(info.divisions.flatMap(({ id, chapters }) => chapters.filter(({ meanings }) => meanings).map((each) => `${id}/${each.id}`))).toEqual(wanted)
+  for (const where of wanted) {
+    const verses = chapter(where).filter(({ prose }) => !prose)
+    const rows = readFileSync(new URL(`../../content/sources/mahabharata/meanings/${where.replace('/', '-')}.txt`, import.meta.url), 'utf8').trim().split('\n')
+    expect(verses.map(({ meaning }) => meaning), where).toEqual(rows.map((row) => row.replace(/^\S+ = /, '')))
+  }
+})

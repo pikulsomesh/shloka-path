@@ -36,6 +36,6 @@ A part that many people read by itself, such as the Sundara Kāṇḍa, gets `al
 
 `section` on a chapter names the smaller book that begins there, such as the Āstīka in the Ādi Parva. The list of chapters gets a heading at that place.
 
-`tools/books/mahabharata.ts` makes the Mahābhārata from SARIT's file, which is too large to keep here. The top of the script says where it is.
+`tools/books/mahabharata.ts` makes the Mahābhārata from SARIT's file, which is too large to keep here. The top of the script says where it is. English meanings are in `content/sources/mahabharata/meanings`, one row for each verse, and what a Sanskrit teacher should still decide is in `content/sources/mahabharata/doubts`. Change a meaning there and run the script again.
 
 Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.

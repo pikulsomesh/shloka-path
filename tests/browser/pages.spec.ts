@@ -51,8 +51,8 @@ test('a swipe turns the page, but not from the edge of the screen', async ({ pag
 test('a full screen of verses never needs scrolling, and no verse is passed over', async ({ page }) => {
   await page.setViewportSize({ width: 900, height: 1000 })
   await saved(page, { pages: 'fit' })
-  await page.goto('./#/read/gita-12-1')
-  await expect(page.locator('#gita-12-1')).toBeVisible()
+  await page.goto('./#/read/gita-17-1')
+  await expect(page.locator('#gita-17-1')).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   await expect.poll(async () => (await shown(page)).length).toBeGreaterThan(1)
   const pages: string[][] = []
@@ -65,8 +65,8 @@ test('a full screen of verses never needs scrolling, and no verse is passed over
     await expect.poll(async () => (await shown(page))[0]).not.toBe(here[0])
   }
   const verses = pages.flat()
-  expect(verses).toHaveLength(40)
-  expect(new Set(verses).size).toBe(40)
+  // Chapters 17 and 18.
+  expect(verses).toEqual([...Array.from({ length: 28 }, (_, i) => `gita-17-${i + 1}`), ...Array.from({ length: 78 }, (_, i) => `gita-18-${i + 1}`)])
   await back(page).click()
   await expect.poll(async () => (await shown(page)).at(-1)).toBe(verses[verses.indexOf(pages.at(-1)![0]!) - 1])
 })
