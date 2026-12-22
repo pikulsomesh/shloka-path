@@ -49,7 +49,7 @@ test('the long words of the Bhāgabata stay on a narrow phone', async ({ page })
   for (const block of [0, 1, 2, 3, 4, 5, 6, 7]) {
     await expect(page.locator(`#block-${block}`)).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `page ${block + 1}`).toBeLessThanOrEqual(0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), `page ${block + 1}`).toBeLessThanOrEqual(320)
     await page.keyboard.press('ArrowRight')
   }
 })
