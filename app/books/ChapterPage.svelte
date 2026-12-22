@@ -279,7 +279,7 @@
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .plain { max-width: none; font-family: var(--script); margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; overflow-wrap: anywhere; }
   /* Both halves of a short couplet share a row where they fit, as they are printed. */
   .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }

@@ -8,10 +8,11 @@
   "source": "Odia Wikisource, pages ଓଡ଼ିଆ ଭାଗବତ/୧ to /୧୩, revisions 59694, 57655, 58145, 57657, 59743, 57659, 57660, 57661, 57662, 59652, 57652, 57653, 57654",
   "licence": "CC BY-SA 4.0",
   "edition": "By Jagannātha Dāsa, of the late 15th and 16th centuries. This is the wording that volunteers typed at Odia Wikisource. They do not name the printed edition, and other printings differ in places. The chapters are divided as in the source.",
-  "state": "The whole Odia text of the source. So far books 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10 have a first English meaning for each couplet, written by an AI. No person has checked the text or the meanings yet.",
+  "state": "The whole Odia text of the source. Every book has a first English meaning for each couplet, written by an AI. No person has checked the text or the meanings yet.",
   "gaps": [
     "In some chapters the printed numbers skip ahead, so couplets may be missing there. A note at the top of the chapter says where.",
-    "The last lines of book 12 count 342 chapters in the twelve books. The source has 341, and we do not know where the difference lies.",
+    "The last lines of book 12 count 342 chapters in the twelve books, and the source has 341. The chapters that book 12 lists for each earlier book add up to what the source has, so the slip may be in the total.",
+    "Book 12 seems to be by another poet. Its first and last chapters name a Mahādeva, who says that Jagannātha Dāsa's song reached book 11. Book 13 calls its poet Dvārakā Jagannātha Dāsa and may be later still.",
     "Typing slips in the source remain. We removed characters left behind by an old font, and put right couplet numbers that broke the count.",
     "The word list for books 11 and 12 that follows book 12 in the source is left out, because it is a modern addition."
   ],
