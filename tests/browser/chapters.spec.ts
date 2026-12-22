@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 /** The files of chapters that the page has asked for. */
 function chaptersAsked(page: Page): string[] {

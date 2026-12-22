@@ -230,10 +230,12 @@
   .plain span { display: inline-block; }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
-    .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+    /* Only on the long page. A page of verses measures each one, and a guessed height would make it start again. */
+    .text .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
-    .block { --rows: 2; padding-left: 2.4rem; }
+    .block { padding-left: 2.4rem; }
+    .text .block { --rows: 2; }
   }
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
