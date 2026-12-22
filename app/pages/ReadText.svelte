@@ -118,7 +118,7 @@
 <LanguageTag language={text.language} />
 <p class="start"><a class="go" href="#/list/text/{text.id}">All verses</a></p>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
-{#if text.id === 'vsn'}<p class="start"><StartReading /> <a href="#/ekadashi">Ekadashi days</a></p>{/if}
+{#if text.id === 'vsn'}<p class="start"><StartReading /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>{/if}
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 
 </div>

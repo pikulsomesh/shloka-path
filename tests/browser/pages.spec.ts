@@ -149,6 +149,7 @@ test('the full reading turns page by page, keeps its place and is finished on th
 })
 
 test('the pages fit narrow phones with huge letters, in every script', async ({ page }) => {
+  test.slow() // Thirty pages, each loaded twice.
   await page.setViewportSize({ width: 320, height: 640 })
   for (const script of ['roman', 'devanagari', 'odia', 'tamil', 'malayalam']) {
     for (const [pages, meanings] of [['one', 'en'], ['fit', 'hi'], ['fit', 'or']]) {
