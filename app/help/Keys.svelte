@@ -21,7 +21,7 @@
   {/each}
 </dl>
 <p>The play, pause and skip keys on a keyboard or headphones work on every page, and usually while you use another program.</p>
-<p>To print a text, open it in Read or the full reading and press {isMac ? '⌘ P' : 'Ctrl P'}.</p>
+<p>To print a text, <a href="#/print">choose what goes on paper</a>.</p>
 
 <style>
   dl { max-width: 40rem; margin: 0.5rem 0; }

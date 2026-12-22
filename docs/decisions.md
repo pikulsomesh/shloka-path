@@ -129,3 +129,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Listen does not offer Drive mode to someone with a mouse and a wide window. Its address still works | Nobody drives with a laptop |
 | 2026-12-22 | Search reads every script the app can show, and puts the text being read first. Tamil is matched by rows of sounds, because it has one letter for k, kh, g and gh | Several texts number their verses from 1, so a bare number has to mean the open one |
 | 2026-12-22 | Each kind of device gets its own setup for the listening model, and devices with 2 GB of memory or less are told "not on this device" | A failed 200 MB download is worse than a clear no. The rules and what is still unmeasured are in `docs/devices/speech.md` |
+| 2026-12-22 | A printed copy or PDF is made by the browser's own print window | Nothing is sent anywhere, the Indian scripts are shaped correctly, and no large PDF library has to be downloaded |
+| 2026-12-22 | Every printed copy says on its first page what is unreviewed, and in newer Chrome and Edge at the foot of each page. This cannot be turned off | Paper cannot be corrected later |
+| 2026-12-22 | An e-book file is left out for now | It needs a try on a real e-reader for the Indian scripts |

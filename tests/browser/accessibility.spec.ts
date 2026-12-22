@@ -23,6 +23,7 @@ const pages = [
   'names/repeats',
   'names/others',
   'name/1',
+  'print/gita',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
