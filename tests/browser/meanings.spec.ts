@@ -47,6 +47,27 @@ test('a language that cannot be downloaded leaves English and says so', async ({
   await expect(page.getByText('This language could not be downloaded')).toBeVisible()
 })
 
+test('English that has no translation yet is not called a translation', async ({ page, site }) => {
+  const empty = JSON.stringify({ verses: {}, names: {}, words: {} })
+  for (const file of site.list('assets').filter((path) => path.includes('/meanings-hi-'))) site.write(file, empty)
+  site.release()
+  await page.goto(`${site.url}#/settings`)
+  await page.getByLabel('Meanings in').selectOption('hi')
+  await page.goto(`${site.url}#/verse/vsn-names-1`)
+  await expect(page.getByText('Not translated into Hindi yet, so this is in English.')).toBeVisible()
+  await expect(page.getByText('Unreviewed translation')).toHaveCount(0)
+})
+
+test('the list of themes, which is in English, is not called a translation', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByLabel('Meanings in').selectOption('hi')
+  await page.goto('./#/names/avatars')
+  await expect(page.getByText('Unreviewed translation')).toBeVisible()
+  await page.goto('./#/names')
+  await expect(page.getByRole('link', { name: 'Stories behind the names' })).toBeVisible()
+  await expect(page.getByText('Unreviewed translation')).toHaveCount(0)
+})
+
 test('translated verses pass the accessibility check', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Meanings in').selectOption('hi')

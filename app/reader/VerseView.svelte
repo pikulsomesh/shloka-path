@@ -4,7 +4,7 @@
   import { versePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import Meaning from '../meanings/Meaning.svelte'
-  import { verseSource } from '../meanings/sources'
+  import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
@@ -41,7 +41,8 @@
     {/if}
   </div>
   {#if verse.meaning}<p class="meaning"><Meaning source={verseSource(verse)} english={verse.meaning} /></p>{/if}
-  {#if verse.meaning || settings.view === 'meaning'}<TranslationNote />{/if}
+  {#if settings.view === 'meaning'}<TranslationNote of={piecesOf(verse)} />
+  {:else if verse.meaning}<TranslationNote of={[[verseSource(verse), verse.meaning]]} />{/if}
   {#if verse.commentary}
     <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
   {/if}

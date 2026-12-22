@@ -3,6 +3,7 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
+  import { nameSource, type Piece } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentaries from './Commentaries.svelte'
   import NameRow from './NameRow.svelte'
@@ -65,7 +66,7 @@
         <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
         Written by Claude from the 1927 translation of Śaṅkara’s commentary.
       </p>
-      <TranslationNote />
+      {#if theme}<TranslationNote of={theme.groups.flatMap(({ names: some }) => some.map(({ n }): Piece => [nameSource(names[n - 1]!), names[n - 1]!.meaning]))} />{/if}
     {/if}
     {#if theme}
       {#each theme.groups as group, i (i)}

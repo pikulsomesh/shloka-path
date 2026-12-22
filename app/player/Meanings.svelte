@@ -3,7 +3,7 @@
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
-  import { sourceOf, verseSource } from '../meanings/sources'
+  import { piecesOf, sourceOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
 
   let { verse }: { verse: Verse } = $props()
@@ -31,7 +31,7 @@
 {:else if !verse.meaning}
   <p>This verse has no meaning in the app yet.</p>
 {/if}
-{#if verse.meaning || words.length}<TranslationNote />{/if}
+<TranslationNote of={piecesOf(verse)} />
 
 <style>
   p { margin: 0.75rem 0; }
