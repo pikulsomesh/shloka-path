@@ -22,13 +22,17 @@ test.beforeAll(async () => {
 test.afterAll(() => host.close())
 test.beforeEach(() => void (asked = []))
 
+/** Read from the settings of the test, because the page may be reloading itself just now. */
+const onIphone = () => !!test.info().project.use.userAgent?.includes('iPhone')
+
 /** The page opens a second time, at an address where it may use several processor cores. */
 async function open(page: Page, address = './#/speech-test') {
   await page.addInitScript((model) => {
     globalThis.speechTestModel = model
   }, testModel(`http://localhost:${(host.address() as AddressInfo).port}/`))
   await page.goto(address)
-  await page.waitForURL(/isolated/)
+  // iPhones stay on one core, so they stay at the normal address.
+  if (!onIphone()) await page.waitForURL(/isolated/)
   await page.waitForLoadState()
   await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
 }
@@ -146,6 +150,7 @@ async function timed(page: Page) {
 }
 
 test('times the model on several cores, and leaves the rest of the app alone', async ({ page }) => {
+  test.skip(onIphone(), 'iPhones use one core.')
   await open(page)
   await timed(page)
   await page.getByRole('link', { name: 'Today' }).click()
@@ -182,4 +187,44 @@ test('the strict headers for Safari and Firefox work too', async ({ page, browse
   await page.waitForFunction(() => !!navigator.serviceWorker.controller)
   await open(page, './?isolated=strict#/speech-test')
   await timed(page)
+})
+
+test('says so when a device has too little memory, or could not start the model before', async ({ page }) => {
+  const memory = (gb: number | undefined) =>
+    page.addInitScript((value) => Object.defineProperty(navigator, 'deviceMemory', { value, configurable: true }), gb)
+  await memory(2)
+  await page.goto('./#/speech-test')
+  await expect(page.getByText('Not on this device.')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Download the model' })).toHaveCount(0)
+
+  await memory(4)
+  await page.reload()
+  await expect(page.getByText('may not be enough')).toBeVisible()
+
+  // The mark that a page leaves when the device shuts it down.
+  await page.evaluate(() => localStorage.setItem('shloka-path-speech-starting', '1'))
+  await page.reload()
+  await expect(page.getByText('closed while the model was starting')).toBeVisible()
+  await page.getByRole('button', { name: 'Try again anyway' }).click()
+  await expect(page.getByRole('button', { name: 'Download the model' })).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('button', { name: 'Download the model' })).toBeVisible()
+})
+
+test('loads the model only once where memory is short', async ({ page }) => {
+  await page.addInitScript(
+    (model) => {
+      globalThis.speechTestModel = model
+      Object.defineProperty(navigator, 'deviceMemory', { value: 4 })
+    },
+    testModel(`http://localhost:${(host.address() as AddressInfo).port}/`),
+  )
+  let workers = 0
+  page.on('worker', (worker) => worker.url().includes('listen.worker') && workers++)
+  await page.goto('./#/speech-test')
+  await page.getByRole('button', { name: 'Download the model' }).click()
+  await expect(page.getByRole('button', { name: 'Record', exact: true })).toBeEnabled()
+  await expect(page.locator('.speed tbody tr')).toHaveCount(1)
+  expect(workers).toBe(1)
+  expect(new URL(page.url()).search).toBe('')
 })

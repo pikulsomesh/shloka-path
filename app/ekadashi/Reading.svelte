@@ -2,12 +2,16 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
+  import { holdInView } from '../lib/scroll'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import SecondLine from '../reader/SecondLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
@@ -38,10 +42,11 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
-  /** The verse at the top of the screen, below the bar, or none before the first verse. */
+  /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
+      row below the bar, because a typeface that arrives late moves the lines by a few pixels. */
   function verseOnScreen(): string | null {
     const all = articles()
-    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 8 : 0
+    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 24 : 0
     return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
   }
 
@@ -52,24 +57,42 @@
   }
 
   function onscroll() {
-    if (!ready || waiting) return
+    if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
       waiting = false
-      if (ready) remember()
+      if (ready && !holding && !keepWhenTurned()) remember()
     })
+  }
+
+  /** How many times a verse is being held in place. The page moves meanwhile, so its place is noted only afterwards. */
+  let holding = 0
+  async function hold(verse: string | null) {
+    const article = verse && document.getElementById(verse)
+    if (!article) return
+    holding++
+    await holdInView(article)
+    holding--
+    if (ready && !holding && !keepWhenTurned()) remember()
+  }
+
+  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted
+      before. The browser may report the movement before the new size, so both ask here. */
+  let width = document.documentElement.clientWidth
+  function keepWhenTurned(): boolean {
+    const now = document.documentElement.clientWidth
+    if (!ready || now === width) return false
+    width = now
+    if (window.scrollY > 0) void hold(savedPlace())
+    return true
   }
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
-    void [view, settings.size, settings.script, settings.longMarks, settings.marks]
+    void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() =>
-      requestAnimationFrame(() => {
-        if (verse) document.getElementById(verse)?.scrollIntoView()
-      }),
-    )
+    tick().then(() => hold(verse))
   })
 
   $effect(() => saveView(view))
@@ -91,34 +114,47 @@
 
   onMount(() => {
     const saved = savedPlace()
-    // Lines move while the typefaces load, so the place is found after that.
+    // Lines move while the typefaces load, so the place is found after that, unless the reader has moved on by then.
+    let touched = false
+    const hands = new AbortController()
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
+      window.addEventListener(type, () => (touched = true), { signal: hands.signal, passive: true })
     document.fonts.ready.then(() =>
-      requestAnimationFrame(() => {
+      requestAnimationFrame(async () => {
+        hands.abort()
         const verse = saved && page && document.getElementById(saved)
-        if (verse) verse.scrollIntoView()
+        const moved = touched && window.scrollY > 0
+        if (moved) await tick()
+        else if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
+        if (!page) return
         ready = true
-        place = describe(verseOnScreen())
+        if (moved) remember()
+        else place = describe(verseOnScreen())
       }),
     )
     const letScreenSleep = keepScreenOn((state) => (screen = state))
     return () => {
       ready = false
+      hands.abort()
       letScreenSleep()
     }
   })
 </script>
 
-<svelte:window {onscroll} />
+<svelte:window {onscroll} onresize={keepWhenTurned} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
     <div class="row">
       <a href="#/ekadashi">Close</a>
       <span class="place">{place}</span>
-      <button type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
-        <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
-      </button>
+      <span class="tools">
+        <ScriptButton />
+        <button type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
+          <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
+        </button>
+      </span>
     </div>
     <div id="display" hidden={!displayOpen}>
       <Choice
@@ -146,7 +182,7 @@
   {#each text.sections as section (section.id)}
     <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
     {#each section.verses as verse (verse.id)}
-      <article id={verse.id} aria-label={verseTitle(verse, section)}>
+      <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
           <p class="note">
             {verse.number ?? ''}
@@ -156,6 +192,7 @@
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
+          <SecondLine {line} {view} />
         {/each}
       </article>
     {/each}
@@ -172,18 +209,41 @@
 </div>
 
 <style>
-  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  /* Wider with larger letters, so that half a verse still fits on one row where there is room. */
+  .page { max-width: calc(44rem * max(1, var(--scale))); margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
   .row button { padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
+  .tools { display: flex; }
   .place { overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
   .quiet, .note, .speaker { color: var(--muted); }
   h2 { margin: 2.5rem 0 0.5rem; }
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    /* A close guess at the height until then: the number, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.5rem * var(--scale)); }
+  }
+  @media (max-width: 40rem) {
+    article { --rows: 2; }
+  }
+  @media (min-width: 60rem) {
+    article { --rows: 1.15; } /* The letters are larger there. */
+  }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
+  /* A tablet often stands an arm's length away, so the lines fill its width. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .page { max-width: 58rem; --line-size: clamp(1.5rem, 3.3vw, 1.8rem); }
+    .note { font-size: 1rem; }
+    .row button, .row a { min-width: 3.25rem; }
+  }
+  @media print {
+    .bar, .quiet { display: none; }
+    .page { max-width: none; }
+  }
 </style>

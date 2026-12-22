@@ -13,7 +13,7 @@
 // A printed line may differ from the open data, whose reading is then kept as a variant.
 import { readFileSync } from 'node:fs'
 import type { Line, Name, Part, Verse, Word } from '../content/types.ts'
-import { comparable, join, joinAll } from './sandhi.ts'
+import { buildLine, readDivision, type Division } from './draft-line.ts'
 
 interface SourceVerse {
   n: number
@@ -36,48 +36,23 @@ function draftVerse(block: string): Verse {
   const words = new Map<number, Word>()
 
   const lines = verse.lines.map((source, i): Line => {
-    const easy = body[i * 2]!
-    const printed = easy.replaceAll('-', '')
-    // Where each word starts in the line, counted without spaces.
-    const starts: number[] = []
-    let line = ''
-    const list = body[i * 2 + 1]!.split(' ').map((item): Word => {
-      const [, given, small, division, doubt] = /^(?:(\d+):)?(=?)(.+?)(\?*)$/.exec(item)!
-      const confidence = (['high', 'medium', 'low'] as const)[doubt!.length]!
-      const parts = division!.split(/[+_]/)
-      const { text, changes } = joinAll(parts)
-      const place = small ? -1 : given ? queue.findIndex((name) => name.n === Number(given)) : 0
-      const name = small ? undefined : queue.splice(place, 1)[0]
-      if (!small && (!name || place < 0)) throw new Error(`Verse ${number}: no name for "${item}"`)
-      const form = name && comparable(name.roman) === comparable(text) ? name.roman : text
-      if (name && form !== name.roman) console.error(`Verse ${number}: name ${name.n} is "${name.roman}" in the open data, "${form}" here`)
-      const joined = line ? join(line, text) : { text, change: null }
-      line = joined.text
-      starts.push(line.length - text.length)
-      const word: Word = {
-        ...(name ? { name: name.n } : {}),
-        form,
-        parts,
-        at: [],
-        ...(changes.length ? { inside: changes } : {}),
-        ...(joined.change ? { join: joined.change } : {}),
-        confidence,
-      }
-      if (name) words.set(name.n, word)
-      return word
+    const divisions = body[i * 2 + 1]!.split(' ').map((item): Division => {
+      const [, given, small, division] = /^(?:(\d+):)?(=?)(.+)$/.exec(item)!
+      if (small) return readDivision(division!)
+      const place = given ? queue.findIndex((name) => name.n === Number(given)) : 0
+      const name = place < 0 ? undefined : queue.splice(place, 1)[0]
+      if (!name) throw new Error(`Verse ${number}: no name for "${item}"`)
+      return { ...readDivision(division!), name }
     })
-    if (comparable(line) !== comparable(printed)) throw new Error(`Verse ${number}: the words give "${line}", not "${printed}"`)
-
-    let end = 0
-    const ends = printed.split(' ').map((word) => (end += word.length))
-    const printedWordAt = (letter: number) => ends.findIndex((limit) => letter < limit)
-    list.forEach((word, k) => {
-      const first = printedWordAt(starts[k]!)
-      const last = printedWordAt((starts[k + 1] ?? end) - 1)
-      for (let at = first; at <= last; at++) word.at.push(at)
-    })
-    const variants = printed === source.roman ? {} : { variants: [{ source: 'Open data, from Wikisource', reading: source.roman }] }
-    return { printed, easy, words: list, ...variants }
+    const line = buildLine(body[i * 2]!, divisions, `Verse ${number}`)
+    for (const word of line.words) {
+      if (!word.name) continue
+      words.set(word.name, word)
+      const { roman } = names[word.name - 1]!
+      if (word.form !== roman) console.error(`Verse ${number}: name ${word.name} is "${roman}" in the open data, "${word.form}" here`)
+    }
+    const variants = line.printed === source.roman ? {} : { variants: [{ source: 'Open data, from Wikisource', reading: source.roman }] }
+    return { ...line, ...variants }
   })
   if (queue.length) throw new Error(`Verse ${number}: no words for names ${queue.map((name) => name.n).join(', ')}`)
 

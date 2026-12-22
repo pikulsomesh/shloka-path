@@ -1,0 +1,50 @@
+import { expect, test } from '@playwright/test'
+
+test('a learner finds the course, finishes a lesson and continues later', async ({ page }) => {
+  await page.goto('./#/practise')
+  await page.getByRole('link', { name: 'Sounds and rhythm' }).click()
+  await page.getByRole('link', { name: 'Start: Long and short vowels' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Long and short vowels' })).toBeVisible()
+  const question = page.getByRole('group', { name: /hold the first vowel/ })
+  await question.getByRole('button', { name: 'karaṇam' }).click()
+  await expect(question.getByRole('status')).toContainText('Not this one')
+  await question.getByRole('button', { name: 'kāraṇam' }).click()
+  await expect(question.getByRole('status')).toContainText('Yes. Its first vowel is ā')
+  await page.getByRole('link', { name: 'Next: Plain and breathy consonants' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Plain and breathy consonants' })).toBeInViewport()
+  await expect(page).toHaveTitle(/^Plain and breathy consonants/)
+  await page.goto('./#/sounds')
+  await page.reload()
+  await expect(page.getByRole('link', { name: 'Continue: Plain and breathy consonants' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Long and short vowels.*Done/ })).toBeVisible()
+})
+
+test('the beat of a verse plays, marks each syllable and can be stopped', async ({ page }) => {
+  await page.goto('./#/sounds/verse-beat')
+  const now = page.locator('li.now')
+  await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Play the beat' }).click()
+  await expect(now).toContainText('viś')
+  await expect(now).toContainText('vaṃ')
+  await page.getByRole('button', { name: 'Stop' }).click()
+  await expect(now).toHaveCount(0)
+  await page.getByRole('button', { name: 'Another verse' }).click()
+  await expect(page.getByRole('heading', { name: 'Verse 2', exact: true })).toBeVisible()
+})
+
+test('a change opens the word in its verse', async ({ page }) => {
+  await page.goto('./#/sounds/why-h-changes')
+  await page.getByRole('link', { name: /viṣṇurvaṣaṭkāraḥ/ }).click()
+  await expect(page.getByRole('dialog')).toContainText('vaṣaṭkāraḥ')
+})
+
+test('Delete my data forgets the finished lessons', async ({ page }) => {
+  await page.goto('./#/sounds/long-and-short')
+  await page.getByRole('link', { name: /^Next:/ }).click()
+  await page.goto('./#/settings')
+  await page.getByRole('button', { name: 'Delete my data' }).click()
+  await page.getByRole('button', { name: 'Delete it all' }).click()
+  await expect(page.getByText('Your progress was deleted.')).toBeVisible()
+  await page.goto('./#/sounds')
+  await expect(page.getByRole('link', { name: 'Start: Long and short vowels' })).toBeVisible()
+})

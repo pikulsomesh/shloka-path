@@ -1,11 +1,21 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
+  import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
-  import { nameOf } from '../lib/text'
+  import { meaningOfName } from '../lib/meanings'
+  import { commentaryOn, nameOf, names } from '../lib/text'
+  import { languages } from '../meanings/languages'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource, otherSource, sourceOf } from '../meanings/sources'
+  import { translate } from '../meanings/translations.svelte'
+  import WordMeaning from '../meanings/WordMeaning.svelte'
   import Commentary from './Commentary.svelte'
 
-  let { word }: { word: Word } = $props()
+  /** On a name's own page the heading stands above, and the link to that page is not needed. */
+  let { word, page = false }: { word: Word; page?: boolean } = $props()
   const name = $derived(nameOf(word))
+  const english = $derived(name?.meaning ?? word.meaning ?? '')
+  const translated = $derived(translate(sourceOf(word), english))
 
   const sure = {
     high: 'The sources agree on this split.',
@@ -15,18 +25,29 @@
 </script>
 
 <section data-script={settings.script}>
-  <h2 class="sanskrit">{show(word.form)}</h2>
+  {#if !page}<h2 class="sanskrit">{show(word.form)}</h2>{/if}
   {#if name}
-    <p class="number">Name {name.n}</p>
-    <p class="meaning">{name.meaning}</p>
+    {#if !page}<p class="number">Name {name.n}</p>{/if}
+    <p class="meaning"><WordMeaning {word} /></p>
     {#if name.other}
-      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: {name.other.meaning}</p>
+      <p>Another reading here is <span class="sanskrit">{show(name.other.roman)}</span>: <Meaning source={otherSource(name)} english={name.other.meaning} /></p>
     {/if}
+    {#await meaningOfName(name) then more}
+      {#if more?.explanation}<p><Meaning source={nameSource(name, 'explanation')} english={more.explanation} /></p>{/if}
+      {#if more?.uncertain}<p class="doubt"><Meaning source={nameSource(name, 'uncertain')} english={more.uncertain} /></p>{/if}
+      {#if more?.explanation}<p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>{/if}
+    {:catch}
+      <p>The explanation could not be loaded. Check your connection, then open the name again.</p>
+    {/await}
+    {#if !page && names[name.n - 1] === name}<p><a class="open" href="#/name/{name.n}">Open this name</a></p>{/if}
   {:else if word.meaning}
-    <p class="meaning">{word.meaning}</p>
+    <p class="meaning"><WordMeaning {word} /></p>
+  {/if}
+  {#if translated}
+    <p class="english">In English: {english}. The {languages[settings.meanings].name} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
   {/if}
   {#if word.parts.length > 1}
-    <p class="sanskrit parts">{word.parts.map(show).join(' + ')}</p>
+    <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>
   {/if}
   {#if word.inside || word.join}
     <ul>
@@ -44,25 +65,31 @@
       {#each word.alternatives as other (other)}<li>{other}</li>{/each}
     </ul>
   {/if}
-  {#if name?.commentary}
-    <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={name.commentary} />
-  {/if}
-  {#if name?.vyakhya}
-    <details>
-      <summary>Notes from another commentary</summary>
-      <p>{name.vyakhya}</p>
-      <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
-    </details>
-  {/if}
+  {#await name && commentaryOn(name) then about}
+    {#if about?.commentary}
+      <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={about.commentary} />
+    {/if}
+    {#if about?.vyakhya}
+      <details>
+        <summary>Notes from another commentary</summary>
+        <p>{about.vyakhya}</p>
+        <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
+      </details>
+    {/if}
+  {:catch}
+    <p>The commentary could not be loaded. Check your connection, then open the name again.</p>
+  {/await}
+  {#if name}{#each namePanels as { component: Panel }, i (i)}<Panel {name} />{/each}{/if}
 </section>
 
 <style>
   section:global(:not(:first-child)) { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
   h2 { margin: 0; font-size: 1.6rem; }
-  .sanskrit { font-family: var(--verse); }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); font-weight: 400; }
+  .sanskrit { font-family: var(--script); }
+  section:not([data-script='roman']) .sanskrit { font-weight: 400; }
   p { margin: 0.35rem 0; }
-  .number { color: var(--muted); font-size: 0.9rem; }
+  .number, .source, .english { color: var(--muted); font-size: 0.9rem; }
+  .open { display: inline-block; line-height: 2.75rem; }
   .meaning { font-size: 1.1rem; }
   .parts { font-size: 1.25rem; }
   .doubt { color: var(--accent); }

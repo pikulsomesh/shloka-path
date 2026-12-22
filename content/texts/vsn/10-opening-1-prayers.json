@@ -108,9 +108,9 @@
               "parts": ["dvirada", "vaktra", "ādyāḥ"],
               "at": [1],
               "inside": ["a + ā becomes ā"],
-              "meaning": "led by the elephant-faced one",
+              "meaning": "the elephant-faced one and others",
               "confidence": "high",
-              "note": "dvirada, two-tusked, is the elephant; the leader meant is the elephant-faced one"
+              "note": "dvirada, two-tusked, is the elephant. The compound means those who begin with the elephant-faced one, so he is counted among them"
             },
             {
               "form": "pāriṣadyāḥ",
@@ -556,6 +556,8 @@
       "id": "vsn-prayers-6-refrain",
       "section": "prayers",
       "metre": "prose",
+      "meaning": "Oṃ, homage to Viṣṇu, the all-powerful.",
+      "meaningSource": "editorial",
       "lines": [
         {
           "printed": "oṃ namo viṣṇave prabhaviṣṇave",

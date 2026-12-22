@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { addDays } from '../../../app/progress/days'
 import { emptyProgress, mergeProgress, type Rating, type SavedEvent } from '../../../app/progress/format'
-import { dueWords, intervals, reviewStates } from '../../../app/progress/schedule'
+import { dueVerses, dueWords, intervals, reviewStates, verseStates } from '../../../app/progress/schedule'
 
 const start = '2026-12-01'
 const word = 'vsn-names-1/0/1'
@@ -114,4 +114,43 @@ test('due words come longest overdue first, then by key, and not before their da
   expect(dueWords(events, addDays(start, 0))).toEqual([])
   expect(dueWords(events, addDays(start, 1))).toEqual(['v/9/9'])
   expect(dueWords(events, addDays(start, 5))).toEqual(['v/9/9', 'v/0/1', 'v/0/2'])
+})
+
+describe('when a verse comes back to be recited again', () => {
+  const recite = (offset: number, rating: Rating, verse = 'v1'): SavedEvent => ({ ...base(offset), kind: 'step', verse, step: 'memory', rating })
+  const verse = (...events: SavedEvent[]) => verseStates(events).get('v1')
+
+  test('it is due the day after it is first recited, easy or shaky', () => {
+    expect(verse(recite(0, 'easy'))).toEqual(at(0, 1))
+    expect(verse(recite(0, 'shaky'))).toEqual(at(0, 1))
+  })
+
+  test('easy spaces it out until all five reviews are done', () => {
+    const events = [recite(0, 'easy')]
+    let day = 0
+    for (const wait of intervals) events.push(recite((day += wait), 'easy'))
+    expect(verse(...events.slice(0, -1))).toEqual(at(4, 55))
+    expect(verse(...events)).toEqual({ stage: 5, due: null })
+  })
+
+  test('shaky repeats the wait, and missed starts again', () => {
+    const events = [recite(0, 'easy'), recite(1, 'easy')]
+    expect(verse(...events, recite(4, 'shaky'))).toEqual(at(1, 7))
+    expect(verse(...events, recite(2, 'missed'))).toEqual(at(0, 3))
+  })
+
+  test('an early try changes nothing unless it is missed', () => {
+    expect(verse(recite(0, 'easy'), recite(0, 'easy'))).toEqual(at(0, 1))
+  })
+
+  test('a verse that has only been missed, or not recited, is not due', () => {
+    expect(verse(recite(0, 'missed'))).toBeUndefined()
+    expect(verse({ ...base(0), kind: 'step', verse: 'v1', step: 'line', rating: 'easy' })).toBeUndefined()
+  })
+
+  test('the longest overdue comes first, and words are listed apart', () => {
+    const events = [recite(1, 'easy', 'v2'), recite(0, 'easy', 'v3'), recite(5, 'easy', 'v4'), mark(0, word)]
+    expect(dueVerses(events, addDays(start, 4))).toEqual(['v3', 'v2'])
+    expect(dueWords(events, addDays(start, 4))).toEqual([word])
+  })
 })
