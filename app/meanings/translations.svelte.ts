@@ -2,12 +2,12 @@ import type { Translations } from '../../content/types'
 import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
 import { settings } from '../lib/settings.svelte'
 import { fingerprint } from './fingerprint'
-import { languages, type OtherLanguage } from './languages'
+import { languages, type Language, type OtherLanguage } from './languages'
 import type { Source } from './sources'
 
 let loaded = $state.raw<Partial<Record<OtherLanguage, Record<string, Translations>>>>({})
 const status = $state({ failed: false })
-const busy = new Set<OtherLanguage>()
+const busy = new Map<OtherLanguage, Promise<boolean>>()
 
 /** True when the chosen language could not be fetched, so English is shown. */
 export const loadFailed = (): boolean => status.failed
@@ -19,9 +19,9 @@ export const isLoaded = (): boolean => settings.meanings !== 'en' && !!loaded[se
 export const translationsOf = (language: string): unknown => loaded[language as OtherLanguage]
 
 /** The translation in the chosen language, or nothing when there is none or the English has changed since. */
-export function translate(source: Source, english: string): string | undefined {
-  if (settings.meanings === 'en') return
-  const texts = loaded[settings.meanings]
+export function translate(source: Source, english: string, language: Language = settings.meanings): string | undefined {
+  if (language === 'en') return
+  const texts = loaded[language]
   if (!texts) return
   if (source.kind === 'words') {
     const key = `${source.form} | ${english}`
@@ -32,11 +32,17 @@ export function translate(source: Source, english: string): string | undefined {
   return entry?.of[source.field] === fingerprint(english) ? entry[source.field] : undefined
 }
 
-async function load(language: OtherLanguage) {
+/** Fetches the translations of a language. False when they could not be fetched. */
+export async function load(language: OtherLanguage): Promise<boolean> {
+  useScriptFont(languages[language].script)
+  if (loaded[language]) return true
+  const coming = busy.get(language) ?? fetchLanguage(language).finally(() => busy.delete(language))
+  busy.set(language, coming)
+  return coming
+}
+
+async function fetchLanguage(language: OtherLanguage): Promise<boolean> {
   const { script } = languages[language]
-  useScriptFont(script)
-  if (loaded[language] || busy.has(language)) return
-  busy.add(language)
   status.failed = false
   try {
     const { filesOf } = await import('./files')
@@ -51,10 +57,10 @@ async function load(language: OtherLanguage) {
     if (worker && !worker.controller) {
       worker.addEventListener('controllerchange', () => { fetchAll().catch(() => {}); saveScriptFont(script) }, { once: true })
     }
+    return true
   } catch {
     if (settings.meanings === language) status.failed = true
-  } finally {
-    busy.delete(language)
+    return false
   }
 }
 

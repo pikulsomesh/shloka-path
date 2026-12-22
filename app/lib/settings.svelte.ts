@@ -1,4 +1,5 @@
 import { languageOfScript, languages, type Language } from '../meanings/languages'
+import type { Preset } from './preset'
 import { withLongMarks } from './sanskrit'
 import { scripts, toScript, type Script } from './scripts'
 import { hasTones, romanTones, withoutTones } from './tones'
@@ -57,26 +58,10 @@ export function readSettings(saved: string | null): Settings {
 }
 
 /** Puts the meanings in the language of the script. The menus stay in English, because the reader asked only for other letters. */
-function followScript(to: Settings): void {
+function followScript(to: Pick<Settings, 'script' | 'meanings' | 'menus'>): void {
   const language = languageOfScript(to.script)
   to.meanings = language ?? 'en'
   to.menus = language ? 'off' : 'on'
-}
-
-/** Changes the script. The meanings come along, unless the reader has chosen their language. */
-export function chooseScript(script: Script): void {
-  settings.script = script
-  if (settings.languageFrom === 'script') followScript(settings)
-}
-
-/**
- * Changes the language of the meanings, and of the menus where they are translated. From then on it stays when the script
- * changes. English beside Roman or Devanagari letters is how the app starts, so that says nothing about other scripts.
- */
-export function chooseLanguage(language: Language): void {
-  settings.meanings = language
-  settings.menus = 'on'
-  settings.languageFrom = language === 'en' && !languageOfScript(settings.script) ? 'script' : 'reader'
 }
 
 /** The choices this device had saved when the page opened. One that came with an update is not among them. */
@@ -94,13 +79,118 @@ function load(): Settings {
 
 export const settings = $state(load())
 
-export function saveSettings(): void {
-  const text = JSON.stringify(settings)
+/** The choices that a link can bring. */
+export const linkable = ['script', 'meanings', 'menus', 'languageFrom'] as const
+type Linkable = Pick<Settings, (typeof linkable)[number]>
+
+const LINK = 'shloka-path-link'
+const FIRST = 'shloka-path-from-link'
+
+/**
+ * A link can open the app in another language and script, for somebody the sender has in mind. It never replaces what a
+ * reader has chosen, here or on their other devices.
+ *
+ * `own` holds the reader's choices while those of a link are shown. They are what is saved, until the reader keeps the link's.
+ * `unsent` is for a new reader, who has chosen nothing: the link's choices are saved on this device, and stay out of the
+ * progress that syncs until the reader makes a choice.
+ */
+export const link = $state<{ own?: Linkable; unsent: boolean }>({ unsent: false })
+
+const pick = ({ script, meanings, menus, languageFrom }: Settings): Linkable => ({ script, meanings, menus, languageFrom })
+const looksLike = (a: Linkable, b: Linkable) => a.script === b.script && a.meanings === b.meanings
+
+/** Finds what a link had brought before the page was loaded again. That is kept as long as the tab is open. */
+function resumeLink(): void {
   try {
-    localStorage.setItem(KEY, text)
+    link.unsent = localStorage.getItem(FIRST) !== null
+    const shown = sessionStorage.getItem(LINK)
+    if (!shown) return
+    link.own = pick(settings)
+    Object.assign(settings, pick(readSettings(shown)))
+  } catch {
+    // Storage is blocked, so there is nothing to look for.
+  }
+}
+resumeLink()
+
+/** Shows the app as a link asks. Somebody new here keeps it so. Anybody else is asked, by FromLink.svelte. */
+export function followLink({ language, script }: Preset, isNew = false): void {
+  if (!language && !script) return
+  const own = link.own ?? pick(settings)
+  const shown = { ...own }
+  if (script) shown.script = script
+  if (language) {
+    if (language !== own.meanings) shown.menus = 'on'
+    shown.meanings = language
+    shown.languageFrom = cameFrom(language, shown.script)
+  }
+  link.unsent ||= isNew
+  link.own = isNew || looksLike(own, shown) ? undefined : own
+  Object.assign(settings, link.own || isNew ? shown : own)
+}
+
+/** The reader keeps what the link brought. */
+export function keepLink(): void {
+  link.own = undefined
+  link.unsent = false
+}
+
+/** The reader goes back to their own choices. */
+export function leaveLink(): void {
+  Object.assign(settings, link.own)
+  link.own = undefined
+}
+
+/** What the reader has chosen, whatever a link shows at the moment. This is what is saved. */
+export const ownSettings = (): Settings => ({ ...settings, ...link.own })
+
+/** English beside Roman or Devanagari letters is how the app starts, so that says nothing about other scripts. */
+const cameFrom = (language: Language, script: Script) => (language === 'en' && !languageOfScript(script) ? 'script' : 'reader')
+
+/** Makes a choice of the reader's own. While a link's choices are shown, only the one just made changes among them. */
+function choose(change: (to: Linkable) => void, shown: Partial<Linkable>): void {
+  link.unsent = false
+  if (!link.own) return change(settings)
+  change(link.own)
+  Object.assign(settings, shown)
+  if (looksLike(link.own, settings)) leaveLink() // They have come to the same.
+}
+
+/** Changes the script. The meanings come along, unless the reader has chosen their language. */
+export function chooseScript(script: Script): void {
+  choose((to) => {
+    to.script = script
+    if (to.languageFrom === 'script') followScript(to)
+  }, { script })
+}
+
+/** Changes the language of the meanings, and of the menus where they are translated. From then on it stays when the script changes. */
+export function chooseLanguage(language: Language): void {
+  choose((to) => {
+    to.meanings = language
+    to.menus = 'on'
+    to.languageFrom = cameFrom(language, to.script)
+  }, { meanings: language, menus: 'on' })
+}
+
+/** Whether menus and buttons are in the chosen language too. */
+export function chooseMenus(menus: Settings['menus']): void {
+  choose((to) => (to.menus = menus), { menus })
+}
+
+function keep(storage: () => Storage, key: string, value: string | undefined): void {
+  try {
+    if (value === undefined) storage().removeItem(key)
+    else storage().setItem(key, value)
   } catch {
     // Storage is blocked, so the choice lasts until the app closes.
   }
+}
+
+export function saveSettings(): void {
+  keep(() => localStorage, KEY, JSON.stringify(ownSettings()))
+  keep(() => localStorage, FIRST, link.unsent ? 'yes' : undefined)
+  keep(() => sessionStorage, LINK, link.own && JSON.stringify(settings))
 }
 
 /** Sanskrit in the learner's chosen script and spelling. `before` is what comes just before in the same word. */

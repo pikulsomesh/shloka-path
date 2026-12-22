@@ -14,6 +14,7 @@
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
+  import FromLink from './share/FromLink.svelte'
   import Footer from './pages/Footer.svelte'
   import AccountButton from './sync/AccountButton.svelte'
   import { syncEnabled } from './sync/config'
@@ -167,6 +168,7 @@
 {/if}
 <!-- Always here, so that no release is missed, but out of sight during a full reading or a drive. -->
 <div hidden={quiet}><UpdateNotice /></div>
+<FromLink alone={quiet} />
 
 <main bind:this={main} tabindex="-1" class={{ quiet }}>
   {#if fetching === 'slow'}<p role="status">Opening…</p>{/if}

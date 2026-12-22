@@ -1,5 +1,5 @@
 import { untrack } from 'svelte'
-import { choices, readSettings, remembered, settings } from '../lib/settings.svelte'
+import { choices, keepLink, link, linkable, ownSettings, readSettings, remembered, settings } from '../lib/settings.svelte'
 import type { Setting } from './format'
 import type { ProgressStore } from './store'
 
@@ -13,6 +13,7 @@ const known: Record<string, unknown> = { ...readSettings(null) }
 
 /** Goes back to the defaults after the store was cleared. They are not saved, so an import can still replace them. */
 export function resetSettings(): void {
+  keepLink() // Nothing of a link is left either.
   Object.assign(known, readSettings(null))
   Object.assign(settings, readSettings(null))
 }
@@ -25,25 +26,34 @@ export function resetSettings(): void {
 export function linkSettings(store: ProgressStore, saved: () => Record<string, Setting>): void {
   const applied: Record<string, number> = {}
   let own = remembered
+  const fromLink = (key: Key): key is (typeof linkable)[number] => (linkable as readonly Key[]).includes(key)
   $effect.root(() => {
     $effect(() => {
       const values = saved()
       untrack(() => {
+        // The reader's choices arrive on a device that had only a link's, such as by signing in. They take its place.
+        if (link.unsent && linkable.some((key) => values[key] && usable(key, values[key].value))) {
+          const { script, meanings, menus, languageFrom } = readSettings(null)
+          Object.assign(link.own ?? settings, { script, meanings, menus, languageFrom })
+          link.unsent = false
+          own = new Set([...own].filter((key) => !fromLink(key as Key)))
+        }
         for (const key of keys) {
           const setting = values[key]
           // An older time means this copy was read before the latest change was saved.
           if (!setting || setting.at <= (applied[key] ?? 0) || !usable(key, setting.value)) continue
           applied[key] = setting.at
           known[key] = setting.value
-          if (!own.has(key)) Object.assign(settings, { [key]: setting.value })
+          if (!own.has(key)) Object.assign(link.own && fromLink(key) ? link.own : settings, { [key]: setting.value })
         }
         own = new Set()
       })
     })
     $effect(() => {
+      const chosen = ownSettings()
       for (const key of keys) {
-        const value = settings[key]
-        if (known[key] === value) continue
+        const value = chosen[key]
+        if (known[key] === value || (link.unsent && fromLink(key))) continue
         known[key] = value
         store.setSetting(key, value).catch(() => {}) // The page has its own copy.
       }

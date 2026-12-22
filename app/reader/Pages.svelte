@@ -6,6 +6,7 @@
   import { bars } from '../lib/plugins'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
+  import ShareLink from '../share/ShareLink.svelte'
   import { howManyFit } from './fit'
   import PageChoice from './PageChoice.svelte'
   import { direction } from './swipe'
@@ -151,7 +152,7 @@
       <span class="tools">
         <LanguageButton named />
         {#if letters}{@render letters()}{:else}<ScriptButton />{/if}
-        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}{/snippet}</DisplayButton>
+        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}<ShareLink label="Share this page" name={title} />{/snippet}</DisplayButton>
       </span>
     </div>
     {@render notice?.()}

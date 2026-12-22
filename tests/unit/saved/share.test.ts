@@ -6,7 +6,7 @@ const { asText, findSubject, toShare } = await import('../../../app/saved/subjec
 const { nameId } = await import('../../../app/saved/format')
 const { names, namesOf, texts } = await import('../../../app/lib/text')
 
-const options = { breaks: true, meaning: true, script: 'roman' } as const
+const options = { breaks: true, meaning: true, script: 'roman', language: 'en' } as const
 const verses = texts.flatMap((text) => text.verses)
 
 describe('a shared verse', () => {
@@ -15,7 +15,7 @@ describe('a shared verse', () => {
     expect(text).toContain('Viṣṇu Sahasranāma, verse 7')
     expect(text).toContain('R. A. Sastry, 1927')
     expect(text).toContain('Licence: CC BY-SA 4.0')
-    expect(text).toContain('https://pikulsomesh.github.io/shloka-path/#/verse/vsn-names-7')
+    expect(text).toContain('https://pikulsomesh.github.io/shloka-path/?language=en&script=roman#/verse/vsn-names-7')
   })
 
   test('as printed has no added breaks', () => {

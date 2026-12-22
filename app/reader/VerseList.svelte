@@ -4,6 +4,7 @@
   import { holdInView } from '../lib/scroll'
   import { textPanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
+  import ShareLink from '../share/ShareLink.svelte'
   import { findVerse, textAt, texts, verseTitle, type Section } from '../lib/text'
   import { lastPlace, placeIn } from './place'
   import Search from './Search.svelte'
@@ -57,7 +58,7 @@
     {/each}
   </ol>
 {/each}
-<p class="end"><a class="back" href="#/read">All books</a> <a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
+<p class="end"><a class="back" href="#/read">All books</a> <a class="go" href="#/print/{text.id}">Print or save as PDF</a> <ShareLink label="Share this book" name={text.title} hash="#/list/text/{text.id}" /></p>
 
 <style>
   h2 { margin-bottom: 0.25rem; }
