@@ -741,3 +741,76 @@ About the English: it writes both "Śrīcakra" and "Śrī Cakra", and explains t
 | 674 | దేవతలలో బ్రాహ్మణుడైన శివుని దేవేరి | The new title follows the changed English and replaces the old one, a brahmin’s knowledge. A reader may be surprised that Śiva is called a brahmin. The explanation gives the reason, but is the title clear alone? |
 | 712 | ఒకే అచ్చులో ఒక పూర్తి నామం | The name is the single vowel ī. In Telugu that letter is also the common word for this. Is the name recognised as a sound with a meaning of its own? |
 | 919 | ఒక శరీర ద్రవ్యాన్ని | The note says only that the word can stand for a bodily substance used in some rites, as the English does. Is this discreet and clear enough, or would it puzzle a reader? |
+
+## The Devī Māhātmya and the Vedic texts, in Odia and Hindi
+
+On 2026-12-22 the 588 verses of the Devī Māhātmya and the 470 passages with meanings in the eleven Vedic books were translated from the app's English. A second Claude for each language read them all and corrected 110 in Odia and 71 in Hindi. Four verses were redone after that, when their English was corrected: Devī Māhātmya 2.47 and 8.31, Śrī Sūkta 27 (closing verses) and Kaṭha 6.17. No person has read any of them.
+
+The weapon śakti is बरछी and ବର୍ଚ୍ଛା, so that it is not heard as power. Bali is चढ़ावा and ନୈବେଦ୍ୟ, not animal sacrifice. The absolute is ब्रह्म and ବ୍ରହ୍ମ, never the name of the creator. In 8.31 the text does not settle before whom Kālī walks, so neither language says.
+
+### Doubtful places in these books in Odia
+
+| Place | Words | Doubt |
+|---|---|---|
+| Devi Mahatmyam 1.60 | ବିନୟ | Used for modesty (Sanskrit hrī), because ଲଜ୍ଜା already stands for lajjā in the same verse. In everyday Odia it means humility. |
+| Devi Mahatmyam 2.17 | ଦୁଇ ସନ୍ଧ୍ୟା | For the two twilights, dawn and dusk. In everyday Odia ସନ୍ଧ୍ୟା is only the evening, so a reader may hear two evenings. |
+| Devi Mahatmyam 3.21 | ମଇଁଷି | Used for the buffalo form of the asura. It is the general word, but many use it for the female; ମହିଷ would also fit his name. |
+| Devi Mahatmyam 5.3 | ଶୁମ୍ଭ ନିଜେ ବସିଲା | The English and Sanskrit change from they to he himself without a name. The Odia now names Śumbha, the elder and the ruler. |
+| Devi Mahatmyam 5.20 | ଧୈର୍ଯ୍ୟ | For patience (kṣānti). The word can also mean steadiness or fortitude, and some readers may expect କ୍ଷମା here. |
+| Devi Mahatmyam 5.21 | ଜନ୍ମ ଓ ପ୍ରକାରଭେଦ | For birth and kind (jāti). The usual word ଜାତି was avoided because it is heard as caste; ପ୍ରକାରଭେଦ is clear but bookish. |
+| Devi Mahatmyam 6.12 | ତଳ ମାଢ଼ି | For the lower jaw. The word can also mean the gum; the earlier ଥୋଡ଼ି means chin. |
+| Devi Mahatmyam 7.16 | ମହାସୁର ଚଣ୍ଡ | The English says only the great asura beside Muṇḍa. The Odia now names Caṇḍa, since 7.19 shows that he is the other fighter. |
+| Devi Mahatmyam 9.23 | ଜଳନ୍ତା ହୁଳା | For a firebrand (maholkā). ଉଲ୍କା was replaced because it is heard as a meteor, but the Sanskrit allows that sense too, and ହୁଳା is homely. |
+| Devi Mahatmyam 11.49 | ଭଅଁର | For bees, so that the name ଭ୍ରାମରୀ is understood. The ordinary word for a honey bee is ମହୁମାଛି. |
+| Devi Mahatmyam 13.8 | ରକ୍ତ ଛିଞ୍ଚା ନୈବେଦ୍ୟ | For offerings (bali) sprinkled with their own blood. ନୈବେଦ୍ୟ usually means food offered to a deity, so the two words may sound odd together. |
+| Purusha Suktam (Rigveda) 1.14 | ସ୍ୱର୍ଗ | "The sky unfolded" from his head is given as "heaven". This is the usual sense of dyauh, but a reader may expect the everyday word for sky. |
+| Sri Suktam 1.6 | ଭିତରର ମାୟାରୁ ଓ ବାହାରୁ ଆସୁଥିବା ଦୁର୍ଭାଗ୍ୟ | The Sanskrit line is hard and is explained in several ways. Does the Odia read clearly as misfortune from delusion within and misfortune from outside? |
+| Sri Rudram, Namakam 1.2 | ବାଣ, ଶର | "Arrow" and "shaft" are given with two words that both mean arrow in Odia, so the verse seems to praise the same thing twice. |
+| Sri Rudram, Namakam 4.4 | ମହାନ, ଛୋଟ | The word for "small" was changed because the earlier one can also mean petty or mean. Is the plain word respectful enough in a homage? |
+| Sri Rudram, Chamakam 1.4 | ଗଣ୍ଠି | The word for "joints" also means a knot, and in speech a swelling of the joints. A reader may prefer a clearer word. |
+| Sri Rudram, Chamakam 4.3 | ସରୁ ସୁଆଁ, ବଣୁଆ ସୁଆଁ, କାଙ୍ଗୁ | Names of three millets. Someone who knows the crops should confirm that these are the local names and that they are not confused. |
+| Ganapati Atharvashirsha 1.2 | ଉଚିତ | "What is right" (rta) is given with a word that means proper or fitting. The Sanskrit is closer to true order. The same word stands in Shanti Mantras 1.3 and 1.5. |
+| Isha Upanishad 1.1 | ତ୍ୟାଗ କରି ତାହାକୁ ଭୋଗ କର | "Enjoy it by letting go" is literal. The word for enjoy can suggest sensual pleasure or suffering a result, so a reader may want a softer verb. |
+| Isha Upanishad 1.9 to 1.11 | ଅଜ୍ଞାନତା, ଜ୍ଞାନ | Avidya and vidya are given as ignorance and knowledge, as in the English. Many explain them as rites and meditation, so "crosses death by ignorance" may puzzle a reader. |
+| Katha Upanishad 1.6 | ଦେଖ | "Look back" uses the familiar form, as if he speaks to himself. If he is speaking to his father, as many explain it, the respectful form is needed. |
+| Katha Upanishad 2.1 | ଶ୍ରେୟ, ପ୍ରିୟ | "The good" and "the pleasant" keep the Sanskrit terms. The second usually means "dear" in Odia, and the first can mean credit, so a short gloss might help. |
+| Katha Upanishad 6.17 | ଡେମ୍ଫରୁ ଭିତର ପତ୍ର | The Sanskrit is the inner reed drawn from its sheath; the English says blade from a stalk. Is this phrase natural for muñja grass? |
+| Shanti Mantras 1.8 | ପବିତ୍ର ବାଣୀ | "Sacred word" for brahma in the peace chant. Many readers will expect ବ୍ରହ୍ମ here; the Odia follows the English. Devi Suktam 1.6 uses the same phrase. |
+| Devi Suktam, Ratri 1.3 | ଉଷାଙ୍କୁ ତାଙ୍କ ସ୍ଥାନରେ ରଖିଲେ | Night put her sister Dawn "in her place". The English and the Odia can both mean Dawn's own place or Night's place; which is meant should be settled. |
+| Devi Suktam, Ratri 1.7 | ଘନ ଅଳଙ୍କାରରେ ସଜ୍ଜିତ | The darkness is "thick with ornament", probably the stars. Does the Odia read as an image of the night sky, or only as jewellery? |
+| Bhagya Suktam 1.1 | ଭଗଦେବ | The god Bhaga is called ଭଗଦେବ in all seven verses, since ଭଗ alone has a coarse everyday sense. Is the longer name natural? |
+| Bhagya Suktam 1.4 | ଅନୁଗ୍ରହ | For the goodwill (sumati) of the gods. ଶୁଭେଚ୍ଛା was replaced because it is heard as a greeting; ଅନୁଗ୍ରହ is closer to grace or favour. |
+| Mantra Pushpam 1.2 | ଆଶ୍ରୟ | For the "resting place" (āyatana) of the waters in verses 1.2 to 1.8. The word also means shelter or refuge; a reader may prefer ଆଧାର or ନିବାସ. |
+
+### Doubtful places in these books in Hindi
+
+| Place | Words | Doubt |
+|---|---|---|
+| Devi Mahatmyam 1.60 | शील | Used for modesty (Sanskrit hrī), because लज्जा already stands for lajjā in the same verse. In everyday Hindi it means good character; a reader may prefer संकोच. |
+| Devi Mahatmyam 1.39 | हे मनुष्यों में बाघ | Literal for "tiger among men", as chosen elsewhere in the app. Hindi readers may find नरश्रेष्ठ more natural as praise of a king. |
+| Devi Mahatmyam 2.42 | पचास नियुत | The number word niyuta is kept as in the English, and few home readers will know it. Its value differs between sources (a hundred thousand or a million). |
+| Devi Mahatmyam 5.3 | शुंभ स्वयं सँभाल बैठा | The English and Sanskrit change from "they" to "he himself" without a name. The Hindi now names Śumbha, the elder and the ruler, so that "he" is clear. |
+| Devi Mahatmyam 5.10 | नैर्ऋति | The name (Nairṛti) is not explained in either language, and is hard to read and to say. A short gloss may help. |
+| Devi Mahatmyam 5.21 | जन्म और प्रकार | For "birth and kind" (jāti). The usual word जाति was avoided because it is heard as caste; प्रकार is clear but a little flat. |
+| Devi Mahatmyam 7.16 | महान असुर चंड ने | The English says only "the great asura" beside Muṇḍa. The Hindi now names Caṇḍa, since 7.19 shows that he is the other fighter. |
+| Devi Mahatmyam 9.23 | बड़ी जलती मशाल | For "a great firebrand" (maholkā). The Sanskrit word can also be a great meteor, for which Hindi would say उल्का. |
+| Devi Mahatmyam 11.22 | अंधकारमयी | For "the dark one" (tāmasī). 1.68 uses तामसी for the same word; that keeps the link to tamas, but in everyday Hindi it can sound like blame. |
+| Śrī Sūkta 1.10 | पशुओं और अन्न की संपदा, शोभा और यश मुझमें निवास करें | The English takes the wealth of cattle and food as an explanation of beauty and glory; the Hindi reads as a list of separate things. A reader may prefer to join them. |
+| Śrī Sūkta, closing 1.33 | सहनशीलता | Used for the name Kṣamā, which can also mean forgiveness or the Earth. The app's chosen word for patience is kept, but Hindi readers may expect क्षमा. |
+| Śrī Rudram, Namakam 1.12 | म्यान | The word means a sword's sheath, as the English says, but the sentence before is about arrows, so it may surprise a reader. |
+| Śrī Rudram, Namakam 4.1 to 4.8 | सभा-रूपी, अश्व-रूपी, रथ-रूपी, कुम्हार-रूपी | The pattern for 'you who are ...' is literary and repeated many times. A reader should say whether 'आप सब, जो कुम्हार हैं' would be more natural. |
+| Śrī Rudram, Chamakam 2.1 | वेग | For 'force' (Sanskrit ama). The Hindi word is mostly heard as speed; बल is plainer, but it already stands for strength elsewhere in the hymn. |
+| Gaṇapati Atharvaśīrṣa 1.2 | उचित | For ṛta, 'what is right'. The word can be heard as merely 'suitable'. The same word is used in the Śānti Mantras, while Chamakam 3.2 keeps ऋत for 'order'. |
+| Kaṭha Upaniṣad, valli 2.18 | यह चेतन | For 'the knowing one'. The word means 'conscious, living'; a reader may prefer ज्ञानमय आत्मा. |
+| Kaṭha Upaniṣad, valli 2.23 and elsewhere | आत्मा ... चुनती है | Self is feminine, as in ordinary Hindi, while the Person and Lord are masculine plural for the same being. Vedānta prose sometimes treats the Self as masculine. |
+| Kaṭha Upaniṣad, valli 2.25 | चटनी | For the sauce poured over food. It is homely and follows the English, but some readers may find it too light for Death. |
+| Śānti Mantras 1.5 | आप दोनों ... थामे रहते हैं | Speech and mind are addressed with the respectful आप, like the Shining one just before. A reader may find तुम दोनों more natural for one's own speech and mind. |
+| Devī Sūkta 1.2 | उमड़ते हुए सोम | For 'the swelling Soma' (āhanas), a rare word that others read as 'pressed out'. The Hindi can suggest a flood or a rush of feeling. |
+| Devī Sūkta 1.6 | संघर्ष जगाती हूँ | For 'stir up contest' (samad). संघर्ष is also heard as hardship or struggle; युद्ध would be stronger than the English. |
+| Rātri Sūkta 1.3 | अपनी बहन उषा को अपना स्थान दे दिया | The English 'put her sister Dawn in her place' can mean Night's place or Dawn's own place. The Hindi says that Night gave up her own place to Dawn. |
+| Rātri Sūkta 1.6 | रात की लहरों की देवी | For ūrmyā, a name of Night linked to waves. The Hindi is literal and may puzzle a home reader. |
+| Rātri Sūkta 1.7 | घने अलंकरण वाला अंधकार | For darkness 'thick with ornament' (the stars are probably meant). Literal and rather bookish. |
+| Rātri Sūkta 1.8 | लाया हूँ | The singer speaks in the masculine form, as in the rest of the app. A woman reciting the hymn may notice it. |
+| Bhagya Sūkta 1.1 to 1.6 | भग देव | देव is added to the name Bhaga, because the bare word भग has a coarse sense in Hindi. In Devī Sūkta 1.2 the same form is used. |
+| Mantra Puṣpam 1.2 to 1.8 | आश्रय | For 'resting place' (āyatana). The word also means shelter or support; आधार or निवास-स्थान are other choices. |
+| Īśa Upaniṣad, verse 3 in both versions | आसुरी | For 'demonic' worlds (asurya). In everyday Hindi आसुरी is mostly said of character; असुरों के लोक would be plainer. |
