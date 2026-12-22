@@ -1,6 +1,6 @@
 // Works out festival days for one place, with the sun, moon and places of the Ekadashi dates. The rules are explained in docs/festivals.md.
 import type { Festival, FestivalId, Observed } from '../../app/festivals/festivals.ts'
-import { ekadashis, localDate, lunarMonth, sunriseAfter, sunsetAfter, sunSign, whenElongation, type Place } from '../ekadashi/calculate.ts'
+import { ekadashis, localDate, lunarMonth, sunriseAfter, sunsetAfter, sunSign, whenElongation, type Place } from '../../app/almanac/calculate.ts'
 
 const MINUTE = 60_000
 const DAY = 86_400_000
