@@ -2,8 +2,9 @@
 
     python tools/audio/render.py --jobs jobs.json --out clips
 
-jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps", "tries", "wav" and "extra".
+jobs.json is a list of {"id", "text"}, with optional "metre", "verse_text", "seed", "steps", "tries", "wav", "say", "again" and "extra".
 "text" is Devanagari, or Roman with marks. "extra" is copied into the result.
+"say" is a spelling that the voice reads better than "text". "again" remakes a finished clip.
 "wav": true also keeps the sound as it was before levelling and compression.
 Each clip gives clips/<id>.mp3 and clips/<id>.json. Finished clips are skipped, so a run can resume.
 """
@@ -138,7 +139,7 @@ def pick_metre(voice, job):
 
 
 def make(voice, ears, job, out, tries):
-    metre, text = pick_metre(voice, job), devanagari(job["text"])
+    metre, text = pick_metre(voice, job), devanagari(job.get("say", job["text"]))
     best, attempts = None, []
     for n in range(int(job.get("tries", tries))):
         # The renderer itself moves to seed + 1 when a clip is almost silent, so step by ten.
@@ -192,7 +193,7 @@ def main():
 
     os.makedirs(a.out, exist_ok=True)
     jobs = [j for j in json.load(open(a.jobs, encoding="utf-8"))
-            if not os.path.exists(os.path.join(a.out, j["id"] + ".json"))]
+            if j.get("again") or not os.path.exists(os.path.join(a.out, j["id"] + ".json"))]
     begin = time.time()
     voice, ears = load_voice(a.steps, a.threads, a.backend), Listener()
     print(f"loaded in {time.time() - begin:.0f}s, {len(jobs)} clips to make", flush=True)

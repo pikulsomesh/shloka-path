@@ -5525,6 +5525,140 @@
      "line": 0
     }
    }
+  ],
+  [
+   {
+    "id": "vsn-prayers-6-refrain-1",
+    "text": "oṃ namo viṣṇave prabhaviṣṇave",
+    "verse_text": "oṃ namo viṣṇave prabhaviṣṇave",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-prayers-6-refrain",
+     "line": 0
+    },
+    "say": "om namo viṣṇave prabhaviṣṇave",
+    "again": true
+   },
+   {
+    "id": "vsn-dhyana-2-refrain-1",
+    "text": "oṃ namo bhagavate vāsudevāya",
+    "verse_text": "oṃ namo bhagavate vāsudevāya",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-dhyana-2-refrain",
+     "line": 0
+    },
+    "say": "om namo bhagavate vāsudevāya",
+    "again": true
+   },
+   {
+    "id": "vsn-vanamali-names-refrain-1",
+    "text": "śrīsarvapraharaṇāyudha oṃ nama iti",
+    "verse_text": "śrīsarvapraharaṇāyudha oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-vanamali-names-refrain",
+     "line": 0
+    },
+    "say": "śrīsarvapraharaṇāyudha om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-vanamali-1-refrain-1",
+    "text": "śrīvāsudevo’bhirakṣatu oṃ nama iti",
+    "verse_text": "śrīvāsudevo’bhirakṣatu oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-vanamali-1-refrain",
+     "line": 0
+    },
+    "say": "śrīvāsudevo’bhirakṣatu om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-phalashruti-22-refrain-1",
+    "text": "na te yānti parābhavam oṃ nama iti",
+    "verse_text": "na te yānti parābhavam oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-phalashruti-22-refrain",
+     "line": 0
+    },
+    "say": "na te yānti parābhavam om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-closing-2-refrain-1",
+    "text": "stuta eva na saṃśaya oṃ nama iti",
+    "verse_text": "stuta eva na saṃśaya oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-closing-2-refrain",
+     "line": 0
+    },
+    "say": "stuta eva na saṃśaya om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-closing-3-refrain-1",
+    "text": "śrīvāsudeva namo’stu ta oṃ nama iti",
+    "verse_text": "śrīvāsudeva namo’stu ta oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-closing-3-refrain",
+     "line": 0
+    },
+    "say": "śrīvāsudeva namo’stu ta om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-closing-5-refrain-1",
+    "text": "śrīrāmanāma varānana oṃ nama iti",
+    "verse_text": "śrīrāmanāma varānana oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-closing-5-refrain",
+     "line": 0
+    },
+    "say": "śrīrāmanāma varānana om nama iti",
+    "again": true
+   },
+   {
+    "id": "vsn-closing-6-refrain-1",
+    "text": "sahasrakoṭīyugadhāriṇa oṃ nama iti",
+    "verse_text": "sahasrakoṭīyugadhāriṇa oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "vsn-closing-6-refrain",
+     "line": 0
+    },
+    "say": "sahasrakoṭīyugadhāriṇa om nama iti",
+    "again": true
+   },
+   {
+    "id": "apaduddharaka-rama-1-1",
+    "text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām",
+    "verse_text": "oṃ āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām । lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+    "metre": "anushtubh",
+    "extra": {
+     "verse": "apaduddharaka-rama-1",
+     "line": 0
+    },
+    "say": "om āpadāmapahartāraṃ dātāraṃ sarvasaṃpadām",
+    "again": true
+   },
+   {
+    "id": "dvadasanama-panjara-8-refrain-1",
+    "text": "oṃ nama iti",
+    "verse_text": "oṃ nama iti",
+    "metre": "prose",
+    "extra": {
+     "verse": "dvadasanama-panjara-8-refrain",
+     "line": 0
+    },
+    "say": "om nama iti",
+    "again": true
+   }
   ]
  ]
 }
