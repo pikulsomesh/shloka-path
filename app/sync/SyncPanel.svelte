@@ -54,8 +54,8 @@
     </div>
   {:else}
     <p>
-      Practise on your phone and carry on from your laptop. You sign in with Google, and your practice history and
-      settings are kept in a record at Google that no other learner can open. Recordings are never sent.
+      Practise on your phone and carry on from your laptop. You sign in with Google, and what syncs is kept in a
+      record at Google that no other learner can open.
     </p>
     <div class="actions">
       {#if syncing.state === 'ready'}
@@ -65,6 +65,18 @@
       {/if}
     </div>
   {/if}
+
+  <details>
+    <summary>What syncs and what stays here</summary>
+    <p>
+      <strong>On all your devices:</strong> practice history, finished lessons, japa rounds, favourites, playlists, where you stopped reading and
+      listening, your Ekadashi choices and the display settings.
+    </p>
+    <p>
+      <strong>Only on this device:</strong> your notes, recordings, verses you pasted, unfinished japa rounds, saved audio,
+      playback speed and other playback choices, and answers from review mode.
+    </p>
+  </details>
 
   <p class="message" role="status">{syncing.message}</p>
 </section>

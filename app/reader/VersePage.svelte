@@ -61,7 +61,9 @@
 <p class="back"><a href="#/read/{verse.id}">{text.title}</a></p>
 <div class="head">
   <h1>{title}</h1>
-  <span class="tools"><ScriptButton /><DisplayButton /></span>
+  <span class="tools"><a class="record" href="#/voice/{verse.id}" aria-label="Record this verse in a voice you know">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" /></svg>
+    </a><ScriptButton /><DisplayButton /></span>
 </div>
 <div class="about">
   {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
@@ -108,6 +110,8 @@
   .back { margin: 0; }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; position: relative; }
   .tools { display: flex; flex: none; }
+  .record { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; }
+  .record svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
   .about { display: flex; align-items: center; min-height: 1.5rem; }
   .verse { --line-size: 1.75rem; margin: 1.25rem 0; }
   .player { margin: 1.25rem 0; }

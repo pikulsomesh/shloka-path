@@ -36,7 +36,14 @@ export interface Clip {
 /** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
 export type Timings = Record<string, { sha256: string; words: number[] }>
 
-export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number }
+export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number } | OwnSound
+
+/** A line in a voice that was recorded on this device. */
+export interface OwnSound {
+  kind: 'own'
+  seconds: number
+  load: () => Promise<Float32Array>
+}
 
 export interface PlayerLine {
   /** Index in the verse's lines. */
@@ -52,6 +59,8 @@ export interface PlayerItem {
   verse: PlayerVerse
   /** Only the lines that can be heard. */
   lines: PlayerLine[]
+  /** Whose voice it is, when it was recorded on this device. */
+  voice?: string
 }
 
 export interface Catalog {

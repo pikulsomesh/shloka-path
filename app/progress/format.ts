@@ -64,7 +64,54 @@ export interface JapaEvent extends EventBase {
   beads: number
 }
 
-export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent
+/**
+ * Something that is kept or no longer kept, such as a favourite or a playlist. The newest event with a name wins.
+ * It is not practice, so it is left out of `ProgressEvent`.
+ */
+export interface KeepEvent extends EventBase {
+  kind: 'keep'
+  /** Such as "favourite/vsn-names-7". The names are described in `app/carry`. */
+  name: string
+  /** Nothing when it was taken off or deleted. */
+  value: string | null
+}
+
+/** One finished round of questions on the letters of a script. */
+export interface LettersEvent extends EventBase {
+  kind: 'letters'
+  script: string
+  /** The lesson it finished, or nothing for letters that came back for review. */
+  lesson?: string
+  right: string[]
+  missed: string[]
+}
+
+/** A promise to read a text. Only the newest one is being kept, whichever device it was made on. */
+export interface VowEvent extends EventBase {
+  kind: 'vow'
+  text: string
+  /** Once through in this many parts, one a day, or this many readings of the whole text. */
+  way: 'parts' | 'readings'
+  count: number
+  /** Why, in the learner's own words. */
+  intention?: string
+}
+
+/** One part of a vow that has been read. */
+export interface PartEvent extends EventBase {
+  kind: 'part'
+  vow: string
+  /** The last verse of the part. The verse is saved, not a number, so that the same part read on two devices counts once. */
+  to: string
+}
+
+/** The learner stopped a vow before its end. */
+export interface VowEndEvent extends EventBase {
+  kind: 'vow-end'
+  vow: string
+}
+
+export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | VowEndEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */
 export interface UnknownEvent extends EventBase {
@@ -100,6 +147,7 @@ type Fields = Record<string, unknown>
 const isObject = (value: unknown): value is Fields =>
   typeof value === 'object' && value !== null && !Array.isArray(value)
 const isText = (value: unknown): value is string => typeof value === 'string' && value !== ''
+const isTexts = (value: unknown): value is string[] => Array.isArray(value) && value.every(isText)
 const isTime = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value) && value >= 0
 const isRating = (value: unknown): value is Rating => ratings.some((name) => name === value)
 
@@ -118,7 +166,7 @@ function isSavedEvent(event: unknown): event is SavedEvent {
         isText(event.verse) &&
         steps.some((name) => name === event.step) &&
         (event.step === 'hear' ? event.rating === undefined : isRating(event.rating)) &&
-        (event.words === undefined || (Array.isArray(event.words) && event.words.every(isText)))
+        (event.words === undefined || isTexts(event.words))
       )
     case 'review':
       return isText(event.word) && isRating(event.rating)
@@ -126,6 +174,19 @@ function isSavedEvent(event: unknown): event is SavedEvent {
       return isText(event.text)
     case 'japa':
       return isText(event.item) && typeof event.beads === 'number' && Number.isInteger(event.beads) && event.beads > 0
+    case 'letters':
+      return isText(event.script) && (event.lesson === undefined || isText(event.lesson)) && isTexts(event.right) && isTexts(event.missed)
+    case 'vow':
+      return (
+        isText(event.text) &&
+        (event.way === 'parts' || event.way === 'readings') &&
+        typeof event.count === 'number' && Number.isInteger(event.count) && event.count > 0 &&
+        (event.intention === undefined || isText(event.intention))
+      )
+    case 'part':
+      return isText(event.vow) && isText(event.to)
+    case 'vow-end':
+      return isText(event.vow)
     default:
       return true
   }
@@ -199,5 +260,8 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
 }
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
-  return ['step', 'review', 'reading', 'japa'].includes(event.kind)
+  return ['step', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'vow-end'].includes(event.kind)
 }
+
+/** Whether an event is practice, and not only a plan. */
+export const isPractice = (event: SavedEvent): boolean => isKnown(event) && event.kind !== 'vow' && event.kind !== 'vow-end'

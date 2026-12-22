@@ -1,9 +1,10 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
 import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
-import { loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
+import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
 import { playingSeconds } from './sound'
-import { catalog, firstVerse } from './source'
+import { voices } from '../voice/voices.svelte'
+import { catalog, firstVerse, inChosenVoice } from './source'
 
 const { items } = catalog
 /** The texts that can be played whole, in reading order. */
@@ -26,10 +27,21 @@ class Session {
 
   constructor() {
     this.player.configure(this.how)
+    // Another tab or another device changed the lists or the places, or everything was deleted.
+    addEventListener('storage', ({ key }) => {
+      if (key !== KEY && key !== null) return
+      const { lists, places } = loadPreferences()
+      this.preferences = this.repair({ ...this.preferences, lists, places })
+    })
   }
 
   // Getters, not $derived: the session outlives the screen that creates it, and a $derived stops with its screen.
   get chosen(): PlayerItem[] {
+    const verses = this.chosenVerses
+    return voices.chosen ? verses.map(inChosenVoice) : verses
+  }
+
+  private get chosenVerses(): PlayerItem[] {
     const { kind, text, from, to } = this.preferences
     if (kind === 'list') return this.list ? listItems(items, this.list) : []
     return kind === 'whole' ? items.filter((item) => item.verse.text.id === text) : between(items, from, to)
@@ -101,6 +113,12 @@ class Session {
   setSleep(minutes: number): void {
     this.sleep = minutes
     if (this.player.active) this.player.sleepAfter(minutes)
+  }
+
+  /** Whose voice plays. What is playing stops, because it is in another voice. */
+  chooseVoice(id: string): void {
+    this.player.stop()
+    voices.choose(id)
   }
 
   showMeanings(meanings: boolean): void {

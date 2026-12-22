@@ -2,16 +2,28 @@
   import { nameOf } from '../lib/text'
   import BreakEditor from './BreakEditor.svelte'
   import MeaningEditor from './MeaningEditor.svelte'
-  import { corrected, lineAt, soundPath, type Decision, type Item, type Verse, type Word } from './model'
+  import type { Opinion } from './checks.svelte'
+  import { corrected, lineAt, senseProblem, soundPath, type Decision, type Item, type Verse, type Word } from './model'
   import Sound from './Sound.svelte'
 
   type Answer = Pick<Decision, 'verdict' | 'correction' | 'choice' | 'note'>
-  let { item, verse, place, onanswer, onskip }: { item: Item; verse?: Verse; place: string; onanswer: (answer: Answer) => void; onskip: () => void } = $props()
+  interface Props {
+    item: Item
+    verse?: Verse
+    place: string
+    /** What invited checkers said about this item. */
+    opinions?: Opinion[]
+    approve?: string
+    onanswer: (answer: Answer) => void
+    onskip: () => void
+  }
+  let { item, verse, place, opinions = [], approve = 'Approve', onanswer, onskip }: Props = $props()
 
   const voices: Record<string, string> = { vagdhenu: 'Vāgdhenu', ninada: 'Ninada' }
   const line = $derived('line' in item ? lineAt(verse, item.line) : undefined)
   const words = $derived(
-    !line ? []
+    item.kind === 'sense' ? (verse?.lines.flatMap(({ words }) => words).filter(({ name }) => name !== undefined && name === item.name) ?? [])
+    : !line ? []
     : item.kind === 'meaning' ? [line.words[item.word]!]
     : item.kind === 'pieces' ? line.words.filter((word) => word.at.includes(item.token))
     : line.words,
@@ -20,6 +32,7 @@
     item.kind === 'line' ? 'Whole line'
     : item.kind === 'clip' ? (item.reason === 'mismatch' ? 'Recording that may not match the text' : 'Recording')
     : item.kind === 'voice' ? 'Choose a voice'
+    : item.kind === 'sense' ? (item.reason === 'low' ? 'Uncertain meaning' : 'Meaning')
     : item.reason === 'long' ? 'Long word'
     : item.reason === 'low' ? 'Uncertain word'
     : 'Less certain word',
@@ -30,6 +43,7 @@
   let parts = $state<string[]>([])
   // The word last typed in keeps its row of letters. Hiding it on blur would move the buttons from under a tap.
   let active = $state(0)
+  let sense = $state<{ meaning?: string; explanation?: string }>({})
   let note = $state('')
   let problem = $state('')
   // Nobody can judge a recording that did not load.
@@ -37,6 +51,7 @@
   const unheard = $derived(Object.values(missing).some(Boolean))
 
   function startCorrecting() {
+    if (item.kind === 'sense') sense = { ...(item.seen.meaning && { meaning: item.seen.meaning }), ...(item.seen.explanation && { explanation: item.seen.explanation }) }
     easy = item.kind === 'pieces' ? item.seen : (line?.easy ?? '')
     parts = item.kind === 'pieces' ? [] : words.map((word) => word.parts.join(' + '))
     active = 0
@@ -49,11 +64,31 @@
 
   function saveCorrection(event: SubmitEvent) {
     event.preventDefault()
+    if (item.kind === 'sense') {
+      const correction = Object.fromEntries(Object.entries(sense).map(([field, text]) => [field, text.replace(/\s+/g, ' ').trim()]))
+      problem = senseProblem(item.seen, correction) ?? ''
+      if (!problem) onanswer({ verdict: 'correct', correction })
+      return
+    }
     if (!line || item.kind === 'clip' || item.kind === 'voice') return
     const correction = item.kind === 'pieces' ? easy : item.kind === 'meaning' ? split(parts[0]!) : { easy, words: parts.map(split) }
     const result = corrected(line, item, correction)
     if (typeof result === 'string') problem = result
     else onanswer({ verdict: 'correct', correction })
+  }
+
+  function usable({ correction }: Decision): boolean {
+    if (item.kind === 'sense') return !senseProblem(item.seen, correction)
+    return !!line && item.kind !== 'clip' && item.kind !== 'voice' && typeof corrected(line, item, correction) !== 'string'
+  }
+
+  /** A checker's correction in words, whatever the kind of item. */
+  function inWords({ correction }: Decision): string[] {
+    if (typeof correction === 'string') return [correction]
+    if (Array.isArray(correction)) return [correction.join(' + ')]
+    if (!correction) return []
+    if ('easy' in correction) return [correction.easy, ...correction.words.map((parts) => parts.join(' + ')).filter((text, i) => text !== words[i]?.parts.join(' + '))]
+    return Object.values(correction)
   }
 
   function saveNote(event: SubmitEvent) {
@@ -95,6 +130,17 @@
       <ul class={{ big: item.kind === 'meaning' }}>{#each words as word, i (i)}{@render analysis(word)}{/each}</ul>
     {/if}
     {#if item.kind !== 'line'}<p class="context">In the line: <span lang="sa">{line?.printed}</span></p>{/if}
+  {:else if item.kind === 'sense'}
+    {#if item.name !== undefined}
+      <ul class="big">{#each words as word (word.name)}{@render analysis(word)}{/each}</ul>
+    {:else}
+      {#each verse?.lines ?? [] as { printed } (printed)}<p class="printed" lang="sa">{printed}</p>{/each}
+    {/if}
+    {#if mode !== 'correct'}
+      {#if item.seen.meaning}<p class="sense">{item.seen.meaning}</p>{/if}
+      {#if item.seen.explanation}<p>{item.seen.explanation}</p>{/if}
+    {/if}
+    {#if item.seen.uncertain}<p class="context">{item.seen.uncertain}</p>{/if}
   {:else if item.kind === 'clip'}
     <p class="big">{line?.printed}</p>
     {#if item.clip.screen?.result === 'mismatch' && item.clip.screen.heard}<p>The automatic check heard: <span class="heard">{item.clip.screen.heard}</span></p>{/if}
@@ -114,11 +160,30 @@
     </div>
   {/if}
 
+  {#if opinions.length && mode === 'view'}
+    <ul class="opinions" aria-label="What checkers said">
+      {#each opinions as { who, decision }, i (i)}
+        <li>
+          <strong>{who}: {{ approve: 'this is right', correct: 'this should be', redo: 'a note' }[decision.verdict]}</strong>
+          {#each inWords(decision) as text, k (k)}<span lang={item.kind === 'sense' ? 'en' : 'sa'}>{text}</span>{/each}
+          {#if decision.note}<span>{decision.note}</span>{/if}
+          {#if decision.verdict === 'correct' && usable(decision)}
+            <button type="button" onclick={() => onanswer({ verdict: 'correct', correction: decision.correction })}>Use this correction</button>
+          {/if}
+        </li>
+      {/each}
+    </ul>
+  {/if}
+
   {#if mode === 'correct'}
     <form onsubmit={saveCorrection}>
       {#if item.kind === 'pieces'}<BreakEditor printed={item.printed} bind:easy />{/if}
       {#if item.kind === 'line' && line}<BreakEditor printed={line.printed} bind:easy />{/if}
-      {#if item.kind !== 'pieces'}
+      {#if item.kind === 'sense'}
+        {#each Object.keys(sense) as field (field)}
+          <label>{field === 'meaning' ? 'Meaning' : 'Explanation'}<textarea rows={field === 'meaning' ? 4 : 6} bind:value={sense[field as 'meaning']}></textarea></label>
+        {/each}
+      {:else if item.kind !== 'pieces'}
         {#each words as word, i (i)}<MeaningEditor bind:parts={parts[i]!} label={word.form} active={active === i} onactive={() => (active = i)} />{/each}
       {/if}
       {#if problem}<p class="problem" role="alert">{problem}</p>{/if}
@@ -139,7 +204,7 @@
     </form>
   {:else}
     <div class="actions">
-      {#if item.kind !== 'voice'}<button type="button" class="main" disabled={unheard} onclick={() => onanswer({ verdict: 'approve' })}>Approve</button>{/if}
+      {#if item.kind !== 'voice'}<button type="button" class="main" disabled={unheard} onclick={() => onanswer({ verdict: 'approve' })}>{approve}</button>{/if}
       {#if item.kind !== 'voice' && item.kind !== 'clip'}<button type="button" onclick={startCorrecting}>Correct</button>{/if}
       <button type="button" onclick={() => { problem = ''; mode = 'note' }}>{item.kind === 'voice' ? 'Neither is right' : item.kind === 'clip' ? 'Remake it' : 'Leave a note'}</button>
       <button type="button" onclick={onskip}>Skip</button>
@@ -162,6 +227,9 @@
   .big .form { font-size: 1.75rem; }
   .whole { font-family: var(--verse); font-size: 1.1rem; }
   .quiet { color: var(--muted); }
+  .sense { font-size: 1.1rem; }
+  .opinions { padding-top: 0.5rem; border-top: 1px solid var(--line); }
+  .opinions button { margin-top: 0.5rem; }
   .place a { color: inherit; }
   .voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 0 2rem; }
   .voices h2 { margin-top: 1rem; }

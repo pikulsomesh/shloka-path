@@ -12,6 +12,8 @@
     tamil: 'Raised numbers show sounds that Tamil has no letter for: க is k, க² is kh, க³ is g and க⁴ is gh.',
   }
   const note = $derived(notes[settings.script])
+  /** The scripts that have lessons. */
+  const lessons = $derived(settings.script === 'devanagari' || settings.script === 'odia')
 </script>
 
 <div>
@@ -22,6 +24,7 @@
     {/each}
   </select>
   {#if note}<p id="{id}-note">{note} <a href="#/help/scripts">More about scripts</a></p>{/if}
+  {#if lessons}<p><a href="#/learn-script/{settings.script}">Learn to read {scripts[settings.script].name}</a></p>{/if}
 </div>
 
 <style>

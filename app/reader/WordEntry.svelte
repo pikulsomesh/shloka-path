@@ -9,6 +9,7 @@
   import { nameSource, otherSource, sourceOf } from '../meanings/sources'
   import { translate } from '../meanings/translations.svelte'
   import WordMeaning from '../meanings/WordMeaning.svelte'
+  import MeaningLabel from '../review/MeaningLabel.svelte'
   import Commentary from './Commentary.svelte'
 
   /** On a name's own page the heading stands above, and the link to that page is not needed. */
@@ -35,7 +36,7 @@
     {#await settings.depth !== 'short' && meaningOfName(name) then more}
       {#if more && more.explanation}<p><Meaning source={nameSource(name, 'explanation')} english={more.explanation} /></p>{/if}
       {#if more && more.uncertain}<p class="doubt"><Meaning source={nameSource(name, 'uncertain')} english={more.uncertain} /></p>{/if}
-      {#if more && more.explanation}<p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>{/if}
+      {#if more && more.explanation}<p class="source"><MeaningLabel id="sense/vsn/{name.n}" meaning={more} /></p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then open the name again.</p>
     {/await}

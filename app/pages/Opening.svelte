@@ -5,6 +5,7 @@
   import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
   import Lotus from '../lib/Lotus.svelte'
+  import { onArrival } from '../lib/local'
   import { linksOn } from '../lib/plugins'
   import { toDevanagari } from '../lib/sanskrit'
   import { findVerse, texts } from '../lib/text'
@@ -12,7 +13,7 @@
   import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
   import { path, titleOf } from '../progress/verses'
-  import { lastPlace } from '../reader/place'
+  import { KEY as PLACE, lastPlace } from '../reader/place'
 
   const doing: Record<Step, string> = {
     hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
@@ -24,7 +25,9 @@
   const lesson = $derived(nextLesson(path, progress.done))
   const started = $derived(progress.done.size > 0)
   const first = texts[0]!.verses.find((verse) => verse.id === 'vsn-names-1')!
-  const reading = findVerse(lastPlace()?.id ?? '') ?? { verse: first, text: texts[0]! }
+  let place = $state(lastPlace()?.id)
+  $effect(() => onArrival([PLACE], () => (place = lastPlace()?.id)))
+  const reading = $derived(findVerse(place ?? '') ?? { verse: first, text: texts[0]! })
   const words = toDevanagari(first.lines[0]!.printed.split(' ').slice(0, 2).join(' '))
 </script>
 

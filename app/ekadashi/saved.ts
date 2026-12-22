@@ -1,10 +1,12 @@
+import { noteChange } from '../lib/local'
+
 export type ReadingView = 'easy' | 'printed'
 /** Whose days to show in the guide and put in a calendar. */
 export type Keeps = 'both' | 'smarta' | 'vaishnava'
 
-const PLACE = 'shloka-path-ekadashi-place'
-const VIEW = 'shloka-path-ekadashi-view'
-const KEEPS = 'shloka-path-ekadashi-keeps'
+export const PLACE = 'shloka-path-ekadashi-place'
+export const VIEW = 'shloka-path-ekadashi-view'
+export const KEEPS = 'shloka-path-ekadashi-keeps'
 
 function read(key: string): string | null {
   try {
@@ -16,8 +18,10 @@ function read(key: string): string | null {
 
 function write(key: string, value: string | null): void {
   try {
+    if (localStorage.getItem(key) === value) return
     if (value === null) localStorage.removeItem(key)
     else localStorage.setItem(key, value)
+    noteChange()
   } catch {
     // Storage is blocked, so this lasts only until the page closes.
   }
@@ -35,4 +39,6 @@ export function savedKeeps(): Keeps {
   const saved = read(KEEPS)
   return saved === 'smarta' || saved === 'vaishnava' ? saved : 'both'
 }
-export const saveKeeps = (keeps: Keeps): void => write(KEEPS, keeps)
+export function saveKeeps(keeps: Keeps): void {
+  if (savedKeeps() !== keeps) write(KEEPS, keeps)
+}

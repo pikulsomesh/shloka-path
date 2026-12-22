@@ -11,7 +11,7 @@ export interface ReviewState {
   due: Day | null
 }
 
-const stateAt = (stage: number, from: Day): ReviewState => {
+export const stateAt = (stage: number, from: Day): ReviewState => {
   const wait = intervals[stage]
   return { stage, due: wait === undefined ? null : addDays(from, wait) }
 }
