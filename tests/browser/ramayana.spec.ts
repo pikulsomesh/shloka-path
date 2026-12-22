@@ -12,6 +12,7 @@ test('the Sundara Kanda opens on its own, and remembers its own place', async ({
 
   await page.goto('#/book/ramayana/1/3')
   await expect(page.getByRole('heading', { level: 1, name: 'Bāla Kāṇḍa 3' })).toBeVisible()
+  await expect(page.locator('#block-0')).toBeVisible()
   await page.goto('#/book/ramayana/5')
   await expect(page.getByRole('link', { name: /^Continue: Sundara Kāṇḍa 1/ })).toBeVisible()
   await page.goto('#/book/ramayana')

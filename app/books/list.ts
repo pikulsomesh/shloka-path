@@ -6,6 +6,8 @@ export interface BookEntry {
   division?: string
   title: string
   about: string
+  /** 'sa', 'or' or 'awa'. */
+  language: string
   chapters: number
   /** The size of the whole text before it is compressed. */
   bytes: number

@@ -61,9 +61,10 @@ export function packBooks(): void {
     for (const old of readdirSync(folder)) if (!wanted.has(old)) rmSync(join(folder, old))
     save(join(folder, 'index.json'), index)
     for (const [name, chapters] of Object.entries(files)) save(join(folder, `${name}.json`), chapters)
+    const language = info.language ?? 'sa'
     const bytes = (start = '') => Object.entries(files).reduce((sum, [name, chapters]) => sum + (name.startsWith(start) ? Buffer.byteLength(JSON.stringify(chapters)) : 0), 0)
-    const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))
-    return [{ id, title: info.title, about: info.about, order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes: bytes() }, ...alone]
+    const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, language, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))
+    return [{ id, title: info.title, about: info.about, order: info.order, language, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes: bytes() }, ...alone]
   })
   save(join(out, 'list.json'), list.sort((a, b) => a.order - b.order))
 }
