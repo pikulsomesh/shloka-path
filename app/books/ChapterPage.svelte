@@ -76,11 +76,11 @@
   }
 
   function place(first: Item, last: Item): string {
-    const chapterName = `${here!.part.title} ${here!.entry.id}`
+    const name = chapterName(here!.entry, here!.part)
     const end = items.findLast(({ block }) => block.number)?.block.number
     const numbers = items.slice(first.i, last.i + 1).flatMap(({ block }) => block.number ?? [])
-    if (!numbers.length || !end) return chapterName
-    return `${chapterName} · ${numbers.length === 1 ? t`Verse ${numbers[0]!} of ${end}` : t`Verses ${numbers[0]!} to ${numbers.at(-1)!} of ${end}`}`
+    if (!numbers.length || !end) return name
+    return `${name} · ${numbers.length === 1 ? t`Verse ${numbers[0]!} of ${end}` : t`Verses ${numbers[0]!} to ${numbers.at(-1)!} of ${end}`}`
   }
 
   function onturn(first: Item) {
