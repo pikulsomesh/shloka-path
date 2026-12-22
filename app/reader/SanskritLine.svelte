@@ -93,7 +93,7 @@
   .heard { background: var(--heard); box-shadow: 0 0 0 0.12em var(--heard), 0 0.25em 0 0.06em var(--accent); }
   .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
   .short:first-child { text-align: start; }
-  .blank { max-width: 100%; min-width: 1.75rem; height: 1.6em; padding: 0 0.2em; border: 0; border-bottom: 2px dashed var(--muted); border-radius: 0; background: none; color: inherit; font: inherit; line-height: 1.6; text-align: start; text-indent: 0; white-space: nowrap; vertical-align: baseline; cursor: pointer; }
+  .blank { max-width: 100%; min-width: 1.75rem; height: 1.6em; padding: 0 0.2em; border: 0; border-bottom: 2px solid var(--muted); border-radius: 0; background: none; color: inherit; font: inherit; line-height: 1.6; text-align: start; text-indent: 0; white-space: nowrap; vertical-align: baseline; cursor: pointer; }
   /* An empty button would sit on its lower edge, below the words beside it. */
   .blank::after { content: '\200b'; }
   @media (hover: hover) {

@@ -86,3 +86,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
 | 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
 | 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
+| 2026-12-22 | "Learn by heart" hides about two words in each round, from the ends of the lines, and keeps the first word of each line longest | The start of a line brings back the rest. Nothing is saved until the learner has said the whole verse and rated it |
+| 2026-12-22 | A verse said from memory comes back whole after 1, 3, 7, 14 and 30 days, on the Learn by heart page only | It uses the same saved tries as lessons, so sync and export are unchanged, and Today does not get a second pile of work |

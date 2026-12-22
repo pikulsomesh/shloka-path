@@ -11,7 +11,7 @@
 
 <p class="back"><a href="#/practise">Practise</a></p>
 <h1>Learn by heart</h1>
-<p>Words disappear a few at a time, until you can say the whole verse. You judge how it went, and nothing is recorded.</p>
+<p>Words disappear a few at a time, until you can say the whole verse. You judge how it went, and your voice is not recorded.</p>
 {#if next}
   <p><a class="progress-button main" href="#/by-heart/{next.id}">{again.length > 0 ? 'Say again' : known > 0 ? 'Continue' : 'Start'}: {titleOf(next)}</a></p>
 {/if}
