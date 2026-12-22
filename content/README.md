@@ -11,6 +11,7 @@ To add a text, follow [the guide](../docs/adding-a-text.md). A job then writes t
 - `sources/` holds the open data that the texts are checked against. `vsn-readings.json` lists where the printed wording differs from it, and `docs/variants.md` is made from that list.
 - `texts/vsn/names.data.json` is written by `tools/import-source.mjs`. Do not edit it by hand.
 - `themes/vsn.json` groups the names by theme, for `app/names`. It is edited by hand. A `note` says why a name is there when its short meaning does not show it.
+- `questions/vsn.json` holds the names that the app asks about, sorted into kinds of meaning. Names of one kind mean nearly the same and never stand in one question, so put a new name in the kind it is closest to, and leave out a name whose other explanation belongs to another kind.
 - `about/<id>.json` is the page behind a text, for `app/about`: what the text says about itself, then what came later. Every statement needs a source.
 - `traditions/vsn.json` puts two commentaries side by side for the names they explain differently, and `offering/vsn.json` holds each name as it is said between “oṃ” and “namaḥ”. Both are edited by hand and unreviewed. A `note` in the second says what is uncertain.
 - `drafts/` holds the short form that `tools/draft-verses.ts` turns into the full format. After that the `.json` file is the one to edit.

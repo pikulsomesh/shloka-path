@@ -7,11 +7,12 @@
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentaries from './Commentaries.svelte'
   import NameRow from './NameRow.svelte'
+  import Questions from './Questions.svelte'
   import Repeat from './Repeat.svelte'
   import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
   import { t } from '../lib/labels'
 
-  /** Nothing, a theme, "repeats" (with the number of a name to open at), "others" or "commentaries". */
+  /** Nothing, a theme, "repeats" (with the number of a name to open at), "others", "commentaries" or "questions". */
   let { rest }: { rest: string[] } = $props()
 
   const same = repeated(names)
@@ -19,6 +20,7 @@
   // labels
   const titles: Record<string, string> = {
     repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side',
+    questions: 'Five gentle questions',
   }
 
   let file = $state.raw<ThemeFile | null>(null)
@@ -57,6 +59,8 @@
   {#each same as group (group[0]!.n)}<Repeat same={group} />{/each}
 {:else if page === 'commentaries'}
   <Commentaries />
+{:else if page === 'questions'}
+  <Questions />
 {:else if failed}
   <p>The themes could not be loaded. Check your connection, then open this page again.</p>
 {:else if file}
@@ -93,6 +97,12 @@
           <a href="#/stories">
             <strong>Stories behind the names</strong>
             <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#/names/questions">
+            <strong>{t(titles.questions)}</strong>
+            <span class="about">See which meanings have stayed with you. No timer and no score.</span>
           </a>
         </li>
         {#each file.themes as item (item.id)}

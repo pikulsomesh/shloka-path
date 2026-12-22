@@ -1,0 +1,29 @@
+{
+  "text": "vsn",
+  "review": "unreviewed",
+  "kinds": [
+    {"id": "looks", "about": "How he looks", "names": [41, 49, 59, 140, 196, 216, 311, 344, 345, 347, 353, 456, 541, 556, 561, 615, 616, 737, 738, 740, 766, 794, 844, 945]},
+    {"id": "weapons", "about": "What he carries", "names": [76, 181, 546, 562, 568, 857, 908, 993, 994, 997, 998]},
+    {"id": "creatures", "about": "The forms of animals, and the dwarf", "names": [21, 92, 152, 193, 200, 536, 538, 674]},
+    {"id": "nature", "about": "Sun, moon, fire, water and the seasons", "names": [90, 277, 281, 293, 323, 416, 418, 441, 483, 505, 555, 826, 881, 913]},
+    {"id": "maker", "about": "He makes the world and is its father", "names": [51, 88, 99, 117, 472, 588, 663, 946, 970, 990]},
+    {"id": "strength", "about": "He is strong, wins, and is feared", "names": [75, 171, 172, 174, 175, 208, 357, 362, 412, 421, 509, 520, 524, 537, 549, 639, 716, 741, 775, 781, 798, 820, 833, 862, 948]},
+    {"id": "lord", "about": "He rules", "names": [65, 85, 96, 133, 134, 162, 341, 377, 399, 492, 533, 626, 647, 734, 750, 761, 991]},
+    {"id": "shelter", "about": "He holds the world up and shelters it", "names": [86, 182, 369, 484, 496, 614, 756, 852, 894, 928]},
+    {"id": "giver", "about": "He gives wealth and what is wished for", "names": [269, 295, 298, 330, 570, 652, 693, 851]},
+    {"id": "lakshmi", "about": "He is the home and husband of Lakṣmī", "names": [183, 361, 602, 603]},
+    {"id": "joy", "about": "Bliss and peace", "names": [87, 336, 391, 431, 433, 435, 525, 526, 527, 581, 582, 584, 617, 618, 728]},
+    {"id": "wisdom", "about": "He knows, sees and teaches", "names": [52, 122, 128, 132, 173, 199, 210, 451, 453, 454, 666, 771, 815, 920]},
+    {"id": "worship", "about": "Sacrifice, praise and worship", "names": [242, 439, 445, 446, 503, 522, 634, 675, 679, 680, 681, 698, 727, 749, 873, 879, 887, 971, 973, 979]},
+    {"id": "dharma", "about": "Dharma and truth", "names": [106, 112, 212, 476, 510, 595, 870]},
+    {"id": "lasting", "about": "He has no beginning, change or end", "names": [13, 17, 31, 55, 57, 95, 119, 120, 198, 203, 352, 363, 481, 521, 627, 745, 897, 941]},
+    {"id": "beyond", "about": "He is beyond the senses, thought and words", "names": [47, 56, 169, 177, 304, 382, 543, 545, 656, 722, 778, 830, 832, 911]},
+    {"id": "everywhere", "about": "He is everywhere, in many forms", "names": [2, 115, 123, 224, 227, 240, 271, 467, 723, 724, 880]},
+    {"id": "purity", "about": "He is pure and makes others pure", "names": [63, 146, 155, 251, 291, 600, 636, 637, 687, 831, 925, 929]},
+    {"id": "release", "about": "The way to freedom, and its goal", "names": [12, 337, 365, 397, 585]},
+    {"id": "healing", "about": "Medicine and healer", "names": [287, 578, 579]},
+    {"id": "love", "about": "A friend, loving and loved", "names": [236, 310, 342, 460, 471, 651, 733, 736, 792, 872]},
+    {"id": "life", "about": "Breath and food", "names": [142, 223, 349, 962, 983, 984]},
+    {"id": "family", "about": "Son and brother", "names": [322, 340, 989]}
+  ]
+}

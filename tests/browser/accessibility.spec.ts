@@ -45,6 +45,7 @@ const pages = [
   'learn-script/odia/vishnu',
   'prayers',
   'names/commentaries',
+  'names/questions',
   'offering',
   'offering/say',
   'stories',
