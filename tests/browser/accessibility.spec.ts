@@ -25,6 +25,9 @@ const pages = [
   'sounds/long-and-short',
   'sounds/verse-beat',
   'sounds/why-h-changes',
+  'learn-script',
+  'learn-script/devanagari/rama',
+  'learn-script/odia/vishnu',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
