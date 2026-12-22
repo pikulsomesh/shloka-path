@@ -1,0 +1,6687 @@
+{
+  "section": "hymn",
+  "title": "Rāma Rakṣā Stotram",
+  "verses": [
+    {
+      "id": "rama-raksha-p1",
+      "section": "hymn",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "asya śrīrāmarakṣāstotramantrasya budhakauśika ṛṣiḥ śrīsītārāmacandro devatā",
+          "easy": "asya śrī-rāma-rakṣā-stotra-mantrasya budha-kauśika ṛṣiḥ śrī-sītā-rāma-candro devatā",
+          "words": [
+            {
+              "form": "asya",
+              "parts": [
+                "asya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmarakṣāstotramantrasya",
+              "parts": [
+                "śrī",
+                "rāma",
+                "rakṣā",
+                "stotra",
+                "mantrasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the mantra that is the hymn \"Protection by Rāma\"",
+              "confidence": "high"
+            },
+            {
+              "form": "budhakauśikaḥ",
+              "parts": [
+                "budhakauśikaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Budhakauśika",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṣiḥ",
+              "parts": [
+                "ṛṣiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before ṛ",
+              "meaning": "the seer",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīsītārāmacandraḥ",
+              "parts": [
+                "śrī",
+                "sītā",
+                "rāmacandraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma with Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "devatā",
+              "parts": [
+                "devatā"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "the deity",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anuṣṭup chandaḥ sītā śaktiḥ śrīmaddhanumān kīlakam",
+          "easy": "anuṣṭup chandaḥ sītā śaktiḥ śrīmad-dhanumān kīlakam",
+          "words": [
+            {
+              "form": "anuṣṭup",
+              "parts": [
+                "anuṣṭup"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "anuṣṭubh",
+              "confidence": "high"
+            },
+            {
+              "form": "chandaḥ",
+              "parts": [
+                "chandaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the metre",
+              "confidence": "high"
+            },
+            {
+              "form": "sītā",
+              "parts": [
+                "sītā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktiḥ",
+              "parts": [
+                "śaktiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the power",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmaddhanumān",
+              "parts": [
+                "śrīmat",
+                "hanumān"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t + h becomes ddh"
+              ],
+              "meaning": "the glorious Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "kīlakam",
+              "parts": [
+                "kīlakam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the pin that holds it",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīrāmacandraprītyarthe rāmarakṣāstotrajape viniyogaḥ",
+          "easy": "śrī-rāma-candra-prītyarthe rāma-rakṣā-stotra-jape viniyogaḥ",
+          "words": [
+            {
+              "form": "śrīrāmacandraprītyarthe",
+              "parts": [
+                "śrī",
+                "rāmacandra",
+                "prīti",
+                "arthe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "to please Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmarakṣāstotrajape",
+              "parts": [
+                "rāma",
+                "rakṣā",
+                "stotra",
+                "jape"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in reciting the Rāma Rakṣā",
+              "confidence": "high"
+            },
+            {
+              "form": "viniyogaḥ",
+              "parts": [
+                "viniyogaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "its use",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This is the Rāma Rakṣā, a hymn used as a mantra. Its seer is Budhakauśika, its deity is Rāma with Sītā, its metre is anuṣṭubh, its power is Sītā, and its pin is Hanumān. It is recited to please Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-dhyana-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "sragdhara",
+      "lines": [
+        {
+          "printed": "dhyāyedājānubāhuṃ dhṛtaśaradhanuṣaṃ baddhapadmāsanasthaṃ pītaṃ vāso vasānaṃ navakamaladalaspardhinetraṃ prasannam",
+          "easy": "dhyāye-dājānu-bāhuṃ dhṛta-śara-dhanuṣaṃ baddha-padmā-sanasthaṃ pītaṃ vāso vasānaṃ nava-kamala-dala-spardhi-netraṃ prasannam",
+          "words": [
+            {
+              "form": "dhyāyet",
+              "parts": [
+                "dhyāyet"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one should meditate on",
+              "confidence": "high"
+            },
+            {
+              "form": "ājānubāhum",
+              "parts": [
+                "ājānu",
+                "bāhum"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before ā becomes d",
+              "meaning": "him whose arms reach his knees",
+              "confidence": "high"
+            },
+            {
+              "form": "dhṛtaśaradhanuṣam",
+              "parts": [
+                "dhṛta",
+                "śara",
+                "dhanuṣam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "who holds arrows and a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "baddhapadmāsanastham",
+              "parts": [
+                "baddha",
+                "padma",
+                "āsana",
+                "stham"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "who sits in the lotus posture",
+              "confidence": "high"
+            },
+            {
+              "form": "pītam",
+              "parts": [
+                "pītam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "yellow",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsaḥ",
+              "parts": [
+                "vāsaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "garment",
+              "confidence": "high"
+            },
+            {
+              "form": "vasānam",
+              "parts": [
+                "vasānam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "wearing",
+              "confidence": "high"
+            },
+            {
+              "form": "navakamaladalaspardhinetram",
+              "parts": [
+                "nava",
+                "kamala",
+                "dala",
+                "spardhi",
+                "netram"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "whose eyes rival fresh lotus petals",
+              "confidence": "high"
+            },
+            {
+              "form": "prasannam",
+              "parts": [
+                "prasannam"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "gentle",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vāmāṅkārūḍhasītāmukhakamalamilallocanaṃ nīradābhaṃ nānālaṅkāradīptaṃ dadhatamurujaṭāmaṇḍanaṃ rāmacandram",
+          "easy": "vāmāṅkā-rūḍha-sītā-mukha-kamala-milal-locanaṃ nīradābhaṃ nānā-laṅkāra-dīptaṃ dadhata-muru-jaṭā-maṇḍanaṃ rāmacandram",
+          "words": [
+            {
+              "form": "vāmāṅkārūḍhasītāmukhakamalamilallocanam",
+              "parts": [
+                "vāma",
+                "aṅka",
+                "ārūḍha",
+                "sītā",
+                "mukha",
+                "kamala",
+                "milat",
+                "locanam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā",
+                "t before l becomes l"
+              ],
+              "meaning": "whose eyes meet the lotus face of Sītā, seated on his left side",
+              "confidence": "high"
+            },
+            {
+              "form": "nīradābham",
+              "parts": [
+                "nīrada",
+                "ābham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "dark as a rain cloud",
+              "confidence": "high"
+            },
+            {
+              "form": "nānālaṅkāradīptam",
+              "parts": [
+                "nānā",
+                "alaṅkāra",
+                "dīptam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "bright with many ornaments",
+              "confidence": "high"
+            },
+            {
+              "form": "dadhatam",
+              "parts": [
+                "dadhatam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "wearing",
+              "confidence": "high"
+            },
+            {
+              "form": "urujaṭāmaṇḍanam",
+              "parts": [
+                "uru",
+                "jaṭā",
+                "maṇḍanam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the ornament of wide matted locks",
+              "confidence": "medium",
+              "note": "The 1912 print has \"maṇḍalam\", a wide circle of matted locks."
+            },
+            {
+              "form": "rāmacandram",
+              "parts": [
+                "rāmacandram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Meditate on Rāmacandra, whose arms reach his knees, who holds a bow and arrows and sits in the lotus posture. He wears a yellow garment, and his gentle eyes rival fresh lotus petals. His eyes meet the lotus face of Sītā, who sits on his left. He is dark as a rain cloud, bright with many ornaments, and wears his hair in wide matted locks.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "caritaṃ raghunāthasya śatakoṭipravistaram",
+          "easy": "caritaṃ raghunāthasya śatakoṭi-pravistaram",
+          "words": [
+            {
+              "form": "caritam",
+              "parts": [
+                "caritam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the story",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthasya",
+              "parts": [
+                "raghu",
+                "nāthasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "śatakoṭipravistaram",
+              "parts": [
+                "śata",
+                "koṭi",
+                "pravistaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "spread over a hundred crores",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ekaikamakṣaraṃ puṃsāṃ mahāpātakanāśanam",
+          "easy": "ekaika-makṣaraṃ puṃsāṃ mahā-pātaka-nāśanam",
+          "words": [
+            {
+              "form": "ekaikam",
+              "parts": [
+                "eka",
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "each single",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaram",
+              "parts": [
+                "akṣaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "syllable",
+              "confidence": "high"
+            },
+            {
+              "form": "puṃsām",
+              "parts": [
+                "puṃsām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "of people",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāpātakanāśanam",
+              "parts": [
+                "mahā",
+                "pātaka",
+                "nāśanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "destroys great sins",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The story of Rāma spreads over a hundred crores of verses. Each single syllable of it destroys a person's great sins.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dhyātvā nīlotpalaśyāmaṃ rāmaṃ rājīvalocanam",
+          "easy": "dhyātvā nīlotpala-śyāmaṃ rāmaṃ rājīva-locanam",
+          "words": [
+            {
+              "form": "dhyātvā",
+              "parts": [
+                "dhyātvā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having meditated on",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlotpalaśyāmam",
+              "parts": [
+                "nīla",
+                "utpala",
+                "śyāmam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "dark as a blue lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rājīvalocanam",
+              "parts": [
+                "rājīva",
+                "locanam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "lotus-eyed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jānakīlakṣmaṇopetaṃ jaṭāmukuṭamaṇḍitam",
+          "easy": "jānakī-lakṣmaṇo-petaṃ jaṭā-mukuṭa-maṇḍitam",
+          "words": [
+            {
+              "form": "jānakīlakṣmaṇopetam",
+              "parts": [
+                "jānakī",
+                "lakṣmaṇa",
+                "upetam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "with Jānakī and Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭāmukuṭamaṇḍitam",
+              "parts": [
+                "jaṭā",
+                "mukuṭa",
+                "maṇḍitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "adorned with a crown of matted hair",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Meditate on Rāma, dark as a blue lotus, with lotus eyes. Sītā and Lakṣmaṇa are beside him, and a crown of matted hair adorns him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sāsitūṇadhanurbāṇapāṇiṃ naktañcarāntakam",
+          "easy": "sāsi-tūṇa-dhanur-bāṇa-pāṇiṃ naktañ-carāntakam",
+          "words": [
+            {
+              "form": "sāsitūṇadhanurbāṇapāṇim",
+              "parts": [
+                "sa",
+                "asi",
+                "tūṇa",
+                "dhanus",
+                "bāṇa",
+                "pāṇim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "s before b becomes r"
+              ],
+              "meaning": "with sword, quiver, bow and arrows in hand",
+              "confidence": "high"
+            },
+            {
+              "form": "naktaṃcarāntakam",
+              "parts": [
+                "naktam",
+                "cara",
+                "antakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "m before c becomes ṃ",
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who ends the roamers of the night, the demons",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svalīlayā jagattrātumāvirbhūtamajaṃ vibhum",
+          "easy": "svalīlayā jagat-trātu-māvir-bhūta-majaṃ vibhum",
+          "words": [
+            {
+              "form": "svalīlayā",
+              "parts": [
+                "sva",
+                "līlayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by his own play",
+              "confidence": "high"
+            },
+            {
+              "form": "jagat",
+              "parts": [
+                "jagat"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the world",
+              "confidence": "high"
+            },
+            {
+              "form": "trātum",
+              "parts": [
+                "trātum"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to protect",
+              "confidence": "high"
+            },
+            {
+              "form": "āvirbhūtam",
+              "parts": [
+                "āvis",
+                "bhūtam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "s before bh becomes r"
+              ],
+              "meaning": "who appeared",
+              "confidence": "high"
+            },
+            {
+              "form": "ajam",
+              "parts": [
+                "ajam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "unborn",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhum",
+              "parts": [
+                "vibhum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "all-pervading",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He carries a sword, a quiver, a bow and arrows, and he ends those who roam by night. He is unborn and all-pervading, yet by his own play he has appeared to protect the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmarakṣāṃ paṭhet prājñaḥ pāpaghnīṃ sarvakāmadām",
+          "easy": "rāma-rakṣāṃ paṭhet prājñaḥ pāpaghnīṃ sarva-kāmadām",
+          "words": [
+            {
+              "form": "rāmarakṣām",
+              "parts": [
+                "rāma",
+                "rakṣām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the Protection of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "should recite",
+              "confidence": "high"
+            },
+            {
+              "form": "prājñaḥ",
+              "parts": [
+                "prājñaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a wise person",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpaghnīm",
+              "parts": [
+                "pāpa",
+                "ghnīm"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "which destroys sin",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvakāmadām",
+              "parts": [
+                "sarva",
+                "kāma",
+                "dām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "which grants every wish",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śiro me rāghavaḥ pātu bhālaṃ daśarathātmajaḥ",
+          "easy": "śiro me rāghavaḥ pātu bhālaṃ daśara-thātmajaḥ",
+          "words": [
+            {
+              "form": "śiraḥ",
+              "parts": [
+                "śiraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "head",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "rāghavaḥ",
+              "parts": [
+                "rāghavaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāghava",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "bhālam",
+              "parts": [
+                "bhālam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "forehead",
+              "confidence": "high"
+            },
+            {
+              "form": "daśarathātmajaḥ",
+              "parts": [
+                "daśaratha",
+                "ātmajaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the son of Daśaratha",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A wise person should recite this Protection of Rāma, which destroys sin and grants every wish. May Rāghava guard my head. May the son of Daśaratha guard my forehead.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kausalyeyo dṛśau pātu viśvāmitrapriyaḥ śrutī",
+          "easy": "kausalyeyo dṛśau pātu viśvāmitra-priyaḥ śrutī",
+          "words": [
+            {
+              "form": "kausalyeyaḥ",
+              "parts": [
+                "kausalyeyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of Kausalyā",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛśau",
+              "parts": [
+                "dṛśau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "both eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvāmitrapriyaḥ",
+              "parts": [
+                "viśvāmitra",
+                "priyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the one dear to Viśvāmitra",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutī",
+              "parts": [
+                "śrutī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "both ears",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ghrāṇaṃ pātu makhatrātā mukhaṃ saumitrivatsalaḥ",
+          "easy": "ghrāṇaṃ pātu makha-trātā mukhaṃ saumitri-vatsalaḥ",
+          "words": [
+            {
+              "form": "ghrāṇam",
+              "parts": [
+                "ghrāṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "nose",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "makhatrātā",
+              "parts": [
+                "makha",
+                "trātā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the protector of the sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "mukham",
+              "parts": [
+                "mukham"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "saumitrivatsalaḥ",
+              "parts": [
+                "saumitri",
+                "vatsalaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "loving to Lakṣmaṇa, Sumitrā's son",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the son of Kausalyā guard my eyes, and the one dear to Viśvāmitra my ears. May the protector of the sacrifice guard my nose, and the one who is loving to Lakṣmaṇa my mouth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jihvāṃ vidyānidhiḥ pātu kaṇṭhaṃ bharatavanditaḥ",
+          "easy": "jihvāṃ vidyā-nidhiḥ pātu kaṇṭhaṃ bharata-vanditaḥ",
+          "words": [
+            {
+              "form": "jihvām",
+              "parts": [
+                "jihvām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "tongue",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyānidhiḥ",
+              "parts": [
+                "vidyā",
+                "nidhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the treasury of learning",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭham",
+              "parts": [
+                "kaṇṭham"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "throat",
+              "confidence": "high"
+            },
+            {
+              "form": "bharatavanditaḥ",
+              "parts": [
+                "bharata",
+                "vanditaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the one honoured by Bharata",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "skandhau divyāyudhaḥ pātu bhujau bhagneśakārmukaḥ",
+          "easy": "skandhau divyā-yudhaḥ pātu bhujau bhagneśa-kārmukaḥ",
+          "words": [
+            {
+              "form": "skandhau",
+              "parts": [
+                "skandhau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "shoulders",
+              "confidence": "high"
+            },
+            {
+              "form": "divyāyudhaḥ",
+              "parts": [
+                "divya",
+                "āyudhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the one with divine weapons",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujau",
+              "parts": [
+                "bhujau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "arms",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagneśakārmukaḥ",
+              "parts": [
+                "bhagna",
+                "īśa",
+                "kārmukaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the one who broke Śiva's bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the treasury of learning guard my tongue, and the one whom Bharata bowed to my throat. May the one with divine weapons guard my shoulders, and the breaker of Śiva's bow my arms.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "karau sītāpatiḥ pātu hṛdayaṃ jāmadagnyajit",
+          "easy": "karau sītā-patiḥ pātu hṛdayaṃ jāmadagnya-jit",
+          "words": [
+            {
+              "form": "karau",
+              "parts": [
+                "karau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "hands",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāpatiḥ",
+              "parts": [
+                "sītā",
+                "patiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Sītā's husband",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛdayam",
+              "parts": [
+                "hṛdayam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "heart",
+              "confidence": "high"
+            },
+            {
+              "form": "jāmadagnyajit",
+              "parts": [
+                "jāmadagnya",
+                "jit"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the conqueror of Paraśurāma, Jamadagni's son",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "madhyaṃ pātu kharadhvaṃsī nābhiṃ jāmbavadāśrayaḥ",
+          "easy": "madhyaṃ pātu khara-dhvaṃsī nābhiṃ jāmbavadā-śrayaḥ",
+          "words": [
+            {
+              "form": "madhyam",
+              "parts": [
+                "madhyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the middle",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "kharadhvaṃsī",
+              "parts": [
+                "khara",
+                "dhvaṃsī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the destroyer of Khara",
+              "confidence": "high"
+            },
+            {
+              "form": "nābhim",
+              "parts": [
+                "nābhim"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "navel",
+              "confidence": "high"
+            },
+            {
+              "form": "jāmbavadāśrayaḥ",
+              "parts": [
+                "jāmbavat",
+                "āśrayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the refuge of Jāmbavān",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the husband of Sītā guard my hands, and the conqueror of Paraśurāma my heart. May the destroyer of Khara guard my middle, and the refuge of Jāmbavān my navel.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sugrīveśaḥ kaṭī pātu sakthinī hanumatprabhuḥ",
+          "easy": "sugrīveśaḥ kaṭī pātu sakthinī hanumat-prabhuḥ",
+          "words": [
+            {
+              "form": "sugrīveśaḥ",
+              "parts": [
+                "sugrīva",
+                "īśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the lord of Sugrīva",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭī",
+              "parts": [
+                "kaṭī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "hips",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "sakthinī",
+              "parts": [
+                "sakthinī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "thigh bones",
+              "confidence": "high"
+            },
+            {
+              "form": "hanumatprabhuḥ",
+              "parts": [
+                "hanumat",
+                "prabhuḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the master of Hanumān",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ūrū raghūttamaḥ pātu rakṣaḥkulavināśakṛt",
+          "easy": "ūrū raghūttamaḥ pātu rakṣaḥ-kula-vināśakṛt",
+          "words": [
+            {
+              "form": "ūrū",
+              "parts": [
+                "ūrū"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thighs",
+              "confidence": "high"
+            },
+            {
+              "form": "raghūttamaḥ",
+              "parts": [
+                "raghu",
+                "uttamaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "u + u becomes ū"
+              ],
+              "meaning": "the best of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣaḥkulavināśakṛt",
+              "parts": [
+                "rakṣaḥ",
+                "kula",
+                "vināśa",
+                "kṛt"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who destroyed the race of demons",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the lord of Sugrīva guard my hips, and the master of Hanumān my thigh bones. May the best of the Raghus, who destroyed the race of demons, guard my thighs.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jānunī setukṛt pātu jaṅghe daśamukhāntakaḥ",
+          "easy": "jānunī setu-kṛt pātu jaṅghe daśa-mukhāntakaḥ",
+          "words": [
+            {
+              "form": "jānunī",
+              "parts": [
+                "jānunī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "knees",
+              "confidence": "high"
+            },
+            {
+              "form": "setukṛt",
+              "parts": [
+                "setu",
+                "kṛt"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the builder of the bridge",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṅghe",
+              "parts": [
+                "jaṅghe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "shanks",
+              "confidence": "high"
+            },
+            {
+              "form": "daśamukhāntakaḥ",
+              "parts": [
+                "daśa",
+                "mukha",
+                "antakaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who ended the ten-headed one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pādau vibhīṣaṇaśrīdaḥ pātu rāmo’khilaṃ vapuḥ",
+          "easy": "pādau vibhīṣaṇa-śrīdaḥ pātu rāmo-’khilaṃ vapuḥ",
+          "words": [
+            {
+              "form": "pādau",
+              "parts": [
+                "pādau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "feet",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhīṣaṇaśrīdaḥ",
+              "parts": [
+                "vibhīṣaṇa",
+                "śrī",
+                "daḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who gave fortune to Vibhīṣaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilam",
+              "parts": [
+                "akhilam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "vapuḥ",
+              "parts": [
+                "vapuḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "body",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the builder of the bridge guard my knees, and the one who ended ten-headed Rāvaṇa my shanks. May the one who gave the kingdom to Vibhīṣaṇa guard my feet. May Rāma guard my whole body.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etāṃ rāmabalopetāṃ rakṣāṃ yaḥ sukṛtī paṭhet",
+          "easy": "etāṃ rāma-balo-petāṃ rakṣāṃ yaḥ sukṛtī paṭhet",
+          "words": [
+            {
+              "form": "etām",
+              "parts": [
+                "etām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmabalopetām",
+              "parts": [
+                "rāma",
+                "bala",
+                "upetām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "filled with the strength of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣām",
+              "parts": [
+                "rakṣām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "protection",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "sukṛtī",
+              "parts": [
+                "sukṛtī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the good person",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sa cirāyuḥ sukhī putrī vijayī vinayī bhavet",
+          "easy": "sa cirāyuḥ sukhī putrī vijayī vinayī bhavet",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "cirāyuḥ",
+              "parts": [
+                "cira",
+                "āyuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "long-lived",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhī",
+              "parts": [
+                "sukhī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "putrī",
+              "parts": [
+                "putrī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with children",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayī",
+              "parts": [
+                "vijayī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "vinayī",
+              "parts": [
+                "vinayī"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "humble",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "becomes",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The good person who recites this protection, filled with Rāma's strength, will live long, be happy, have children, succeed and be humble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "pātālabhūtalavyomacāriṇaśchadmacāriṇaḥ",
+          "easy": "pātāla-bhūtala-vyoma-cāriṇaś-chadma-cāriṇaḥ",
+          "words": [
+            {
+              "form": "pātālabhūtalavyomacāriṇaḥ",
+              "parts": [
+                "pātāla",
+                "bhūtala",
+                "vyoma",
+                "cāriṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "those who move in the underworld, on earth and in the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "chadmacāriṇaḥ",
+              "parts": [
+                "chadma",
+                "cāriṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before ch becomes ś",
+              "meaning": "those who go in disguise",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na draṣṭumapi śaktāste rakṣitaṃ rāmanāmabhiḥ",
+          "easy": "na draṣṭu-mapi śaktāste rakṣitaṃ rāma-nāmabhiḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "draṣṭum",
+              "parts": [
+                "draṣṭum"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to look at",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktāḥ",
+              "parts": [
+                "śaktāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "able",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣitam",
+              "parts": [
+                "rakṣitam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "one who is guarded",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmanāmabhiḥ",
+              "parts": [
+                "rāma",
+                "nāmabhiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "by the names of Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Those who move in the underworld, on earth and in the sky, and those who go about in disguise, cannot even look at a person guarded by the names of Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmeti rāmabhadreti rāmacandreti vā smaran",
+          "easy": "rāmeti rāma-bhadreti rāma-candreti vā smaran",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmabhadra",
+              "parts": [
+                "rāmabhadra"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāmabhadra",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandra",
+              "parts": [
+                "rāmacandra"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "smaran",
+              "parts": [
+                "smaran"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "remembering",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "naro na lipyate pāpairbhuktiṃ muktiṃ ca vindati",
+          "easy": "naro na lipyate pāpair-bhuktiṃ muktiṃ ca vindati",
+          "words": [
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lipyate",
+              "parts": [
+                "lipyate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "is stained",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpaiḥ",
+              "parts": [
+                "pāpaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by sins",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuktim",
+              "parts": [
+                "bhuktim"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "enjoyment",
+              "confidence": "high"
+            },
+            {
+              "form": "muktim",
+              "parts": [
+                "muktim"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vindati",
+              "parts": [
+                "vindati"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "finds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever remembers him as \"Rāma\", \"Rāmabhadra\" or \"Rāmacandra\" is not stained by sins, and finds both enjoyment and freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jagajjaitraikamantreṇa rāmanāmnābhirakṣitam",
+          "easy": "jagaj-jaitraika-mantreṇa rāma-nāmnābhi-rakṣitam",
+          "words": [
+            {
+              "form": "jagajjaitraikamantreṇa",
+              "parts": [
+                "jagat",
+                "jaitra",
+                "eka",
+                "mantreṇa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before j becomes j",
+                "a + e becomes ai"
+              ],
+              "meaning": "with the one mantra that conquers the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmanāmnā",
+              "parts": [
+                "rāma",
+                "nāmnā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the name of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "abhirakṣitam",
+              "parts": [
+                "abhirakṣitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "guarded",
+              "confidence": "medium",
+              "note": "This could mean the protection itself, worn as an amulet, or something made safe by the name. Some copies read \"rāmanāmābhirakṣitam\"."
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ kaṇṭhe dhārayettasya karasthāḥ sarvasiddhayaḥ",
+          "easy": "yaḥ kaṇṭhe dhāraye-ttasya karasthāḥ sarva-siddhayaḥ",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭhe",
+              "parts": [
+                "kaṇṭhe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the neck",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārayet",
+              "parts": [
+                "dhārayet"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "wears",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "his",
+              "confidence": "high"
+            },
+            {
+              "form": "karasthāḥ",
+              "parts": [
+                "kara",
+                "sthāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasiddhayaḥ",
+              "parts": [
+                "sarva",
+                "siddhayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "all successes",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The name of Rāma is the one mantra that conquers the world. Whoever wears on the neck this protection made with it holds every success in the hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vajrapañjaranāmedaṃ yo rāmakavacaṃ smaret",
+          "easy": "vajra-pañjara-nāmedaṃ yo rāma-kavacaṃ smaret",
+          "words": [
+            {
+              "form": "vajrapañjaranāma",
+              "parts": [
+                "vajra",
+                "pañjara",
+                "nāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "named \"cage of diamond\"",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + i becomes e",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmakavacam",
+              "parts": [
+                "rāma",
+                "kavacam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "armour of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "smaret",
+              "parts": [
+                "smaret"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "remembers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "avyāhatājñaḥ sarvatra labhate jayamaṅgalam",
+          "easy": "avyāha-tājñaḥ sarvatra labhate jaya-maṅgalam",
+          "words": [
+            {
+              "form": "avyāhatājñaḥ",
+              "parts": [
+                "avyāhata",
+                "ājñaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "one whose command is unhindered",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvatra",
+              "parts": [
+                "sarvatra"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "everywhere",
+              "confidence": "high"
+            },
+            {
+              "form": "labhate",
+              "parts": [
+                "labhate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "jayamaṅgalam",
+              "parts": [
+                "jaya",
+                "maṅgalam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "victory and good fortune",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This is called the cage of diamond. Whoever remembers this armour of Rāma is never disobeyed, and gains victory and good fortune everywhere.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-15",
+      "section": "hymn",
+      "number": 15,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ādiṣṭavān yathā svapne rāmarakṣāmimāṃ haraḥ",
+          "easy": "ādiṣṭavān yathā svapne rāma-rakṣā-mimāṃ haraḥ",
+          "words": [
+            {
+              "form": "ādiṣṭavān",
+              "parts": [
+                "ādiṣṭavān"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "taught",
+              "confidence": "high"
+            },
+            {
+              "form": "yathā",
+              "parts": [
+                "yathā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "as",
+              "confidence": "high"
+            },
+            {
+              "form": "svapne",
+              "parts": [
+                "svapne"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in a dream",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmarakṣām",
+              "parts": [
+                "rāma",
+                "rakṣām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Protection of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "imām",
+              "parts": [
+                "imām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "haraḥ",
+              "parts": [
+                "haraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tathā likhitavān prātaḥ prabuddho budhakauśikaḥ",
+          "easy": "tathā likhitavān prātaḥ prabuddho budha-kauśikaḥ",
+          "words": [
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "likhitavān",
+              "parts": [
+                "likhitavān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "wrote",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "prabuddhaḥ",
+              "parts": [
+                "prabuddhaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "awake",
+              "confidence": "high"
+            },
+            {
+              "form": "budhakauśikaḥ",
+              "parts": [
+                "budhakauśikaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before b becomes o",
+              "meaning": "Budhakauśika",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Śiva taught this Protection of Rāma to Budhakauśika in a dream. In the morning, when he woke, he wrote it down just so.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-16",
+      "section": "hymn",
+      "number": 16,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ārāmaḥ kalpavṛkṣāṇāṃ virāmaḥ sakalāpadām",
+          "easy": "ārāmaḥ kalpa-vṛkṣāṇāṃ virāmaḥ sakalā-padām",
+          "words": [
+            {
+              "form": "ārāmaḥ",
+              "parts": [
+                "ārāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a garden",
+              "confidence": "high"
+            },
+            {
+              "form": "kalpavṛkṣāṇām",
+              "parts": [
+                "kalpa",
+                "vṛkṣāṇām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of wish-giving trees",
+              "confidence": "high"
+            },
+            {
+              "form": "virāmaḥ",
+              "parts": [
+                "virāmaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the end",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalāpadām",
+              "parts": [
+                "sakala",
+                "āpadām"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "of all misfortunes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "abhirāmastrilokānāṃ rāmaḥ śrīmān sa naḥ prabhuḥ",
+          "easy": "abhirāmas-trilokānāṃ rāmaḥ śrīmān sa naḥ prabhuḥ",
+          "words": [
+            {
+              "form": "abhirāmaḥ",
+              "parts": [
+                "abhirāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the delight",
+              "confidence": "high"
+            },
+            {
+              "form": "trilokānām",
+              "parts": [
+                "tri",
+                "lokānām"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmān",
+              "parts": [
+                "śrīmān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "glorious",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "our",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhuḥ",
+              "parts": [
+                "prabhuḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is a garden of wish-giving trees, and the end of all misfortunes. He is the delight of the three worlds. That glorious Rāma is our lord.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-17",
+      "section": "hymn",
+      "number": 17,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "taruṇau rūpasampannau sukumārau mahābalau",
+          "easy": "taruṇau rūpa-sampannau sukumārau mahābalau",
+          "words": [
+            {
+              "form": "taruṇau",
+              "parts": [
+                "taruṇau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "young",
+              "confidence": "high"
+            },
+            {
+              "form": "rūpasampannau",
+              "parts": [
+                "rūpa",
+                "sampannau"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "handsome",
+              "confidence": "high"
+            },
+            {
+              "form": "sukumārau",
+              "parts": [
+                "sukumārau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "tender",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābalau",
+              "parts": [
+                "mahā",
+                "balau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "very strong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "puṇḍarīkaviśālākṣau cīrakṛṣṇājināmbarau",
+          "easy": "puṇḍarīka-viśālākṣau cīra-kṛṣṇā-jināmbarau",
+          "words": [
+            {
+              "form": "puṇḍarīkaviśālākṣau",
+              "parts": [
+                "puṇḍarīka",
+                "viśāla",
+                "akṣau"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with eyes wide as lotuses",
+              "confidence": "high"
+            },
+            {
+              "form": "cīrakṛṣṇājināmbarau",
+              "parts": [
+                "cīra",
+                "kṛṣṇa",
+                "ajina",
+                "ambarau"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "dressed in bark cloth and black deerskin",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "They are young and handsome, tender yet very strong. Their eyes are wide as lotuses. They wear bark cloth and black deerskin.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-18",
+      "section": "hymn",
+      "number": 18,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "phalamūlāśinau dāntau tāpasau brahmacāriṇau",
+          "easy": "phala-mūlā-śinau dāntau tāpasau brahma-cāriṇau",
+          "words": [
+            {
+              "form": "phalamūlāśinau",
+              "parts": [
+                "phala",
+                "mūla",
+                "āśinau"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who eat fruit and roots",
+              "confidence": "high"
+            },
+            {
+              "form": "dāntau",
+              "parts": [
+                "dāntau"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "self-controlled",
+              "confidence": "high"
+            },
+            {
+              "form": "tāpasau",
+              "parts": [
+                "tāpasau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who do penance",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmacāriṇau",
+              "parts": [
+                "brahma",
+                "cāriṇau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who live in chastity",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "putrau daśarathasyaitau bhrātarau rāmalakṣmaṇau",
+          "easy": "putrau daśara-thasyaitau bhrātarau rāma-lakṣmaṇau",
+          "words": [
+            {
+              "form": "putrau",
+              "parts": [
+                "putrau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "sons",
+              "confidence": "high"
+            },
+            {
+              "form": "daśarathasya",
+              "parts": [
+                "daśarathasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of Daśaratha",
+              "confidence": "high"
+            },
+            {
+              "form": "etau",
+              "parts": [
+                "etau"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "these two",
+              "confidence": "high"
+            },
+            {
+              "form": "bhrātarau",
+              "parts": [
+                "bhrātarau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "brothers",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmalakṣmaṇau",
+              "parts": [
+                "rāma",
+                "lakṣmaṇau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma and Lakṣmaṇa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "They live on fruit and roots. They are self-controlled, and they keep to penance and chastity. These two are the sons of Daśaratha, the brothers Rāma and Lakṣmaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-19",
+      "section": "hymn",
+      "number": 19,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śaraṇyau sarvasattvānāṃ śreṣṭhau sarvadhanuṣmatām",
+          "easy": "śaraṇyau sarva-sattvānāṃ śreṣṭhau sarva-dhanuṣmatām",
+          "words": [
+            {
+              "form": "śaraṇyau",
+              "parts": [
+                "śaraṇyau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasattvānām",
+              "parts": [
+                "sarva",
+                "sattvānām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of all beings",
+              "confidence": "high"
+            },
+            {
+              "form": "śreṣṭhau",
+              "parts": [
+                "śreṣṭhau"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the best",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadhanuṣmatām",
+              "parts": [
+                "sarva",
+                "dhanuṣmatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of all archers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rakṣaḥkulanihantārau trāyetāṃ no raghūttamau",
+          "easy": "rakṣaḥ-kula-nihantārau trāyetāṃ no raghūttamau",
+          "words": [
+            {
+              "form": "rakṣaḥkulanihantārau",
+              "parts": [
+                "rakṣaḥ",
+                "kula",
+                "nihantārau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "destroyers of the race of demons",
+              "confidence": "high"
+            },
+            {
+              "form": "trāyetām",
+              "parts": [
+                "trāyetām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may they protect",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "us",
+              "confidence": "high"
+            },
+            {
+              "form": "raghūttamau",
+              "parts": [
+                "raghu",
+                "uttamau"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "u + u becomes ū"
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the two best of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "They are the refuge of all beings, the best of all archers, and the destroyers of the race of demons. May these two best of the Raghus protect us.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-20",
+      "section": "hymn",
+      "number": 20,
+      "metre": "rathoddhata",
+      "lines": [
+        {
+          "printed": "āttasajjadhanuṣāviṣuspṛśāvakṣayāśuganiṣaṅgasaṅginau",
+          "easy": "ātta-sajja-dhanuṣā-viṣu-spṛśā-vakṣayā-śuga-niṣaṅga-saṅginau",
+          "words": [
+            {
+              "form": "āttasajjadhanuṣau",
+              "parts": [
+                "ātta",
+                "sajja",
+                "dhanuṣau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with bows taken up and ready",
+              "confidence": "high"
+            },
+            {
+              "form": "iṣuspṛśau",
+              "parts": [
+                "iṣu",
+                "spṛśau"
+              ],
+              "at": [
+                0
+              ],
+              "join": "au before i becomes āv",
+              "meaning": "touching their arrows",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣayāśuganiṣaṅgasaṅginau",
+              "parts": [
+                "akṣaya",
+                "āśuga",
+                "niṣaṅga",
+                "saṅginau"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "au before a becomes āv",
+              "meaning": "carrying quivers of endless arrows",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rakṣaṇāya mama rāmalakṣmaṇāvagrataḥ pathi sadaiva gacchatām",
+          "easy": "rakṣaṇāya mama rāma-lakṣmaṇā-vagrataḥ pathi sadaiva gacchatām",
+          "words": [
+            {
+              "form": "rakṣaṇāya",
+              "parts": [
+                "rakṣaṇāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for protection",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmalakṣmaṇau",
+              "parts": [
+                "rāma",
+                "lakṣmaṇau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma and Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "agrataḥ",
+              "parts": [
+                "agrataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "au before a becomes āv",
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "pathi",
+              "parts": [
+                "pathi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "on the road",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "gacchatām",
+              "parts": [
+                "gacchatām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may they go",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Their bows are taken up and strung. Their hands rest on their arrows, and quivers of arrows that never run out hang at their sides. May Rāma and Lakṣmaṇa always walk ahead of me on the road to protect me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-21",
+      "section": "hymn",
+      "number": 21,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā",
+          "easy": "sannaddhaḥ kavacī khaḍgī cāpa-bāṇa-dharo yuvā",
+          "words": [
+            {
+              "form": "sannaddhaḥ",
+              "parts": [
+                "sannaddhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "ready",
+              "confidence": "high"
+            },
+            {
+              "form": "kavacī",
+              "parts": [
+                "kavacī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in armour",
+              "confidence": "high"
+            },
+            {
+              "form": "khaḍgī",
+              "parts": [
+                "khaḍgī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with a sword",
+              "confidence": "high"
+            },
+            {
+              "form": "cāpabāṇadharaḥ",
+              "parts": [
+                "cāpa",
+                "bāṇa",
+                "dharaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "holding bow and arrows",
+              "confidence": "high"
+            },
+            {
+              "form": "yuvā",
+              "parts": [
+                "yuvā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "young",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gacchan manoratho’smākaṃ rāmaḥ pātu salakṣmaṇaḥ",
+          "easy": "gacchan manoratho-’smākaṃ rāmaḥ pātu salakṣmaṇaḥ",
+          "words": [
+            {
+              "form": "gacchan",
+              "parts": [
+                "gacchan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "going",
+              "confidence": "high"
+            },
+            {
+              "form": "manorathaḥ",
+              "parts": [
+                "manorathaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "wish",
+              "confidence": "medium",
+              "note": "The form is the subject, so Rāma himself is \"our wish as he goes along\". Some copies read \"gacchan manorathān naśca\", so that he guards our wishes."
+            },
+            {
+              "form": "asmākam",
+              "parts": [
+                "asmākam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "our",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may he guard",
+              "confidence": "high"
+            },
+            {
+              "form": "salakṣmaṇaḥ",
+              "parts": [
+                "sa",
+                "lakṣmaṇaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with Lakṣmaṇa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Ready, in armour, with a sword, holding bow and arrows, and young, may Rāma go with Lakṣmaṇa and guard us and our wishes.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-22",
+      "section": "hymn",
+      "number": 22,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmo dāśarathiḥ śūro lakṣmaṇānucaro balī",
+          "easy": "rāmo dāśarathiḥ śūro lakṣmaṇā-nucaro balī",
+          "words": [
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "dāśarathiḥ",
+              "parts": [
+                "dāśarathiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "son of Daśaratha",
+              "confidence": "high"
+            },
+            {
+              "form": "śūraḥ",
+              "parts": [
+                "śūraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "brave",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmaṇānucaraḥ",
+              "parts": [
+                "lakṣmaṇa",
+                "anucaraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before l becomes o",
+              "meaning": "whom Lakṣmaṇa follows",
+              "confidence": "high"
+            },
+            {
+              "form": "balī",
+              "parts": [
+                "balī"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before b becomes o",
+              "meaning": "strong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kākutsthaḥ puruṣaḥ pūrṇaḥ kausalyeyo raghūttamaḥ",
+          "easy": "kākutsthaḥ puruṣaḥ pūrṇaḥ kausalyeyo raghūttamaḥ",
+          "words": [
+            {
+              "form": "kākutsthaḥ",
+              "parts": [
+                "kākutsthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "descendant of Kakutstha",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣaḥ",
+              "parts": [
+                "puruṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the person",
+              "confidence": "high"
+            },
+            {
+              "form": "pūrṇaḥ",
+              "parts": [
+                "pūrṇaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "complete",
+              "confidence": "high"
+            },
+            {
+              "form": "kausalyeyaḥ",
+              "parts": [
+                "kausalyeyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "son of Kausalyā",
+              "confidence": "high"
+            },
+            {
+              "form": "raghūttamaḥ",
+              "parts": [
+                "raghu",
+                "uttamaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "u + u becomes ū"
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "best of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is Rāma, the son of Daśaratha, brave and strong, with Lakṣmaṇa following him. He is the descendant of Kakutstha, the complete person, the son of Kausalyā and the best of the Raghus.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-23",
+      "section": "hymn",
+      "number": 23,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vedāntavedyo yajñeśaḥ purāṇapuruṣottamaḥ",
+          "easy": "vedānta-vedyo yajñeśaḥ purāṇa-puruṣottamaḥ",
+          "words": [
+            {
+              "form": "vedāntavedyaḥ",
+              "parts": [
+                "vedānta",
+                "vedyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "known through Vedānta",
+              "confidence": "high"
+            },
+            {
+              "form": "yajñeśaḥ",
+              "parts": [
+                "yajña",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "lord of sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "purāṇapuruṣottamaḥ",
+              "parts": [
+                "purāṇa",
+                "puruṣa",
+                "uttamaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the ancient supreme person",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jānakīvallabhaḥ śrīmānaprameyaparākramaḥ",
+          "easy": "jānakī-vallabhaḥ śrīmā-naprameya-parākramaḥ",
+          "words": [
+            {
+              "form": "jānakīvallabhaḥ",
+              "parts": [
+                "jānakī",
+                "vallabhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Jānakī's beloved",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmān",
+              "parts": [
+                "śrīmān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "glorious",
+              "confidence": "high"
+            },
+            {
+              "form": "aprameyaparākramaḥ",
+              "parts": [
+                "aprameya",
+                "parākramaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of measureless power",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is known through Vedānta. He is the lord of sacrifice and the ancient supreme person. He is Sītā's beloved, glorious, and of a power that cannot be measured.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-24",
+      "section": "hymn",
+      "number": 24,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ityetāni japennityaṃ madbhaktaḥ śraddhayānvitaḥ",
+          "easy": "ityetāni japen-nityaṃ mad-bhaktaḥ śraddhayā-nvitaḥ",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "these names",
+              "confidence": "high"
+            },
+            {
+              "form": "japet",
+              "parts": [
+                "japet"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "should repeat",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "madbhaktaḥ",
+              "parts": [
+                "mat",
+                "bhaktaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before bh becomes d"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "my devotee",
+              "confidence": "high"
+            },
+            {
+              "form": "śraddhayā",
+              "parts": [
+                "śraddhayā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with faith",
+              "confidence": "high"
+            },
+            {
+              "form": "anvitaḥ",
+              "parts": [
+                "anvitaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "filled",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "ityetāni japannityaṃ madbhaktaḥ śraddhayānvitaḥ",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "\"repeating\" in place of \"should repeat\""
+            }
+          ]
+        },
+        {
+          "printed": "aśvamedhādhikaṃ puṇyaṃ samprāpnoti na saṃśayaḥ",
+          "easy": "aśvamedhā-dhikaṃ puṇyaṃ samprāpnoti na saṃśayaḥ",
+          "words": [
+            {
+              "form": "aśvamedhādhikam",
+              "parts": [
+                "aśvamedha",
+                "adhikam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "greater than a horse sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "merit",
+              "confidence": "high"
+            },
+            {
+              "form": "samprāpnoti",
+              "parts": [
+                "samprāpnoti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "no",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃśayaḥ",
+              "parts": [
+                "saṃśayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "doubt",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "\"My devotee who repeats these names every day with faith gains more merit than from a horse sacrifice. There is no doubt of it.\"",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-25",
+      "section": "hymn",
+      "number": 25,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmaṃ dūrvādalaśyāmaṃ padmākṣaṃ pītavāsasam",
+          "easy": "rāmaṃ dūrvā-dala-śyāmaṃ padmākṣaṃ pīta-vāsasam",
+          "words": [
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "dūrvādalaśyāmam",
+              "parts": [
+                "dūrvā",
+                "dala",
+                "śyāmam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "dark as a blade of dūrvā grass",
+              "confidence": "high"
+            },
+            {
+              "form": "padmākṣam",
+              "parts": [
+                "padma",
+                "akṣam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "lotus-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "pītavāsasam",
+              "parts": [
+                "pīta",
+                "vāsasam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "dressed in yellow",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "stuvanti nāmabhirdivyairna te saṃsāriṇo narāḥ",
+          "easy": "stuvanti nāmabhir-divyair-na te saṃsāriṇo narāḥ",
+          "words": [
+            {
+              "form": "stuvanti",
+              "parts": [
+                "stuvanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "they praise",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmabhiḥ",
+              "parts": [
+                "nāmabhiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by names",
+              "confidence": "high"
+            },
+            {
+              "form": "divyaiḥ",
+              "parts": [
+                "divyaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "divine",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "those",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsāriṇaḥ",
+              "parts": [
+                "saṃsāriṇaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "bound to rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "narāḥ",
+              "parts": [
+                "narāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "people",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma is dark as a blade of dūrvā grass, with lotus eyes and yellow clothes. Those who praise him by these divine names are no longer bound to the round of birth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-26",
+      "section": "hymn",
+      "number": 26,
+      "metre": "sragdhara",
+      "lines": [
+        {
+          "printed": "rāmaṃ lakṣmaṇapūrvajaṃ raghuvaraṃ sītāpatiṃ sundaraṃ kākutsthaṃ karuṇārṇavaṃ guṇanidhiṃ viprapriyaṃ dhārmikam",
+          "easy": "rāmaṃ lakṣmaṇa-pūrvajaṃ raghuvaraṃ sītā-patiṃ sundaraṃ kākutsthaṃ karuṇārṇavaṃ guṇa-nidhiṃ vipra-priyaṃ dhārmikam",
+          "words": [
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmaṇapūrvajam",
+              "parts": [
+                "lakṣmaṇa",
+                "pūrvajam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "elder brother of Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "raghuvaram",
+              "parts": [
+                "raghu",
+                "varam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "best of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāpatim",
+              "parts": [
+                "sītā",
+                "patim"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "Sītā's husband",
+              "confidence": "high"
+            },
+            {
+              "form": "sundaram",
+              "parts": [
+                "sundaram"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "handsome",
+              "confidence": "high"
+            },
+            {
+              "form": "kākutstham",
+              "parts": [
+                "kākutstham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "descendant of Kakutstha",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇārṇavam",
+              "parts": [
+                "karuṇā",
+                "arṇavam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "ocean of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "guṇanidhim",
+              "parts": [
+                "guṇa",
+                "nidhim"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "treasure of virtues",
+              "confidence": "high"
+            },
+            {
+              "form": "viprapriyam",
+              "parts": [
+                "vipra",
+                "priyam"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "dear to the wise",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārmikam",
+              "parts": [
+                "dhārmikam"
+              ],
+              "at": [
+                9
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "righteous",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rājendraṃ satyasandhaṃ daśarathatanayaṃ śyāmalaṃ śāntamūrtiṃ vande lokābhirāmaṃ raghukulatilakaṃ rāghavaṃ rāvaṇārim",
+          "easy": "rājendraṃ satya-sandhaṃ daśaratha-tanayaṃ śyāmalaṃ śānta-mūrtiṃ vande lokābhi-rāmaṃ raghu-kula-tilakaṃ rāghavaṃ rāvaṇārim",
+          "words": [
+            {
+              "form": "rājendram",
+              "parts": [
+                "rāja",
+                "indram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "king of kings",
+              "confidence": "high"
+            },
+            {
+              "form": "satyasandham",
+              "parts": [
+                "satya",
+                "sandham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "true to his word",
+              "confidence": "high"
+            },
+            {
+              "form": "daśarathatanayam",
+              "parts": [
+                "daśaratha",
+                "tanayam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "son of Daśaratha",
+              "confidence": "high"
+            },
+            {
+              "form": "śyāmalam",
+              "parts": [
+                "śyāmalam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "dark",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntamūrtim",
+              "parts": [
+                "śānta",
+                "mūrtim"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the image of peace",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "lokābhirāmam",
+              "parts": [
+                "loka",
+                "abhirāmam"
+              ],
+              "at": [
+                6
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "delight of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "raghukulatilakam",
+              "parts": [
+                "raghu",
+                "kula",
+                "tilakam"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "ornament of the Raghu line",
+              "confidence": "high"
+            },
+            {
+              "form": "rāghavam",
+              "parts": [
+                "rāghavam"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāghava",
+              "confidence": "high"
+            },
+            {
+              "form": "rāvaṇārim",
+              "parts": [
+                "rāvaṇa",
+                "arim"
+              ],
+              "at": [
+                9
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "the enemy of Rāvaṇa",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Rāma, elder brother of Lakṣmaṇa, best of the Raghus, Sītā's husband, the handsome one. He is an ocean of compassion, a treasure of virtues, dear to the wise, and righteous. He is the king of kings, true to his word, the son of Daśaratha, dark, and the image of peace. He is the delight of the world, the ornament of the Raghus, and the enemy of Rāvaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-27",
+      "section": "hymn",
+      "number": 27,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāmāya rāmabhadrāya rāmacandrāya vedhase",
+          "easy": "rāmāya rāma-bhadrāya rāma-candrāya vedhase",
+          "words": [
+            {
+              "form": "rāmāya",
+              "parts": [
+                "rāmāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmabhadrāya",
+              "parts": [
+                "rāmabhadrāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to Rāmabhadra",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandrāya",
+              "parts": [
+                "rāmacandrāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "vedhase",
+              "parts": [
+                "vedhase"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the creator",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+          "easy": "raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
+          "words": [
+            {
+              "form": "raghunāthāya",
+              "parts": [
+                "raghu",
+                "nāthāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "nāthāya",
+              "parts": [
+                "nāthāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the master",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāyāḥ",
+              "parts": [
+                "sītāyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "pataye",
+              "parts": [
+                "pataye"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the husband",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "bowing",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to Rāma, to Rāmabhadra, to Rāmacandra the creator, to the lord of the Raghus, to the master, to the husband of Sītā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-28",
+      "section": "hymn",
+      "number": 28,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrīrāma rāma raghunandana rāma rāma śrīrāma rāma bharatāgraja rāma rāma",
+          "easy": "śrī-rāma rāma raghu-nandana rāma rāma śrī-rāma rāma bharatā-graja rāma rāma",
+          "words": [
+            {
+              "form": "śrīrāma",
+              "parts": [
+                "śrī",
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "glorious Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunandana",
+              "parts": [
+                "raghu",
+                "nandana"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "joy of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāma",
+              "parts": [
+                "śrī",
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "glorious Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "bharatāgraja",
+              "parts": [
+                "bharata",
+                "agraja"
+              ],
+              "at": [
+                7
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "elder brother of Bharata",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīrāma rāma raṇakarkaśa rāma rāma śrīrāma rāma śaraṇaṃ bhava rāma rāma",
+          "easy": "śrī-rāma rāma raṇa-karkaśa rāma rāma śrī-rāma rāma śaraṇaṃ bhava rāma rāma",
+          "words": [
+            {
+              "form": "śrīrāma",
+              "parts": [
+                "śrī",
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "glorious Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇakarkaśa",
+              "parts": [
+                "raṇa",
+                "karkaśa"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "stern in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāma",
+              "parts": [
+                "śrī",
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "glorious Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "bhava",
+              "parts": [
+                "bhava"
+              ],
+              "at": [
+                8
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "be",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Glorious Rāma, joy of the Raghus! Glorious Rāma, elder brother of Bharata! Glorious Rāma, stern in battle! Glorious Rāma, be my refuge!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-29",
+      "section": "hymn",
+      "number": 29,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrīrāmacandracaraṇau manasā smarāmi śrīrāmacandracaraṇau vacasā gṛṇāmi",
+          "easy": "śrī-rāma-candra-caraṇau manasā smarāmi śrī-rāma-candra-caraṇau vacasā gṛṇāmi",
+          "words": [
+            {
+              "form": "śrīrāmacandracaraṇau",
+              "parts": [
+                "śrī",
+                "rāmacandra",
+                "caraṇau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the feet of Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "manasā",
+              "parts": [
+                "manasā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "smarāmi",
+              "parts": [
+                "smarāmi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I remember",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmacandracaraṇau",
+              "parts": [
+                "śrī",
+                "rāmacandra",
+                "caraṇau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the feet of Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "vacasā",
+              "parts": [
+                "vacasā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with words",
+              "confidence": "high"
+            },
+            {
+              "form": "gṛṇāmi",
+              "parts": [
+                "gṛṇāmi"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīrāmacandracaraṇau śirasā namāmi śrīrāmacandracaraṇau śaraṇaṃ prapadye",
+          "easy": "śrī-rāma-candra-caraṇau śirasā namāmi śrī-rāma-candra-caraṇau śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "śrīrāmacandracaraṇau",
+              "parts": [
+                "śrī",
+                "rāmacandra",
+                "caraṇau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the feet of Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "śirasā",
+              "parts": [
+                "śirasā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with the head",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmacandracaraṇau",
+              "parts": [
+                "śrī",
+                "rāmacandra",
+                "caraṇau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the feet of Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I remember the feet of Rāmacandra with my mind. I praise them with my words. I bow to them with my head. I take refuge in them.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-30",
+      "section": "hymn",
+      "number": 30,
+      "metre": "shalini",
+      "lines": [
+        {
+          "printed": "mātā rāmo matpitā rāmacandraḥ svāmī rāmo matsakhā rāmacandraḥ",
+          "easy": "mātā rāmo mat-pitā rāma-candraḥ svāmī rāmo mat-sakhā rāma-candraḥ",
+          "words": [
+            {
+              "form": "mātā",
+              "parts": [
+                "mātā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "mother",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "matpitā",
+              "parts": [
+                "mat",
+                "pitā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my father",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandraḥ",
+              "parts": [
+                "rāmacandraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "svāmī",
+              "parts": [
+                "svāmī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "master",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "matsakhā",
+              "parts": [
+                "mat",
+                "sakhā"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my friend",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandraḥ",
+              "parts": [
+                "rāmacandraḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvasvaṃ me rāmacandro dayālurnānyaṃ jāne naiva jāne na jāne",
+          "easy": "sarvasvaṃ me rāma-candro dayālur-nānyaṃ jāne naiva jāne na jāne",
+          "words": [
+            {
+              "form": "sarvasvam",
+              "parts": [
+                "sarvasvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "everything",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmacandraḥ",
+              "parts": [
+                "rāmacandraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "dayāluḥ",
+              "parts": [
+                "dayāluḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "kind",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "anyam",
+              "parts": [
+                "anyam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "another",
+              "confidence": "high"
+            },
+            {
+              "form": "jāne",
+              "parts": [
+                "jāne"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "I know",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                5
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
+            },
+            {
+              "form": "jāne",
+              "parts": [
+                "jāne"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "I know",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "jāne",
+              "parts": [
+                "jāne"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "I know",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma is my mother, and Rāmacandra is my father. Rāma is my master, and Rāmacandra is my friend. Kind Rāmacandra is my all. I know no other, I truly know no other.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-31",
+      "section": "hymn",
+      "number": 31,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dakṣiṇe lakṣmaṇo yasya vāme tu janakātmajā",
+          "easy": "dakṣiṇe lakṣmaṇo yasya vāme tu janakātmajā",
+          "words": [
+            {
+              "form": "dakṣiṇe",
+              "parts": [
+                "dakṣiṇe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the right",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmaṇaḥ",
+              "parts": [
+                "lakṣmaṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Lakṣmaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "vāme",
+              "parts": [
+                "vāme"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "on the left",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "janakātmajā",
+              "parts": [
+                "janaka",
+                "ātmajā"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "Janaka's daughter, Sītā",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dakṣiṇe lakṣmaṇo yasya vāme ca janakātmajā",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "the same meaning"
+            }
+          ]
+        },
+        {
+          "printed": "purato mārutiryasya taṃ vande raghunandanam",
+          "easy": "purato mārutir-yasya taṃ vande raghu-nandanam",
+          "words": [
+            {
+              "form": "purataḥ",
+              "parts": [
+                "purataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "mārutiḥ",
+              "parts": [
+                "mārutiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "Hanumān, son of the wind",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before y becomes r",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunandanam",
+              "parts": [
+                "raghu",
+                "nandanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "joy of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lakṣmaṇa stands on his right, Janaka's daughter on his left, and Hanumān before him. I bow to that joy of the Raghus.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-32",
+      "section": "hymn",
+      "number": 32,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "lokābhirāmaṃ raṇaraṅgadhīraṃ rājīvanetraṃ raghuvaṃśanātham",
+          "easy": "lokābhi-rāmaṃ raṇa-raṅga-dhīraṃ rājīva-netraṃ raghu-vaṃśa-nātham",
+          "words": [
+            {
+              "form": "lokābhirāmam",
+              "parts": [
+                "loka",
+                "abhirāmam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "delight of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇaraṅgadhīram",
+              "parts": [
+                "raṇa",
+                "raṅga",
+                "dhīram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "steady on the field of battle",
+              "confidence": "high"
+            },
+            {
+              "form": "rājīvanetram",
+              "parts": [
+                "rājīva",
+                "netram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "lotus-eyed",
+              "confidence": "high"
+            },
+            {
+              "form": "raghuvaṃśanātham",
+              "parts": [
+                "raghu",
+                "vaṃśa",
+                "nātham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "lord of the Raghu line",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kāruṇyarūpaṃ karuṇākaraṃ taṃ śrīrāmacandraṃ śaraṇaṃ prapadye",
+          "easy": "kāruṇya-rūpaṃ karuṇā-karaṃ taṃ śrī-rāma-candraṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "kāruṇyarūpam",
+              "parts": [
+                "kāruṇya",
+                "rūpam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose form is compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇākaram",
+              "parts": [
+                "karuṇā",
+                "karam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who shows compassion",
+              "confidence": "medium",
+              "alternatives": [
+                "karuṇā + ākaram, a mine of compassion"
+              ]
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmacandram",
+              "parts": [
+                "śrī",
+                "rāmacandram"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Rāmacandra",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I take refuge in Rāmacandra. He is the delight of the world and steady on the field of battle. He has lotus eyes and is lord of the Raghu line. He is compassion itself, and he shows compassion.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-33",
+      "section": "hymn",
+      "number": 33,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "manojavaṃ mārutatulyavegaṃ jitendriyaṃ buddhimatāṃ variṣṭham",
+          "easy": "mano-javaṃ māruta-tulya-vegaṃ jitendriyaṃ buddhi-matāṃ variṣṭham",
+          "words": [
+            {
+              "form": "manojavam",
+              "parts": [
+                "manas",
+                "javam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before j becomes o"
+              ],
+              "meaning": "swift as the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "mārutatulyavegam",
+              "parts": [
+                "māruta",
+                "tulya",
+                "vegam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "equal to the wind in speed",
+              "confidence": "high"
+            },
+            {
+              "form": "jitendriyam",
+              "parts": [
+                "jita",
+                "indriyam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "who has mastered his senses",
+              "confidence": "high"
+            },
+            {
+              "form": "buddhimatām",
+              "parts": [
+                "buddhimatām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "of the wise",
+              "confidence": "high"
+            },
+            {
+              "form": "variṣṭham",
+              "parts": [
+                "variṣṭham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the best",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vātātmajaṃ vānarayūthamukhyaṃ śrīrāmadūtaṃ śaraṇaṃ prapadye",
+          "easy": "vātātmajaṃ vānara-yūtha-mukhyaṃ śrī-rāma-dūtaṃ śaraṇaṃ prapadye",
+          "words": [
+            {
+              "form": "vātātmajam",
+              "parts": [
+                "vāta",
+                "ātmajam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "son of the wind",
+              "confidence": "high"
+            },
+            {
+              "form": "vānarayūthamukhyam",
+              "parts": [
+                "vānara",
+                "yūtha",
+                "mukhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "chief of the monkey troop",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmadūtam",
+              "parts": [
+                "śrī",
+                "rāma",
+                "dūtam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the messenger of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "prapadye",
+              "parts": [
+                "prapadye"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I take",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I take refuge in the messenger of Rāma. He is swift as the mind and equal to the wind in speed. He has mastered his senses and is the best of the wise. He is the son of the wind and the chief of the monkey troop.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-34",
+      "section": "hymn",
+      "number": 34,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kūjantaṃ rāmarāmeti madhuraṃ madhurākṣaram",
+          "easy": "kūjantaṃ rāma-rāmeti madhuraṃ madhurā-kṣaram",
+          "words": [
+            {
+              "form": "kūjantam",
+              "parts": [
+                "kūjantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "singing",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "madhuram",
+              "parts": [
+                "madhuram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "sweetly",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurākṣaram",
+              "parts": [
+                "madhura",
+                "akṣaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "in sweet syllables",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "āruhya kavitāśākhāṃ vande vālmīkikokilam",
+          "easy": "āruhya kavitā-śākhāṃ vande vālmīki-kokilam",
+          "words": [
+            {
+              "form": "āruhya",
+              "parts": [
+                "āruhya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having climbed",
+              "confidence": "high"
+            },
+            {
+              "form": "kavitāśākhām",
+              "parts": [
+                "kavitā",
+                "śākhām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the branch of poetry",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "vālmīkikokilam",
+              "parts": [
+                "vālmīki",
+                "kokilam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the cuckoo Vālmīki",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the cuckoo Vālmīki. He climbed the branch of poetry and sings, in sweet notes, \"Rāma, Rāma\".",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-35",
+      "section": "hymn",
+      "number": 35,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "āpadāmapahartāraṃ dātāraṃ sarvasampadām",
+          "easy": "āpadā-mapahartāraṃ dātāraṃ sarva-sampadām",
+          "words": [
+            {
+              "form": "āpadām",
+              "parts": [
+                "āpadām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of misfortunes",
+              "confidence": "high"
+            },
+            {
+              "form": "apahartāram",
+              "parts": [
+                "apahartāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who takes away",
+              "confidence": "high"
+            },
+            {
+              "form": "dātāram",
+              "parts": [
+                "dātāram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the giver",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasampadām",
+              "parts": [
+                "sarva",
+                "sampadām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of every kind of wealth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lokābhirāmaṃ śrīrāmaṃ bhūyo bhūyo namāmyaham",
+          "easy": "lokābhi-rāmaṃ śrī-rāmaṃ bhūyo bhūyo namāmyaham",
+          "words": [
+            {
+              "form": "lokābhirāmam",
+              "parts": [
+                "loka",
+                "abhirāmam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "delight of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmam",
+              "parts": [
+                "śrī",
+                "rāmam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "glorious Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūyaḥ",
+              "parts": [
+                "bhūyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūyaḥ",
+              "parts": [
+                "bhūyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "and again",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He takes away misfortunes and gives every kind of wealth. I bow again and again to Rāma, the delight of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-36",
+      "section": "hymn",
+      "number": 36,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "bharjanaṃ bhavabījānāmarjanaṃ sukhasampadām",
+          "easy": "bharjanaṃ bhava-bījānā-marjanaṃ sukha-sampadām",
+          "words": [
+            {
+              "form": "bharjanam",
+              "parts": [
+                "bharjanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "scorching",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavabījānām",
+              "parts": [
+                "bhava",
+                "bījānām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "of the seeds of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "arjanam",
+              "parts": [
+                "arjanam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "gathering",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhasampadām",
+              "parts": [
+                "sukha",
+                "sampadām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of happiness and wealth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tarjanaṃ yamadūtānāṃ rāmarāmeti garjanam",
+          "easy": "tarjanaṃ yama-dūtānāṃ rāma-rāmeti garjanam",
+          "words": [
+            {
+              "form": "tarjanam",
+              "parts": [
+                "tarjanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "scaring off",
+              "confidence": "high"
+            },
+            {
+              "form": "yamadūtānām",
+              "parts": [
+                "yama",
+                "dūtānām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "of the messengers of death",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "garjanam",
+              "parts": [
+                "garjanam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a loud cry",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To cry out \"Rāma, Rāma\" scorches the seeds of rebirth, gathers happiness and wealth, and scares off the messengers of death.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-37",
+      "section": "hymn",
+      "number": 37,
+      "metre": "shardulavikridita",
+      "lines": [
+        {
+          "printed": "rāmo rājamaṇiḥ sadā vijayate rāmaṃ rameśaṃ bhaje rāmeṇābhihatā niśācaracamū rāmāya tasmai namaḥ",
+          "easy": "rāmo rāja-maṇiḥ sadā vijayate rāmaṃ rameśaṃ bhaje rāmeṇābhi-hatā niśā-cara-camū rāmāya tasmai namaḥ",
+          "words": [
+            {
+              "form": "rāmaḥ",
+              "parts": [
+                "rāmaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rājamaṇiḥ",
+              "parts": [
+                "rāja",
+                "maṇiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the jewel among kings",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayate",
+              "parts": [
+                "vijayate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rameśam",
+              "parts": [
+                "ramā",
+                "īśam"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "lord of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "I worship",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmeṇa",
+              "parts": [
+                "rāmeṇa"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "by Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "abhihatā",
+              "parts": [
+                "abhihatā"
+              ],
+              "at": [
+                7
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "struck down",
+              "confidence": "high"
+            },
+            {
+              "form": "niśācaracamūḥ",
+              "parts": [
+                "niśā",
+                "cara",
+                "camūḥ"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "the army of night-roamers",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmāya",
+              "parts": [
+                "rāmāya"
+              ],
+              "at": [
+                9
+              ],
+              "join": "ḥ drops before r",
+              "meaning": "to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                11
+              ],
+              "meaning": "bowing",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāmānnāsti parāyaṇaṃ parataraṃ rāmasya dāso’smyahaṃ rāme cittalayaḥ sadā bhavatu me bho rāma māmuddhara",
+          "easy": "rāmān-nāsti parāyaṇaṃ parataraṃ rāmasya dāso-’smyahaṃ rāme citta-layaḥ sadā bhavatu me bho rāma mā-muddhara",
+          "words": [
+            {
+              "form": "rāmāt",
+              "parts": [
+                "rāmāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "than Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "there is",
+              "confidence": "high"
+            },
+            {
+              "form": "parāyaṇam",
+              "parts": [
+                "parāyaṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "parataram",
+              "parts": [
+                "parataram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "higher",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmasya",
+              "parts": [
+                "rāmasya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "dāsaḥ",
+              "parts": [
+                "dāsaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "servant",
+              "confidence": "high"
+            },
+            {
+              "form": "asmi",
+              "parts": [
+                "asmi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "am",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "rāme",
+              "parts": [
+                "rāme"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "in Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "cittalayaḥ",
+              "parts": [
+                "citta",
+                "layaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the resting of the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatu",
+              "parts": [
+                "bhavatu"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "may there be",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "bhoḥ",
+              "parts": [
+                "bhoḥ"
+              ],
+              "at": [
+                10
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                11
+              ],
+              "join": "ḥ drops before r",
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                12
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "uddhara",
+              "parts": [
+                "uddhara"
+              ],
+              "at": [
+                12
+              ],
+              "meaning": "lift up",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Rāma, the jewel among kings, is always victorious. I worship Rāma, the lord of Lakṣmī. By Rāma the army of night-roamers was struck down. I bow to that Rāma. There is no higher refuge than Rāma. I am the servant of Rāma. May my mind always rest in Rāma. O Rāma, lift me up!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-raksha-38",
+      "section": "hymn",
+      "number": 38,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rāma rāmeti rāmeti rame rāme manorame",
+          "easy": "rāma rāmeti rāmeti rame rāme mano-rame",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + i becomes e",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "rame",
+              "parts": [
+                "rame"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I delight",
+              "confidence": "high"
+            },
+            {
+              "form": "rāme",
+              "parts": [
+                "rāme"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "in Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "manorame",
+              "parts": [
+                "manorame"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "who pleases the mind",
+              "confidence": "medium",
+              "alternatives": [
+                "a word of address to Pārvatī, \"O you who please the mind\""
+              ]
+            }
+          ]
+        },
+        {
+          "printed": "sahasranāma tattulyaṃ rāmanāma varānane",
+          "easy": "sahasranāma tat-tulyaṃ rāma-nāma varānane",
+          "words": [
+            {
+              "form": "sahasranāma",
+              "parts": [
+                "sahasra",
+                "nāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the thousand names",
+              "confidence": "high"
+            },
+            {
+              "form": "tattulyam",
+              "parts": [
+                "tat",
+                "tulyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "equal to that",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmanāma",
+              "parts": [
+                "rāma",
+                "nāma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "the name of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "varānane",
+              "parts": [
+                "vara",
+                "ānane"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O lovely-faced one",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Śiva says to Pārvatī: \"Saying Rāma, Rāma, Rāma, I delight in Rāma, who pleases the mind. The one name of Rāma is equal to the thousand names, lovely-faced one.\"",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

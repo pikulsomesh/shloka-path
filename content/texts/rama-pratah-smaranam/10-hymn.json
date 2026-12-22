@@ -1,0 +1,1143 @@
+{
+  "section": "hymn",
+  "title": "Śrī Rāma Prātaḥ Smaraṇam",
+  "verses": [
+    {
+      "id": "rama-pratah-smaranam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "prātaḥ smarāmi raghunāthamukhāravindaṃ mandasmitaṃ madhurabhāṣi viśālabhālam",
+          "easy": "prātaḥ smarāmi raghunātha-mukhāra-vindaṃ manda-smitaṃ madhura-bhāṣi viśāla-bhālam",
+          "words": [
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "smarāmi",
+              "parts": [
+                "smarāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "r before s becomes ḥ",
+              "meaning": "I remember",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthamukhāravindam",
+              "parts": [
+                "raghunātha",
+                "mukha",
+                "aravindam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the lotus face of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "mandasmitam",
+              "parts": [
+                "manda",
+                "smitam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "gently smiling",
+              "confidence": "high"
+            },
+            {
+              "form": "madhurabhāṣi",
+              "parts": [
+                "madhura",
+                "bhāṣi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "sweet in speech",
+              "confidence": "high"
+            },
+            {
+              "form": "viśālabhālam",
+              "parts": [
+                "viśāla",
+                "bhālam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "with a broad forehead",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "karṇāvalambicalakuṇḍalaśobhigaṇḍaṃ karṇāntadīrghanayanaṃ nayanābhirāmam",
+          "easy": "karṇāva-lambi-cala-kuṇḍala-śobhi-gaṇḍaṃ karṇānta-dīrgha-nayanaṃ nayanābhi-rāmam",
+          "words": [
+            {
+              "form": "karṇāvalambicalakuṇḍalaśobhigaṇḍam",
+              "parts": [
+                "karṇa",
+                "avalambi",
+                "cala",
+                "kuṇḍala",
+                "śobhi",
+                "gaṇḍam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with cheeks lit by the swinging earrings that hang from the ears",
+              "confidence": "high"
+            },
+            {
+              "form": "karṇāntadīrghanayanam",
+              "parts": [
+                "karṇa",
+                "anta",
+                "dīrgha",
+                "nayanam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "with long eyes that reach the ears",
+              "confidence": "high"
+            },
+            {
+              "form": "nayanābhirāmam",
+              "parts": [
+                "nayana",
+                "abhirāmam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "a delight to the eyes",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the morning I remember the lotus face of the lord of the Raghus. It has a gentle smile, sweet speech and a broad forehead. Swinging earrings light up its cheeks. Its long eyes reach to the ears, and it is a delight to see.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-pratah-smaranam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "prātarbhajāmi raghunāthakarāravindaṃ rakṣogaṇāya bhayadaṃ varadaṃ nijebhyaḥ",
+          "easy": "prātar-bhajāmi raghunātha-karāra-vindaṃ rakṣo-gaṇāya bhayadaṃ varadaṃ nijebhyaḥ",
+          "words": [
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajāmi",
+              "parts": [
+                "bhajāmi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I worship",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthakarāravindam",
+              "parts": [
+                "raghunātha",
+                "kara",
+                "aravindam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the lotus hand of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣogaṇāya",
+              "parts": [
+                "rakṣaḥ",
+                "gaṇāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "aḥ before g becomes o"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "to the hosts of demons",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayadam",
+              "parts": [
+                "bhaya",
+                "dam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "which gives fear",
+              "confidence": "high"
+            },
+            {
+              "form": "varadam",
+              "parts": [
+                "vara",
+                "dam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "which gives boons",
+              "confidence": "high"
+            },
+            {
+              "form": "nijebhyaḥ",
+              "parts": [
+                "nijebhyaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "to his own people",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yadrājasaṃsadi vibhajya maheśacāpaṃ sītākaragrahaṇamaṅgalamāpa sadyaḥ",
+          "easy": "yad-rāja-saṃsadi vibhajya maheśa-cāpaṃ sītā-kara-grahaṇa-maṅgala-māpa sadyaḥ",
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "rājasaṃsadi",
+              "parts": [
+                "rāja",
+                "saṃsadi"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before r becomes d",
+              "meaning": "in the king's assembly",
+              "confidence": "high"
+            },
+            {
+              "form": "vibhajya",
+              "parts": [
+                "vibhajya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having broken",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśacāpam",
+              "parts": [
+                "mahā",
+                "īśa",
+                "cāpam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "Śiva's bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sītākaragrahaṇamaṅgalam",
+              "parts": [
+                "sītā",
+                "kara",
+                "grahaṇa",
+                "maṅgalam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the joy of taking Sītā's hand",
+              "confidence": "high"
+            },
+            {
+              "form": "āpa",
+              "parts": [
+                "āpa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "won",
+              "confidence": "high"
+            },
+            {
+              "form": "sadyaḥ",
+              "parts": [
+                "sadyaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "at once",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the morning I worship the lotus hand of the lord of the Raghus. It brings fear to the hosts of demons and boons to his own people. In the king's assembly it broke Śiva's bow, and at once it won the joy of holding Sītā's hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-pratah-smaranam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "prātarnamāmi raghunāthapadāravindaṃ vajrāṅkuśādiśubharekhi sukhāvahaṃ me",
+          "easy": "prātar-namāmi raghunātha-padāra-vindaṃ vajrāṅku-śādi-śubha-rekhi sukhāvahaṃ me",
+          "words": [
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthapadāravindam",
+              "parts": [
+                "raghunātha",
+                "pada",
+                "aravindam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the lotus feet of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "vajrāṅkuśādiśubharekhi",
+              "parts": [
+                "vajra",
+                "aṅkuśa",
+                "ādi",
+                "śubha",
+                "rekhi"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "bearing the thunderbolt, the goad and other good marks",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāvaham",
+              "parts": [
+                "sukha",
+                "āvaham"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "which bring happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "to me",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yogīndramānasamadhuvratasevyamānaṃ śāpāpahaṃ sapadi gautamadharmapatnyāḥ",
+          "easy": "yogīndra-mānasa-madhu-vrata-sevya-mānaṃ śāpāpahaṃ sapadi gautama-dharma-patnyāḥ",
+          "words": [
+            {
+              "form": "yogīndramānasamadhuvratasevyamānam",
+              "parts": [
+                "yogi",
+                "indra",
+                "mānasa",
+                "madhuvrata",
+                "sevyamānam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "meaning": "served by the bees that are the minds of the best yogis",
+              "confidence": "high"
+            },
+            {
+              "form": "śāpāpaham",
+              "parts": [
+                "śāpa",
+                "apaham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "which take away the curse",
+              "confidence": "high"
+            },
+            {
+              "form": "sapadi",
+              "parts": [
+                "sapadi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "at once",
+              "confidence": "high"
+            },
+            {
+              "form": "gautamadharmapatnyāḥ",
+              "parts": [
+                "gautama",
+                "dharma",
+                "patnyāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of Gautama's lawful wife, Ahalyā",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the morning I bow to the lotus feet of the lord of the Raghus. They bear the thunderbolt, the goad and other good marks, and they bring me happiness. The minds of the best yogis serve them like bees. At once they took away the curse of Gautama's wife.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-pratah-smaranam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "prātarvadāmi vacasā raghunāthanāma vāgdoṣahāri sakalaṃ śamalaṃ nihanti",
+          "easy": "prātar-vadāmi vacasā raghunātha-nāma vāg-doṣa-hāri sakalaṃ śamalaṃ nihanti",
+          "words": [
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "vadāmi",
+              "parts": [
+                "vadāmi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I speak",
+              "confidence": "high"
+            },
+            {
+              "form": "vacasā",
+              "parts": [
+                "vacasā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "aloud",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthanāma",
+              "parts": [
+                "raghunātha",
+                "nāma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the name of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "vāgdoṣahāri",
+              "parts": [
+                "vāk",
+                "doṣa",
+                "hāri"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "k before d becomes g"
+              ],
+              "meaning": "which takes away faults of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalam",
+              "parts": [
+                "sakalam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "śamalam",
+              "parts": [
+                "śamalam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "impurity",
+              "confidence": "high"
+            },
+            {
+              "form": "nihanti",
+              "parts": [
+                "nihanti"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "it destroys",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yatpārvatī svapatinā saha bhoktukāmā prītyā sahasraharināmasamaṃ jajāpa",
+          "easy": "yat-pārvatī svapatinā saha bhoktu-kāmā prītyā sahasra-hari-nāma-samaṃ jajāpa",
+          "words": [
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "pārvatī",
+              "parts": [
+                "pārvatī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Pārvatī",
+              "confidence": "high"
+            },
+            {
+              "form": "svapatinā",
+              "parts": [
+                "sva",
+                "patinā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "her husband",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with",
+              "confidence": "high"
+            },
+            {
+              "form": "bhoktukāmā",
+              "parts": [
+                "bhoktu",
+                "kāmā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "wishing to eat",
+              "confidence": "high"
+            },
+            {
+              "form": "prītyā",
+              "parts": [
+                "prītyā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with love",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasraharināmasamam",
+              "parts": [
+                "sahasra",
+                "hari",
+                "nāma",
+                "samam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "equal to the thousand names of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "jajāpa",
+              "parts": [
+                "jajāpa"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "repeated",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the morning I speak aloud the name of the lord of the Raghus. It takes away the faults of speech and destroys all impurity. Pārvatī, wishing to eat with her husband, repeated it with love, for it equals the thousand names of Hari.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-pratah-smaranam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "prātaḥ śraye śrutinutāṃ raghunāthamūrtiṃ nīlāmbujotpalasitetararatnanīlām",
+          "easy": "prātaḥ śraye śruti-nutāṃ raghunātha-mūrtiṃ nīlāmbu-jotpala-sitetara-ratna-nīlām",
+          "words": [
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "śraye",
+              "parts": [
+                "śraye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I take refuge in",
+              "confidence": "high"
+            },
+            {
+              "form": "śrutinutām",
+              "parts": [
+                "śruti",
+                "nutām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "praised by the Vedas",
+              "confidence": "high"
+            },
+            {
+              "form": "raghunāthamūrtim",
+              "parts": [
+                "raghunātha",
+                "mūrtim"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "the form of the lord of the Raghus",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlāmbujotpalasitetararatnanīlām",
+              "parts": [
+                "nīla",
+                "ambuja",
+                "utpala",
+                "sita",
+                "itara",
+                "ratna",
+                "nīlām"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + u becomes o",
+                "a + i becomes e"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "dark as the blue lotus and the dark jewel",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "āmuktamauktikaviśeṣavibhūṣaṇāḍhyāṃ dhyeyāṃ samastamunibhirjanamuktihetum",
+          "easy": "āmukta-mauktika-viśeṣa-vibhūṣaṇā-ḍhyāṃ dhyeyāṃ samasta-munibhir-jana-mukti-hetum",
+          "words": [
+            {
+              "form": "āmuktamauktikaviśeṣavibhūṣaṇāḍhyām",
+              "parts": [
+                "āmukta",
+                "mauktika",
+                "viśeṣa",
+                "vibhūṣaṇa",
+                "āḍhyām"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "rich with fine pearl ornaments put on",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyeyām",
+              "parts": [
+                "dhyeyām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "to be meditated on",
+              "confidence": "high"
+            },
+            {
+              "form": "samastamunibhiḥ",
+              "parts": [
+                "samasta",
+                "munibhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "by all sages",
+              "confidence": "high"
+            },
+            {
+              "form": "janamuktihetum",
+              "parts": [
+                "jana",
+                "mukti",
+                "hetum"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before j becomes r",
+              "meaning": "which brings people freedom",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the morning I take refuge in the form of the lord of the Raghus, which the Vedas praise. It is dark as the blue lotus and the sapphire, and rich with fine pearl ornaments. All sages should meditate on it, for it brings people freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "rama-pratah-smaranam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "yaḥ ślokapañcakamidaṃ prayataḥ paṭheddhi nityaṃ prabhātasamaye puruṣaḥ prabuddhaḥ",
+          "easy": "yaḥ śloka-pañcaka-midaṃ prayataḥ paṭheddhi nityaṃ prabhāta-samaye puruṣaḥ prabuddhaḥ",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "ślokapañcakam",
+              "parts": [
+                "śloka",
+                "pañcakam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the five verses",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "prayataḥ",
+              "parts": [
+                "prayataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "with care",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + h becomes ddh",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhātasamaye",
+              "parts": [
+                "prabhāta",
+                "samaye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "at dawn",
+              "confidence": "high"
+            },
+            {
+              "form": "puruṣaḥ",
+              "parts": [
+                "puruṣaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "prabuddhaḥ",
+              "parts": [
+                "prabuddhaḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "awake",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīrāmakiṅkarajaneṣu sa eva mukhyo bhūtvā prayāti harilokamananyalabhyam",
+          "easy": "śrī-rāma-kiṅkara-janeṣu sa eva mukhyo bhūtvā prayāti hari-loka-mananya-labhyam",
+          "words": [
+            {
+              "form": "śrīrāmakiṅkarajaneṣu",
+              "parts": [
+                "śrī",
+                "rāma",
+                "kiṅkara",
+                "janeṣu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "among the servants of Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "mukhyaḥ",
+              "parts": [
+                "mukhyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a leader",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtvā",
+              "parts": [
+                "bhūtvā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "having become",
+              "confidence": "high"
+            },
+            {
+              "form": "prayāti",
+              "parts": [
+                "prayāti"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "goes to",
+              "confidence": "high"
+            },
+            {
+              "form": "harilokam",
+              "parts": [
+                "hari",
+                "lokam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "the world of Hari",
+              "confidence": "high"
+            },
+            {
+              "form": "ananyalabhyam",
+              "parts": [
+                "an",
+                "anya",
+                "labhyam"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "which others cannot reach",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The person who wakes at dawn and recites these five verses every day with care becomes a leader among the servants of Rāma, and goes to the world of Hari, which others cannot reach.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

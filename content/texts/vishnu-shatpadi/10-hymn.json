@@ -1,0 +1,1106 @@
+{
+  "section": "hymn",
+  "title": "Viṣṇu Ṣaṭpadī",
+  "verses": [
+    {
+      "id": "vishnu-shatpadi-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "avinayamapanaya viṣṇo damaya manaḥ śamaya viṣayamṛgatṛṣṇām",
+          "easy": "avinaya-mapanaya viṣṇo damaya manaḥ śamaya viṣaya-mṛga-tṛṣṇām",
+          "words": [
+            {
+              "form": "avinayam",
+              "parts": [
+                "avinayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lack of humility",
+              "confidence": "high"
+            },
+            {
+              "form": "apanaya",
+              "parts": [
+                "apanaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇo",
+              "parts": [
+                "viṣṇo"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "damaya",
+              "parts": [
+                "damaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "tame",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "śamaya",
+              "parts": [
+                "śamaya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "quiet",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣayamṛgatṛṣṇām",
+              "parts": [
+                "viṣaya",
+                "mṛgatṛṣṇām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the mirage of sense objects",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhūtadayāṃ vistāraya tāraya saṃsārasāgarataḥ",
+          "easy": "bhūta-dayāṃ vistāraya tāraya saṃsāra-sāgarataḥ",
+          "words": [
+            {
+              "form": "bhūtadayām",
+              "parts": [
+                "bhūta",
+                "dayām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kindness to beings",
+              "confidence": "high"
+            },
+            {
+              "form": "vistāraya",
+              "parts": [
+                "vistāraya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "widen",
+              "confidence": "high"
+            },
+            {
+              "form": "tāraya",
+              "parts": [
+                "tāraya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "carry across",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsārasāgarataḥ",
+              "parts": [
+                "saṃsāra",
+                "sāgarataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "from the ocean of rebirth",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Take away my pride, Viṣṇu. Tame my mind. Quiet my thirst for the mirage of the senses. Widen my kindness to all beings. Carry me across the ocean of rebirth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "divyadhunīmakarande parimalaparibhogasaccidānande",
+          "easy": "divya-dhunī-makarande parimala-paribhoga-saccidā-nande",
+          "words": [
+            {
+              "form": "divyadhunīmakarande",
+              "parts": [
+                "divya",
+                "dhunī",
+                "makarande"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose nectar is the heavenly river Gaṅgā",
+              "confidence": "high"
+            },
+            {
+              "form": "parimalaparibhogasaccidānande",
+              "parts": [
+                "parimala",
+                "paribhoga",
+                "sat",
+                "cit",
+                "ānande"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before c becomes c",
+                "t before ā becomes d"
+              ],
+              "meaning": "whose rich fragrance is existence, consciousness and joy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīpatipadāravinde bhavabhayakhedacchide vande",
+          "easy": "śrīpati-padāra-vinde bhava-bhaya-kheda-cchide vande",
+          "words": [
+            {
+              "form": "śrīpatipadāravinde",
+              "parts": [
+                "śrī",
+                "pati",
+                "pada",
+                "aravinde"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the two lotus feet of the lord of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavabhayakhedacchide",
+              "parts": [
+                "bhava",
+                "bhaya",
+                "kheda",
+                "chide"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "which cut the fear and weariness of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "vande",
+              "parts": [
+                "vande"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I bow to",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I bow to the lotus feet of the lord of Lakṣmī. The heavenly river is their nectar, and existence, consciousness and joy are their fragrance. They cut away the fear and weariness of worldly life.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "satyapi bhedāpagame nātha tavāhaṃ na māmakīnastvam",
+          "easy": "satyapi bhedāpagame nātha tavāhaṃ na māmakīnas-tvam",
+          "words": [
+            {
+              "form": "sati",
+              "parts": [
+                "sati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "when there is",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "bhedāpagame",
+              "parts": [
+                "bheda",
+                "apagame"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the going of difference",
+              "confidence": "high"
+            },
+            {
+              "form": "nātha",
+              "parts": [
+                "nātha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O lord",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "yours",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "māmakīnaḥ",
+              "parts": [
+                "māmakīnaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "you",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sāmudro hi taraṅgaḥ kvacana samudro na tāraṅgaḥ",
+          "easy": "sāmudro hi taraṅgaḥ kvacana samudro na tāraṅgaḥ",
+          "words": [
+            {
+              "form": "sāmudraḥ",
+              "parts": [
+                "sāmudraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "belonging to the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "taraṅgaḥ",
+              "parts": [
+                "taraṅgaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the wave",
+              "confidence": "high"
+            },
+            {
+              "form": "kvacana",
+              "parts": [
+                "kvacana"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "ever",
+              "confidence": "high"
+            },
+            {
+              "form": "samudraḥ",
+              "parts": [
+                "samudraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "tāraṅgaḥ",
+              "parts": [
+                "tāraṅgaḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "belonging to the wave",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Even when the difference between us is gone, Lord, I am yours, but you are not mine. The wave belongs to the ocean. The ocean never belongs to the wave.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "uddhṛtanaga nagabhidanuja danujakulāmitra mitraśaśidṛṣṭe",
+          "easy": "uddhṛta-naga nagabhi-danuja danuja-kulā-mitra mitra-śaśi-dṛṣṭe",
+          "words": [
+            {
+              "form": "uddhṛtanaga",
+              "parts": [
+                "uddhṛta",
+                "naga"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you who lifted the mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "nagabhidanuja",
+              "parts": [
+                "naga",
+                "bhid",
+                "anuja"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "younger brother of Indra, splitter of mountains",
+              "confidence": "high"
+            },
+            {
+              "form": "danujakulāmitra",
+              "parts": [
+                "danuja",
+                "kula",
+                "amitra"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "enemy of the race of demons",
+              "confidence": "high"
+            },
+            {
+              "form": "mitraśaśidṛṣṭe",
+              "parts": [
+                "mitra",
+                "śaśi",
+                "dṛṣṭe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you whose eyes are the sun and the moon",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dṛṣṭe bhavati prabhavati na bhavati kiṃ bhavatiraskāraḥ",
+          "easy": "dṛṣṭe bhavati prabhavati na bhavati kiṃ bhava-tiraskāraḥ",
+          "words": [
+            {
+              "form": "dṛṣṭe",
+              "parts": [
+                "dṛṣṭe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "when seen",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavati",
+              "parts": [
+                "bhavati"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "when you are",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhavati",
+              "parts": [
+                "prabhavati"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the mighty one",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavati",
+              "parts": [
+                "bhavati"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "is there",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "is it so that",
+              "confidence": "medium",
+              "note": "The verse plays on \"bhavati\", which is both \"when you\" and \"there is\"."
+            },
+            {
+              "form": "bhavatiraskāraḥ",
+              "parts": [
+                "bhava",
+                "tiraskāraḥ"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "scorn for worldly life",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You lifted the mountain. You are the younger brother of Indra, who split the mountains. You are the enemy of the race of demons, and the sun and moon are your eyes. When you, the mighty one, are seen, does worldly life not lose all its hold?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "matsyādibhiravatārairavatāravatā’vatā sadā vasudhām",
+          "easy": "matsyādi-bhira-vatārai-ravatāra-vatā-’vatā sadā vasudhām",
+          "words": [
+            {
+              "form": "matsyādibhiḥ",
+              "parts": [
+                "matsya",
+                "ādibhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "beginning with the Fish",
+              "confidence": "high"
+            },
+            {
+              "form": "avatāraiḥ",
+              "parts": [
+                "avatāraiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "by descents",
+              "confidence": "high"
+            },
+            {
+              "form": "avatāravatā",
+              "parts": [
+                "avatāravatā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "by one who came down",
+              "confidence": "high"
+            },
+            {
+              "form": "avatā",
+              "parts": [
+                "avatā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "by one who protects",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                0,
+                1
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vasudhām",
+              "parts": [
+                "vasudhām"
+              ],
+              "at": [
+                1,
+                2
+              ],
+              "meaning": "the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "parameśvara paripālyo bhavatā bhavatāpabhīto’ham",
+          "easy": "parameśvara paripālyo bhavatā bhava-tāpa-bhīto-’ham",
+          "words": [
+            {
+              "form": "parameśvara",
+              "parts": [
+                "parama",
+                "īśvara"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "highest Lord",
+              "confidence": "high"
+            },
+            {
+              "form": "paripālyaḥ",
+              "parts": [
+                "paripālyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to be protected",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatā",
+              "parts": [
+                "bhavatā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "by you",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavatāpabhītaḥ",
+              "parts": [
+                "bhava",
+                "tāpa",
+                "bhītaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "afraid of the heat of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Highest Lord, in the Fish and your other descents you came down and always protected the earth. I am afraid of the heat of worldly life, so I too should be protected by you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "dāmodara guṇamandira sundaravadanāravinda govinda",
+          "easy": "dāmodara guṇa-mandira sundara-vadanā-ravinda govinda",
+          "words": [
+            {
+              "form": "dāmodara",
+              "parts": [
+                "dāmodara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Dāmodara",
+              "confidence": "high"
+            },
+            {
+              "form": "guṇamandira",
+              "parts": [
+                "guṇa",
+                "mandira"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "home of virtues",
+              "confidence": "high"
+            },
+            {
+              "form": "sundaravadanāravinda",
+              "parts": [
+                "sundara",
+                "vadana",
+                "aravinda"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with a lovely lotus face",
+              "confidence": "high"
+            },
+            {
+              "form": "govinda",
+              "parts": [
+                "govinda"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Govinda",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavajaladhimathanamandara paramaṃ daramapanaya tvaṃ me",
+          "easy": "bhava-jaladhi-mathana-mandara paramaṃ dara-mapanaya tvaṃ me",
+          "words": [
+            {
+              "form": "bhavajaladhimathanamandara",
+              "parts": [
+                "bhava",
+                "jaladhi",
+                "mathana",
+                "mandara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Mandara mountain for churning the ocean of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "paramam",
+              "parts": [
+                "paramam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "greatest",
+              "confidence": "high"
+            },
+            {
+              "form": "daram",
+              "parts": [
+                "daram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "fear",
+              "confidence": "high"
+            },
+            {
+              "form": "apanaya",
+              "parts": [
+                "apanaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "take away",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Dāmodara, home of all virtues, Govinda with the lovely lotus face, you are the Mandara mountain that churns the ocean of worldly life. Take away my deepest fear.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "vishnu-shatpadi-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "arya",
+      "lines": [
+        {
+          "printed": "nārāyaṇa karuṇāmaya śaraṇaṃ karavāṇi tāvakau caraṇau",
+          "easy": "nārāyaṇa karuṇā-maya śaraṇaṃ kara-vāṇi tāvakau caraṇau",
+          "words": [
+            {
+              "form": "nārāyaṇa",
+              "parts": [
+                "nārāyaṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāmaya",
+              "parts": [
+                "karuṇā",
+                "maya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "full of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "karavāṇi",
+              "parts": [
+                "karavāṇi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "let me make",
+              "confidence": "high"
+            },
+            {
+              "form": "tāvakau",
+              "parts": [
+                "tāvakau"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "caraṇau",
+              "parts": [
+                "caraṇau"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "two feet",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "iti ṣaṭpadī madīye vadanasaroje sadā vasatu",
+          "easy": "iti ṣaṭpadī madīye vadana-saroje sadā vasatu",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "ṣaṭpadī",
+              "parts": [
+                "ṣaṭ",
+                "padī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "these six lines, or a bee",
+              "confidence": "medium",
+              "note": "The word means both \"having six verses\" and \"six-footed\", a bee."
+            },
+            {
+              "form": "madīye",
+              "parts": [
+                "madīye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in my",
+              "confidence": "high"
+            },
+            {
+              "form": "vadanasaroje",
+              "parts": [
+                "vadana",
+                "saroje"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the lotus of the mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "vasatu",
+              "parts": [
+                "vasatu"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may it live",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Nārāyaṇa, full of compassion, let me take refuge at your two feet. May these six lines, like a six-footed bee, always live in the lotus of my mouth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
