@@ -129,8 +129,9 @@
   {#if !clips.length}
     <p>There is no audio yet.</p>
   {:else}
-    {#if saved && !saving}
-      <p>{saved.size} of {clipCount(clips.length)} saved on this device.</p>
+    {#if !saving}
+      <!-- The line and the button keep their place while the clips are counted, so that nothing below them moves. -->
+      <p>{saved ? `${saved.size} of ${clipCount(clips.length)} saved on this device.` : 'Counting the saved clips…'}</p>
     {/if}
     {#if saving}
       <progress max={clips.length} value={done} aria-label="Saving audio"></progress>
@@ -140,12 +141,12 @@
     </p>
     {#if saving}
       <button type="button" bind:this={cancelButton} onclick={() => saving?.abort()}>Cancel</button>
-    {:else if saved}
+    {:else}
       <div class="actions">
         {#if missing.length}
-          <button type="button" onclick={save}>{saved.size ? 'Save the rest' : 'Save all audio'}{size}</button>
+          <button type="button" disabled={!saved} onclick={save}>{saved?.size ? 'Save the rest' : 'Save all audio'}{size}</button>
         {/if}
-        {#if saved.size}
+        {#if saved?.size}
           <button type="button" onclick={remove}>Remove saved audio</button>
         {/if}
       </div>
