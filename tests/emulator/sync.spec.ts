@@ -25,7 +25,7 @@ const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
 /** Finishes the first step of a verse. */
 async function practise(page: Page, verse: number) {
   await page.goto(`./#/practise/vsn-names-${verse}`)
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
   await expect(page.getByRole('button', { name: /In pieces/ })).toHaveAttribute('aria-current', 'step')
 }
 
@@ -131,5 +131,5 @@ test('a different account is not given this device’s progress without asking',
   await signIn(other)
   await synced(other)
   await other.goto('./#/practise/vsn-names-1')
-  await expect(other.getByRole('button', { name: 'I have read it' })).toBeVisible()
+  await expect(other.getByRole('button', { name: /^I have (read|heard) it$/ })).toBeVisible()
 })

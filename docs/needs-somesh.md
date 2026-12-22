@@ -47,7 +47,7 @@ Do this once the site has **Add to my calendar** on the Ekadashi page. Calendar 
 
 ## Done
 
-- 2026-12-22: `clips-1.zip` published in the [`audio-v1` release](https://github.com/pikulsomesh/shloka-path/releases/tag/audio-v1), with Somesh\'s go ahead, from their Mac.
+- 2026-12-22: `clips-1.zip` published in the [`audio-v1` release](https://github.com/pikulsomesh/shloka-path/releases/tag/audio-v1), with Somesh's go ahead, from their Mac.
 - Step B1, protecting `main`: 2026-12-21.
 - Step D2, the Firebase project and its access rules: 2026-12-21.
 

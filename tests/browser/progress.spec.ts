@@ -5,7 +5,7 @@ const rate = (page: Page, name: string) => page.getByRole('button', { name, exac
 
 /** Goes through all four steps of the open lesson. */
 async function finishVerse(page: Page, hardWord?: string) {
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
   await expect(page.getByRole('button', { name: /In pieces/ })).toHaveAttribute('aria-current', 'step')
   if (hardWord) {
     await rate(page, 'Shaky')
@@ -46,7 +46,7 @@ test('a verse is learned in four steps, and Today carries on from there', async 
 
 test('a missed step is repeated before the next one', async ({ page }) => {
   await page.goto('./#/practise/vsn-names-1')
-  await page.getByRole('button', { name: 'I have read it' }).click()
+  await page.getByRole('button', { name: /^I have (read|heard) it$/ }).click()
   await rate(page, 'Missed')
   await page.getByRole('button', { name: 'Go on without choosing' }).click()
   await expect(page.getByText('Try this step once more')).toBeVisible()
