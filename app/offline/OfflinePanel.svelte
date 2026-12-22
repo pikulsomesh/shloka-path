@@ -145,7 +145,7 @@
     {:else}
       <div class="actions">
         {#if missing.length}
-          <button type="button" disabled={!saved} onclick={save}>{saved?.size ? 'Save the rest' : 'Save all audio'}{' '}{size}</button>
+          <button type="button" disabled={!saved} onclick={save}>{saved?.size ? 'Save the rest' : 'Save all audio'}{size && ` ${size}`}</button>
         {/if}
         {#if saved?.size}
           <button type="button" onclick={remove}>Remove saved audio</button>
