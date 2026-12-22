@@ -211,7 +211,7 @@ const SMALL_GAPS: Record<string, string> = {
   '11/11': 'The source skips the number 13. We could not tell whether a verse is missing.',
 }
 
-const STATE = 'The whole Sanskrit text. Chapters marked “With meanings” have a meaning in English for every verse and word breaks for most lines. The others are still to come. No person has checked the text, the meanings or the breaks yet.'
+const STATE = 'The whole Sanskrit text, with a first English meaning for every verse and word breaks for most lines. No person has checked the text, the meanings or the breaks yet.'
 
 function bookInfo(): BookInfo {
   return {
@@ -224,6 +224,7 @@ function bookInfo(): BookInfo {
     licence: 'CC BY-SA 4.0',
     edition: 'All twelve books, with 335 chapters. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.',
     breaks: 'Many of the breaks in Books 1 to 4 and 11 are from the Digital Corpus of Sanskrit. The others were made by an AI, and a program checked that the words join into the printed line. A line with a typing mistake has no breaks.',
+    meanings: true,
     state: STATE,
     gaps: [
       'Every chapter is here. The source has typing mistakes, and most of them have not been corrected.',
