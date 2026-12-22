@@ -224,3 +224,58 @@ test('the place in the thousand names travels from the phone to the laptop', asy
   await laptop.goto('./#/offering')
   await expect(laptop.getByRole('link', { name: 'Continue from name 5' })).toBeVisible()
 })
+
+test('a vow and a script lesson travel, a part read on both counts once, and deleting reaches the other device', async ({ browser }) => {
+  test.slow()
+  const phone = await open(browser, 'vow-keeper', phoneSize)
+  const laptop = await open(browser, 'vow-keeper')
+  for (const page of [phone, laptop]) {
+    await signIn(page)
+    await synced(page)
+  }
+  await phone.goto('./#/vow')
+  await phone.getByRole('combobox', { name: 'Text' }).selectOption({ label: 'Śrī Pañcāyudha Stotram' })
+  await phone.getByLabel('Number of days').fill('2')
+  await phone.getByRole('button', { name: 'Begin' }).click()
+  await phone.goto('./#/learn-script/odia/rama')
+  const round = phone.getByRole('group', { name: /How is this read|Which one is this|Which name is this/ })
+  const onward = phone.getByRole('button', { name: /^(Next|Finish)$/ })
+  for (let more = true; more; ) {
+    await round.getByRole('button').first().click()
+    more = (await onward.textContent()) === 'Next'
+    await onward.click()
+  }
+  await syncNow(phone)
+  await syncNow(laptop)
+  await laptop.goto('./#/learn-script/odia')
+  await expect(laptop.getByRole('link', { name: 'Continue: Lesson 2' })).toBeVisible()
+
+  // Both read the first part, the phone without a connection.
+  await phone.context().setOffline(true)
+  for (const page of [phone, laptop]) {
+    await page.goto('./#/vow/read')
+    await page.getByRole('button', { name: 'I have read this' }).click()
+    await expect(page.getByText('Today’s reading is done.')).toBeVisible()
+  }
+  await phone.context().setOffline(false)
+  await syncNow(phone)
+  await syncNow(laptop)
+  await syncNow(phone)
+  for (const page of [phone, laptop]) {
+    await page.goto('./#/vow')
+    await expect(page.getByText('1 of 2 parts done.')).toBeVisible()
+  }
+
+  await phone.goto('./#/settings')
+  await phone.getByRole('button', { name: 'Delete my data' }).click()
+  await phone.getByRole('button', { name: 'Delete it all' }).click()
+  await expect(phone.getByText('Your progress was deleted.')).toBeVisible()
+  await syncNow(phone)
+  await syncNow(laptop)
+  for (const page of [phone, laptop]) {
+    await page.goto('./#/vow')
+    await expect(page.getByRole('button', { name: 'Begin' })).toBeVisible()
+    await page.goto('./#/learn-script/odia')
+    await expect(page.getByRole('link', { name: 'Start: Lesson 1' })).toBeVisible()
+  }
+})
