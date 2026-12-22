@@ -46,7 +46,7 @@ test('letters come back the next day, and Delete my data forgets them', async ({
   await page.getByRole('link', { name: 'Done' }).click()
   await expect(page.getByRole('link', { name: 'Continue: Lesson 2' })).toBeVisible()
   await expect(page.getByRole('link', { name: /look at again/ })).toHaveCount(0)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

@@ -12,6 +12,9 @@
   }
 </script>
 
+<!-- The way back, or a link, leads to another page, which the panel would cover. -->
+<svelte:window onhashchange={() => (account.open = false)} />
+
 <button type="button" class={['account', { in: syncing.signedIn }]} aria-haspopup="dialog" onclick={() => account.show()}>
   {#if syncing.signedIn}
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.75" /><path d="M3 20a7 7 0 0 1 9.5-6.5" /><path class="tick" d={failed ? 'M18 12.5v5M18 20.9v.1' : 'M14 18l2.5 2.5L21 15.5'} /></svg>

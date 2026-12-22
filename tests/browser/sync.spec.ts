@@ -7,7 +7,7 @@ test('sync is offered, and nothing outside this site is contacted until it is ch
     if (/^https?:/.test(request.url()) && !request.url().startsWith(new URL(baseURL!).origin)) outside.push(request.url())
   })
   await page.goto('./#/settings')
-  await expect(page.getByRole('main').getByRole('button', { name: 'Sign in with Google' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   await page.goto('./#/today')
   await expect(page.getByRole('banner').getByRole('button', { name: 'Sign in' })).toBeVisible()
   await page.waitForLoadState('networkidle')
@@ -36,9 +36,11 @@ for (const signedIn of [false, true]) test(`the top of the page stays on one row
   if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
   await page.goto('./#/credits')
   const header = page.getByRole('banner')
-  const parts = [header.getByRole('link', { name: 'Shloka Path' }), header.getByRole('link', { name: 'Settings' }), header.getByRole('button', { name: signedIn ? 'Not synced' : 'Sign in' })]
+  const parts = [header.getByRole('link', { name: 'Shloka Path' }), header.getByLabel('Change language'), header.getByLabel('Change script'), header.getByRole('button', { name: /colours$/ }), header.getByRole('button', { name: signedIn ? 'Not synced' : 'Sign in' })]
   for (const width of [320, 360, 412, 700, 768, 800, 900, 960, 1000, 1024, 1100, 1160, 1280]) {
     await page.setViewportSize({ width, height: 800 })
+    // The narrowest phones have Settings only at the foot of the page.
+    await expect(header.getByRole('link', { name: 'Settings' })).toBeVisible({ visible: width >= 400 })
     const middles = await Promise.all(parts.map(async (part) => { const box = (await part.boundingBox())!; return Math.round(box.y + box.height / 2) }))
     // The smallest phones may need a second row where letters are wide.
     if (width >= 360) expect(Math.max(...middles) - Math.min(...middles), `${width}: ${middles}`).toBeLessThanOrEqual(2)

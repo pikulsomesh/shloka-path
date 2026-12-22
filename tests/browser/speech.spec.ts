@@ -153,7 +153,7 @@ test('times the model on several cores, and leaves the rest of the app alone', a
   test.skip(onIphone(), 'iPhones use one core.')
   await open(page)
   await timed(page)
-  await page.getByRole('link', { name: 'Today' }).click()
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Home' }).click()
   await page.waitForURL((url) => !url.search)
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   expect(await page.evaluate(() => crossOriginIsolated)).toBe(false)

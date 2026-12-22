@@ -69,7 +69,7 @@ test('Delete my data removes pasted verses too', async ({ page }) => {
   await page.getByLabel('Paste a verse').fill(VERSE)
   await page.getByRole('button', { name: 'Show the verse' }).click()
   await expect(page.getByRole('region', { name: 'Your verse' })).toContainText(BROKEN)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await expect(page.getByRole('group', { name: 'Delete my data' })).toContainText('the verses you pasted')
   await page.getByRole('button', { name: 'Delete it all' }).click()

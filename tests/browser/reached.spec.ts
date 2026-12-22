@@ -4,7 +4,7 @@ type Event = { day: string; kind: string; [field: string]: unknown }
 
 /** Brings in a practice history the way a learner would, from a file. */
 async function withHistory(page: Page, events: Event[]) {
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   const file = {
     format: 'shloka-path-progress', version: 1, clearedAt: 0, settings: {},
     events: events.map((event, i) => ({ id: `e${i}`, at: Date.parse(`${event.day}T08:00:00`) + i, ...event })),

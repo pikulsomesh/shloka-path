@@ -92,7 +92,7 @@ test('favourites and notes survive export, deletion and import', async ({ page }
   await verse(page).getByRole('button', { name: 'Favourite' }).click()
   await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
   await page.keyboard.type('dawn')
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export my progress' }).click()
   const file = info.outputPath('progress.json')
@@ -107,7 +107,7 @@ test('favourites and notes survive export, deletion and import', async ({ page }
   await page.goto('./#/saved')
   await expect(page.getByText('Nothing here yet.')).toBeVisible()
 
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByLabel('Progress file', { exact: true }).setInputFiles(file)
   await expect(page.getByText('1 favourite or note was added.')).toBeVisible()
   await page.goto('./#/saved')

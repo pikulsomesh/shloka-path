@@ -8,7 +8,7 @@ import type { Text } from './text'
  *   export default { pages: [{ route: 'listen', load: () => import('./Listen.svelte'), nav: { label: 'Listen', order: 30 } }] } satisfies Plugin
  *
  * Nothing else has to change. Lower orders come first: Home 10, Read 20, Listen 30, Practise 40,
- * and nothing more. The menu is full, so link a new page from Settings or from the page it belongs to.
+ * and nothing more. The menu is full, so link a new page from Home or from the page it belongs to.
  */
 export interface Plugin {
   pages?: PluginPage[]

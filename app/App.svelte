@@ -245,6 +245,14 @@
   @media (max-width: 24.99rem) {
     .settings { display: none; }
   }
+  /* The smallest phones. */
+  @media (max-width: 22.49rem) {
+    header { column-gap: 0; padding-inline: 0.75rem; }
+    header .name { font-size: 0.95rem; }
+    .tools > :global(*) { width: 2.1rem; min-width: 2.1rem; }
+    .tools > :global(.account) { width: auto; margin-left: 0; }
+    .tools :global(.pill) { padding: 0 0.6rem; font-size: 0.9rem; }
+  }
   @media print {
     header, .bar, :global(footer.site) { display: none; }
   }

@@ -90,7 +90,7 @@ test('the verse and the minutes are kept until the learner deletes their data', 
   await page.reload()
   await expect(page.getByRole('region', { name: 'Meditation verse' })).toContainText('dark as a cloud')
   await expect(page.getByRole('radio', { name: '20' })).toBeChecked()
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

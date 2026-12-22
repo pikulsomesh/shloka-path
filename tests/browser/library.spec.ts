@@ -92,15 +92,6 @@ test('coming to choose a book to hear, its title starts Listen', async ({ page }
   await expect(title(page)).toHaveText('Listen')
 })
 
-test('Settings shows a new reader what to tap first, until they have begun', async ({ page }) => {
-  await page.goto('./#/settings')
-  await page.getByRole('region', { name: 'New here? Tap this first' }).getByRole('link', { name: 'Start with verse 1' }).click()
-  await expect(page).toHaveURL(/#\/read\/vsn-names-1/)
-  await page.goto('./#/settings')
-  await expect(title(page)).toHaveText('Settings')
-  await expect(page.getByRole('region', { name: 'New here? Tap this first' })).toHaveCount(0)
-})
-
 test('Read goes on at the verse that was left', async ({ page }) => {
   await page.goto('./#/read/madhurashtakam-3')
   await expect.poll(() => page.evaluate(() => localStorage.getItem('shloka-path-reading-place'))).toContain('madhurashtakam-3')

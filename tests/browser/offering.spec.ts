@@ -81,7 +81,7 @@ test('Delete my data forgets the place', async ({ page }) => {
   await startAt(page, 43)
   await page.getByRole('link', { name: 'Close' }).click()
   await expect.poll(() => savedPlace(page)).toBe('43-43')
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

@@ -30,6 +30,11 @@ const pages = [
   'japa/sit',
   'saved',
   'settings',
+  'settings/marks',
+  'settings/sound',
+  'settings/device',
+  'settings/data',
+  'about-app',
   'status',
   'credits',
   'ekadashi-day',
@@ -131,7 +136,7 @@ longPage('the reading marks can be turned off', async ({ page }) => {
   const changed = page.locator('#vsn-names-1 .changed').first()
   const plain = 'rgba(0, 0, 0, 0)'
   await expect(changed).not.toHaveCSS('background-color', plain)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/marks')
   await page.getByRole('group', { name: /Reading marks/ }).getByRole('radio', { name: 'Off' }).check()
   await page.goto('./#/read/text/vsn')
   await expect(changed).toHaveCSS('background-color', plain)

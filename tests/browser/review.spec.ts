@@ -8,7 +8,7 @@ const idOf = async (page: Page) => (await card(page).getAttribute('data-item'))!
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('link', { name: 'Check breaks and audio' }).click()
   await expect(page.getByRole('heading', { name: 'Check breaks and audio' })).toBeVisible({ timeout: 20_000 }) // It fetches every text first.
   test.skip((await card(page).count()) === 0, 'Every word break has been reviewed.')

@@ -306,7 +306,7 @@ test('all the chanting can be saved, and then plays without a connection', async
   test.setTimeout(90_000)
   await page.goto('./')
   await saved(page)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/sound')
   await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
   await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
   await context.setOffline(true)
@@ -318,7 +318,7 @@ test('all the chanting can be saved, and then plays without a connection', async
 
 test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
   page.on('dialog', (dialog) => dialog.accept())
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/sound')
   await page.getByText('Choose by book').click()
   const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
   await book.getByRole('button', { name: /^Save/ }).click()

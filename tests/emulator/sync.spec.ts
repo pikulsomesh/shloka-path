@@ -14,9 +14,16 @@ async function open(browser: Browser, account: string, options = {}): Promise<Pa
   return context.newPage()
 }
 
+/** The account panel, which opens from the top of every page. */
+async function openAccount(page: Page) {
+  await page.goto('./#/settings')
+  if (!(await page.getByRole('dialog').isVisible())) await page.getByRole('banner').getByRole('button', { name: /^(Signed in|Not synced)$/ }).click()
+}
+
+/** One tap signs in, and the panel stays open to say so. */
 async function signIn(page: Page) {
   await page.goto('./#/settings')
-  await page.getByRole('main').getByRole('button', { name: 'Sign in with Google' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'Sign in' }).click()
 }
 
 const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
@@ -34,7 +41,7 @@ const isDone = async (page: Page, verse: number) => {
 }
 
 async function syncNow(page: Page) {
-  await page.goto('./#/settings')
+  await openAccount(page)
   const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-sync')!).syncedAt as number)
   await synced(page)
   const before = await saved()
@@ -67,7 +74,7 @@ test('practice on the phone appears on the laptop, and offline work on both is c
 
   // It carries on by itself after the app is opened again.
   await laptop.reload()
-  await laptop.goto('./#/settings')
+  await openAccount(laptop)
   await synced(laptop)
   expect(await laptop.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
@@ -293,7 +300,7 @@ test('a vow and a script lesson travel, a part read on both counts once, and del
     await expect(page.getByText('1 of 2 parts done.')).toBeVisible()
   }
 
-  await phone.goto('./#/settings')
+  await phone.goto('./#/settings/data')
   await phone.getByRole('button', { name: 'Delete my data' }).click()
   await phone.getByRole('button', { name: 'Delete it all' }).click()
   await expect(phone.getByText('Your progress was deleted.')).toBeVisible()

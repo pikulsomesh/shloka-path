@@ -29,7 +29,7 @@ test('a birth star is worked out on the device, and the details are not saved', 
   await page.reload()
   await expect(heading).toBeVisible()
 
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
