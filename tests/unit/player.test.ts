@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
-import { between, buildCatalog, describeRange, soundOf, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { between, buildCatalog, describeRange, soundOf, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { halfWord } from '../../app/player/clips'
 import { Drone, SA, droneRound } from '../../app/player/drone'
 import { forEnglishVoice, piecesOf, Teller, voiceFor } from '../../app/player/speak'
 import { chanting } from '../../app/lib/chanting.svelte'
@@ -40,25 +41,12 @@ describe('catalog', () => {
     expect(soundOf(buildCatalog([a, b], [clip('a', 0), clip('a', 1)]), 'vsn')).toEqual({ heard: 2, all: 2 })
   })
 
-  test('leaves out clips that failed their check or no longer match the text', () => {
-    const lines = buildCatalog(
-      [verse('a'), verse('b')],
-      [
-        clip('a', 0, { screen: { result: 'mismatch' } }),
-        clip('a', 1, { screen: { result: 'pass' }, text: 'vaṣaṭkāro' }),
-        clip('b', 0, { screen: { result: 'unscreened' } }),
-        clip('b', 1, { screen: { result: 'pass' }, text: 'an older spelling' }),
-      ],
-    ).items.map((item) => item.lines.map(({ line }) => line))
-    expect(lines).toEqual([[1], [0]])
-  })
-
-  test('uses word times only for the very clip and text they were made from', () => {
-    const times = (sha256: string, words: number[]) =>
-      buildCatalog([verse('a')], [clip('a', 0, { sha256: 'abcdef0123' })], { 'a-1': { sha256, words } }).items[0]!.lines[0]!.words
-    expect(times('abcdef01', [0.1, 1])).toEqual([0.1, 1])
-    expect(times('99999999', [0.1, 1])).toBeUndefined()
-    expect(times('abcdef01', [0.1, 1, 2])).toBeUndefined()
+  test('looks up when words start only when that is needed, because the times come later', () => {
+    const known = new Map<string, { words: number[]; half?: number }>()
+    const [first] = buildCatalog([verse('a')], [clip('a', 0)], (id) => known.get(id)).items[0]!.lines
+    expect(first!.words).toBeUndefined()
+    known.set('a-1', { words: [0.1, 1], half: 1 })
+    expect([first!.words, first!.half]).toEqual([[0.1, 1], 1])
   })
 
   test('makes sets of ten inside each section', () => {

@@ -6,7 +6,7 @@ import { findVerse, texts, verseTitle } from '../lib/text'
 import { readReviewFile, type Clip, type Comparison, type Content, type Item } from './model'
 
 // The audio lists are optional: until they exist there are no recordings to review.
-const clipFiles = import.meta.glob<Clip[]>('../../content/audio/clips.json', { eager: true, import: 'clips' })
+const clipFiles = import.meta.glob<Clip[]>('../../content/audio/clips.json', { import: 'clips' })
 const comparisonFiles = import.meta.glob<Comparison[]>('../../content/audio/comparisons.json', { eager: true, import: 'comparisons' })
 
 /** The meanings are files of their own, so they are fetched here. */
@@ -15,7 +15,7 @@ export async function loadContent(): Promise<Content> {
   const meanings = await Promise.all(texts.map(async ({ id }) => [id, await meaningsOf(id)] as const))
   return {
     verses: texts.flatMap((text) => text.verses),
-    clips: Object.values(clipFiles).flat(),
+    clips: (await Promise.all(Object.values(clipFiles).map((load) => load()))).flat(),
     comparisons: Object.values(comparisonFiles).flat(),
     meanings: Object.fromEntries(meanings),
   }

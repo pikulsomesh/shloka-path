@@ -3,7 +3,7 @@ import os
 import tempfile
 import unittest
 
-from lines import todo, wanted
+from lines import book_verses, todo, wanted
 
 VERSE = {"id": "v-1", "metre": "anushtubh", "lines": [{"printed": "ka"}, {"printed": "kha"}]}
 
@@ -35,6 +35,16 @@ class Lines(unittest.TestCase):
         index = {"v-1-1": made("ka", "mismatch"), "v-1-2": made("kha")}
         self.assertEqual(self.ids(index), [])
         self.assertEqual(self.ids(index, retry=True), ["v-1-1"])
+
+    def test_verses_of_a_long_book_have_lasting_names(self):
+        with tempfile.TemporaryDirectory() as folder:
+            os.makedirs(f"{folder}/books/b/1")
+            with open(f"{folder}/books/b/book.json", "w") as f:
+                json.dump({"divisions": [{"id": "1", "chapters": [{"id": "3"}]}]}, f)
+            with open(f"{folder}/books/b/1/3.txt", "w") as f:
+                f.write("1\n@ speaker\nka\nkha\n= A meaning\n+ ka kha\n\nga\n\n> gha\n\n2-3\nca\n\n> iti\n")
+            found = {v["id"]: [x["printed"] for x in v["lines"]] for v in book_verses(folder, "b", ["1"])}
+        self.assertEqual(found, {"b-3-1": ["ka", "kha"], "b-3-1-after": ["ga"], "b-3-2-3": ["ca"], "b-3-end": ["iti"]})
 
 
 if __name__ == "__main__":

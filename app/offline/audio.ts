@@ -142,6 +142,14 @@ export async function removeStaleClips(clips: Clip[]): Promise<void> {
   }
 }
 
+/** Deletes these clips, whichever version of them is saved. */
+export async function removeSome(clips: Clip[]): Promise<void> {
+  const cache = await openCache()
+  if (!cache) return
+  const paths = new Set(clips.map((clip) => address(clipUrl(clip)).path))
+  for (const request of await cache.keys()) if (paths.has(address(request.url).path)) await cache.delete(request)
+}
+
 /** Deletes all saved audio. */
 export async function removeClips(): Promise<void> {
   try {
