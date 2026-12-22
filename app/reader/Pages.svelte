@@ -70,10 +70,11 @@
     to = anchor === 'start' ? Math.min(items.length, index + MOST) : index + 1
     await tick()
     if (!page) return
-    const all = [...page.children].map((child) => child.getBoundingClientRect().height)
-    const heights = all.slice(0, to - from)
-    /** What stands below the last verse of all. */
-    const below = to >= items.length ? all.slice(to - from).reduce((sum, height) => sum + height, 0) : 0
+    const drawn = [...page.children].slice(0, to - from)
+    const heights = drawn.map((child) => child.getBoundingClientRect().height)
+    const end = page.lastElementChild
+    /** What stands below the last verse of all, with the space around it. */
+    const below = to >= items.length && end && end !== drawn.at(-1) ? end.getBoundingClientRect().bottom + parseFloat(getComputedStyle(end).marginBottom) - drawn.at(-1)!.getBoundingClientRect().bottom : 0
     // Unlike the height of the window, this one stays the same while a phone's address bar slides away.
     const style = getComputedStyle(page)
     const room = document.documentElement.clientHeight - head.offsetHeight - foot.offsetHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)

@@ -75,6 +75,23 @@ test('a full screen of verses never needs scrolling, and no verse is passed over
   await expect.poll(async () => (await shown(page)).at(-1)).toBe(verses[verses.indexOf(pages.at(-1)![0]!) - 1])
 })
 
+test('the last page keeps room for what stands below the last verse', async ({ page }) => {
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await saved(page, { pages: 'fit', script: 'odia', meanings: 'or' })
+  await page.goto('./#/book/shanti-mantras/text/1')
+  await expect(page.locator('#block-0')).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  // By its place, because the menus are in Odia.
+  const next = page.locator('button.next')
+  for (;;) {
+    const place = await page.getByRole('status').first().textContent()
+    expect(await page.evaluate(() => document.documentElement.scrollHeight - innerHeight), place!).toBeLessThanOrEqual(1)
+    if (!(await next.isVisible())) break
+    await next.click()
+  }
+  await expect(page.locator('.page > p a.go')).toBeInViewport()
+})
+
 test('the page size and the meanings are chosen in one place and remembered', async ({ page }) => {
   await page.goto('./#/read/vsn-names-43')
   await page.getByRole('button', { name: 'Reading settings' }).click()
