@@ -1,5 +1,9 @@
 # Meanings in eight languages: the second check
 
+## Not read a second time
+
+In all eight languages: the six short hymns (Acyutāṣṭakam, Jagannāthāṣṭakam, Madhurāṣṭakam and the three that follow the Suprabhatam), the opening and closing of the Lalitā Sahasranāma, and the entries that were translated again on 2026-12-22 after the English was corrected. The checks below came before them.
+
 ## Odia and Hindi
 
 On 2026-12-22 a second Claude read every Odia and Hindi verse meaning, explanation, note, "Simple" meaning and word meaning against the English, and corrected what was clearly wrong. The names were not read again, apart from a few words that are now spelled or chosen the same way everywhere. This is not a review by a reader of either language, so everything stays marked "Unreviewed".
