@@ -23,6 +23,7 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
     let file = ''
     let size = Infinity
     let count = 0
+    let total = 0
     const chapters = division.chapters.map((chapter) => {
       const verses = readChapter(chapterSource(division.id, chapter.id))
       const bytes = Buffer.byteLength(JSON.stringify(verses))
@@ -33,10 +34,11 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
         size = 0
       }
       size += bytes
+      total += bytes
       files[file]![`${division.id}/${chapter.id}`] = verses
       return { ...chapter, file, verses: verses.filter((verse) => !verse.prose && verse.lines.length).length }
     })
-    return { ...division, chapters }
+    return { ...division, chapters, bytes: total }
   })
   return { index: { ...info, divisions }, files }
 }
