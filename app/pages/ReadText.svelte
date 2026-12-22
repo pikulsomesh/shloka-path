@@ -170,7 +170,7 @@
 {#each chapter ? [chapter] : text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}
   {#each section.verses as verse (verse.id)}
-    {@const song = songStarting(section, verse)}
+    {const song = $derived(songStarting(section, verse))}
     {#if song}<p class="song">Song {song}</p>{/if}
     <VerseView {verse} title={verseTitle(verse, section)} onpick={(line, words) => pick(verse, line, words)} />
   {/each}
