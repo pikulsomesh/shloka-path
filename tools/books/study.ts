@@ -11,7 +11,7 @@
 //   = In whom ...
 //   # yataś ca: the source has yatedaṃ
 //
-// "# " is a note on a doubt or a typing mistake. It is only listed. "+ -" leaves a line as it is. A line gets its breaks only when its words, joined again by the rules in
+// "# " is a note on a doubt or a typing mistake. It is only listed. "+ -" leaves a line as it is, with the breaks it may have. A line gets its breaks only when its words, joined again by the rules in
 // tools/sandhi.ts, give the printed line. The others are listed, and stay without breaks. --check writes nothing.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pieceProblem } from '../../app/lib/sanskrit.ts'
@@ -92,15 +92,17 @@ export function addStudy(chapter: string, drafts: Map<string, Draft>): { text: s
     const lines = rows.slice(1).filter((row) => !/^[>@=~+] /.test(row)).length
     if (draft.words.length !== lines) problems.push(`${rows[0]}: ${draft.words.length} rows of words for ${lines} lines`)
     let l = 0
-    const out = rows.filter((row) => !row.startsWith('= ')).flatMap((row, r) => {
-      if (!r || /^[>@~+] /.test(row)) return [row]
+    const out = rows.flatMap((row, r) => {
+      if (/^[=+] /.test(row)) return []
+      if (!r || /^[>@~] /.test(row)) return [row]
       const words = draft.words[l++]
-      if (!words || words === '-' || rows[r + 1]?.startsWith('+ ')) return [row]
+      const old = rows[r + 1]?.startsWith('+ ') ? [rows[r + 1]!] : []
+      if (!words || words === '-') return [row, ...old]
       try {
         return [row, breakRow(row, words)]
       } catch (error) {
         problems.push(`${rows[0]}, line ${l}: ${row}\n    ${(error as Error).message}`)
-        return [row]
+        return [row, ...old]
       }
     })
     return [...out, `= ${draft.meaning}`].join('\n')

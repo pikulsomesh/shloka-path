@@ -133,7 +133,7 @@ export function readPage(wiki: string): { verses: BookVerse[]; closing: string; 
       if (summary) open = { lines: [] }
       close()
       const words = roman.replace(/^śrī /, 'śrī').split(' ')
-      const name = words.slice(/^(uvāca|ūcuḥ|hovāca)$/.test(words.at(-1)!) ? -2 : -1).join(' ').replace('vanuv', 'vānuv')
+      const name = words.slice(/^(uvāca|ūcuḥ|hovāca)$/.test(words.at(-1)!) ? -2 : -1).join(' ').replace('vanuv', 'vānuv').replace('āvihotra', 'āvirhotra')
       open.speaker = open.speaker ? `${open.speaker} ${name}` : name
       continue
     }
@@ -235,7 +235,7 @@ function bookInfo(): BookInfo {
     meanings: true,
     state: STATE,
     gaps: [
-      'Every chapter is here. The source has typing mistakes. We corrected those that leave no doubt, and the lines still in doubt are listed with the source files.',
+      'Every chapter is here. The source has typing mistakes. We corrected those that leave no doubt, and the lines still in doubt are listed in the app’s public files (docs/bhagavata-doubts.md).',
       'In many verses the source writes words apart that are recited joined, such as “yato’nvayāditarataḥ cārtheṣu”. A line can then have a syllable too many.',
       'Where two verses stood under one number, or a number was misprinted, a program put the numbers in order again.',
       'The English meanings were made from the Sanskrit by an AI. No person has checked them.',
