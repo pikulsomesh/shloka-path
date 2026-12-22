@@ -69,7 +69,7 @@
   <details>
     <summary>What syncs and what stays here</summary>
     <p>
-      <strong>On all your devices:</strong> practice history, japa rounds, favourites, playlists, where you stopped reading and
+      <strong>On all your devices:</strong> practice history, finished lessons, japa rounds, favourites, playlists, where you stopped reading and
       listening, your Ekadashi choices and the display settings.
     </p>
     <p>

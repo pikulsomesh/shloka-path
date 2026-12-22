@@ -112,6 +112,14 @@ it('carries places and Ekadashi choices, and settles', async () => {
   expect(mac.saved).toEqual(before)
 })
 
+it('combines finished lessons', async () => {
+  await phone.use(() => localStorage.setItem('shloka-path-sounds', '["vowels"]'))
+  await mac.use(() => localStorage.setItem('shloka-path-sounds', '["rhythm"]'))
+  await sync()
+  expect(JSON.parse(phone.storage.get('shloka-path-sounds')!).sort()).toEqual(['rhythm', 'vowels'])
+  expect(JSON.parse(mac.storage.get('shloka-path-sounds')!).sort()).toEqual(['rhythm', 'vowels'])
+})
+
 it('sends a moving place only now and then', async () => {
   await phone.use(() => localStorage.setItem('shloka-path-reading-place', '{"id":"v3","top":0}'), false)
   expect(phone.saved.settings).toEqual({})
