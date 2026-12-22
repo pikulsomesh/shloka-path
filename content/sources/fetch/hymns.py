@@ -27,23 +27,16 @@ def ask(**q):
             print(answer['error'])
         except Exception as e: print('retry', e, getattr(e, 'headers', {}).get('Retry-After'), flush=True)
     raise SystemExit('The site did not answer')
-log = {'rights': ask(meta='siteinfo', siprop='rightsinfo')['query']['rightsinfo'], 'found': {}}
-names = set()
-for s in ['आदित्यहृदय', 'भज गोविन्द', 'भजगोविन्द', 'मोहमुद्गर', 'चर्पटपञ्जरिका', 'द्वादशमञ्जरिका', 'शिवताण्डव', 'शिव ताण्डव', 'रावणकृत', 'ललितात्रिशती', 'ललिता त्रिशती', 'श्रीललितात्रिशती', 'शिवसहस्रनाम', 'शिव सहस्रनाम', 'श्रीशिवसहस्र', 'सौन्दर्यलहरी', 'सौंदर्यलहरी']:
-    t = [p['title'] for p in ask(list='allpages', apprefix=s, aplimit=60)['query']['allpages']]
-    log['found']['prefix ' + s] = t; names |= set(t)
-for s in ['intitle:आदित्यहृदय', 'intitle:गोविन्दम्', 'intitle:मुद्गर', 'intitle:ताण्डव', 'intitle:त्रिशती', 'intitle:शिवसहस्रनाम', 'intitle:लहरी',
-          '"रावणस्य वधार्थाय"', '"युद्धपरिश्रान्तं"', '"मूढमते"', '"जटाटवीगलज्जल"', '"ककाररूपा कल्याणी"', '"स्थिरः स्थाणुः प्रभुर्भीमः"', '"स्थिरः स्थाणुः प्रभुर्भानुः"', '"शिवः शक्त्या युक्तो"', '"क्वणत्काञ्चीदामा"']:
-    hits = ask(list='search', srsearch=s, srnamespace='*', srlimit=25)['query']['search']
-    log['found'][s] = [[h['title'], h['size']] for h in hits]
-    names |= {h['title'] for h in hits if h['size'] < 400000}
-    time.sleep(0.3)
-names = sorted(names); os.makedirs('hymn-pages', exist_ok=True)
+digits = str.maketrans('0123456789', '०१२३४५६७८९')
+two, one, brihat = 'शङ्कराचार्यविरचितानि स्तोत्राणि (द्वितीयः भागः)', 'शङ्कराचार्यविरचितानि स्तोत्राणि (प्रथमः भागः)', 'बृहत्स्तोत्ररत्नाकरः (प्रथमः भागः)'
+wanted = [(two, 74, 81), (two, 175, 312), (one, 137, 164), (brihat, 166, 189), (brihat, 250, 253), (brihat, 391, 395)]
+names = [f'पृष्ठम्:{book}.pdf/' + str(n).translate(digits) for book, first, last in wanted for n in range(first, last + 1)]
+os.makedirs('hymn-pages', exist_ok=True)
+got = 0
 with gzip.open('hymn-pages/pages.jsonl.gz', 'wt', encoding='utf8') as f:
-    for i in range(0, len(names), 20):
-        for p in ask(prop='revisions', rvprop='ids|timestamp|content', rvslots='main', titles='|'.join(names[i:i + 20]))['query']['pages']:
-            if 'revisions' in p:
-                r = p['revisions'][0]
-                f.write(json.dumps({'title': p['title'], 'rev': r['revid'], 'time': r['timestamp'], 'text': r['slots']['main']['content']}, ensure_ascii=False) + '\n')
-        time.sleep(1)
-json.dump(log, open('hymn-pages/found.json', 'w'), ensure_ascii=False, indent=0)
+    for i in range(0, len(names), 40):
+        for p in ask(prop='revisions', rvprop='ids|timestamp|user|content', rvslots='main', titles='|'.join(names[i:i + 40]))['query']['pages']:
+            if 'revisions' not in p: print('missing', p['title']); continue
+            r = p['revisions'][0]
+            f.write(json.dumps({'title': p['title'], 'rev': r['revid'], 'time': r['timestamp'], 'user': r.get('user'), 'text': r['slots']['main']['content']}, ensure_ascii=False) + '\n'); got += 1
+print('asked', len(names), 'saved', got)
