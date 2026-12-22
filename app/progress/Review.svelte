@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { Rating, WordKey } from './format'
   import { progress } from './progress.svelte'
@@ -17,7 +18,7 @@
 </script>
 
 <p class="back"><a href="#/practise">All levels</a></p>
-<h1>Review</h1>
+<div class="head"><h1>Review</h1><ScriptButton /></div>
 
 {#if now}
   <p class="muted" role="status">{due.length === 1 ? '1 word left today' : `${due.length} words left today`}</p>
@@ -34,6 +35,7 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .muted { color: var(--muted); }
   .word { --line-size: 2.1rem; margin: 1.25rem 0 0.75rem; }
   .line { --line-size: 1.2rem; margin: 1.25rem 0; }
