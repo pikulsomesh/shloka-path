@@ -26,7 +26,7 @@ Everything is on Sanskrit Wikisource, whose text is under CC BY-SA 4.0. Some of 
 | Gurvaṣṭakam | [377899](https://sa.wikisource.org/w/index.php?oldid=377899) | Nothing |
 | Guru Stotram | [47000](https://sa.wikisource.org/w/index.php?oldid=47000) | [46998](https://sa.wikisource.org/w/index.php?oldid=46998), [37858](https://sa.wikisource.org/w/index.php?oldid=37858) |
 
-The seven hymns that were compared with nothing rest on a single copy, so a slip in that copy would not show.
+The eight hymns that were compared with nothing rest on a single copy, so a slip in that copy would not show.
 
 Who wrote a hymn is given as tradition has it. "Attributed to Ādi Śaṅkara" means that the hymn is printed among his works, not that it is proved.
 
