@@ -10,6 +10,8 @@
   import { loadChapter, loadIndex } from './load'
   import { keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
+  import Choice from '../lib/Choice.svelte'
+  import { hasTones } from '../lib/tones'
   import { writeLine } from './write'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
@@ -21,6 +23,7 @@
   const every = $derived(index?.divisions.flatMap((part) => part.chapters.map((entry) => ({ part, entry }))) ?? [])
   const at = $derived(every.findIndex(({ part, entry }) => part.id === division && entry.id === chapter))
   const here = $derived(every[at])
+  const toned = $derived(blocks?.some(({ lines }) => lines.some(hasTones)) ?? false)
   const bookLanguage = $derived(index?.language ?? 'sa')
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
@@ -83,6 +86,10 @@
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
   <div class="tools"><ScriptButton /><DisplayButton /></div>
+  {#if toned}
+    <Choice label="Tone marks" bind:value={settings.tones} options={[{ value: 'on', label: 'Show' }, { value: 'off', label: 'Hide' }]} />
+    {#if settings.tones === 'on'}<p class="key">A line below a letter means a low tone. One line above means a raised or falling tone, and two lines a long one. Learn the tones from a teacher: these marks are only a reminder.</p>{/if}
+  {/if}
 
   <div class="text">
     {#each blocks as block, i (i)}
@@ -113,6 +120,7 @@
   .title, .speaker { color: var(--muted); font-family: var(--script); }
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
   .note { padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--accent-wash); }
+  .key { color: var(--muted); font-size: 0.9rem; }
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }

@@ -1,6 +1,7 @@
 import { languages, type Language } from '../meanings/languages'
 import { withLongMarks } from './sanskrit'
 import { scripts, toScript, type Script } from './scripts'
+import { hasTones, romanTones, withoutTones } from './tones'
 
 export const choices = {
   view: ['printed', 'easy', 'meaning'],
@@ -11,6 +12,8 @@ export const choices = {
   second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
+  /** The tone marks of Vedic texts. */
+  tones: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],
   theme: ['auto', 'light', 'dark'],
 } as const
@@ -18,7 +21,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', depth: 'full', longMarks: 'plain', marks: 'on', tones: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -62,5 +65,8 @@ export function saveSettings(): void {
 /** Sanskrit in the learner's chosen script and spelling. `before` is what comes just before in the same word. */
 export const show = (roman: string, before = ''): string => showIn(settings.script, roman, before)
 
-export const showIn = (script: Script, roman: string, before = ''): string =>
-  script !== 'roman' ? toScript(roman, script, before) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman
+export function showIn(script: Script, roman: string, before = ''): string {
+  const text = settings.tones === 'off' && hasTones(roman) ? withoutTones(roman) : roman
+  if (script !== 'roman') return toScript(text, script, before)
+  return romanTones(settings.longMarks === 'marked' ? withLongMarks(text) : text)
+}
