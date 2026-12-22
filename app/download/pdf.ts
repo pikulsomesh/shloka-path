@@ -219,7 +219,7 @@ export async function makePdf(copy: Copy, look: Look, { progress, signal }: Work
   }
   // Roman letters first, because spaces, digits and hyphens come from there.
   await need('a')
-  await need(`ā${copy.title}${copy.titleInScript ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.unreviewed}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
+  await need(`ā${copy.title}${copy.titleInScript ?? ''}${copy.language ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.unreviewed}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
 
   const leading = (text: string, roman: number, indian: number) => (isIndian.test(text) ? indian : roman)
   const small = look.paper === 'a5' ? 0.92 : 1
@@ -294,7 +294,8 @@ export async function makePdf(copy: Copy, look: Look, { progress, signal }: Work
 
   const title = copy.titleInScript ?? copy.title
   await place([paragraph(title, plain(title, 25, INK, 0, 8))])
-  if (copy.titleInScript) await place([paragraph(copy.title, plain(copy.title, 13, MUTED, 0, 8))])
+  const second = [copy.titleInScript && copy.title, copy.language].filter(Boolean).join(' · ')
+  if (second) await place([paragraph(second, plain(second, 13, MUTED, 0, 8))])
   for (const note of copy.notes) await place([paragraph(note, plain(note, 9.5, MUTED, 0, 4))])
 
   let group: string | undefined

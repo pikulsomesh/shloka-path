@@ -9,7 +9,7 @@
         ...linksOn('read'),
         { label: 'Stories behind the names', about: 'What the hymn refers to, told in short', href: '#/stories' },
         { label: 'Your own verses', about: 'Paste a verse and read it in easy pieces.', href: '#/my-verses' },
-        { label: 'Print or save as PDF', about: 'Any text, in your script, with or without its meanings.', href: '#/print' },
+        { label: 'Download or print', about: 'Any text or book as a PDF or an e-book, in your script.', href: '#/download' },
       ],
     },
     {

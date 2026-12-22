@@ -59,7 +59,7 @@
     {:else if first}
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
-    <a class="progress-button" href="#/download/{book.id}">Download</a>
+    <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
   </p>
   <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
 

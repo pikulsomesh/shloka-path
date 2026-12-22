@@ -71,9 +71,10 @@ export async function makeEpub(copy: Copy, { progress, signal }: Work = {}, fetc
   const titles = copy.titleInScript
     ? `<h1 ${says(copy.lang)}>${escape(copy.titleInScript)}</h1>\n<p>${escape(copy.title)}</p>`
     : `<h1>${escape(copy.title)}</h1>`
-  await zip.add('book/start.xhtml', page(copy.title, copy.notesLang, `<section epub:type="titlepage">${titles}\n${notes}</section>`))
+  const language = copy.language ? `<p>${escape(copy.language)}</p>\n` : ''
+  await zip.add('book/start.xhtml', page(copy.title, copy.notesLang, `<section epub:type="titlepage">${titles}\n${language}${notes}</section>`))
   // Many readers lack the letters with dots and lines, so the Roman typeface always comes along.
-  await fonts.need(`aā${copy.title}${copy.titleInScript ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
+  await fonts.need(`aā${copy.title}${copy.titleInScript ?? ''}${copy.language ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
 
   let group: string | undefined
   for (const [c, chapter] of copy.chapters.entries()) {

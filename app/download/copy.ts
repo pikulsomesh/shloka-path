@@ -33,6 +33,8 @@ export interface Copy {
   title: string
   /** The title in the letters of the text, where it is not in Roman letters already. */
   titleInScript?: string | undefined
+  /** The name of the language, where it is not Sanskrit, such as "Odia". */
+  language?: string | undefined
   /** The language and script of the text, such as "sa-Orya". */
   lang: string
   /** The language of the notes and headings. */

@@ -4,6 +4,7 @@ import { t } from '../lib/labels'
 import { menuLanguage } from '../lib/language.svelte'
 import { dandaAfter } from '../lib/metre'
 import { settings, show, showIn } from '../lib/settings.svelte'
+import { languageName } from '../lib/text-language'
 import { nameOf, type Section, type Text } from '../lib/text'
 import { languages } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
@@ -17,6 +18,9 @@ export interface Choices {
 }
 
 export const madeOn = (): string => t`Made with Shloka Path on ${writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' })}. Corrections appear at pikulsomesh.github.io/shloka-path.`
+
+export const sourceOfText = ({ language, source, licence }: Text): string =>
+  language === 'sa' ? t`Sanskrit text: ${source}. ${licence}.` : t`Source: ${source}. Licence: ${licence}.`
 
 const isUnreviewed = ({ review }: Verse) => review.breaks === 'unreviewed'
 
@@ -73,6 +77,7 @@ export function copyOfText(text: Text, sections: Section[], title: string, choic
   return {
     title,
     titleInScript: titleInScript(title),
+    language: languageName(text.language),
     lang,
     notesLang,
     notes: notesOn(verses, choices),
@@ -81,7 +86,7 @@ export function copyOfText(text: Text, sections: Section[], title: string, choic
       load: async () => section.verses.map(blocks),
     })),
     credits: [
-      t`Sanskrit text: ${text.source}. ${text.licence}.`,
+      sourceOfText(text),
       ...(extra === 'none' ? [] : [t('The app names the source of each meaning. Those without a source of their own were written by Claude, an AI model.')]),
       madeOn(),
     ],

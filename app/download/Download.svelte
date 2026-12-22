@@ -4,7 +4,7 @@
 
   /** The id of a text or of a long book, and for a long book perhaps a part and a chapter. */
   let { rest }: { rest: string[] } = $props()
-  const book = $derived(books.find(({ id }) => id === rest[0]))
+  const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
 </script>
 
 {#if book}

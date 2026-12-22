@@ -36,6 +36,7 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | Customs and stories in the Ekadashi guide | Retold from P. V. Kane, *History of Dharmaśāstra*, volume 5; N. A. Deshpande's translation of the Padma Purāṇa and the Nārada and Skanda Purāṇas on wisdomlib.org; and the pages linked in the guide | Used as sources only. No text of the translations is copied. The two Sanskrit verses are traditional |
 | Prayers for the day | Traditional. Prayer 7 is from [gita/gita](https://github.com/gita/gita). The rest were compared across public copies, listed with [the differences](variants-prayers.md) | The Sanskrit is traditional. Copies without a licence note were used for comparison only. Breaks and meanings, written by Claude and not checked by a person yet: CC BY-SA 4.0 |
 | The bell in quiet sitting | Worked out in the app from pure notes (`app/japa/bell.ts`). No recording is used | MIT, like the rest of the code |
+| Shaping of Indian scripts in downloaded files | [HarfBuzz](https://github.com/harfbuzz/harfbuzzjs) for JavaScript | MIT |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
 | Tiro Devanagari Sanskrit, Tiro Bangla, Tiro Kannada, Tiro Tamil, Tiro Telugu | Tiro Typeworks | SIL Open Font License 1.1 |
 | Noto Serif Gujarati, Noto Serif Oriya | The Noto Project | SIL Open Font License 1.1 |

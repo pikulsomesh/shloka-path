@@ -83,8 +83,8 @@ test('titles are found in the language of the menus and in English', async () =>
 })
 
 test('every page of the app can be found', () => {
-  // The first is hidden on purpose, and the others open only with the id of a verse or a name.
-  const left = ['speech-test', 'verse', 'name', 'about', 'stories', 'prayers', 'names']
+  // The first is hidden on purpose, 'print' is the older address of 'download', long books stand on the shelf, and the others open only with the id of a verse or a name.
+  const left = ['speech-test', 'print', 'book', 'verse', 'name', 'about', 'stories', 'prayers', 'names']
   const routes = readdirSync('app').map((folder) => `app/${folder}/plugin.ts`).filter((file) => existsSync(file))
     .flatMap((file) => [...readFileSync(file, 'utf8').matchAll(/route: '([\w-]+)'/g)].map(([, route]) => route!))
   expect(routes.length).toBeGreaterThan(20)

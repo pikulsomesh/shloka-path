@@ -4,7 +4,7 @@
 </script>
 
 <script lang="ts">
-  import { madeOn, notesOn } from '../download/from-text'
+  import { madeOn, notesOn, sourceOfText } from '../download/from-text'
   import type { Meanings, Verse } from '../../content/types'
   import { dandaAfter } from '../lib/metre'
   import { settings, show } from '../lib/settings.svelte'
@@ -67,7 +67,7 @@
   {/each}
 
   <footer>
-    <p>Sanskrit text: {text.source}. {text.licence}.</p>
+    <p>{sourceOfText(text)}</p>
     {#if extra !== 'none'}<p>The app names the source of each meaning. Those without a source of their own were written by Claude, an AI model.</p>{/if}
     <p>{madeOn()}</p>
   </footer>

@@ -6,6 +6,7 @@ import { menuLanguage } from '../lib/language.svelte'
 import { countSyllables } from '../lib/sanskrit'
 import { scripts } from '../lib/scripts'
 import { settings } from '../lib/settings.svelte'
+import { languageName } from '../lib/text-language'
 import type { Block, Chapter, Copy } from './copy'
 import { madeOn } from './from-text'
 import { sanskritLine, titleInScript } from './lines'
@@ -75,6 +76,7 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
   return {
     title,
     titleInScript: language === 'sa' ? titleInScript(title) : undefined,
+    language: languageName(language),
     lang: langIn(language, writeLine('', language, settings.script)),
     notesLang: menuLanguage(),
     notes: [

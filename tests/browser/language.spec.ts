@@ -66,7 +66,7 @@ test('settings in Odia pass the accessibility check', async ({ page }) => {
 test('the words are fetched only when they are chosen, and then work offline', async ({ page, context }) => {
   const site = await serveCopy()
   try {
-    const fetched = () => site.requests.filter((path) => path.startsWith('assets/labels-'))
+    const fetched = () => site.requests.filter((path) => /^assets\/labels-.*\.json$/.test(path))
     await page.goto(site.url)
     await expect(page.locator('[data-offline=ready]')).toBeVisible()
     expect(fetched()).toEqual([])
