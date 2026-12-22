@@ -66,7 +66,7 @@ test('the menu has five entries that stay on one row, and names each page', asyn
   await expect(entries).toHaveCount(0)
 })
 
-test('the top of every page changes language, script and colours, and opens Settings', async ({ page }) => {
+test('every page changes language, script and colours, and opens Settings', async ({ page }) => {
   await page.goto('./#/credits')
   const top = page.getByRole('banner')
   await pick(page, top, { letters: 'తెలుగు' })
@@ -75,7 +75,8 @@ test('the top of every page changes language, script and colours, and opens Sett
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await top.getByRole('button', { name: 'Light colours' }).click()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
-  await top.getByRole('link', { name: 'Settings' }).click()
+  // A phone narrower than 400 pixels has no room for the gear, and Settings is at the foot of the page.
+  await (page.viewportSize()!.width < 400 ? page.getByRole('contentinfo') : top).getByRole('link', { name: 'Settings' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
   await pick(page, top, { language: 'ଓଡ଼ିଆ' })
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
