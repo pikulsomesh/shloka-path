@@ -5,7 +5,7 @@
   import { chosen } from '../almanac/place.svelte'
   import BreakFast from '../ekadashi/BreakFast.svelte'
   import { daysBetween, endingsOf, iskconReason, whenIs, writeDate } from '../ekadashi/calendar'
-  import Days from '../ekadashi/Days.svelte'
+  import BothDays from '../ekadashi/BothDays.svelte'
   import { ekadashiDays } from '../ekadashi/days.svelte'
   import { savedKeeps, savedPlace, saveKeeps, type Keeps } from '../ekadashi/saved'
   import { currentDay } from '../ekadashi/today.svelte'
@@ -78,7 +78,7 @@
 
 {#if date}
   <h2>{date.name} Ekadashi {heading}</h2>
-  {#if keeps === 'both'}<Days {date} />{:else}<p>{writeDate(days[0]!)}</p>{/if}
+  {#if keeps === 'both'}<BothDays {date} />{:else}<p>{writeDate(days[0]!)}</p>{/if}
   {#if date.iskcon && keeps !== 'smarta'}
     <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {iskconReason} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
   {/if}

@@ -5,7 +5,7 @@
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
   import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
-  import Days from './Days.svelte'
+  import BothDays from './BothDays.svelte'
   import { ekadashiDays } from './days.svelte'
   import { savedPlace, savePlace } from './saved'
   import { currentDay } from './today.svelte'
@@ -39,7 +39,7 @@
 
 {#if next}
   <h2>{next.name} Ekadashi is {whenIs(next, day.value)}</h2>
-  <Days date={next} />
+  <BothDays date={next} />
   {#if next.reason}<p class="quiet">{reasons[next.reason]}</p>{/if}
   {#if next.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
   {#if next.iskcon}<p class="quiet">ISKCON temples may fast a day later, on {writeDate(next.iskcon)}. {iskconReason}</p>{/if}
@@ -70,7 +70,7 @@
     <li>
       <strong>{date.name}</strong>
       <div>
-        <Days {date} style="short" />
+        <BothDays {date} style="short" />
         {#if date.reason}<p class="quiet">{reasons[date.reason]}</p>{/if}
         {#if date.iskcon}<p class="quiet">ISKCON temples may fast on {writeDate(date.iskcon, 'short')}. {iskconReason}</p>{/if}
         {#if date.close}<p class="quiet">A few minutes decide this date, so other calendars may differ by a day.</p>{/if}
