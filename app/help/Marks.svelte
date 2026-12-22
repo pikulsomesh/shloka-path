@@ -32,7 +32,7 @@
     </div>
     <div>
       <dt class="sanskrit"><span class="changed" lang="sa">{show('ro')}</span></dt>
-      <dd>A shaded letter is a sound that changed because two words meet. Say it as written.</dd>
+      <dd>A shaded letter is a sound that changed because two words meet. Say it as written. A final m often becomes ṃ. That is too common to shade.</dd>
     </div>
     <div>
       <dt class="sanskrit">ā ī ū</dt>
@@ -60,6 +60,6 @@
   [data-script='devanagari'] :is(.views .sanskrit, .inline, .long, .changed), .danda { font-family: var(--deva); }
   .marks > div { display: grid; grid-template-columns: 5rem 1fr; align-items: baseline; }
   .marks dt { font-size: 1.3rem; color: var(--mark); }
-  .marks .long { color: var(--ink); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 0.22em; }
+  .marks .long { color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-underline-offset: 0.22em; }
   .marks .changed { background: var(--mark-wash); border-radius: 0.2em; }
 </style>

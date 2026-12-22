@@ -11,6 +11,7 @@
       <li>
         <span class="sample changed" lang="sa">{show('ro')}</span> A shaded letter: the sound changed because two words meet. Say it as
         written. Tap the word in Read to see the word on its own.
+        A final m often becomes ṃ. That is too common to shade.
       </li>
     {/if}
     <li>Each row that starts at the edge is a quarter verse, and its end is a good place to breathe. An indented row carries on the one above. On a wide screen two quarters sit side by side.</li>
