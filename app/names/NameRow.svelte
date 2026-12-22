@@ -1,17 +1,22 @@
 <script lang="ts">
   import type { Name } from '../../content/types'
+  import { pluginPages } from '../lib/plugins'
   import { show } from '../lib/settings.svelte'
 
   let { name, note }: { name: Name; note?: string } = $props()
+
+  const verse = $derived(`#/read/vsn-names-${name.verse}/${name.n}`)
+  /** The name's own page, or its place in the verse in an app without that page. */
+  const page = $derived(pluginPages.some(({ route }) => route === 'name') ? `#/name/${name.n}` : verse)
 </script>
 
 <li>
-  <a class="name" href="#/name/{name.n}">
+  <a class="name" href={page}>
     <span class="sanskrit" lang="sa">{show(name.roman)}</span>
     <span>{name.meaning}</span>
     {#if note}<span class="quiet">{note}</span>{/if}
   </a>
-  <a class="verse" href="#/read/vsn-names-{name.verse}/{name.n}" aria-label="Name {name.n}, in verse {name.verse}">Verse {name.verse}</a>
+  <a class="verse" href={verse} aria-label="Name {name.n}, in verse {name.verse}">Verse {name.verse}</a>
 </li>
 
 <style>

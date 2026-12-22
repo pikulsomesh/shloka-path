@@ -1,4 +1,5 @@
 <script lang="ts">
+  import MoreLinks from '../lib/MoreLinks.svelte'
   import { nextLesson, nextStep, versesDone } from './path'
   import { progress } from './progress.svelte'
   import { path, titleOf } from './verses'
@@ -38,6 +39,8 @@
     </ul>
   </details>
 {/each}
+
+<MoreLinks on="practise" title="More to practise" />
 
 <style>
   details { border-top: 1px solid var(--line); max-width: 40rem; }

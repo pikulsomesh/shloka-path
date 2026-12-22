@@ -69,3 +69,33 @@ test('the first key press offers to skip the menu', async ({ page }) => {
   await expect(page.getByRole('main')).toBeFocused()
   await expect(page).toHaveURL(/#\/credits$/)
 })
+
+test('Read, Listen and Practise can each be opened from Today, without the others', async ({ page }) => {
+  for (const [name, title] of [['Read', 'Viṣṇu Sahasranāma'], ['Listen', 'Listen'], ['Practise', 'Practise']] as const) {
+    await page.goto('./')
+    await page.getByRole('navigation', { name: 'Ways to begin' }).getByRole('link', { name: new RegExp(`^${name}`) }).click()
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
+  }
+})
+
+test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
+  await page.goto('./#/read/vsn-names-43')
+  await expect(page.locator('#vsn-names-43')).toBeInViewport()
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('shloka-path-reading-place'))).toContain('vsn-names-43')
+  await page.goto('./#/today')
+  await page.getByRole('button', { name: 'Not now' }).click()
+  await page.getByRole('link', { name: 'Continue reading: Verse 43' }).click()
+  await expect(page.locator('#vsn-names-43')).toBeInViewport()
+})
+
+test('the script changes in one step wherever a verse is shown', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  for (const [name, script, letters] of [
+    ['read', 'devanagari', /[\u0900-\u097f]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
+  ] as const) {
+    await page.goto(`./#/${name}`)
+    await page.getByLabel('Change script').selectOption(script)
+    await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(letters)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
+  }
+})

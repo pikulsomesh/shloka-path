@@ -1,4 +1,5 @@
 <script lang="ts">
+  import MoreLinks from '../lib/MoreLinks.svelte'
   import { texts, type Section, type Text } from '../lib/text'
 
   let { text }: { text: Text } = $props()
@@ -38,6 +39,7 @@
     <li><a href="#/my-verses">Read your own verse</a></li>
   </ul>
 </details>
+<MoreLinks on="read" title="More to read" />
 
 <style>
   details { max-width: 40rem; border-block: 1px solid var(--line); }

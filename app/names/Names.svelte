@@ -1,5 +1,6 @@
 <script lang="ts">
   import { tick } from 'svelte'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
   import NameRow from './NameRow.svelte'
@@ -39,7 +40,7 @@
 </script>
 
 {#if page}<p class="back"><a href="#/names">All themes</a></p>{/if}
-<h1>{title}</h1>
+<div class="top"><h1>{title}</h1><ScriptButton /></div>
 
 {#if page === 'repeats'}
   <p>{same.length} of the names are printed more than once. Open one to see how Śaṅkara’s commentary explains it in each place.</p>
@@ -93,6 +94,7 @@
 {/if}
 
 <style>
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
   .back a, .more { display: inline-block; line-height: 2.75rem; }
   .quiet { color: var(--muted); }
