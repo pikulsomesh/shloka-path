@@ -23,7 +23,7 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       sectionId: section.id,
       get section() { return inText(text, section.title) },
       quarter: METRES[verse.metre],
-      lines: verse.lines,
+      get lines() { return verse.lines },
       audioReview: verse.review.audio,
     })),
   ),

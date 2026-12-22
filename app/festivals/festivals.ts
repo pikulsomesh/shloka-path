@@ -28,7 +28,11 @@ export const lastDay = (festival: Festival): string => every(festival).at(-1)!
 
 /** Festivals that are not over yet, soonest first. */
 export const upcomingFestivals = (day: string, list = cityFestivals()): Festival[] =>
-  list.filter((festival) => lastDay(festival) >= day).sort((a, b) => firstDay(a).localeCompare(firstDay(b)))
+  list
+    .filter((festival) => lastDay(festival) >= day)
+    .map((festival) => ({ festival, first: firstDay(festival) }))
+    .sort((a, b) => (a.first === b.first ? 0 : a.first < b.first ? -1 : 1))
+    .map(({ festival }) => festival)
 
 /** Festivals to speak of on Today: from the day before the first day to the last day. */
 export const festivalsNear = (day: string, list = cityFestivals()): Festival[] =>
