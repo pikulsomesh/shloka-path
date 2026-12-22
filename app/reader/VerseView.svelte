@@ -54,8 +54,8 @@
 <style>
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    /* A close guess at the height until then: the heading, and its lines, which take two rows each on a phone. */
-    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+    /* A close guess at the height until then: the heading, the row of buttons, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(4.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
     article { --rows: 2; }
