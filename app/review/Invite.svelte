@@ -82,7 +82,8 @@
 <style>
   .choices { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; margin: 1rem 0; }
   label { display: block; min-width: 0; color: var(--muted); }
-  select, input {
+  select { display: block; margin-top: 0.2rem; }
+  input {
     display: block;
     max-width: 100%;
     min-height: 2.75rem;

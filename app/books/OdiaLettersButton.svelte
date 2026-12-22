@@ -13,5 +13,4 @@
 
 <style>
   label { display: flex; align-items: center; gap: 0.5rem; margin-inline-end: auto; color: var(--muted); }
-  select { min-height: 2.75rem; padding: 0 0.6rem; color: var(--ink); background: var(--raised); border: 1px solid var(--muted); border-radius: 0.6rem; }
 </style>

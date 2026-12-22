@@ -27,5 +27,6 @@
 <style>
   label { display: grid; gap: 0.35rem; max-width: 24rem; margin: 1rem 0; }
   span { color: var(--muted); }
-  select, input { width: 100%; min-height: 2.75rem; padding: 0 0.6rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--raised); font: inherit; }
+  select { width: 100%; }
+  input { width: 100%; min-height: 2.75rem; padding: 0 0.6rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--raised); font: inherit; }
 </style>

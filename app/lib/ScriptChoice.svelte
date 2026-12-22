@@ -31,14 +31,5 @@
 
 <style>
   label { display: block; margin-bottom: 0.4rem; }
-  select {
-    min-height: 2.75rem;
-    max-width: 100%;
-    padding: 0 0.9rem;
-    color: var(--ink);
-    background: var(--raised);
-    border: 1px solid var(--muted);
-    border-radius: 0.6rem;
-  }
   p { color: var(--muted); }
 </style>

@@ -105,7 +105,8 @@
   .back { margin: 0 0 0.25rem; }
   form { display: grid; gap: 1.5rem; justify-items: start; max-width: 40rem; margin-top: 1.5rem; }
   label { display: grid; gap: 0.4rem; width: 100%; }
-  select, input, textarea { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; }
+  input, textarea { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
   input { max-width: 8rem; }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem; }
   .quiet { color: var(--muted); }

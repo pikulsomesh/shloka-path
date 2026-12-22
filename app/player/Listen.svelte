@@ -318,14 +318,7 @@
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-  select {
-    width: 100%;
-    min-height: 2.75rem;
-    padding: 0 0.6rem;
-    border: 1px solid var(--line);
-    border-radius: 0.5rem;
-    background: var(--raised);
-  }
+  select { width: 100%; }
   .about { margin: 0; color: var(--muted); }
   .tick { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
   .tick input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }

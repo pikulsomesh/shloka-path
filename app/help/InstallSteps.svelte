@@ -39,5 +39,4 @@
   ol { max-width: 40rem; padding-left: 1.4rem; }
   li { margin: 0.35rem 0; }
   label { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; margin-top: 1rem; }
-  select { min-height: 2.75rem; max-width: 100%; padding: 0 0.6rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--raised); }
 </style>
