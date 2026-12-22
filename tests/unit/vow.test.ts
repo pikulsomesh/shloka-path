@@ -1,5 +1,7 @@
 import { describe as group, expect, test } from 'vitest'
 import { currentVow, describe, divide, standing, type VowVerse } from '../../app/vow/vow'
+import { findPart, partAddress, peopleIn, shareOut } from '../../app/vow/family'
+import { parseRoute } from '../../app/lib/route'
 import { texts } from '../../app/lib/text'
 import { addDays } from '../../app/progress/days'
 import { emptyProgress, mergeProgress, parseProgress, type SavedEvent, type VowEvent } from '../../app/progress/format'
@@ -114,4 +116,46 @@ test('says which verses are next', () => {
   expect(describe(names.slice(42, 43), vsn)).toBe('The thousand names, verse 43')
   expect(describe(gita.verses.slice(45, 49), gita)).toBe('Chapter 1: Arjuna Viṣāda Yoga, verse 46, to Chapter 2: Sāṃkhya Yoga, verse 2')
   expect(describe(book.slice(0, 4), { sections: [{ title: 'One', verses: book }], verses: book })).toBe('Verses 1 to 4')
+})
+
+group('sharing out a reading', () => {
+  test('every verse is read by one person, in order', () => {
+    for (const { verses } of texts) {
+      for (const people of [2, 3, 7]) {
+        const parts = shareOut(verses, people)
+        expect(parts).toHaveLength(Math.min(people, verses.length))
+        expect(parts.flat()).toEqual(verses)
+      }
+    }
+  })
+
+  test('a link leads back to the same part, and holds nothing but its first and last verse', () => {
+    const vsn = texts.find(({ id }) => id === 'vsn')!
+    for (const part of shareOut(vsn.verses, 6)) {
+      const address = partAddress(part)
+      expect(address).toBe(`#/vow/part/${part[0]!.id}/${part.at(-1)!.id}`)
+      const { rest } = parseRoute(address, ['vow'])
+      expect(findPart(texts, rest[1], rest[2])).toEqual({ text: vsn, verses: part })
+    }
+  })
+
+  test('a link that is cut short, turned round or from two texts leads nowhere', () => {
+    expect(findPart(texts, 'vsn-names-1', undefined)).toBeUndefined()
+    expect(findPart(texts, undefined, undefined)).toBeUndefined()
+    expect(findPart(texts, 'vsn-names-4', 'vsn-names-2')).toBeUndefined()
+    expect(findPart(texts, 'vsn-names-1', 'gita-12-1')).toBeUndefined()
+    expect(findPart(texts, 'vsn-names-4', 'vsn-names-4')?.verses).toHaveLength(1)
+  })
+
+  test('only a number of people that can share the text is taken from an address', () => {
+    expect(['2', '8', '9', '1', '0', '-3', '2.5', 'x', undefined].map((each) => peopleIn(each, 8))).toEqual([2, 8, ...Array(7).fill(undefined)])
+  })
+
+  test('a part that was read is practice, and is saved in a file', () => {
+    const read: SavedEvent = { ...base(0), kind: 'shared-part', from: 'vsn-names-1', to: 'vsn-names-9' }
+    const saved = { ...emptyProgress(), events: [read] }
+    expect(parseProgress(JSON.parse(JSON.stringify(saved)))).toEqual(saved)
+    expect(() => parseProgress({ ...saved, events: [{ ...read, to: '' }] })).toThrow()
+    expect(streak([read], start).days).toBe(1)
+  })
 })

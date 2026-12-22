@@ -14,11 +14,12 @@
   import { noteText } from '../lib/shelves.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findText, findVerse, texts, verseTitle } from '../lib/text'
-  import { currentPlace, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
+  import { currentPlace, keepPlaceIn, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
   import Elsewhere from '../reader/Elsewhere.svelte'
   import { chapterToOpen, isByChapter } from '../reader/chapter'
   import Contents from '../reader/Contents.svelte'
   import Search from '../reader/Search.svelte'
+  import PageChoice from '../reader/PageChoice.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -64,7 +65,11 @@
 
   function noteScroll() {
     clearTimeout(waiting)
-    waiting = setTimeout(() => savePlace(currentPlace(barEnd())), 150)
+    waiting = setTimeout(() => {
+      const place = currentPlace(barEnd())
+      savePlace(place)
+      if (place) keepPlaceIn(text.id, place.id)
+    }, 150)
   }
 
   /** Keeps the verse in place when a tablet is turned or its window is resized, which Safari does not do by itself. */
@@ -129,6 +134,7 @@
 <div>
 <h1>{text.title}</h1>
 <LanguageTag language={text.language} />
+<p class="start"><a class="go" href="#/list/text/{text.id}">All verses</a></p>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
 {#if text.id === 'vsn'}<p class="start"><StartReading /> <a href="#/ekadashi">Ekadashi days</a></p>{/if}
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
@@ -153,7 +159,7 @@
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
       <ScriptButton />
-      <DisplayButton />
+      <DisplayButton><PageChoice /></DisplayButton>
     </span>
   </div>
   <Elsewhere key={PLACE} there={() => lastPlace()?.id} here={() => currentPlace(bar)?.id} />

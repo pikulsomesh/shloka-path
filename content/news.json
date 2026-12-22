@@ -1,0 +1,69 @@
+{
+  "releases": [
+    {
+      "id": "app-in-hindi-and-odia",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Read like a book", "about": "One verse on each page with its meaning, or a full screen of verses. Turn the page with Next, a swipe or the arrow keys.", "href": "#/read" },
+        { "title": "All the texts on one shelf", "about": "Read, Listen and Practise now open on all the texts. Choose one to begin.", "href": "#/read" },
+        { "title": "The app in Hindi or Odia", "about": "Choose your language in Settings, and the menus, buttons and help follow it.", "href": "#/settings" },
+        { "title": "The Lalitā names explained", "about": "All 1,000 names, each with an explanation and grouped by theme.", "href": "#/names/lsn" },
+        { "title": "Search finds more", "about": "Look for a story, a prayer, a guide or a page, as well as verses and names.", "href": "#/read" },
+        { "title": "How far you have come", "about": "The verses you know, your days of practice, your readings and your japa.", "href": "#/progress" },
+        { "title": "What comes next?", "about": "Practise how one verse leads into the next.", "href": "#/what-next" },
+        { "title": "Five gentle questions", "about": "See which meanings have stayed with you. No timer and no score.", "href": "#/names/questions" },
+        { "title": "Tap the rhythm yourself", "about": "Tap the beat of a verse, and see where a long syllable was cut short.", "href": "#/sounds/verse-beat" },
+        { "title": "Quiet sitting", "about": "Sit in silence with a meditation verse, between two bells.", "href": "#/japa/sit" },
+        { "title": "Share out a reading", "about": "Read a text together. Everyone gets a link to their own part.", "href": "#/vow/family" },
+        { "title": "The stories in your language", "about": "Read the stories behind the names in eight Indian languages.", "href": "#/stories" },
+        { "title": "Three more festival days", "about": "The birth days of Rāmānuja, Nammāḻvār and Āṇḍāl.", "href": "#/festivals" },
+        { "title": "Chanting on a locked iPhone or iPad", "about": "It should now go on when the screen is off. Nobody has tried it on a real one yet.", "href": "#/listen" },
+        { "title": "What you can do here", "about": "A short list of what the app offers, on the Help page.", "href": "#/help/features" }
+      ]
+    },
+    {
+      "id": "birth-star-and-hymns",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Hear the chanting", "about": "A computer voice chants the Viṣṇu Sahasranāma and its three closing stotrams. It is unreviewed, and some lines are missing.", "href": "#/listen/vsn-names-1" },
+        { "title": "Your birth star", "about": "Find it from your date, time and place of birth, with its verse.", "href": "#/birth-star" },
+        { "title": "Stories behind the names", "about": "Read the stories that 45 passages of the hymn refer to.", "href": "#/stories" },
+        { "title": "Six short hymns", "about": "Among them the Jagannāthāṣṭakam and the Madhurāṣṭakam.", "href": "#/read/jagannathashtakam-1" },
+        { "title": "The names, one by one", "about": "Say each of the thousand names as an offering, at your own pace.", "href": "#/offering" },
+        { "title": "A reading vow", "about": "Read a text in daily parts, or a number of times", "href": "#/vow" },
+        { "title": "Learn a script", "about": "Read Devanagari or Odia in twenty short lessons, with names from the Sahasranama.", "href": "#/learn-script" },
+        { "title": "A voice you know", "about": "Record a verse yourself, or bring in a recording, and hear it in Listen.", "href": "#/voice" },
+        { "title": "Print or save as PDF", "about": "Any text, in your script, with or without its meanings.", "href": "#/print" },
+        { "title": "Light or dark", "about": "Switch with the moon or sun at the top of the page, or in Settings.", "href": "#/settings" },
+        { "title": "Sign in at the top of the page", "about": "Your progress then stays the same on all your devices. You can also use the app without it.", "href": "#/settings" },
+        { "title": "Ekadashi has moved into Read", "about": "The menu is shorter. Find the Ekadashi days and the full reading with the Viṣṇu Sahasranāma.", "href": "#/ekadashi" }
+      ]
+    },
+    {
+      "id": "texts-and-meanings",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "A meaning for every verse", "about": "Look below the verse. Most meanings can also be read in eight Indian languages.", "href": "#/verse/vsn-names-1" },
+        { "title": "More texts to read", "about": "The Lalitā Sahasranāma, two chapters of the Bhagavad Gītā, the Suprabhātam and a chapter on Ekadashi.", "href": "#/read/gita-12-1" },
+        { "title": "Seven more Indian scripts", "about": "Read every text in Telugu, Kannada, Tamil, Malayalam, Bengali, Gujarati or Odia.", "href": "#/help/scripts" },
+        { "title": "Learn by heart", "about": "Hide the words of a verse, a few at a time", "href": "#/by-heart" },
+        { "title": "Sounds and rhythm", "about": "A short course in saying Sanskrit, from the first vowel to a whole verse.", "href": "#/sounds" },
+        { "title": "Japa", "about": "Repeat a name or a line 108 times.", "href": "#/japa" },
+        { "title": "Names by theme", "about": "The thousand names, grouped by what they mean", "href": "#/names" },
+        { "title": "Prayers for the day", "about": "Ten short ones, from waking to sleep", "href": "#/prayers" },
+        { "title": "Guide for the day of Ekadashi", "about": "From the evening before to breaking the fast", "href": "#/ekadashi-day" },
+        { "title": "Favourites and notes", "about": "Keep a verse or a name, write a note on it, or share it.", "href": "#/saved" }
+      ]
+    },
+    {
+      "id": "first-version",
+      "date": "2026-12-21",
+      "notes": [
+        { "title": "The whole Viṣṇu Sahasranāma", "about": "Every verse in easy pieces. Tap a word for its meaning.", "href": "#/read/vsn-names-1" },
+        { "title": "The full reading for Ekadashi", "about": "The next dates, and the whole text on one page.", "href": "#/ekadashi" },
+        { "title": "Lessons, one verse at a time", "about": "Four steps for each verse. Difficult words come back for review.", "href": "#/practise" },
+        { "title": "Your own verses", "about": "Paste a verse and read it in easy pieces.", "href": "#/my-verses" }
+      ]
+    }
+  ]
+}

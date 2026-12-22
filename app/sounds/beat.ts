@@ -58,3 +58,40 @@ export function playBeat(notes: Note[], onnote: (index: number) => void, onend: 
     },
   }
 }
+
+/** Syllables in a quarter of an anuṣṭubh verse. */
+export const QUARTER = 8
+
+export type Verdict = 'rushed' | 'held'
+
+export interface Judged {
+  /** For each syllable, what was wrong with how long it lasted, if anything. */
+  verdicts: (Verdict | undefined)[]
+  /** The heavy syllables were hardly longer than the light ones anywhere. */
+  even: boolean
+}
+
+const median = (values: number[]): number => {
+  const sorted = values.toSorted((a, b) => a - b)
+  const middle = sorted.length >> 1
+  return sorted.length % 2 ? sorted[middle]! : (sorted[middle - 1]! + sorted[middle]!) / 2
+}
+
+/**
+ * Says which syllables of a tapped verse were too short or too long, from the moment each was tapped. A syllable lasts
+ * until the next tap. One beat is the tapper's own usual light syllable, so any pace will do. The limits lie well away
+ * from one beat and two, because nobody taps like a clock and chanting stretches. The last syllable of a quarter is left
+ * out: it may be either length, and a breath follows it.
+ */
+export function judgeTaps(syllables: Pick<Syllable, 'heavy'>[], taps: number[]): Judged {
+  const counted = syllables.flatMap(({ heavy }, i) =>
+    i % QUARTER === QUARTER - 1 || i + 1 >= taps.length ? [] : [{ i, heavy, lasted: taps[i + 1]! - taps[i]! }])
+  const beat = median(counted.filter(({ heavy }) => !heavy).map(({ lasted }) => lasted))
+  const verdicts: Judged['verdicts'] = syllables.map(() => undefined)
+  for (const { i, heavy, lasted } of counted) {
+    if (heavy && lasted < beat * 1.4) verdicts[i] = 'rushed'
+    if (!heavy && lasted > beat * 1.6) verdicts[i] = 'held'
+  }
+  const rushed = verdicts.filter((verdict) => verdict === 'rushed').length
+  return { verdicts, even: rushed > 0 && rushed >= counted.filter(({ heavy }) => heavy).length * 0.75 }
+}

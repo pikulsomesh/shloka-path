@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 /** Slows the real sound down, so that a word stays lit long enough to look at. */
 test.beforeEach(({ page }) =>

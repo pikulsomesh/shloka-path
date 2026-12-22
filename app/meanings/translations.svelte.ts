@@ -12,10 +12,11 @@ const busy = new Set<OtherLanguage>()
 /** True when the chosen language could not be fetched, so English is shown. */
 export const loadFailed = (): boolean => status.failed
 
-/** What has been loaded for a language. It is another object once more has arrived. */
-export const translationsOf = (language: string): unknown => loaded[language as OtherLanguage]
 /** True when the translations in the chosen language are here. Never for English, which has none. */
 export const isLoaded = (): boolean => settings.meanings !== 'en' && !!loaded[settings.meanings]
+
+/** What has been loaded for a language. It is another object once more has arrived. */
+export const translationsOf = (language: string): unknown => loaded[language as OtherLanguage]
 
 /** The translation in the chosen language, or nothing when there is none or the English has changed since. */
 export function translate(source: Source, english: string): string | undefined {

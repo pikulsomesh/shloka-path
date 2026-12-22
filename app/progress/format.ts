@@ -44,6 +44,14 @@ export interface StepEvent extends EventBase {
   words?: WordKey[]
 }
 
+/** One try at going on from the end of a verse into the next one. */
+export interface JoinEvent extends EventBase {
+  kind: 'join'
+  /** The verse that ends. */
+  after: string
+  rating: Rating
+}
+
 /** One try at a word that was due for review. */
 export interface ReviewEvent extends EventBase {
   kind: 'review'
@@ -107,13 +115,21 @@ export interface PartEvent extends EventBase {
   to: string
 }
 
+/** One person's part of a reading that a family or a group shared out. */
+export interface SharedPartEvent extends EventBase {
+  kind: 'shared-part'
+  /** The first and the last verse. */
+  from: string
+  to: string
+}
+
 /** The learner stopped a vow before its end. */
 export interface VowEndEvent extends EventBase {
   kind: 'vow-end'
   vow: string
 }
 
-export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | VowEndEvent
+export type ProgressEvent = StepEvent | JoinEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | SharedPartEvent | VowEndEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */
 export interface UnknownEvent extends EventBase {
@@ -170,6 +186,8 @@ function isSavedEvent(event: unknown): event is SavedEvent {
         (event.step === 'hear' ? event.rating === undefined : isRating(event.rating)) &&
         (event.words === undefined || isTexts(event.words))
       )
+    case 'join':
+      return isText(event.after) && isRating(event.rating)
     case 'review':
       return isText(event.word) && isRating(event.rating)
     case 'reading':
@@ -187,6 +205,8 @@ function isSavedEvent(event: unknown): event is SavedEvent {
       )
     case 'part':
       return isText(event.vow) && isText(event.to)
+    case 'shared-part':
+      return isText(event.from) && isText(event.to)
     case 'vow-end':
       return isText(event.vow)
     default:
@@ -272,7 +292,7 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
 const isKeepEvent = (event: SavedEvent): event is UnknownEvent & { name: string } => event.kind === 'keep' && isText(event.name)
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
-  return ['step', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'vow-end'].includes(event.kind)
+  return ['step', 'join', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'shared-part', 'vow-end'].includes(event.kind)
 }
 
 /** Whether an event is practice, and not only a plan. */

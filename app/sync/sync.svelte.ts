@@ -100,7 +100,7 @@ class Sync {
   async connect(): Promise<void> {
     if (this.#canSignIn()) return this.signIn()
     await this.prepare()
-    if (this.#canSignIn()) await this.signIn('Tap “Sign in with Google” once more to open Google’s window.')
+    if (this.#canSignIn()) await this.signIn(t('Tap “Sign in with Google” once more to open Google’s window.'))
   }
 
   #canSignIn = () => this.state === 'ready'
@@ -325,6 +325,8 @@ class Sync {
       update: async (change) => { check(); return saved.update(change) },
     }
     try {
+      // Google's code would try again for a long time before it says so.
+      if (navigator.onLine === false) throw new Error('No connection.')
       const memory = await sync(store, this.#firebase!.openCloud(user.uid), check().memory ?? newMemory())
       check()
       await this.#finished(user.uid, memory)
