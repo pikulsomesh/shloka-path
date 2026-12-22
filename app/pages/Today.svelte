@@ -2,7 +2,6 @@
   import type { OfflineState } from '../lib/offline'
   import { inOrder, todayPanels } from '../lib/plugins'
   import { t } from '../lib/labels'
-  import LanguageOffer from '../meanings/LanguageOffer.svelte'
   import Opening from './Opening.svelte'
   import Ways from './Ways.svelte'
 
@@ -18,7 +17,6 @@
 </script>
 
 <h1>Home</h1>
-<LanguageOffer />
 <Opening />
 <Ways />
 {#each inOrder(todayPanels) as { component: Panel }, i (i)}

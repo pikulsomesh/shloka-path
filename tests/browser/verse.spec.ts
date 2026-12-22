@@ -21,7 +21,7 @@ test('two scripts stand together on a narrow phone', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
   await page.goto('./#/verse/vsn-names-1')
   await page.getByRole('button', { name: 'Reading settings' }).click()
-  await page.getByLabel('Script', { exact: true }).selectOption('odia')
+  await page.getByLabel('Letters of the verses').selectOption('odia')
   await page.getByText('More choices').click()
   await page.getByLabel('Second script').selectOption('roman')
   await page.keyboard.press('Escape')

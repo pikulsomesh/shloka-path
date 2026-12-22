@@ -155,12 +155,6 @@ a.back::before, .back > a::before { transform: rotate(-135deg); }
   line-height: 1.4;
   cursor: pointer;
 }
-/* The choice of a language on a first visit. app/meanings/LanguageOffer.svelte and index.html. */
-.languages { margin: 1rem 0 1.25rem; }
-.languages p { display: flex; align-items: center; gap: 0.4rem; height: 2rem; margin: 0 0 0.35rem; overflow: hidden; color: var(--muted); white-space: nowrap; }
-.languages svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; }
-.languages div { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr)); gap: 0.5rem; }
-.languages .chip { height: 2.75rem; padding: 0 0.25rem; font-size: 1.05rem; white-space: nowrap; }
 .within { text-decoration: underline; text-underline-offset: 0.2em; }
 @media (hover: hover) {
   .chip:hover { border-color: var(--accent); }

@@ -1,10 +1,9 @@
 <script lang="ts" generics="T extends { id: string }">
   import { onMount, tick, untrack, type Snippet } from 'svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import LanguageButton from '../lib/LanguageButton.svelte'
   import { arrow } from '../lib/keys'
   import { bars } from '../lib/plugins'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { howManyFit } from './fit'
   import PageChoice from './PageChoice.svelte'
@@ -30,7 +29,7 @@
     /** More choices for the panel behind the gear. */
     choices?: Snippet
     /** In place of the choice of script, for a book that has its own. */
-    letters?: Snippet
+    letters?: boolean
     /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
     sanskrit?: boolean
     /** Below the row at the top. */
@@ -42,7 +41,7 @@
     /** Anything that changes the height of an item once it is drawn, besides the display choices. */
     redraw?: unknown
   }
-  let { title, items, start, item, place, onturn, close, list, choices, letters, sanskrit = true, notice, finish, after, redraw }: Props = $props()
+  let { title, items, start, item, place, onturn, close, list, choices, letters = true, sanskrit = true, notice, finish, after, redraw }: Props = $props()
 
   /** More than any screen holds. */
   const MOST = 24
@@ -149,8 +148,7 @@
         <p role="status">{shown.length ? place(shown[0]!, shown.at(-1)!) : ''}</p>
       </div>
       <span class="tools">
-        <LanguageButton named />
-        {#if letters}{@render letters()}{:else}<ScriptButton />{/if}
+        <AaButton {letters} />
         <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}{/snippet}</DisplayButton>
       </span>
     </div>

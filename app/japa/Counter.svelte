@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { keepScreenOn } from '../ekadashi/wake-lock'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import '../progress/buttons.css'
   import { BEADS, japa, rounds } from './count.svelte'
@@ -62,7 +62,7 @@
   <div class="row">
     <a class="chip" href="#/japa">Close</a>
     <h1>Japa</h1>
-    <span class="script"><ScriptButton /></span>
+    <span class="script"><AaButton /></span>
   </div>
 
   <div class="area">

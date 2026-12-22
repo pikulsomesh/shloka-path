@@ -36,7 +36,7 @@ test('links open the right part of the help page', async ({ page }) => {
 
 test('the help page fits the screen and follows the script setting', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
+  await page.getByLabel('Letters of the verses').selectOption('devanagari')
   await page.goto('./#/help')
   await expect(page.locator('#help-marks')).toContainText('विष्णुर्-वषट्-कारो')
   await expect(page.locator('#help-letters')).toContainText('केशवः')

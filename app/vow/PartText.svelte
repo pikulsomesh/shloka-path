@@ -2,10 +2,9 @@
   import { onMount, type Snippet } from 'svelte'
   import type { Verse } from '../../content/types'
   import { keepScreenOn } from '../ekadashi/wake-lock'
+  import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { dandaAfter } from '../lib/metre'
-  import LanguageButton from '../lib/LanguageButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { verseTitle, type Text } from '../lib/text'
   import SanskritLine from '../reader/SanskritLine.svelte'
@@ -34,7 +33,7 @@
 </script>
 
 <div class="page">
-  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><LanguageButton /><ScriptButton /><DisplayButton /></span></div>
+  <div class="bar"><a class="chip" href={close}>Close</a><span>{heading}</span><span class="tools"><AaButton /><DisplayButton /></span></div>
   <h1>{text.title}</h1>
   {#each sections as { section, verses: these } (section.id)}
     {#if text.sections.length > 1}<h2>{section.title}</h2>{/if}

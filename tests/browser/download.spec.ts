@@ -29,7 +29,7 @@ test('a text is downloaded in the reader’s script, as a PDF and as an e-book',
   expect(book.data).toContain('application/epub+zip')
 
   // A finished file is put away as soon as something else is chosen.
-  await page.getByLabel('Script', { exact: true }).selectOption('tamil')
+  await page.getByLabel('Letters of the verses').selectOption('tamil')
   await expect(page.getByRole('link', { name: 'Save it again' })).toBeHidden()
 })
 

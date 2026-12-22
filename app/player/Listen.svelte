@@ -7,7 +7,6 @@
   import { noteText } from '../library/opened.svelte'
   import TextOptions from '../lib/TextOptions.svelte'
   import { findText, findVerse } from '../lib/text'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
   import Controls from './Controls.svelte'
@@ -101,7 +100,6 @@
           {:else if minutes && session.playable.length > 0}
             <span>About {minutes} {minutes === 1 ? 'minute' : 'minutes'}{session.place > 0 ? ' left' : ''}</span>
           {/if}
-          <span class="script"><ScriptButton /></span>
         </p>
         <div class="verse">
           {#each verseShown.lines as line, index (index)}
@@ -291,7 +289,6 @@
   .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: var(--edge); }
   .where { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
   .where > span { color: var(--muted); }
-  .where .script { margin-left: auto; }
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
   .verse div { margin: 0 -0.75rem; padding: 0.25rem 0.5rem 0.25rem 0.75rem; }
   /* A bar, because the shaded background already marks joined sounds. */

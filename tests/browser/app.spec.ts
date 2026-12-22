@@ -1,4 +1,6 @@
+import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
+import { pick } from './letters'
 
 test('opens, moves between pages and has no errors', async ({ page }) => {
   const problems: string[] = []
@@ -67,7 +69,7 @@ test('the menu has five entries that stay on one row, and names each page', asyn
 test('the top of every page changes language, script and colours, and opens Settings', async ({ page }) => {
   await page.goto('./#/credits')
   const top = page.getByRole('banner')
-  await top.getByLabel('Change script').selectOption('telugu')
+  await pick(page, top, { letters: 'తెలుగు' })
   await expect(page.locator('html')).toHaveAttribute('data-script', 'telugu')
   await top.getByRole('button', { name: 'Dark colours' }).click()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
@@ -75,8 +77,41 @@ test('the top of every page changes language, script and colours, and opens Sett
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
   await top.getByRole('link', { name: 'Settings' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
-  await top.getByLabel('Change language').selectOption('or')
+  await pick(page, top, { language: 'ଓଡ଼ିଆ' })
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
+})
+
+test('"Aa" makes language and letters one choice, and shows what each of them changes', async ({ page }) => {
+  await page.goto('./#/read')
+  const top = page.getByRole('banner')
+  await top.getByRole('button', { name: 'Language and letters' }).click()
+  await expect(page.getByRole('dialog', { name: 'Language and letters' })).toBeVisible()
+  const panel = page.locator('dialog[open]') // Its name changes with the language.
+  const languages = panel.getByRole('group').first()
+  await expect(languages.getByRole('button')).toHaveText(['English', 'हिन्दी', 'ଓଡ଼ିଆ', 'বাংলা', 'ગુજરાતી', 'ಕನ್ನಡ', 'മലയാളം', 'தமிழ்', 'తెలుగు'])
+  const [verse, meaning] = [panel.locator('dd').first(), panel.locator('dd').last()]
+  await expect(verse).toHaveText('oṃ namo bhagavate vāsudevāya')
+  // One tap is enough for most people: the verses come in the letters of the language.
+  await languages.getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await expect(verse).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
+  await expect(meaning).toHaveText(/[\u0b00-\u0b7f]/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'or')
+  await languages.getByRole('button', { name: 'English' }).click()
+  await expect(verse).toHaveText('oṃ namo bhagavate vāsudevāya')
+  // English with Odia letters, whichever is chosen first.
+  await expect(panel.getByRole('button', { name: 'English letters' })).toBeHidden()
+  await panel.getByText('Verses in other letters').click()
+  await panel.getByRole('group', { name: 'Letters of the verses' }).getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await languages.getByRole('button', { name: 'English' }).click()
+  await expect(verse).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
+  await expect(meaning).toHaveText('I bow to the Lord, Vāsudeva.')
+  const { violations } = await new AxeBuilder({ page }).include('dialog[open]').withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+  expect(violations.map(({ id, nodes }) => `${id} at ${nodes[0]?.target}`)).toEqual([])
+  await page.keyboard.press('Escape')
+  await expect(panel).toHaveCount(0)
+  await page.reload()
+  await expect(page.locator('html')).toHaveAttribute('data-script', 'odia')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
 })
 
 test('a list box keeps its arrow away from the edge, in both colours', async ({ page }) => {
@@ -147,7 +182,7 @@ test('Read, Listen and Practise look like one set, and Listen plays with one tap
   const play = cards.getByRole('button', { name: 'Play', exact: true })
   await play.click()
   await expect(cards.getByRole('button', { name: 'Pause', exact: true })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Today')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Home')
 })
 
 test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
@@ -160,14 +195,14 @@ test('someone who only reads is taken back to their verse, not to a lesson', asy
   await expect(page.locator('#vsn-names-43')).toBeInViewport()
 })
 
-test('the script changes in one step wherever a verse is shown', async ({ page }) => {
+test('the script changes in one place wherever a verse is shown', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
-  for (const [name, script, letters] of [
-    ['read/text/vsn', 'devanagari', /[\u0900-\u097f]/], ['listen/now', 'kannada', /[\u0c80-\u0cff]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
+  for (const [name, script, looks] of [
+    ['read/text/vsn', 'देवनागरी', /[\u0900-\u097f]/], ['listen/now', 'ಕನ್ನಡ', /[\u0c80-\u0cff]/], ['ekadashi/read', 'తెలుగు', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'தமிழ்', /[\u0b80-\u0bff]/],
   ] as const) {
     await page.goto(`./#/${name}`)
-    await page.getByLabel('Change script').last().selectOption(script)
-    await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(letters)
+    await pick(page, page.locator('body'), { letters: script })
+    await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(looks)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
   }
 })

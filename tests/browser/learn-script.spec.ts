@@ -56,7 +56,7 @@ test('letters come back the next day, and Delete my data forgets them', async ({
 
 test('the script choice leads to its lessons', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('odia')
+  await page.getByLabel('Letters of the verses').selectOption('odia')
   await page.getByRole('link', { name: 'Learn to read Odia' }).click()
   await expect(page.getByRole('link', { name: 'Odia', exact: true })).toHaveAttribute('aria-current', 'true')
 })

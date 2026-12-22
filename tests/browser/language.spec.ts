@@ -85,25 +85,20 @@ test('the words are fetched only when they are chosen, and then work offline', a
 test.describe('with a browser that asks for Hindi', () => {
   test.use({ locale: 'hi-IN' })
 
-  test('every language is offered once by its own name, and the app stays in English until then', async ({ page }) => {
+  test('that language stands beside "Aa", and the app stays in English until it is chosen', async ({ page }) => {
     await page.goto('./')
     await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
-    const choice = page.getByRole('group', { name: 'Choose your language' })
-    await expect(choice.getByRole('button')).toHaveText(['English', 'हिन्दी', 'ଓଡ଼ିଆ', 'বাংলা', 'ગુજરાતી', 'ಕನ್ನಡ', 'മലയാളം', 'தமிழ்', 'తెలుగు'])
-    await choice.getByRole('button', { name: 'हिन्दी' }).click()
-    await expect(page.getByRole('heading', { level: 1, name: 'होम' })).toBeVisible()
-    await expect(page.getByRole('main').getByRole('status').first()).toBeFocused()
+    const aa = page.locator('header .aa')
+    await expect(aa).toHaveText('Aaहिन्दी')
+    await aa.click()
+    await page.getByRole('dialog').getByRole('button', { name: 'हिन्दी' }).click()
+    await expect(page.getByRole('heading', { level: 1, name: 'होम', includeHidden: true })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(aa).toHaveText('Aa')
+    await expect(aa).toBeFocused()
     await page.reload()
     await expect(page.getByRole('heading', { level: 1, name: 'होम' })).toBeVisible()
-    await expect(page.getByRole('button', { name: 'বাংলা' })).toHaveCount(0)
-  })
-
-  test('choosing English is remembered', async ({ page }) => {
-    await page.goto('./')
-    await page.getByRole('group', { name: 'Choose your language' }).getByRole('button', { name: 'English' }).click()
-    await page.reload()
-    await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
-    await expect(page.getByRole('group', { name: 'Choose your language' })).toHaveCount(0)
+    await expect(page.locator('html')).toHaveAttribute('data-script', 'devanagari')
   })
 })
 
@@ -121,7 +116,7 @@ for (const language of ['hi', 'or']) for (const signedIn of [false, true]) {
     if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
     await page.goto('./#/credits')
     await expect(page.locator('html')).toHaveAttribute('lang', language)
-    const parts = [page.locator('header a.name'), page.locator('header .language'), page.locator('header .script'), page.locator('header .theme'), page.locator('header .account')]
+    const parts = [page.locator('header a.name'), page.locator('header .aa'), page.locator('header .theme'), page.locator('header .account')]
     for (const width of [320, 360, 412, 700, 768, 800, 1000, 1100]) {
       await page.setViewportSize({ width, height: 800 })
       const middles = await Promise.all(parts.map(async (part) => { const box = (await part.boundingBox())!; return Math.round(box.y + box.height / 2) }))

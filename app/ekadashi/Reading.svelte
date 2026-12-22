@@ -1,12 +1,11 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { holdInView } from '../lib/scroll'
-  import LanguageButton from '../lib/LanguageButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
@@ -193,8 +192,7 @@
       <a class="chip" href={from}>Close</a>
       <span class="place">{place}</span>
       <span class="tools">
-        <LanguageButton />
-        <ScriptButton />
+        <AaButton />
         <DisplayButton>
           {#snippet page()}
             <PageChoice />

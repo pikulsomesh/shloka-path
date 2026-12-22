@@ -11,6 +11,8 @@ export const choices = {
   menus: ['on', 'off'],
   /** Whether the language came with the script, and follows it, or was chosen by the reader, and stays. */
   languageFrom: ['script', 'reader'],
+  /** The same for the script: whether it came with the language, or was chosen by the reader. */
+  scriptFrom: ['language', 'reader'],
   /** How much is said about a meaning. */
   depth: ['short', 'full', 'simple'],
   second: ['none', ...(Object.keys(scripts) as Script[])],
@@ -31,7 +33,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', menus: 'on', languageFrom: 'script', depth: 'full', longMarks: 'plain', marks: 'on', tones: 'on', pages: 'one', withMeaning: 'on', size: 'medium', theme: 'auto', details: 'off' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', menus: 'on', languageFrom: 'script', scriptFrom: 'language', depth: 'full', longMarks: 'plain', marks: 'on', tones: 'on', pages: 'one', withMeaning: 'on', size: 'medium', theme: 'auto', details: 'off' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -50,6 +52,8 @@ export function readSettings(saved: string | null): Settings {
       if (result.meanings !== 'en') result.languageFrom = 'reader'
       else followScript(result as Settings)
     }
+    // Before the script followed the language, any other script had been chosen by hand.
+    if (old && !old.scriptFrom && (result.script !== 'roman' || result.meanings !== 'en')) result.scriptFrom = 'reader'
   } catch {
     // Damaged settings fall back to the defaults.
   }
@@ -63,20 +67,32 @@ function followScript(to: Settings): void {
   to.menus = language ? 'off' : 'on'
 }
 
-/** Changes the script. The meanings come along, unless the reader has chosen their language. */
+/**
+ * Changes the script. The meanings come along, unless the reader has chosen their language. From then on the script stays
+ * when the language changes, until it is again the one that goes with the language.
+ */
 export function chooseScript(script: Script): void {
+  const expected = languages[settings.meanings].script === script
   settings.script = script
   if (settings.languageFrom === 'script') followScript(settings)
+  settings.scriptFrom = expected || (script === 'roman' && settings.meanings === 'en') ? 'language' : 'reader'
 }
 
 /**
- * Changes the language of the meanings, and of the menus where they are translated. From then on it stays when the script
+ * Changes the language of the meanings, and of the menus where they are translated. The verses come in its script, unless
+ * the reader has chosen other letters. From then on the language stays when the script
  * changes. English beside Roman or Devanagari letters is how the app starts, so that says nothing about other scripts.
  */
 export function chooseLanguage(language: Language): void {
   settings.meanings = language
   settings.menus = 'on'
+  if (settings.scriptFrom === 'language') settings.script = languages[language].script
   settings.languageFrom = language === 'en' && !languageOfScript(settings.script) ? 'script' : 'reader'
+}
+
+/** Sets both as given, as in a link that carries them. Neither brings the other along. */
+export function openWith({ language, script }: { language: Language; script: Script }): void {
+  Object.assign(settings, { meanings: language, menus: 'on', languageFrom: 'reader', script, scriptFrom: 'reader' })
 }
 
 /** The choices this device had saved when the page opened. One that came with an update is not among them. */

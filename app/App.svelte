@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import AaButton from './lib/AaButton.svelte'
+  import { t } from './lib/labels'
   import Lotus from './lib/Lotus.svelte'
-  import LanguageButton from './lib/LanguageButton.svelte'
-  import ScriptButton from './lib/ScriptButton.svelte'
   import ThemeButton from './lib/ThemeButton.svelte'
   import { frame } from './lib/frame.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
@@ -149,15 +149,14 @@
     <a class="name" href="#/today"><Lotus />Shloka Path</a>
     <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
-        <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
+        <a href="#/{link.page}" title={t(link.label)} aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={link.icon} /></svg>
-          {link.label}
+          <span>{t(link.label)}</span>
         </a>
       {/each}
     </nav>
     <div class="tools">
-      <LanguageButton named />
-      {#if frame.script}<ScriptButton named />{/if}
+      <AaButton letters={frame.script} offer />
       <ThemeButton />
       <a class="settings" href="#/settings" aria-label="Settings" title="Settings" aria-current={route.page === 'settings' ? 'page' : undefined}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={gear} /></svg>
@@ -215,12 +214,16 @@
   .name > :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
   header a[aria-current] { color: var(--accent); }
   nav { display: flex; gap: 0 0.25rem; }
-  nav a { display: flex; align-items: center; gap: 0.4rem; padding: 0 0.7rem; border-radius: 1.4rem; white-space: nowrap; }
+  nav a { position: relative; display: flex; align-items: center; justify-content: center; min-width: 2.75rem; height: 2.75rem; border-radius: 1.4rem; }
+  /* The drawings are enough to go by. The names are there for screen readers, and appear under a resting mouse. */
+  nav span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
   nav a[aria-current] { background: var(--accent-wash); }
-  nav svg, .settings svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  nav svg { width: 1.5rem; height: 1.5rem; }
+  .settings svg { width: 1.25rem; height: 1.25rem; }
+  nav svg, .settings svg { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* Everything that is not a place to go stands together at the far end. */
   .tools { display: flex; align-items: center; margin-left: auto; }
-  .tools > :global(.language), .tools > :global(.script) { padding: 0 0.5rem; color: var(--muted); }
+  .tools > :global(.aa) { color: var(--muted); }
   .tools > :global(.account) { margin-left: 0.5rem; }
   .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; }
   main {
@@ -238,8 +241,7 @@
     header { column-gap: 0.25rem; padding-inline: 1rem; }
     header .name { font-size: 1.1rem; }
     .name > :global(svg) { display: none; }
-    .tools > :global(.language), .tools > :global(.script) { min-width: 2.4rem; padding: 0; }
-    .tools > :global(button.theme), .settings { width: 2.25rem; min-width: 2.25rem; }
+    .tools > :global(button.theme), .settings { width: 2.5rem; min-width: 2.5rem; }
     .tools > :global(.account) { margin-left: 0.25rem; }
   }
   /* The gear gives way first, because Settings is at the foot of every page too. */
@@ -271,18 +273,11 @@
       border-top: 1px solid var(--line);
     }
     nav a {
-      flex: 1 0 auto;
-      flex-direction: column;
-      justify-content: center;
-      gap: 0.15rem;
-      min-height: 3.5rem;
-      padding: 0 0.25rem;
-     
-      font-size: 0.8rem;
-      line-height: 1.2;
+      flex: 1 0 0;
+      height: 3.5rem;
     }
-    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { background: none; font-weight: 600; }
+    nav svg { box-sizing: content-box; padding: 0.35rem 1.1rem; border-radius: 1.2rem; }
+    nav a[aria-current] { background: none; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(footer.site) { padding-bottom: calc(5rem + var(--below)); }
     .bar {
@@ -297,37 +292,23 @@
     :global(footer.site) { padding-bottom: 1.5rem; }
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
-  /* Keeps everything on one row of a narrow window. The words of the menu are enough there. */
-  @media (min-width: 48rem) and (max-width: 71.99rem) {
-    header { column-gap: 0.75rem; }
-    nav { column-gap: 0; }
-    nav a { padding: 0 0.5rem; }
-    nav svg { display: none; }
-    .tools :global(.name) { display: none; }
-  }
-  @media (min-width: 48rem) and (max-width: 57.99rem) {
-    .name > :global(svg) { display: none; }
-    .tools > :global(*) { min-width: 2.25rem; }
-    .tools > :global(.language), .tools > :global(.script) { padding: 0; }
-    .settings { width: 2.25rem; }
-  }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
      docs/devices/tablets.md says why these widths. */
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
-    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; font-size: 1rem; }
-    nav svg { display: block; padding: 0; }
-    nav a[aria-current] { background: none; font-weight: 600; }
-    nav a[aria-current] svg { background: none; }
+    nav a { flex: 0 1 9rem; height: 3.5rem; }
+    nav svg { box-sizing: content-box; padding: 0.35rem 1.1rem; border-radius: 1.2rem; }
+    nav a[aria-current] { background: none; }
+    nav a[aria-current] svg { background: var(--accent-wash); }
     :global(footer.site) { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
     .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
     :global(:root) { --menu-foot: calc(3.5rem + 1px + env(safe-area-inset-bottom)); scroll-padding-bottom: calc(var(--menu-foot) + 1rem); }
   }
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
     nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
-    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; font-size: 0.85rem; line-height: 1.2; }
-    nav svg { display: block; box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
-    nav a[aria-current] { background: none; font-weight: 600; }
+    nav a { height: 4rem; }
+    nav svg { box-sizing: content-box; padding: 0.35rem 1.1rem; border-radius: 1.2rem; }
+    nav a[aria-current] { background: none; }
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
     /* The full reading and Drive have no menu, so they keep the whole width. */

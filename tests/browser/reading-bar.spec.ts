@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
+import { pick } from './letters'
 
 test.describe('the bar of a reading page', () => {
   const bar = (page: Page) => page.locator('.tools')
@@ -8,7 +9,7 @@ test.describe('the bar of a reading page', () => {
   test('choosing Odia letters brings the Odia meaning, explanation and words, and Roman brings the English back', async ({ page }) => {
     await page.goto('./#/read/vsn-prayers-1')
     await expect(page.getByText(MEANING)).toBeVisible()
-    await bar(page).getByLabel('Change script').selectOption('odia')
+    await pick(page, bar(page), { letters: 'ଓଡ଼ିଆ' })
     const means = page.locator('article .means')
     await expect(means.locator('.meaning').first()).toHaveText(/^[\u0b00-\u0b7f]/)
     await expect(page.getByText(MEANING)).toHaveCount(0)
@@ -16,16 +17,16 @@ test.describe('the bar of a reading page', () => {
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     await page.reload()
     await expect(means.locator('.meaning').first()).toHaveText(/^[\u0b00-\u0b7f]/)
-    await bar(page).getByLabel('Change script').selectOption('roman')
+    await pick(page, bar(page), { letters: 'English letters' })
     await expect(page.getByText(MEANING)).toBeVisible()
   })
 
   test('the language is changed from the bar, and then stays when the script changes', async ({ page }) => {
     await page.goto('./#/read/vsn-prayers-1')
-    await bar(page).getByLabel('Change language').selectOption('hi')
+    await pick(page, bar(page), { language: 'हिन्दी' })
     await expect(page.locator('html')).toHaveAttribute('lang', 'hi')
     await expect(page.locator('article .meaning').first()).toHaveText(/^[\u0900-\u097f]/)
-    await bar(page).locator('.script select').selectOption('odia')
+    await pick(page, bar(page), { letters: 'ଓଡ଼ିଆ' })
     await expect(page.locator('article .meaning').first()).toHaveText(/^[\u0900-\u097f]/)
   })
 
@@ -34,7 +35,7 @@ test.describe('the bar of a reading page', () => {
     const gear = page.getByRole('button', { name: 'Reading settings' })
     await gear.click()
     const panel = page.locator('.panel')
-    await expect(panel.getByRole('heading', { name: 'Language and script' })).toBeVisible()
+    await expect(panel.getByRole('heading', { name: 'Language and letters' })).toBeVisible()
     if (!isMobile) expect(await panel.evaluate((box) => box.scrollHeight - box.clientHeight)).toBeLessThanOrEqual(0)
     await page.getByRole('heading', { level: 1 }).click()
     await expect(panel).toBeHidden()
@@ -50,7 +51,7 @@ test('nothing in the bar of a reading page lies over its neighbour', async ({ pa
       const { left, top, width, height } = each.getBoundingClientRect()
       return [2, width / 2, width - 2].every((x) => each.contains(document.elementFromPoint(left + x, top + height / 2)))
     }))
-    expect(under, String(width)).toEqual([true, true, true])
+    expect(under, String(width)).toEqual([true, true])
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
   }
 })

@@ -26,7 +26,7 @@
     </section>
   {/if}
   <section>
-    <h2>{#if sanskrit}Language and script{:else}Language{/if}</h2>
+    <h2>{#if sanskrit}Language and letters{:else}Language{/if}</h2>
     <LanguageChoice />
     {#if sanskrit}<ScriptChoice />{/if}
   </section>
@@ -46,7 +46,7 @@
       label="Light or dark"
       bind:value={settings.theme}
       options={[
-        { value: 'auto', label: 'Same as device' },
+        { value: 'auto', label: 'Device' },
         { value: 'light', label: 'Light' },
         { value: 'dark', label: 'Dark' },
       ]}

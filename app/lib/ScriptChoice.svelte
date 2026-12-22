@@ -19,7 +19,7 @@
 </script>
 
 <div>
-  <label for={id}>Script</label>
+  <label for={id}>Letters of the verses</label>
   <select {id} bind:value={() => settings.script, chooseScript} aria-describedby={note ? `${id}-note` : undefined}>
     {#each names as [script, { name, own }] (script)}
       <option value={script}>{own ? `${own} · ${t(name)}` : t(name)}</option>

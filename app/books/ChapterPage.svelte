@@ -4,7 +4,7 @@
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
   import { frame } from '../lib/frame.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { holdInView } from '../lib/scroll'
@@ -173,9 +173,8 @@
   </nav>
 {/snippet}
 
-{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}{/snippet}
+{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<AaButton />{/if}{/snippet}
 
-{#snippet nothing()}{/snippet}
 
 {#snippet intro(entry: IndexedChapter)}
   {#if bookLanguage !== 'sa'}
@@ -232,7 +231,7 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
