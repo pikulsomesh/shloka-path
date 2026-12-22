@@ -96,7 +96,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.goto('./#/practise/vsn-names-1')
   await finishVerse(page)
   await page.getByRole('link', { name: 'Settings' }).click()
-  await page.getByLabel('Night').check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
 
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export my progress' }).click()
@@ -129,12 +129,30 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await expect(page.getByText('This is not a Shloka Path progress file.')).toBeVisible()
   await picker.setInputFiles(file)
   await expect(page.getByText('4 new entries were added')).toBeVisible()
-  await expect(page.getByLabel('Night')).toBeChecked()
+  await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked()
   await picker.setInputFiles(file)
   await expect(page.getByText('was already here')).toBeVisible()
   await page.reload()
   await page.getByRole('link', { name: 'Today' }).click()
   await expect(page.getByRole('link', { name: 'Continue: Verse 2' })).toBeVisible()
+})
+
+test('a choice made just before the app closes is kept', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByRole('radio', { name: 'Light', exact: true }).check()
+  const saved = () => page.evaluate(() => new Promise((done) => {
+    const request = indexedDB.open('shloka-path')
+    request.onsuccess = () => {
+      const all = request.result.transaction('settings').objectStore('settings').getAll()
+      all.onsuccess = () => { request.result.close(); done(JSON.stringify(all.result)) }
+    }
+  }))
+  await expect.poll(saved).toContain('"light"')
+  // The page's own copy is saved at once. Here the app closed before the saved progress had it too.
+  await page.evaluate(() => localStorage.setItem('shloka-path-settings', '{"theme":"dark"}'))
+  await page.reload()
+  await expect.poll(saved).toContain('"dark"')
+  await expect(page.getByRole('radio', { name: 'Dark', exact: true })).toBeChecked()
 })
 
 test('a second tab keeps up', async ({ page, context }) => {
