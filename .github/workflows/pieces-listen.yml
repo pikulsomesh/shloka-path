@@ -25,12 +25,16 @@ jobs:
           path: ninada
       - uses: actions/setup-python@v6
         with:
+          python-version: '3.13'
+      - run: pip install -q numpy==2.5.3 onnxruntime==1.29.0
+      - run: python tools/pieces/render_ninada.py ninada wavs
+      - uses: actions/setup-python@v6
+        with:
           python-version: '3.10'
       - run: pip install -q numpy==1.26.4 librosa==0.11.0 soundfile==0.13.1 huggingface_hub==0.36.0 indic-transliteration==2.3.75 onnxruntime==1.23.2
-      - run: python tools/pieces/render_ninada.py ninada wavs
       - run: python tools/pieces/listen.py wavs screen.json
       - uses: actions/upload-artifact@v7
         with:
           name: screen
           path: screen.json
-# Run again: two pieces changed.
+# Run again: Ninada now has a fixed seed.
