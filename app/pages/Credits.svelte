@@ -12,6 +12,8 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu. No reader
+  of those languages has checked them yet.
 </p>
 <p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in
