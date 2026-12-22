@@ -70,6 +70,7 @@ const values = (text: string): string => (text.match(/\{\d+\}/g) ?? []).sort().j
 /** What would break the screen: a lost {1}, or a link that has gone or moved. */
 export function faultIn(english: string, translation: string): string | undefined {
   if (!translation.trim()) return 'empty'
+  if (/^ */.exec(english)![0] !== /^ */.exec(translation)![0] || / *$/.exec(english)![0] !== / *$/.exec(translation)![0]) return 'a space at the start or end is lost'
   if (marks(english) !== marks(translation)) return `the tags are not ${marks(english)}`
   if (values(english) !== values(translation)) return `the values are not ${values(english)}`
   return undefined
@@ -80,12 +81,14 @@ function add(language: string, file: string) {
   const all: Record<string, string> = languages().includes(language) ? labelsOf(language) : {}
   const known = englishLabels()
   for (const line of read(file).split('\n').filter(Boolean)) {
-    const [english, translation, ...rest] = line.split('\t')
-    if (!english || !translation || rest.length) throw new Error(`Not two columns: ${line}`)
+    const [english, words, ...rest] = line.split('\t')
+    if (!english || !words || rest.length) throw new Error(`Not two columns: ${line}`)
     if (!known.has(english)) throw new Error(`No such English label: ${english}`)
+    // A label such as " left" is joined to what stands before it, so the translation keeps the same space.
+    const translation = /^ */.exec(english)![0] + words.trim() + / *$/.exec(english)![0]
     const fault = faultIn(english, translation)
     if (fault) throw new Error(`${english}: ${fault}`)
-    all[english] = translation.trim()
+    all[english] = translation
   }
   const kept = [...known.keys()].filter((english) => all[english]).map((english) => `${JSON.stringify(english)}: ${JSON.stringify(all[english])}`)
   writeFileSync(path, `{\n${kept.join(',\n')}\n}\n`)
