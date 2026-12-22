@@ -1,0 +1,664 @@
+{
+  "comparisons": [
+    {
+      "id": "piece-001",
+      "text": "viṣṇurvaṣaṭkāro",
+      "verse": "vsn-names-1",
+      "line": 0,
+      "devanagari": "विष्णुर्वषट्कारो",
+      "why": "retroflex ṣ, ṇ and ṭ close together",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-001-vagdhenu.mp3",
+          "seconds": 1.74,
+          "bytes": 14637,
+          "sha256": "2157abffeadd4bd4a341b897234d49074ff2bcbb9bf0e6ad1ed11d042a9f3cb2",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "विष्णुर्वषट्कारो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-001-ninada.mp3",
+          "seconds": 1.37,
+          "bytes": 11757,
+          "sha256": "4b1d436f053baa511290f8dd51b4e5302046b63819b30c551f634235d509deab",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-002",
+      "text": "bhūtakṛdbhūtabhṛdbhāvo",
+      "verse": "vsn-names-1",
+      "line": 1,
+      "devanagari": "भूतकृद्भूतभृद्भावो",
+      "why": "three aspirated bh sounds and two ṛ vowels",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-002-vagdhenu.mp3",
+          "seconds": 2.41,
+          "bytes": 20013,
+          "sha256": "cca42c9f7b55d71c2aed67ee053a18981716dcdb1c134154bf62bf9f89c2f45c",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "भूतकृद्भूतभृद्भावो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-002-ninada.mp3",
+          "seconds": 2.01,
+          "bytes": 16749,
+          "sha256": "42f2b750478e3a0b3af49d560c4ba89693600b434e196e07e44c32dd818dbe55",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-003",
+      "text": "sthāṇurbhūtādirnidhiravyayaḥ",
+      "verse": "vsn-names-4",
+      "line": 0,
+      "devanagari": "स्थाणुर्भूतादिर्निधिरव्ययः",
+      "why": "three names joined through r",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-003-vagdhenu.mp3",
+          "seconds": 3.35,
+          "bytes": 27501,
+          "sha256": "68320f41d5aa30f8fd47c15be3415b9142a3dc4c213ca035e6616745fca67e06",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "स्थाणुर्भूतादिर्निधिरव्ययः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-003-ninada.mp3",
+          "seconds": 2.19,
+          "bytes": 18285,
+          "sha256": "1a4e6a7e45c87aab0d48e70e44c26c320d5660f3006216c70376b74f19ba6551",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-004",
+      "text": "prabhūtastrikakubdhāma",
+      "verse": "vsn-names-7",
+      "line": 1,
+      "devanagari": "प्रभूतस्त्रिककुब्धाम",
+      "why": "str and bdh clusters",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-004-vagdhenu.mp3",
+          "seconds": 2.33,
+          "bytes": 19437,
+          "sha256": "3ed5c1cd8aa4ae053ad5180dc067cf34a6ae4fa8f98fc1f421a236cfeddad856",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "प्रभूतस्त्रिककुब््धाम",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-004-ninada.mp3",
+          "seconds": 1.65,
+          "bytes": 13869,
+          "sha256": "c681cfab03916d27fc188d478943b058e62437004d5d1080e02c2f591752c732",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-005",
+      "text": "sarvavidbhānurviṣvakseno",
+      "verse": "vsn-names-14",
+      "line": 0,
+      "devanagari": "सर्वविद्भानुर्विष्वक्सेनो",
+      "why": "dbh, ṣv and ks clusters",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-005-vagdhenu.mp3",
+          "seconds": 2.72,
+          "bytes": 22509,
+          "sha256": "cf5670028319d86593299f60ea730d877fd247f5a8d9601518a5109e5b2c610a",
+          "screen": {
+            "result": "pass",
+            "score": 0.957,
+            "heard": "सर्वविद्भानुर्विश्वक्सेनो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-005-ninada.mp3",
+          "seconds": 2.03,
+          "bytes": 16941,
+          "sha256": "5d7deb8eaba13414eea97352e9dbe38b3e31689f690cc7728448cb9ad18f02df",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-006",
+      "text": "caturvyūhaścaturdaṃṣṭraścaturbhujaḥ",
+      "verse": "vsn-names-15",
+      "line": 1,
+      "devanagari": "चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः",
+      "why": "ṃṣṭr, the densest cluster in the name verses",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-006-vagdhenu.mp3",
+          "seconds": 3.65,
+          "bytes": 29997,
+          "sha256": "2953d712e3f9447858040261b2d840b22c3d89e365da9edb896d42f26d74f93b",
+          "screen": {
+            "result": "pass",
+            "score": 0.971,
+            "heard": "चतुर्व्यूहश्चतुर्दंष्टश्चतुर्भुजः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-006-ninada.mp3",
+          "seconds": 2.67,
+          "bytes": 22125,
+          "sha256": "800ba750e68fe8ca8eaf8a258dd9b29b10dfc1250094148cbf81bf297cceccbf",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-007",
+      "text": "sādhurjahnurnārāyaṇo",
+      "verse": "vsn-names-26",
+      "line": 1,
+      "devanagari": "साधुर्जह्नुर्नारायणो",
+      "why": "hn, often said as nh",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-007-vagdhenu.mp3",
+          "seconds": 2.39,
+          "bytes": 19821,
+          "sha256": "67ce08f8d0707f94eb0c6335ce4e4c6f36b152b7f3053d0b237bf6eb37195d9c",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "साधुर्जन्हुर्नारायणो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-007-ninada.mp3",
+          "seconds": 1.73,
+          "bytes": 14637,
+          "sha256": "2c12b627fd0c49589bd2f9c97e119c38144c567d5499228c7a78f2accd50b0b6",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-008",
+      "text": "mantraścandrāṃśurbhāskaradyutiḥ",
+      "verse": "vsn-names-30",
+      "line": 1,
+      "devanagari": "मन्त्रश्चन्द्रांशुर्भास्करद्युतिः",
+      "why": "ntr, ndr and a nasal before ś",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-008-vagdhenu.mp3",
+          "seconds": 3.25,
+          "bytes": 26733,
+          "sha256": "28ddb0ed0df0656f6ebbf1c1f9118f86c40290e5512cd9d4dd70cbf97ab46306",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "मन्त्रश्चन्द्रांशुर्भास्करद्युतिः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-008-ninada.mp3",
+          "seconds": 2.45,
+          "bytes": 20397,
+          "sha256": "1dabd0d3f94faefe1d7a7b4cd3f75c306c3b7bc000922bb74a8883fa6d7d2c10",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-009",
+      "text": "apāṃnidhiradhiṣṭhānamapramattaḥ",
+      "verse": "vsn-names-35",
+      "line": 1,
+      "devanagari": "अपांनिधिरधिष्ठानमप्रमत्तः",
+      "why": "three names in twelve syllables, with ṣṭh",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-009-vagdhenu.mp3",
+          "seconds": 3.43,
+          "bytes": 28077,
+          "sha256": "b42c4e2e614fd5bfbcb0cd7b1ada761184ec0b3423771503b94a1c334188ab1e",
+          "screen": {
+            "result": "pass",
+            "score": 0.964,
+            "heard": "अपान्निधिरधिष्ठानमप्रमत्तः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-009-ninada.mp3",
+          "seconds": 2.33,
+          "bytes": 19437,
+          "sha256": "a20d2d360522126facfd972439c559a3b86abdf51e5c907abc65b357a0370ca8",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-010",
+      "text": "sthaviṣṭho bhūrdharmayūpo",
+      "verse": "vsn-names-47",
+      "line": 0,
+      "devanagari": "स्थविष्ठो भूर्धर्मयूपो",
+      "why": "ṣṭh, then three aspirated sounds with r between them",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-010-vagdhenu.mp3",
+          "seconds": 2.39,
+          "bytes": 19821,
+          "sha256": "e9a5dc2a92e43f1621b606f5fe07e83eff734f0e1cbc39352ef5324bebbb3cb6",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "स्थविष्ठो भूर्धर्मयूपो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-010-ninada.mp3",
+          "seconds": 2.21,
+          "bytes": 18477,
+          "sha256": "6fe40a2284fc5e0c2a5037b18d161297e6b2b6ce58653ca924a980b422c16ce7",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-011",
+      "text": "dharmagubdharmakṛddharmī",
+      "verse": "vsn-names-51",
+      "line": 0,
+      "devanagari": "धर्मगुब्धर्मकृद्धर्मी",
+      "why": "bdh and ddh, with dharma three times",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-011-vagdhenu.mp3",
+          "seconds": 2.39,
+          "bytes": 19821,
+          "sha256": "b89b99425d50cd069eb046ae6d1c94c2af2d8d9a07bbc7f58c1faa83f3033c5b",
+          "screen": {
+            "result": "pass",
+            "score": 0.952,
+            "heard": "धर्म गुप्धर्मकृद्धर्मी",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-011-ninada.mp3",
+          "seconds": 1.89,
+          "bytes": 15789,
+          "sha256": "998493567305eaf6ad39460663250a1c64aca814a1129ad61b3dc4d0001acc4c",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-012",
+      "text": "tripadastridaśādhyakṣo",
+      "verse": "vsn-names-57",
+      "line": 1,
+      "devanagari": "त्रिपदस्त्रिदशाध्यक्षो",
+      "why": "str, dhy and kṣ",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-012-vagdhenu.mp3",
+          "seconds": 2.39,
+          "bytes": 19821,
+          "sha256": "ba103538c36fce91bbcbf0b642b27f0991b5718d3e8b50be34d220acd2b6ddf8",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "त्रिपदस्त्रिदशाध्यक्षो",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-012-ninada.mp3",
+          "seconds": 1.89,
+          "bytes": 15789,
+          "sha256": "531b5d9e42f1485adae8e538309ccf1c328531464cdf7f75cd1d9ca88b2694fd",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-013",
+      "text": "śatrujicchatrutāpanaḥ",
+      "verse": "vsn-names-88",
+      "line": 0,
+      "devanagari": "शत्रुजिच्छत्रुतापनः",
+      "why": "cch where two names meet, and tr twice",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-013-vagdhenu.mp3",
+          "seconds": 2.55,
+          "bytes": 21165,
+          "sha256": "67b36f98ef0088963c726935afd37d10ffbe39faeb9815f51d33d57e172cf169",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "शत्रुजिच्छत्रुतापनः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-013-ninada.mp3",
+          "seconds": 1.91,
+          "bytes": 15981,
+          "sha256": "727ad3e417624040cc8838a08058586a77fee80fbfa9482556a03e9fad2a6f90",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-014",
+      "text": "satkīrtiśchinnasaṃśayaḥ",
+      "verse": "vsn-names-66",
+      "line": 1,
+      "devanagari": "सत्कीर्तिश्छिन्नसंशयः",
+      "why": "śch, and a nasal before ś",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-014-vagdhenu.mp3",
+          "seconds": 2.71,
+          "bytes": 22317,
+          "sha256": "044afe5f314f37dff2af9bf58b78cc219c1887faaeb94eba8ed05321bb2c5351",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "सत्कीर्तिश्छिन्नसंशयः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-014-ninada.mp3",
+          "seconds": 1.79,
+          "bytes": 15021,
+          "sha256": "6a97e32f0ec7ddc0703cb45949fbc22179fe907540ed4fa32c8be42dcdd2cc1a",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-015",
+      "text": "viśvamūrtirmahāmūrtirdīptamūrtiramūrtimān",
+      "verse": "vsn-names-77",
+      "line": 0,
+      "devanagari": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान्",
+      "why": "sixteen syllables with no pause",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-015-vagdhenu.mp3",
+          "seconds": 4.87,
+          "bytes": 39597,
+          "sha256": "bd6b19123957f5f56131e71cdd5f7343d8a78764c8af84a061a0d39ae85c8926",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान्",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-015-ninada.mp3",
+          "seconds": 3.35,
+          "bytes": 27501,
+          "sha256": "918e38b1d60c0d9e79f0db79c17fdd1c6d5642e44f6683ec93cf82dd226514b4",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-016",
+      "text": "aṇurbṛhatkṛśaḥ",
+      "verse": "vsn-names-90",
+      "line": 0,
+      "devanagari": "अणुर्बृहत्कृशः",
+      "why": "two ṛ vowels and a tk cluster",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-016-vagdhenu.mp3",
+          "seconds": 1.83,
+          "bytes": 15405,
+          "sha256": "478d77d035380da7f72e3841b2c5b34155c831373898f5f5d14cd6471bbc1c0f",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "अणुर्बृहत्कृशः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-016-ninada.mp3",
+          "seconds": 1.39,
+          "bytes": 11757,
+          "sha256": "9d0f5e15e7eb05b140053b33a4bc1bc5251d4b2c728770afe144b8eaa6d66a9e",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-017",
+      "text": "surucirhutabhugvibhuḥ",
+      "verse": "vsn-names-94",
+      "line": 0,
+      "devanagari": "सुरुचिर्हुतभुग्विभुः",
+      "why": "rh and gv, then a breath sound after u",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-017-vagdhenu.mp3",
+          "seconds": 2.29,
+          "bytes": 19053,
+          "sha256": "2f5d8236e803d90debfe73d01afb7ab2ff4e0ab3ed190a0a357dbb97c900da12",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "सुरुचिर्हुतभुग्विभुः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-017-ninada.mp3",
+          "seconds": 1.69,
+          "bytes": 14253,
+          "sha256": "4db130c8c0fb40f8cce084412c361ec443ee8cc4b00d7f2512726cef0f8baf4e",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-018",
+      "text": "duḥsvapnanāśanaḥ",
+      "verse": "vsn-names-99",
+      "line": 0,
+      "devanagari": "दुःस्वप्ननाशनः",
+      "why": "a breath sound in the middle of the word",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-018-vagdhenu.mp3",
+          "seconds": 2.05,
+          "bytes": 17133,
+          "sha256": "696575c0773abe2e47f174bc44b395149454a3c2522fc3e01cd5ed2758a9b4a2",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "दुःस्वप्ननाशनः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-018-ninada.mp3",
+          "seconds": 1.53,
+          "bytes": 12909,
+          "sha256": "f120a818fcb9a063005bccbcc2aba581a09e7c443640a74ae76c2bac86bf6370",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-019",
+      "text": "bhūrbhuvaḥsvastarustāraḥ",
+      "verse": "vsn-names-104",
+      "line": 0,
+      "devanagari": "भूर्भुवःस्वस्तरुस्तारः",
+      "why": "a breath sound before sv, and st twice",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-019-vagdhenu.mp3",
+          "seconds": 2.72,
+          "bytes": 22509,
+          "sha256": "de9643af1985e62fc51b88d7363ec7e8ab89f3bcce46b1a51454f2856da3d48c",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "भूर्भुवः स्वस्तरुस्तारः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-019-ninada.mp3",
+          "seconds": 2.13,
+          "bytes": 17709,
+          "sha256": "595052ae6fbc716e9401f72f93422c9967e8e39e5eb85d019f35e86c92360ad7",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "piece-020",
+      "text": "rathāṅgapāṇirakṣobhyaḥ",
+      "verse": "vsn-names-107",
+      "line": 1,
+      "devanagari": "रथाङ्गपाणिरक्षोभ्यः",
+      "why": "the join shown as the example in the plan",
+      "options": [
+        {
+          "voice": "vagdhenu",
+          "src": "audio/piece-020-vagdhenu.mp3",
+          "seconds": 2.62,
+          "bytes": 21741,
+          "sha256": "2c1dc6331a8a7a67305d2bfda3c461f738f4eb216153b53a08aefdeec79740ab",
+          "screen": {
+            "result": "pass",
+            "score": 1.0,
+            "heard": "रथाङ्गपाणिरक्षोभ्यः",
+            "problems": []
+          }
+        },
+        {
+          "voice": "ninada",
+          "src": "audio/piece-020-ninada.mp3",
+          "seconds": 1.91,
+          "bytes": 15981,
+          "sha256": "cb01227b76d5280efd9a581482aeb53e3e1554f73890ef3fed105b3b07a86731",
+          "screen": {
+            "result": "unscreened"
+          }
+        }
+      ]
+    }
+  ]
+}
