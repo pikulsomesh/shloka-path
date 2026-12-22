@@ -39,6 +39,8 @@ const pages = [
   'names/commentaries',
   'offering',
   'offering/say',
+  'stories',
+  'stories/fish',
   'vow',
   'voice',
   'voice/vsn-names-43',

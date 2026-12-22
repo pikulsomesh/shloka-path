@@ -12,6 +12,13 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu. No reader
+  of those languages has checked them yet.
+</p>
+<p>
+  Claude also wrote the simple meanings and retold the stories behind the names. The stories follow H. H. Wilson’s Viṣṇu Purāṇa
+  (1840), K. M. Ganguli’s Mahābhārata (1883–1896), R. T. H. Griffith’s Rāmāyaṇa (1870–1874) and the Bhāgavata Purāṇa. Each one
+  names its chapter.
 </p>
 <p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in

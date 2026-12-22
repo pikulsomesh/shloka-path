@@ -77,6 +77,12 @@
     {:else}
       <ul class="themes">
         <li>
+          <a href="#/stories">
+            <strong>Stories behind the names</strong>
+            <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
+            </a>
+          </li>
+          <li>
           <a href="#/birth-star">
             <strong>Your birth star</strong>
             <span class="about">Find it from your date, time and place of birth, and read the verse that goes with it.</span>

@@ -5,7 +5,7 @@ import { findVerse, nameOf, namesOf, texts } from '../lib/text'
 export type Source =
   | { kind: 'verses' | 'names'; text: string; key: string; field: Field }
   | { kind: 'words'; form: string }
-type Field = 'meaning' | 'explanation' | 'uncertain'
+type Field = 'simple' | 'meaning' | 'explanation' | 'uncertain'
 
 export const verseSource = (verse: Verse, field: Field = 'meaning'): Source =>
   ({ kind: 'verses', text: findVerse(verse.id)?.text.id ?? '', key: verse.id, field })
