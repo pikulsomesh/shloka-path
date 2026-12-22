@@ -37,10 +37,12 @@ const IRREGULAR = [
   ['mārtāṇḍaḥ', 'aṃśumān', 'mārtāṇḍaaṃśumān', 'ḥ drops, and the two vowels stay apart to keep the metre (irregular)'],
   ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
+  // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
+  ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
 ] as const
 /**
- * Pairs around the pause in the middle of a line of the Śiva Sahasranāma, where the metre needs both vowels. The value
+ * Pairs around the pause in the middle of a line, mostly in the Śiva Sahasranāma, where the metre needs both vowels. The value
  * is what a final aḥ turns into there.
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
@@ -59,6 +61,17 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'vṛddhaḥ ativṛddhaḥ': 'o',
   'karasthālī ūrdhvasaṃhananaḥ': '',
   'sūkṣmātmā amṛtaḥ': '',
+  // The same pause in the hymns to Śiva.
+  'ca acchidraiḥ': '',
+  'kariṣyāmi ekabilvam': '',
+  'dṛṣṭvā ekabilvam': '',
+  'koṭidānāni aśvamedhaśatāni': '',
+  'dantyaśvakoṭidānāni aśvamedhaśatāni': '',
+  'yajñakoṭisahasrāṇi ekabilvam': '',
+  'āyātu ekabilvam': '',
+  'eva oṅkārāya': '',
+  'namanti ṛṣayaḥ': '',
+  'pāhi āpanna': '',
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/

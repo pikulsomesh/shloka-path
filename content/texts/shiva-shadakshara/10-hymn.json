@@ -1,0 +1,1114 @@
+{
+  "section": "hymn",
+  "title": "Śiva Ṣaḍakṣara Stotram",
+  "verses": [
+    {
+      "id": "shiva-shadakshara-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "oṅkāraṃ bindusaṃyuktaṃ nityaṃ dhyāyanti yoginaḥ",
+          "easy": "oṅkāraṃ bindu-saṃyuktaṃ nityaṃ dhyāyanti yoginaḥ",
+          "words": [
+            {
+              "form": "oṅkāram",
+              "parts": [
+                "oṅkāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the syllable oṃ",
+              "confidence": "high"
+            },
+            {
+              "form": "bindusaṃyuktam",
+              "parts": [
+                "bindu",
+                "saṃyuktam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "joined with its dot",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyāyanti",
+              "parts": [
+                "dhyāyanti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "meditate on",
+              "confidence": "high"
+            },
+            {
+              "form": "yoginaḥ",
+              "parts": [
+                "yoginaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "yogis",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kāmadaṃ mokṣadaṃ caiva oṅkārāya namo namaḥ",
+          "easy": "kāmadaṃ mokṣadaṃ caiva oṅkārāya namo namaḥ",
+          "words": [
+            {
+              "form": "kāmadam",
+              "parts": [
+                "kāmadam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that grants wishes",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣadam",
+              "parts": [
+                "mokṣadam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "that grants freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "oṅkārāya",
+              "parts": [
+                "oṅkārāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "to the syllable oṃ",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Yogis always meditate on the syllable oṃ with its dot. It grants wishes and it grants freedom. To the syllable oṃ I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "namanti ṛṣayo devā namantyapsarasāṃ gaṇāḥ",
+          "easy": "namanti ṛṣayo devā namantyap-sarasāṃ gaṇāḥ",
+          "words": [
+            {
+              "form": "namanti",
+              "parts": [
+                "namanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "bow",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṣayaḥ",
+              "parts": [
+                "ṛṣayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "sages",
+              "confidence": "high"
+            },
+            {
+              "form": "devāḥ",
+              "parts": [
+                "devāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "gods",
+              "confidence": "high"
+            },
+            {
+              "form": "namanti",
+              "parts": [
+                "namanti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "bow",
+              "confidence": "high"
+            },
+            {
+              "form": "apsarasām",
+              "parts": [
+                "apsarasām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "of the Apsarases",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇāḥ",
+              "parts": [
+                "gaṇāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "hosts",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "narā namanti deveśaṃ nakārāya namo namaḥ",
+          "easy": "narā namanti deveśaṃ na-kārāya namo namaḥ",
+          "words": [
+            {
+              "form": "narāḥ",
+              "parts": [
+                "narāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "people",
+              "confidence": "high"
+            },
+            {
+              "form": "namanti",
+              "parts": [
+                "namanti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "deveśam",
+              "parts": [
+                "deva",
+                "īśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the lord of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "nakārāya",
+              "parts": [
+                "na",
+                "kārāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "to the syllable \"na\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The sages bow, the gods bow, and so do the hosts of the Apsarases. People bow to the lord of the gods. To the syllable \"na\" I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mahādevaṃ mahātmānaṃ mahādhyānaparāyaṇam",
+          "easy": "mahā-devaṃ mahātmānaṃ mahā-dhyāna-parāyaṇam",
+          "words": [
+            {
+              "form": "mahādevam",
+              "parts": [
+                "mahā",
+                "devam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the great god",
+              "confidence": "high"
+            },
+            {
+              "form": "mahātmānam",
+              "parts": [
+                "mahā",
+                "ātmānam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the great self",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādhyānaparāyaṇam",
+              "parts": [
+                "mahā",
+                "dhyāna",
+                "parāyaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "given wholly to deep meditation",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "mahādhyānaṃ parāyaṇam",
+              "source": "Bṛhat Stotra Ratnākara, 1912 (Wikisource, revision 377792)",
+              "note": "\"great in meditation, the last refuge\""
+            }
+          ]
+        },
+        {
+          "printed": "mahāpāpaharaṃ devaṃ makārāya namo namaḥ",
+          "easy": "mahā-pāpa-haraṃ devaṃ ma-kārāya namo namaḥ",
+          "words": [
+            {
+              "form": "mahāpāpaharam",
+              "parts": [
+                "mahā",
+                "pāpa",
+                "haram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who takes away great wrongs",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "makārāya",
+              "parts": [
+                "ma",
+                "kārāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "to the syllable \"ma\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the great god, the great self, given wholly to deep meditation, the shining one who takes away great wrongs. To the syllable \"ma\" I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śivaṃ śāntaṃ jagannāthaṃ lokānugrahakārakam",
+          "easy": "śivaṃ śāntaṃ jagan-nāthaṃ lokā-nugraha-kārakam",
+          "words": [
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "kind",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntam",
+              "parts": [
+                "śāntam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "peaceful",
+              "confidence": "high"
+            },
+            {
+              "form": "jagannātham",
+              "parts": [
+                "jagat",
+                "nātham"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "lokānugrahakārakam",
+              "parts": [
+                "loka",
+                "anugraha",
+                "kārakam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "who shows favour to people",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śivamekapadaṃ nityaṃ śikārāya namo namaḥ",
+          "easy": "śivameka-padaṃ nityaṃ śi-kārāya namo namaḥ",
+          "words": [
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "ekapadam",
+              "parts": [
+                "eka",
+                "padam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one word",
+              "confidence": "medium",
+              "note": "Pada can mean word, state, place or step."
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "śikārāya",
+              "parts": [
+                "śi",
+                "kārāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "to the syllable \"śi\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is kind and peaceful, the lord of the world, who shows his favour to all people. Śiva is the one word, always. To the syllable \"śi\" I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vāhanaṃ vṛṣabho yasya vāsukiḥ kaṇṭhabhūṣaṇam",
+          "easy": "vāhanaṃ vṛṣabho yasya vāsukiḥ kaṇṭha-bhūṣaṇam",
+          "words": [
+            {
+              "form": "vāhanam",
+              "parts": [
+                "vāhanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "mount",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣabhaḥ",
+              "parts": [
+                "vṛṣabhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the bull",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsukiḥ",
+              "parts": [
+                "vāsukiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Vāsuki",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭhabhūṣaṇam",
+              "parts": [
+                "kaṇṭha",
+                "bhūṣaṇam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "ornament of the throat",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vāme śaktidharaṃ devaṃ vakārāya namo namaḥ",
+          "easy": "vāme śakti-dharaṃ devaṃ va-kārāya namo namaḥ",
+          "words": [
+            {
+              "form": "vāme",
+              "parts": [
+                "vāme"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the left",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktidharam",
+              "parts": [
+                "śakti",
+                "dharam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who bears his Śakti",
+              "confidence": "high"
+            },
+            {
+              "form": "devam",
+              "parts": [
+                "devam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "vakārāya",
+              "parts": [
+                "va",
+                "kārāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "to the syllable \"va\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The bull is his mount, and Vāsuki is the ornament of his throat. On his left the shining one bears his Śakti. To the syllable \"va\" I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yatra yatra sthito devaḥ sarvavyāpī maheśvaraḥ",
+          "easy": "yatra yatra sthito devaḥ sarva-vyāpī maheśvaraḥ",
+          "words": [
+            {
+              "form": "yatra",
+              "parts": [
+                "yatra"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "where",
+              "confidence": "high"
+            },
+            {
+              "form": "yatra",
+              "parts": [
+                "yatra"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "ever",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitaḥ",
+              "parts": [
+                "sthitaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "stands",
+              "confidence": "high"
+            },
+            {
+              "form": "devaḥ",
+              "parts": [
+                "devaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "the shining one",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvavyāpī",
+              "parts": [
+                "sarva",
+                "vyāpī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "who fills everything",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvaraḥ",
+              "parts": [
+                "mahā",
+                "īśvaraḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "the great lord",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yo guruḥ sarvadevānāṃ yakārāya namo namaḥ",
+          "easy": "yo guruḥ sarva-devānāṃ ya-kārāya namo namaḥ",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadevānām",
+              "parts": [
+                "sarva",
+                "devānām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of all the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "yakārāya",
+              "parts": [
+                "ya",
+                "kārāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "to the syllable \"ya\"",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Wherever the shining one is, he is the great lord who is in everything, the teacher of all the gods. To the syllable \"ya\" I bow, I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-shadakshara-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ṣaḍakṣaramidaṃ stotraṃ yaḥ paṭhecchivasannidhau",
+          "easy": "ṣaḍakṣara-midaṃ stotraṃ yaḥ paṭhecchiva-sannidhau",
+          "words": [
+            {
+              "form": "ṣaḍakṣaram",
+              "parts": [
+                "ṣaṭ",
+                "akṣaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ṭ before a becomes ḍ"
+              ],
+              "meaning": "of six syllables",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "śivasannidhau",
+              "parts": [
+                "śiva",
+                "sannidhau"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + ś becomes cch",
+              "meaning": "near Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śivalokamavāpnoti śivena saha modate",
+          "easy": "śiva-lokama-vāpnoti śivena saha modate",
+          "words": [
+            {
+              "form": "śivalokam",
+              "parts": [
+                "śiva",
+                "lokam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śiva's world",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnoti",
+              "parts": [
+                "avāpnoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "śivena",
+              "parts": [
+                "śivena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": [
+                "saha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "together with",
+              "confidence": "high"
+            },
+            {
+              "form": "modate",
+              "parts": [
+                "modate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "rejoices",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites this hymn of six syllables near Śiva reaches Śiva's world and rejoices together with him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
