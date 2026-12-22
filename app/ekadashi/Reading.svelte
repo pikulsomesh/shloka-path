@@ -1,14 +1,17 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
-  import { dandaAfter } from '../lib/metre'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { dandaAfter } from '../lib/metre'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
+  import { progress } from '../progress/progress.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
+
+  let { onfinish }: { onfinish: () => void } = $props()
 
   const text = texts.find(({ id }) => id === 'vsn')!
   const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
@@ -23,6 +26,7 @@
 
   let place = $state('')
   let displayOpen = $state(false)
+  let finishing = $state<'no' | 'saving' | 'failed'>('no')
 
   /** Where a verse is in the text, such as "Verse 43 of 107". */
   function describe(id: string | null): string {
@@ -70,9 +74,19 @@
 
   $effect(() => saveView(view))
 
-  function finish() {
+  /** Counts as a full reading, because the learner says so. The place is kept if it could not be saved. */
+  async function finish() {
+    finishing = 'saving'
+    try {
+      await progress.record({ kind: 'reading', text: text.id })
+    } catch {
+      finishing = 'failed'
+      return
+    }
     ready = false
     savePlace(null)
+    onfinish()
+    location.hash = '#/ekadashi'
   }
 
   onMount(() => {
@@ -130,7 +144,7 @@
   <MarksKey />
 
   {#each text.sections as section (section.id)}
-    <h2>{section.title} {#if isUnreviewed(section)}<span class="unreviewed">Unreviewed</span>{/if}</h2>
+    <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
     {#each section.verses as verse (verse.id)}
       <article id={verse.id} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
@@ -147,7 +161,8 @@
     {/each}
   {/each}
 
-  <p class="end"><a class="filled" href="#/ekadashi" onclick={finish}>Finish the reading</a></p>
+  <p class="end"><button class="filled" type="button" disabled={finishing === 'saving'} onclick={finish}>Finish the reading</button></p>
+  <p role="status">{finishing === 'failed' ? 'The reading could not be saved on this device. Please try again.' : ''}</p>
   {#if closing.length > 0}
     <p>Closing stotrams:</p>
     <ul>

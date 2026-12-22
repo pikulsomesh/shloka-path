@@ -1,0 +1,37 @@
+name: Draft new text
+
+# Turns a file added to texts/ into content files, on the same branch. See docs/adding-a-text.md.
+on:
+  pull_request:
+    paths: ['texts/*.txt']
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: draft-text-${{ github.head_ref }}
+  cancel-in-progress: true
+
+jobs:
+  draft:
+    # A fork's pull request gets no write access, so the job could not save anything there.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Draft, save and report
+        env:
+          BRANCH: ${{ github.head_ref }}
+          BASE: origin/${{ github.base_ref }}
+          PR: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/newtext/draft-changed.sh

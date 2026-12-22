@@ -55,3 +55,9 @@ export function whenIs(date: Ekadashi, day: string): string {
   if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
   return away === 1 ? 'tomorrow' : `in ${away} days`
 }
+
+/** True on an Ekadashi and the day before, when the full reading is the main thing on Today. */
+export function readingLeads(day = today()): boolean {
+  const next = upcoming(day)[0]
+  return next !== undefined && isSoon(next, day)
+}
