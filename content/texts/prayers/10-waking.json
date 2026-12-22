@@ -1,0 +1,301 @@
+{
+  "section": "waking",
+  "title": "On waking",
+  "verses": [
+    {
+      "id": "prayers-1",
+      "section": "waking",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "karāgre vasate lakṣmīḥ karamadhye sarasvatī",
+          "easy": "karāgre vasate lakṣmīḥ kara-madhye sarasvatī",
+          "words": [
+            {
+              "form": "karāgre",
+              "parts": [
+                "kara",
+                "agre"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "at the front of the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "vasate",
+              "parts": [
+                "vasate"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lives",
+              "confidence": "high"
+            },
+            {
+              "form": "lakṣmīḥ",
+              "parts": [
+                "lakṣmīḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Lakṣmī, goddess of good fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "karamadhye",
+              "parts": [
+                "kara",
+                "madhye"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the middle of the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "sarasvatī",
+              "parts": [
+                "sarasvatī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Sarasvatī, goddess of learning",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "karamūle tu govindaḥ prabhāte karadarśanam",
+          "easy": "kara-mūle tu govindaḥ prabhāte kara-darśanam",
+          "words": [
+            {
+              "form": "karamūle",
+              "parts": [
+                "kara",
+                "mūle"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at the base of the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "govindaḥ",
+              "parts": [
+                "govindaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Govinda, a name of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhāte",
+              "parts": [
+                "prabhāte"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "at daybreak",
+              "confidence": "high"
+            },
+            {
+              "form": "karadarśanam",
+              "parts": [
+                "kara",
+                "darśanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "looking at the hands",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "karamūle sthitā gaurī maṅgalaṃ karadarśanam",
+              "source": "Practical Sanskrit",
+              "note": "\"Gaurī stands at the base of the hand. Looking at the hands is auspicious.\""
+            },
+            {
+              "reading": "karamūle sthito brahmā prabhāte karadarśanam",
+              "source": "Practical Sanskrit, which credits it to the Ācārapradīpa",
+              "note": "\"Brahmā stands at the base of the hand.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lakṣmī lives at the tips of the hands, Sarasvatī in the middle of the hands, and Govinda at their base. So one looks at the hands at daybreak.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "prayers-2",
+      "section": "waking",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "samudravasane devi parvatastanamaṇḍale",
+          "easy": "samudra-vasane devi parvata-stana-maṇḍale",
+          "words": [
+            {
+              "form": "samudravasane",
+              "parts": [
+                "samudra",
+                "vasane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "you whose garment is the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "parvatastanamaṇḍale",
+              "parts": [
+                "parvata",
+                "stana",
+                "maṇḍale"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "you whose round breasts are the mountains",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "samudramekhale devi parvatastanamaṇḍale",
+              "source": "Nārada Purāṇa 1.66.1",
+              "note": "\"You whose girdle is the ocean.\""
+            }
+          ]
+        },
+        {
+          "printed": "viṣṇupatni namastubhyaṃ pādasparśaṃ kṣamasva me",
+          "easy": "viṣṇu-patni namas-tubhyaṃ pāda-sparśaṃ kṣamasva me",
+          "words": [
+            {
+              "form": "viṣṇupatni",
+              "parts": [
+                "viṣṇu",
+                "patni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O wife of Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "pādasparśam",
+              "parts": [
+                "pāda",
+                "sparśam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the touch of the feet",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣamasva",
+              "parts": [
+                "kṣamasva"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "forgive",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Goddess clothed by the ocean, whose breasts are the mountains, wife of Viṣṇu, I bow to you. Forgive me the touch of my feet.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

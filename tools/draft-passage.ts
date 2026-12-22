@@ -4,6 +4,7 @@
 //
 // The first line is "<text id> | <section> | <title>". Then a block for each verse, with a blank line between blocks:
 //   12                                       the verse number, or "p1" for a line of prose
+//   metre: malini                            only when it is not anushtubh, a key of METRES or "prose"
 //   metre note: ...                          only for a verse with an irregular line
 //   meaning: ...                             what the verse means
 //   @ kṛṣṇa uvāca                            optional speaker, then its words in the next row
@@ -71,10 +72,11 @@ const verses = blocks.map((block): Verse | undefined => {
   try {
     for (let i = 0; i < rows.length; i++) {
       const row = rows[i]!
-      const field = /^(metre note|meaning): (.+)$/.exec(row)
+      const field = /^(metre note|metre|meaning): (.+)$/.exec(row)
       const all = () => [...(verse.speaker ? [verse.speaker] : []), ...verse.lines]
       if (field) {
         if (field[1] === 'meaning') Object.assign(verse, { meaning: field[2], meaningSource: 'Drafted by Claude from the Sanskrit. Not reviewed' })
+        else if (field[1] === 'metre') verse.metre = field[2]!
         else verse.metreNote = field[2]
       } else if (row.startsWith('! ')) {
         const [, form, kind, remark] = /^! (\S+) (note|other): (.+)$/.exec(row) ?? []

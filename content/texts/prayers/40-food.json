@@ -1,0 +1,297 @@
+{
+  "section": "food",
+  "title": "Before eating",
+  "verses": [
+    {
+      "id": "prayers-7",
+      "section": "food",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "brahmārpaṇaṃ brahma havirbrahmāgnau brahmaṇā hutam",
+          "easy": "brahmār-paṇaṃ brahma havir-brahmāgnau brahmaṇā hutam",
+          "words": [
+            {
+              "form": "brahmārpaṇam",
+              "parts": [
+                "brahma",
+                "arpaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the offering is Brahman",
+              "confidence": "medium",
+              "note": "Taken as one word or as two, it sounds the same.",
+              "alternatives": [
+                "As two words, brahma arpaṇam: \"Brahman is the act, or the ladle, of offering\"."
+              ]
+            },
+            {
+              "form": "brahma",
+              "parts": [
+                "brahma"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "haviḥ",
+              "parts": [
+                "haviḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the food offered",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmāgnau",
+              "parts": [
+                "brahma",
+                "agnau"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "in the fire that is Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmaṇā",
+              "parts": [
+                "brahmaṇā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "hutam",
+              "parts": [
+                "hutam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "poured",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "brahmaiva tena gantavyaṃ brahmakarmasamādhinā",
+          "easy": "brahmaiva tena gantavyaṃ brahma-karma-samādhinā",
+          "words": [
+            {
+              "form": "brahma",
+              "parts": [
+                "brahma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by that person",
+              "confidence": "high"
+            },
+            {
+              "form": "gantavyam",
+              "parts": [
+                "gantavyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "is to be reached",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmakarmasamādhinā",
+              "parts": [
+                "brahma",
+                "karma",
+                "samādhinā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "by one absorbed in action that is Brahman",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The offering is Brahman. The food offered is Brahman, poured by Brahman into the fire that is Brahman. One who sees Brahman in every act reaches Brahman alone.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "prayers-8",
+      "section": "food",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "annapūrṇe sadāpūrṇe śaṅkaraprāṇavallabhe",
+          "easy": "anna-pūrṇe sadā-pūrṇe śaṅkara-prāṇa-vallabhe",
+          "words": [
+            {
+              "form": "annapūrṇe",
+              "parts": [
+                "anna",
+                "pūrṇe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O Annapūrṇā, you who are full of food",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāpūrṇe",
+              "parts": [
+                "sadā",
+                "pūrṇe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you who are always full",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaraprāṇavallabhe",
+              "parts": [
+                "śaṅkara",
+                "prāṇa",
+                "vallabhe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "you who are dear to Śaṅkara as his life",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jñānavairāgyasiddhyarthaṃ bhikṣāṃ dehi ca pārvati",
+          "easy": "jñāna-vairāgya-siddhyarthaṃ bhikṣāṃ dehi ca pārvati",
+          "words": [
+            {
+              "form": "jñānavairāgyasiddhyartham",
+              "parts": [
+                "jñāna",
+                "vairāgya",
+                "siddhi",
+                "artham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "to gain knowledge and freedom from craving",
+              "confidence": "high"
+            },
+            {
+              "form": "bhikṣām",
+              "parts": [
+                "bhikṣām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "alms",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pārvati",
+              "parts": [
+                "pārvati"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Pārvatī",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Annapūrṇā, always full, beloved of Śaṅkara as his own life, give me alms, Pārvatī, so that I may gain knowledge and freedom from craving.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}
