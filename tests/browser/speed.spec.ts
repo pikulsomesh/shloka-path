@@ -83,3 +83,21 @@ test('somebody who comes back, or follows a link to a verse, does not see the we
   await page.reload()
   await expect(page.getByText('Opening…')).toBeHidden()
 })
+
+test('leaving a page that is still being fetched leaves no message behind', async ({ page }) => {
+  let arrive = () => {}
+  const wait = new Promise<void>((resolve) => { arrive = resolve })
+  await page.route('**/assets/Library-*.js', async (route) => {
+    await wait
+    await route.continue()
+  })
+  await page.goto('./#/today')
+  await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+  await page.evaluate(() => { location.hash = '#/library' })
+  await page.evaluate(() => { location.hash = '#/settings' })
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
+  await page.waitForTimeout(600) // The message comes after 400 ms.
+  await expect(page.getByText('Opening…')).toHaveCount(0)
+  arrive()
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
+})

@@ -53,7 +53,7 @@
   /** Waits for a page or its words. False when they did not come, or when the reader has gone elsewhere in the meantime. */
   async function arrival(parts: Promise<unknown>): Promise<boolean> {
     const { hash } = location
-    const patience = setTimeout(() => (fetching = 'slow'), 400)
+    const patience = setTimeout(() => location.hash === hash && (fetching = 'slow'), 400)
     const arrived = await parts.then(() => true, () => false)
     clearTimeout(patience)
     if (location.hash !== hash) return false
