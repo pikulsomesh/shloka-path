@@ -1,7 +1,6 @@
 import { books } from '../books/list'
 import { about as festivals } from '../festivals/about'
 import { hasAbout, loadAbout } from '../about/about'
-import { books } from '../books/list'
 import { t } from '../lib/labels'
 import { names, texts, type Text } from '../lib/text'
 import { loadThemes, type Theme } from '../names/themes'
