@@ -31,14 +31,14 @@ def to_slp1(text):
 
 def normalise(text):
     """Makes spellings that are chanted alike equal, and keeps real differences such as vowel length."""
-    s = re.sub(r"[^A-Za-z]", "", to_slp1(text))
+    s = re.sub(r"m(?=\s|$)", "M", to_slp1(text))
+    s = re.sub(r"[^A-Za-z]", "", s)
     s = s.replace("F", "rU")
     s = re.sub(r"H(?=[sSz])", lambda m: s[m.end()], s)
     s = re.sub(r"H(?=[tT])", "s", s)
     s = re.sub(r"H(?=[cC])", "S", s)
     s = re.sub(r"H(?=[wW])", "z", s)
     s = re.sub(r"[NYRnm](?=[kKgGcCjJwWqQtTdDpPbB])", "M", s)
-    s = re.sub(r"m$", "M", s)
     s = re.sub(r"h([Rn])", r"\1h", s)
     return re.sub(rf"([{VOWELS}])h\1$", r"\1H", s)
 

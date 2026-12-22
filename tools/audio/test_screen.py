@@ -14,6 +14,7 @@ class Screen(unittest.TestCase):
         self.assertEqual(normalise("rāmaḥ"), normalise("rāmaha"))
         self.assertEqual(normalise("viṣṇuḥ sarvaḥ"), normalise("viṣṇussarvaḥ"))
         self.assertEqual(normalise("devaṃ"), normalise("devam"))
+        self.assertEqual(normalise("oṃ nama iti"), normalise("ओम् नम इति"))
 
     def test_slips_in_writing_are_not_mistakes(self):
         self.assertEqual(normalise("धर्म गुब््धर्मकृृद्धर्मी"), normalise("dharmagubdharmakṛddharmī"))
