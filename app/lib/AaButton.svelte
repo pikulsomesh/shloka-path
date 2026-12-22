@@ -1,5 +1,6 @@
 <script lang="ts">
   import { languages, type Language } from '../meanings/languages'
+  import { openDialog } from './dialog'
   import { hasLabels } from './language.svelte'
   import ShareLink from '../share/ShareLink.svelte'
   import LanguageLetters from './LanguageLetters.svelte'
@@ -28,8 +29,7 @@
 
   function show(dialog: HTMLDialogElement) {
     place()
-    dialog.showModal()
-    dialog.focus()
+    openDialog(dialog)
   }
 </script>
 

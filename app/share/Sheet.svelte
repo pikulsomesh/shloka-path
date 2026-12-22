@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte'
+  import { openDialog } from '../lib/dialog'
 
   /** The panel for sharing something: a title, what to choose, and buttons that stay in sight at the foot. */
   interface Props {
@@ -12,11 +13,6 @@
   }
   let { title, onclose, children, buttons, message }: Props = $props()
   const id = $props.id()
-
-  function open(dialog: HTMLDialogElement) {
-    dialog.showModal()
-    dialog.focus()
-  }
 </script>
 
 <!-- The way back leads to another page, which the panel would cover. -->
@@ -24,7 +20,7 @@
 
 <!-- Escape closes this alone, and not also the panel it was opened from. -->
 <dialog
-  {@attach open}
+  {@attach (dialog) => openDialog(dialog)}
   {onclose}
   tabindex="-1"
   onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}

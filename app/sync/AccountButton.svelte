@@ -1,15 +1,11 @@
 <script lang="ts">
+  import { openDialog } from '../lib/dialog'
   import Account from './Account.svelte'
   import { account } from './account-window.svelte'
   import { syncing } from './sync.svelte'
 
   /** Signed in, but the last sync did not work. The panel says why. */
   const failed = $derived(syncing.signedIn && syncing.message !== '')
-
-  function open(dialog: HTMLDialogElement) {
-    dialog.showModal()
-    dialog.focus()
-  }
 </script>
 
 <!-- The way back, or a link, leads to another page, which the panel would cover. -->
@@ -26,7 +22,7 @@
 
 {#if account.open}
   <dialog
-    {@attach open}
+    {@attach (dialog) => openDialog(dialog)}
     onclose={() => (account.open = false)}
     tabindex="-1"
     onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}

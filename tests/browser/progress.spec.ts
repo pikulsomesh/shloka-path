@@ -1,5 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 const rate = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
 
