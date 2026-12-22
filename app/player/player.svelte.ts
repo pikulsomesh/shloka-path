@@ -272,6 +272,8 @@ export class Player {
     }
     const upcoming = this.upcoming(index)
     if (upcoming.track) return this.begin(upcoming.track, upcoming)
+    // What was being made for another place in the list can wait, because the listener is waiting for this one.
+    for (const other of [...this.tracks.keys()]) if (other < index || other > index + 2) this.release(other)
     this.loading = true
     this.replaceCurrent(undefined)
     this.audio.loop = true
@@ -546,7 +548,11 @@ export class Player {
   }
 
   private release(index: number): void {
-    this.tracks.get(index)?.promise.then(
+    const upcoming = this.tracks.get(index)
+    if (upcoming && !upcoming.track) {
+      for (const { lines } of this.items.slice(index, upcoming.last + 1)) for (const { source } of lines) if (source.kind === 'made') source.cancel()
+    }
+    upcoming?.promise.then(
       (track) => track !== this.current && URL.revokeObjectURL(track.url),
       () => {},
     )

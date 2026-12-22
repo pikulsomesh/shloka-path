@@ -5,7 +5,13 @@
   import { repeatCounts, speeds } from './preferences'
   import { playerSession } from './session.svelte'
   import { turnText } from './sound'
-  import { recordedVerse } from './source'
+  import { couldBeMade, recordedVerse } from './source'
+  import { deviceVoice } from '../device-voice/device-voice.svelte'
+  import { isMade } from '../device-voice/lines'
+  import { offerVoice } from '../device-voice/offer'
+  import SoundNote from '../device-voice/SoundNote.svelte'
+  import { troubleText } from '../device-voice/words'
+  import { t } from '../lib/labels'
 
   /** Plays one verse by id, for lessons and other pages. It never uses test tones. */
   let { verse }: { verse: string } = $props()
@@ -21,7 +27,11 @@
 </script>
 
 {#if !item}
-  <p>There is no recording of this verse yet.</p>
+  {#if couldBeMade(verse)}
+    <button type="button" class="ask" onclick={() => offerVoice(start)}>Chant this verse</button>
+  {:else}
+    <p>There is no recording of this verse yet.</p>
+  {/if}
 {:else}
   <div class="one">
     {#if mine || !player.active}
@@ -29,7 +39,7 @@
     {:else}
       <button onclick={start}>Play this verse</button>
     {/if}
-    {#if mine && player.state === 'failed'}<p role="status">The sound could not be loaded. Check your connection.</p>{/if}
+    {#if mine && player.state === 'failed'}<p role="status">{deviceVoice.trouble ? troubleText(deviceVoice.trouble) : t('The sound could not be loaded. Check your connection.')}</p>{/if}
     <Choice
       label="Speed"
       options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
@@ -41,12 +51,9 @@
       bind:value={() => String(session.preferences.lesson.repeats), (value) => session.adjustLesson({ repeats: Number(value) })}
     />
     <EarTick pause={session.preferences.lesson.pause} onchange={(pause) => session.adjustLesson({ pause })} />
+    {#if mine && player.loading && player.state === 'playing' && isMade(item)}<p role="status">This device is making the chanting…</p>{/if}
     {#if mine && player.cue?.kind === 'turn'}<p role="status">{turnText(player.cue)}</p>{/if}
-    {#if item.voice}
-      <p>In the voice “{item.voice}”, recorded on this device.</p>
-    {:else if item.verse.audioReview !== 'approved'}
-      <p>Unreviewed. A computer voice made this chanting, and no person has checked it yet.</p>
-    {/if}
+    <SoundNote {item} />
   </div>
 {/if}
 

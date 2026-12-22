@@ -9,7 +9,8 @@
   import { Recorder } from './recorder.ts'
   import { scoreLine, SETTINGS } from './score.ts'
   import { diedWhileStarting, fitOf, forgetDeath, markStart } from './fit.ts'
-  import { canMeasure, forgetSpeed, isolate, keepSingle, knownSpeed, leaveIsolation, measureSpeed, time, type Speed } from './speed.ts'
+  import { isolate, leaveIsolation } from '../lib/isolation.ts'
+  import { canMeasure, forgetSpeed, keepSingle, knownSpeed, measureSpeed, time, type Speed } from './speed.ts'
   import { deleteAllTakes, readTake, saveTake } from './takes.ts'
   import { buildTasks, LIMITS, summarise, type TakeResult, type TrialSet } from './trial.ts'
 

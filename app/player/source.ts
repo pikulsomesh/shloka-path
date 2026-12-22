@@ -1,6 +1,8 @@
 import { METRES } from '../lib/metre'
 import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
+import { deviceVoice } from '../device-voice/device-voice.svelte'
+import { inDeviceVoice } from '../device-voice/lines'
 import { voices, voiceSamples } from '../voice/voices.svelte'
 import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse, type Timings } from './catalog'
 import { t } from '../lib/labels'
@@ -16,10 +18,11 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       id: verse.id,
       get label() { return verse.number ? t`Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title) },
       number: verse.number,
-      text: { id: text.id, get title() { return text.title } },
+      text: { id: text.id, get title() { return text.title }, sanskrit: text.language === 'sa' },
       sectionId: section.id,
       get section() { return inText(text, section.title) },
       quarter: METRES[verse.metre],
+      metre: verse.metre,
       lines: verse.lines,
       audioReview: verse.review.audio,
     })),
@@ -39,11 +42,11 @@ const timings: Timings = Object.assign({}, ...Object.values(times).map(({ lines 
 
 export const catalog = buildCatalog(verses, clips, timings)
 
-/** The verse in the voice the listener chose, if that voice has recorded it. Otherwise the verse as it was. */
+/** The verse in the voice the listener chose, if that voice has recorded it. Otherwise lines with no clip are made on this device, if that is on. */
 export function inChosenVoice(item: PlayerItem): PlayerItem {
   const voice = voices.chosen ? voices.find(voices.chosen) : undefined
   const take = voice && voices.take(voice.id, item.verse.id)
-  if (!take || take.lines.length !== item.verse.lines.length) return item
+  if (!take || take.lines.length !== item.verse.lines.length) return inDeviceVoice(item)
   return {
     verse: item.verse,
     voice: voice.name,
@@ -58,5 +61,11 @@ export function inChosenVoice(item: PlayerItem): PlayerItem {
 export function recordedVerse(id: string): PlayerItem | undefined {
   const known = catalog.items.find((item) => item.verse.id === id)
   const item = known && inChosenVoice(known)
-  return item && (item.voice || !catalog.placeholder) && item.lines.length > 0 ? item : undefined
+  return item && (item.voice || !catalog.placeholder || item.lines[0]?.source.kind === 'made') && item.lines.length > 0 ? item : undefined
+}
+
+/** The verse, if the computer voice on this device could chant it once it has been downloaded. */
+export function couldBeMade(id: string): PlayerVerse | undefined {
+  const verse = deviceVoice.possible ? catalog.items.find((item) => item.verse.id === id)?.verse : undefined
+  return verse?.text.sanskrit ? verse : undefined
 }

@@ -11,6 +11,7 @@
   import { keptInFile } from '../saved/format'
   import { saved } from '../saved/saved.svelte'
   import { resetSettings } from './settings-link.svelte'
+  import { deviceVoice } from '../device-voice/device-voice.svelte'
   import { voices } from '../voice/voices.svelte'
   import { t } from '../lib/labels'
 
@@ -103,6 +104,7 @@
       // Always, because this page may not know of a recording made in another tab, or of one it failed to list.
       await voices.removeAll()
       await deleteAllTakes()
+      await deviceVoice.remove()
       await store.clear()
       resetSettings()
       clearDevice()
