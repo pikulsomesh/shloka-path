@@ -137,6 +137,7 @@ def best_path(scores, skippable, stay=-0.1, move=-2.3):
 
 
 def learn(clips):
+    """Finds the words of every clip, and returns the model of each sound that it learned for this."""
     counts = {}
     for clip in clips:
         for sound in sum(clip["words"], []):
@@ -194,6 +195,7 @@ def learn(clips):
             clip["path"] = best_path(scores * 0.5, clip["skip"])
     for clip in clips:
         clip["learned"] = [float(np.searchsorted(clip["path"], first) * STEP) for first in clip["first"]]
+    return ids, names, mean, var
 
 
 # Method 2: loudness, hiss and the usual length of syllables.

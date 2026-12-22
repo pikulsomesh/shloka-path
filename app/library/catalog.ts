@@ -37,6 +37,9 @@ export interface Book extends Filing {
   text?: Text
 }
 
+// A glob, unlike an import, allows for the file not being there yet.
+const recorded = Object.values(import.meta.glob<Record<string, [heard: number, all: number]>>('../../content/audio/clips.json', { import: 'default', query: '?counts', eager: true }))[0] ?? {}
+
 const filing = (id: string): Partial<Filing> => (filed as Record<string, Filing>)[id] ?? {}
 
 /** A text with chapters on their own pages would count as thousands of verses here, about 120 bytes each. */
@@ -71,6 +74,8 @@ function fromText(text: Text): Book {
 
 function fromLongBook({ id: own, division, title, about, language, chapters, bytes, href }: (typeof longBooks)[number]): Book {
   const id = `book/${own}${division ? `/${division}` : ''}`
+  // The clips are counted for whole books, so a part that is offered by itself has no count.
+  const [heard, lines] = (!division && recorded[own]) || [0, 0]
   const file = { kind: 'puranas' as const, ...filing(`book/${own}`), ...filing(id) }
   return {
     ...file,
@@ -82,8 +87,9 @@ function fromLongBook({ id: own, division, title, about, language, chapters, byt
     language: language as TextLanguage,
     size: Math.round(bytes / BYTES_IN_VERSE),
     chapters,
-    opens: { read: href },
-    sound: { heard: 0, all: 0 },
+    // A long book is heard where it is read: each chapter has its own play buttons.
+    opens: { read: href, ...(heard > 0 && { listen: href }) },
+    sound: { heard, all: lines },
   }
 }
 

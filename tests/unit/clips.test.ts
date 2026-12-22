@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { clipVerse, namesOf } from '../../app/books/clips'
 import { clipsOf } from '../../app/player/catalog'
-import { restOf, sortClips, type MadeClip, type Spoken } from '../../tools/clips'
+import { countLines, restOf, sortClips, type MadeClip, type Spoken } from '../../tools/clips'
 
 const spoken: Spoken = new Map([
   ['a', { work: 'vsn', metre: 'anushtubh', lines: ['viśvaṃ viṣṇur', 'vaṣaṭkāro'] }],
@@ -53,4 +53,10 @@ test('the review page also gets the clips that must not be played', () => {
   const rest = restOf(clips, sortClips(clips, {}, spoken).files)
   expect(rest.map(({ id, screen }) => [id, screen.result])).toEqual([['a-2', 'mismatch']])
   expect(rest[0]).not.toHaveProperty('bytes')
+})
+
+test('a long book says how many of its lines can be heard', () => {
+  const more: Spoken = new Map([...spoken, ['book-1-6', { work: 'book', lines: ['one', 'two'] }]])
+  const { list } = sortClips([clip('book-1-5', 0, 'tasya pālayataḥ')], {}, more)
+  expect(countLines(list, more)).toEqual({ book: [1, 3] })
 })

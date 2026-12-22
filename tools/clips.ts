@@ -58,6 +58,15 @@ export function restOf(clips: MadeClip[], files: ClipFiles): Pick<MadeClip, 'id'
   return clips.filter(({ id }) => !playable.has(id)).map(({ id, verse, line, src, sha256, text, screen }) => ({ id, verse, line, src, sha256, text, screen }))
 }
 
+/** For each long book, how many of its lines can be heard and how many it has. */
+export function countLines(books: Record<string, ClipList>, spoken: Spoken): Record<string, [heard: number, all: number]> {
+  const verses = [...spoken.values()]
+  return Object.fromEntries(Object.entries(books).map(([book, list]) => [book, [
+    Object.values(list).reduce((sum, clips) => sum + clips.length, 0),
+    verses.reduce((sum, { work, lines }) => sum + (work === book ? lines.length : 0), 0),
+  ]]))
+}
+
 const content = fileURLToPath(new URL('../content/', import.meta.url))
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T
 const folders = (path: string) => (existsSync(path) ? readdirSync(path, { withFileTypes: true }).filter((each) => each.isDirectory()).map(({ name }) => name) : [])
@@ -91,6 +100,7 @@ function readSpoken(works: Set<string>): { spoken: Spoken; books: string[] } {
  * Lets the app load parts of content/audio/clips.json, whose whole would be far too large for the first download:
  * ?texts, the clips that can be played, for each text; ?books, the same for the long books;
  * ?times, when their words start; ?files, what is needed to save them on the device;
+ * ?counts, how many lines of each long book can be heard, and of how many;
  * and ?rest, the clips that must not be played, which only the review page shows.
  */
 export function clipLists(): Plugin {
@@ -101,14 +111,14 @@ export function clipLists(): Plugin {
     buildStart() { made = undefined },
     load(id) {
       const [file, part] = id.split('?')
-      if (!file!.endsWith('/audio/clips.json') || !part || !['texts', 'books', 'times', 'files', 'rest'].includes(part)) return
+      if (!file!.endsWith('/audio/clips.json') || !part || !['texts', 'books', 'times', 'files', 'counts', 'rest'].includes(part)) return
       if (!made) {
         const { clips } = read<{ clips: MadeClip[] }>(file!)
         const times = join(content, 'audio/timings.json')
         const { spoken, books } = readSpoken(new Set(clips.map(({ verse }) => verse)))
         const sorted = sortClips(clips, existsSync(times) ? read<{ lines: Timings }>(times).lines : {}, spoken)
         const only = (wanted: boolean) => Object.fromEntries(Object.entries(sorted.list).filter(([work]) => books.includes(work) === wanted))
-        made = { texts: only(false), books: only(true), times: sorted.times, files: sorted.files, rest: restOf(clips, sorted.files) }
+        made = { texts: only(false), books: only(true), counts: countLines(only(true), spoken), times: sorted.times, files: sorted.files, rest: restOf(clips, sorted.files) }
       }
       this.addWatchFile(file!)
       return { code: `export default JSON.parse(${JSON.stringify(JSON.stringify(made[part]))})`, moduleType: 'js', map: null }
