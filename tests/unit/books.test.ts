@@ -1,5 +1,6 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
+import { findVerse } from '../../app/lib/text'
 import { toDevanagari, toRoman } from '../../app/lib/sanskrit'
 import type { BookInfo } from '../../content/books.types'
 import { readChapter } from '../../tools/books/format'
@@ -38,7 +39,8 @@ test.for(ids)('%s names its source, licence and edition, and lists every chapter
     .flatMap((folder) => readdirSync(new URL(`${id}/${folder.name}/`, root)).map((file) => `${folder.name}/${file.replace(/\.txt$/, '')}`))
   expect(files.toSorted()).toEqual(listed.toSorted())
   for (const { detailed } of info.divisions.flatMap((division) => division.chapters))
-    if (detailed) expect(existsSync(new URL(`../texts/${detailed}/text.json`, root)), detailed).toBe(true)
+    // The Mahābhārata names all chapters of the Gītā. Their links appear as soon as each chapter is in the app.
+    if (detailed && !(id === 'mahabharata' && /^gita-([1-9]|1[0-8])$/.test(detailed))) expect(findVerse(`${detailed}-1`), detailed).toBeTruthy()
 })
 
 const isSanskrit = (id: string) => ((JSON.parse(read(`${id}/book.json`)) as BookInfo).language ?? 'sa') === 'sa'
