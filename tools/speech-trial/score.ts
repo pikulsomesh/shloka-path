@@ -20,9 +20,9 @@ if (clips.length < all.length) console.log(`Only ${clips.length} of ${all.length
 const verdicts = new Map<string, Verdict[]>()
 const wrong: string[] = []
 for (const clip of clips) {
-  const { frames, classes } = index[clip.id]
-  const bytes = gunzipSync(readFileSync(join(heard, `${clip.id}.f32.gz`)))
-  const data = new Float32Array(new Uint8Array(bytes).buffer)
+  const { frames, classes, step } = index[clip.id]
+  const bytes = gunzipSync(readFileSync(join(heard, `${clip.id}.i16.gz`)))
+  const data = Float32Array.from(new Int16Array(new Uint8Array(bytes).buffer), (x) => x / step)
   const score = scoreLine(clip.printed, { data, frames, classes }, vocab)
   // A line that could not be matched at all tells the learner nothing, so it counts as unclear.
   const marks: Verdict[] =

@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # saves the output to this branch
 
 concurrency:
   group: speech-trial
@@ -30,8 +30,7 @@ jobs:
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - run: node tools/speech-trial/listen.ts trial-clips heard
       - run: node tools/speech-trial/score.ts heard heard/results.json
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: trial-heard
-          path: heard/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add heard && git commit -qm "Save the listening model's output for the trial clips" && git push
