@@ -24,6 +24,10 @@ const pages = [
   'names/repeats',
   'names/others',
   'name/1',
+  'sounds',
+  'sounds/long-and-short',
+  'sounds/verse-beat',
+  'sounds/why-h-changes',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
