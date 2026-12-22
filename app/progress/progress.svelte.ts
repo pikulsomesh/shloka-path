@@ -23,7 +23,7 @@ class Progress {
   /** Verses to recite from memory again. They are listed on the page for learning by heart, not counted in `due`. */
   dueVerses = $derived(dueVerses(this.saved.events, this.today).filter(lessonFor))
   streak = $derived(streak(this.saved.events, this.today))
-  readings = $derived(this.saved.events.filter((event) => event.kind === 'reading').length)
+  readings = $derived(this.saved.events.filter((event) => event.kind === 'reading' && event.text === 'vsn').length)
 
   #opening: Promise<void> | undefined
   #askedToKeep = false

@@ -23,6 +23,7 @@ const pages = [
   'names/avatars',
   'names/repeats',
   'names/others',
+  'vow',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
