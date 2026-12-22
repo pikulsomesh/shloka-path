@@ -39,6 +39,9 @@ const pages = [
   'offering',
   'offering/say',
   'vow',
+  'voice',
+  'voice/vsn-names-43',
+  'voice/vsn-names-43/file',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']

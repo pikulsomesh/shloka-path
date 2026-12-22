@@ -166,3 +166,7 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | There is one vow at a time: the newest. A part is saved by the verse it ends on | The same part read on two devices then counts once, and no Firestore rule changes |
 | 2026-12-22 | Making or stopping a vow does not count as practice for the streak. Reading a part does. "Full readings" still counts only the Vishnu Sahasranama | A plan is not practice, and other texts would make the number unclear |
 | 2026-12-22 | The intention of a vow is saved with the learner's own progress, so it is in their export and their own synced copy, and nowhere else | It is private, and it has to appear on their other device |
+| 2026-12-22 | A recorded voice takes the place of the computer voice wherever it has the verse, and the computer voice fills the rest | A parent can record a few verses and they are useful at once |
+| 2026-12-22 | The learner taps at the start of each line, both while recording and in a long recording. The plan asked for a tap at each verse | The player needs every line for pauses, learning by ear and the line on the screen. A tap is moved to the nearest breath |
+| 2026-12-22 | Recorded voices stay on the device, out of sync and out of the progress file. Each can be saved to a file of its own | They are other people's voices, and too large for the progress file |
+| 2026-12-22 | A long recording can be at most 30 minutes | It has to be opened whole to be cut, and phones have little memory for that |
