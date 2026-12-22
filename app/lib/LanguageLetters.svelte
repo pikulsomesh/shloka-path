@@ -17,8 +17,10 @@
     onscript: (script: Script) => void
     /** Off for a book that is not in Sanskrit and has letters of its own. */
     letters?: boolean
+    /** True while no language has been chosen, and the meanings come in that of the letters. */
+    follows?: boolean
   }
-  let { language, script, onlanguage, onscript, letters = true }: Props = $props()
+  let { language, script, onlanguage, onscript, letters = true, follows = false }: Props = $props()
 
   const allLanguages = Object.entries(languages) as [Language, (typeof languages)[Language]][]
   const allScripts = Object.entries(scripts) as [Script, (typeof scripts)[Script]][]
@@ -59,7 +61,13 @@
   </dl>
   <details bind:open={more}>
     <summary>Verses in other letters</summary>
-    <p id="{id}-letters">The verse sounds the same. Only the letters it is written in change.</p>
+    <p>
+      {#if follows}
+        The verse sounds the same. The meaning comes in the language of the letters. To keep it in English, tap English above.
+      {:else}
+        The verse sounds the same, and the meaning stays in the language you chose. Only the letters of the verse change.
+      {/if}
+    </p>
     <div class="tiles" role="group" aria-label="Letters of the verses">
       {#each allScripts as [code, { name, own, lang }] (code)}
         <button type="button" aria-pressed={code === script} lang={own ? lang : undefined} onclick={() => onscript(code)}>{own || t('English letters')}</button>

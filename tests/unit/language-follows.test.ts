@@ -27,8 +27,11 @@ test('a language that the reader chose stays, with its menus', () => {
   expect(settings.meanings).toBe('hi')
 })
 
-test('English chosen against the script stays, but English at the start does not hold the language back', () => {
+test('English stays once it is chosen, before the script or after it', () => {
   chooseLanguage('en')
+  chooseScript('odia')
+  expect(now()).toEqual(['odia', 'en', 'on'])
+  Object.assign(settings, readSettings(null))
   chooseScript('odia')
   expect(settings.meanings).toBe('or')
   chooseLanguage('en')

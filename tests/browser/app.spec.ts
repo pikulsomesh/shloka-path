@@ -99,11 +99,11 @@ test('"Aa" makes language and letters one choice, and shows what each of them ch
   await expect(page.locator('html')).toHaveAttribute('lang', 'or')
   await languages.getByRole('button', { name: 'English' }).click()
   await expect(verse).toHaveText('oṃ namo bhagavate vāsudevāya')
-  // English with Odia letters, whichever is chosen first.
+  // English with Odia letters. English was tapped, so it stays, and the panel says so.
   await expect(panel.getByRole('button', { name: 'English letters' })).toBeHidden()
   await panel.getByText('Verses in other letters').click()
+  await expect(panel).toContainText('the meaning stays in the language you chose')
   await panel.getByRole('group', { name: 'Letters of the verses' }).getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
-  await languages.getByRole('button', { name: 'English' }).click()
   await expect(verse).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
   await expect(meaning).toHaveText('I bow to the Lord, Vāsudeva.')
   const { violations } = await new AxeBuilder({ page }).include('dialog[open]').withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
@@ -113,6 +113,19 @@ test('"Aa" makes language and letters one choice, and shows what each of them ch
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-script', 'odia')
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+})
+
+test('letters bring the meaning in their language while none is chosen, the panel says so, and English brings it back', async ({ page }) => {
+  await page.goto('./#/credits')
+  await page.getByRole('banner').getByRole('button', { name: 'Language and letters' }).click()
+  const panel = page.locator('dialog[open]')
+  await panel.getByText('Verses in other letters').click()
+  await expect(panel).toContainText('To keep it in English, tap English above.')
+  await panel.getByRole('group', { name: 'Letters of the verses' }).getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await expect(panel.locator('dd').last()).toHaveText(/[\u0b00-\u0b7f]/)
+  await panel.getByRole('button', { name: 'English', exact: true }).click()
+  await expect(panel.locator('dd').last()).toHaveText('I bow to the Lord, Vāsudeva.')
+  await expect(panel.locator('dd').first()).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
 })
 
 test('the panel behind "Aa" shows all of its languages, however low the button stands', async ({ page }) => {

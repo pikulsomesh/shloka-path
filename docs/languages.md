@@ -8,7 +8,7 @@ English is the language of the app. A reader can put the menus, buttons, help an
 - A script that belongs to one language brings the meanings in that language, and leaves the menus as they are. Roman and Devanagari are used for all Sanskrit, so with them the meanings go back to English. This stops once the reader chooses another language, or chooses English beside such a script. The rule is in `app/lib/settings.svelte.ts`.
 - For Hindi and Odia there is a tick below it, **Menus and buttons too**, on at first.
 - Somebody who chose Hindi or Odia when the choice was only for meanings keeps English menus until they tick it.
-- "Aa" at the top of every page, and in the bar of every reading page, opens one panel for both choices (`app/lib/LanguageLetters.svelte`). Choosing a language also puts the verses in its letters, unless the reader has chosen other letters by hand (`scriptFrom` in the settings). If the browser asks for one of the other languages, its name stands beside "Aa" until a language is chosen.
+- "Aa" at the top of every page, and in the bar of every reading page, opens one panel for both choices (`app/lib/LanguageLetters.svelte`). Choosing a language also puts the verses in its letters, unless the reader has chosen other letters by hand (`scriptFrom` in the settings). Tapping English counts as choosing it, so the meaning then stays in English beside any letters. If the browser asks for one of the other languages, its name stands beside "Aa" until a language is chosen.
 - A label with no translation is shown in English.
 
 ## Links that set the language
