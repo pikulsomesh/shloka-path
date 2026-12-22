@@ -12,6 +12,13 @@ export interface DeviceGuide {
 const touch = 'Tap a word to see what it means and how it is divided. Tap a verse number to open that verse in large letters.'
 const keys = 'The right and left arrow keys go to the next and previous verse, and Space plays or pauses in Listen.'
 const window = 'The layout follows the width of the window. A narrow window beside another program gets the layout of a phone.'
+const tablet = [
+  'Held upright, the menu is at the bottom. Held sideways, it is at the left edge. Turning the tablet keeps your verse.',
+  'Tap a verse number to open that verse in large letters, with every word and its meaning beside it.',
+  'Tap a word to see what it means and how it is divided.',
+  'The full reading fills the width with larger letters, for a tablet on a stand.',
+]
+const tabletSound = 'In Listen, the Play button stays at the bottom edge, and the meanings are beside or below the verse.'
 const mediaKeys = 'The play, pause and skip keys on the keyboard or on headphones control the chanting. Another program that plays sound may take them.'
 const oneBrowser = 'Each browser keeps its own progress. The installed app shares it with the browser that installed it.'
 const appleSaving = [
@@ -37,8 +44,8 @@ export const guides: Record<Kind, DeviceGuide> = {
     name: 'Android tablet, such as Galaxy Tab',
     title: 'On an Android tablet',
     parts: [
-      { title: 'Reading', points: ['The layout follows the room there is, upright or sideways. Beside another app it becomes the layout of a phone.', touch, `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)}`] },
-      { title: 'Listening', points: ['Listen is made to go on with the screen off, with play and skip on the lock screen.', 'The full reading keeps the screen on.'] },
+      { title: 'Reading', points: [...tablet, 'Beside another app, a narrow window gets the layout of a phone.', `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)}`] },
+      { title: 'Listening', points: [tabletSound, 'Listen is made to go on with the screen off, with play and skip on the lock screen.', 'The full reading keeps the screen on.'] },
       { title: 'Keeping your progress', points: [oneBrowser, 'If you use both Chrome and Samsung Internet, choose one of them for practice, or turn on sync.'] },
       { title: 'If the app takes your tablet for a computer', points: ['Large tablets often ask for the desktop version of a website, and then look like a Linux computer. Choose Android tablet in Settings, under “This device”.'] },
     ],
@@ -57,8 +64,8 @@ export const guides: Record<Kind, DeviceGuide> = {
     title: 'On an iPad',
     parts: [
       { title: 'Keeping your progress', points: appleSaving },
-      { title: 'Reading', points: ['The layout follows the room there is, upright or sideways. In Split View it becomes the layout of a phone.', touch, `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)} Command and K opens search.`] },
-      { title: 'Listening', points: appleSound },
+      { title: 'Reading', points: [...tablet, 'In a split screen, a narrow window gets the layout of a phone.', `With a keyboard: ${keys.charAt(0).toLowerCase()}${keys.slice(1)} Command and K opens search.`] },
+      { title: 'Listening', points: [tabletSound, ...appleSound] },
     ],
   },
   windows: {

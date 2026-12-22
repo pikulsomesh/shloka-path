@@ -33,7 +33,10 @@ export const pauses: { value: PauseMode; label: string }[] = [
 
 const KEY = 'shloka-path.player'
 export const plain: PlayerOptions = { speed: 1, repeats: 1, pause: 'none', loop: false }
-const defaults: Preferences = { kind: 'whole', text: '', from: '', to: '', places: {}, meanings: false, list: '', lists: [], lesson: plain, ...plain }
+const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, ...plain }
+
+/** On a tablet or laptop the meanings have a place of their own, so they are shown until someone turns them off. */
+const hasRoom = () => typeof matchMedia === 'function' && matchMedia('(min-width: 46rem) and (min-height: 30rem)').matches
 
 /** Minutes. Zero is off. */
 export const sleepTimes = [0, 15, 30, 45, 60]
@@ -81,7 +84,7 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
     from: typeof saved.from === 'string' ? saved.from : '',
     to: typeof saved.to === 'string' ? saved.to : '',
     places: placesIn(saved.places),
-    meanings: saved.meanings === true,
+    meanings: typeof saved.meanings === 'boolean' ? saved.meanings : hasRoom(),
     list: typeof saved.list === 'string' ? saved.list : '',
     lists: listsIn(saved.lists),
     lesson: optionsIn(saved.lesson),

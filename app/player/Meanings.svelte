@@ -40,4 +40,8 @@
   dt { font: calc(1.15rem * var(--scale))/1.4 var(--verse); }
   [data-script='devanagari'] dt { font-family: var(--deva); }
   dd { margin: 0; color: var(--muted); }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
+    dl { columns: 2; column-gap: 2rem; }
+    dl div { break-inside: avoid; }
+  }
 </style>
