@@ -209,3 +209,32 @@ it('sends practice from while the first sync was running', async () => {
   await signedIn()
   expect(cloud.ids()).toEqual(['a', 'during'])
 })
+
+it('asks for a second tap when the browser blocks the window that follows loading', async () => {
+  start()
+  vi.resetModules()
+  const { syncing } = await import('../../../app/sync/sync.svelte')
+  const signIn = firebase.api.signIn
+  let blocked = true
+  firebase.api.signIn = async () => {
+    if (blocked) throw Object.assign(new Error(), { code: 'auth/popup-blocked' })
+    return signIn()
+  }
+  void syncing.connect()
+  await wait()
+  expect(syncing.state).toBe('ready')
+  expect(syncing.message).toContain('once more')
+  blocked = false
+  void syncing.connect()
+  await wait()
+  expect(syncing.state).toBe('on')
+  expect(syncing.signedIn).toBe(true)
+})
+
+it('shows someone as signed in while it is still finding out', async () => {
+  await signedIn()
+  vi.resetModules()
+  const { syncing } = await import('../../../app/sync/sync.svelte')
+  expect(syncing.state).toBe('off')
+  expect(syncing.signedIn).toBe(true)
+})

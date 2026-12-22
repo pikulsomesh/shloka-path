@@ -62,7 +62,7 @@ class JoinFailed extends Error {}
 /** Another tab signed out or changed account while this one was syncing. */
 class Switched extends Error {}
 
-const SIGNED_OUT = 'You were signed out. Your progress is still on this device.'
+const signedOut = () => t('You were signed out. Your progress is still on this device.')
 
 const cancelled = (error: unknown) =>
   ['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(codeOf(error))
@@ -75,6 +75,12 @@ class Sync {
   syncedAt = $state(0)
   message = $state('')
 
+  /** Signed in, or signed in last time and still finding out. */
+  get signedIn(): boolean {
+    return this.state === 'on' || this.state === 'deleting' || (this.#expected && (this.state === 'off' || this.state === 'loading'))
+  }
+
+  readonly #expected = remembered()?.signedIn ?? false
   #firebase: typeof Firebase | undefined
   #user: Firebase.User | undefined
   #running: Promise<void> | undefined
@@ -87,7 +93,19 @@ class Sync {
     if (syncEnabled && remembered()?.signedIn) void this.prepare()
   }
 
-  /** Loads the sign-in code first, because a phone only opens Google's window straight after a tap. */
+  /**
+   * One tap to Google's window. The sign-in code is loaded first, and a browser that no longer counts the window as
+   * coming from the tap refuses it. The learner then taps once more, with everything ready.
+   */
+  async connect(): Promise<void> {
+    if (this.#canSignIn()) return this.signIn()
+    await this.prepare()
+    if (this.#canSignIn()) await this.signIn(t('Tap “Sign in with Google” once more to open Google’s window.'))
+  }
+
+  #canSignIn = () => this.state === 'ready'
+
+  /** Loads the sign-in code, and finds out who signed in earlier. */
   async prepare(): Promise<void> {
     if (this.state !== 'off') return
     this.state = 'loading'
@@ -102,7 +120,10 @@ class Sync {
       document.addEventListener('visibilitychange', () => this.#soon(0))
       this.#watchReturn()
       setInterval(() => { if (document.visibilityState === 'visible') this.#soon(0) }, REGULARLY)
-      firebase.watchUser((user) => this.#restore(user))
+      await new Promise<void>((known) => firebase.watchUser((user) => {
+        this.#restore(user)
+        known()
+      }))
     } catch {
       this.state = 'off'
       this.message = progress.store
@@ -115,7 +136,7 @@ class Sync {
   /** The sign-in saved in this browser, or its end, including when it changed in another tab. */
   #restore(user: Firebase.User | null) {
     if (this.#user && user?.uid !== this.#user.uid && (this.state === 'on' || this.state === 'deleting')) {
-      return this.#stop(SIGNED_OUT)
+      return this.#stop(signedOut())
     }
     if (this.state !== 'loading') return
     const before = remembered()
@@ -127,18 +148,19 @@ class Sync {
       this.#soon(0)
     } else {
       this.state = 'ready'
-      if (before?.signedIn) this.message = SIGNED_OUT
+      if (before?.signedIn) this.message = signedOut()
     }
   }
 
   /** Google's window can be opened again at any time, because some phones never report that it was closed. */
-  async signIn(): Promise<void> {
+  async signIn(blocked?: string): Promise<void> {
     this.message = ''
     let user: Firebase.User
     try {
       user = await this.#firebase!.signIn()
     } catch (error) {
-      if (!cancelled(error)) this.message = explain(error)
+      if (blocked && codeOf(error) === 'auth/popup-blocked') this.message = blocked
+      else if (!cancelled(error)) this.message = explain(error)
       return
     }
     await this.#attempt(async () => {
@@ -308,7 +330,7 @@ class Sync {
       await this.#finished(user.uid, memory)
     } catch (error) {
       if (this.#user !== user) return
-      if (error instanceof Switched) return this.#stop(SIGNED_OUT)
+      if (error instanceof Switched) return this.#stop(signedOut())
       if (error instanceof AccountGone) {
         this.#stop(t('This account was deleted. Your progress is still on this device.'))
         await this.#firebase!.leave()
