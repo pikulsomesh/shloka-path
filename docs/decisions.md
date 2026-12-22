@@ -87,3 +87,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | When Ekadashi covers two sunrises, Smartas are given the second day if Dvadashi lasts to the third. Before, they were given the first | Every published list we found for other cities does so. 14 Dallas dates moved, the first in September 2027 |
 | 2026-12-22 | ISKCON's later day is named beside the Vaishnava one when the full or new moon day is long | ISKCON calendars move the fast and other Vaishnava ones do not |
 | 2026-12-22 | The calendar file holds 12 months, and only Dallas has a calendar to follow | Unwanted entries from a file must be deleted one by one, and a calendar to follow needs a file on the site for each city |
+| 2026-12-22 | Festival days follow the chosen city and can be saved as a calendar file, always with both traditions | Someone in Mumbai must not see Dallas days, and many families keep days from both |

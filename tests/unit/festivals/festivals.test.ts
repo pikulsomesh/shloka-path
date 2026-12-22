@@ -1,13 +1,16 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { about, readings } from '../../../app/festivals/about'
-import { allFestivals, festivalsNear, upcomingFestivals, whenFestival, writeObserved, type Festival, type FestivalId } from '../../../app/festivals/festivals'
+import { festivalsNear, upcomingFestivals, whenFestival, writeObserved, type Festival, type FestivalId } from '../../../app/festivals/festivals'
 import { findVerse } from '../../../app/lib/text'
 import { DALLAS, ekadashis } from '../../../app/almanac/calculate'
-import { festivals } from '../../../tools/festivals/calculate'
+import { festivals } from '../../../app/festivals/calculate'
 import { festivalsFile } from '../../../tools/festivals/write'
-import { dallasSmarta, houstonVaishnava, vaikuntha } from './published'
+import saved from '../../../content/festivals/dallas.json'
+import { festivalEvents } from '../../../app/festivals/events'
+import { cities2026, dallasSmarta, houstonVaishnava, vaikuntha } from './published'
 
+const allFestivals = saved as Festival[]
 const HOUSTON = { latitude: 29.7667, longitude: -95.3667, timeZone: 'America/Chicago' }
 
 /** The days of one festival in one year for a tradition. */
@@ -20,7 +23,7 @@ test('the saved days are what the calculation gives', () => {
 })
 
 test('Vaishnava days agree with the Houston temple for three years', () => {
-  const list = festivals(2025, 2027, HOUSTON)
+  const list = [...festivals(2025, 2027, HOUSTON)]
   for (const [id, day] of houstonVaishnava) expect(daysOf(list, id, day.slice(0, 4), 'vaishnava'), id).toEqual([day])
 })
 
@@ -84,4 +87,34 @@ test('Today speaks of a festival only from the day before to its last day', () =
   const near = (day: string) => festivalsNear(day, [split]).length
   expect(['2026-09-01', '2026-09-02', '2026-09-04', '2026-09-05'].map(near)).toEqual([0, 1, 1, 0])
   expect(upcomingFestivals('2026-09-05', [open, split])).toEqual([open])
+})
+
+test('Smarta days agree with a published calendar for cities in three other parts of the world', () => {
+  for (const { place, days } of cities2026) {
+    const list = [...festivals(2026, 2026, place)]
+    for (const [id, day] of days) {
+      const ours = daysOf(list, id, '2026', 'smarta')
+      expect(ours, `${id} in ${place.timeZone}`).toContain(day)
+      expect(ours, `${id} in ${place.timeZone}`).toHaveLength(1)
+    }
+  }
+})
+
+test('every festival is found from the far north to the far south', () => {
+  for (const latitude of [65.5, 0, -54.8]) {
+    const list = [...festivals(2026, 2028, { latitude, longitude: 25, timeZone: 'Europe/Helsinki' })]
+    expect(new Set(list.map(({ id }) => id)).size, String(latitude)).toBe(8)
+  }
+})
+
+test('calendar entries have lasting, separate ids and say when a day is not settled', () => {
+  const all = festivalEvents(allFestivals, 'Dallas')
+  expect(new Set(all.map(({ id }) => id)).size).toBe(all.length)
+  expect(festivalEvents([split], 'Dallas').map(({ id, date, title }) => [id, date, title])).toEqual([
+    ['festival-janmashtami-2026-smarta', '2026-09-03', 'Śrī Kṛṣṇa Janmāṣṭamī (Smarta)'],
+    ['festival-janmashtami-2026-vaishnava', '2026-09-04', 'Śrī Kṛṣṇa Janmāṣṭamī (Vaishnava)'],
+  ])
+  expect(festivalEvents([open], 'Dallas').map(({ title }) => title)).toEqual([
+    'Bhīṣma Aṣṭamī (Smarta, possible day)', 'Bhīṣma Aṣṭamī (Smarta, possible day)',
+  ])
 })

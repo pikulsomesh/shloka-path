@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 
 test('the festival list opens from Ekadashi, with the next one first', async ({ page }) => {
@@ -32,4 +33,30 @@ test('two festivals on one day share a card', async ({ page }) => {
   const card = page.getByRole('region', { name: 'Festival days' })
   await expect(card.getByRole('heading')).toHaveText(['Gītā Jayantī is today for Vaishnavas', 'Vaikuṇṭha Ekādaśī is today for Vaishnavas'])
   await expect(page.locator('main .filled')).toHaveCount(1)
+})
+
+test('festival days follow the chosen city', async ({ page }) => {
+  const mumbai = { name: 'Mumbai', latitude: 19.0728, longitude: 72.8826, timeZone: 'Asia/Kolkata' }
+  await page.addInitScript((city) => localStorage.setItem('shloka-path-city', city), JSON.stringify(mumbai))
+  // Dallas keeps the Smarta day on September 3. Mumbai keeps September 4.
+  await page.clock.setFixedTime(new Date(2026, 8, 4, 9))
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: 'Śrī Kṛṣṇa Janmāṣṭamī is today', exact: true })).toBeVisible({ timeout: 20_000 })
+  await page.goto('./#/festivals')
+  await expect(page.getByText('Dates for Mumbai.')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Śrī Kṛṣṇa Janmāṣṭamī' }).getByText('Fri, Sep 4, 2026', { exact: true })).toBeVisible()
+})
+
+test('the next year of festivals can be saved as a calendar file', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 11, 22, 9))
+  await page.goto('./#/festivals')
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Add these to my calendar' }).click()
+  const file = await download
+  expect(file.suggestedFilename()).toBe('festivals-dallas.ics')
+  const text = readFileSync(await file.path(), 'utf8')
+  // Seven festivals in 2027, three of them on two days.
+  expect(text.match(/BEGIN:VEVENT/g)).toHaveLength(10)
+  expect(text).toContain('DTSTART;VALUE=DATE:20270414')
+  await expect(page.getByText('Saved as festivals-dallas.ics')).toBeVisible()
 })
