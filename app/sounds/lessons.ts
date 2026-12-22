@@ -33,7 +33,7 @@ export interface Part {
   meetings?: MeetingRef[]
   /** Names with a change inside. */
   insides?: WordRef[]
-  /** A line whose beat can be played, with a button for the next verse. */
+  /** A line whose beat can be played, or tapped by the learner, with a button for the next verse. */
   beat?: true
 }
 
@@ -301,8 +301,9 @@ export const lessons: Lesson[] = [
         ],
       },
       {
-        title: 'See and hear it',
-        text: ['The notes only mark the beat. They are not a melody, and real chanting stretches and pauses more freely.'],
+        title: 'See it, hear it, tap it',
+        text: ['The notes only mark the beat. They are not a melody, and real chanting stretches and pauses more freely.',
+          'Then tap the verse yourself, and see where a heavy syllable was cut short.'],
         beat: true,
       },
       {
