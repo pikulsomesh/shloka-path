@@ -68,6 +68,11 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Three irregular joins are listed by name in `tools/sandhi.ts`: vartatedaṃ, śiroru and the pause before oṃ | A general rule for them would let real mistakes through |
 | 2026-12-21 | The commentary is a separate file that is loaded when somebody opens a name | It is about a quarter of the first download and few visits need it. It is still saved for use without a connection |
 | 2026-12-21 | Verses far from the screen are laid out only when they come near it, except in browsers without scroll anchoring | Long pages open and change view faster. Without anchoring, the text would jump when scrolling up |
+| 2026-12-21 | Search ignores accents and accepts regional spellings, such as bishnu, gyan, krushna and kesavan | Learners type names the way they say them at home. Exact spellings still come first, and all 1,000 names are tested |
+| 2026-12-21 | The menu has five entries: Today, Read, Listen, Practise, Ekadashi. It sits at the bottom on phones. Settings is at the top right, and other pages are linked from Settings | Six or more entries wrapped onto two lines on a phone |
+| 2026-12-21 | The full reading and Drive mode hide the menu | Nothing should compete with the text or the road |
+| 2026-12-21 | App wording says "verse" everywhere, and "the full reading" for reading the whole text aloud | The screens used different words for the same thing |
+| 2026-12-21 | Tapping "Finish the reading" is what ends a full reading, and "Close" keeps the place | It is the learner's own statement, like the self-ratings |
 | 2026-12-21 | Sync keeps one Firestore record per practice day, and two devices combine by taking every event from both | A device only fetches and sends the days that changed, which stays far inside the free plan |
 | 2026-12-21 | Sync uses the small "lite" Firestore library and syncs when the app opens, returns to view or reconnects, two seconds after a change, and every five minutes | Live updates would need a much larger library, and progress is already saved on the device |
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
@@ -79,6 +84,20 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The counting screen counts as the finger lands, and one count can be taken back | A thumb that slides a little would otherwise be missed, and nobody watches the screen during japa |
 | 2026-12-21 | Seven more Indian scripts are written from the Roman text by rule, following ordinary print in each. Tamil uses raised numbers for missing sounds | One stored text cannot disagree with itself, and learners read what they know from books. The rules and what is lost are in `docs/scripts.md` |
 | 2026-12-21 | The font of a script is downloaded and saved only when the script is chosen | Nobody needs more than one of the seven |
+| 2026-12-22 | Favourites and notes stay in the browser and in the exported file, and are left out of sync | Notes can be private in a way that practice history is not, and the published Firestore rules stay as they are |
+| 2026-12-22 | Importing a file never replaces a note. Where two notes on a verse differ, both are kept | Importing promises never to remove anything |
+| 2026-12-22 | A shared verse says what is unreviewed, who wrote the meanings, the licence and where it came from. The learner's own note is never in it | The picture travels without the app around it, and CC BY-SA 4.0 asks for credit |
+| 2026-12-22 | The picture to share is drawn on the device, always in day colours | Nothing about what someone reads is sent anywhere |
+| 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
+| 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
+| 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
+| 2026-12-21 | The Padma Purāṇa chapter is Uttara Khaṇḍa 40, the story of Saphalā Ekādaśī | It is about keeping Ekadashi, has 49 verses, and belongs to the next one, on 2 January 2027 |
+| 2026-12-21 | Its text comes from Sanskrit Wikisource, whose site states CC BY-SA 4.0. The page names no printed edition, so its wording has not been compared with a book | It was the source found with a clear licence. Two doubtful words are marked low |
+| 2026-12-21 | In that chapter, nasals inside a word follow the next sound (rājendra, not rājeṃdra) and kartt- is written kart-. Two words that the source runs together are printed apart, in verses 1 and 45. Other changes are recorded on the line | These are spelling habits of the printing and do not change the sound or the metre |
+| 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
+| 2026-12-22 | The Ekadashi guide gives customs side by side, each with its source, and never one rule for everyone | Families, teachers and temples differ, and the reader's own come first |
+| 2026-12-22 | The guide shows both Smarta and Vaishnava dates and times until the reader picks one | We do not know which tradition a reader follows |
+| 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
 | 2026-12-21 | The first Bhagavad Gītā chapters are 12 and 15, as two sections of one text, `gita` | They are short, with 20 verses each, and often recited whole. Other chapters can join later without changing any address |
 | 2026-12-21 | The Gītā meanings are written for this app and labelled as unchecked | The translations that came with the open Sanskrit belong to named modern authors. Shri Purohit Swami’s, from 1935, may still be protected in the US |
 | 2026-12-21 | The closing line of each Gītā chapter (iti śrīmadbhagavadgītāsu …) is left out for now | The open source does not have it, and no second source with a clear licence was found |
@@ -93,6 +112,9 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Its meanings are our own short ones | No translation with a clear licence was found |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
+| 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
+| 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
+| 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
 | 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
 | 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |

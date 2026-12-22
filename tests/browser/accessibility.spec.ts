@@ -1,7 +1,27 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'ekadashi-day', 'names', 'names/avatars', 'names/repeats', 'names/others', 'my-verses', 'saved', 'japa', 'japa/count', 'settings', 'status', 'credits']
+// One on each line, so that features built side by side can each add theirs.
+const pages = [
+  'today',
+  'read',
+  'help',
+  'ekadashi',
+  'ekadashi/read',
+  'verse/vsn-names-43',
+  'my-verses',
+  'japa',
+  'japa/count',
+  'saved',
+  'settings',
+  'status',
+  'credits',
+  'ekadashi-day',
+  'names',
+  'names/avatars',
+  'names/repeats',
+  'names/others',
+]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
 const cases = [

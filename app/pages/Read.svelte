@@ -2,9 +2,9 @@
   import { onMount, tick } from 'svelte'
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
-  import DisplayOptions from '../lib/DisplayOptions.svelte'
-  import { holdInView } from '../lib/scroll'
+  import DisplayButton from '../lib/DisplayButton.svelte'
   import { textPanels } from '../lib/plugins'
+  import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
@@ -30,8 +30,6 @@
   ]
 
   let bar = $state(0)
-  let displayOpen = $state(false)
-  let displayButton: HTMLButtonElement
   let waiting: ReturnType<typeof setTimeout> | undefined
 
   function noteScroll() {
@@ -49,7 +47,7 @@
   /** Keeps the same verse in place when a display choice changes the length of the lines. */
   let drawn = false
   $effect.pre(() => {
-    void [settings.size, settings.script, settings.longMarks, settings.marks]
+    void [settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!drawn) {
       drawn = true
       return
@@ -57,12 +55,6 @@
     const place = currentPlace(bar)
     tick().then(() => requestAnimationFrame(() => returnTo(place)))
   })
-
-  function closeOnEscape(event: KeyboardEvent) {
-    if (event.key !== 'Escape' || !displayOpen) return
-    displayOpen = false
-    displayButton.focus()
-  }
 
   onMount(() => {
     // An address with a verse opens there, unless the learner had already moved on from it.
@@ -84,7 +76,7 @@
   })
 </script>
 
-<svelte:window onscroll={noteScroll} onkeydown={closeOnEscape} />
+<svelte:window onscroll={noteScroll} />
 
 <h1>{text.title}</h1>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
@@ -100,13 +92,9 @@
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
       <ScriptButton />
-      <button bind:this={displayButton} type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
-        <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
-      </button>
+      <DisplayButton />
     </span>
   </div>
-  <!-- Over the text, so that the verse stays where it is when the choices open. -->
-  <div id="display" class="card" hidden={!displayOpen}><DisplayOptions /></div>
 </div>
 
 <div style:--bar="{bar}px">
@@ -132,7 +120,4 @@
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   .tools { display: flex; flex: none; }
   .tools :global(.script) { min-width: 2.25rem; }
-  .row button { flex: none; min-width: 2.25rem; padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); text-align: end; cursor: pointer; }
-  .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  #display { position: absolute; inset: 100% 0 auto; max-height: 65vh; margin: 0; padding: 0.25rem 1.25rem; overflow: auto; box-shadow: 0 0.75rem 2rem rgb(24 14 8 / 0.25); }
 </style>
