@@ -82,7 +82,7 @@
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The {LANGUAGES[book.language]} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. {index.state ?? `The ${LANGUAGES[book.language]} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.`}</p>
 
   {#each index.divisions as division (division.id)}
     <details open={division.id === (opened ?? last?.division.id) || index.divisions.length === 1}>

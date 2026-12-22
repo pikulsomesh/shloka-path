@@ -13,6 +13,8 @@ export interface BookInfo {
   licence: string
   /** Which edition or division of the book this follows, as far as the source says. */
   edition: string
+  /** What the reader gets now and what has been checked, where the usual sentence on the book's page does not fit. */
+  state?: string
   /** What is missing or damaged, in sentences for the reader. */
   gaps: string[]
   /** What a division is called, such as "Book" or "Part". */
