@@ -19,8 +19,8 @@ Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is
 
 ## Next
 
-- **This release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and for books 1 to 10 of the Odia Bhāgabata, a voice that chants on the device, and a quicker first visit.
-- **The release after that:** more chanting clips, and the rest of the Odia Bhāgabata's meanings.
+- **This release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and all thirteen books of the Odia Bhāgabata, a voice that chants on the device, and a quicker first visit.
+- **The release after that:** more chanting clips.
 - **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
 
 ## Unreviewed
