@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { openDialog } from '../lib/dialog'
   import Choice from '../lib/Choice.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
@@ -67,15 +68,10 @@
       message = t('This browser did not let the app copy.')
     }
   }
-
-  function open(dialog: HTMLDialogElement) {
-    dialog.showModal()
-    dialog.focus()
-  }
 </script>
 
 <dialog
-  {@attach open}
+  {@attach (dialog) => openDialog(dialog)}
   {onclose}
   tabindex="-1"
   onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}

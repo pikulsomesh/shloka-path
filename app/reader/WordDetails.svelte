@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
   import WordEntry from './WordEntry.svelte'
+  import { openDialog } from '../lib/dialog'
   import { reportLink } from '../lib/text'
   import WordSound from './WordSound.svelte'
   import { wordClips } from './words'
@@ -18,12 +19,6 @@
 
   const clips = $derived(verse?.lines[line] ? wordClips(verse.lines[line], words) : [])
 
-  function open(dialog: HTMLDialogElement) {
-    if (beside) dialog.show()
-    else dialog.showModal()
-    dialog.focus({ preventScroll: true }) // Otherwise the first link or button inside is highlighted.
-  }
-
   let dialog: HTMLDialogElement
 
   /** The browser only does this itself for a dialog over the page. */
@@ -38,7 +33,7 @@
 <dialog
   bind:this={dialog}
   class={{ beside }}
-  {@attach open}
+  {@attach (dialog) => openDialog(dialog, beside)}
   {onclose}
   tabindex="-1"
   onclick={(event) => !beside && event.target === event.currentTarget && event.currentTarget.close()}

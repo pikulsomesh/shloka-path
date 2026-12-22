@@ -50,7 +50,9 @@ test('a sitting goes on when the browser refuses the sound three times', async (
     HTMLMediaElement.prototype.play = function () {
       if (refused === 3) return play.call(this)
       refused++
+      // A slow phone can report one refusal twice.
       queueMicrotask(() => this.dispatchEvent(new Event('error')))
+      setTimeout(() => this.dispatchEvent(new Event('error')), 50)
       return Promise.reject(new DOMException('Refused', 'NotSupportedError'))
     }
   })
