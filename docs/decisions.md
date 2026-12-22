@@ -85,3 +85,7 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
 | 2026-12-21 | Seven more Indian scripts are written from the Roman text by rule, following ordinary print in each. Tamil uses raised numbers for missing sounds | One stored text cannot disagree with itself, and learners read what they know from books. The rules and what is lost are in `docs/scripts.md` |
 | 2026-12-21 | The font of a script is downloaded and saved only when the script is chosen | Nobody needs more than one of the seven |
+| 2026-12-22 | Favourites and notes stay in the browser and in the exported file, and are left out of sync | Notes can be private in a way that practice history is not, and the published Firestore rules stay as they are |
+| 2026-12-22 | Importing a file never replaces a note. Where two notes on a verse differ, both are kept | Importing promises never to remove anything |
+| 2026-12-22 | A shared verse says what is unreviewed, who wrote the meanings, the licence and where it came from. The learner's own note is never in it | The picture travels without the app around it, and CC BY-SA 4.0 asks for credit |
+| 2026-12-22 | The picture to share is drawn on the device, always in day colours | Nothing about what someone reads is sent anywhere |
