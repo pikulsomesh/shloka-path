@@ -47,12 +47,16 @@
 
   const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
 
+  function lineBelowBar(): number {
+    const first = page.querySelector('article')
+    return first ? parseFloat(getComputedStyle(first).scrollMarginTop) + 24 : 0
+  }
+
   /** The verse at the top of the screen, below the bar, or none before the first verse. A verse counts from less than one
       row below the bar, because a typeface that arrives late moves the lines by a few pixels. */
   function verseOnScreen(): string | null {
-    const all = articles()
-    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 24 : 0
-    return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
+    const line = lineBelowBar()
+    return articles().findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
   }
 
   function remember() {
@@ -63,14 +67,34 @@
 
   /** Where the reader has gone before the typefaces are here, and how far down the screen that verse stands. */
   let early: { verse: HTMLElement; top: number } | undefined
-  function noteEarly() {
-    const id = verseOnScreen()
-    const verse = id && document.getElementById(id)
-    early = verse ? { verse, top: verse.getBoundingClientRect().top } : undefined
+
+  /** How far down the page each verse stood at the last look, and how far the page was scrolled then. */
+  let stood: { verse: HTMLElement; top: number }[] = []
+  let scrolled = 0
+
+  /** Looks in every frame, after every scroll and at the arrival of every typeface. A typeface can arrive between a scroll
+      and the news of it, and by then another verse is on the screen than the one the reader went to. */
+  function look() {
+    if (ready || !page) return
+    const now = articles().map((verse) => ({ verse, top: verse.getBoundingClientRect().top + window.scrollY }))
+    if (window.scrollY !== scrolled) {
+      // A browser that keeps the verse in place by itself has scrolled for the new lines too, so there the new places count.
+      const anchored = getComputedStyle(document.documentElement).overflowAnchor === 'auto'
+      const line = window.scrollY + lineBelowBar()
+      const verse = (anchored ? now : stood).findLast(({ top }) => top <= line)
+      early = verse && { verse: verse.verse, top: verse.top - window.scrollY }
+    }
+    stood = now
+    scrolled = window.scrollY
+  }
+
+  function lookInEveryFrame() {
+    look()
+    if (!ready && page) requestAnimationFrame(lookInEveryFrame)
   }
 
   function onscroll() {
-    if (!ready) noteEarly()
+    look()
     if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
@@ -133,6 +157,8 @@
     const hands = new AbortController()
     for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
       window.addEventListener(type, () => (touched = true), { signal: hands.signal, passive: true })
+    lookInEveryFrame()
+    for (const face of document.fonts) face.loaded.then(look, () => {})
     document.fonts.ready.then(() =>
       requestAnimationFrame(async () => {
         hands.abort()
