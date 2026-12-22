@@ -3,6 +3,7 @@
   import InstallSteps from './InstallSteps.svelte'
   import Letters from './Letters.svelte'
   import Marks from './Marks.svelte'
+  import Scripts from './Scripts.svelte'
 
   /** Nothing, or the section to open at. */
   let { rest }: { rest: string[] } = $props()
@@ -10,6 +11,7 @@
   const sections = [
     { id: 'marks', title: 'Reading the marks' },
     { id: 'letters', title: 'Saying the letters' },
+    { id: 'scripts', title: 'Reading in other scripts' },
     { id: 'install', title: 'Putting it on your phone' },
     { id: 'unreviewed', title: 'What “unreviewed” means' },
   ]
@@ -41,6 +43,8 @@
       <Marks />
     {:else if id === 'letters'}
       <Letters />
+    {:else if id === 'scripts'}
+      <Scripts />
     {:else if id === 'install'}
       <InstallSteps />
     {:else}

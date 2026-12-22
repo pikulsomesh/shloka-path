@@ -147,5 +147,5 @@
   .view { margin-top: 1rem; }
   button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   ul { list-style: none; margin: 0.5rem 0; padding: 0; }
-  li a { display: block; padding: 0.5rem 0; font: 1.2rem/1.5 var(--verse), var(--deva); overflow-wrap: anywhere; }
+  li a { display: block; padding: 0.5rem 0; font: 1.2rem/1.5 var(--script), var(--verse), var(--deva); overflow-wrap: anywhere; }
 </style>

@@ -1,7 +1,8 @@
 <script lang="ts">
   import type { Line, Word } from '../../content/types'
+  import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
-  import { markLine, type Piece } from './marks'
+  import { markLine, soundsBefore, type Piece } from './marks'
 
   interface Props {
     line: Line
@@ -19,7 +20,7 @@
   let { line, view, metre, end, onpick, only, point }: Props = $props()
 
   const quarters = $derived.by(() => {
-    const all = markLine(line, view, metre, settings.script === 'devanagari')
+    const all = markLine(line, view, metre, settings.script)
     if (only === undefined) return all
     return all.map((pieces) => pieces.filter((piece) => piece.at === only)).filter((pieces) => pieces.length > 0)
   })
@@ -36,15 +37,15 @@
   }
 </script>
 
-{#snippet runs(piece: (typeof quarters)[number][number])}
+{#snippet runs(piece: Piece, q: number, p: number)}
   {#each piece.runs as run, i (i)}{#if run.gap}<span class="break">-</span><wbr />{:else if run.long || run.changed}<span
-        class={{ long: run.long, changed: run.changed }}>{show(run.roman)}</span
-      >{:else}{show(run.roman)}{/if}{/each}
+        class={{ long: run.long, changed: run.changed }}>{show(run.roman, soundsBefore(quarters, q, p, i))}</span
+      >{:else}{show(run.roman, soundsBefore(quarters, q, p, i))}{/if}{/each}
 {/snippet}
 
 <!-- On a phone each quarter starts a new row, where the reader can breathe. Rows that
   wrap inside a quarter are indented, so the two cannot be confused. -->
-<p class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }} data-script={settings.script} lang={settings.script === 'devanagari' ? 'sa' : 'sa-Latn'}>
+<p class={{ line: true, marked: settings.marks === 'on', pointing: point !== undefined }} data-script={settings.script} lang={scripts[settings.script].lang}>
   {#each quarters as pieces, q (q)}
     <span class={{ quarter: true, joined: pieces.at(-1)?.runs.at(-1)?.gap }}
       >{#each pieces as piece, i (i)}{i > 0 ? ' ' : ''}{#if onpick}<span
@@ -52,15 +53,15 @@
             role="button"
             tabindex="0"
             onclick={() => pick(piece.at)}
-            onkeydown={(event) => onkeydown(event, piece.at)}>{@render runs(piece)}</span
-          >{:else if piece.at === point}<strong>{@render runs(piece)}</strong>{:else}{@render runs(piece)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
+            onkeydown={(event) => onkeydown(event, piece.at)}>{@render runs(piece, q, i)}</span
+          >{:else if piece.at === point}<strong>{@render runs(piece, q, i)}</strong>{:else}{@render runs(piece, q, i)}{/if}{/each}{#if end && q === quarters.length - 1}<span class="danda" aria-hidden="true">&nbsp;{end}</span>{/if}</span
     >
   {/each}
 </p>
 
 <style>
-  .line { max-width: none; margin: 0 0 0.35em; font-family: var(--verse); font-size: calc(var(--line-size, 1.45rem) * var(--scale)); line-height: 1.75; }
-  .line[data-script='devanagari'] { font-family: var(--deva); line-height: 1.95; }
+  .line { max-width: none; overflow-wrap: break-word; margin: 0 0 0.35em; font-family: var(--script); font-size: calc(var(--line-size, 1.45rem) * var(--scale)); line-height: 1.75; }
+  .line:not([data-script='roman']) { line-height: 1.95; }
   .quarter { display: inline-block; max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
   .word { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
   .short { display: inline-block; min-width: 1.6rem; padding: 0; text-indent: 0; text-align: center; }
@@ -81,7 +82,7 @@
   .pointing strong { color: var(--ink); }
   .danda { color: var(--muted); font-family: var(--deva); }
   .marked .long { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-decoration-thickness: 0.05em; text-underline-offset: 0.22em; text-decoration-skip-ink: none; }
-  .marked[data-script='devanagari'] .long { text-underline-offset: 0.42em; }
+  .marked:not([data-script='roman']) .long { text-underline-offset: 0.42em; }
   .marked .changed { background: var(--mark-wash); color: var(--mark); border-radius: 0.2em; }
   @media (forced-colors: active) {
     .marked .changed { outline: 1px solid; }

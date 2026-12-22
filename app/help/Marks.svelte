@@ -57,7 +57,8 @@
   .views dt { color: var(--muted); font-size: 0.9rem; }
   .views .sanskrit { display: block; font-size: 1.45rem; line-height: 1.5; }
   .sanskrit, .inline { font-family: var(--verse); }
-  [data-script='devanagari'] :is(.views .sanskrit, .inline, .long, .changed), .danda { font-family: var(--deva); }
+  :is(.views .sanskrit, .inline, .long, .changed) { font-family: var(--script); }
+  .danda { font-family: var(--deva); }
   .marks > div { display: grid; grid-template-columns: 5rem 1fr; align-items: baseline; }
   .marks dt { font-size: 1.3rem; color: var(--mark); }
   .marks .long { color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent); text-underline-offset: 0.22em; }
