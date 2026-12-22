@@ -55,7 +55,7 @@ export function romanLine(devanagari: string): { roman: string; unknown: string[
 
 /** The closing words of a chapter, which name the book. They are prose, and nothing follows them. */
 const COLOPHON = /^(oṃ )?(tatsaditi|iti) (śrī|pādme|padma).*(purāṇ|khaṇḍ|saṃhit|skandh)/
-const SPEAKER = /(^|\s)\S*(uvāca|ūcuḥ|ūcatuḥ|ūcuśca)$/
+const SPEAKER = /(^|\s)\S*(uvāca|ovāca|ūcuḥ|ūcatuḥ|ūcuśca)$/
 
 export function convertPage(wiki: string): Converted {
   const problems: string[] = []
