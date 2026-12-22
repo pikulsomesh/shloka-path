@@ -23,6 +23,16 @@
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
 <p>
+  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is
+  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
+  yet.
+</p>
+<p>
+  The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across
+  five public copies, among them the Tirumala temple's worship book, V. Sadagopan's copy and
+  <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>. The English meanings were written for this app.
+</p>
+<p>
   The Padma Purāṇa chapter is from
   <a href="https://sa.wikisource.org/w/index.php?oldid=336363">Sanskrit Wikisource</a>, shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular, and added the

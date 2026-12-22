@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
-import { names, texts } from '../../app/lib/text'
+import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
 import { comparable, join, joinAll } from '../../tools/sandhi'
 
@@ -28,6 +28,29 @@ test('every verse has its own id, and the id starts with the text', () => {
 
 test('every text names its source and licence', () => {
   for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+test('each text numbers its own names from 1, and every numbered word finds its name there', () => {
+  for (const text of texts) {
+    const list = namesOf(text.id)
+    expect(list.map((name) => name.n), text.id).toEqual(list.map((_, i) => i + 1))
+    for (const verse of text.verses)
+      for (const word of verse.lines.flatMap((line) => line.words)) expect(nameOf(word), `${verse.id}: ${word.form}`).toBe(word.name ? list[word.name - 1] : undefined)
+    const used = text.verses.flatMap((verse) => verse.lines.flatMap((line) => line.words.flatMap((word) => word.name ?? [])))
+    if (text.id !== 'vsn') expect(used.toSorted((a, b) => a - b), text.id).toEqual(list.map((name) => name.n))
+  }
+})
+
+test('the Lalitā Sahasranāma has 183 verses in order and 1,000 names, each with a meaning', () => {
+  expect(verses.filter((verse) => verse.id.startsWith('lsn-names-')).map((verse) => verse.number)).toEqual(Array.from({ length: 183 }, (_, i) => i + 1))
+  const list = namesOf('lsn')
+  expect(list).toHaveLength(1000)
+  for (const { n, devanagari, roman, meaning } of list) {
+    expect(meaning, String(n)).toBeTruthy()
+    expect(toRoman(devanagari)).toBe(roman)
+  }
+  // The fifth and eighth hundreds end here in the 1985 edition of Bhāskararāya's commentary too.
+  expect([500, 800, 1000].map((n) => list[n - 1]!.roman)).toEqual(['māṃsaniṣṭhā', 'rasaśevadhiḥ', 'lalitāmbikā'])
 })
 
 const nameVerses = verses.filter((verse) => verse.id.startsWith('vsn-names-'))
@@ -78,15 +101,17 @@ test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllab
 test.for(lines)('$where: the parts join back into the printed line', ({ printed, words }) => {
   const changes: (string | undefined)[] = []
   let text = ''
-  let previous = ''
+  let before = ''
   for (const word of words) {
     const whole = joinAll(word.parts)
     expect(comparable(whole.text), word.form).toBe(comparable(word.form))
     expect(word.inside ?? [], word.form).toEqual(whole.changes)
-    const joined = text ? join(text, whole.text, previous) : { text: whole.text, change: null }
+    const usual = text ? join(text, whole.text, before) : { text: whole.text, change: null }
+    if (word.apart) expect(usual.change, `${word.form} is kept apart, but nothing would change`).not.toBeNull()
+    const joined = word.apart ? { text: text + whole.text, change: null } : usual
     changes.push(joined.change ?? undefined)
     text = joined.text
-    previous = whole.text
+    before = whole.text
   }
   expect(comparable(text)).toBe(comparable(printed))
   expect(words.map((word) => word.join)).toEqual(changes)
@@ -95,6 +120,10 @@ test.for(lines)('$where: the parts join back into the printed line', ({ printed,
 test.for(lines)('$where: every printed word leads to a word that explains it', ({ printed, words }) => {
   const covered = new Set(words.flatMap((word) => word.at))
   expect([...covered].sort((a, b) => a - b)).toEqual(printed.split(' ').map((_, i) => i))
+})
+
+test('words kept apart against the usual sound change say why', () => {
+  for (const { words, where } of lines) for (const word of words) if (word.apart) expect(word.note, `${where}: ${word.form}`).toBeTruthy()
 })
 
 test('uncertain splits say why', () => {

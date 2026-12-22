@@ -17,6 +17,10 @@ const pages = [
   'status',
   'credits',
   'ekadashi-day',
+  'names',
+  'names/avatars',
+  'names/repeats',
+  'names/others',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
