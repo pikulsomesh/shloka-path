@@ -11,6 +11,7 @@ To add a text, follow [the guide](../docs/adding-a-text.md). A job then writes t
 - `sources/` holds the open data that the texts are checked against. `vsn-readings.json` lists where the printed wording differs from it, and `docs/variants.md` is made from that list.
 - `texts/vsn/names.data.json` is written by `tools/import-source.mjs`. Do not edit it by hand.
 - `themes/vsn.json` groups the names by theme, for `app/names`. It is edited by hand. A `note` says why a name is there when its short meaning does not show it.
+- `about/<id>.json` is the page behind a text, for `app/about`: what the text says about itself, then what came later. Every statement needs a source.
 - `drafts/` holds the short form that `tools/draft-verses.ts` turns into the full format. After that the `.json` file is the one to edit.
 - The Lalitā Sahasranāma (`lsn`) is written from its drafts by `node tools/draft-names.ts lsn`: the verses, the names with their meanings, and `docs/variants-lsn.md`. Change the drafts, not the `.json` files, until a review file has been applied to them.
 
