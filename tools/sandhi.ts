@@ -51,7 +51,7 @@ const IRREGULAR = [
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
 ] as const
 /**
- * Pairs around the pause in the middle of a line of the Śiva Sahasranāma, where the metre needs both vowels. The value
+ * Pairs around the pause in the middle of a line, mostly of the Śiva Sahasranāma, where the metre needs both vowels. The value
  * is what a final aḥ turns into there.
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
@@ -70,6 +70,7 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'vṛddhaḥ ativṛddhaḥ': 'o',
   'karasthālī ūrdhvasaṃhananaḥ': '',
   'sūkṣmātmā amṛtaḥ': '',
+  'apekṣante indram': '',
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /(punaḥ|prātaḥ)$/
@@ -103,9 +104,11 @@ export function join(first: string, second: string, word = first): Join {
   for (const [one, two, joined, change] of IRREGULAR)
     if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
 
-  const apart = APART[`${word} ${second}`]
-  if (apart !== undefined)
+  for (const [pair, apart] of Object.entries(APART)) {
+    const [one, two] = pair.split(' ') as [string, string]
+    if (second !== two || (word !== one && !first.endsWith(one))) continue
     return { text: (apart ? a.slice(0, -2).join('') + apart : first) + second, change: 'the two vowels stay apart, because of the pause' }
+  }
 
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')

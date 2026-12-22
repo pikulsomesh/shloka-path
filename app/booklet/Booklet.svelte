@@ -1,17 +1,24 @@
 <script lang="ts">
+  import TextOptions from '../lib/TextOptions.svelte'
+  import { t } from '../lib/labels'
   import { tick } from 'svelte'
   import type { Meanings } from '../../content/types'
-  import { install } from '../help/install.svelte'
   import Choice from '../lib/Choice.svelte'
   import ScriptChoice from '../lib/ScriptChoice.svelte'
+  import { loadWords } from '../lib/late-words'
   import { meaningsOf } from '../lib/meanings'
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
   import { texts } from '../lib/text'
-  import MeaningChoice from '../meanings/MeaningChoice.svelte'
+  import LanguageChoice from '../meanings/LanguageChoice.svelte'
+  import { menuLanguage } from '../lib/language.svelte'
+  import { loadFailed, translationsOf } from '../meanings/translations.svelte'
+  import { copyOfText } from '../download/from-text'
+  import { fullSheet } from '../download/paper'
+  import SaveFile, { type Order } from '../download/SaveFile.svelte'
   import Pages, { type Reading, type Extra } from './Pages.svelte'
 
-  /** #/print/gita opens with that text chosen. */
+  /** #/download/gita opens with that text chosen, and so does the older address #/print/gita. */
   let { rest }: { rest: string[] } = $props()
 
   let chosen = $derived(texts.find(({ id }) => id === rest[0])?.id ?? texts[0]!.id)
@@ -27,7 +34,8 @@
   // Most verses keep their meaning in a file of its own, which is fetched only when it is wanted.
   let tries = $state(0)
   const none: Promise<Meanings> = Promise.resolve({ verses: {} })
-  const meanings = $derived((void tries, extra === 'none' ? none : meaningsOf(text.id)))
+  const everyMeaning = async (id: string) => (await loadWords(), meaningsOf(id))
+  const meanings = $derived((void tries, extra === 'none' ? none : everyMeaning(text.id)))
 
   const title = $derived(sections.length < text.sections.length ? `${text.title}: ${sections[0]!.title}` : text.title)
 
@@ -45,7 +53,7 @@
   let before = ''
   function name() {
     before ||= document.title
-    document.title = `${title} (${scripts[settings.script].name})`
+    document.title = `${title} (${t(scripts[settings.script].name)})`
   }
   function unname() {
     if (before) document.title = before
@@ -65,22 +73,30 @@
     window.print()
   }
 
+  /** Gathers what goes into a file. A meaning that is still on its way is waited for, so that none is left out unnoticed. */
+  async function order(): Promise<Order> {
+    const more = await meanings
+    if (extra !== 'none' && settings.meanings !== 'en')
+      for (let i = 0; i < 100 && !translationsOf(settings.meanings) && !loadFailed(); i++) await new Promise((later) => setTimeout(later, 100))
+    return { copy: copyOfText(text, sections, title, { reading, extra }, more), letters: Number(letters), paper: paper === 'small' ? 'a5' : fullSheet() }
+  }
+  const choices = $derived(JSON.stringify([text.id, part, reading, letters, extra, paper, settings.script, settings.second, settings.meanings, settings.longMarks, settings.marks, menuLanguage()]))
+
   const canPrint = 'print' in window
-  const isApple = ['iphone', 'ipad'].includes(install.device.system)
 </script>
 
 <svelte:head>{@html `<style>${pageStyle}</style>`}</svelte:head>
 <svelte:window onbeforeprint={name} onafterprint={unname} />
 
 <div class="choose">
-  <h1>Print or save as PDF</h1>
+  <h1>Download or print</h1>
   <p>The copy is made on your device. Paper cannot be corrected later, so every copy says what no person has checked yet.</p>
 
   <div class="choices">
     <label>
       Text
       <select bind:value={chosen}>
-        {#each texts as { id, title } (id)}<option value={id}>{title}</option>{/each}
+        <TextOptions />
       </select>
     </label>
     {#if text.sections.length > 1}
@@ -96,27 +112,18 @@
     <Choice label="Lines" bind:value={reading} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
     <Choice label="Letters on paper" bind:value={letters} options={[{ value: '14', label: 'Medium' }, { value: '18', label: 'Large' }, { value: '24', label: 'Huge' }]} />
     <Choice label="Meanings" bind:value={extra} options={[{ value: 'none', label: 'None' }, { value: 'verse', label: 'Each verse' }, { value: 'word', label: 'Each word' }]} />
-    {#if extra !== 'none'}<MeaningChoice />{/if}
+    {#if extra !== 'none'}<LanguageChoice />{/if}
     <Choice label="Page" bind:value={paper} options={[{ value: 'full', label: 'Full sheet' }, { value: 'small', label: 'Small (A5)' }]} />
   </div>
+  <SaveFile {order} {choices} />
   {#if paper === 'small'}
-    <p class="quiet">For a folded booklet, save the small pages as a PDF, then print that file with your printer’s “Booklet” setting.</p>
-  {/if}
-
-  {#if canPrint}
-    <button class="filled" type="button" disabled={working} onclick={print}>Print or save as PDF</button>
-    {#if isApple}
-      <p class="quiet">For a PDF, use the Share button in the print window and choose Save to Files. If no print window opens, open this page in Safari.</p>
-    {:else}
-      <p class="quiet">For a PDF, choose “Save as PDF” in the list of printers.</p>
-    {/if}
-  {:else}
-    <p>This browser cannot print. Open the page in Chrome or Safari.</p>
+    <p class="quiet">For a folded booklet, download the small pages as a PDF, then print that file with your printer’s “Booklet” setting.</p>
   {/if}
   {#await meanings catch}
     <p role="alert">The meanings could not be loaded, so some would be missing. <button class="again" type="button" onclick={() => tries++}>Try again</button></p>
   {/await}
-  <h2>What will be printed</h2>
+  {#if canPrint}<p><button class="progress-button" type="button" disabled={working} onclick={print}>Print</button></p>{/if}
+  <h2>What it will hold</h2>
 </div>
 
 {#await meanings}

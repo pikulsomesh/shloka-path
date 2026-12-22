@@ -11,9 +11,9 @@
 
 {#snippet list(parts: Part[])}
   {#each parts as { title, claims } (title)}
-    <h3>{title}</h3>
+    <h3 lang="en">{title}</h3>
     <ul>
-      {#each claims as claim (claim.text)}<li>{claim.text}<Sources from={claim.from} /></li>{/each}
+      {#each claims as claim (claim.text)}<li><span lang="en">{claim.text}</span><Sources from={claim.from} /></li>{/each}
     </ul>
   {/each}
 {/snippet}

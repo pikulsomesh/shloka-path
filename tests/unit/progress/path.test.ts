@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import type { Rating, SavedEvent, Step } from '../../../app/progress/format'
+import { practisedLast } from '../../../app/progress/verses'
 import { levels, nextLesson, nextStep, stepsDone, versesDone, verseOf, wordsOf, type PathVerse } from '../../../app/progress/path'
 
 const make = (section: string, count: number): PathVerse[] =>
@@ -62,4 +63,10 @@ test('words keep their key when a break changes', () => {
   const [changed] = wordsOf(verse('rathāṅga-pāṇi-rakṣobhyaḥ sarvapraha-raṇāyudhaḥ'))
   expect(changed!.map((word) => word.key)).toEqual(first!.map((word) => word.key))
   expect(verseOf(first![1]!.key)).toBe('vsn-names-107')
+})
+
+test('the text practised last is the one of the newest try, in whatever order the tries were saved', () => {
+  const at = (verse: string, time: number) => ({ ...tried(verse, 'hear'), at: time })
+  expect(practisedLast([])).toBe('vsn')
+  expect(practisedLast([at('madhurashtakam-1', 9), at('vsn-names-1', 5), at('a-verse-that-is-gone', 20)])).toBe('madhurashtakam')
 })

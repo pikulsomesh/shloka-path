@@ -1,6 +1,7 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
+  import { t } from '../lib/labels'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import '../progress/buttons.css'
@@ -39,7 +40,7 @@
 
 <Choice
   label="Move on by itself"
-  options={paces.map((pace) => ({ value: String(pace), label: pace === 0 ? 'Off' : `${pace} seconds` }))}
+  options={paces.map((pace) => ({ value: String(pace), label: pace === 0 ? t('Off') : t`${pace} seconds` }))}
   bind:value={() => String(offering.pace), (value) => offering.setPace(readPace(Number(value)))}
 />
 
@@ -61,7 +62,7 @@
     <summary>{uncertain.length} forms with a doubt or another choice</summary>
     <ul>
       {#each uncertain as { n, roman, note } (n)}
-        <li><a href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br />{note}</li>
+        <li><a href="#/name/{n}">Name {n}</a> <span class="sanskrit" lang={scripts[settings.script].lang}>{show(offeringLine(roman))}</span><br /><span lang="en">{note}</span></li>
       {/each}
     </ul>
   </details>

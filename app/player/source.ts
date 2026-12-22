@@ -3,6 +3,7 @@ import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
 import { voices, voiceSamples } from '../voice/voices.svelte'
 import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse, type Timings } from './catalog'
+import { t } from '../lib/labels'
 
 const opening = (printed: string) => {
   const words = printed.split(' ')
@@ -13,11 +14,11 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
   text.sections.flatMap((section) =>
     section.verses.map((verse) => ({
       id: verse.id,
-      label: verse.number ? `Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title),
+      get label() { return verse.number ? t`Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title) },
       number: verse.number,
-      text: { id: text.id, title: text.title },
+      text: { id: text.id, get title() { return text.title } },
       sectionId: section.id,
-      section: inText(text, section.title),
+      get section() { return inText(text, section.title) },
       quarter: METRES[verse.metre],
       lines: verse.lines,
       audioReview: verse.review.audio,

@@ -1,15 +1,28 @@
 export type Confidence = 'high' | 'medium' | 'low'
 export type Review = 'unreviewed' | 'approved'
 
+/** The shelf a text stands on. Their names are in app/lib/shelves.svelte.ts. */
+export type Kind = 'names' | 'scripture' | 'venkatesha' | 'hymns' | 'prayers'
+
+/** The language a text is written in. Another one also needs its name in app/lib/text-language.ts. */
+export type TextLanguage = 'sa' | 'or' | 'awa'
+
 /** content/texts/<id>/text.json */
 export interface TextInfo {
   id: string
   title: string
   /** Place in the list of texts, lowest first. */
   order: number
+  kind: Kind
+  language: TextLanguage
   source: string
   licence: string
+  /** True for a text whose divided words and meanings are fetched just after the app opens, so that it opens quickly. */
+  wordsLate?: true
 }
+
+/** What the texts with wordsLate open without, by verse. The lines begin with the speaker, if the verse has one. */
+export type LateWords = Record<string, Pick<Verse, 'meaning' | 'meaningSource'> & { lines: Pick<Line, 'words' | 'variants'>[] }>
 
 /**
  * Every other .json file in content/texts/<id>/, except names.data.json. Files are read in order of file name, so a

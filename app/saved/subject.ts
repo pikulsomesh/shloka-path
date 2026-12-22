@@ -2,11 +2,12 @@ import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
 import { settings, show } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
-import { findVerse, nameOf, namesOf, texts, verseTitle } from '../lib/text'
+import { findVerse, nameOf, namesOf, pageOfName, texts, verseTitle } from '../lib/text'
 import { languages } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
 import { markLine, soundsBefore } from '../reader/marks'
+import { t } from '../lib/labels'
 
 /** The public address of the app. A shared verse links to it, wherever it was shared from. */
 const APP = 'https://pikulsomesh.github.io/shloka-path/'
@@ -51,9 +52,7 @@ function findName(id: string): Subject | undefined {
   for (const verse of text.verses) {
     const word = verse.lines.flatMap(({ words }) => words).find((word) => nameOf(word) === about)
     if (!word) continue
-    // Only the names of the Viṣṇu Sahasranāma have pages of their own.
-    const href = textId === 'vsn' ? `#/name/${about.n}` : `#/read/${verse.id}/${about.n}`
-    return { id, verse, licence: text.licence, title: `${text.title}, name ${about.n}`, href, opening: word.form, name: { about, word } }
+    return { id, verse, licence: text.licence, title: t`${text.title}, name ${about.n}`, href: pageOfName(about), opening: word.form, name: { about, word } }
   }
 }
 
@@ -115,10 +114,13 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     const english = nameOf(word)?.meaning ?? word.meaning
     return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []
   }) : []
-  const translator = translated ? `. ${languages[settings.meanings].name} translation by ${OURS}, unreviewed` : ''
+  const translator = translated ? t`. ${t(languages[settings.meanings].name)} translation by ${OURS}, unreviewed` : ''
 
+  const by = [...new Set(sources)].join('; ')
   const breaksShown = verse.review.breaks === 'unreviewed' && breaks && (!name || !!parts)
-  const unchecked = [breaksShown && 'word breaks', meaning && (listed ? 'meanings' : 'meaning')].filter(Boolean).join(' and ')
+  const unchecked = !meaning ? (breaksShown ? t('Unreviewed: word breaks not checked by a person yet.') : '')
+    : breaksShown ? (listed ? t('Unreviewed: word breaks and meanings not checked by a person yet.') : t('Unreviewed: word breaks and meaning not checked by a person yet.'))
+    : listed ? t('Unreviewed: meanings not checked by a person yet.') : t('Unreviewed: meaning not checked by a person yet.')
 
   return {
     title,
@@ -136,8 +138,8 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     ...(parts && { parts }),
     ...(meaning && about && { meaning: about }),
     words: meaning ? list : [],
-    ...(unchecked && { unreviewed: `Unreviewed: ${unchecked} not checked by a person yet.` }),
-    ...(sources.length && { by: `${words.length > 1 && listed ? 'Meanings' : 'Meaning'} by ${[...new Set(sources)].join('; ')}${translator}` }),
+    ...(unchecked && { unreviewed: unchecked }),
+    ...(sources.length && { by: (words.length > 1 && listed ? t`Meanings by ${by}` : t`Meaning by ${by}`) + translator }),
     licence,
     link: APP + href,
   }
@@ -152,6 +154,6 @@ export function asText(share: Share): string {
     [...(share.speaker ? [share.speaker] : []), ...lines, ...(share.parts ? [share.parts] : [])].join('\n'),
     share.meaning ?? share.words.map(({ word, meaning }) => `${word}: ${meaning}`).join('\n'),
     share.unreviewed ?? '',
-    [share.link, ...(share.by ? [share.by] : []), `Licence: ${share.licence}. Sources: ${APP}#/credits`].join('\n'),
+    [share.link, ...(share.by ? [share.by] : []), t`Licence: ${share.licence}. Sources: ${`${APP}#/credits`}`].join('\n'),
   ].filter(Boolean).join('\n\n')
 }
