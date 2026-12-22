@@ -54,7 +54,7 @@
   {/if}
   {#if word.inside || word.join}
     <ul>
-      {#each word.inside ?? [] as change (change)}<li>Inside the word: <span lang="en">{change}</span></li>{/each}
+      {#each new Set(word.inside) as change (change)}<li>Inside the word: <span lang="en">{change}</span></li>{/each}
       {#if word.join}<li>With the word before it: <span lang="en">{word.join}</span></li>{/if}
     </ul>
   {/if}
