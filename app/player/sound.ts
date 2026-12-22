@@ -7,7 +7,8 @@ export const SAMPLE_RATE = 24000
 export type PauseMode = 'none' | 'half' | 'shloka' | 'ear'
 
 export interface Cue {
-  kind: 'line' | 'turn' | 'gap'
+  /** "meaning" is silence that can be repeated for as long as the meaning is being read. */
+  kind: 'line' | 'turn' | 'gap' | 'meaning'
   /** Index in the verse's lines. A turn after several lines has none. One line can have several cues. */
   line?: number
   /** Which half of the line this is, when only half is sung or said. */
@@ -27,6 +28,8 @@ const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
 const SHORTEST_TRACK = 6
+/** Silence at the end of a verse that a spoken meaning is laid over. */
+const MEANING_ROOM = 4
 
 /** One line to lay out. The cut is where its second half begins, and that half's first word. */
 export interface SungLine {
@@ -44,7 +47,7 @@ export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
  * then the whole line is said, and then all the lines so far together. A line that cannot be halved is itself said twice.
  * The verse is a single track, so that the phone never has a silent moment in which to stop the app.
  */
-export function layOut(lines: SungLine[], pause: PauseMode): Cue[] {
+export function layOut(lines: SungLine[], pause: PauseMode, meaning = false): Cue[] {
   const cues: Cue[] = []
   let at = 0
   const add = (kind: Cue['kind'], seconds: number, line?: number, more: Partial<Cue> = {}) => {
@@ -86,6 +89,7 @@ export function layOut(lines: SungLine[], pause: PauseMode): Cue[] {
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
   add('gap', Math.max(VERSE_GAP, SHORTEST_TRACK - at))
+  if (meaning) add('meaning', MEANING_ROOM)
   return cues
 }
 
@@ -236,7 +240,7 @@ export interface Track {
   spans?: Span[]
 }
 
-async function render(item: PlayerItem, pause: PauseMode): Promise<{ samples: Float32Array; cues: Cue[] }> {
+async function render(item: PlayerItem, pause: PauseMode, meaning: boolean): Promise<{ samples: Float32Array; cues: Cue[] }> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
     item.lines.map(({ line, words, half }, index) => {
@@ -245,6 +249,7 @@ async function render(item: PlayerItem, pause: PauseMode): Promise<{ samples: Fl
       return { line, words, cut, seconds: sound.length / SAMPLE_RATE }
     }),
     pause,
+    meaning,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
   // By line and not by position, because learning by ear plays a line more than once.
@@ -260,8 +265,8 @@ async function render(item: PlayerItem, pause: PauseMode): Promise<{ samples: Fl
 }
 
 /** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
-export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
-  const { samples, cues } = await render(item, pause)
+export async function makeTrack(item: PlayerItem, pause: PauseMode, meaning = false): Promise<Track> {
+  const { samples, cues } = await render(item, pause, meaning)
   return { url: URL.createObjectURL(wavOf([toPcm(samples)])), cues }
 }
 
@@ -287,7 +292,7 @@ export function joinVerses(verses: { index: number; length: number; cues: Cue[] 
 }
 
 /** Makes one track from several verses, leaving out those that cannot be loaded. It fails when none can. */
-export async function makeLongTrack(items: PlayerItem[], pause: PauseMode): Promise<Track> {
+export async function makeLongTrack(items: PlayerItem[], pause: PauseMode, meaning = false): Promise<Track> {
   const made: { index: number; length: number; cues: Cue[]; pcm: Int16Array<ArrayBuffer> }[] = []
   let next = 0
   let failed = 0
@@ -296,7 +301,7 @@ export async function makeLongTrack(items: PlayerItem[], pause: PauseMode): Prom
     while (next < items.length && !(failed >= HOPELESS && made.length === 0)) {
       const index = next++
       try {
-        const { samples, cues } = await render(items[index]!, pause)
+        const { samples, cues } = await render(items[index]!, pause, meaning)
         made.push({ index, length: samples.length, cues, pcm: toPcm(samples) })
       } catch (error) {
         failed++

@@ -305,3 +305,53 @@ test('a drone sounds under the chanting only when it is asked for, and stops wit
   await expect(page.getByText(/with a soft drone/)).toBeVisible()
   expect(await sounding()).toBe(0)
 })
+
+test('the meaning is read after each verse only when it is asked for, and then the next verse follows', async ({ page }) => {
+  await page.addInitScript(() => {
+    const said: string[] = []
+    class Utterance {
+      volume = 1
+      lang = ''
+      onstart?: () => void
+      onend?: () => void
+      constructor(public text: string) {}
+    }
+    const speech = {
+      getVoices: () => [{ lang: 'en-IN', default: true, localService: true }],
+      cancel: () => {},
+      speak: (words: Utterance) => {
+        if (words.volume) said.push(words.text)
+        setTimeout(() => words.onstart?.(), 20)
+        setTimeout(() => words.onend?.(), 200)
+      },
+    }
+    Object.defineProperty(window, 'speechSynthesis', { value: speech })
+    Object.assign(window, { SpeechSynthesisUtterance: Utterance, said })
+  })
+  const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said)
+  await hurry(page)
+  await chooseTen(page)
+  const tick = page.getByRole('checkbox', { name: 'Read the meaning aloud after each verse' })
+  await expect(tick).not.toBeChecked()
+  await tick.check()
+  await expect(page.getByText('On a phone or tablet this voice stops when the screen is off.')).toBeVisible()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('3 of 10', { timeout: 30_000 })
+  const heard = await said()
+  expect(heard.length).toBeGreaterThanOrEqual(2)
+  expect(heard.join(' ')).toMatch(/[a-z]{3}.*\./)
+  await tick.uncheck()
+  const before = (await said()).length
+  await expect(place(page)).toHaveText('5 of 10', { timeout: 30_000 })
+  expect(await said()).toHaveLength(before)
+})
+
+test('says so when the device has no voice for the chosen language', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or' }))
+    Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [{ lang: 'en-US', default: true, localService: true }], cancel: () => {}, speak: () => {} } })
+  })
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await expect(page.getByText('This device has no voice for ଓଡ଼ିଆ')).toBeVisible()
+})

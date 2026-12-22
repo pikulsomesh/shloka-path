@@ -11,6 +11,7 @@
   import EarTick from './EarTick.svelte'
   import ListEditor from './ListEditor.svelte'
   import Meanings from './Meanings.svelte'
+  import SpokenTick from './SpokenTick.svelte'
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
   import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
@@ -235,6 +236,7 @@
             <input type="checkbox" checked={how.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
             Start again after the last verse
           </label>
+          <SpokenTick spoken={choices.spoken} onchange={(spoken) => session.speakMeanings(spoken)} />
           <div>
             <label class="tick">
               <input type="checkbox" checked={choices.drone} aria-describedby="drone-about" onchange={(event) => session.useDrone(event.currentTarget.checked)} />

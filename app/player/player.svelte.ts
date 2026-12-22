@@ -20,6 +20,12 @@ interface Upcoming {
   /** Index of the last verse that was asked for. */
   last: number
   pause: PauseMode
+  meaning: boolean
+}
+
+/** Reads the meaning of a verse, then calls done. What it returns stops the reading. */
+export interface MeaningTeller {
+  tell: (verse: string, done: () => void) => () => void
 }
 
 /** Stop when this many verses in a row cannot be loaded. */
@@ -62,6 +68,10 @@ export class Player {
 
   /** Something that sounds along with the chanting. */
   private company: { sound: (on: boolean) => void } | undefined
+  /** Reads the meaning after each verse. */
+  private teller: MeaningTeller | undefined
+  /** Stops the voice that is reading. Missing when none is. */
+  private hush: (() => void) | undefined
   private audio: HTMLAudioElement
   private silence: string | undefined
   private tracks = new Map<number, Upcoming>()
@@ -84,13 +94,13 @@ export class Player {
 
   constructor(
     audio: HTMLAudioElement = new Audio(),
-    private make: (item: PlayerItem, pause: PauseMode) => Promise<Track> = makeTrack,
-    private makeLong: (items: PlayerItem[], pause: PauseMode) => Promise<Track> = makeLongTrack,
+    private make: (item: PlayerItem, pause: PauseMode, meaning: boolean) => Promise<Track> = makeTrack,
+    private makeLong: (items: PlayerItem[], pause: PauseMode, meaning: boolean) => Promise<Track> = makeLongTrack,
     private long: () => boolean = onApple,
   ) {
     this.audio = audio
     audio.preload = 'auto'
-    audio.addEventListener('ended', () => this.ended())
+    audio.addEventListener('ended', () => (this.hush ? this.holdSilence() : this.ended()))
     audio.addEventListener('timeupdate', () => this.follow())
     audio.addEventListener('error', () => this.refused())
     // A phone call, unplugged headphones or a car's own buttons can start and stop the element directly.
@@ -200,15 +210,50 @@ export class Player {
     const pauseChanged = options.pause !== this.options.pause
     this.options = options
     this.setSpeed()
-    if (pauseChanged && this.active) {
-      this.clearTracks()
-      this.stale = this.current?.spans !== undefined
-      if (!this.loading) this.prepareAhead()
-    }
+    if (pauseChanged) this.renewTracks()
+  }
+
+  /** Has the meaning read after each verse, or no longer. It begins with the next verse. */
+  readMeanings(teller: MeaningTeller | undefined): void {
+    if (teller === this.teller) return
+    this.teller = teller
+    this.quiet()
+    this.renewTracks()
+  }
+
+  /** The verses after this one are laid out in another way now. */
+  private renewTracks(): void {
+    if (!this.active) return
+    this.clearTracks()
+    this.stale = this.current?.spans !== undefined
+    if (!this.loading) this.prepareAhead()
+  }
+
+  private quiet(): void {
+    this.hush?.()
+    this.hush = undefined
+  }
+
+  /** Reads the meaning after the last hearing of a verse. The sound goes round in silence until it has been read. */
+  private readMeaning(): void {
+    if (this.round < this.options.repeats || !this.teller) return this.ended()
+    const { request } = this
+    this.hush = this.teller.tell(this.item!.verse.id, () => {
+      this.hush = undefined
+      if (request === this.request && this.state === 'playing') this.ended()
+    })
+  }
+
+  private holdSilence(): void {
+    const cue = cueAt(this.current?.cues ?? [], this.before)
+    if (cue?.kind !== 'meaning') return this.ended()
+    this.moveTo(cue.start)
+    this.playElement()
   }
 
   private open(index: number): void {
     const request = ++this.request
+    this.quiet()
     this.index = index
     this.round = 1
     this.startAt = undefined
@@ -238,11 +283,11 @@ export class Player {
     )
   }
 
-  private begin(track: Track, { last, pause }: Upcoming): void {
+  private begin(track: Track, { last, pause, meaning }: Upcoming): void {
     this.failures = 0
     this.refusals = 0
     this.loading = false
-    this.stale = track.spans !== undefined && pause !== this.options.pause
+    this.stale = track.spans !== undefined && (pause !== this.options.pause || meaning !== !!this.teller)
     this.last = last
     // A long track is left before its end. If the phone was too slow for that, it starts over instead of ending.
     this.audio.loop = track.spans !== undefined
@@ -389,8 +434,17 @@ export class Player {
     // Without a playable sound its time says nothing about the verse.
     if (this.current.spans && (this.audio.error || this.audio.readyState === 0)) return
     const time = this.audio.currentTime
+    if (this.hush) {
+      const room = cueAt(this.current.cues, this.before)!
+      if (time < room.start || time >= room.end - 1) this.holdSilence()
+      else this.before = time
+      return
+    }
     if (this.keepPlace(time)) return
-    this.show(cueAt(this.current.cues, time), time)
+    this.before = time
+    const cue = cueAt(this.current.cues, time)
+    this.show(cue, time)
+    if (cue?.kind === 'meaning' && this.state === 'playing') this.readMeaning()
   }
 
   private show(cue: Cue | undefined, time = 0): void {
@@ -404,6 +458,7 @@ export class Player {
     const { startAt } = this
     this.startAt = undefined
     if (!startAt) return
+    this.quiet()
     const { start: from, end: to } = this.span ?? { start: 0, end: Infinity }
     const sung = track.cues.filter(({ kind, line, start }) => kind === 'line' && line === startAt.line && start >= from && start < to)
     // Learning by ear also sings half a line, which may not hold this word.
@@ -437,15 +492,17 @@ export class Player {
       if (first === index || holds) return known
     }
     const last = this.long() ? this.lastTogether(index) : index
-    const promise = this.long() ? this.makeSeveral(index, last) : this.make(this.items[index]!, this.options.pause)
-    const made: Upcoming = { promise, last, pause: this.options.pause }
+    const { pause } = this.options
+    const meaning = !!this.teller
+    const promise = this.long() ? this.makeSeveral(index, last) : this.make(this.items[index]!, pause, meaning)
+    const made: Upcoming = { promise, last, pause, meaning }
     made.promise.then((track) => (made.track = track), () => {})
     this.tracks.set(index, made)
     return made
   }
 
   private async makeSeveral(first: number, last: number): Promise<Track> {
-    const track = await this.makeLong(this.items.slice(first, last + 1), this.options.pause)
+    const track = await this.makeLong(this.items.slice(first, last + 1), this.options.pause, !!this.teller)
     return { ...track, spans: track.spans?.map((span) => ({ ...span, index: span.index + first })) }
   }
 
@@ -511,6 +568,8 @@ export class Player {
   private setState(state: PlayerState): void {
     if ((state === 'playing') !== (this.state === 'playing')) this.company?.sound(state === 'playing')
     this.state = state
+    // A voice that was stopped starts the meaning again, because not every device can go on from the middle.
+    if (state !== 'playing') this.quiet()
     this.watch()
     if (!('mediaSession' in navigator)) return
     navigator.mediaSession.playbackState = state === 'playing' ? 'playing' : state === 'paused' ? 'paused' : 'none'
