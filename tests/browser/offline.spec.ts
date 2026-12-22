@@ -61,6 +61,7 @@ test('every page opens without a connection', async ({ page, context }) => {
 })
 
 test('the whole text can be read without a connection', async ({ page, context }) => {
+  test.setTimeout(90_000) // It opens every verse of every text, one after another.
   const verses: Verse[] = readdirSync('content/texts', { recursive: true, encoding: 'utf8' })
     .filter((file) => file.endsWith('.json'))
     .flatMap((file) => (JSON.parse(readFileSync(join('content/texts', file), 'utf8')) as Partial<Part>).verses ?? [])
