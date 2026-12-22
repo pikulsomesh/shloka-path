@@ -153,6 +153,7 @@
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   /* The outer screen of a folding phone. */
   @media (max-width: 21.5rem) {
+    .row { margin: 0 -0.5rem; }
     .row :global(.options span) { padding: 0 0.2rem; font-size: 0.7rem; }
     .tools :global(button) { min-width: 2rem; }
   }

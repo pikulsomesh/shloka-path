@@ -70,7 +70,8 @@
     if (!ready || window.innerWidth === width) return
     width = window.innerWidth
     const verse = window.scrollY > 0 && savedPlace()
-    if (verse) document.getElementById(verse)?.scrollIntoView()
+    const article = verse && document.getElementById(verse)
+    if (article) void holdInView(article)
   }
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */

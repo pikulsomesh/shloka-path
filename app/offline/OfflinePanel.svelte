@@ -8,6 +8,7 @@
   const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
   const clips = Object.values(lists)[0]?.clips ?? []
 
+  const NOT_SAVED = 'The app and its text are not saved yet. Stay connected for a moment, or reload the page.'
   let app = $state<'checking' | 'saved' | 'not-saved' | 'unsupported'>('checking')
   let kept = $state<Kept>()
   let refused = $state(false)
@@ -110,16 +111,18 @@
 
 <section aria-labelledby="offline-title">
   <h2 id="offline-title">Offline use</h2>
-  <p class="app">
-    {#if app === 'saved'}
-      The app and its text are saved on this device. They open without a connection.
-    {:else if app === 'not-saved'}
-      The app and its text are not saved yet. Stay connected for a moment, or reload the page.
-    {:else if app === 'unsupported'}
-      This browser cannot save the app. You need a connection to use it here.
-    {:else}
-      Checking what is saved…
-    {/if}
+  <p class="app" data-longest={NOT_SAVED}>
+    <span>
+      {#if app === 'saved'}
+        The app and its text are saved on this device. They open without a connection.
+      {:else if app === 'not-saved'}
+        {NOT_SAVED}
+      {:else if app === 'unsupported'}
+        This browser cannot save the app. You need a connection to use it here.
+      {:else}
+        Checking what is saved…
+      {/if}
+    </span>
   </p>
 
   <h3>Audio</h3>
@@ -180,6 +183,9 @@
   }
   progress { display: block; width: 100%; max-width: 40rem; accent-color: var(--accent); }
   [role='status']:empty { margin: 0; }
-  .app { min-height: 3.4em; } /* Room for two rows, so that what is below stays in place when the answer comes. */
+  /* The longest answer is there from the start, unseen, so that what is below stays in place when the answer comes. */
+  .app { display: grid; }
+  .app span, .app::after { grid-area: 1 / 1; }
+  .app::after { content: attr(data-longest); content: attr(data-longest) / ''; visibility: hidden; }
   .note { color: var(--muted); }
 </style>
