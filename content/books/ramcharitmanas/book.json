@@ -1,0 +1,502 @@
+{
+  "id": "ramcharitmanas",
+  "title": "Rāmcharitmānas",
+  "about": "The story of Rāma by Tulsīdās, all seven books, in Awadhi",
+  "order": 31,
+  "language": "awa",
+  "script": "devanagari",
+  "source": "The open collection DharmicData by Bhavy Khatri, taken from the Ramcharitmanas site of IIT Kanpur. The last section of each of the books 2 to 7, which it lacks, comes from the open package hindu-devotional-texts 0.8.0. That package also has the English meanings",
+  "licence": "The poem is old and free to use. DharmicData: Open Database License (ODbL) 1.0, which also covers this copy of the text. hindu-devotional-texts: MIT",
+  "edition": "The sources do not name the printed edition. The dohas are numbered as in the copies commonly read today: 361, 326, 46, 30, 60, 121 and 130 in the seven books.",
+  "gaps": [
+    "The closing verses of three sections are missing: Ayodhyā 326, Araṇya 46 and Laṅkā 121. Neither open copy has them.",
+    "The two Sanskrit verses at the very end of the poem are misspelled in the source.",
+    "Clear slips of typing were corrected, such as मुददित for मुदित. Two lines seem to lack a word: Bāl 206, “जहँ जप जग्य मुनि करही”, and Sundar 32, “सुनु सुत उरिन मैं नाहीं”."
+  ],
+  "state": "The language is Awadhi, not Sanskrit. The opening verses of each book and two hymns are in Sanskrit, and each is marked. The English meanings are drafts from an open package, and nobody has reviewed them. Each one covers the lines above it, back to the meaning before.",
+  "divisions": [
+    {
+      "id": "bala",
+      "title": "Bāl Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-50",
+          "name": "Dohas 41 to 50"
+        },
+        {
+          "id": "51-60",
+          "name": "Dohas 51 to 60"
+        },
+        {
+          "id": "61-70",
+          "name": "Dohas 61 to 70"
+        },
+        {
+          "id": "71-80",
+          "name": "Dohas 71 to 80"
+        },
+        {
+          "id": "81-90",
+          "name": "Dohas 81 to 90"
+        },
+        {
+          "id": "91-100",
+          "name": "Dohas 91 to 100"
+        },
+        {
+          "id": "101-110",
+          "name": "Dohas 101 to 110"
+        },
+        {
+          "id": "111-120",
+          "name": "Dohas 111 to 120"
+        },
+        {
+          "id": "121-130",
+          "name": "Dohas 121 to 130"
+        },
+        {
+          "id": "131-140",
+          "name": "Dohas 131 to 140"
+        },
+        {
+          "id": "141-150",
+          "name": "Dohas 141 to 150"
+        },
+        {
+          "id": "151-160",
+          "name": "Dohas 151 to 160"
+        },
+        {
+          "id": "161-170",
+          "name": "Dohas 161 to 170"
+        },
+        {
+          "id": "171-180",
+          "name": "Dohas 171 to 180"
+        },
+        {
+          "id": "181-190",
+          "name": "Dohas 181 to 190"
+        },
+        {
+          "id": "191-200",
+          "name": "Dohas 191 to 200"
+        },
+        {
+          "id": "201-210",
+          "name": "Dohas 201 to 210"
+        },
+        {
+          "id": "211-220",
+          "name": "Dohas 211 to 220"
+        },
+        {
+          "id": "221-230",
+          "name": "Dohas 221 to 230"
+        },
+        {
+          "id": "231-240",
+          "name": "Dohas 231 to 240"
+        },
+        {
+          "id": "241-250",
+          "name": "Dohas 241 to 250"
+        },
+        {
+          "id": "251-260",
+          "name": "Dohas 251 to 260"
+        },
+        {
+          "id": "261-270",
+          "name": "Dohas 261 to 270"
+        },
+        {
+          "id": "271-280",
+          "name": "Dohas 271 to 280"
+        },
+        {
+          "id": "281-290",
+          "name": "Dohas 281 to 290"
+        },
+        {
+          "id": "291-300",
+          "name": "Dohas 291 to 300"
+        },
+        {
+          "id": "301-310",
+          "name": "Dohas 301 to 310"
+        },
+        {
+          "id": "311-320",
+          "name": "Dohas 311 to 320"
+        },
+        {
+          "id": "321-330",
+          "name": "Dohas 321 to 330"
+        },
+        {
+          "id": "331-340",
+          "name": "Dohas 331 to 340"
+        },
+        {
+          "id": "341-350",
+          "name": "Dohas 341 to 350"
+        },
+        {
+          "id": "351-361",
+          "name": "Dohas 351 to 361"
+        }
+      ]
+    },
+    {
+      "id": "ayodhya",
+      "title": "Ayodhyā Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-50",
+          "name": "Dohas 41 to 50"
+        },
+        {
+          "id": "51-60",
+          "name": "Dohas 51 to 60"
+        },
+        {
+          "id": "61-70",
+          "name": "Dohas 61 to 70"
+        },
+        {
+          "id": "71-80",
+          "name": "Dohas 71 to 80"
+        },
+        {
+          "id": "81-90",
+          "name": "Dohas 81 to 90"
+        },
+        {
+          "id": "91-100",
+          "name": "Dohas 91 to 100"
+        },
+        {
+          "id": "101-110",
+          "name": "Dohas 101 to 110"
+        },
+        {
+          "id": "111-120",
+          "name": "Dohas 111 to 120"
+        },
+        {
+          "id": "121-130",
+          "name": "Dohas 121 to 130"
+        },
+        {
+          "id": "131-140",
+          "name": "Dohas 131 to 140"
+        },
+        {
+          "id": "141-150",
+          "name": "Dohas 141 to 150"
+        },
+        {
+          "id": "151-160",
+          "name": "Dohas 151 to 160"
+        },
+        {
+          "id": "161-170",
+          "name": "Dohas 161 to 170"
+        },
+        {
+          "id": "171-180",
+          "name": "Dohas 171 to 180"
+        },
+        {
+          "id": "181-190",
+          "name": "Dohas 181 to 190"
+        },
+        {
+          "id": "191-200",
+          "name": "Dohas 191 to 200"
+        },
+        {
+          "id": "201-210",
+          "name": "Dohas 201 to 210"
+        },
+        {
+          "id": "211-220",
+          "name": "Dohas 211 to 220"
+        },
+        {
+          "id": "221-230",
+          "name": "Dohas 221 to 230"
+        },
+        {
+          "id": "231-240",
+          "name": "Dohas 231 to 240"
+        },
+        {
+          "id": "241-250",
+          "name": "Dohas 241 to 250"
+        },
+        {
+          "id": "251-260",
+          "name": "Dohas 251 to 260"
+        },
+        {
+          "id": "261-270",
+          "name": "Dohas 261 to 270"
+        },
+        {
+          "id": "271-280",
+          "name": "Dohas 271 to 280"
+        },
+        {
+          "id": "281-290",
+          "name": "Dohas 281 to 290"
+        },
+        {
+          "id": "291-300",
+          "name": "Dohas 291 to 300"
+        },
+        {
+          "id": "301-310",
+          "name": "Dohas 301 to 310"
+        },
+        {
+          "id": "311-320",
+          "name": "Dohas 311 to 320"
+        },
+        {
+          "id": "321-326",
+          "name": "Dohas 321 to 326",
+          "note": "The chhand and soraṭhā that close section 326 are missing in both copies used here."
+        }
+      ]
+    },
+    {
+      "id": "aranya",
+      "title": "Araṇya Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-46",
+          "name": "Dohas 41 to 46",
+          "note": "The chhand and the two dohās that close section 46 are missing in both copies used here."
+        }
+      ]
+    },
+    {
+      "id": "kishkindha",
+      "title": "Kiṣkindhā Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        }
+      ]
+    },
+    {
+      "id": "sundara",
+      "title": "Sundar Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-50",
+          "name": "Dohas 41 to 50"
+        },
+        {
+          "id": "51-60",
+          "name": "Dohas 51 to 60"
+        }
+      ],
+      "alone": {
+        "title": "Sundar Kāṇḍ",
+        "about": "Hanumān’s journey to Laṅkā, from the Rāmcharitmānas of Tulsīdās, in Awadhi",
+        "order": 32
+      }
+    },
+    {
+      "id": "lanka",
+      "title": "Laṅkā Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-50",
+          "name": "Dohas 41 to 50"
+        },
+        {
+          "id": "51-60",
+          "name": "Dohas 51 to 60"
+        },
+        {
+          "id": "61-70",
+          "name": "Dohas 61 to 70"
+        },
+        {
+          "id": "71-80",
+          "name": "Dohas 71 to 80"
+        },
+        {
+          "id": "81-90",
+          "name": "Dohas 81 to 90"
+        },
+        {
+          "id": "91-100",
+          "name": "Dohas 91 to 100"
+        },
+        {
+          "id": "101-110",
+          "name": "Dohas 101 to 110"
+        },
+        {
+          "id": "111-121",
+          "name": "Dohas 111 to 121",
+          "note": "The chhand and the two dohās that close section 121 are missing in both copies used here."
+        }
+      ]
+    },
+    {
+      "id": "uttara",
+      "title": "Uttar Kāṇḍ",
+      "chapters": [
+        {
+          "id": "1-10",
+          "name": "Dohas 1 to 10"
+        },
+        {
+          "id": "11-20",
+          "name": "Dohas 11 to 20"
+        },
+        {
+          "id": "21-30",
+          "name": "Dohas 21 to 30"
+        },
+        {
+          "id": "31-40",
+          "name": "Dohas 31 to 40"
+        },
+        {
+          "id": "41-50",
+          "name": "Dohas 41 to 50"
+        },
+        {
+          "id": "51-60",
+          "name": "Dohas 51 to 60"
+        },
+        {
+          "id": "61-70",
+          "name": "Dohas 61 to 70"
+        },
+        {
+          "id": "71-80",
+          "name": "Dohas 71 to 80"
+        },
+        {
+          "id": "81-90",
+          "name": "Dohas 81 to 90"
+        },
+        {
+          "id": "91-100",
+          "name": "Dohas 91 to 100"
+        },
+        {
+          "id": "101-110",
+          "name": "Dohas 101 to 110"
+        },
+        {
+          "id": "111-120",
+          "name": "Dohas 111 to 120"
+        },
+        {
+          "id": "121-130",
+          "name": "Dohas 121 to 130",
+          "note": "The two Sanskrit verses at the very end have misspellings in the copy used here. They are shown as they are until a better copy is compared."
+        }
+      ]
+    }
+  ]
+}
