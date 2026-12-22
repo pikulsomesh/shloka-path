@@ -74,6 +74,12 @@
   corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
 </p>
 <p>
+  The Nārāyaṇa, Durgā and Medhā Sūktas, and the tone marks of the Mantra Puṣpam and of the Taittirīya Puruṣa Sūkta, are from the
+  <a class="within" href="https://archive.org/details/Bibliotheca_Indica_Series/TaittiriyaAranyakaWithSayanabhashya-RajendralalaMitra1872bis">Taittirīya
+  Āraṇyaka printed in Calcutta in 1872</a>, edited by Rājendralāla Mitra and in the public domain. Claude read them from the
+  scan, and no person has checked them.
+</p>
+<p>
   The complete Padma Purāṇa was typed by Naresh Prasad Singh, and proofread by Maya Nand Sastri and Rashmi Sharma, for the
   <a class="within" href="https://vedicreserve.miu.edu/puran.htm">Vedic Literature Collection</a> of Maharishi University of Management. We took it from
   <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a>, where it is shared under

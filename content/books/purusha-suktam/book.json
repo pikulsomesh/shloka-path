@@ -3,11 +3,11 @@
   "title": "Puruṣa Sūkta",
   "about": "The Vedic hymn to the cosmic Person, in the versions of three Vedic schools",
   "order": 50,
-  "source": "Sanskrit Wikisource, revisions 336240, 403365 and 401216",
+  "source": "Sanskrit Wikisource, revisions 336240, 403365 and 401216; tone marks of the Taittirīya version from the 1872 Calcutta edition",
   "licence": "CC BY-SA 4.0",
-  "edition": "The Rigveda version is hymn 10.90 of the Śākala school. The Taittirīya version is Taittirīya Āraṇyaka 3.12 and 3.13, of the Kṛṣṇa Yajurveda. The Vājasaneyi version is chapter 31 of the Vājasaneyi Saṃhitā, Mādhyandina school, of the Śukla Yajurveda. The Wikisource pages do not name the printed editions they were typed from.",
+  "edition": "The Rigveda version is hymn 10.90 of the Śākala school. The Taittirīya version is Taittirīya Āraṇyaka 3.12 and 3.13, of the Kṛṣṇa Yajurveda. The Vājasaneyi version is chapter 31 of the Vājasaneyi Saṃhitā, Mādhyandina school, of the Śukla Yajurveda. The Wikisource pages do not name the printed editions they were typed from. The tone marks of the Taittirīya text are from the Taittirīya Āraṇyaka edited by Rājendralāla Mitra, Bibliotheca Indica, Calcutta 1872.",
   "gaps": [
-    "The Taittirīya version has no tone marks, because no free copy with them was found. The other two versions have them.",
+    "The tone marks of the Taittirīya version were read by Claude from a scan of the printed edition of 1872. No person has checked them.",
     "The English meanings are written by a machine, and no person has checked them."
   ],
   "divisionName": "Version",
@@ -25,7 +25,7 @@
     {
       "id": "taittiriya",
       "title": "Taittirīya version",
-      "note": "Taittirīya school of the Kṛṣṇa Yajurveda: 18 verses, then the six verses that follow them. Each quarter is written with its own pause. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this version with them was found.",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda: 18 verses, then the six verses that follow them. With tone marks. Each quarter is written with its own pause.",
       "chapters": [
         {
           "id": "1"
