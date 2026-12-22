@@ -85,3 +85,8 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Its stories are short retellings in our own words, with a link to the chapter | The English translation they were checked against is under copyright |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
+| 2026-12-22 | Eight festival days are given for Dallas, each with what to read. Where the rule leaves two days open, both are shown, and Varāha and Hanumān Jayantī are left out | A guess would look like a fact. The rules, checks and doubts are in `docs/festivals.md` |
+| 2026-12-22 | Dates for other cities are worked out on the device, from a list of cities that the app searches itself | Nobody's city or location is sent anywhere, and it works without a connection |
+| 2026-12-22 | When Ekadashi covers two sunrises, Smartas are given the second day if Dvadashi lasts to the third. Before, they were given the first | Every published list we found for other cities does so. 14 Dallas dates moved, the first in September 2027 |
+| 2026-12-22 | ISKCON's later day is named beside the Vaishnava one when the full or new moon day is long | ISKCON calendars move the fast and other Vaishnava ones do not |
+| 2026-12-22 | The calendar file holds 12 months, and only Dallas has a calendar to follow | Unwanted entries from a file must be deleted one by one, and a calendar to follow needs a file on the site for each city |

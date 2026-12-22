@@ -10,7 +10,7 @@ test('Today counts down to the next Ekadashi', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1, name: 'Ekadashi' })).toBeVisible()
   await expect(page.getByText('Saturday, January 2')).toBeVisible()
   await expect(page.getByText('Vaishnava: Wed, Feb 17, 2027')).toBeVisible()
-  const dates = page.getByRole('listitem').filter({ has: page.locator('strong') }) // Other lists hold links.
+  const dates = page.getByRole('listitem').filter({ hasText: /, 20\d\d/ })
   await expect(dates).toHaveCount(6)
   await page.getByRole('button', { name: 'Show more dates' }).click()
   await expect(dates).toHaveCount(24)
