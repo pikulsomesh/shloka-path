@@ -64,7 +64,7 @@ No layout depends on the name of the device. An iPad in Split View and a narrow 
 4. An Android device is a phone if the browser says "Mobile". In desktop view, it is a phone if the shorter side of its screen is under 600 px, which is where Android draws the line.
 5. Anything else is `unknown`: general install steps, the list of all guides, and no promises.
 
-**Known gaps.** A Galaxy Tab in desktop view with a mouse or a keyboard cover may look like a Linux computer. Browsers can be told to pretend. In both cases Settings, "This device" corrects it.
+**Known gaps.** A Galaxy Tab in Samsung's or Android's desktop mode may look like a Linux computer. A mouse or keyboard cover alone should not cause this: Chrome still calls touch the main pointer ([source](https://github.com/chromium/chromium/blob/main/ui/base/pointer/pointer_device_android.cc), read by us but not tried). Browsers can be told to pretend. In both cases Settings, "This device" corrects it.
 
 **Privacy.** All of this happens on the device. Nothing about it is sent, counted or synced. The correction is kept in `localStorage` as `shloka-path-device`, and "Delete my data" removes it.
 
@@ -75,7 +75,7 @@ Everything so far was tried with browsers that imitate a device. Nothing has bee
 | Device | In simulation | On a real device |
 |---|---|---|
 | Android phone | Yes | No |
-| Android tablet | Recognition only, here | No |
+| iPad and Android tablet layout | Yes, see the tablet guide | No |
 | iPhone, iPad | Recognition and help in Chromium. Safari's engine runs in `check` and `devices.yml` | No |
 | Windows, Mac, Linux | See the computer guide | No |
 
