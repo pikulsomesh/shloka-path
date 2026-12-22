@@ -112,6 +112,7 @@ const FAMILIES: Family[] = [
     variant('praharshini', 'praharṣiṇī', 'm n j r g'),
     variant('manjubhashini', 'mañjubhāṣiṇī', 's j s j g'),
     variant('vasantatilaka', 'vasantatilakā', 't bh j j g g'),
+    variant('rucira', 'rucirā', 'j bh s j g'),
     variant('malini', 'mālinī', 'n n m y y'),
     variant('tunaka', 'tūṇaka', 'r j r j r'),
     variant('panchachamara', 'pañcacāmara', 'j r j r j g'),
@@ -122,6 +123,7 @@ const FAMILIES: Family[] = [
     variant('charchari', 'carcarī', 'r s j j bh r'),
     variant('shardulavikridita', 'śārdūlavikrīḍita', 'm s j s t t g'),
     variant('sragdhara', 'sragdharā', 'm r bh n y y y'),
+    variant('ayigiri', 'ayi giri (the beat of the Mahiṣāsura Mardinī)', 'n l bh bh bh bh bh bh g'),
   ].map((v) => ({ variants: [v] })),
 ]
 
@@ -344,11 +346,20 @@ function fitMatrasamaka(lines: Line[]): Metre | null {
   return { id: 'matrasamaka', name: 'mātrāsamaka (16 mātrās a quarter)', perLine: lines[0]!.syllables.length, issues: [], confidence: 'medium' }
 }
 
-/** Puṣpitāgrā: each half verse has a quarter of 12 syllables and then one of 13. Only an exact fit counts. */
-function fitPushpitagra(lines: Line[]): Metre | null {
-  const half = variant('', '', 'n n r y').pattern + variant('', '', 'n j j r g').pattern
-  const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
-  return fits ? { id: 'pushpitagra', name: 'puṣpitāgrā', perLine: half.length, issues: [], confidence: 'high' } : null
+/** Metres whose half verse has a shorter quarter and then a longer one. Only an exact fit counts. */
+const UNEVEN = [
+  { id: 'pushpitagra', name: 'puṣpitāgrā', quarters: ['n n r y', 'n j j r g'] },
+  { id: 'malabharini', name: 'mālabhāriṇī', quarters: ['s s j g g', 's bh r y'] },
+  { id: 'viyogini', name: 'viyoginī', quarters: ['s s j g', 's bh r l g'] },
+]
+
+function fitUneven(lines: Line[]): Metre | null {
+  for (const { id, name, quarters } of UNEVEN) {
+    const half = quarters.map((ganas) => pattern(ganas)).join('')
+    const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
+    if (fits) return { id, name, perLine: half.length, issues: [], confidence: 'high' }
+  }
+  return null
 }
 
 /** Halves a line that holds twice as many syllables as the shortest one, because some verses print two quarters together where a word runs on. */
@@ -363,7 +374,7 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   const printed = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
   const lines = evenLines(printed)
   if (!lines.length) return null
-  const exact = fitPushpitagra(lines)
+  const exact = fitUneven(lines)
   if (exact) return exact
   const arya = printed.length === padasOrLines.length ? fitArya(padasOrLines) : null
   const fits = [1, 2, 4].flatMap((padas) => [fitShloka(lines, padas), ...FAMILIES.map((f) => fitFamily(lines, f, padas))])

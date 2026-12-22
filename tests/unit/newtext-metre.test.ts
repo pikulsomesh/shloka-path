@@ -49,6 +49,7 @@ const VERSES: [string, string, string][] = [
   ['praharshini', 'praharṣiṇī', 'mnau jrau gas tridaśayatiḥ praharṣiṇīyam'],
   ['manjubhashini', 'mañjubhāṣiṇī', 'tava suprabhātam aravindalocane'],
   ['vasantatilaka', 'vasantatilakā', 'govindam ādipuruṣaṃ tam ahaṃ bhajāmi'],
+  ['rucira', 'rucirā', 'stuvanti ye stutibhiramūbhiranvahaṃ'],
   ['malini', 'mālinī', 'asitagirisamaṃ syāt kajjalaṃ sindhupātre'],
   ['tunaka', 'tūṇaka', 'devarājasevyamānapāvanāṅghripaṅkajam'],
   ['panchachamara', 'pañcacāmara', 'jaṭākaṭāhasambhramabhramannilimpanirjharī'],
@@ -59,6 +60,7 @@ const VERSES: [string, string, string][] = [
   ['charchari', 'carcarī', 'ratnasānuśarāsanaṃ rajatādriśṛṅganiketanam'],
   ['shardulavikridita', 'śārdūlavikrīḍita', 'yā kundendutuṣārahāradhavalā yā śubhravastrāvṛtā'],
   ['sragdhara', 'sragdharā', 'yā sṛṣṭiḥ sraṣṭur ādyā vahati vidhihutaṃ yā havir yā ca hotrī'],
+  ['ayigiri', 'ayi giri (the beat of the Mahiṣāsura Mardinī)', 'ayi girinandini nanditamedini viśvavinodini nandinute'],
 ]
 
 describe('identifyMetre', () => {
