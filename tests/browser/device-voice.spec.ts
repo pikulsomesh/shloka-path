@@ -54,7 +54,7 @@ test('downloads once, makes a verse, and makes it only once', async ({ page }) =
   expect(host.asked.filter((name) => name === 'painter.onnx')).toHaveLength(1)
   await dialog(page).getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page.getByRole('main').getByRole('button', { name: 'Pause' })).toBeVisible()
-  await expect(page.getByText('A computer voice on this device makes this chanting.')).toBeVisible()
+  await expect(page.getByText('Chanted by a computer voice on this device.')).toBeVisible()
   await expect.poll(() => made(page)).toBe(2)
 
   // From here on nothing is asked of the host, and the verse is ready at once.
@@ -117,7 +117,7 @@ test('a long book is chanted from the verse that was tapped, and the page turns 
   await download(page)
   await dialog(page).getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page.getByRole('button', { name: 'Pause Verse 2', exact: true })).toBeVisible()
-  await expect(page.getByText('A computer voice on this device makes this chanting.')).toBeVisible()
+  await expect(page.getByText('Chanted by a computer voice on this device.')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Pause Verse 3', exact: true })).toBeVisible({ timeout: 25_000 })
   await page.getByRole('button', { name: 'Pause Verse 3', exact: true }).click()
   await expect(page.getByRole('button', { name: 'Play Verse 3', exact: true })).toBeVisible()
