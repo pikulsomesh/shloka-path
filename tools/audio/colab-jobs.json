@@ -21985,7 +21985,7 @@
 {
 "id": "gita-13-7-2",
 "text": "etatkṣetraṃ samāsena savikāramudāhṛtam",
-"verse_text": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanādhṛtiḥ । etatkṣetraṃ samāsena savikāramudāhṛtam",
+"verse_text": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanā dhṛtiḥ । etatkṣetraṃ samāsena savikāramudāhṛtam",
 "metre": "anushtubh",
 "extra": {
 "verse": "gita-13-7",
@@ -22166,6 +22166,17 @@
 "extra": {
 "verse": "gita-13-15",
 "line": 1
+},
+"tries": 3
+},
+{
+"id": "gita-13-7-1",
+"text": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanā dhṛtiḥ",
+"verse_text": "icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanā dhṛtiḥ । etatkṣetraṃ samāsena savikāramudāhṛtam",
+"metre": "anushtubh",
+"extra": {
+"verse": "gita-13-7",
+"line": 0
 },
 "tries": 3
 }
@@ -22350,7 +22361,7 @@
 {
 "id": "gita-13-24-2",
 "text": "sarvathā vartamāno’pi na sa bhūyo’bhijāyate",
-"verse_text": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥsaha । sarvathā vartamāno’pi na sa bhūyo’bhijāyate",
+"verse_text": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha । sarvathā vartamāno’pi na sa bhūyo’bhijāyate",
 "metre": "anushtubh",
 "extra": {
 "verse": "gita-13-24",
@@ -23487,6 +23498,17 @@
 "metre": "anushtubh",
 "extra": {
 "verse": "gita-16-14",
+"line": 0
+},
+"tries": 3
+},
+{
+"id": "gita-13-24-1",
+"text": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha",
+"verse_text": "ya evaṃ vetti puruṣaṃ prakṛtiṃ ca guṇaiḥ saha । sarvathā vartamāno’pi na sa bhūyo’bhijāyate",
+"metre": "anushtubh",
+"extra": {
+"verse": "gita-13-24",
 "line": 0
 },
 "tries": 3
