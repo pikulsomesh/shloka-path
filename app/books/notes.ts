@@ -1,7 +1,7 @@
 /** Notes on a long book are written in its book.json. They are translated one sentence at a time, because many say the same. */
 export const sentencesOf = (text: string): string[] => text.split(/(?<=[\p{Ll}\d)][.?!]”?) (?=[\p{Lu}\d“])/u)
 
-const NUMBER = String.raw`\d+[a-e]?`
+const NUMBER = String.raw`\d+(?:\.\d+)*[a-e]?`
 const NUMBERS = new RegExp(String.raw`\b${NUMBER}(?:(?: to |, | and (?:from )?)${NUMBER})*\b`, 'g')
 
 /** "from 46 to 48" and "from 5 to 8" are one sentence to translate: "from {1}". The numbers come back in the reader's words. */

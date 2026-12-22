@@ -69,8 +69,11 @@ export function englishLabels(): Map<string, string> {
     add(place, about([...parts.map(({ note }) => note), ...chapters.map(({ note }) => note)]).map((sentence) => withoutNumbers(sentence).label))
     const kinds = globSync(`content/books/${book}/**/*.txt`).flatMap((file) => [...read(file).matchAll(/^~ (.+?)(?: (?:sa|or|awa))?$/gm)].map(([, kind]) => kind!))
     add(place, [...new Set(kinds)].filter((kind) => /^\p{Lu}/u.test(kind)).map((kind) => withoutLastNumber(kind)?.label ?? kind))
-    const names = [...parts.map(({ title }) => title), ...chapters.flatMap(({ name, title, section }) => [name, title, section])]
-    add(place, names.flatMap((name) => (name ? (withoutLastNumber(name)?.label ?? (isEnglishName(name) ? name : [])) : [])))
+    const titles = chapters.map(({ title }) => title)
+    const names = [...parts.map(({ title }) => title), ...chapters.flatMap(({ name, section }) => [name, section]), ...titles]
+    // The hundreds of titles from the closing lines of the Padma Purāṇa are whole Sanskrit phrases, so their letters can stay as they are.
+    const isPhrase = (name: string) => titles.length > 500 && titles.includes(name)
+    add(place, names.flatMap((name) => (name ? (withoutLastNumber(name)?.label ?? (isEnglishName(name) || (hasOdiaSpelling(name) && !isPhrase(name)) ? name : [])) : [])))
   }
   const stories = json<Record<string, { story?: string; custom?: string }>>('content/ekadashi/stories.json')
   add('content/ekadashi/stories.json', Object.entries(stories).flatMap(([name, { story, custom }]) => [name, story, custom]))
@@ -87,6 +90,9 @@ export function englishLabels(): Map<string, string> {
 /** Names with English words in them, or with letters that only the Odia books and the Awadhi ones use. */
 const isEnglishName = (name: string): boolean =>
   /[:,']|(?<!\p{L})(?:the|is|to|version|hymn|chapter|section|song|canto|mantra|bāl|kāṇḍ)(?!\p{L})|r̥|ẏ|ḷ/iu.test(name.normalize('NFC'))
+
+/** Names with sounds that Odia writes in its own way, such as ପାତାଳ for Pātāla, or spelt as in English, such as Chamakam. */
+const hasOdiaSpelling = (name: string): boolean => /ch|l|y|rṇ|ḍ|saṅgraha/iu.test(name.normalize('NFC'))
 
 /** Words in a table that has no name for them, such as { hear: 'Hear it' }, are marked with a comment: // labels */
 function loose(code: string): string[] {
