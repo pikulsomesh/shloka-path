@@ -81,3 +81,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
+| 2026-12-21 | The Padma Purāṇa chapter is Uttara Khaṇḍa 40, the story of Saphalā Ekādaśī | It is about keeping Ekadashi, has 49 verses, and belongs to the next one, on 2 January 2027 |
+| 2026-12-21 | Its text comes from Sanskrit Wikisource, whose site states CC BY-SA 4.0. The page names no printed edition, so its wording has not been compared with a book | It was the source found with a clear licence. Two doubtful words are marked low |
+| 2026-12-21 | In that chapter, nasals inside a word follow the next sound (rājendra, not rājeṃdra) and kartt- is written kart-. Two words that the source runs together are printed apart, in verses 1 and 45. Other changes are recorded on the line | These are spelling habits of the printing and do not change the sound or the metre |

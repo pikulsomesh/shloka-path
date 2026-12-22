@@ -78,7 +78,7 @@ export const withLongMarks = (roman: string): string =>
 
 // Consonant groups that can start a Sanskrit word, so a piece may start with them too.
 const STARTS = new Set(
-  `kr kl kv kṣ khy gr gl gn cy jñ jv jy ty tr tv ts dy dr dv dhy dhr dhv ny nr nṛ py pr pl ps br bhr bhy my mr ml
+  `kr kl kv kṣ khy chr gr gl gn cy jñ jv jy ty tr tv ts dy dr dv dhy dhr dhv ny nr nṛ py pr pl ps br bhr bhy my mr ml
    vy vr śy śr śl śv śm śn śc ṣṭ ṣṭh sk skh st sth sn sp sph sm sy sr sv hy hr hl hv hn str stry sty tvy kṣm kṣv`
     .split(/\s+/),
 )
