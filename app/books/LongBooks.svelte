@@ -6,10 +6,10 @@
 <h2 id="long-books">Long books</h2>
 <ul aria-labelledby="long-books">
   {#each books as { title, href, chapters, language } (href)}
-    <li>
+    <li class="opens">
       <a {href}>{title}</a>
       <LanguageTag {language} />
-      <span>{chapters} chapters</span>
+      {#if chapters > 1}<span>{chapters} chapters</span>{/if}
     </li>
   {/each}
 </ul>

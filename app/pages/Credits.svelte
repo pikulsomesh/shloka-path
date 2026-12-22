@@ -65,6 +65,15 @@
   word breaks and meanings.
 </p>
 <p>
+  The <a class="within" href="#/book/ramayana">Rāmāyaṇa</a> is from
+  <a class="within" href="https://sa.wikisource.org/wiki/वाल्मीकिरामायणम्">Sanskrit Wikisource</a>, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
+  we also joined words that the source prints apart, with help from the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The word breaks of the Rāmāyaṇa come from the same
+  corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
+</p>
+<p>
   The complete Padma Purāṇa was typed by the volunteers of
   <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
@@ -84,14 +93,6 @@
   (<a class="within" href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
   the Lakṣmī Purāṇa into six parts and wrote its English meanings, and those of the Bhāgabata, book by book.
-</p>
-<p>
-  The <a class="within" href="#/book/ramayana">Rāmāyaṇa</a> is from
-  <a class="within" href="https://sa.wikisource.org/wiki/वाल्मीकिरामायणम्">Sanskrit Wikisource</a>, shared under
-  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its spelling regular. In 42 chapters
-  we also joined words that the source prints apart, with help from the
-  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
-  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 </p>
 <p>
   The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the

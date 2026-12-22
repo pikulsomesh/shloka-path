@@ -114,8 +114,8 @@
 
 {#snippet turn()}
   <nav aria-label="Chapters">
-    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {chapterName(entry, part.id === division ? undefined : part)}</a>{:else}<span></span>{/if}
-    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{chapterName(entry, part.id === division ? undefined : part)} →</a>{:else}<span></span>{/if}
+    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a class="back" href="#/book/{book.id}/{part.id}/{entry.id}">{chapterName(entry, part.id === division ? undefined : part)}</a>{:else}<span></span>{/if}
+    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a class="go" href="#/book/{book.id}/{part.id}/{entry.id}">{chapterName(entry, part.id === division ? undefined : part)}</a>{:else}<span></span>{/if}
   </nav>
 {/snippet}
 
@@ -130,16 +130,13 @@
     </p>
   {/if}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
-  {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
+  {#if entry.detailed}<p><a class="go" href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if here?.part.note}<p class="part">{here.part.note}</p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
   {#if divided}
     <p class="note">
-      {#if divided < verseLines}
-        {divided} of the {verseLines} lines here have word breaks, taken from the Digital Corpus of Sanskrit. The other lines are worded differently there, so they are shown without breaks.
-      {:else}
-        Every line here has word breaks, taken from the Digital Corpus of Sanskrit.
-      {/if}
+      {#if divided < verseLines}{divided} of the {verseLines} lines here have word breaks.{:else}Every line here has word breaks.{/if}
+      {index?.breaks}
       <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     </p>
   {/if}
@@ -184,18 +181,18 @@
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
       <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
     {/snippet}
-    {#snippet after()}<p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>{/snippet}
+    {#snippet after()}<p><a class="go" href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>{/snippet}
     {#snippet finish()}
       {#if next}<a class="last" href="#/book/{book.id}/{next.part.id}/{next.entry.id}">Next chapter</a>
       {:else}<a class="last" href="#/book/{book.id}">Finish</a>{/if}
     {/snippet}
   </Pages>
 {:else}
-<p class="book"><a href="#/book/{book.id}">{book.title}</a> <LanguageTag language={bookLanguage} /></p>
+<p class="book"><a class="back" href="#/book/{book.id}">{book.title}</a> <LanguageTag language={bookLanguage} /></p>
 <h1>{here ? chapterName(here.entry, here.part) : book.title}</h1>
 
 {#if problem === 'missing'}
-  <p>This chapter is not in the book. <a href="#/book/{book.id}">See all chapters</a>.</p>
+  <p>This chapter is not in the book. <a class="within" href="#/book/{book.id}">See all chapters</a>.</p>
 {:else if problem === 'offline'}
   <p role="alert">This chapter is not saved on this device, and it could not be loaded. <button type="button" onclick={open}>Try again</button></p>
 {:else if !blocks || !here}
@@ -208,14 +205,13 @@
   <div class={{ text: true, odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>
     {#each blocks as block, i (i)}{@render one(block, i)}{/each}
   </div>
-  <p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>
+  <p><a class="go" href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>
   {@render turn()}
 {/if}
 {/if}
 
 <style>
   .book { margin: 0; }
-  .book a { line-height: 2.75rem; }
   h1 { margin-top: 0; }
   .title, .speaker { color: var(--muted); font-family: var(--script); }
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
@@ -238,7 +234,6 @@
     .block { --rows: 2; padding-left: 2.4rem; }
   }
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
-  nav a { line-height: 2.75rem; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .letters { margin: 1.25rem 0; }
   @media print { .tools, nav { display: none; } }

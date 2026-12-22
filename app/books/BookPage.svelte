@@ -47,7 +47,7 @@
   const count = (n: number) => (n === 1 ? '1 chapter' : `${n} chapters`)
 </script>
 
-{#if book.division}<p class="whole"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
+{#if book.division}<p class="back"><a href="#/book/{book.id}">{index?.title ?? 'The whole book'}</a></p>{/if}
 <h1>{book.title}</h1>
 <LanguageTag language={book.language} />
 <p>{book.about}.</p>
@@ -102,8 +102,7 @@
 {/if}
 
 <style>
-  .whole { margin: 0; }
-  .whole a { line-height: 2.75rem; }
+  .back { margin: 0; }
   .quiet { color: var(--muted); }
   .start { margin: 1rem 0; }
   details { border-top: 1px solid var(--line); }

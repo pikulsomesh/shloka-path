@@ -5,7 +5,8 @@ import { names, texts, type Text } from '../lib/text'
 import { loadThemes, type Theme } from '../names/themes'
 import { lessons } from '../sounds/lessons'
 import { loadStories, type Story } from '../stories/stories'
-import { pages, textWords } from './pages'
+import { books } from '../books/list'
+import { bookWords, pages, textWords } from './pages'
 import type { Place } from './find'
 
 /** What is loaded the first time that somebody searches, because it is large. */
@@ -48,6 +49,10 @@ export function placesToFind(library?: Library): Place[] {
       ...text, href: own.id === 'prayers' ? '#/prayers' : `#/read/${own.verses[0]!.id}`, text: own.id,
       titles: [...new Set([own.title, own.name])], words: [own.id, own.sections[0]!.name, ...list(textWords[own.id])],
     })),
+    ...books.map(({ id, division, title, about, href }): Place => {
+      const words = bookWords[division ? `${id}/${division}` : id]
+      return { kind: t('Book'), kindWords: 'book, text', href, titles: [title], about, words: list(words) }
+    }),
     ...pages.map(({ href, title, about, words }): Place => ({ ...page, href, titles: both(title), about: about && t(about), words: list(words) })),
     // The first part of a text opens where the text does.
     ...texts.flatMap((own) =>
