@@ -57,6 +57,7 @@ const IRREGULAR = [
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
   'hāṭakanibhapītāmbara abhayam': '',
+  'sajjana ṛṣi': '',
   // Each name of the Nāma Rāmāyaṇam ends with a pause.
   'rāma avanītanayākāmita': '',
   'rāma agastyānugrahavardhita': '',
