@@ -10,6 +10,8 @@ export interface BookVerse {
   kind?: string
   /** The language of this block, where it is not the book's own. A block in Sanskrit is always in the app's Roman spelling. */
   language?: string
+  /** What the verse means, in English. Always shown as unreviewed. */
+  meaning?: string
   lines: string[]
 }
 
@@ -23,6 +25,7 @@ export function readChapter(source: string): BookVerse[] {
       for (const row of block.split('\n').map((row) => row.trim())) {
         if (/^\d+[a-z]?(-\d+[a-z]?)?$/.test(row)) verse.number = row
         else if (row.startsWith('@ ')) verse.speaker = row.slice(2)
+        else if (row.startsWith('= ')) verse.meaning = row.slice(2)
         else if (row.startsWith('~ ')) {
           const [kind, language] = row.slice(2).split(' ')
           verse.kind = kind!

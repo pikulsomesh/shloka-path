@@ -53,7 +53,7 @@ test.for(ids.filter(isSanskrit))('%s holds clean text that survives a change of 
       if (!verses.length) wrong.push(`${where} is empty`)
       for (const { number, speaker, lines } of verses)
         for (const line of [...(speaker ? [speaker] : []), ...lines])
-          if (!/^\S+( \S+)*$/.test(line) || /[^aāiīuūṛṝḷeokgṅcjñṭḍṇtdnpbmyrlvśṣshṃḥ’ \u0310]/.test(line) || line !== line.normalize('NFC') || toRoman(toDevanagari(line)) !== line)
+          if (!/^\S+( \S+)*$/.test(line) || /[^aāiīuūṛṝḷeokgṅcjñṭḍṇtdnpbmyrlvśṣshṃḥ’ \u0310\u0951\u0952\u1cda]/.test(line) || line !== line.normalize('NFC') || toRoman(toDevanagari(line)) !== line)
             wrong.push(`${where}, verse ${number ?? '?'}: ${line}`)
     }
   expect(wrong.slice(0, 20)).toEqual([])

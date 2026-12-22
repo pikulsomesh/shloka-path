@@ -24,6 +24,8 @@ export interface Division {
   /** The name of the folder, and part of every address. */
   id: string
   title: string
+  /** One line about this division, such as which version of the text it holds. */
+  note?: string
   chapters: Chapter[]
 }
 
