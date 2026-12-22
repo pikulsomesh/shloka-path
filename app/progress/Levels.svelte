@@ -26,7 +26,7 @@
       {const count = $derived(versesDone(progress.done, level))}
       <details open={level.id === next?.level.id}>
         <summary>
-          <h3>{level.title}</h3>
+          <h3>{level.short}</h3>
           <span class="count">{count === level.verses.length ? 'Finished' : `${count} of ${level.verses.length} done`}</span>
         </summary>
         <ul>

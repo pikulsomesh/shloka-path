@@ -6,6 +6,8 @@ import { levels, verseOf, wordsOf, type Level } from './path'
 
 export interface TitledLevel extends Level<Verse> {
   title: string
+  /** The title under a heading that already names the text. */
+  short: string
   /** The title of the text that the level is part of. */
   text: string
 }
@@ -29,11 +31,8 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
   }
   return levels(text.verses.filter((verse) => verse.metre !== 'prose')).map((level) => {
     const section = text.sections.find((each) => each.id === level.section)!
-<<<<<<< HEAD
-    return { ...level, text: text.title, id: `${text.id}-${level.id}`, title: level.number ? `Level ${level.number}: ${range(level)}` : section.title }
-=======
-    return { ...level, id: `${text.id}-${level.id}`, title: level.number ? inText(text, `Level ${level.number}: ${range(level)}`) : section.title }
->>>>>>> origin/claude/project-thread-tytn0b
+    const short = level.number ? `Level ${level.number}: ${range(level)}` : section.title
+    return { ...level, text: text.title, id: `${text.id}-${level.id}`, short, title: level.number ? inText(text, short) : short }
   })
 })
 
