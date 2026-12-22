@@ -44,7 +44,9 @@ const BYTES_IN_VERSE = 120
 
 function fromText(text: Text): Book {
   const id = `text/${text.id}`
-  const sound = soundOf(catalog, text.id)
+  // Counted when it is shown. Counting for every text would hold up the first page.
+  let counted: Book['sound'] | undefined
+  const sound = () => (counted ??= soundOf(catalog, text.id))
   return {
     kind: kindOf[text.kind],
     ...filing(id),
@@ -57,11 +59,11 @@ function fromText(text: Text): Book {
     verses: text.verses.length,
     get opens() { return {
       read: `#/read/text/${text.id}`,
-      ...((sound.heard > 0 || (deviceVoice.on && canChant(id, text.language))) && { listen: `#/listen/text/${text.id}` }),
+      ...((sound().heard > 0 || (deviceVoice.on && canChant(id, text.language))) && { listen: `#/listen/text/${text.id}` }),
       practise: `#/practise/text/${text.id}`,
       'by-heart': `#/by-heart/text/${text.id}`,
     } },
-    sound,
+    get sound() { return sound() },
     meanings: 'all',
     text,
   }

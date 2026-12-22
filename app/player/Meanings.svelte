@@ -1,6 +1,5 @@
 <script lang="ts">
   import type { Verse } from '../../content/types'
-  import { wordsHere } from '../lib/late-words'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
@@ -29,7 +28,7 @@
       </div>
     {/each}
   </dl>
-{:else if !verse.meaning && wordsHere()}
+{:else if !verse.meaning}
   <p>This verse has no meaning in the app yet.</p>
 {/if}
 <TranslationNote of={piecesOf(verse)} />

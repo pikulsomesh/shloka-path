@@ -15,7 +15,7 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
   import { cameFrom } from './came-from'
-  import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { CLOSING, PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
   import { t } from '../lib/labels'
 
@@ -23,7 +23,7 @@
 
   const from = cameFrom()
   const text = texts.find(({ id }) => id === 'vsn')!
-  const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
+  const closing = texts.filter(({ id }) => CLOSING.includes(id))
   const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
   const namesHere = new Set(text.verses.flatMap(({ lines }) => lines.flatMap(({ words }) => words.flatMap(({ name }) => name ?? [])))).size
 

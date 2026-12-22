@@ -1,6 +1,5 @@
 import record from '../../content/review/decisions.json?raw'
 import { fetchAll } from '../lib/chapters'
-import { loadWords } from '../lib/late-words'
 import { meaningsOf } from '../lib/meanings'
 import { findVerse, texts, verseTitle } from '../lib/text'
 import { readReviewFile, type Clip, type Comparison, type Content, type Item } from './model'
@@ -11,7 +10,7 @@ const comparisonFiles = import.meta.glob<Comparison[]>('../../content/audio/comp
 
 /** The meanings are files of their own, so they are fetched here. */
 export async function loadContent(): Promise<Content> {
-  await Promise.all([fetchAll(), loadWords()])
+  await fetchAll()
   const meanings = await Promise.all(texts.map(async ({ id }) => [id, await meaningsOf(id)] as const))
   return {
     verses: texts.flatMap((text) => text.verses),

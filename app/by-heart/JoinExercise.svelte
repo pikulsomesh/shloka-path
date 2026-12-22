@@ -11,7 +11,7 @@
   import Unreviewed from '../progress/Unreviewed.svelte'
   import { levelOf, titleOf } from '../progress/verses'
   import SanskritLine from '../reader/SanskritLine.svelte'
-  import { joinAfter, nextJoin, SAME_ENDING, type Join } from './joins'
+  import { joinAfter, nextJoin, type Join } from './joins'
   import { isKnown } from './next'
 
   /** Shows how one verse ends, and asks how the next one begins. */

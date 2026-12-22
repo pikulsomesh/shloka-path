@@ -50,7 +50,7 @@ longPage('the commentary opens without a connection', async ({ page }) => {
 test('a first visitor is welcomed while the app is still loading, in the same words and places', async ({ page }) => {
   let release = () => {}
   const held = new Promise<void>((done) => (release = done))
-  await page.route('**/assets/index-*.js', async (route) => {
+  await page.route('**/assets/app-*.js', async (route) => {
     await held
     await route.continue()
   })
@@ -75,7 +75,7 @@ test('a first visitor is welcomed while the app is still loading, in the same wo
 })
 
 test('somebody who comes back, or follows a link to a verse, does not see the welcome first', async ({ page }) => {
-  await page.route('**/assets/index-*.js', (route) => route.abort())
+  await page.route('**/assets/app-*.js', (route) => route.abort())
   await page.goto('./#/read/vsn-names-43')
   await expect(page.getByText('Opening…')).toBeVisible()
   await expect(page.locator('.welcome')).toBeHidden()

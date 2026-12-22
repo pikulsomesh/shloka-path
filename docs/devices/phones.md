@@ -70,6 +70,15 @@ Measured on 2026-12-21 in Chromium, middle of three runs, first with the app as 
 
 A first visitor also sees the welcome from `index.html` while the app itself loads. On the slow phone with all eight texts in, on 2026-12-22, it appears after 0.6 s and the app is ready after 2.6 s. Before, the screen stayed empty until then.
 
-Every text is part of the first download. Loading the others only when they are opened would save about 0.7 s of those 2.6 s, on a first visit only. It has not been done: Search, Practise, Listen, Review and saved verses all expect every text to be there from the start.
+With the long books and the whole Gītā in, the same first visit had grown to 4.5 s. Since then the app starts with the Viṣṇu Sahasranāma and a short outline of every other text, and fetches words, pages and lists of clips when they are first needed. A first visit then takes 2.5 s, over HTTP/2 as on GitHub Pages:
+
+| Slow phone, 2026-12-22 | All texts at the start | Fetched when needed |
+|---|---|---|
+| First visit, until the app is ready | 4.5 s | 2.5 s |
+| First download, compressed | 671 KB | 341 KB |
+| First visit straight to a chapter of the Mahābhārata | 7.2 s | 5.1 s |
+| First search | 3.6 s | 2.4 s |
+
+Later visits need no network: the short texts and all pages are saved on the device after the first one. Search needs the words of every text, so a search made at once after a first visit has to wait for them, and shows what it finds meanwhile.
 
 An iPhone gets the quicker opening of long texts from Safari 27. Older versions lay out the whole text at once, because they would otherwise jump while scrolling ([release notes](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes)).

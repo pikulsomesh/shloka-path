@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import type { Verse } from '../../content/types'
-import { BEGINNING_MISSING, joinAfter, joinLevels, nextJoin, SAME_ENDING, textInUse } from '../../app/by-heart/joins'
+import { BEGINNING_MISSING, joinAfter, joinLevels, nextJoin, textInUse } from '../../app/by-heart/joins'
 import { findVerse, texts } from '../../app/lib/text'
 import type { SavedEvent } from '../../app/progress/format'
 import { joinStates } from '../../app/progress/schedule'

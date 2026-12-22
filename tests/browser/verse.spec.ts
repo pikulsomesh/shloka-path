@@ -37,16 +37,16 @@ test('two scripts stand together on a narrow phone', async ({ page }) => {
   }
 })
 
-test('the words of a text that opens without them arrive by themselves', async ({ page }) => {
+test('a verse of a text that is still being fetched opens as soon as it is here', async ({ page }) => {
   let arrive = () => {}
   const wait = new Promise<void>((resolve) => { arrive = resolve })
-  await page.route(/late-words/, async (route) => {
+  await page.route(/text-shiva-tandava/, async (route) => {
     await wait
     await route.continue()
   })
   await page.goto('./#/verse/shiva-tandava-2')
+  await expect(page.getByText('Opening…')).toBeVisible()
   const main = page.getByRole('main')
-  await expect(main.locator('.word').first()).toBeVisible()
   await expect(main).not.toContainText('Every moment my delight is in him')
   arrive()
   await expect(main).toContainText('Every moment my delight is in him')

@@ -5,7 +5,7 @@ import type { Text } from './text'
 /**
  * How a feature joins the app. Put this in app/<feature>/plugin.ts:
  *
- *   export default { pages: [{ route: 'listen', component: Listen, nav: { label: 'Listen', order: 30 } }] } satisfies Plugin
+ *   export default { pages: [{ route: 'listen', load: () => import('./Listen.svelte'), nav: { label: 'Listen', order: 30 } }] } satisfies Plugin
  *
  * Nothing else has to change. Lower orders come first: Today 10, Read 20, Listen 30, Practise 40,
  * and nothing more. The menu is full, so link a new page from Settings or from the page it belongs to.
@@ -57,15 +57,22 @@ export interface Link {
   order: number
 }
 
+type PageComponent = Component<{ rest: string[] }>
+
 export interface PluginPage {
   /** The page opens at #/<route>. */
   route: string
-  /** Gets what follows the route: #/listen/vsn-names-7 gives rest = ["vsn-names-7"]. */
-  component: Component<{ rest: string[] }>
+  /** Fetches the page when somebody goes there: () => import('./Listen.svelte'). It gets what follows the route:
+      #/listen/vsn-names-7 gives rest = ["vsn-names-7"]. */
+  load?: () => Promise<{ default: PageComponent }>
+  /** The page itself, for one that has to come with the app. Every visitor then downloads it before the first page is drawn. */
+  component?: PageComponent
   /** Leave out for pages that are opened from elsewhere. */
   nav?: { label: string; order: number; /** Lines of a 24 by 24 drawing. */ icon: string }
   /** For a page without a menu entry: the page whose entry lights up instead. */
   parent?: string
+  /** The ids of texts whose words must be here before the page is drawn, besides the text that its address names. */
+  needs?: (rest: string[]) => string[]
   /** Hides the app name and the menu, for pages such as the full reading. The page needs its own way out. */
   quiet?: (rest: string[]) => boolean
 }
