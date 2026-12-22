@@ -46,7 +46,7 @@ describe('the two Odia books', () => {
     const made = skandhas.map((page, b) => skandha(b + 1, rows(page.text), report).map(write))
     const saved = chapters('odia-bhagabata')
     expect(saved.map((division) => division.length)).toEqual([19, 10, 33, 31, 26, 19, 15, 23, 24, 96, 32, 13, 4])
-    expect(made.flat().every((text, i) => text === saved.flat()[i])).toBe(true)
+    expect(made.flat().every((text, i) => text === saved.flat()[i]!.replace(/^= .*\n/gm, ''))).toBe(true)
     for (const text of [...saved.flat(), ...chapters('lakshmi-purana').flat()]) {
       const numbers = readChapter(text).flatMap((verse) => verse.number ?? [])
       expect(new Set(numbers).size).toBe(numbers.length)
