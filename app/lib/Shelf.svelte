@@ -1,6 +1,7 @@
 <script lang="ts">
   import { tick, type Snippet } from 'svelte'
   import { t } from './labels'
+  import LanguageTag from './LanguageTag.svelte'
   import { shelves, usedLast } from './shelves.svelte'
   import type { Text } from './text'
 
@@ -45,7 +46,8 @@
         {const said = $derived(note?.(text))}
         <li>
           <a href={href(text)} aria-current={text === open ? 'true' : undefined} onclick={choose}>{text.title}</a>
-          {#if said}<span>{said}</span>{/if}
+          <LanguageTag language={text.language} />
+          {#if said}<span class="note">{said}</span>{/if}
         </li>
       {/each}
     </ul>
@@ -79,8 +81,8 @@
   .shelf { break-inside: avoid; padding-bottom: 0.75rem; }
   h2 { margin: 0; padding-top: 0.25rem; color: var(--muted); font: 600 0.9rem/1.8 var(--ui); }
   ul { list-style: none; margin: 0; padding: 0; }
-  li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; }
+  li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
   a, details > :global(a), .page > :global(a) { display: inline-block; padding: 0.6rem 0; line-height: 1.55; }
   a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
-  span { color: var(--muted); font-size: 0.9rem; }
+  .note { margin-left: auto; color: var(--muted); font-size: 0.9rem; }
 </style>

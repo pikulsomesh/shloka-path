@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LanguageTag from '../lib/LanguageTag.svelte'
   import Shelf from '../lib/Shelf.svelte'
   import type { Text } from '../lib/text'
   import { nextLesson, nextStep, versesDone } from './path'
@@ -14,6 +15,7 @@
 
 <p class="back"><a href="#/practise">Practise</a></p>
 <h1>{text.title}</h1>
+<LanguageTag language={text.language} />
 {#if next}
   <p><a class="progress-button main" href="#/practise/{next.verse.id}">{started ? 'Continue' : 'Start learning'}: {shortTitleOf(next.verse)}</a></p>
 {/if}

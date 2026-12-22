@@ -3,6 +3,7 @@
   import Choice from '../lib/Choice.svelte'
   import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
+  import LanguageTag from '../lib/LanguageTag.svelte'
   import Shelf from '../lib/Shelf.svelte'
   import { noteText } from '../lib/shelves.svelte'
   import TextOptions from '../lib/TextOptions.svelte'
@@ -87,6 +88,7 @@
       {#if shown && verseShown}
         <p class="where">
           <strong>{describeRange(shown.verse, shown.verse)}</strong>
+          <LanguageTag language={findText(shown.verse.text.id)!.language} />
           {#if player.active}
             <span data-testid="place">
               {player.index + 1} of {player.items.length}{player.options.repeats > 1 ? `, time ${player.round} of ${player.options.repeats}` : ''}
