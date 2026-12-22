@@ -78,13 +78,17 @@ test.for(lines)('$where: "easy to say" only adds hyphens, at the start of syllab
 test.for(lines)('$where: the parts join back into the printed line', ({ printed, words }) => {
   const changes: (string | undefined)[] = []
   let text = ''
+  let before = ''
   for (const word of words) {
     const whole = joinAll(word.parts)
     expect(comparable(whole.text), word.form).toBe(comparable(word.form))
     expect(word.inside ?? [], word.form).toEqual(whole.changes)
-    const joined = text ? join(text, whole.text) : { text: whole.text, change: null }
+    const usual = text ? join(text, whole.text, before) : { text: whole.text, change: null }
+    if (word.apart) expect(usual.change, `${word.form} is kept apart, but nothing would change`).not.toBeNull()
+    const joined = word.apart ? { text: text + whole.text, change: null } : usual
     changes.push(joined.change ?? undefined)
     text = joined.text
+    before = whole.text
   }
   expect(comparable(text)).toBe(comparable(printed))
   expect(words.map((word) => word.join)).toEqual(changes)
@@ -93,6 +97,10 @@ test.for(lines)('$where: the parts join back into the printed line', ({ printed,
 test.for(lines)('$where: every printed word leads to a word that explains it', ({ printed, words }) => {
   const covered = new Set(words.flatMap((word) => word.at))
   expect([...covered].sort((a, b) => a - b)).toEqual(printed.split(' ').map((_, i) => i))
+})
+
+test('words kept apart against the usual sound change say why', () => {
+  for (const { words, where } of lines) for (const word of words) if (word.apart) expect(word.note, `${where}: ${word.form}`).toBeTruthy()
 })
 
 test('uncertain splits say why', () => {

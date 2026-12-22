@@ -40,7 +40,8 @@ function joinVowels(a: string, b: string): string {
   throw new Error(`No rule for ${a} + ${b}`)
 }
 
-export function join(first: string, second: string): Join {
+/** `word` is the last word of `first`, for when `first` is a longer stretch of the line. */
+export function join(first: string, second: string, word = first): Join {
   const a = toSounds(first)
   const b = toSounds(second)
   const last = a.at(-1)!
@@ -58,6 +59,7 @@ export function join(first: string, second: string): Join {
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
     if (!isVowel(next)) return same
+    if ((last === 'e' || last === 'o') && next === 'a') return make(`${last}’`, '', `after ${last}, the a falls silent`)
     if (last === 'e' && next !== 'a') return make('a', next, `e before ${next} becomes a`)
     if (last === 'au') return make('āv', next, `au before ${next} becomes āv`)
     const merged = joinVowels(last, next)
@@ -65,7 +67,7 @@ export function join(first: string, second: string): Join {
   }
 
   if (last === 'ḥ') {
-    if (first === 'saḥ' && isConsonant(next)) return { text: `sa${second}`, change: 'saḥ loses its ḥ before a consonant' }
+    if (word === 'saḥ' && isConsonant(next)) return { text: `${first.slice(0, -1)}${second}`, change: 'saḥ loses its ḥ before a consonant' }
     if (HARD.has(next)) {
       const hiss = next === 't' || next === 'th' ? 's' : next === 'c' || next === 'ch' ? 'ś' : null
       return hiss ? make(hiss, next, `ḥ before ${next} becomes ${hiss}`) : same
@@ -73,7 +75,7 @@ export function join(first: string, second: string): Join {
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
     if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
-    if ((first === 'eṣaḥ' || first === 'saḥ') && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
+    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
