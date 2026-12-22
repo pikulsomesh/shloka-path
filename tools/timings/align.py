@@ -5,7 +5,7 @@
 Needs numpy and ffmpeg. Nothing is downloaded, and no outside speech model is used.
 
 Two methods find the words separately:
-1. A small model of each Sanskrit sound is learned from the clips themselves, and then fitted to every clip.
+1. A small model of each Sanskrit sound is learned from a sample of the clips, and then fitted to every clip.
 2. Loudness and hiss, with the usual length of light and heavy syllables. Nothing is learned.
 A line gets word times only if the two agree on every word after the first. The app lights up other lines whole.
 The times are an estimate. No person has checked them.
@@ -13,11 +13,15 @@ The times are an estimate. No person has checked them.
 import argparse
 import glob
 import json
+import multiprocessing
 import os
 import re
 import subprocess
 
-import numpy as np
+# Every clip has a process of its own, so the arithmetic inside one must not start more.
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+
+import numpy as np  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RATE = 16000
@@ -27,6 +31,7 @@ AGREE = 0.15  # seconds that the two methods may differ on the start of a word
 FEWEST = 12  # a sound heard less often than this shares the model of a similar sound
 STATES = 3
 ROUNDS = 24
+SAMPLE = 800  # clips to learn the sounds from, spread evenly over all texts
 
 SOUNDS = re.compile("kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|ai|au|[a-zāīūṛṝḷṅñṭḍṇśṣṃḥ]")
 LONG = {"ā", "ī", "ū", "ṝ", "e", "ai", "o", "au"}
@@ -54,11 +59,13 @@ def words_of(text):
 def usual_length(words):
     """How long each sound usually lasts, in seconds. The last vowel of a line is held."""
     flat = [sound for word in words for sound in word]
+    closing = {sum(map(len, words[: n + 1])) - 1 for n in range(len(words))}
     last = max(i for i, sound in enumerate(flat) if sound in VOWELS)
     lengths = []
     for i, sound in enumerate(flat):
         if sound not in VOWELS:
-            lengths.append(0.15 if sound == "ḥ" else 0.12 if sound in HISS else 0.08)
+            hummed = sound == "ṃ" and i in closing  # this voice holds the hum at the end of a word
+            lengths.append(0.2 if hummed else 0.15 if sound == "ḥ" else 0.12 if sound in HISS else 0.08)
             continue
         after = [s in VOWELS for s in flat[i + 1 :]]
         between = after.index(True) if True in after else len(after)
@@ -136,66 +143,91 @@ def best_path(scores, skippable, stay=-0.1, move=-2.3):
     return path
 
 
-def learn(clips):
-    """Finds the words of every clip, and returns the model of each sound that it learned for this."""
+def lay_out(clip, names, ids):
+    """The states that the sounds of a clip go through, with a pause that may be left out around each word."""
+    states, skippable, clip["first"] = [0], [True], []
+    for w, word in enumerate(clip["words"]):
+        if w:
+            states.append(0)
+            skippable.append(True)
+        clip["first"].append(len(states))
+        for sound in word:
+            states += [ids[names[sound]] * STATES + k for k in range(STATES)]
+            skippable += [False] * STATES
+    states.append(0)
+    skippable.append(True)
+    clip["states"], clip["skip"] = np.array(states), np.array(skippable)
+
+
+def first_guess(clip):
+    """Spreads the sounds over the clip by their usual lengths."""
+    lengths, weight = iter(usual_length(clip["words"])), [0.02]
+    for w, word in enumerate(clip["words"]):
+        weight += [0.01] if w else []
+        for _ in word:
+            weight += [next(lengths) / STATES] * STATES
+    weight = np.array([*weight, 0.02])
+    loud = np.flatnonzero(clip["loud"] > clip["loud"].max() - 30)
+    begin, end = loud[0], loud[-1] + 1
+    path = np.zeros(len(clip["loud"]), dtype=int)
+    edges = np.cumsum(weight) / weight.sum()
+    path[begin:end] = np.minimum(np.searchsorted(edges, (np.arange(end - begin) + 0.5) / (end - begin)), len(weight) - 1)
+    path[end:] = len(weight) - 1
+    return path
+
+
+def follow(clip, mean, var):
+    """The state that each moment of the clip is in."""
+    x, m, v = clip["features"], mean[clip["states"]], var[clip["states"]]
+    precise = 1 / v
+    scores = -0.5 * ((x**2) @ precise.T - 2 * x @ (m * precise).T + (m**2 * precise + np.log(v)).sum(1))
+    return best_path(scores * 0.5, clip["skip"])
+
+
+sample = []  # filled before the worker processes start, so that they all have it
+
+
+def follow_sample(n, mean, var):
+    return follow(sample[n], mean, var)
+
+
+def learn():
+    """Learns a model of each sound from the sample."""
     counts = {}
-    for clip in clips:
+    for clip in sample:
         for sound in sum(clip["words"], []):
             counts[sound] = counts.get(sound, 0) + 1
     names = {}
-    for sound in counts:
+    for sound in sorted(VOWELS | set(SIMILAR) | set(counts)):
         name = sound
         while counts.get(name, 0) < FEWEST and name in SIMILAR:
             name = SIMILAR[name]
         names[sound] = name
     ids = {name: i for i, name in enumerate(["pause", *sorted(set(names.values()))])}
+    for clip in sample:
+        lay_out(clip, names, ids)
 
-    for clip in clips:
-        states, skippable, clip["first"] = [0], [True], []
-        for w, word in enumerate(clip["words"]):
-            if w:
-                states.append(0)
-                skippable.append(True)
-            clip["first"].append(len(states))
-            for sound in word:
-                states += [ids[names[sound]] * STATES + k for k in range(STATES)]
-                skippable += [False] * STATES
-        states.append(0)
-        skippable.append(True)
-        clip["states"], clip["skip"] = np.array(states), np.array(skippable)
-        # The first guess spreads the sounds over the clip by their usual lengths.
-        lengths, weight = iter(usual_length(clip["words"])), [0.02]
-        for w, word in enumerate(clip["words"]):
-            weight += [0.01] if w else []
-            for _ in word:
-                weight += [next(lengths) / STATES] * STATES
-        weight = np.array([*weight, 0.02])
-        loud = np.flatnonzero(clip["loud"] > clip["loud"].max() - 30)
-        begin, end = loud[0], loud[-1] + 1
-        path = np.zeros(len(clip["loud"]), dtype=int)
-        edges = np.cumsum(weight) / weight.sum()
-        path[begin:end] = np.minimum(np.searchsorted(edges, (np.arange(end - begin) + 0.5) / (end - begin)), len(states) - 1)
-        path[end:] = len(states) - 1
-        clip["path"] = path
-
-    everything = np.concatenate([clip["features"] for clip in clips])
+    everything = np.concatenate([clip["features"] for clip in sample])
     floor = everything.var(0) * 0.05
     size = len(ids) * STATES
-    for _ in range(ROUNDS):
-        label = np.concatenate([clip["states"][clip["path"]] for clip in clips])
-        mean, var = np.tile(everything.mean(0), (size, 1)), np.tile(everything.var(0), (size, 1))
-        for s in np.unique(label):
-            part = everything[label == s]
-            if len(part) >= 5:
-                mean[s], var[s] = part.mean(0), np.maximum(part.var(0), floor)
-        for clip in clips:
-            x, m, v = clip["features"], mean[clip["states"]], var[clip["states"]]
-            precise = 1 / v
-            scores = -0.5 * ((x**2) @ precise.T - 2 * x @ (m * precise).T + (m**2 * precise + np.log(v)).sum(1))
-            clip["path"] = best_path(scores * 0.5, clip["skip"])
-    for clip in clips:
-        clip["learned"] = [float(np.searchsorted(clip["path"], first) * STEP) for first in clip["first"]]
-    return ids, names, mean, var
+    paths = [first_guess(clip) for clip in sample]
+    with multiprocessing.Pool() as pool:
+        for _ in range(ROUNDS):
+            label = np.concatenate([clip["states"][path] for clip, path in zip(sample, paths)])
+            mean, var = np.tile(everything.mean(0), (size, 1)), np.tile(everything.var(0), (size, 1))
+            for s in np.unique(label):
+                part = everything[label == s]
+                if len(part) >= 5:
+                    mean[s], var[s] = part.mean(0), np.maximum(part.var(0), floor)
+            paths = pool.starmap(follow_sample, [(n, mean, var) for n in range(len(sample))], chunksize=20)
+    return names, ids, mean, var
+
+
+def fit(clip, model):
+    names, ids, mean, var = model
+    lay_out(clip, names, ids)
+    path = follow(clip, mean, var)
+    clip["learned"] = [float(np.searchsorted(path, first) * STEP) for first in clip["first"]]
 
 
 # Method 2: loudness, hiss and the usual length of syllables.
@@ -265,6 +297,24 @@ def measure(clip):
     clip["measured"] = [float(begins[s] * STEP) for s in starts]
 
 
+def prepare(path, record):
+    bands, centres = spectra(load(path))
+    return {
+        "id": record["id"], "text": record["text"], "words": words_of(record["text"]), "bands": bands, "centres": centres,
+        "features": cepstra(bands), "loud": 10 * np.log10(bands.sum(1) + 1e-9),
+    }
+
+
+def time_words(path, record, model):
+    """Times the words of one clip by both methods."""
+    clip = prepare(path, record)
+    fit(clip, model)
+    measure(clip)
+    # The first word lights up as soon as its line begins, so its time does not matter.
+    apart = max([abs(x - y) for x, y in zip(clip["learned"][1:], clip["measured"][1:])], default=0.0)
+    return {k: clip[k] for k in ("id", "text", "learned", "measured")} | {"apart": apart, "good": apart <= AGREE}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("clips")
@@ -272,7 +322,7 @@ def main():
     ap.add_argument("--report", help="where to write both methods' times for every line")
     a = ap.parse_args()
 
-    clips = []
+    records = []
     for path in sorted(glob.glob(f"{a.clips}/**/*.json", recursive=True)):
         with open(path, encoding="utf-8") as f:
             record = json.load(f)
@@ -281,22 +331,18 @@ def main():
         # A clip that failed its check may lack a word, and is never played.
         if not re.fullmatch(r"[a-z0-9-]+", record.get("id", "")) or record["screen"]["result"] != "pass":
             continue
-        samples = load(path[:-5] + ".mp3")
-        bands, centres = spectra(samples)
-        clips.append({
-            "id": record["id"], "sha256": record["sha256"], "text": record["text"], "words": words_of(record["text"]),
-            "bands": bands, "centres": centres, "features": cepstra(bands), "loud": 10 * np.log10(bands.sum(1) + 1e-9),
-        })
-    learn(clips)
-    lines, report = {}, []
-    for clip in clips:
-        measure(clip)
-        # The first word lights up as soon as its line begins, so its time does not matter.
-        apart = [abs(x - y) for x, y in zip(clip["learned"][1:], clip["measured"][1:])] or [0.0]
-        good = max(apart) <= AGREE
-        if good:
-            lines[clip["id"]] = {"sha256": clip["sha256"][:8], "words": [round(t, 2) for t in clip["learned"]]}
-        report.append({k: clip[k] for k in ("id", "text", "learned", "measured")} | {"apart": max(apart), "good": good})
+        records.append((path[:-5] + ".mp3", record))
+    step = max(1, len(records) // SAMPLE)
+    with multiprocessing.Pool() as pool:
+        sample.extend(pool.starmap(prepare, records[::step], chunksize=10))
+    model = learn()
+    with multiprocessing.Pool() as pool:
+        report = pool.starmap(time_words, [(*record, model) for record in records], chunksize=20)
+    lines = {
+        line["id"]: {"sha256": record["sha256"][:8], "words": [round(t, 2) for t in line["learned"]]}
+        for line, (_, record) in zip(report, records)
+        if line["good"]
+    }
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as f:
         rows = ",\n".join(f" {json.dumps(k)}: {json.dumps(v)}" for k, v in sorted(lines.items()))
@@ -304,7 +350,7 @@ def main():
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
             json.dump(report, f, ensure_ascii=False, indent=1)
-    print(f"{len(lines)} of {len(clips)} lines have word times")
+    print(f"{len(lines)} of {len(records)} lines have word times")
 
 
 if __name__ == "__main__":
