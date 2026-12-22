@@ -31,7 +31,7 @@
 </script>
 
 <section aria-labelledby="device-voice">
-  <h2 id="device-voice">Computer voice on this device</h2>
+  <h2 id="device-voice">Computer voice</h2>
   {#if !deviceVoice.possible}
     <p>Recorded chanting plays here. The voice that chants everything else needs a recent computer or Android phone with Chrome or Edge.</p>
   {:else if deviceVoice.on}

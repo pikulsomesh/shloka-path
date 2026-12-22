@@ -43,7 +43,7 @@ test('asks only after a tap, and remembers "Not now"', async ({ page }) => {
   await expect(dialog(page)).toContainText('You can turn on the computer voice in Settings.')
   expect(host.asked).toEqual([])
   await dialog(page).getByRole('link', { name: 'Settings' }).click()
-  await expect(page.getByRole('heading', { name: 'Computer voice on this device' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Computer voice' })).toBeVisible()
   await expect(dialog(page)).toHaveCount(0)
 })
 
@@ -69,7 +69,7 @@ test('downloads once, makes a verse, and makes it only once', async ({ page }) =
 test('can be stopped, and says when the connection fails', async ({ page }) => {
   const letGo = host.shut()
   await open(page, './#/settings')
-  const panel = page.getByRole('region', { name: 'Computer voice on this device' })
+  const panel = page.getByRole('region', { name: 'Computer voice' })
   await panel.getByRole('button', { name: 'Download the voice' }).click()
   await dialog(page).or(panel).getByRole('button', { name: 'Cancel' }).first().click({ timeout: 20_000 })
   letGo()
@@ -89,7 +89,7 @@ test('can be removed in Settings with everything it made', async ({ page }) => {
   await dialog(page).getByRole('button', { name: 'Play', exact: true }).click()
   await expect.poll(() => made(page)).toBe(2)
   await page.goto(`${page.url().split('#')[0]}#/settings`)
-  const panel = page.getByRole('region', { name: 'Computer voice on this device' })
+  const panel = page.getByRole('region', { name: 'Computer voice' })
   await expect(panel).toContainText('On.')
   await panel.getByRole('button', { name: 'Remove the voice' }).click()
   await panel.getByRole('button', { name: 'Delete it' }).click()
