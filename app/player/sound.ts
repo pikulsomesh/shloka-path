@@ -1,4 +1,4 @@
-import type { Clip, PlayerItem, PlayerLine } from './catalog'
+import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000
 
@@ -11,10 +11,10 @@ export interface Cue {
   line?: number
   start: number
   end: number
+  /** When each printed word of the line starts, on the same clock as start and end. */
+  words?: number[]
 }
 
-/** Length of one test tone. */
-const TONE = 0.28
 const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
@@ -24,16 +24,17 @@ const SHORTEST_TRACK = 6
 export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
 
 /** Lays out one verse as a single track, so that the phone never has a silent moment in which to stop the app. */
-export function layOut(lines: { line: number; seconds: number }[], pause: PauseMode): Cue[] {
+export function layOut(lines: { line: number; seconds: number; words?: number[] }[], pause: PauseMode): Cue[] {
   const cues: Cue[] = []
   let at = 0
-  const add = (kind: Cue['kind'], seconds: number, line?: number) => {
-    cues.push({ kind, line, start: at, end: at + seconds })
+  const add = (kind: Cue['kind'], seconds: number, line?: number, words?: number[]) => {
+    const start = at
+    cues.push({ kind, line, start, end: at + seconds, ...(words && { words: words.map((time) => start + time) }) })
     at += seconds
   }
-  lines.forEach(({ line, seconds }, index) => {
+  lines.forEach(({ line, seconds, words }, index) => {
     if (index > 0) add('gap', LINE_GAP)
-    add('line', seconds, line)
+    add('line', seconds, line, words)
     if (pause === 'half') add('turn', turnSeconds(seconds), line)
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
@@ -59,6 +60,12 @@ export function playingSeconds(
 }
 
 export const cueAt = (cues: Cue[], time: number) => cues.find((cue) => time < cue.end) ?? cues.at(-1)
+
+/** The printed word heard at this moment, counted from 0. The first one lights up with its line. */
+export function wordAt(cue: Cue | undefined, time: number): number | undefined {
+  if (cue?.kind !== 'line' || !cue.words) return undefined
+  return Math.max(0, cue.words.findLastIndex((start) => start <= time))
+}
 
 export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
   const buffer = new ArrayBuffer(44 + samples.length * 2)
@@ -135,7 +142,7 @@ export interface Track {
 export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
-    item.lines.map(({ line }, index) => ({ line, seconds: sounds[index]!.length / SAMPLE_RATE })),
+    item.lines.map(({ line, words }, index) => ({ line, words, seconds: sounds[index]!.length / SAMPLE_RATE })),
     pause,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
