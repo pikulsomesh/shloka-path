@@ -73,3 +73,17 @@ test('the page fits a narrow phone in Odia', async ({ page }) => {
   await expect(page.locator('section[aria-labelledby=days]')).toContainText(`1 ଦିନ, ${day} ଠାରୁ`)
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
+
+test('a file chosen before the saved progress has opened is still imported', async ({ page }) => {
+  await page.addInitScript(() => {
+    // As on a busy phone: the browser takes its time to open what it has saved.
+    const open = indexedDB.open.bind(indexedDB)
+    indexedDB.open = (...args) => {
+      const request = open(...args)
+      const set = Object.getOwnPropertyDescriptor(IDBRequest.prototype, 'onsuccess')!.set!
+      Object.defineProperty(request, 'onsuccess', { set: (heard) => set.call(request, (event: Event) => setTimeout(() => heard.call(request, event), 1500)) })
+      return request
+    }
+  })
+  await withHistory(page, [{ day: '2026-12-01', kind: 'step', verse: 'vsn-names-1', step: 'memory', rating: 'easy' }])
+})
