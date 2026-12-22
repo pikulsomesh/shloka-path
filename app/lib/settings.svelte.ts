@@ -4,6 +4,7 @@ import { scripts, toScript, type Script } from './scripts'
 export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
+  second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],
@@ -13,7 +14,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -50,5 +51,7 @@ export function saveSettings(): void {
 }
 
 /** Sanskrit in the learner's chosen script and spelling. `before` is what comes just before in the same word. */
-export const show = (roman: string, before = ''): string =>
-  settings.script !== 'roman' ? toScript(roman, settings.script, before) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman
+export const show = (roman: string, before = ''): string => showIn(settings.script, roman, before)
+
+export const showIn = (script: Script, roman: string, before = ''): string =>
+  script !== 'roman' ? toScript(roman, script, before) : settings.longMarks === 'marked' ? withLongMarks(roman) : roman

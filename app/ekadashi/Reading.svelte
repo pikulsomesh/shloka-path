@@ -9,6 +9,7 @@
   import { progress } from '../progress/progress.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import SecondLine from '../reader/SecondLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
@@ -63,7 +64,7 @@
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
-    void [view, settings.size, settings.script, settings.longMarks, settings.marks]
+    void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
     tick().then(() =>
@@ -160,6 +161,7 @@
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
+          <SecondLine {line} {view} />
         {/each}
       </article>
     {/each}

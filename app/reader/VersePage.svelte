@@ -1,0 +1,101 @@
+<script lang="ts">
+  import type { Word } from '../../content/types'
+  import DisplayButton from '../lib/DisplayButton.svelte'
+  import { dandaAfter } from '../lib/metre'
+  import { versePanels } from '../lib/plugins'
+  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { settings } from '../lib/settings.svelte'
+  import { findVerse, texts, verseTitle } from '../lib/text'
+  import { recordedVerse } from '../player/source'
+  import VersePlayer from '../player/VersePlayer.svelte'
+  import Commentary from './Commentary.svelte'
+  import SanskritLine from './SanskritLine.svelte'
+  import SecondLine from './SecondLine.svelte'
+  import { direction } from './swipe'
+  import WordDetails from './WordDetails.svelte'
+  import WordList from './WordList.svelte'
+
+  /** #/verse/vsn-names-43. Without a verse it shows the first of the names. */
+  let { rest }: { rest: string[] } = $props()
+
+  const found = $derived(findVerse(rest[0] ?? '') ?? findVerse('vsn-names-1') ?? { verse: texts[0]!.verses[0]!, text: texts[0]! })
+  const verse = $derived(found.verse)
+  const text = $derived(found.text)
+  const at = $derived(text.verses.indexOf(verse))
+  const before = $derived(text.verses[at - 1])
+  const after = $derived(text.verses[at + 1])
+  const title = $derived(verseTitle(verse, text.sections.find(({ verses }) => verses.includes(verse))!))
+  const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
+
+  let picked = $state.raw<{ line: number; words: Word[] } | null>(null)
+  let start: Touch | null = null
+
+  // Another verse starts at its top.
+  $effect(() => {
+    void verse
+    window.scrollTo(0, 0)
+  })
+
+  function ontouchend(event: TouchEvent) {
+    const end = event.changedTouches[0]
+    const way = start && end ? direction(start, end, innerWidth) : null
+    start = null
+    const next = way === 'next' ? after : way === 'previous' ? before : undefined
+    if (next && !picked) location.hash = `#/verse/${next.id}`
+  }
+</script>
+
+<!-- A swipe does the same as the links under the verse. -->
+<svelte:window ontouchstart={(event) => (start = event.touches.length === 1 ? event.touches[0]! : null)} {ontouchend} />
+
+<p class="back"><a href="#/read/{verse.id}">{text.title}</a></p>
+<div class="head">
+  <h1>{title}</h1>
+  <span class="tools"><ScriptButton /><DisplayButton /></span>
+</div>
+<div class="about">
+  {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
+  {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+</div>
+
+<div class="verse">
+  {#if verse.speaker}<SanskritLine line={verse.speaker} {view} metre="prose" /><SecondLine line={verse.speaker} {view} />{/if}
+  {#each verse.lines as line, i (i)}
+    <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => (picked = { line: i, words })} />
+    <SecondLine {line} {view} />
+  {/each}
+</div>
+
+<nav aria-label="Other verses">
+  {#if before}<a href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
+  {#if after}<a class="next" href="#/verse/{after.id}" rel="next">Next</a>{/if}
+</nav>
+
+{#if recordedVerse(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+
+{#if verse.meaning}
+  <h2>Meaning</h2>
+  <p>{verse.meaning}</p>
+{/if}
+<h2>Word by word</h2>
+<WordList {verse} onpick={(line, words) => (picked = { line, words })} />
+{#if verse.commentary}
+  <Commentary title="Translation and commentary" source="R. A. Sastry, 1927, with Śaṅkara’s comments mixed in." text={verse.commentary} />
+{/if}
+{#key verse}{#each versePanels.filter(({ place }) => place === 'below') as { component: Panel }, i (i)}<Panel {verse} />{/each}{/key}
+
+{#if picked}
+  {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}
+{/if}
+
+<style>
+  .back { margin: 0; }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; position: relative; }
+  .tools { display: flex; flex: none; }
+  .about { display: flex; align-items: center; min-height: 1.5rem; }
+  .verse { --line-size: 1.75rem; margin: 1.25rem 0; }
+  .player { margin: 1.25rem 0; }
+  nav { display: flex; justify-content: space-between; border-block: 1px solid var(--line); }
+  nav a { min-width: 5rem; line-height: 3.25rem; }
+  .next { margin-left: auto; text-align: right; }
+</style>
