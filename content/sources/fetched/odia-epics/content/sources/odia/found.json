@@ -1,0 +1,523 @@
+{
+"rights": {
+"rightsinfo": {
+"url": "https://creativecommons.org/licenses/by-sa/4.0/deed.or",
+"text": "Creative Commons Attribution-Share Alike 4.0"
+},
+"namespaces": {
+"-2": {
+"id": -2,
+"case": "first-letter",
+"name": "ମାଧ୍ୟମ",
+"subpages": false,
+"canonical": "Media",
+"content": false,
+"nonincludable": false
+},
+"-1": {
+"id": -1,
+"case": "first-letter",
+"name": "ବିଶେଷ",
+"subpages": false,
+"canonical": "Special",
+"content": false,
+"nonincludable": false
+},
+"0": {
+"id": 0,
+"case": "first-letter",
+"name": "",
+"subpages": true,
+"content": true,
+"nonincludable": false
+},
+"1": {
+"id": 1,
+"case": "first-letter",
+"name": "ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Talk",
+"content": false,
+"nonincludable": false
+},
+"2": {
+"id": 2,
+"case": "first-letter",
+"name": "ବ୍ୟବହାରକାରୀ",
+"subpages": true,
+"canonical": "User",
+"content": false,
+"nonincludable": false
+},
+"3": {
+"id": 3,
+"case": "first-letter",
+"name": "ବ୍ୟବହାରକାରୀଙ୍କ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "User talk",
+"content": false,
+"nonincludable": false
+},
+"4": {
+"id": 4,
+"case": "first-letter",
+"name": "ଉଇକିପାଠାଗାର",
+"subpages": true,
+"canonical": "Project",
+"content": false,
+"nonincludable": false
+},
+"5": {
+"id": 5,
+"case": "first-letter",
+"name": "ଉଇକିପାଠାଗାର ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Project talk",
+"content": false,
+"nonincludable": false
+},
+"6": {
+"id": 6,
+"case": "first-letter",
+"name": "ଫାଇଲ",
+"subpages": false,
+"canonical": "File",
+"content": false,
+"nonincludable": false
+},
+"7": {
+"id": 7,
+"case": "first-letter",
+"name": "ଫାଇଲ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "File talk",
+"content": false,
+"nonincludable": false
+},
+"8": {
+"id": 8,
+"case": "first-letter",
+"name": "ମିଡ଼ିଆଉଇକି",
+"subpages": false,
+"canonical": "MediaWiki",
+"content": false,
+"nonincludable": false,
+"namespaceprotection": "editinterface"
+},
+"9": {
+"id": 9,
+"case": "first-letter",
+"name": "ମିଡ଼ିଆଉଇକି ଆଲୋଚନା",
+"subpages": true,
+"canonical": "MediaWiki talk",
+"content": false,
+"nonincludable": false
+},
+"10": {
+"id": 10,
+"case": "first-letter",
+"name": "ଛାଞ୍ଚ",
+"subpages": true,
+"canonical": "Template",
+"content": false,
+"nonincludable": false
+},
+"11": {
+"id": 11,
+"case": "first-letter",
+"name": "ଛାଞ୍ଚ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Template talk",
+"content": false,
+"nonincludable": false
+},
+"12": {
+"id": 12,
+"case": "first-letter",
+"name": "ସହଯୋଗ",
+"subpages": true,
+"canonical": "Help",
+"content": false,
+"nonincludable": false
+},
+"13": {
+"id": 13,
+"case": "first-letter",
+"name": "ସହଯୋଗ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Help talk",
+"content": false,
+"nonincludable": false
+},
+"14": {
+"id": 14,
+"case": "first-letter",
+"name": "ଶ୍ରେଣୀ",
+"subpages": true,
+"canonical": "Category",
+"content": false,
+"nonincludable": false
+},
+"15": {
+"id": 15,
+"case": "first-letter",
+"name": "ଶ୍ରେଣୀ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Category talk",
+"content": false,
+"nonincludable": false
+},
+"250": {
+"id": 250,
+"case": "first-letter",
+"name": "ପୃଷ୍ଠା",
+"subpages": true,
+"canonical": "Page",
+"content": true,
+"nonincludable": false
+},
+"251": {
+"id": 251,
+"case": "first-letter",
+"name": "ପୃଷ୍ଠା ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Page talk",
+"content": false,
+"nonincludable": false
+},
+"252": {
+"id": 252,
+"case": "first-letter",
+"name": "ସୂଚୀ",
+"subpages": true,
+"canonical": "Index",
+"content": true,
+"nonincludable": false
+},
+"253": {
+"id": 253,
+"case": "first-letter",
+"name": "ସୂଚୀ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Index talk",
+"content": false,
+"nonincludable": false
+},
+"710": {
+"id": 710,
+"case": "first-letter",
+"name": "TimedText",
+"subpages": false,
+"canonical": "TimedText",
+"content": false,
+"nonincludable": false
+},
+"711": {
+"id": 711,
+"case": "first-letter",
+"name": "TimedText talk",
+"subpages": false,
+"canonical": "TimedText talk",
+"content": false,
+"nonincludable": false
+},
+"828": {
+"id": 828,
+"case": "first-letter",
+"name": "ମଡ୍ୟୁଲ",
+"subpages": true,
+"canonical": "Module",
+"content": false,
+"nonincludable": false
+},
+"829": {
+"id": 829,
+"case": "first-letter",
+"name": "ମଡ୍ୟୁଲ ଆଲୋଚନା",
+"subpages": true,
+"canonical": "Module talk",
+"content": false,
+"nonincludable": false
+},
+"1728": {
+"id": 1728,
+"case": "first-letter",
+"name": "Event",
+"subpages": true,
+"canonical": "Event",
+"content": false,
+"nonincludable": false
+},
+"1729": {
+"id": 1729,
+"case": "first-letter",
+"name": "Event talk",
+"subpages": true,
+"canonical": "Event talk",
+"content": false,
+"nonincludable": false
+}
+}
+},
+"ସାରଳା ମହାଭାରତ 0": [
+"ସାରଳା ମହାଭାରତ"
+],
+"ସାରଳା ମହାଭାରତ 1": [
+"ଆଲୋଚନା:ସାରଳା ମହାଭାରତ"
+],
+"ମହାଭାରତ 0": [],
+"ମହାଭାରତ 1": [],
+"ଜଗମୋହନ ରାମାୟଣ 0": [
+"ଜଗମୋହନ ରାମାୟଣ",
+"ଜଗମୋହନ ରାମାୟଣ/୧",
+"ଜଗମୋହନ ରାମାୟଣ/୨"
+],
+"ଜଗମୋହନ ରାମାୟଣ 1": [],
+"ଦାଣ୍ଡି ରାମାୟଣ 0": [
+"ଦାଣ୍ଡି ରାମାୟଣ"
+],
+"ଦାଣ୍ଡି ରାମାୟଣ 1": [],
+"ରାମାୟଣ 0": [],
+"ରାମାୟଣ 1": [],
+"ଭଜନ ମାଳା 0": [
+"ଭଜନ ମାଳା",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳ ଶଇଳ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳଗିରି",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳାଚଳ ବାସୀ",
+"ଭଜନ ମାଳା/ଏକା ତୋ ଭକତ ଜୀବନ",
+"ଭଜନ ମାଳା/କାଳିଆ ଧନ",
+"ଭଜନ ମାଳା/କେଣେ ଘେନି ଯାଉଛ ଜଗନ୍ନାଥଙ୍କୁ",
+"ଭଜନ ମାଳା/ଚାଲ ସଖୀ ଆମ୍ଭେ ଦର୍ଶନ କରିବା",
+"ଭଜନ ମାଳା/ଜଗବନ୍ଧୁ ହେ ଗୋସାଇଁ",
+"ଭଜନ ମାଳା/ଜୀବନରେ ଥିବି ଯେବେ ଯିବି ବୃନ୍ଦାବନ",
+"ଭଜନ ମାଳା/ଦୀନବନ୍ଧୁ ହୋ",
+"ଭଜନ ମାଳା/ବୃନ୍ଦାବନେ ବଂଶୀ କେ ବଜାଇଲା"
+],
+"ଭଜନ ମାଳା 1": [
+"ଆଲୋଚନା:ଭଜନ ମାଳା/ଆହେ ନୀଳ ଶଇଳ"
+],
+"ସାଲବେଗ 0": [
+"ସାଲବେଗ"
+],
+"ସାଲବେଗ 1": [],
+"search ସାଲବେଗ": [
+"ଲେଖକ:ସାଲବେଗ",
+"ଭଜନ ମାଳା/କେଣେ ଘେନି ଯାଉଛ ଜଗନ୍ନାଥଙ୍କୁ",
+"କାହିଁପାଇଁ ଚକାଡୋଳା",
+"ଭଜନ ମାଳା/ଏକା ତୋ ଭକତ ଜୀବନ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳାଚଳ ବାସୀ",
+"ଭଜନ ମାଳା/ଜୀବନରେ ଥିବି ଯେବେ ଯିବି ବୃନ୍ଦାବନ",
+"ଭଜନ ମାଳା/ବୃନ୍ଦାବନେ ବଂଶୀ କେ ବଜାଇଲା",
+"ଭଜନ ମାଳା/କାଳିଆ ଧନ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳ ଶଇଳ",
+"କେଣେ ଘେନି ଯାଉଛ ଜଗନ୍ନାଥଙ୍କୁ",
+"ଚାଲ ସଖୀ ଆମ୍ଭେ ଦର୍ଶନ କରିବା",
+"ଜଗବନ୍ଧୁ ହେ ଗୋସାଇଁ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳଗିରି",
+"ଦାର୍ଢ଼୍ୟତା ଭକ୍ତି",
+"ଭଜନ ମାଳା/ଜଗବନ୍ଧୁ ହେ ଗୋସାଇଁ",
+"ଭଜନ ମାଳା/ଦୀନବନ୍ଧୁ ହୋ",
+"ଭଜନ ମାଳା/ଚାଲ ସଖୀ ଆମ୍ଭେ ଦର୍ଶନ କରିବା",
+"ଆହେ ରାମହରି",
+"ଜଣାଣ ଚୟନ",
+"ଫାଇଲ:LL-Q33810 (ori)-Psubhashish-ସାଲବେଗ.wav",
+"ଫାଇଲ:LL-Q33810 (ori)-Sangram Keshari Senapati (Ssgapu22)-ସାଲବେଗ.wav",
+"ଭଜନ ମାଳା",
+"ଫାଇଲ:LL-Q33810 (ori)-Sangram Keshari Senapati (Ssgapu22)-ଭକ୍ତ ସାଲବେଗ.wav",
+"ପୃଷ୍ଠା:Typical selections from Oriya literature.pdf/୩୫୪",
+"ପୃଷ୍ଠା:Janana Chayana.pdf/୫",
+"ପ୍ରଧାନ ପୃଷ୍ଠା",
+"ପୃଷ୍ଠା:Janana Chayana.pdf/୧୬",
+"ପୃଷ୍ଠା:Typical selections from Oriya literature.pdf/୩୫୩",
+"ପୃଷ୍ଠା:Baishanaba Padabali.pdf/୯",
+"ଉଇକିପାଠାଗାର:Authors-ସ",
+"ବ୍ୟବହାରକାରୀ:MKar/ବାକିଆ କାମ",
+"ଛାଞ୍ଚ:ବହିସୂଚୀ",
+"ବ୍ୟବହାରକାରୀ:Chinmayee Mishra/New Main Page Format",
+"ବ୍ୟବହାରକାରୀ:MKar/Wlcm"
+],
+"search ସାଲବେଗ ଭଜନ": [
+"ଭଜନ ମାଳା/ଆହେ ନୀଳାଚଳ ବାସୀ",
+"ଭଜନ ମାଳା/କାଳିଆ ଧନ",
+"ଭଜନ ମାଳା/କେଣେ ଘେନି ଯାଉଛ ଜଗନ୍ନାଥଙ୍କୁ",
+"ଭଜନ ମାଳା/ଏକା ତୋ ଭକତ ଜୀବନ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳ ଶଇଳ",
+"ଭଜନ ମାଳା/ବୃନ୍ଦାବନେ ବଂଶୀ କେ ବଜାଇଲା",
+"ଭଜନ ମାଳା/ଜୀବନରେ ଥିବି ଯେବେ ଯିବି ବୃନ୍ଦାବନ",
+"ଭଜନ ମାଳା/ଆହେ ନୀଳଗିରି",
+"ଭଜନ ମାଳା/ଦୀନବନ୍ଧୁ ହୋ",
+"ଭଜନ ମାଳା/ଜଗବନ୍ଧୁ ହେ ଗୋସାଇଁ",
+"ଭଜନ ମାଳା/ଚାଲ ସଖୀ ଆମ୍ଭେ ଦର୍ଶନ କରିବା",
+"ଭଜନ ମାଳା",
+"ପୃଷ୍ଠା:Baishanaba Padabali.pdf/୯",
+"ପ୍ରଧାନ ପୃଷ୍ଠା",
+"ଛାଞ୍ଚ:ବହିସୂଚୀ",
+"ବ୍ୟବହାରକାରୀ:Chinmayee Mishra/New Main Page Format",
+"ବ୍ୟବହାରକାରୀ:MKar/Wlcm"
+],
+"search ସାରଳା ଦାସ ମହାଭାରତ": [
+[
+"ଲେଖକ:ସାରଳା ଦାସ",
+885
+],
+[
+"ସାରଳା ମହାଭାରତ",
+1525954
+],
+[
+"ପୃଷ୍ଠା:Odisha Itihasa.pdf/୧୦୯",
+6280
+],
+[
+"ପୃଷ୍ଠା:Odisha Itihasa.pdf/୧୧୦",
+5979
+],
+[
+"ପୃଷ୍ଠା:Bhasa o Jatiyata.pdf/୬୨",
+5539
+],
+[
+"ପୃଷ୍ଠା:ShreeJagannath.pdf/୩୮",
+4713
+],
+[
+"ପୃଷ୍ଠା:ShreeJagannath.pdf/୨୯୧",
+2024
+],
+[
+"ପୃଷ୍ଠା:Odisha Itihasa.pdf/୧୦୩",
+5816
+],
+[
+"ପୃଷ୍ଠା:ShreeJagannath.pdf/୨୪୮",
+5403
+],
+[
+"ପୃଷ୍ଠା:Aama Madhusudan.pdf/୩୬୧",
+5391
+],
+[
+"ପୃଷ୍ଠା:Odisha Itihasa.pdf/୨୦",
+5845
+],
+[
+"ଓଡ଼ିଶାର ସ୍ମରଣୀୟ ଶିକ୍ଷକ ବୃନ୍ଦ",
+86
+]
+],
+"search ବଳରାମ ଦାସ ରାମାୟଣ": [
+[
+"ଲେଖକ:ବଳରାମ ଦାସ",
+3009
+],
+[
+"ଅବକାଶଚିନ୍ତା/ବଳରାମ ଦାସ",
+2735
+],
+[
+"ଜଗମୋହନ ରାମାୟଣ",
+1402
+],
+[
+"ଜଗମୋହନ ରାମାୟଣ/୨",
+8086
+],
+[
+"ଜଗମୋହନ ରାମାୟଣ/୧",
+61639
+],
+[
+"ପୃଷ୍ଠା:Abakash chinta.pdf/୨୩",
+2065
+],
+[
+"ଓଡ଼ିଆ ଭାଗବତ/୧୨",
+455024
+],
+[
+"ହରିବଂଶ/ଦ୍ୱିତୀୟ ଖଣ୍ଡ",
+945004
+],
+[
+"ପୃଷ୍ଠା:Typical selections from Oriya literature.pdf/୬୩",
+3050
+],
+[
+"ପୃଷ୍ଠା:Aama Madhusudan.pdf/୩୬୧",
+5391
+],
+[
+"ଉଇକିପାଠାଗାର:ଲିଖନ ପ୍ରକଳ୍ପ",
+6861
+],
+[
+"ପ୍ରଧାନ ପୃଷ୍ଠା",
+2136
+],
+[
+"ସାରଳା ମହାଭାରତ",
+1525954
+],
+[
+"ହରିବଂଶ/ତୃତୀୟ ଖଣ୍ଡ",
+1190652
+],
+[
+"ହରିବଂଶ/ଚତୁର୍ଥ ଖଣ୍ଡ",
+804411
+],
+[
+"ଓଡ଼ିଶାର ସ୍ମରଣୀୟ ଶିକ୍ଷକ ବୃନ୍ଦ",
+86
+],
+[
+"ହରିବଂଶ/ପ୍ରଥମ ଖଣ୍ଡ",
+941591
+],
+[
+"ଛାଞ୍ଚ:ବହିସୂଚୀ",
+8203
+],
+[
+"ବ୍ୟବହାରକାରୀ:Ssgapu22/ଅଲଗା କାମ",
+322
+],
+[
+"ବ୍ୟବହାରକାରୀ:Chinmayee Mishra/New Main Page Format",
+2136
+],
+[
+"ବ୍ୟବହାରକାରୀ:MKar/Wlcm",
+5476
+]
+],
+"search ଦାଣ୍ଡି ରାମାୟଣ": [
+[
+"ଜଗମୋହନ ରାମାୟଣ",
+1402
+],
+[
+"ଲେଖକ:ବଳରାମ ଦାସ",
+3009
+],
+[
+"ପୃଷ୍ଠା:Aama Madhusudan.pdf/୩୬୧",
+5391
+]
+],
+"commons Sarala Dasa": [
+"Category:Navagunjara (mythical creature)",
+"File:Painting of Sarala Dasa.jpg",
+"File:Sarala Dasa.jpg",
+"File:Sārala Dāsa.jpg",
+"File:Or-ସାରଳା ଦାସ.wav"
+],
+"commons Balarama Dasa": [
+"File:Balarama Das.jpg",
+"File:Balarama Dasa.jpg",
+"File:Bhakta Kabi Balarama Dasa.jpg",
+"File:Jagannatha triad worshipped by Balarama Dasa at Erabanga Pitha.jpg",
+"File:Or-ବଳରାମ ଦାସ.wav"
+],
+"commons Salabega": []
+}
