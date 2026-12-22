@@ -98,7 +98,6 @@
 <p class="message" role="status">{message}</p>
 
 <style>
-  .main { text-decoration: none; }
   fieldset { margin: 0; padding: 0; border: 0; }
   legend { color: var(--muted); }
   label { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }

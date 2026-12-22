@@ -44,7 +44,7 @@
     <ul>
       {#each joins as join (join.from.id)}
         <li>
-          <a class="row" href="#/what-next/{join.from.id}">
+          <a class="row opens" href="#/what-next/{join.from.id}">
             <span>After {titleOf(join.from)}</span>
             {#if again.includes(join)}<span class="state">Say again</span>{:else if tried.has(join.from.id)}<span class="state">Tried</span>{/if}
           </a>
@@ -65,5 +65,5 @@
   h3 { margin: 0; font-size: 1.15rem; }
   .state { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
-  .row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; color: var(--ink); }
 </style>

@@ -131,9 +131,9 @@
 <Invite {checks} open={store.queue.open} />
 
 <style>
-  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0.75rem 0; }
-  nav a { line-height: 2.75rem; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
-  nav a[aria-current] { color: var(--ink); border-color: var(--accent); }
+  nav { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0.75rem 0; }
+  nav a { padding: 0 0.9rem; border-radius: 1.4rem; color: var(--muted); line-height: 2.75rem; }
+  nav a[aria-current] { background: var(--accent-wash); color: var(--accent); font-weight: 600; }
   nav span { font-variant-numeric: tabular-nums; }
   [role='group'] { outline: none; scroll-margin-top: 1rem; }
   .progress { color: var(--muted); }

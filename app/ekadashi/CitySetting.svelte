@@ -3,8 +3,4 @@
 </script>
 
 <h2>City for Ekadashi dates</h2>
-<p>{chosen.place.name}. <a href="#/ekadashi/city">Change city</a></p>
-
-<style>
-  a { line-height: 2.75rem; }
-</style>
+<p>{chosen.place.name}. <a class="go" href="#/ekadashi/city">Change city</a></p>

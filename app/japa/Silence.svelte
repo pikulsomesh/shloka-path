@@ -25,7 +25,7 @@
 
 <div class="page">
   <div class="row">
-    <a href="#/japa/sit">Close</a>
+    <a class="chip" href="#/japa/sit">Close</a>
     <h1>Quiet sitting</h1>
   </div>
   <div class="area">
@@ -49,7 +49,7 @@
 <style>
   .page { display: flex; flex-direction: column; min-height: calc(100dvh - 3.25rem - env(safe-area-inset-top)); max-width: 44rem; margin: 0 auto; }
   .row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
-  .row a { justify-self: start; min-width: 2.75rem; line-height: 2.75rem; }
+  .row a { justify-self: start; padding: 0 0.8rem; }
   h1 { font-size: 1.25rem; letter-spacing: 0; }
   .area {
     flex: 1;

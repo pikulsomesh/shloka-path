@@ -42,7 +42,7 @@
 </p>
 <ul>
   {#each shown as city (`${city.name}, ${city.region}`)}
-    <li><button type="button" onclick={() => onchoose(city)}>{city.name} <span>{city.region}</span></button></li>
+    <li><button type="button" class="opens" onclick={() => onchoose(city)}>{city.name} <span>{city.region}</span></button></li>
   {/each}
 </ul>
 

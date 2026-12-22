@@ -98,9 +98,9 @@
       <button type="button" class="filled" disabled={!picture} onclick={() => (canShareFiles ? hand({ files: [picture!] }) : savePicture())}>
         {canShareFiles ? 'Share picture' : 'Save picture'}
       </button>
-      {#if canShare}<button type="button" onclick={() => hand({ text: asText(share) })}>Share text</button>{/if}
-      <button type="button" onclick={copy}>Copy text</button>
-      <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
+      {#if canShare}<button type="button" class="chip" onclick={() => hand({ text: asText(share) })}>Share text</button>{/if}
+      <button type="button" class="chip" onclick={copy}>Copy text</button>
+      <button type="button" class="chip" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
       <p role="status">{message}</p>
     </footer>
   </div>
@@ -140,7 +140,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem 1rem;
+    gap: 0.5rem;
     margin: 1rem -1.25rem 0;
     padding: 0.6rem 1.25rem max(0.6rem, env(safe-area-inset-bottom));
     background: var(--raised);
@@ -149,5 +149,4 @@
   footer p { flex-basis: 100%; margin: 0; color: var(--muted); }
   footer p:empty { display: none; }
   .filled:disabled { opacity: 0.6; cursor: default; }
-  button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>

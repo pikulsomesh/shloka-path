@@ -63,7 +63,7 @@
       <p>Some of this chanting is unreviewed. A computer voice made it, and no person has checked it yet.</p>
     {/if}
   {/if}
-  <p><a href="#/listen/now">Change what plays</a></p>
+  <p><a class="go" href="#/listen/now">Change what plays</a></p>
 {/if}
 
 <style>

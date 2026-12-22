@@ -91,7 +91,7 @@
       <button type="button" class="outline" onclick={() => (asking = false)}>Keep it</button>
     </p>
   {:else}
-    <button type="button" class="plain" onclick={() => (asking = true)}>Delete this list</button>
+    <button type="button" class="plain chip" onclick={() => (asking = true)}>Delete this list</button>
   {/if}
 </section>
 
@@ -117,6 +117,6 @@
   .tools button { width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 50%; background: none; font-size: 1.1rem; cursor: pointer; }
   .tools button:disabled { opacity: 0.4; cursor: default; }
   .outline { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--accent); border-radius: 1.4rem; background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
-  .plain { min-height: 2.75rem; border: 0; background: none; color: var(--accent); cursor: pointer; justify-self: start; padding: 0; }
+  .plain { justify-self: start; }
   .ask { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 </style>

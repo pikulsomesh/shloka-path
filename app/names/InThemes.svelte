@@ -20,19 +20,20 @@
 
 {#if elsewhere.length > 0}
   <p>
-    <a href="#/names/repeats/{name.n}">Also {elsewhere.length > 1 ? 'names' : 'name'} {elsewhere.map(({ n }) => n).join(', ')}</a>, and explained there again.
+    <a class="within" href="#/names/repeats/{name.n}">Also {elsewhere.length > 1 ? 'names' : 'name'} {elsewhere.map(({ n }) => n).join(', ')}</a>, and explained there again.
   </p>
 {/if}
 {#await themesOf(textId, name.n) then own}
   {#if own.length > 0}
     <p>
       {own.length > 1 ? 'Themes' : 'Theme'}:
-      {#each own as theme, i (theme.id)}{i > 0 ? ', ' : ''}<a href={themesPage(textId, theme.id)}>{theme.title}</a>{/each}
+      {#each own as theme (theme.id)}{" "}<a class="chip" href={themesPage(textId, theme.id)}>{theme.title}</a>{/each}
     </p>
   {/if}
 {/await}
 
 <style>
   p { margin: 0.35rem 0; }
-  a { display: inline-block; line-height: 2.75rem; }
+  .within { line-height: 2.75rem; }
+  .chip { margin: 0.2rem 0.15rem; }
 </style>

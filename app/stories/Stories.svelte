@@ -50,11 +50,11 @@
     <h2>{story.names.length > 1 ? 'Names' : 'Name'} in the hymn</h2>
     <ul>
       {#each story.names as n (n)}
-        <li><a href="#/name/{n}"><span class="sanskrit" lang="sa">{show(names[n - 1]!.roman)}</span> <span class="quiet">Name {n}</span></a></li>
+        <li><a class="opens" href="#/name/{n}"><span class="sanskrit" lang="sa">{show(names[n - 1]!.roman)}</span> <span class="quiet">Name {n}</span></a></li>
       {/each}
     </ul>
   </article>
-  {#if next}<p class="next"><a href="#/stories/{next.id}">Next story: {titleOf(next)}</a></p>{/if}
+  {#if next}<p class="next"><a class="go" href="#/stories/{next.id}">Next story: {titleOf(next)}</a></p>{/if}
 {:else}
   <h1>Stories behind the names</h1>
   {#if file && rest[0]}
@@ -65,7 +65,7 @@
     <ul>
       {#each file.stories as { id, title, names: own } (id)}
         <li>
-          <a href="#/stories/{id}"><strong><Meaning source={storySource(id, 'title')} english={title} /></strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
+          <a class="opens" href="#/stories/{id}"><strong><Meaning source={storySource(id, 'title')} english={title} /></strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
         </li>
       {/each}
     </ul>
@@ -74,7 +74,6 @@
 
 <style>
   .back { margin: 0; }
-  .back a, .next a { display: inline-block; line-height: 2.75rem; }
   .quiet { color: var(--muted); }
   article { max-width: 40rem; }
   article > p { line-height: 1.65; }
@@ -82,7 +81,7 @@
   h2 { margin: 1.5rem 0 0; font: 600 1rem/1.5 var(--ui); }
   ul { list-style: none; margin: 0.5rem 0 1rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  li a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.1rem 1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
+  li a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.1rem 1rem; padding: 0.7rem 0; color: var(--ink); }
   strong { font: 700 1.1rem/1.5 var(--verse); }
   .sanskrit { font: calc(1.2rem * var(--scale))/1.5 var(--script); overflow-wrap: anywhere; }
   @media (hover: hover) {

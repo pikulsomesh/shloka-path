@@ -4,7 +4,7 @@
   /** Most lines come from the features themselves, so that a new one appears here without a change. */
   const parts = [
     {
-      title: 'Read', href: '#/read', about: 'Every verse in easy pieces. Tap a word for its meaning, or the title of a verse to open it on a page of its own.',
+      title: 'Read', href: '#/read', about: 'One verse on each page with its meaning, or as many as your screen holds. Tap a word for its parts. “Aa” changes the page, and “All verses” finds a verse.',
       more: [
         ...linksOn('read'),
         { label: 'Stories behind the names', about: 'What the hymn refers to, told in short', href: '#/stories' },
@@ -29,23 +29,22 @@
 </script>
 
 {#each parts as { title, href, about, more } (href)}
-  <h3><a {href}>{title}</a></h3>
+  <h3><a class="go" {href}>{title}</a></h3>
   <p>{about}</p>
   {#if more.length > 0}
     <ul>
       {#each more as { label, about, href } (href)}
-        <li><a {href}>{label}</a> <span>{about}</span></li>
+        <li class="opens"><a {href}>{label}</a> <span>{about}</span></li>
       {/each}
     </ul>
   {/if}
 {/each}
 
 <style>
-  h3 { margin: 1rem 0 0; font-size: 1.15rem; line-height: 2.75rem; }
+  h3 { margin: 1rem 0 0; font-size: 1.15rem; }
   p { margin: 0; }
   ul { max-width: 40rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
   li { padding: 0.15rem 0 0.4rem; }
-  li a { display: block; line-height: 2.25rem; }
-  h3 a { display: inline-block; }
+  li a { display: block; font-weight: 600; line-height: 2.25rem; }
   span { display: block; color: var(--muted); }
 </style>
