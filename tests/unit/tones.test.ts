@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import { toDevanagari, toRoman } from '../../app/lib/sanskrit'
 import { toScript } from '../../app/lib/scripts'
-import { hasTones, romanTones, withoutTones } from '../../app/lib/tones'
+import { drawTones, hasTones, romanTones, withoutTones } from '../../app/lib/tones'
 import { markLine } from '../../app/reader/marks'
 
 const line = 'sa॒hasra॑śīrṣā॒ puru॑ṣaḥ'
@@ -12,6 +12,10 @@ test('tone marks survive a change of script and can be taken away', () => {
   expect(hasTones(line)).toBe(true)
   expect(withoutTones(line)).toBe('sahasraśīrṣā puruṣaḥ')
   expect(romanTones('pu॑ru॒ā᳚')).toBe('pu\u030dru\u0331ā\u030e')
+})
+
+test('in Roman letters the marks are drawn on their vowels', () => {
+  expect(drawTones(`tv${romanTones('ai॒va॑ pā᳚')}`)).toBe('tv<span class="low">ai</span>v<span class="high">a</span> p<span class="high-long">ā</span>')
 })
 
 test('in Indian scripts the tone mark follows a dot or a visarga', () => {

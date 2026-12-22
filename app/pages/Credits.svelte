@@ -64,6 +64,14 @@
   word breaks and meanings.
 </p>
 <p>
+  The Vedic hymns and the Īśa, Kena and Kaṭha Upaniṣads are from <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a>,
+  shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and wrote the
+  meanings. To check them we compared them with the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and with
+  <a href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>.
+</p>
+<p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>

@@ -4,6 +4,7 @@
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
   import { placeIn } from './place'
+  import { headingOf } from './names'
   import type { BookIndex } from './types'
 
   let { book, opened }: { book: BookEntry; opened?: string } = $props()
@@ -54,12 +55,12 @@
 {:else}
   <p class="start">
     {#if last}
-      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {last.division.title} {last.chapter.id}</a>
+      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {headingOf(last.division, last.chapter)}</a>
     {:else if first}
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. {index.meanings ? 'Word breaks are still to come. No person has checked the text or the English meanings yet.' : 'The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.'}</p>
 
   {#each divisions as division (division.id)}
     <details bind:open={shown[division.id]}>
@@ -83,7 +84,7 @@
   {/each}
 
   <h2>Read without a connection</h2>
-  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1} To keep one part, open it above.{/if}</p>
+  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1}{' '}To keep one part, open it above.{/if}</p>
   <Keep book={book.id} division={book.division} name={book.division ? 'This part' : 'The whole book'} bytes={book.bytes} bind:changes />
 
   <h2>About this text</h2>

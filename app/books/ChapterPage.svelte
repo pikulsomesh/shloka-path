@@ -9,6 +9,7 @@
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
   import { keepPlaceIn } from './place'
+  import { headingOf } from './names'
   import type { BookIndex, PackedChapter } from './types'
   import Choice from '../lib/Choice.svelte'
   import { hasTones } from '../lib/tones'
@@ -67,13 +68,13 @@
 
 {#snippet turn()}
   <nav aria-label="Chapters">
-    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`}</a>{:else}<span></span>{/if}
-    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`} →</a>{:else}<span></span>{/if}
+    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : headingOf(part, entry)}</a>{:else}<span></span>{/if}
+    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : headingOf(part, entry)} →</a>{:else}<span></span>{/if}
   </nav>
 {/snippet}
 
 <p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
-<h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
+<h1>{here ? headingOf(here.part, here.entry) : book.title}</h1>
 
 {#if problem === 'missing'}
   <p>This chapter is not in the book. <a href="#/book/{book.id}">See all chapters</a>.</p>
@@ -84,11 +85,12 @@
 {:else}
   {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
+  {#if here.part.note}<p class="part">{here.part.note}</p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
   <div class="tools"><ScriptButton /><DisplayButton /></div>
   {#if toned}
     <Choice label="Tone marks" bind:value={settings.tones} options={[{ value: 'on', label: 'Show' }, { value: 'off', label: 'Hide' }]} />
-    {#if settings.tones === 'on'}<p class="key">A line below a letter means a low tone. One line above means a raised or falling tone, and two lines a long one. Learn the tones from a teacher: these marks are only a reminder.</p>{/if}
+    {#if settings.tones === 'on'}<p class="key">A line below a letter means a low tone. One line above means a raised or falling tone, and two lines a long one. Learn the tones from a teacher: these marks are only a reminder. While they are shown, long vowels are not underlined.</p>{/if}
   {/if}
 
   <div class="text">
@@ -120,7 +122,8 @@
   .title, .speaker { color: var(--muted); font-family: var(--script); }
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
   .note { padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--accent-wash); }
-  .key { color: var(--muted); font-size: 0.9rem; }
+  .part, .key { color: var(--muted); font-size: 0.9rem; }
+  .unreviewed { display: inline-block; }
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
