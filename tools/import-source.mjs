@@ -5,7 +5,7 @@
 // Its "namavali" forms were cross-checked against sanskritdocuments.org, so they are left out.
 //
 // Never edit names.data.json by hand. Change content/sources/vsn-readings.json for another reading,
-// vsn-meaning-edits.json for the meaning of a whole verse, or content/corrections/sastry.json for a scanning mistake.
+// vsn-meaning-edits.json for the meaning of a whole verse, vsn-name-meaning-edits.json for a name's short meaning, or content/corrections/sastry.json for a scanning mistake.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { toDevanagari } from '../app/lib/sanskrit.ts'
@@ -34,14 +34,20 @@ const readings = new Map(
   load('content/sources/vsn-readings.json').flatMap(({ names = [] }) => names).map((reading) => [reading.name, reading]),
 )
 
+// Sastry's short meanings that do not fit the word. Ours replace them, and the file keeps his.
+const meaningEdits = new Map(load('content/sources/vsn-name-meaning-edits.json').map((edit) => [edit.name, edit]))
+
 const names = read('data/namas.json').map(({ n, shloka, dev, iast, meaning }) => {
   const reading = readings.get(n)
   // Standing alone, a final d is t: vedavit, not vedavid.
   const source = (iast[0].toLowerCase() + iast.slice(1)).replace(/d$/, 't')
   const roman = reading?.printed ?? source
+  const scanned = applyCorrections('meaning', String(n), meaning.en)
+  const edit = meaningEdits.get(n)
+  if (edit && edit.from !== scanned) throw new Error(`Name ${n} now has the meaning "${scanned}", not "${edit.from}"`)
   const given = {
-    meaning: applyCorrections('meaning', String(n), meaning.en),
-    ...(meaning.enSource === 'sastry-heading' ? {} : { meaningSource: meaning.enSource }),
+    meaning: edit?.to ?? scanned,
+    ...(edit ? { meaningSource: 'editorial' } : meaning.enSource === 'sastry-heading' ? {} : { meaningSource: meaning.enSource }),
   }
   return {
     n,
