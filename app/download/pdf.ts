@@ -219,7 +219,7 @@ export async function makePdf(copy: Copy, look: Look, { progress, signal }: Work
   }
   // Roman letters first, because spaces, digits and hyphens come from there.
   await need('a')
-  await need(`ā${copy.title}${copy.titleInScript ?? ''}${copy.language ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.unreviewed}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
+  await need(`ā${copy.title}${copy.titleInScript ?? ''}${copy.language ?? ''}${copy.notes.join('')}${copy.credits.join('')}${copy.chapters.map(({ title, group = '' }) => title + group).join('')}`)
 
   const leading = (text: string, roman: number, indian: number) => (isIndian.test(text) ? indian : roman)
   const small = look.paper === 'a5' ? 0.92 : 1
@@ -237,7 +237,6 @@ export async function makePdf(copy: Copy, look: Look, { progress, signal }: Work
     const foot = page.foot * 0.45
     const number = setter.shaper.shape(String(pages.length + 1))
     drawn += setter.letters(number, page.width - page.side - (number.width * size) / 1000, foot, size, MUTED)
-    if (copy.unreviewed) drawn += setter.letters(setter.shaper.shape(copy.unreviewed), page.side, foot, size, MUTED)
     const contents = await file.stream(drawn)
     pages.push(file.object(`<< /Type /Page /Parent ${tree} 0 R /MediaBox [0 0 ${num(page.width)} ${num(page.height)}] /Resources ${resources} 0 R /Contents ${contents} 0 R >>`))
     drawn = ''

@@ -13,7 +13,7 @@ async function watchPrinting(page: Page) {
   })
 }
 
-test('a text is printed in the reader’s script, with its meanings and the unreviewed note', async ({ page }) => {
+test('a text is printed in the reader’s script, with its meanings and a note on the marks', async ({ page }) => {
   await watchPrinting(page)
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'devanagari', theme: 'dark', pages: 'scroll' })))
   await page.goto('./#/read/text/vsn')
@@ -24,7 +24,7 @@ test('a text is printed in the reader’s script, with its meanings and the unre
   await expect(page.locator('.pages')).toContainText('विष्णुर्-वषट्-कारो')
   await expect(page.locator('.pages article')).toHaveCount(107)
   await expect(page.locator('.pages')).toContainText('The Lord of the past, present and future')
-  await expect(page.locator('.pages .note').first()).toContainText('Unreviewed.')
+  await expect(page.locator('.pages .note').first()).toContainText('A hyphen is a place to split a long word.')
 
   const title = await page.title()
   await page.getByRole('main').getByRole('button', { name: 'Print', exact: true }).click()

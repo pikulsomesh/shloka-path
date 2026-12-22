@@ -16,7 +16,7 @@ test('a pasted verse is shown with breaks, kept, and deleted', async ({ page }) 
 
   const verse = page.getByRole('region', { name: 'Your verse' })
   await expect(verse).toBeFocused()
-  await expect(verse).toContainText('Unreviewed')
+  await expect(verse).toContainText('These word breaks were made automatically.')
   await expect(verse).toContainText(BROKEN)
   await expect(verse).toContainText('anuṣṭubh (śloka). Every line fits.')
   await page.getByRole('radio', { name: 'As printed' }).check()

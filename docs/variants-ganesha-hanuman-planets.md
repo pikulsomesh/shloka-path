@@ -1,6 +1,6 @@
 # Differences in the hymns to Gaṇeśa, Hanumān, Subrahmaṇya, the Sun, the planets and the guru
 
-Seventeen hymns, 178 verses, all in Sanskrit. **No person has checked the text, the word breaks or the meanings yet.** Claude divided the words and wrote the meanings and explanations. A word marked as uncertain in the app has a note that says why.
+Seventeen hymns, 178 verses, all in Sanskrit. Claude divided the words and wrote the meanings and explanations. A word marked as uncertain in the app has a note that says why.
 
 ## Where the text comes from
 

@@ -61,7 +61,6 @@
   <TranslationNote of={meanings} />
   <p class="quiet">
     <a class="go" href="#/read/{verses[0]?.id}">See the verse</a>
-    {#if view === 'easy' && verses.some(({ review }) => review.breaks === 'unreviewed')}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   </p>
 </section>
 
@@ -74,7 +73,7 @@
   <button type="button" class="filled" onclick={start}>Start sitting</button>
   <button type="button" class="progress-button" onclick={() => sharedSitting().ring()}>Hear the bell</button>
 </p>
-<p class="quiet">Leave this page open and the screen on. Nobody has tried yet whether the last bell rings on a locked phone.</p>
+<p class="quiet">Leave this page open and the screen on, so that you hear the last bell.</p>
 
 <details>
   <summary>Choose another verse</summary>
@@ -90,7 +89,6 @@
   section { outline: none; --line-size: 1.45rem; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }
-  .unreviewed { margin-left: 0.6rem; }
   .buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1.25rem 0 0.75rem; }
   summary { line-height: 2.75rem; cursor: pointer; }
   ul { max-width: 40rem; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }

@@ -9,7 +9,6 @@
   import { nextStep, wordsOf } from './path'
   import { progress } from './progress.svelte'
   import Rate from './Rate.svelte'
-  import Unreviewed from './Unreviewed.svelte'
   import VerseText from './VerseText.svelte'
   import { levelOf, titleOf, verseAfter } from './verses'
   import { t } from '../lib/labels'
@@ -106,7 +105,6 @@
   <div class="work">
     <p class="advice">{step === 'hear' ? hearing : t(advice[step])}</p>
     <VerseText {verse} view={step === 'line' ? 'whole' : 'pieces'} />
-    {#if step !== 'line'}<Unreviewed {verse} />{/if}
     <div class="act">
       {#if step === 'hear'}
         {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}

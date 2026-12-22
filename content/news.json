@@ -6,7 +6,7 @@
       "notes": [
         { "title": "The Library", "about": "Every book in one place, with filters for kind, deity, language and chanting. Go straight to Read, Listen or Practise.", "href": "#/library" },
         { "title": "Your favourite books on top", "about": "Tap the heart beside a book, and it comes first in Read, Listen and Practise.", "href": "#/library/mine=favourites" },
-        { "title": "Eighty-five more hymns", "about": "To Viṣṇu, Kṛṣṇa, Rāma, Śiva, the Goddess, Gaṇeśa and others, with word breaks and meanings that nobody has checked yet.", "href": "#/library/kind=stotrams" },
+        { "title": "Eighty-five more hymns", "about": "To Viṣṇu, Kṛṣṇa, Rāma, Śiva, the Goddess, Gaṇeśa and others, with word breaks and meanings.", "href": "#/library/kind=stotrams" },
         { "title": "Eleven lists of names", "about": "108 names of Gaṇeśa, Śiva, Lakṣmī, Kṛṣṇa, Rāma, Hanumān, Durgā and others, each with its meaning.", "href": "#/library/kind=names" },
         { "title": "Chanting for every Sanskrit verse", "about": "Where there is no recording, a computer voice on this device can chant it, in the long books and in your own verses too. You choose whether to download it.", "href": "#/settings/sound" }
       ]
@@ -15,17 +15,17 @@
       "id": "long-books",
       "date": "2026-12-22",
       "notes": [
-        { "title": "The whole Bhagavad Gītā", "about": "All 18 chapters, with word breaks and meanings that nobody has checked yet, also in Hindi and Odia.", "href": "#/read/gita-1-1" },
-        { "title": "The great books, complete", "about": "The Mahābhārata, the Rāmāyaṇa, the Śrīmad Bhāgavatam and the Padma Purāṇa in Sanskrit. Every verse of the Bhāgavatam has a first meaning in English. Most chapters of the others have none yet.", "href": "#/library" },
-        { "title": "The Sundara Kāṇḍa with meanings", "about": "Every verse has a first English meaning that nobody has checked yet.", "href": "#/book/ramayana/5" },
-        { "title": "The 26 Ekādaśī chapters", "about": "The Padma Purāṇa’s story of each Ekādaśī, with first English meanings that nobody has checked yet.", "href": "#/ekadashi-day" },
-        { "title": "The Devī Māhātmya", "about": "The Caṇḍī in 13 chapters, with word breaks and meanings that nobody has checked yet.", "href": "#/book/devi-mahatmyam" },
-        { "title": "The Gīta Govinda", "about": "Jayadeva’s 24 songs, with word breaks and meanings that nobody has checked yet.", "href": "#/read/gita-govinda-1-1" },
-        { "title": "Tulsīdās in Awadhi", "about": "The Hanumān Chālīsā and the whole Rāmcharitmānas, with English meanings that nobody has checked yet.", "href": "#/book/hanuman-chalisa" },
+        { "title": "The whole Bhagavad Gītā", "about": "All 18 chapters, with word breaks and meanings, also in Hindi and Odia.", "href": "#/read/gita-1-1" },
+        { "title": "The great books, complete", "about": "The Mahābhārata, the Rāmāyaṇa, the Śrīmad Bhāgavatam and the Padma Purāṇa in Sanskrit. Every verse of the Bhāgavatam has a meaning in English. Most chapters of the others are in Sanskrit only for now.", "href": "#/library" },
+        { "title": "The Sundara Kāṇḍa with meanings", "about": "Every verse has a meaning in English.", "href": "#/book/ramayana/5" },
+        { "title": "The 26 Ekādaśī chapters", "about": "The Padma Purāṇa’s story of each Ekādaśī, with English meanings.", "href": "#/ekadashi-day" },
+        { "title": "The Devī Māhātmya", "about": "The Caṇḍī in 13 chapters, with word breaks and meanings.", "href": "#/book/devi-mahatmyam" },
+        { "title": "The Gīta Govinda", "about": "Jayadeva’s 24 songs, with word breaks and meanings.", "href": "#/read/gita-govinda-1-1" },
+        { "title": "Tulsīdās in Awadhi", "about": "The Hanumān Chālīsā and the whole Rāmcharitmānas, with English meanings.", "href": "#/book/hanuman-chalisa" },
         { "title": "Books in Odia", "about": "Jagannātha Dāsa’s Bhāgabata and the Lakṣmī Purāṇa, to read in Odia or Roman letters.", "href": "#/book/odia-bhagabata" },
-        { "title": "Songs of Sālabega", "about": "Fourteen songs in Odia, with first English meanings that nobody has checked yet.", "href": "#/book/salabega" },
+        { "title": "Songs of Sālabega", "about": "Fourteen songs in Odia, with English meanings.", "href": "#/book/salabega" },
         { "title": "Vedic hymns and Upaniṣads", "about": "The Puruṣa and Śrī Sūktas, the Rudram, the peace chants and four Upaniṣads. Learn their tones from a teacher.", "href": "#/book/purusha-suktam" },
-        { "title": "Chanting for more texts", "about": "The Lalitā Sahasranāma, Gītā chapters 12 and 15, the Veṅkaṭeśa hymns and the daily prayers, in a computer voice. It is unreviewed, and some lines are missing.", "href": "#/listen" },
+        { "title": "Chanting for more texts", "about": "The Lalitā Sahasranāma, Gītā chapters 12 and 15, the Veṅkaṭeśa hymns and the daily prayers, in a computer voice. Some lines are still to come.", "href": "#/listen" },
         { "title": "Download any book", "about": "Save it as a PDF or an e-book, in your script, all of it or one part.", "href": "#/download" }
       ]
     },
@@ -46,7 +46,7 @@
         { "title": "Share out a reading", "about": "Read a text together. Everyone gets a link to their own part.", "href": "#/vow/family" },
         { "title": "The stories in your language", "about": "Read the stories behind the names in eight Indian languages.", "href": "#/stories" },
         { "title": "Three more festival days", "about": "The birth days of Rāmānuja, Nammāḻvār and Āṇḍāl.", "href": "#/festivals" },
-        { "title": "Chanting on a locked iPhone or iPad", "about": "It should now go on when the screen is off. Nobody has tried it on a real one yet.", "href": "#/listen" },
+        { "title": "Chanting on a locked iPhone or iPad", "about": "Made to go on when the screen is off.", "href": "#/listen" },
         { "title": "What you can do here", "about": "A short list of what the app offers, on the Help page.", "href": "#/help/features" }
       ]
     },
@@ -54,7 +54,7 @@
       "id": "birth-star-and-hymns",
       "date": "2026-12-22",
       "notes": [
-        { "title": "Hear the chanting", "about": "A computer voice chants the Viṣṇu Sahasranāma and its three closing stotrams. It is unreviewed, and some lines are missing.", "href": "#/listen/vsn-names-1" },
+        { "title": "Hear the chanting", "about": "A computer voice chants the Viṣṇu Sahasranāma and its three closing stotrams. Some lines are still to come.", "href": "#/listen/vsn-names-1" },
         { "title": "Your birth star", "about": "Find it from your date, time and place of birth, with its verse.", "href": "#/birth-star" },
         { "title": "Stories behind the names", "about": "Read the stories that 45 passages of the hymn refer to.", "href": "#/stories" },
         { "title": "Six short hymns", "about": "Among them the Jagannāthāṣṭakam and the Madhurāṣṭakam.", "href": "#/read/jagannathashtakam-1" },

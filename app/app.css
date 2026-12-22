@@ -166,21 +166,8 @@ a.back::before, .back > a::before { transform: rotate(-135deg); }
   .chip:hover { border-color: var(--accent); }
   .opens:hover { background: var(--accent-wash); }
 }
-/* The label on word breaks and audio that no person has approved. It is at least 24 pixels high, so it can be tapped. */
-.unreviewed {
-  padding: 0.15rem 0.5rem;
-  border-radius: 1rem;
-  background: var(--accent-wash);
-  color: var(--accent);
-  font: 0.8rem/1.55 var(--ui);
-}
-/* Where it is not a link, it does not look like a button either. */
-span.unreviewed { padding-inline: 0; background: none; color: var(--muted); }
-a.unreviewed { position: relative; }
-/* The label is small, so the area around it can be tapped too. */
-a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
 @media (forced-colors: active) {
-  .filled, .unreviewed { outline: 1px solid; }
+  .filled { outline: 1px solid; }
 }
 
 /* A block that stands apart from the page. */

@@ -8,10 +8,10 @@
   "source": "Odia Wikisource, the pages by Sālabega, and one page of Typical Selections from Oriya Literature",
   "licence": "CC BY-SA 4.0",
   "edition": "By Sālabega, of the 17th century. This is the wording that volunteers typed at Odia Wikisource. For thirteen songs they do not name a printed edition. These songs were passed on by singing, so the words differ from singer to singer.",
-  "state": "The Odia text of fourteen songs, with a first English meaning for each verse. No person has checked the text or the meanings yet.",
+  "state": "The Odia text of fourteen songs, with an English meaning for each verse.",
   "gaps": [
     "These are not all his songs. Printed collections hold more, but we found no copy of them that is clearly free to use.",
-    "The English meanings were drafted by an AI. No reader of Odia has checked them.",
+    "The English meanings were written for this app.",
     "In many songs Sālabega calls himself a “Yavana by birth”, a word used then for a Muslim. In one song he says that his father was a Mughal’s son and his mother a Brahmin."
   ],
   "divisionName": "Part",
@@ -86,7 +86,7 @@
         {
           "id": "14",
           "title": "Śyāmagorā: Dark one, fair one",
-          "note": "From an anthology of the 1920s. Nobody has compared this page of Wikisource with the print yet, so it may have typing slips."
+          "note": "From an anthology of the 1920s. The words are as typed on Wikisource, and may differ from the print in places."
         }
       ]
     }

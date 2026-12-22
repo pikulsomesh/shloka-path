@@ -1,6 +1,6 @@
 # The app in other languages
 
-English is the language of the app. A reader can put the menus, buttons, help and the Ekadashi guide in Hindi or Odia. Claude translated them in December 2026. **No reader of Hindi or Odia has checked them yet**, and the app says so beside the choice.
+English is the language of the app. A reader can put the menus, buttons, help and the Ekadashi guide in Hindi or Odia. Claude translated them in December 2026. **No reader of Hindi or Odia has checked them yet**.
 
 ## What the reader sees
 
@@ -20,7 +20,7 @@ English is the language of the app. A reader can put the menus, buttons, help an
 | `app/lib/labels.ts` | Looks a label up. In a script, write `t('Play')` or `` t`Verse ${n}` `` |
 | `app/lib/dates.ts` | Writes dates. Chrome cannot write them in Odia, so the names of days and months are labels too |
 | `app/books/words.ts` | What a long book says about itself in its `book.json`. Its notes are looked up one sentence at a time, and those that differ only in their numbers share one label. A Sanskrit name without a translation, such as Sṛṣṭi Khaṇḍa, is written in the reader's letters |
-| `tests/unit/labels.test.ts` | Fails on a lost value or link, on letters of another script, and on a warning, an "Unreviewed" label or a line of the Ekadashi guide that has no translation |
+| `tests/unit/labels.test.ts` | Fails on a lost value or link, on letters of another script, and on a warning or a line of the Ekadashi guide that has no translation |
 
 To change a screen, write plain English as before. The new words show in English until they are translated:
 

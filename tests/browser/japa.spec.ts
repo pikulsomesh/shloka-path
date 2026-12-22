@@ -101,7 +101,6 @@ test('Today shows the name of the day, its meaning and its verse', async ({ page
   const card = page.getByRole('region', { name: 'Name of the day' })
   await expect(card).toContainText('kṛṣṇaḥ')
   await expect(card).toContainText('the dark-hued')
-  await expect(card).toContainText('Unreviewed')
   await card.getByRole('link', { name: 'Repeat it 108 times' }).click()
   await expect(page.getByRole('region', { name: 'What you repeat' })).toContainText('kṛṣṇaḥ')
   await page.goBack()

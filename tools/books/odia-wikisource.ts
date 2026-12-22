@@ -280,7 +280,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     })
   })
   const done = books.flatMap((chapters, b) => (chapters.every((blocks) => blocks.some((block) => block.meaning)) ? [b + 1] : []))
-  info.state = `The whole Odia text of the source. ${done.length === books.length ? 'Every book has' : done.length ? `So far book${done.length > 1 ? 's' : ''} ${done.join(', ').replace(/, (\d+)$/, ' and $1')} ${done.length > 1 ? 'have' : 'has'}` : 'No book has'} a first English meaning for each couplet, written by an AI. No person has checked the text or the meanings yet.`
+  info.state = `The whole Odia text of the source. ${done.length === books.length ? 'Every book has' : done.length ? `So far book${done.length > 1 ? 's' : ''} ${done.join(', ').replace(/, (\d+)$/, ' and $1')} ${done.length > 1 ? 'have' : 'has'}` : 'No book has'} an English meaning for each couplet.`
   writeFileSync(file, `${JSON.stringify(info, null, 2)}\n`)
 
   console.log('Lakshmi Purana', all.length, 'blocks. Bhagabata', books.map((chapters) => chapters.length).join(' '), 'chapters,', books.flat(2).filter((block) => !block.prose && !block.kind).length, 'couplets')

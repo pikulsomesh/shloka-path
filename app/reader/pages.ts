@@ -58,7 +58,7 @@ export const pages: PageEntry[] = [
   { href: '#/help/scripts', title: 'Reading in other scripts', words: 'devanagari, telugu, kannada, tamil, malayalam, bengali, gujarati, odia, roman' },
   { href: '#/help/keys', title: 'Using the keyboard', words: 'keyboard shortcuts, keys' },
   { href: '#/help/install', title: 'Installing the app', words: 'install, download the app, home screen, app store, play store' },
-  { href: '#/help/unreviewed', title: 'What “unreviewed” means', words: 'unreviewed, checked, mistakes, report a mistake, errors, accuracy' },
+  { href: '#/help/sources', title: 'Where the words come from', words: 'sources, word breaks, meanings, translations, report a mistake, corrections' },
   { href: '#/review', title: 'Check breaks and audio', words: 'reviewer, approve, corrections' },
   { href: '#/credits', title: 'Credits', words: 'sources, licence, license, copyright, thanks' },
   { href: '#/status', title: 'What is new and next', words: 'news, updates, roadmap, changes, version' },

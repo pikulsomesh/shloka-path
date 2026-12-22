@@ -89,7 +89,6 @@
         section,
         metre: block.prose ? 'prose' : undefined,
         lines: linesOf(block),
-        audioReview: 'unreviewed',
         page: `#/book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
       }
       return { verse, block: i }
@@ -187,7 +186,6 @@
     <p class="note">
       {#if divided < verseLines}{divided} of the {verseLines} lines here have word breaks.{:else}Every line here has word breaks.{/if}
       {sayAbout(index?.breaks ?? '')}
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     </p>
   {/if}
 {/snippet}
@@ -222,7 +220,7 @@
       {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
         {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
-        <p class="meaning"><Translated {...meaning} /> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+        <p class="meaning"><Translated {...meaning} /></p>
       {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
     </div>
@@ -271,7 +269,6 @@
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
   .note { padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--accent-wash); }
   .part, .key { color: var(--muted); font-size: 0.9rem; }
-  .unreviewed { display: inline-block; }
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }

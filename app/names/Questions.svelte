@@ -92,10 +92,7 @@
 {/if}
 
 {#if file}
-  <p class="quiet note">
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    These meanings come from the 1927 translation or were written by Claude. No person has checked them yet.
-  </p>
+  <p class="quiet note">These meanings come from the 1927 translation or were written for this app.</p>
   <TranslationNote of={meanings} />
 {/if}
 

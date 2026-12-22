@@ -7,7 +7,6 @@
   import { progress } from '../progress/progress.svelte'
   import Rate from '../progress/Rate.svelte'
   import { dueJoins, joinStates } from '../progress/schedule'
-  import Unreviewed from '../progress/Unreviewed.svelte'
   import { levelOf, titleOf } from '../progress/verses'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { joinAfter, nextJoin, type Join } from './joins'
@@ -100,7 +99,6 @@
   </div>
   <p><a class="go" href="#/verse/{to.id}">Open {titleOf(to)}</a></p>
 {/if}
-{#if view === 'easy'}<Unreviewed verse={from.review.breaks === 'unreviewed' ? from : to} />{/if}
 
 <style>
   .back { margin: 0 0 0.25rem; }

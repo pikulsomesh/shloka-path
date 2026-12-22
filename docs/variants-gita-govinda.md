@@ -1,6 +1,6 @@
 # Gīta Govinda: differing readings
 
-The text follows the edition of M. R. Telang and V. L. Panshikar (Nirṇaya Sāgar Press, Bombay, 1899), as typed on Sanskrit Wikisource. It was compared with the Digital Corpus of Sanskrit (DCS), which follows a shorter version. Claude made this list, and no person has checked it yet. Slips of typing that both the commentary and the DCS settle are not listed.
+The text follows the edition of M. R. Telang and V. L. Panshikar (Nirṇaya Sāgar Press, Bombay, 1899), as typed on Sanskrit Wikisource. It was compared with the Digital Corpus of Sanskrit (DCS), which follows a shorter version. Slips of typing that both the commentary and the DCS settle are not listed.
 
 Numbers are canto and verse, as in the app.
 

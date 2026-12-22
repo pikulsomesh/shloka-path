@@ -70,7 +70,6 @@
     <button type="button" class="tap" aria-label="Count one" aria-describedby="japa-count" {onpointerdown} {onclick} {onkeydown} {onkeyup} oncontextmenu={(event) => event.preventDefault()}></button>
     <div class="text">
       <ItemText {item} />
-      {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
     </div>
     <div class="mala">
       <svg viewBox="0 0 120 120" aria-hidden="true">

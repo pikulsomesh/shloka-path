@@ -17,7 +17,6 @@ test('a long book shows its meanings in Odia, and fetches only that file', async
   const verse = page.locator('.block', { hasText: 'sarva-maṅgala-māṅgalye' }).first()
   await expect(verse.locator('.meaning [lang="or"]')).toContainText('ନାରାୟଣୀ')
   await expect(verse.locator('.meaning [lang="en"]')).toHaveCount(0)
-  await expect(verse.locator('.meaning').getByRole('link')).toHaveAttribute('href', '#/help/unreviewed')
   expect(new Set(files)).toEqual(new Set(['book-devi-mahatmyam-in-or']))
 })
 

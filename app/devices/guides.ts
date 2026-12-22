@@ -31,7 +31,7 @@ const appleSaving = [
   'Safari may delete what a website has saved after seven days of use without a visit. Install the app or turn on sync.',
 ]
 const appleSound = [
-  'In the installed app, the chanting may stop while the screen is off. The app is built to prevent this, but nobody has tried it on a real iPhone or iPad yet. If it stops, keep the screen on, or open this site in Safari to listen, where it should go on.',
+  'In the installed app, the chanting may stop while the screen is off. If it stops, keep the screen on, or open this site in Safari to listen, where it should go on.',
   'Before you turn the screen off, wait until you hear the chanting.',
   'The full reading keeps the screen on. In the installed app this needs version 18.4 or later.',
 ]

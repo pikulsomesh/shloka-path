@@ -71,13 +71,12 @@ test('a book whose chapters have names turns pages and remembers the place', asy
   await expect(page.getByRole('link', { name: 'Continue: Bāl Kāṇḍ, Dohas 11 to 20' })).toBeVisible()
 })
 
-test('the Sundara Kāṇḍa shows word breaks and meanings, marked as unreviewed', async ({ page }) => {
+test('the Sundara Kāṇḍa shows word breaks and meanings', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ view: 'meaning', pages: 'scroll' })))
   await page.goto('#/book/ramayana/5/68/1')
   await expect(page.getByText(/of the \d+ lines here have word breaks/)).toBeVisible()
   const verse = page.locator('#block-0')
   await expect(verse.locator('.meaning')).toContainText('Then, tiger among men')
-  await expect(verse.locator('.meaning').getByRole('link', { name: 'Unreviewed' })).toHaveAttribute('href', '#/help/unreviewed')
   await expect(page.locator('.words').first()).toContainText(' · ')
 })
 
@@ -93,17 +92,15 @@ test('the Mahābhārata lists its chapters under the smaller books, and leads to
   await page.goto('#/book/mahabharata/3/314/47')
   const question = page.locator('.meaning', { hasText: 'What makes the sun rise?' })
   await expect(question).toBeVisible()
-  await expect(question.locator('xpath=ancestor::*[starts-with(@id, "block-")]').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await page.goto('#/book/mahabharata/13/254')
   await page.getByRole('link', { name: 'Read the thousand names with word breaks and meanings' }).click()
   await expect(page).toHaveURL(/#\/read\/vsn-names-1$/)
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Viṣṇu')
 })
 
-test('a chapter with English meanings shows them under its verses, marked as unreviewed', async ({ page }) => {
+test('a chapter with English meanings shows them under its verses', async ({ page }) => {
   await page.goto('#/book/padma-purana/6/41')
   await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
-  await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
 })
 
 pages('a full screen of a long book fits the screen and then stays as it is', async ({ page }) => {

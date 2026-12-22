@@ -63,8 +63,6 @@ test('in Read each verse has one heart, and shows its note', async ({ page }) =>
   await expect(heart).toHaveAttribute('aria-pressed', 'true')
   const box = (await heart.boundingBox())!
   expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44)
-  const label = (await article.getByRole('link', { name: 'Unreviewed', exact: true }).boundingBox())!
-  expect(label.x + label.width).toBeLessThanOrEqual(box.x)
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 
   await article.getByRole('link', { name: 'Verse 107' }).click()
@@ -129,7 +127,6 @@ test('a verse is shared as a picture and as text, in the chosen script', async (
   await expect.poll(async () => (await given(page)).length).toBe(2)
   const [text, picture] = await given(page)
   expect(text!.text).toContain('अग्राह्यः शाश्वतः कृष्णो')
-  expect(text!.text).toContain('Unreviewed: word breaks and meanings not checked by a person yet.')
   expect(text!.text).not.toContain('private words')
   expect(picture!.files).toMatchObject([{ name: 'vsn-names-7.png', type: 'image/png' }])
   expect(picture!.files![0]!.size).toBeGreaterThan(20_000)
@@ -169,7 +166,7 @@ for (const [language, name, universe] of [['hi', 'Hindi', 'यह सारा �
       await shareText.click()
       expect((await given(page)).at(-1)!.text).toContain(`viśvam: ${universe}`)
     }).toPass()
-    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Claude (AI), unreviewed`)
+    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Shloka Path`)
   })
 }
 

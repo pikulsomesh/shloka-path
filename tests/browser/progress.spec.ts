@@ -34,7 +34,6 @@ test('a verse is learned in four steps, and Today carries on from there', async 
   await page.getByRole('main').getByRole('link', { name: /^Practise/ }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
-  await expect(page.getByText('These word breaks have not been checked by a person yet.')).toBeVisible()
   await noSideways(page)
   await finishVerse(page)
   await page.getByRole('link', { name: 'All levels' }).click()

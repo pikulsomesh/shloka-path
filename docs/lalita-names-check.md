@@ -1,6 +1,6 @@
 # The explanations of the names of Lalitā: what was checked
 
-Written by Claude on 22 December 2026, in English. **No person has checked them yet**, and the app says "Unreviewed" beside each one.
+Written by Claude on 22 December 2026, in English. **No person has checked them yet**.
 
 ## How they were made
 

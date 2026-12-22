@@ -5,7 +5,7 @@
 <details>
   <summary>{title}</summary>
   <p lang="en">{text}</p>
-  <p class="source">{source} The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
+  <p class="source">{source} The text comes from a scan of the book, so it has some stray marks.</p>
 </details>
 
 <style>

@@ -3,7 +3,6 @@
   import type { Rating, WordKey } from './format'
   import { progress } from './progress.svelte'
   import Rate from './Rate.svelte'
-  import Unreviewed from './Unreviewed.svelte'
   import { findWord, titleOf } from './verses'
 
   let reviewed = $state(0)
@@ -22,7 +21,6 @@
 {#if now}
   <p class="muted" role="status">{due.length === 1 ? '1 word left today' : `${due.length} words left today`}</p>
   <div class="word" data-testid="review-word"><SanskritLine line={now.text} view="easy" metre={now.verse.metre} only={now.at} /></div>
-  {#if now.easy.includes('-')}<Unreviewed verse={now.verse} />{/if}
   <p class="muted">Say it aloud in pieces, then whole, then in its line.</p>
   <div class="line"><SanskritLine line={now.text} view="printed" metre={now.verse.metre} point={now.at} /></div>
   <p><a class="go" href="#/practise/{now.verse.id}">{titleOf(now.verse)}</a></p>

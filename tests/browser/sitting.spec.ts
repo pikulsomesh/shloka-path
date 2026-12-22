@@ -145,7 +145,6 @@ test('the page and the silence can be read in Odia', async ({ page }) => {
   await page.goto('./#/japa/sit')
   const verse = page.locator('main section')
   await expect(verse.locator('.translated')).toHaveAttribute('lang', 'or')
-  await expect(verse.locator('a[href="#/help/unreviewed"]').first()).toBeVisible()
   await page.locator('button.filled').click()
   await expect(page.getByTestId('left')).toHaveText('10 ମିନିଟ୍ ବାକି')
 })

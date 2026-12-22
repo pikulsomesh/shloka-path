@@ -21,7 +21,7 @@
 
 <p class="back"><a href="#/learn-script/{course}">All lessons</a></p>
 <h1>Lesson {number}</h1>
-<p class="quiet">{t(scripts[course].name)} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+<p class="quiet">{t(scripts[course].name)}</p>
 <p>{lesson.about}</p>
 
 <h2>New letters</h2>
@@ -65,7 +65,6 @@
   .back { margin: 0 0 0.25rem; }
   .quiet, .note { color: var(--muted); }
   .quiet { margin-top: 0.25rem; }
-  .unreviewed { margin-left: 0.5rem; }
   ul { max-width: 40rem; margin: 0.75rem 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   .letters li { display: grid; grid-template-columns: minmax(5rem, auto) 1fr; align-items: center; gap: 1rem; padding: 0.5rem 0; }

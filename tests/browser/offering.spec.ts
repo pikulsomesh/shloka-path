@@ -13,7 +13,6 @@ async function startAt(page: Page, n: number) {
 test('the names go by one at a time, and the place is kept', async ({ page, hasTouch }) => {
   await page.goto('./#/japa')
   await page.getByRole('link', { name: 'Say the thousand names, one by one' }).click()
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await page.getByRole('link', { name: 'Start', exact: true }).click()
   await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0)
   await expect(page.getByText('oṃ viśvasmai namaḥ')).toBeVisible()

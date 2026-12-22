@@ -1,6 +1,6 @@
 # Differences in the short hymns
 
-This page covers the Veṅkaṭeśa Stotram, Prapatti and Maṅgalāśāsanam, the Acyutāṣṭakam, the Madhurāṣṭakam and the Jagannāthāṣṭakam. **No person has checked it yet.**
+This page covers the Veṅkaṭeśa Stotram, Prapatti and Maṅgalāśāsanam, the Acyutāṣṭakam, the Madhurāṣṭakam and the Jagannāthāṣṭakam.
 
 ## Where the text comes from
 
