@@ -45,11 +45,11 @@
 {#each text.sections as section (section.id)}
   {#if text.sections.length > 1}<h2 id="list-{section.id}">{section.title}</h2>{/if}
   {#if jumps(section).length > 0}
-    <p class="jumps">{#each jumps(section) as verse (verse.id)}<button type="button" onclick={() => jump(verse.id)} aria-label="Go to verse {verse.number}">{verse.number}</button>{/each}</p>
+    <p class="jumps">{#each jumps(section) as verse (verse.id)}<button type="button" class="chip" onclick={() => jump(verse.id)} aria-label="Go to verse {verse.number}">{verse.number}</button>{/each}</p>
   {/if}
   <ol data-script={settings.script} aria-label={section.title}>
     {#each section.verses as verse, i (verse.id)}
-      <li id={verse.id}>
+      <li id={verse.id} class="opens">
         <a href="#/read/{verse.id}" aria-current={now?.id === verse.id ? 'true' : undefined}>
           <span class="number">{verse.number ?? i + 1}</span>
           <span class="line" lang="sa">{show(verse.lines[0]!.printed)}</span>
@@ -70,10 +70,7 @@
   .number { flex: none; min-width: 2.25rem; color: var(--muted); font-variant-numeric: tabular-nums; }
   .line { min-width: 0; overflow: hidden; font: 1.2rem/1.7 var(--script); text-overflow: ellipsis; white-space: nowrap; }
   .jumps { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: none; }
-  .jumps button { min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--raised); cursor: pointer; }
+  .jumps button { min-width: 2.75rem; padding: 0 0.6rem; }
   .end { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.5rem; }
   .end a { line-height: 2.75rem; text-decoration: none; }
-  @media (hover: hover) {
-    li a:hover { background: var(--accent-wash); }
-  }
 </style>

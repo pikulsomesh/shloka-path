@@ -20,18 +20,18 @@
   <ul>
     {#each text.sections as section (section.id)}
       <li>
-        <a href="#/read/{section.verses[0]?.id}">{section.title}</a> <span>{range(section)}</span>
+        <a class="go" href="#/read/{section.verses[0]?.id}">{section.title}</a> <span>{range(section)}</span>
         {#if jumps(section).length > 0}
           <ul class="jumps" aria-label="Verses in {section.title}">
             {#each jumps(section) as verse (verse.id)}
-              <li><a href="#/read/{verse.id}" aria-label="Go to verse {verse.number}">{verse.number}</a></li>
+              <li><a class="chip" href="#/read/{verse.id}" aria-label="Go to verse {verse.number}">{verse.number}</a></li>
             {/each}
           </ul>
         {/if}
       </li>
     {/each}
   </ul>
-  <p><a href="#/print/{text.id}">Print or save as PDF</a></p>
+  <p><a class="go" href="#/print/{text.id}">Print or save as PDF</a></p>
 {/snippet}
 
 {#if beside}
@@ -49,8 +49,7 @@
   summary { min-height: 2.75rem; line-height: 2.75rem; cursor: pointer; }
   h2 { margin: 0.75rem 0 0; font-size: 1.1rem; }
   ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
-  a { display: inline-block; line-height: 2.75rem; }
   span { margin-left: 0.5rem; color: var(--muted); }
-  .jumps { display: flex; flex-wrap: wrap; margin: 0; }
-  .jumps a { min-width: 2.75rem; }
+  .jumps { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.5rem; }
+  .jumps a { min-width: 2.75rem; padding: 0 0.5rem; font-weight: 400; }
 </style>

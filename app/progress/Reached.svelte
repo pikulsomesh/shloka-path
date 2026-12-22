@@ -114,10 +114,10 @@
       {#if allRounds > 0}<p><strong>{inRounds(allRounds)}</strong> of 108</p>{/if}
       <ul>
         {#each japa.slice(0, LONGEST_LIST) as { item, rounds } (item.key)}
-          <li><a class="row" href="#/japa/{item.key}"><span class="sanskrit" lang={scripts[settings.script].lang}>{show(item.roman)}</span><span class="quiet">{inRounds(rounds)}</span></a></li>
+          <li><a class="row opens" href="#/japa/{item.key}"><span class="sanskrit" lang={scripts[settings.script].lang}>{show(item.roman)}</span><span class="quiet">{inRounds(rounds)}</span></a></li>
         {/each}
         {#if offerings > 0}
-          <li><a class="row" href="#/offering"><span>The names, one by one</span><span class="quiet">{offerings}</span></a></li>
+          <li><a class="row opens" href="#/offering"><span>The names, one by one</span><span class="quiet">{offerings}</span></a></li>
         {/if}
       </ul>
     </section>
@@ -151,7 +151,7 @@
   li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   li:has(a) { padding: 0; }
   .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; }
-  a.row { padding: 0.6rem 0; color: var(--ink); text-decoration: none; }
+  a.row { padding: 0.6rem 0; color: var(--ink); }
   .row > :first-child { min-width: 0; overflow-wrap: anywhere; }
   .sanskrit { font: 1.25rem/1.5 var(--script); }
   .quiet { color: var(--muted); }

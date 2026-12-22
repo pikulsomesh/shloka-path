@@ -14,9 +14,8 @@
     <SanskritLine {line} view="easy" metre={verse.metre} end={dandaAfter(verse, i)} />
   {/each}
 </div>
-<p><a href="#/verse/{verse.id}">{verse.number ? `Open verse ${verse.number}` : 'Open the vanamālī verse'}</a></p>
+<p><a class="go" href="#/verse/{verse.id}">{verse.number ? `Open verse ${verse.number}` : 'Open the vanamālī verse'}</a></p>
 
 <style>
   .verse { margin: 0.75rem 0 0; }
-  a { line-height: 2.75rem; }
 </style>

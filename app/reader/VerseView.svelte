@@ -24,7 +24,7 @@
 
 <article id={verse.id} style:--lines={verse.lines.length} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
-    <h3 id="{verse.id}-title"><a href="#/verse/{verse.id}">{title}</a></h3>
+    <h3 id="{verse.id}-title"><a class="go" href="#/verse/{verse.id}">{title}</a></h3>
     {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
@@ -65,9 +65,9 @@
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   .beside { display: inline-flex; align-self: center; margin-left: auto; }
   h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
-  h3 a { position: relative; color: inherit; }
+  h3 a { position: relative; min-height: 0; }
   /* The number is small, so the area around it can be tapped too. */
-  h3 a::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
+  h3 a::before { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
   .sanskrit { font-family: var(--script); }
   .speaker { color: var(--muted); }
   .meaning { display: block; color: var(--muted); }

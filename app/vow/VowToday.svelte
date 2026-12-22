@@ -9,7 +9,7 @@
   <section class="card" aria-label="Your reading vow">
     <p><strong>{keeping.text?.title}</strong></p>
     {#if now.doneToday}
-      <p>Done for today: {now.done} of {now.total}. <a href="#/vow">Your reading vow</a></p>
+      <p>Done for today: {now.done} of {now.total}. <a class="go" href="#/vow">Your reading vow</a></p>
     {:else}
       <p>{step(keeping.vow.way, now.done + 1, now.total)}{keeping.part ? `: ${keeping.part}` : ''}</p>
       <p><a class="progress-button" href={keeping.href}>Continue your vow</a></p>

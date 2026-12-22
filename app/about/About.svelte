@@ -40,7 +40,7 @@
     <p>This page could not be loaded. Connect to the internet and open it again.</p>
   {/await}
 {:else}
-  <p>There is no story here yet. <a href="#/read">Go to Read</a></p>
+  <p>There is no story here yet. <a class="go" href="#/read">Go to Read</a></p>
 {/if}
 
 <style>

@@ -28,15 +28,15 @@
 {/if}
 <ul class="devices">
   {#each kinds.filter((each) => each !== kind) as each (each)}
-    <li><a href="#/devices/{each}">{t(guides[each].name)}</a></li>
+    <li><a class="opens" href="#/devices/{each}">{t(guides[each].name)}</a></li>
   {/each}
 </ul>
 
 <style>
   ul { max-width: 40rem; margin: 0.5rem 0; padding-left: 1.25rem; }
   li { margin: 0.4rem 0; }
-  .devices { padding: 0; list-style: none; }
-  .devices li { margin: 0; }
-  .devices a { display: inline-block; line-height: 2.75rem; }
+  .devices { padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .devices li { margin: 0; border-bottom: 1px solid var(--line); }
+  .devices a { display: block; font-weight: 600; line-height: 2.75rem; }
   .tried { margin-top: 1.5rem; color: var(--muted); }
 </style>

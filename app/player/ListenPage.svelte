@@ -34,11 +34,11 @@
 {:else}
   <h1>Listen</h1>
   {#if player.active && player.item}
-    <p>{describeRange(player.item.verse, player.item.verse)}. <a href="#/listen/now">Show the words</a></p>
+    <p>{describeRange(player.item.verse, player.item.verse)}. <a class="go" href="#/listen/now">Show the words</a></p>
     <Controls {player} onstart={begin} />
   {:else if heardTexts.length > 0}
     <p><a class="progress-button main" href="#/listen/now" onclick={begin}>{from ? `Continue: ${title}, ${from.label}` : `Play: ${title}`}</a></p>
-    <p><a href="#/listen/now">Choose verses, speed and pauses</a></p>
+    <p><a class="go" href="#/listen/now">Choose verses, speed and pauses</a></p>
   {/if}
   {#if catalog.placeholder}<p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>{/if}
   <Shelf href={({ id }) => `#/listen/text/${id}`} {note} />

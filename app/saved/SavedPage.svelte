@@ -33,13 +33,13 @@
   <p>Nothing here yet. Tap the heart beside a verse. To write a note, open a verse by its number, or tap a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
 {:else}
-  <p class="quiet">Favourites follow you to your other devices if you turn on sync in <a href="#/settings">Settings</a>. Notes are private and stay only on this device. To move notes, export your progress and import the file on the other device.</p>
+  <p class="quiet">Favourites follow you to your other devices if you turn on sync in <a class="within" href="#/settings">Settings</a>. Notes are private and stay only on this device. To move notes, export your progress and import the file on the other device.</p>
   <ul>
     {#each listed as id (id)}
       {const subject = $derived(findSubject(id))}
       <li>
         {#if subject}
-          <a href={subject.href}>
+          <a class="opens" href={subject.href}>
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
@@ -58,7 +58,7 @@
   .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   ul { list-style: none; margin: 1rem 0; padding: 0; }
   li { padding: 1rem 0 0.5rem; border-top: 1px solid var(--line); }
-  li > a { display: block; color: var(--ink); text-decoration: none; }
+  li > a { display: block; color: var(--ink); }
   .title { display: block; color: var(--muted); font-size: 0.9rem; }
   .opening { display: block; font: calc(1.35rem * var(--scale)) / 1.6 var(--script); overflow-wrap: anywhere; }
   .quiet { color: var(--muted); }

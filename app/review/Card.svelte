@@ -116,7 +116,7 @@
 {/snippet}
 
 <article data-item={item.id}>
-  <p class="place"><strong>{why}</strong> <a href="#/read/{item.verse}">{place}</a></p>
+  <p class="place"><strong>{why}</strong> <a class="go" href="#/read/{item.verse}">{place}</a></p>
 
   {#if item.kind === 'pieces' || item.kind === 'meaning' || item.kind === 'line'}
     {#if item.kind === 'pieces'}

@@ -23,7 +23,7 @@
   <p><a class="progress-button" href="#/practise/review">Review {progress.due.length} {progress.due.length === 1 ? 'word' : 'words'}</a></p>
 {/if}
 {#if started}
-  <p><a href="#/progress">How far you have come</a></p>
+  <p><a class="go" href="#/progress">How far you have come</a></p>
 {:else}
   <p>Each verse has four steps: hear it, say it in pieces, say whole lines, then recite from memory. You rate each try yourself.</p>
 {/if}

@@ -33,7 +33,7 @@
         {/if}
       {/if}
       {#if settings.depth === 'simple' && simple}
-        <p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>
+        <p class="source">Written by Claude. <a class="within" href="#/help/unreviewed">Unreviewed</a>.</p>
       {:else if more}
         <p class="source"><MeaningLabel id="sense/{findVerse(verse.id)?.text.id}/{verse.id}" meaning={more} {verse} /></p>
       {:else}
