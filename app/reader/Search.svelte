@@ -78,6 +78,7 @@
 </script>
 
 <script lang="ts">
+  import { takeAsked } from './ask'
   import { find, type Found, type PlaceHit } from './find'
   import { search, type Hit } from './search'
   import { t } from '../lib/labels'
@@ -89,7 +90,7 @@
   }
   let { address, label = address ? t('Find a verse, name or meaning') : t('Find a text, verse, story or page') }: Props = $props()
 
-  let query = $state('')
+  let query = $state(takeAsked())
   const typed = $derived(query.trim())
   const found = $derived.by((): { hits: Found[]; total: number } => {
     if (!typed) return { hits: [], total: 0 }

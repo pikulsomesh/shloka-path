@@ -205,7 +205,7 @@
   .settings { order: 1; }
   .settings svg { display: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   /* The header has room for the word only on a wide screen. Screen readers still say it. */
-  @media (max-width: 63.99rem) {
+  @media (max-width: 71.99rem) {
     .settings { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: 0 -0.75rem; }
     .settings svg { display: block; }
     .settings span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
@@ -278,8 +278,10 @@
     .bar { --under: env(safe-area-inset-bottom, 0px); bottom: 0; }
   }
   /* Keeps everything on one row of a narrow window. The words of the menu are enough there. */
-  @media (min-width: 48rem) and (max-width: 56rem) {
-    header, nav { column-gap: 1rem; }
+  @media (min-width: 48rem) and (max-width: 62rem) {
+    header { column-gap: 1rem; }
+    nav { column-gap: 0; }
+    nav a { padding: 0 0.5rem; }
     nav svg { display: none; }
   }
   /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.

@@ -175,6 +175,7 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 .arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
 .arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
 .arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving .new { margin: 0 0 0.35rem; font-weight: 600; }
 .arriving [role='status'] { color: var(--muted); }
 
 /* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */
