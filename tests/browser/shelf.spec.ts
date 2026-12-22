@@ -10,13 +10,15 @@ test('Read, Listen and Practise each open on all the texts, and a chosen one ope
   for (const name of ['Read', 'Listen', 'Practise']) {
     await menu(page, name).click()
     await expect(title(page)).toHaveText(name)
-    await expect(shelf(page, 'Thousand names').getByRole('listitem')).toHaveText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
+    await expect(shelf(page, 'Thousand names').getByRole('link')).toHaveText(['Viṣṇu Sahasranāma', 'Lalitā Sahasranāma'])
     await expect(shelf(page, 'Daily prayers')).toBeVisible()
-    await shelf(page, 'Hymns').getByRole('link', { name: 'Madhurāṣṭakam' }).click()
-    await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : 'Madhurāṣṭakam')
+    if (name === 'Listen') await expect(shelf(page, 'Hymns').getByRole('listitem').filter({ hasText: 'Madhurāṣṭakam' })).toContainText('No chanting yet')
+    const text = name === 'Listen' ? 'Śrī Pañcāyudha Stotram' : 'Madhurāṣṭakam'
+    await shelf(page, 'Hymns').getByRole('link', { name: text }).click()
+    await expect(title(page)).toHaveText(name === 'Listen' ? 'Listen' : text)
     await expect(title(page)).toBeFocused()
     await expect(title(page)).toBeInViewport()
-    if (name === 'Listen') await expect(page.getByRole('region', { name: 'Now playing' })).toContainText('Madhurāṣṭakam')
+    if (name === 'Listen') await expect(page.getByRole('region', { name: 'Now playing' })).toContainText(text)
     await page.goBack()
     await expect(title(page)).toHaveText(name)
   }
