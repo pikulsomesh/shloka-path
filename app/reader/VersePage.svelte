@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
   import DisplayButton from '../lib/DisplayButton.svelte'
+  import { arrow } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -43,10 +44,16 @@
     const next = way === 'next' ? after : way === 'previous' ? before : undefined
     if (next && !picked) location.hash = `#/verse/${next.id}`
   }
+
+  function onkeydown(event: KeyboardEvent) {
+    const step = arrow(event)
+    const next = step > 0 ? after : step < 0 ? before : undefined
+    if (next) location.hash = `#/verse/${next.id}`
+  }
 </script>
 
-<!-- A swipe does the same as the links under the verse. -->
-<svelte:window ontouchstart={(event) => (start = event.touches.length === 1 ? event.touches[0]! : null)} {ontouchend} />
+<!-- A swipe or an arrow key does the same as the links under the verse. -->
+<svelte:window ontouchstart={(event) => (start = event.touches.length === 1 ? event.touches[0]! : null)} {ontouchend} {onkeydown} />
 
 <p class="back"><a href="#/read/{verse.id}">{text.title}</a></p>
 <div class="head">

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { playerKeys } from './keys'
   import { pauses } from './preferences'
   import { playerSession } from './session.svelte'
   import { catalog } from './source'
@@ -22,6 +23,8 @@
     ].filter(Boolean).join(', '),
   )
 </script>
+
+<svelte:window onkeydown={(event) => playerKeys(event, player, () => session.start())} />
 
 {#if player.active}
   <div class="road">

@@ -138,3 +138,11 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Install steps are chosen from the reader's device and browser, with a list to look up another device | One long page for all devices hid the steps that mattered. The table and its sources are in `docs/installing.md` |
 | 2026-12-22 | The app gives the time to break each Ekadashi fast, for Smartas and Vaishnavas | The time matters as much as the day, and the two rules differ. They match published times for Houston and Dallas. The rules and our own choices are in `docs/ekadashi.md` |
 | 2026-12-22 | Eight festival days are given for Dallas, each with what to read. Where the rule leaves two days open, both are shown, and Varāha and Hanumān Jayantī are left out | A guess would look like a fact. The rules, checks and doubts are in `docs/festivals.md` |
+| 2026-12-22 | A verse has a page of its own, opened from its number. A swipe that starts at the edge of the screen is left to the phone | Large type for one verse, and Back keeps working |
+| 2026-12-22 | A second script can stand under each line, without reading marks. It is off at first | Marks on both lines would compete |
+| 2026-12-22 | The installed app has shortcuts for its three ways in and the full reading. Sharing a verse into the app is left out for now | The shared text could reach GitHub when the app is not saved on the device yet |
+| 2026-12-22 | Install steps are chosen from the reader's device and browser, with a list to look up another device | One long page for all devices hid the steps that mattered. The table and its sources are in `docs/installing.md` |
+| 2026-12-22 | From 68rem wide, Read has a second column with search, the contents and the word that was clicked. A phone or a narrow window keeps the old page | A wide window has room to show a word and its verse together |
+| 2026-12-22 | The keys are the arrows, Space, Escape and Ctrl or Command with K. No single letters | A letter key can be set off by dictation, and would need a setting to turn it off |
+| 2026-12-22 | Opening the installed app again on a computer brings its window forward | A second window would stop the sound and lose the place |
+| 2026-12-22 | Listen does not offer Drive mode to someone with a mouse and a wide window. Its address still works | Nobody drives with a laptop |
