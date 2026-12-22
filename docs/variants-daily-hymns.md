@@ -4,21 +4,23 @@ This page covers the Āditya Hṛdayam, Śiva Sahasranāma, Lalitā Triśatī, S
 
 ## Where the text comes from
 
-All six are typed from Sanskrit Wikisource, whose text is under CC BY-SA 4.0. Each was then compared, line by line, with the scanned pages of a printed book on the same site.
+Five are from Sanskrit Wikisource, whose text is under CC BY-SA 4.0, and the Śiva Sahasranāma is from the SARIT library, under CC BY-SA 3.0. Each was compared, line by line, with scanned pages of a printed book.
 
-| Hymn | Typed from revision | Compared with |
+Some Wikisource pages are copies from another website that does not allow reuse. On 22 December 2026 we searched every version of each page used here for signs of that. None names the other site. The Bhaja Govindam page (368051) has spellings that come from automatic conversion, such as "śrīmacchamkara", so we no longer use it.
+
+| Hymn | Source | Compared with |
 |---|---|---|
 | Āditya Hṛdayam, 31 verses | [192642](https://sa.wikisource.org/w/index.php?oldid=192642) | Rāmāyaṇa 6.105 ([362288](https://sa.wikisource.org/w/index.php?oldid=362288)), a scanned Rāmāyaṇa, page 938 (317722), and *Bṛhatstotraratnākara*, part 1, pages 391 to 395 of the scan |
-| Bhaja Govindam, 34 verses | [368051](https://sa.wikisource.org/w/index.php?oldid=368051) | The Mohamudgara in Śaṅkara's collected hymns, part 2, pages 74 to 81 (288190 to 288197), and the Carpaṭapañjarikā (320978) |
+| Bhaja Govindam, 31 verses | The Mohamudgara in Śaṅkara's collected hymns, part 2, scanned pages 74 to 81 (288190 to 288197) | The Carpaṭapañjarikā (320978) |
 | Śiva Tāṇḍava, 17 verses | [418608](https://sa.wikisource.org/w/index.php?oldid=418608) and [418609](https://sa.wikisource.org/w/index.php?oldid=418609) | *Bṛhatstotraratnākara*, part 1, pages 250 to 253 |
-| Soundarya Laharī, 100 verses | [417794](https://sa.wikisource.org/w/index.php?oldid=417794), printed with Lakṣmīdhara's commentary, Mysore, 1959 | Śaṅkara's collected hymns, part 1, pages 139 to 164 |
-| Śiva Sahasranāma, 182 verses | [312135](https://sa.wikisource.org/w/index.php?oldid=312135), Mahābhārata, Anuśāsana Parva, chapter 48 in the southern numbering | *Bṛhatstotraratnākara*, part 1, pages 166 to 189, and Liṅga Purāṇa 1.65 ([45878](https://sa.wikisource.org/w/index.php?oldid=45878)) |
+| Soundarya Laharī, 100 verses | Śaṅkara's collected hymns, part 1, scanned pages 139 to 164 (397982 to 399025) | The Mysore edition of 1959 with Lakṣmīdhara's commentary (417794) |
+| Śiva Sahasranāma, 182 verses | [SARIT](https://github.com/sarit/SARIT-corpus) e-text of the Mahābhārata, Kumbakonam edition, Anuśāsana Parva, chapter 48, by Shrinivasa Varakhedi. Commit 1eac9ee0 | The same chapter on Wikisource (312135), *Bṛhatstotraratnākara*, part 1, pages 166 to 189, and Liṅga Purāṇa 1.65 (45878) |
 | Lalitā Triśatī, 148 verses and lines | Śaṅkara's collected hymns, part 2, pages 176 to 312, with the commentary ascribed to Śaṅkara | The commentary on the same pages, name by name |
 
 ## Which version
 
 - **Śiva Sahasranāma.** Several hymns have this name. The app has the one in the Mahābhārata, which Upamanyu tells to Kṛṣṇa. The Liṅga Purāṇa and other books have versions of their own, with other names. The names are not numbered in the app, because commentators divide them in different ways.
-- **Bhaja Govindam.** The app has the common text of 33 verses, and the verse between 12 and 13 that closes the first part. That verse and the last two are not in the Mohamudgara of the collected hymns.
+- **Bhaja Govindam.** The app has the 31 verses of the printed Mohamudgara, in its order and wording. Many copies add a verse between 12 and 13, "dvādaśamañjarikābhiḥ", and two at the end, "mūḍhaḥ kaścana" and "bhaja govindam … nāmasmaraṇāt". They are left out because we have no printed source for them.
 - **Śiva Tāṇḍava.** The app has 17 verses. The *Bṛhatstotraratnākara* has 14: it lacks 1, 14 and 15, and begins with "jaṭākaṭāha".
 - **Soundarya Laharī.** The app has the 100 verses that both printed books have. Three further verses, which the Mysore edition itself calls later additions, are left out: "samānītaḥ padbhyāṃ", "samudbhūtasthūlastanabharam" and "nidhe nityasmere".
 - **Lalitā Triśatī.** The app has the opening story, the names and the closing verses. We counted the names: 15 letters with 20 names each, which makes 300.
@@ -45,8 +47,10 @@ All six are typed from Sanskrit Wikisource, whose text is under CC BY-SA 4.0. Ea
 | Āditya 12 | bhāskaro | 'haskaro (Rāmāyaṇa) |
 | Āditya 16 | paścimāyādraye | paścime giraye (Bṛhatstotraratnākara) |
 | Āditya 18, 21, 24, 30 | See the note at each verse | Rāmāyaṇa 6.105 has other words |
-| Bhaja Govindam 5 | vārtāṃ | vārtā (Mohamudgara) |
-| Bhaja Govindam 8 | tattvaṃ cintaya tadiha bhrātaḥ | tattvaṃ cintaya yadidaṃ bhrāntaḥ (Mohamudgara) |
+| Bhaja Govindam 5 | vārtāṃ, our correction | vārtā (printed page) |
+| Bhaja Govindam 8 | tattvaṃ cintaya yadidaṃ bhrāntaḥ | tattvaṃ cintaya tadiha bhrātaḥ (other copies) |
+| Bhaja Govindam 24, 25 | The second halves as printed | Exchanged in other copies |
+| Bhaja Govindam 27 | geyaṃ, our correction | yeyaṃ (printed page, a misprint) |
 | Tāṇḍava 3 | kvaciddigambare | kvaciccidambare (418609, in brackets, and Bṛhatstotraratnākara) |
 | Tāṇḍava 6 | mahākapālisampade śirojaṭālam | mahaḥ kapāli sampade sarijjaṭālam (418608) |
 | Tāṇḍava 7 | dhanañjayāhutīkṛta | dhanañjayādharīkṛta (Bṛhatstotraratnākara) |
