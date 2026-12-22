@@ -7,6 +7,12 @@ export interface Place {
   top: number
 }
 
+/** The place a verse was last put at. Safari scrolls by whole pixels, so the verse can stand up to a pixel away from it. */
+let put: Place | null = null
+
+/** The place asked for, while the verse still stands there. Measured afresh each time, it would creep down the screen. */
+const exact = (place: Place): Place => (put?.id === place.id && Math.abs(put.top - place.top) <= 1 ? put : place)
+
 /** The verse being read: the first one that starts in the top half of the screen, or else the one that fills it. */
 export function currentPlace(barHeight: number): Place | null {
   let filling: Place | null = null
@@ -14,15 +20,17 @@ export function currentPlace(barHeight: number): Place | null {
     const { top, bottom } = article.getBoundingClientRect()
     if (bottom <= barHeight) continue
     const place = { id: article.id, top }
-    if (top >= barHeight) return top < window.innerHeight / 2 ? place : (filling ?? place)
+    if (top >= barHeight) return exact(top < window.innerHeight / 2 ? place : (filling ?? place))
     filling = place
   }
-  return filling
+  return filling && exact(filling)
 }
 
 export function returnTo(place: Place | null): void {
   const article = place && document.getElementById(place.id)
-  if (article) void holdInView(article, place.top)
+  if (!article) return
+  put = place
+  void holdInView(article, place.top)
 }
 
 /** Pixels. Room for the row of choices above the text. */

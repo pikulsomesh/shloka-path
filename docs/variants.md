@@ -21,7 +21,7 @@ The two sources have different words here, so the sound or the sense changes. We
 | 19 | mahādridhṛt | mahādridhṛk | -dhṛt and -dhṛk both mean 'holding'. |
 | 26 | viśvasṛgviśvabhugvibhuḥ | viśvadhṛgviśvabhugvibhuḥ | 'Creator of all' rather than 'supporter of all'. |
 | 43 | virato | virajo (or virato) | The source prints both and names virajaḥ, 'free from passion'. The PDF has virato, 'withdrawn, at rest'. |
-| 44 | praṇamaḥ | praṇavaḥ | From pra + nam, 'bow'. praṇavaḥ is the syllable Om. The PDF itself has praṇavaḥ in verse 102. |
+| 44 | praṇamaḥ | praṇavaḥ | From pra + nam, 'bow'. praṇavaḥ is the syllable Om. The PDF itself has praṇavaḥ in verse 102. Somesh chose praṇamaḥ on 2026-12-22. |
 | 48 | nivṛttātmā | vimuktātmā | 'Whose self is turned away' rather than 'whose self is freed'. |
 | 61 | divispṛksarvadṛgvyāso | divaḥspṛk sarvadṛgvyāso | The same sense, 'touching the sky', with a different case ending inside. |
 | 67 | bhūtiraśokaḥ | bhūtirviśokaḥ | Both mean 'free from sorrow'. |
