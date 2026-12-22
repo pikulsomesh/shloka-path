@@ -1,0 +1,1740 @@
+{
+  "section": "hymn",
+  "title": "Śrī Raṅganātha Stotram",
+  "verses": [
+    {
+      "id": "ranganathashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "padmādhirāje garuḍādhirāje viriñcarāje surarājarāje",
+          "easy": "padmādhi-rāje garuḍādhi-rāje viriñca-rāje surarāja-rāje",
+          "words": [
+            {
+              "form": "padmādhirāje",
+              "parts": [
+                "padmā",
+                "adhirāje"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "in the overlord of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "garuḍādhirāje",
+              "parts": [
+                "garuḍa",
+                "adhirāje"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the overlord of Garuḍa",
+              "confidence": "high"
+            },
+            {
+              "form": "viriñcarāje",
+              "parts": [
+                "viriñca",
+                "rāje"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the king of Brahmā",
+              "confidence": "high"
+            },
+            {
+              "form": "surarājarāje",
+              "parts": [
+                "sura",
+                "rāja",
+                "rāje"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the king of Indra, king of the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "trailokyarāje’khilarājarāje śrīraṅgarāje ramatāṃ mano me",
+          "easy": "trailokya-rāje-’khila-rāja-rāje śrīraṅga-rāje ramatāṃ mano me",
+          "words": [
+            {
+              "form": "trailokyarāje",
+              "parts": [
+                "trailokya",
+                "rāje"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the king of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilarājarāje",
+              "parts": [
+                "akhila",
+                "rāja",
+                "rāje"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "the king of all kings",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅgarāje",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "rāje"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the king of Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the overlord of Lakṣmī and the overlord of Garuḍa. He is the king of Brahmā and the king of Indra. He is the king of the three worlds and the king of all kings. May my mind delight in the king of Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "nīlābjavarṇe bhujapūrṇakarṇe karṇāntanetre kamalākalatre",
+          "easy": "nīlābja-varṇe bhuja-pūrṇa-karṇe karṇānta-netre kamalā-kalatre",
+          "words": [
+            {
+              "form": "nīlābjavarṇe",
+              "parts": [
+                "nīla",
+                "abja",
+                "varṇe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose colour is that of the blue lotus",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujapūrṇakarṇe",
+              "parts": [
+                "bhuja",
+                "pūrṇa",
+                "karṇe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose arm reaches to his ear",
+              "confidence": "medium",
+              "note": "The word is short for something. It may describe the way he lies, with his head on his arm."
+            },
+            {
+              "form": "karṇāntanetre",
+              "parts": [
+                "karṇa",
+                "anta",
+                "netre"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose eyes stretch to his ears",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalākalatre",
+              "parts": [
+                "kamalā",
+                "kalatre"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "whose wife is Lakṣmī",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīmallaraṅge jitamallaraṅge śrīraṅgaraṅge ramatāṃ mano me",
+          "easy": "śrīmalla-raṅge jita-malla-raṅge śrīraṅga-raṅge ramatāṃ mano me",
+          "words": [
+            {
+              "form": "śrīmallaraṅge",
+              "parts": [
+                "śrī",
+                "malla",
+                "raṅge"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the glorious wrestler in the ring",
+              "confidence": "medium",
+              "note": "\"malla\" is a wrestler. Kṛṣṇa fought wrestlers in Kaṃsa's arena."
+            },
+            {
+              "form": "jitamallaraṅge",
+              "parts": [
+                "jita",
+                "malla",
+                "raṅge"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who won the wrestling ring",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅgaraṅge",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "raṅge"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the stage of Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His colour is that of the blue lotus, and his arms reach to his ears. His eyes stretch to his ears, and Lakṣmī is his wife. He is the glorious wrestler in the ring, who won the wrestling ring. May my mind delight in the one on the stage of Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "lakṣmīnivāse jagatāṃ nivāse hṛtpadmavāse ravibimbavāse",
+          "easy": "lakṣmī-nivāse jagatāṃ nivāse hṛtpadma-vāse ravi-bimba-vāse",
+          "words": [
+            {
+              "form": "lakṣmīnivāse",
+              "parts": [
+                "lakṣmī",
+                "nivāse"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the home of Lakṣmī",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "nivāse",
+              "parts": [
+                "nivāse"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the home",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛtpadmavāse",
+              "parts": [
+                "hṛt",
+                "padma",
+                "vāse"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "who lives in the lotus of the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "ravibimbavāse",
+              "parts": [
+                "ravi",
+                "bimba",
+                "vāse"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "who lives in the disc of the sun",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṣīrābdhivāse phaṇibhogavāse śrīraṅgavāse ramatāṃ mano me",
+          "easy": "kṣīrābdhi-vāse phaṇi-bhoga-vāse śrīraṅga-vāse ramatāṃ mano me",
+          "words": [
+            {
+              "form": "kṣīrābdhivāse",
+              "parts": [
+                "kṣīra",
+                "abdhi",
+                "vāse"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who lives in the ocean of milk",
+              "confidence": "high"
+            },
+            {
+              "form": "phaṇibhogavāse",
+              "parts": [
+                "phaṇi",
+                "bhoga",
+                "vāse"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who lives on the coils of the serpent",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅgavāse",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "vāse"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the one who lives in Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the home of Lakṣmī and the home of the worlds. He lives in the lotus of the heart and in the disc of the sun. He lives in the ocean of milk and on the coils of the serpent. May my mind delight in the one who lives in Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "kuberalīle jagadekalīle mandāramālāṅkitacāruphāle",
+          "easy": "kubera-līle jagadeka-līle mandāra-mālāṅkita-cāru-phāle",
+          "words": [
+            {
+              "form": "kuberalīle",
+              "parts": [
+                "kubera",
+                "līle"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who plays like Kubera",
+              "confidence": "medium",
+              "note": "It can also mean \"who plays with the wealth of Kubera\"."
+            },
+            {
+              "form": "jagadekalīle",
+              "parts": [
+                "jagat",
+                "eka",
+                "līle"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before e becomes d"
+              ],
+              "meaning": "who alone plays in the world",
+              "confidence": "high"
+            },
+            {
+              "form": "mandāramālāṅkitacāruphāle",
+              "parts": [
+                "mandāra",
+                "mālā",
+                "aṅkita",
+                "cāru",
+                "phāle"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "whose lovely forehead is marked by a garland of mandāra flowers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "daityāntakāle’khilalokamaule śrīraṅgalīle ramatāṃ mano me",
+          "easy": "daityānta-kāle-’khila-loka-maule śrīraṅga-līle ramatāṃ mano me",
+          "words": [
+            {
+              "form": "daityāntakāle",
+              "parts": [
+                "daitya",
+                "anta",
+                "kāle"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "death to the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilalokamaule",
+              "parts": [
+                "akhila",
+                "loka",
+                "maule"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "the crown of all the worlds",
+              "confidence": "medium",
+              "note": "The form is unusual. \"maulau\" would be regular."
+            },
+            {
+              "form": "śrīraṅgalīle",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "līle"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the one who plays in Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He plays like Kubera, and he alone plays in the world. A garland of mandāra flowers marks his lovely forehead. He is death to the demons, the crown of all the worlds. May my mind delight in the one who plays in Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "amoghanidre jagadekanidre videhanidre ca samudranidre",
+          "easy": "amogha-nidre jagadeka-nidre videha-nidre ca samudra-nidre",
+          "words": [
+            {
+              "form": "amoghanidre",
+              "parts": [
+                "amogha",
+                "nidre"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose sleep is never in vain",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadekanidre",
+              "parts": [
+                "jagat",
+                "eka",
+                "nidre"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before e becomes d"
+              ],
+              "meaning": "whose sleep is the one sleep of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "videhanidre",
+              "parts": [
+                "videha",
+                "nidre"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose sleep is beyond the body",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "samudranidre",
+              "parts": [
+                "samudra",
+                "nidre"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "who sleeps on the ocean",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīyoganidre sukhayoganidre śrīraṅganidre ramatāṃ mano me",
+          "easy": "śrīyoga-nidre sukha-yoga-nidre śrīraṅga-nidre ramatāṃ mano me",
+          "words": [
+            {
+              "form": "śrīyoganidre",
+              "parts": [
+                "śrī",
+                "yoga",
+                "nidre"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose sleep is glorious yoga",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhayoganidre",
+              "parts": [
+                "sukha",
+                "yoga",
+                "nidre"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose sleep is happy yoga",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅganidre",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "nidre"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the one who sleeps in Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His sleep is never in vain, and his is the one sleep of the world. It is a sleep beyond the body, a sleep on the ocean. It is the glorious sleep of yoga, the sleep of happy yoga. May my mind delight in the one who sleeps in Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "ānandarūpe nijabodharūpe brahmasvarūpe kṣitimūrtirūpe",
+          "easy": "ānanda-rūpe nija-bodha-rūpe brahma-svarūpe kṣiti-mūrti-rūpe",
+          "words": [
+            {
+              "form": "ānandarūpe",
+              "parts": [
+                "ānanda",
+                "rūpe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose form is joy",
+              "confidence": "high"
+            },
+            {
+              "form": "nijabodharūpe",
+              "parts": [
+                "nija",
+                "bodha",
+                "rūpe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is knowledge of himself",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmasvarūpe",
+              "parts": [
+                "brahma",
+                "svarūpe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose own form is Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣitimūrtirūpe",
+              "parts": [
+                "kṣiti",
+                "mūrti",
+                "rūpe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "whose form is an image on the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vicitrarūpe ramaṇīyarūpe śrīraṅgarūpe ramatāṃ mano me",
+          "easy": "vicitra-rūpe ramaṇīya-rūpe śrīraṅga-rūpe ramatāṃ mano me",
+          "words": [
+            {
+              "form": "vicitrarūpe",
+              "parts": [
+                "vicitra",
+                "rūpe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose form is wonderful",
+              "confidence": "high"
+            },
+            {
+              "form": "ramaṇīyarūpe",
+              "parts": [
+                "ramaṇīya",
+                "rūpe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅgarūpe",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "rūpe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the form at Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His form is joy, and his form is knowledge of himself. His own form is Brahman, and his form is an image on the earth. His form is wonderful, and his form is lovely. May my mind delight in the form at Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "bhaktākṛtārthe murarāvaṇārthe bhaktasamarthe jagadekakīrte",
+          "easy": "bhaktā-kṛtārthe mura-rāvaṇārthe bhakta-samarthe jagadeka-kīrte",
+          "words": [
+            {
+              "form": "bhaktākṛtārthe",
+              "parts": [
+                "bhakta",
+                "ākṛta",
+                "arthe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "who fulfils the aims of his devotees",
+              "confidence": "low",
+              "note": "The copy is unclear here. It may stand for \"bhaktakṛtārthe\", which would not fit the metre."
+            },
+            {
+              "form": "murarāvaṇārthe",
+              "parts": [
+                "mura",
+                "rāvaṇa",
+                "arthe"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose aim was Mura and Rāvaṇa",
+              "confidence": "medium",
+              "note": "It can only be explained loosely, as the one who dealt with Mura and Rāvaṇa."
+            },
+            {
+              "form": "bhaktasamarthe",
+              "parts": [
+                "bhakta",
+                "samarthe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who gives strength to his devotees",
+              "confidence": "medium",
+              "note": "The metre asks for a long, a long and a short syllable here, so this wording is in doubt."
+            },
+            {
+              "form": "jagadekakīrte",
+              "parts": [
+                "jagat",
+                "eka",
+                "kīrte"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before e becomes d"
+              ],
+              "meaning": "whose fame is one in the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anekamūrte ramaṇīyamūrte śrīraṅgamūrte ramatāṃ mano me",
+          "easy": "aneka-mūrte ramaṇīya-mūrte śrīraṅga-mūrte ramatāṃ mano me",
+          "words": [
+            {
+              "form": "anekamūrte",
+              "parts": [
+                "aneka",
+                "mūrte"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose forms are many",
+              "confidence": "medium",
+              "note": "The form is unusual. \"mūrtau\" would be regular."
+            },
+            {
+              "form": "ramaṇīyamūrte",
+              "parts": [
+                "ramaṇīya",
+                "mūrte"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is lovely",
+              "confidence": "medium",
+              "note": "The form is unusual. \"mūrtau\" would be regular."
+            },
+            {
+              "form": "śrīraṅgamūrte",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "mūrte"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the image at Śrīraṅgam",
+              "confidence": "medium",
+              "note": "The form is unusual. \"mūrtau\" would be regular."
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He fulfils the aims of his devotees. He fought for the end of Mura and Rāvaṇa. He gives strength to his devotees, and his fame is one in the world. His forms are many, and his form is lovely. May my mind delight in the image at Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "kaṃsapramāthe narakapramāthe duṣṭapramāthe jagatāṃ nidāne",
+          "easy": "kaṃsa-pramāthe naraka-pramāthe duṣṭa-pramāthe jagatāṃ nidāne",
+          "words": [
+            {
+              "form": "kaṃsapramāthe",
+              "parts": [
+                "kaṃsa",
+                "pramāthe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who crushed Kaṃsa",
+              "confidence": "high"
+            },
+            {
+              "form": "narakapramāthe",
+              "parts": [
+                "naraka",
+                "pramāthe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who crushed Naraka",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣṭapramāthe",
+              "parts": [
+                "duṣṭa",
+                "pramāthe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who crushed the wicked",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "nidāne",
+              "parts": [
+                "nidāne"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the source",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anāthanāthe jagadekanāthe śrīraṅganāthe ramatāṃ mano me",
+          "easy": "anātha-nāthe jagadeka-nāthe śrīraṅga-nāthe ramatāṃ mano me",
+          "words": [
+            {
+              "form": "anāthanāthe",
+              "parts": [
+                "a",
+                "nātha",
+                "nāthe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lord of those who have no lord",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadekanāthe",
+              "parts": [
+                "jagat",
+                "eka",
+                "nāthe"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before e becomes d"
+              ],
+              "meaning": "the one lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅganāthe",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "nāthe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in the lord of Śrīraṅgam",
+              "confidence": "high"
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He crushed Kaṃsa, he crushed Naraka, he crushed the wicked. He is the source of the worlds. He is the lord of those who have no lord, the one lord of the world. May my mind delight in the lord of Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "sucitraśāyī jagadekaśāyī nandāṅkaśāyī kamalāṅkaśāyī",
+          "easy": "sucitra-śāyī jagadeka-śāyī nandāṅka-śāyī kamalāṅka-śāyī",
+          "words": [
+            {
+              "form": "sucitraśāyī",
+              "parts": [
+                "su",
+                "citra",
+                "śāyī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who lies on a wonderful bed",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadekaśāyī",
+              "parts": [
+                "jagat",
+                "eka",
+                "śāyī"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before e becomes d"
+              ],
+              "meaning": "the only one who lies on the world",
+              "confidence": "high"
+            },
+            {
+              "form": "nandāṅkaśāyī",
+              "parts": [
+                "nanda",
+                "aṅka",
+                "śāyī"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who lies in Nanda's lap",
+              "confidence": "high"
+            },
+            {
+              "form": "kamalāṅkaśāyī",
+              "parts": [
+                "kamalā",
+                "aṅka",
+                "śāyī"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "who lies in Lakṣmī's lap",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ambhodhiśāyī vaṭapatraśāyī śrīraṅgaśāyī ramatāṃ mano me",
+          "easy": "ambhodhi-śāyī vaṭa-patra-śāyī śrīraṅga-śāyī ramatāṃ mano me",
+          "words": [
+            {
+              "form": "ambhodhiśāyī",
+              "parts": [
+                "ambhodhi",
+                "śāyī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who lies on the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "vaṭapatraśāyī",
+              "parts": [
+                "vaṭa",
+                "patra",
+                "śāyī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who lies on a banyan leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīraṅgaśāyī",
+              "parts": [
+                "śrī",
+                "raṅga",
+                "śāyī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the one who lies in Śrīraṅgam",
+              "confidence": "medium",
+              "note": "The forms in this verse are irregular. \"śāyini\" would be regular with \"ramatām\"."
+            },
+            {
+              "form": "ramatām",
+              "parts": [
+                "ramatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it delight",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "mind",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He lies on a wonderful bed, the only one who lies on the world. He lies in Nanda's lap and in Lakṣmī's lap. He lies on the ocean and on a banyan leaf. May my mind delight in the one who lies in Śrīraṅgam.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "malini",
+      "lines": [
+        {
+          "printed": "sakaladuritahārī bhūmibhārāpahārī daśamukhakulahārī daityadarpāpahārī",
+          "easy": "sakala-durita-hārī bhūmi-bhārā-pahārī daśa-mukha-kula-hārī daitya-darpā-pahārī",
+          "words": [
+            {
+              "form": "sakaladuritahārī",
+              "parts": [
+                "sakala",
+                "durita",
+                "hārī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who takes away all wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūmibhārāpahārī",
+              "parts": [
+                "bhūmi",
+                "bhāra",
+                "apahārī"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who takes away the burden of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "daśamukhakulahārī",
+              "parts": [
+                "daśa",
+                "mukha",
+                "kula",
+                "hārī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who destroyed the family of ten-faced Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "daityadarpāpahārī",
+              "parts": [
+                "daitya",
+                "darpa",
+                "apahārī"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who took away the pride of the demons",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sulalitakṛtacārī pārijātāpahārī tribhuvanabhayahārī prīyatāṃ śrīmurāriḥ",
+          "easy": "sulalita-kṛta-cārī pārijā-tāpahārī tribhuvana-bhaya-hārī prīyatāṃ śrī-murāriḥ",
+          "words": [
+            {
+              "form": "sulalitakṛtacārī",
+              "parts": [
+                "su",
+                "lalita",
+                "kṛta",
+                "cārī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose ways are graceful",
+              "confidence": "medium",
+              "note": "The parts read \"graceful, done, moving\", so the sense is only approximate."
+            },
+            {
+              "form": "pārijātāpahārī",
+              "parts": [
+                "pārijāta",
+                "apahārī"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who carried off the pārijāta tree",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanabhayahārī",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "bhaya",
+                "hārī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who takes away the fear of the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "prīyatām",
+              "parts": [
+                "prīyatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may he be pleased",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīmurāriḥ",
+              "parts": [
+                "śrī",
+                "mura",
+                "ariḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "blessed Murāri",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He takes away all wrong and takes away the burden of the earth. He destroyed the family of ten-faced Rāvaṇa and took away the pride of the demons. His ways are graceful, and he carried off the pārijāta tree. He takes away the fear of the three worlds. May blessed Murāri be pleased.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ranganathashtakam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "raṅgastotramidaṃ puṇyaṃ prātaḥkāle paṭhennaraḥ",
+          "easy": "raṅga-stotra-midaṃ puṇyaṃ prātaḥ-kāle paṭhen-naraḥ",
+          "words": [
+            {
+              "form": "raṅgastotram",
+              "parts": [
+                "raṅga",
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn to Raṅga",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyam",
+              "parts": [
+                "puṇyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥkāle",
+              "parts": [
+                "prātaḥ",
+                "kāle"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "should recite",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before n becomes n",
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "koṭijanmārjitaṃ pāpaṃ smaraṇena vinaśyati",
+          "easy": "koṭi-janmārjitaṃ pāpaṃ smaraṇena vinaśyati",
+          "words": [
+            {
+              "form": "koṭijanmārjitam",
+              "parts": [
+                "koṭi",
+                "janma",
+                "arjitam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "gathered in ten million births",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "smaraṇena",
+              "parts": [
+                "smaraṇena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "by remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "vinaśyati",
+              "parts": [
+                "vinaśyati"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is lost",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites this holy hymn to Raṅga in the morning loses, by remembering it, the wrongs gathered in ten million births.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

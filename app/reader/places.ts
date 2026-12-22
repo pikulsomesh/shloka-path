@@ -69,7 +69,7 @@ export function placesToFind(library?: Library): Place[] {
       ...lesson, href: `#/sounds/${id}`, titles: [title], about, words: [], body: parts.flatMap((part) => [part.title ?? '', ...part.text, ...(part.list ?? [])]),
     })),
     ...(library?.stories ?? []).map((own): Place => ({
-      ...story, href: `#/stories/${own.id}`, titles: [own.title], words: own.names.map((n) => names[n - 1]!.roman), body: own.text,
+      ...story, href: `#/stories/${own.id}`, titles: [own.title], words: [own.id.replaceAll('-', ' '), ...own.names.map((n) => names[n - 1]!.roman)], body: own.text,
     })),
     ...(library?.backgrounds ?? []).map(({ text: own, claims }): Place => ({
       ...story, english: false, href: `#/about/${own.id}`, titles: [t`The story behind ${own.title}`, `The story behind ${own.name}`],

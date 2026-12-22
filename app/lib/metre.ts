@@ -11,6 +11,7 @@ export const METRES: Record<string, number> = {
   rathoddhata: 11,
   svagata: 11,
   dodhaka: 11,
+  shuddhakamada: 11,
   jagati: 12,
   vamshastha: 12,
   indravamsha: 12,

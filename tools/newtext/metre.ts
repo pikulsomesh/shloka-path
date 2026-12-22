@@ -105,6 +105,7 @@ const FAMILIES: Family[] = [
     variant('rathoddhata', 'rathoddhatā', 'r n r l g'),
     variant('svagata', 'svāgatā', 'r n bh g g'),
     variant('dodhaka', 'dodhaka', 'bh bh bh g g'),
+    variant('shuddhakamada', 'śuddhakāmadā', 'n r r l g'),
     variant('bhujangaprayata', 'bhujaṅgaprayāta', 'y y y y'),
     variant('totaka', 'toṭaka', 's s s s'),
     variant('drutavilambita', 'drutavilambita', 'n bh bh r'),

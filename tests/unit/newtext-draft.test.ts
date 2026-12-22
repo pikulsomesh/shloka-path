@@ -89,16 +89,17 @@ test('a division known from another text is copied as likely, not sure', () => {
   expect(draftWords('padmanābho hariḥ', divided).words[0]).toMatchObject({ parts: ['padma', 'nābhaḥ'], confidence: 'medium', note: expect.stringContaining('vsn-names-6') })
 })
 
-// The published texts double as a test (a song has no metre to find, so its file has to say that it is one): pasted in Devanagari, each must come back as it was printed.
+// The published texts double as a test (a song or an irregular verse has no metre to find, so its file says which it is): pasted in Devanagari, each must come back as it was printed.
 test.for(texts)('$id: drafting it again gives the same lines and metres', ({ verses }) => {
   const source = verses
-    .map(({ metre, lines }, i) => (metre === 'prose' || metre === 'names' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥${metre === 'song' ? '\nmetre: song' : ''}`))
+    .map(({ metre, metreNote, lines }, i) => (metre === 'prose' || metre === 'names' ? lines.map((line) => `> ${toDevanagari(line.printed)}`).join('\n') : `${lines.map((line) => toDevanagari(line.printed)).join(' ।\n')} ॥ ${i + 1} ॥${metre === 'song' || metreNote ? `\nmetre: ${metre}` : ''}`))
     .join('\n\n')
   const again = versesOf(source)
   expect(again.flatMap((verse) => verse.lines.map((line) => line.printed))).toEqual(verses.flatMap((verse) => verse.lines.map((line) => line.printed)))
   // The program names a metre counted in beats only when every line is regular.
-  const measured = verses.map((verse) => verse.metre !== 'prose' && verse.metre !== 'names' && !(TIMED_METRES.has(verse.metre) && verse.metreNote))
-  const lengths = (list: typeof verses) => list.filter((_, i) => measured[i]).map((verse) => verse.lines.every((line) => fitsMetre(countSyllables(line.printed), verse.metre)))
+  const isVerse = ({ metre }: { metre: string }) => metre !== 'prose' && metre !== 'names'
+  const measured = verses.filter(isVerse).map((verse) => !(TIMED_METRES.has(verse.metre) && verse.metreNote))
+  const lengths = (list: typeof verses) => list.filter(isVerse).filter((_, i) => measured[i]).map((verse) => verse.metre !== 'unknown' && verse.lines.every((line) => fitsMetre(countSyllables(line.printed), verse.metre)))
   expect(lengths(again)).toEqual(lengths(verses))
 })
 

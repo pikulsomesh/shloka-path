@@ -59,6 +59,13 @@ const IRREGULAR = [
   ['devi', 'ādyaśakti', 'deviādyaśakti', 'i stays before ā, because of the pause'],
   ['mahāduḥkhabhīruḥ', 'papāta', 'mahāduḥkhabhīrupapāta', 'ḥ is missing before p, as the copies print it (irregular)'],
   ['nakhān', 'śūleśvarī', 'nakhāñchūleśvarī', 'n + ś becomes ñch'],
+  // In the Nārāyaṇa Kavaca the metre needs a single ch here.
+  ['mama', 'chindhi', 'mamachindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chindhi', 'chindhi', 'chindhichindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chatacandra', 'chādaya', 'chatacandrachādaya', 'ch stays single after a short vowel here, to keep the metre'],
+  ['carman', 'śatacandra', 'carmañchatacandra', 'n + ś becomes ñch'],
+  ['prahāpayan', 'lokabhayam', 'prahāpayaṃllokabhayam', 'n before l becomes a nasal l, written ṃl'],
+  ['asatā', 'chāyayā', 'asatācchāyayā', 'ch may become cch after a long vowel too'],
   ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
   // Printed with n unchanged before l, which is allowed.
   ['devāsuragaṇān', 'lokān', 'devāsuragaṇānlokān', null],
@@ -71,6 +78,14 @@ const IRREGULAR = [
  * is what a final aḥ turns into there.
  */
 const APART: Record<string, '' | 'a' | 'o'> = {
+  'hāṭakanibhapītāmbara abhayam': '',
+  // Each name of the Nāma Rāmāyaṇam ends with a pause.
+  'rāma avanītanayākāmita': '',
+  'rāma agastyānugrahavardhita': '',
+  'rāma ahimahirāvaṇacāraṇa': '',
+  'rāma abhiṣiktavibhīṣaṇanuta': '',
+  'rāma aśvamedhakratudīkṣita': '',
+  'rāma āyodhyakajanamuktida': '',
   'jñātvā antakāle': '',
   'ca udagraḥ': '',
   'ca ārdracarmāmbarāvṛtaḥ': '',
