@@ -36,7 +36,10 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
       size += bytes
       total += bytes
       files[file]![`${division.id}/${chapter.id}`] = verses
-      return { ...chapter, file, verses: verses.filter((verse) => !verse.prose && verse.lines.length).length }
+      const numbered = verses.filter(({ number }) => number)
+      // A book that has all its meanings says so once, on its page.
+      const meanings = !info.meanings && numbered.length > 0 && numbered.every(({ meaning }) => meaning)
+      return { ...chapter, file, ...(meanings && { meanings: true as const }), verses: verses.filter((verse) => !verse.prose && verse.lines.length).length }
     })
     return { ...division, chapters, bytes: total }
   })

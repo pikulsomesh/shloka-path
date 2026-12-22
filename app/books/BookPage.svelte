@@ -71,12 +71,13 @@
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
-      <ol class={{ numbers: division.chapters.every(({ title, detailed }) => !title && !detailed) }}>
+      <ol class={{ numbers: division.chapters.every(({ title, detailed, meanings }) => !title && !detailed && !meanings) }}>
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               <span class="n">{chapter.id}</span>{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
               {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
+              {#if chapter.meanings && !chapter.detailed}<span class="tag">With meanings</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>

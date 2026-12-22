@@ -60,7 +60,7 @@ function alsoTry(form: string): string[] {
   return more
 }
 
-function readCorpus(folder: string): void {
+export function readCorpus(folder: string): void {
   for (const file of readdirSync(folder).filter((name) => name.endsWith('.conllu'))) {
     for (const block of readFileSync(path(folder, file), 'utf8').normalize('NFC').split(/\n(?=# text = )/)) {
       const rows = block.split('\n')
@@ -98,7 +98,7 @@ function mayStandIn(goal: string, parts: string[]): boolean {
 }
 
 /** The spellings of each word that join into the printed line, or nothing. */
-function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
+export function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
   const goal = comparable(printed)
   // Each state is a stretch of the line that the words so far give. Its last sounds can still change.
   let states: { line: string; parts: string[][] }[] = [{ line: '', parts: [] }]
@@ -127,7 +127,7 @@ function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
 const LONG: Record<string, string> = { a: 'ā', ā: 'ā', i: 'ī', ī: 'ī', u: 'ū', ū: 'ū' }
 
 /** Hyphens where a word or part starts, moved to the start of a syllable, and then in what is still too long to say. */
-function easyLine(printed: string, words: string[][]): string {
+export function easyLine(printed: string, words: string[][]): string {
   // The letter where each word or part starts, and whether its first vowel has merged with the vowel before it.
   const borders = new Map<number, boolean>()
   let line = ''

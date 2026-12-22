@@ -9,6 +9,8 @@ export interface IndexedChapter extends Chapter {
   file: string
   /** How many verses it has, without prose lines. */
   verses: number
+  /** Set when every numbered verse has a meaning in English, in a book where some chapters have none. */
+  meanings?: true
 }
 
 export interface BookIndex extends Omit<BookInfo, 'divisions'> {
