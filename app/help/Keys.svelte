@@ -1,9 +1,11 @@
 <script lang="ts">
-  const isMac = navigator.userAgent.includes('Mac')
+  import { install } from './install.svelte'
+
+  const isMac = ['mac', 'ipad'].includes(install.device.system)
 
   const shortcuts = [
-    { keys: ['→', '←'], names: 'Right and left arrow', does: 'The next or previous verse, in Read, the full reading, Listen and Drive mode.' },
-    { keys: ['Space'], names: 'Space', does: 'Play or pause, in Listen and Drive mode.' },
+    { keys: ['→', '←'], names: 'Right and left arrow', does: 'The next or previous verse in Read, on the page for one verse, in the full reading and in Listen.' },
+    { keys: ['Space'], names: 'Space', does: 'Play or pause, in Listen.' },
     { keys: [isMac ? '⌘ K' : 'Ctrl K'], names: isMac ? 'Command and K' : 'Control and K', does: 'Search for a verse, a name or a meaning.' },
     { keys: ['Enter'], names: 'Enter', does: 'Open the word you have reached with Tab.' },
     { keys: ['Esc'], names: 'Escape', does: 'Close a word or the display choices.' },
@@ -18,7 +20,7 @@
     </div>
   {/each}
 </dl>
-<p>The play, pause and skip keys on a keyboard or headphones work too, on every page and while you use another program.</p>
+<p>The play, pause and skip keys on a keyboard or headphones work on every page, and usually while you use another program.</p>
 <p>To print a text, open it in Read or the full reading and press {isMac ? '⌘ P' : 'Ctrl P'}.</p>
 
 <style>
