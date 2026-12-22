@@ -18,3 +18,9 @@ test('reading page by page keeps the number of the book and of the chapter apart
   await page.goto('#/book/bhagavata/10/29')
   await expect(page.getByText('Book 10, chapter 29 · Verse 1 of 48')).toBeVisible()
 })
+
+test('a verse shows its hyphens and its meaning, marked as unreviewed', async ({ page }) => {
+  await page.goto('#/book/bhagavata/10/31/9')
+  await expect(page.getByText(/^The nectar of your story gives life to those who suffer/)).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Unreviewed' }).first()).toBeVisible()
+})
