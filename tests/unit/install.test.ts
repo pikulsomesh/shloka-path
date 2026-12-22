@@ -24,14 +24,14 @@ const agents: [name: string, agent: string, touchPoints: number, system: System,
 ]
 
 test.each(agents)('knows %s', (_, agent, touchPoints, system, browser) => {
-  expect(deviceOf(agent, touchPoints)).toEqual({ system, browser, insideApp: false })
+  expect(deviceOf(agent, { touchPoints })).toMatchObject({ system, browser, insideApp: false })
 })
 
 test('knows when the page is open inside another app', () => {
   const instagram = `Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) ${APPLE} Mobile/15E148 Instagram 400.0.0`
   const webview = `Mozilla/5.0 (Linux; Android 15; Pixel 10 Pro XL; wv) ${BLINK} Version/4.0 Chrome/143.0.0.0 Mobile Safari/537.36`
-  expect(guideFor(deviceOf(instagram, 5)).title).toBe('Open this page in Safari first')
-  expect(guideFor(deviceOf(webview, 5)).title).toBe('Open this page in Chrome first')
+  expect(guideFor(deviceOf(instagram, { touchPoints: 5 })).title).toBe('Open this page in Safari first')
+  expect(guideFor(deviceOf(webview, { touchPoints: 5 })).title).toBe('Open this page in Chrome first')
 })
 
 test('every device and browser gets steps of its own system', () => {

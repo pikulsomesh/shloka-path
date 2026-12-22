@@ -6,7 +6,7 @@ How the app fits a tablet, what differs between the two, and what has been check
 
 ## Which windows get the tablet layout
 
-The layout follows the window, never the name of the device. It is CSS only:
+The layout follows the window, never the name of the device. How the app recognises a device for install steps is in [devices.md](../devices.md). The layout is CSS only:
 
 ```css
 @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse)
@@ -53,7 +53,7 @@ Turning the tablet, or resizing its window, keeps the same verse on the screen.
 - **Pencil.** Works as a finger. Nothing in the app is drawn or written by hand.
 - **Screen staying on.** The full reading asks for it. In an app on the Home Screen this needs [iPadOS 18.4 or later](https://bugs.webkit.org/show_bug.cgi?id=254545). Where it is refused, the reading page says so.
 - **Sound with the screen locked.** Not checked.
-- **Saved data.** Safari may delete what a site saved when space is short or the site has not been used for some time. It takes being on the Home Screen into account when a site asks to keep its data ([WebKit](https://webkit.org/?p=14403)). So adding the app to the Home Screen is the better choice for anyone who keeps progress there.
+- **Saved data.** See [devices.md](../devices.md) for when Safari deletes what a site saved. Adding the app to the Home Screen is the better choice for anyone who keeps progress there: WebKit takes it into account when a site asks to keep its data ([WebKit](https://webkit.org/?p=14403)).
 
 ## Samsung Galaxy Tab
 

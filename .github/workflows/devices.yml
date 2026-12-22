@@ -4,6 +4,9 @@ name: Devices
 # It is slow, so it runs once a week and by hand, and never holds up a change.
 on:
   workflow_dispatch:
+    inputs:
+      tests:
+        description: Only the test files with this in their name, such as "tablet". Leave empty for all.
   schedule:
     - cron: '20 9 * * 1'
 
@@ -35,8 +38,9 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npx playwright install ${{ matrix.install }}
-      - run: npx playwright test --config playwright.devices.config.ts
+      - run: npx playwright test $TESTS --config playwright.devices.config.ts
         env:
+          TESTS: ${{ inputs.tests }}
           PW_BROWSERS: ${{ matrix.browsers }}
       - uses: actions/upload-artifact@v7
         if: failure()
