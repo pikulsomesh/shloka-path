@@ -12,5 +12,5 @@ export interface IndexedChapter extends Chapter {
 }
 
 export interface BookIndex extends Omit<BookInfo, 'divisions'> {
-  divisions: (Omit<Division, 'chapters'> & { chapters: IndexedChapter[] })[]
+  divisions: (Omit<Division, 'chapters'> & { chapters: IndexedChapter[]; bytes: number })[]
 }
