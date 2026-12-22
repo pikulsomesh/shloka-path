@@ -1,0 +1,1411 @@
+{
+  "section": "hymn",
+  "title": "Navagraha Pīḍāhara Stotram",
+  "verses": [
+    {
+      "id": "navagraha-pidahara-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "grahāṇāmādirādityo lokarakṣaṇakārakaḥ",
+          "easy": "grahāṇā-mādi-rādityo loka-rakṣaṇa-kārakaḥ",
+          "words": [
+            {
+              "form": "grahāṇām",
+              "parts": [
+                "grahāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the planets",
+              "confidence": "high"
+            },
+            {
+              "form": "ādiḥ",
+              "parts": [
+                "ādiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the first",
+              "confidence": "high"
+            },
+            {
+              "form": "ādityaḥ",
+              "parts": [
+                "ādityaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before ā becomes r",
+              "meaning": "the son of Aditi, the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "lokarakṣaṇakārakaḥ",
+              "parts": [
+                "loka",
+                "rakṣaṇa",
+                "kārakaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before l becomes o",
+              "meaning": "who protects the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "viṣamasthānasambhūtāṃ pīḍāṃ haratu me raviḥ",
+          "easy": "viṣama-sthāna-sambhūtāṃ pīḍāṃ haratu me raviḥ",
+          "words": [
+            {
+              "form": "viṣamasthānasambhūtām",
+              "parts": [
+                "viṣama",
+                "sthāna",
+                "sambhūtām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born of a hard place in the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "raviḥ",
+              "parts": [
+                "raviḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Āditya, the first of the planets, who protects the world: may the Sun take away the trouble that comes from a hard place in the sky.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ",
+          "easy": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ",
+          "words": [
+            {
+              "form": "rohiṇīśaḥ",
+              "parts": [
+                "rohiṇī",
+                "īśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "meaning": "the lord of Rohiṇī",
+              "confidence": "high"
+            },
+            {
+              "form": "sudhāmūrtiḥ",
+              "parts": [
+                "sudhā",
+                "mūrtiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose form is nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "sudhāgātraḥ",
+              "parts": [
+                "sudhā",
+                "gātraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose limbs are nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "sudhāśanaḥ",
+              "parts": [
+                "sudhā",
+                "aśanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "whose food is nectar",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "viṣamasthānasambhūtāṃ pīḍāṃ haratu me vidhuḥ",
+          "easy": "viṣama-sthāna-sambhūtāṃ pīḍāṃ haratu me vidhuḥ",
+          "words": [
+            {
+              "form": "viṣamasthānasambhūtām",
+              "parts": [
+                "viṣama",
+                "sthāna",
+                "sambhūtām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born of a hard place in the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhuḥ",
+              "parts": [
+                "vidhuḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the Moon",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The lord of Rohiṇī, whose form, limbs and food are nectar: may the Moon take away the trouble that comes from a hard place in the sky.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "bhūmiputro mahātejā jagatāṃ bhayakṛtsadā",
+          "easy": "bhūmiputro mahātejā jagatāṃ bhayakṛt-sadā",
+          "words": [
+            {
+              "form": "bhūmiputraḥ",
+              "parts": [
+                "bhūmi",
+                "putraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "mahātejāḥ",
+              "parts": [
+                "mahā",
+                "tejāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of great fire",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before j",
+              "meaning": "of the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayakṛt",
+              "parts": [
+                "bhaya",
+                "kṛt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who makes afraid",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vṛṣṭikṛdvṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
+          "easy": "vṛṣṭikṛd-vṛṣṭi-hartā ca pīḍāṃ haratu me kujaḥ",
+          "words": [
+            {
+              "form": "vṛṣṭikṛt",
+              "parts": [
+                "vṛṣṭi",
+                "kṛt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who brings rain",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣṭihartā",
+              "parts": [
+                "vṛṣṭi",
+                "hartā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before v becomes d",
+              "meaning": "who takes rain away",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "kujaḥ",
+              "parts": [
+                "ku",
+                "jaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Mars, \"born of the Earth\"",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "vṛṣṭikṛddṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
+              "source": "Sanskrit Wikisource, revision 409357",
+              "note": "As the page prints it, \"who takes away sight\". A printed book, the Saṃskāraratnamālā, volume 1, has \"rain\" twice, as the app does."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The son of the Earth, of great fire, who always makes the worlds afraid, who brings the rain and holds it back: may Mars take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "utpātarūpo jagatāṃ candraputro mahādyutiḥ",
+          "easy": "utpāta-rūpo jagatāṃ candraputro mahādyutiḥ",
+          "words": [
+            {
+              "form": "utpātarūpaḥ",
+              "parts": [
+                "utpāta",
+                "rūpaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose form is an omen",
+              "confidence": "medium",
+              "note": "Utpāta is an unusual sign in the sky or on earth, often a warning."
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "to the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "candraputraḥ",
+              "parts": [
+                "candra",
+                "putraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "the son of the Moon",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādyutiḥ",
+              "parts": [
+                "mahā",
+                "dyutiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of great brightness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sūryapriyakaro vidvānpīḍāṃ haratu me budhaḥ",
+          "easy": "sūrya-priya-karo vidvānpīḍāṃ haratu me budhaḥ",
+          "words": [
+            {
+              "form": "sūryapriyakaraḥ",
+              "parts": [
+                "sūrya",
+                "priya",
+                "karaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who does what pleases the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "vidvān",
+              "parts": [
+                "vidvān"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "wise",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "budhaḥ",
+              "parts": [
+                "budhaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Mercury",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is a sign and wonder to the worlds, the son of the Moon, of great brightness. He is wise and does what pleases the Sun. May Mercury take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "devamantrī viśālākṣaḥ sadā lokahite rataḥ",
+          "easy": "devamantrī viśālākṣaḥ sadā lokahite rataḥ",
+          "words": [
+            {
+              "form": "devamantrī",
+              "parts": [
+                "deva",
+                "mantrī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the minister of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "viśālākṣaḥ",
+              "parts": [
+                "viśāla",
+                "akṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who has wide eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "lokahite",
+              "parts": [
+                "loka",
+                "hite"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the good of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rataḥ",
+              "parts": [
+                "rataḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "glad",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anekaśiṣyasampūrṇaḥ pīḍāṃ haratu me guruḥ",
+          "easy": "aneka-śiṣya-sampūrṇaḥ pīḍāṃ haratu me guruḥ",
+          "words": [
+            {
+              "form": "anekaśiṣyasampūrṇaḥ",
+              "parts": [
+                "an",
+                "eka",
+                "śiṣya",
+                "sampūrṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "surrounded by many students",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Jupiter, \"the teacher\"",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The minister of the gods, with wide eyes, always glad of the good of the world, with many students round him: may Jupiter take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ",
+          "easy": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ",
+          "words": [
+            {
+              "form": "daityamantrī",
+              "parts": [
+                "daitya",
+                "mantrī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the minister of the demons",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "teṣām",
+              "parts": [
+                "teṣām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "their",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇadaḥ",
+              "parts": [
+                "prāṇa",
+                "daḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the giver of life",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāmatiḥ",
+              "parts": [
+                "mahā",
+                "matiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "of great mind",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prabhustārāgrahāṇāṃ ca pīḍāṃ haratu me bhṛguḥ",
+          "easy": "prabhus-tārā-grahāṇāṃ ca pīḍāṃ haratu me bhṛguḥ",
+          "words": [
+            {
+              "form": "prabhuḥ",
+              "parts": [
+                "prabhuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the master",
+              "confidence": "high"
+            },
+            {
+              "form": "tārāgrahāṇām",
+              "parts": [
+                "tārā",
+                "grahāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "of the bright planets",
+              "confidence": "medium",
+              "note": "Taken as the planets that look like stars, without the Sun and the Moon."
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "bhṛguḥ",
+              "parts": [
+                "bhṛguḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Venus, the son of Bhṛgu",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The minister and teacher of the demons, giver of life, of great mind, the master of the bright planets: may Venus take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ",
+          "easy": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ",
+          "words": [
+            {
+              "form": "sūryaputraḥ",
+              "parts": [
+                "sūrya",
+                "putraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "dīrghadehaḥ",
+              "parts": [
+                "dīrgha",
+                "dehaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "who has a long body",
+              "confidence": "high"
+            },
+            {
+              "form": "viśālākṣaḥ",
+              "parts": [
+                "viśāla",
+                "akṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "who has wide eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "śivapriyaḥ",
+              "parts": [
+                "śiva",
+                "priyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "dear to Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+          "easy": "dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+          "words": [
+            {
+              "form": "dīrghācāraḥ",
+              "parts": [
+                "dīrgha",
+                "ācāraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose practice is long",
+              "confidence": "medium",
+              "note": "Ācāra is \"conduct\" or \"practice\". The sense may be that Saturn takes the longest to go round the sky, but the word for \"course\" would be cāra. A printed book, the Saṃskāraratnamālā, has mandacāraḥ, \"moving slowly\"."
+            },
+            {
+              "form": "prasannātmā",
+              "parts": [
+                "prasanna",
+                "ātmā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "calm at heart",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "śaniḥ",
+              "parts": [
+                "śaniḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Saturn",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The son of the Sun, with a long body and wide eyes, dear to Śiva, who moves slowly and is calm at heart: may Saturn take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anekarūpavarṇaiśca śataśo’tha sahasradṛk",
+          "easy": "aneka-rūpa-varṇaiśca śataśo’tha sahasradṛk",
+          "words": [
+            {
+              "form": "anekarūpavarṇaiḥ",
+              "parts": [
+                "an",
+                "eka",
+                "rūpa",
+                "varṇaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with many forms and colours",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śataśaḥ",
+              "parts": [
+                "śataśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by the hundred",
+              "confidence": "high"
+            },
+            {
+              "form": "atha",
+              "parts": [
+                "atha"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sahasradṛk",
+              "parts": [
+                "sahasra",
+                "dṛk"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who has a thousand eyes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "utpātarūpo jagatāṃ pīḍāṃ haratu me tamaḥ",
+          "easy": "utpāta-rūpo jagatāṃ pīḍāṃ haratu me tamaḥ",
+          "words": [
+            {
+              "form": "utpātarūpaḥ",
+              "parts": [
+                "utpāta",
+                "rūpaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose form is an omen",
+              "confidence": "medium",
+              "note": "Utpāta is an unusual sign in the sky or on earth, often a warning."
+            },
+            {
+              "form": "jagatām",
+              "parts": [
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "to the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "tamaḥ",
+              "parts": [
+                "tamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāhu, \"darkness\"",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "With many forms and colours, by the hundred, with a thousand eyes, an omen to the worlds: may Rāhu, the dark one, take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "navagraha-pidahara-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ",
+          "easy": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ",
+          "words": [
+            {
+              "form": "mahāśirāḥ",
+              "parts": [
+                "mahā",
+                "śirāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has a great head",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāvaktraḥ",
+              "parts": [
+                "mahā",
+                "vaktraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before m",
+              "meaning": "who has a great mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "dīrghadaṃṣṭraḥ",
+              "parts": [
+                "dīrgha",
+                "daṃṣṭraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "who has long teeth",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābalaḥ",
+              "parts": [
+                "mahā",
+                "balaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of great strength",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "atanuścordhvakeśaśca pīḍāṃ haratu me śikhī",
+          "easy": "atanuś-cordhva-keśaśca pīḍāṃ haratu me śikhī",
+          "words": [
+            {
+              "form": "atanuḥ",
+              "parts": [
+                "a",
+                "tanuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without a body",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ūrdhvakeśaḥ",
+              "parts": [
+                "ūrdhva",
+                "keśaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + ū becomes o",
+              "meaning": "whose hair stands up",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "may he take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "śikhī",
+              "parts": [
+                "śikhī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Ketu, \"the crested one\"",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "With a great head and a great mouth, long teeth and great strength, without a body, his hair standing up: may Ketu, the crested one, take away my trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

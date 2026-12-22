@@ -1,0 +1,2196 @@
+{
+  "section": "hymn",
+  "title": "Śani Stotram",
+  "verses": [
+    {
+      "id": "shani-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "koṇo’ntako raudrayamo’tha babhruḥ",
+          "easy": "koṇo’ntako raudra-yamo’tha babhruḥ",
+          "words": [
+            {
+              "form": "koṇaḥ",
+              "parts": [
+                "koṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Koṇa, \"the angular one\"",
+              "confidence": "medium",
+              "note": "Koṇa means \"corner\". It is an old name of Saturn that comes from Greek."
+            },
+            {
+              "form": "antakaḥ",
+              "parts": [
+                "antakaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the one who ends",
+              "confidence": "high"
+            },
+            {
+              "form": "raudrayamaḥ",
+              "parts": [
+                "raudra",
+                "yamaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the fierce one and Yama",
+              "confidence": "medium",
+              "note": "The scan of the 1912 book is damaged here. Verse 10 gives the two names again, Raudra and Yama."
+            },
+            {
+              "form": "atha",
+              "parts": [
+                "atha"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "babhruḥ",
+              "parts": [
+                "babhruḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the brown one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛṣṇaḥ śaniḥ piṅgalamandasauriḥ",
+          "easy": "kṛṣṇaḥ śaniḥ piṅgala-manda-sauriḥ",
+          "words": [
+            {
+              "form": "kṛṣṇaḥ",
+              "parts": [
+                "kṛṣṇaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the dark one",
+              "confidence": "high"
+            },
+            {
+              "form": "śaniḥ",
+              "parts": [
+                "śaniḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śani, Saturn",
+              "confidence": "high"
+            },
+            {
+              "form": "piṅgalamandasauriḥ",
+              "parts": [
+                "piṅgala",
+                "manda",
+                "sauriḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the tawny one, the slow one, the son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nityaṃ smṛto yo harate ca pīḍāṃ",
+          "easy": "nityaṃ smṛto yo harate ca pīḍāṃ",
+          "words": [
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "smṛtaḥ",
+              "parts": [
+                "smṛtaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "remembered",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "harate",
+              "parts": [
+                "harate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "takes away",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍām",
+              "parts": [
+                "pīḍām"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Daśaratha said: Koṇa, Antaka, Raudra, Yama, Babhru, Kṛṣṇa, Śani, Piṅgala, Manda, Sauri. When he is always remembered by these names, he takes away trouble. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "speaker": {
+        "printed": "daśaratha uvāca",
+        "easy": "daśaratha uvāca",
+        "words": [
+          {
+            "form": "daśarathaḥ",
+            "parts": [
+              "daśarathaḥ"
+            ],
+            "at": [
+              0
+            ],
+            "meaning": "Daśaratha",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": [
+              "uvāca"
+            ],
+            "at": [
+              1
+            ],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shani-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "surāsurāḥ kiṃpuruṣoragendrā gandharvavidyādharapannagāśca",
+          "easy": "surāsurāḥ kiṃpuruṣo-ragendrā gandharva-vidyā-dhara-pannagāśca",
+          "words": [
+            {
+              "form": "surāsurāḥ",
+              "parts": [
+                "sura",
+                "asurāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "gods and demons",
+              "confidence": "high"
+            },
+            {
+              "form": "kiṃpuruṣoragendrāḥ",
+              "parts": [
+                "kiṃpuruṣa",
+                "uraga",
+                "indrāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o",
+                "a + i becomes e"
+              ],
+              "meaning": "kiṃpuruṣas and great serpents",
+              "confidence": "high"
+            },
+            {
+              "form": "gandharvavidyādharapannagāḥ",
+              "parts": [
+                "gandharva",
+                "vidyā",
+                "dhara",
+                "pannagāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before g",
+              "meaning": "gandharvas, vidyādharas and snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pīḍyanti sarve viṣamasthitena",
+          "easy": "pīḍyanti sarve viṣama-sthitena",
+          "words": [
+            {
+              "form": "pīḍyanti",
+              "parts": [
+                "pīḍyanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "are troubled",
+              "confidence": "medium",
+              "note": "The regular form would be pīḍyante."
+            },
+            {
+              "form": "sarve",
+              "parts": [
+                "sarve"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣamasthitena",
+              "parts": [
+                "viṣama",
+                "sthitena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by him when he stands in a hard place",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Gods and demons, kiṃpuruṣas and great serpents, gandharvas, vidyādharas and snakes: all are troubled when he stands in a hard place. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "narā narendrāḥ paśavo mṛgendrā vanyāśca ye kīṭapataṅgabhṛṅgāḥ",
+          "easy": "narā narendrāḥ paśavo mṛgendrā vanyāśca ye kīṭa-pataṅga-bhṛṅgāḥ",
+          "words": [
+            {
+              "form": "narāḥ",
+              "parts": [
+                "narāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "people",
+              "confidence": "high"
+            },
+            {
+              "form": "narendrāḥ",
+              "parts": [
+                "nara",
+                "indrāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "kings",
+              "confidence": "high"
+            },
+            {
+              "form": "paśavaḥ",
+              "parts": [
+                "paśavaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "cattle",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛgendrāḥ",
+              "parts": [
+                "mṛga",
+                "indrāḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "lions",
+              "confidence": "high"
+            },
+            {
+              "form": "vanyāḥ",
+              "parts": [
+                "vanyāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ drops before v",
+              "meaning": "wild creatures",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "kīṭapataṅgabhṛṅgāḥ",
+              "parts": [
+                "kīṭa",
+                "pataṅga",
+                "bhṛṅgāḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "worms, moths and bees",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pīḍyanti sarve viṣamasthitena",
+          "easy": "pīḍyanti sarve viṣama-sthitena",
+          "words": [
+            {
+              "form": "pīḍyanti",
+              "parts": [
+                "pīḍyanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "are troubled",
+              "confidence": "medium",
+              "note": "The regular form would be pīḍyante."
+            },
+            {
+              "form": "sarve",
+              "parts": [
+                "sarve"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣamasthitena",
+              "parts": [
+                "viṣama",
+                "sthitena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by him when he stands in a hard place",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "People and kings, cattle and lions, wild creatures, worms, moths and bees: all are troubled when he stands in a hard place. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "deśāśca durgāṇi vanāni yatra",
+          "easy": "deśāśca durgāṇi vanāni yatra",
+          "words": [
+            {
+              "form": "deśāḥ",
+              "parts": [
+                "deśāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lands",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "durgāṇi",
+              "parts": [
+                "durgāṇi"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "forts",
+              "confidence": "high"
+            },
+            {
+              "form": "vanāni",
+              "parts": [
+                "vanāni"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "forests",
+              "confidence": "high"
+            },
+            {
+              "form": "yatra",
+              "parts": [
+                "yatra"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "where",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "senāniveśāḥ purapattanāni",
+          "easy": "senā-niveśāḥ pura-pattanāni",
+          "words": [
+            {
+              "form": "senāniveśāḥ",
+              "parts": [
+                "senā",
+                "niveśāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "army camps",
+              "confidence": "high"
+            },
+            {
+              "form": "purapattanāni",
+              "parts": [
+                "pura",
+                "pattanāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "cities and towns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pīḍyanti sarve viṣamasthitena",
+          "easy": "pīḍyanti sarve viṣama-sthitena",
+          "words": [
+            {
+              "form": "pīḍyanti",
+              "parts": [
+                "pīḍyanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "are troubled",
+              "confidence": "medium",
+              "note": "The regular form would be pīḍyante."
+            },
+            {
+              "form": "sarve",
+              "parts": [
+                "sarve"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣamasthitena",
+              "parts": [
+                "viṣama",
+                "sthitena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by him when he stands in a hard place",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Lands and forts and forests, army camps, cities and towns: all are troubled when he stands in a hard place. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "tilairyavairmāṣaguḍānnadānairlohena nīlāmbaradānato vā",
+          "easy": "tilair-yavair-māṣa-guḍānna-dānair-lohena nīlāmbara-dānato vā",
+          "words": [
+            {
+              "form": "tilaiḥ",
+              "parts": [
+                "tilaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with sesame",
+              "confidence": "high"
+            },
+            {
+              "form": "yavaiḥ",
+              "parts": [
+                "yavaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before y becomes r",
+              "meaning": "with barley",
+              "confidence": "high"
+            },
+            {
+              "form": "māṣaguḍānnadānaiḥ",
+              "parts": [
+                "māṣa",
+                "guḍa",
+                "anna",
+                "dānaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "with gifts of black gram, jaggery and food",
+              "confidence": "high"
+            },
+            {
+              "form": "lohena",
+              "parts": [
+                "lohena"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before l becomes r",
+              "meaning": "with iron",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlāmbaradānataḥ",
+              "parts": [
+                "nīla",
+                "ambara",
+                "dānataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "by a gift of blue cloth",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "or",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prīṇāti mantrairnijavāsare ca",
+          "easy": "prīṇāti mantrair-nija-vāsare ca",
+          "words": [
+            {
+              "form": "prīṇāti",
+              "parts": [
+                "prīṇāti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "is pleased",
+              "confidence": "medium",
+              "note": "The verb usually means \"pleases\". Here it is taken as \"is pleased\"."
+            },
+            {
+              "form": "mantraiḥ",
+              "parts": [
+                "mantraiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "by mantras",
+              "confidence": "high"
+            },
+            {
+              "form": "nijavāsare",
+              "parts": [
+                "nija",
+                "vāsare"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "on his own day",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is pleased by gifts of sesame, barley, black gram, jaggery and food, by iron or a gift of blue cloth, and by mantras on his own day. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "prayāgakūle yamunātaṭe ca",
+          "easy": "prayāga-kūle yamunā-taṭe ca",
+          "words": [
+            {
+              "form": "prayāgakūle",
+              "parts": [
+                "prayāga",
+                "kūle"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on the bank at Prayāga",
+              "confidence": "high"
+            },
+            {
+              "form": "yamunātaṭe",
+              "parts": [
+                "yamunā",
+                "taṭe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the bank of the Yamunā",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarasvatīpuṇyajale guhāyām",
+          "easy": "sarasvatī-puṇya-jale guhāyām",
+          "words": [
+            {
+              "form": "sarasvatīpuṇyajale",
+              "parts": [
+                "sarasvatī",
+                "puṇya",
+                "jale"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the holy water of the Sarasvatī",
+              "confidence": "high"
+            },
+            {
+              "form": "guhāyām",
+              "parts": [
+                "guhāyām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in a cave",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yo yogināṃ dhyānagato’pi sūkṣmastasmai namaḥ śrīravinandanāya",
+          "easy": "yo yogināṃ dhyāna-gato’pi sūkṣmastasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "yoginām",
+              "parts": [
+                "yoginām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "of yogis",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyānagataḥ",
+              "parts": [
+                "dhyāna",
+                "gataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "present in the meditation",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "though",
+              "confidence": "high"
+            },
+            {
+              "form": "sūkṣmaḥ",
+              "parts": [
+                "sūkṣmaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "subtle",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "At Prayāga, on the bank of the Yamunā, in the holy water of the Sarasvatī or in a cave: subtle as he is, he comes to yogis in meditation. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "anyapradeśātsvagṛhaṃ praviṣṭastadīyavāre sa naraḥ sukhī syāt",
+          "easy": "anya-pradeśāt-svagṛhaṃ praviṣṭas-tadīya-vāre sa naraḥ sukhī syāt",
+          "words": [
+            {
+              "form": "anyapradeśāt",
+              "parts": [
+                "anya",
+                "pradeśāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from another place",
+              "confidence": "high"
+            },
+            {
+              "form": "svagṛham",
+              "parts": [
+                "sva",
+                "gṛham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one's own home",
+              "confidence": "high"
+            },
+            {
+              "form": "praviṣṭaḥ",
+              "parts": [
+                "praviṣṭaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "having entered",
+              "confidence": "high"
+            },
+            {
+              "form": "tadīyavāre",
+              "parts": [
+                "tadīya",
+                "vāre"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "on his day",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "person",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhī",
+              "parts": [
+                "sukhī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "syāt",
+              "parts": [
+                "syāt"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "would be",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gṛhādgato yo na punaḥ prayāti",
+          "easy": "gṛhādgato yo na punaḥ prayāti",
+          "words": [
+            {
+              "form": "gṛhāt",
+              "parts": [
+                "gṛhāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from home",
+              "confidence": "high"
+            },
+            {
+              "form": "gataḥ",
+              "parts": [
+                "gataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before g becomes d",
+              "meaning": "gone",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "punaḥ",
+              "parts": [
+                "punaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "again",
+              "confidence": "high"
+            },
+            {
+              "form": "prayāti",
+              "parts": [
+                "prayāti"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "comes",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "gṛhāgato yo na punaḥ prayāti",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "\"one who has come home does not go out again\""
+            }
+          ]
+        },
+        {
+          "printed": "tasmai namaḥ śrīravinandanāya",
+          "easy": "tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who comes home from another place on his day would be happy. One who leaves home on it does not come back. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "sraṣṭā svayambhūrbhuvanatrayasya",
+          "easy": "sraṣṭā svayambhūr-bhuvana-trayasya",
+          "words": [
+            {
+              "form": "sraṣṭā",
+              "parts": [
+                "sraṣṭā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the maker",
+              "confidence": "high"
+            },
+            {
+              "form": "svayambhūḥ",
+              "parts": [
+                "svayambhūḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "self-born",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvanatrayasya",
+              "parts": [
+                "bhuvana",
+                "trayasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "of the three worlds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "trātā harīśo harate pinākī",
+          "easy": "trātā harīśo harate pinākī",
+          "words": [
+            {
+              "form": "trātā",
+              "parts": [
+                "trātā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the protector",
+              "confidence": "high"
+            },
+            {
+              "form": "harīśaḥ",
+              "parts": [
+                "hari",
+                "īśaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "the lord Hari",
+              "confidence": "medium",
+              "note": "It can also be divided as \"the lord of Hari\"."
+            },
+            {
+              "form": "harate",
+              "parts": [
+                "harate"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "takes away",
+              "confidence": "high"
+            },
+            {
+              "form": "pinākī",
+              "parts": [
+                "pinākī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Śiva, who holds the bow Pināka",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ekastridhā ṛgyajuḥsāmamūrtistasmai namaḥ śrīravinandanāya",
+          "easy": "ekastridhā ṛgyajuḥ-sāma-mūrtis-tasmai namaḥ śrīravi-nandanāya",
+          "words": [
+            {
+              "form": "ekaḥ",
+              "parts": [
+                "ekaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "tridhā",
+              "parts": [
+                "tridhā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "in three ways",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛgyajuḥsāmamūrtiḥ",
+              "parts": [
+                "ṛk",
+                "yajuḥ",
+                "sāma",
+                "mūrtiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "k before y becomes g"
+              ],
+              "join": "ā and ṛ stay apart, which is allowed before ṛ",
+              "meaning": "whose form is the Ṛg, Yajur and Sāma Vedas",
+              "confidence": "high",
+              "note": "The scan of the 1912 book prints ekatridhā. The metre and the sense need ekastridhā, \"one in three ways\"."
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to him",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīravinandanāya",
+              "parts": [
+                "śrī",
+                "ravi",
+                "nandanāya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to the holy son of the Sun",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is the self-born maker of the three worlds, the lord Hari who protects, and Śiva with the bow, who takes away. He is one in three forms, and he is the Ṛg, Yajur and Sāma Vedas. To him, the holy son of the Sun, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "upajati",
+      "lines": [
+        {
+          "printed": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte",
+          "easy": "śanyaṣṭakaṃ yaḥ prayataḥ prabhāte",
+          "words": [
+            {
+              "form": "śanyaṣṭakam",
+              "parts": [
+                "śani",
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "the eight verses to Śani",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "prayataḥ",
+              "parts": [
+                "prayataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with care",
+              "confidence": "high"
+            },
+            {
+              "form": "prabhāte",
+              "parts": [
+                "prabhāte"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "at dawn",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nityaṃ suputraiḥ paśubāndhavaiśca",
+          "easy": "nityaṃ suputraiḥ paśu-bāndhavaiśca",
+          "words": [
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "suputraiḥ",
+              "parts": [
+                "su",
+                "putraiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with good children, literally \"sons\"",
+              "confidence": "high"
+            },
+            {
+              "form": "paśubāndhavaiḥ",
+              "parts": [
+                "paśu",
+                "bāndhavaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with cattle and relatives",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṭhettu saukhyaṃ bhuvi bhogayuktaḥ",
+          "easy": "paṭhettu saukhyaṃ bhuvi bhogayuktaḥ",
+          "words": [
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "saukhyam",
+              "parts": [
+                "saukhyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuvi",
+              "parts": [
+                "bhuvi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "on earth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogayuktaḥ",
+              "parts": [
+                "bhoga",
+                "yuktaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "enjoying good things",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prāpnoti nirvāṇapadaṃ tadante",
+          "easy": "prāpnoti nirvāṇa-padaṃ tadante",
+          "words": [
+            {
+              "form": "prāpnoti",
+              "parts": [
+                "prāpnoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "nirvāṇapadam",
+              "parts": [
+                "nirvāṇa",
+                "padam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the state of freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "tadante",
+              "parts": [
+                "tat",
+                "ante"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "at the end of it",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites these eight verses to Śani at dawn, with care and always, has happiness on earth with good children, cattle and relatives, enjoys good things, and at the end of it reaches the state of freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "koṇasthaḥ piṅgalo babhruḥ kṛṣṇo raudro’ntako yamaḥ",
+          "easy": "koṇasthaḥ piṅgalo babhruḥ kṛṣṇo raudro’ntako yamaḥ",
+          "words": [
+            {
+              "form": "koṇasthaḥ",
+              "parts": [
+                "koṇa",
+                "sthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one who stands in a corner",
+              "confidence": "medium",
+              "note": "Verse 1 has Koṇa for the same name."
+            },
+            {
+              "form": "piṅgalaḥ",
+              "parts": [
+                "piṅgalaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the tawny one",
+              "confidence": "high"
+            },
+            {
+              "form": "babhruḥ",
+              "parts": [
+                "babhruḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before b becomes o",
+              "meaning": "the brown one",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇaḥ",
+              "parts": [
+                "kṛṣṇaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the dark one",
+              "confidence": "high"
+            },
+            {
+              "form": "raudraḥ",
+              "parts": [
+                "raudraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the fierce one",
+              "confidence": "high"
+            },
+            {
+              "form": "antakaḥ",
+              "parts": [
+                "antakaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the one who ends",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "Yama, the one who restrains",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sauriḥ śanaiścaro mandaḥ pippalādena saṃstutaḥ",
+          "easy": "sauriḥ śanaiścaro mandaḥ pippa-lādena saṃstutaḥ",
+          "words": [
+            {
+              "form": "sauriḥ",
+              "parts": [
+                "sauriḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "śanaiścaraḥ",
+              "parts": [
+                "śanaiścaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the slow mover",
+              "confidence": "high"
+            },
+            {
+              "form": "mandaḥ",
+              "parts": [
+                "mandaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "the slow one",
+              "confidence": "high"
+            },
+            {
+              "form": "pippalādena",
+              "parts": [
+                "pippalādena"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by Pippalāda, a sage",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃstutaḥ",
+              "parts": [
+                "saṃstutaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "praised",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Koṇastha, Piṅgala, Babhru, Kṛṣṇa, Raudra, Antaka, Yama, Sauri, Śanaiścara, Manda: with these names Pippalāda praised him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shani-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etāni daśa nāmāni prātarutthāya yaḥ paṭhet",
+          "easy": "etāni daśa nāmāni prāta-rutthāya yaḥ paṭhet",
+          "words": [
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "daśa",
+              "parts": [
+                "daśa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "ten",
+              "confidence": "high"
+            },
+            {
+              "form": "nāmāni",
+              "parts": [
+                "nāmāni"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "names",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "at dawn",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "would recite",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śanaiścarakṛtā pīḍā na kadācidbhaviṣyati",
+          "easy": "śanaiścara-kṛtā pīḍā na kadācid-bhaviṣyati",
+          "words": [
+            {
+              "form": "śanaiścarakṛtā",
+              "parts": [
+                "śanaiścara",
+                "kṛtā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "brought by Śanaiścara",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍā",
+              "parts": [
+                "pīḍā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kadācit",
+              "parts": [
+                "kadācit"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "ever",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaviṣyati",
+              "parts": [
+                "bhaviṣyati"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before bh becomes d",
+              "meaning": "will be",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever rises at dawn and recites these ten names will never have the trouble that Śanaiścara brings.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

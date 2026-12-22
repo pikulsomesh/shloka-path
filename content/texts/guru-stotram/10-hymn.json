@@ -1,0 +1,2245 @@
+{
+  "section": "hymn",
+  "title": "Guru Stotram",
+  "verses": [
+    {
+      "id": "guru-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "akhaṇḍamaṇḍalākāraṃ vyāptaṃ yena carācaram",
+          "easy": "akhaṇḍa-maṇḍalā-kāraṃ vyāptaṃ yena carācaram",
+          "words": [
+            {
+              "form": "akhaṇḍamaṇḍalākāram",
+              "parts": [
+                "akhaṇḍa",
+                "maṇḍala",
+                "ākāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose form is an unbroken circle",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāptam",
+              "parts": [
+                "vyāptam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "filled",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "carācaram",
+              "parts": [
+                "cara",
+                "acaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "all that moves and does not move",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "easy": "tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "tatpadam",
+              "parts": [
+                "tat",
+                "padam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the place of \"That\"",
+              "confidence": "high"
+            },
+            {
+              "form": "darśitam",
+              "parts": [
+                "darśitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "shown",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The whole unbroken circle, all that moves and does not move, is filled by one. The guru showed me the place that \"That\" stands for. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ajñānatimirāndhasya jñānāñjanaśalākayā",
+          "easy": "ajñāna-timi-rāndhasya jñānāñjana-śalākayā",
+          "words": [
+            {
+              "form": "ajñānatimirāndhasya",
+              "parts": [
+                "a",
+                "jñāna",
+                "timira",
+                "andhasya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "of one blind with the darkness of not knowing",
+              "confidence": "high"
+            },
+            {
+              "form": "jñānāñjanaśalākayā",
+              "parts": [
+                "jñāna",
+                "añjana",
+                "śalākayā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with a stick of the kohl of knowledge",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "cakṣurunmīlitaṃ yena tasmai śrīgurave namaḥ",
+          "easy": "cakṣu-runmīlitaṃ yena tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "cakṣuḥ",
+              "parts": [
+                "cakṣuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the eye",
+              "confidence": "high"
+            },
+            {
+              "form": "unmīlitam",
+              "parts": [
+                "unmīlitam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "opened",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I was blind with the darkness of not knowing. With a stick of the kohl of knowledge the guru opened my eyes. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gururbrahmā gururviṣṇurgururdevo maheśvaraḥ",
+          "easy": "gururbrahmā gurur-viṣṇur-gurur-devo maheśvaraḥ",
+          "words": [
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmā",
+              "parts": [
+                "brahmā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "Brahmā",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuḥ",
+              "parts": [
+                "viṣṇuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before g becomes r",
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "devaḥ",
+              "parts": [
+                "devaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "the god",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvaraḥ",
+              "parts": [
+                "mahā",
+                "īśvaraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "the great lord, Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gurureva paraṃ brahma tasmai śrīgurave namaḥ",
+          "easy": "gurureva paraṃ brahma tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before e becomes r",
+              "meaning": "itself",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "brahma",
+              "parts": [
+                "brahma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The guru is Brahmā, the guru is Viṣṇu, the guru is the god Śiva. The guru is the highest Brahman itself. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sthāvaraṃ jaṅgamaṃ vyāptaṃ yatkiñcitsacarācaram",
+          "easy": "sthāvaraṃ jaṅgamaṃ vyāptaṃ yatkiñcit-sacarā-caram",
+          "words": [
+            {
+              "form": "sthāvaram",
+              "parts": [
+                "sthāvaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "what stands still",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṅgamam",
+              "parts": [
+                "jaṅgamam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "what moves",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāptam",
+              "parts": [
+                "vyāptam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "filled",
+              "confidence": "high"
+            },
+            {
+              "form": "yatkiñcit",
+              "parts": [
+                "yat",
+                "kiñcit"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "whatever",
+              "confidence": "high"
+            },
+            {
+              "form": "sacarācaram",
+              "parts": [
+                "sa",
+                "cara",
+                "acaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "moving and unmoving",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "easy": "tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "tvaṃpadam",
+              "parts": [
+                "tvam",
+                "padam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "m before p becomes ṃ"
+              ],
+              "meaning": "the place of \"You\"",
+              "confidence": "high",
+              "note": "Verses 1, 4 and 5 take up the three words of the Upaniṣad's saying tat tvam asi, \"you are That\". Many people sing tatpadam here too."
+            },
+            {
+              "form": "darśitam",
+              "parts": [
+                "darśitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "shown",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whatever stands still and whatever moves, everything with life and without it, is filled by one. The guru showed me the place that \"You\" stands for. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "cinmayaṃ vyāpitaṃ sarvaṃ trailokyaṃ sacarācaram",
+          "easy": "cinmayaṃ vyāpitaṃ sarvaṃ trailokyaṃ sacarā-caram",
+          "words": [
+            {
+              "form": "cinmayam",
+              "parts": [
+                "cit",
+                "mayam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "made of awareness",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāpitam",
+              "parts": [
+                "vyāpitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "filled",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "trailokyam",
+              "parts": [
+                "trailokyam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "sacarācaram",
+              "parts": [
+                "sa",
+                "cara",
+                "acaram"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "moving and unmoving",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "easy": "asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "asitvam",
+              "parts": [
+                "asi",
+                "tvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the being of \"you are\"",
+              "confidence": "medium",
+              "note": "A made-up noun from asi, \"you are\", the last word of the saying tat tvam asi."
+            },
+            {
+              "form": "darśitam",
+              "parts": [
+                "darśitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "shown",
+              "confidence": "high"
+            },
+            {
+              "form": "yena",
+              "parts": [
+                "yena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whom",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "All the three worlds, moving and unmoving, are filled with awareness. The guru showed me what \"are\" means in \"you are That\". To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sarvaśrutiśiroratnavirājitapadāmbujaḥ",
+          "easy": "sarva-śruti-śiro-ratna-virājita-padāmbujaḥ",
+          "words": [
+            {
+              "form": "sarvaśrutiśiroratnavirājitapadāmbujaḥ",
+              "parts": [
+                "sarva",
+                "śruti",
+                "śiraḥ",
+                "ratna",
+                "virājita",
+                "pada",
+                "ambujaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "aḥ before r becomes o",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus feet shine with the jewels on the heads of all the Vedas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vedāntāmbujasūryo yastasmai śrīgurave namaḥ",
+          "easy": "vedān-tāmbuja-sūryo yastasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "vedāntāmbujasūryaḥ",
+              "parts": [
+                "vedānta",
+                "ambuja",
+                "sūryaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the sun to the lotus of Vedānta",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The jewels on the heads of all the Vedas, the Upaniṣads, light up the guru's lotus feet. The guru is the sun to the lotus of Vedānta. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam",
+          "easy": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam",
+          "words": [
+            {
+              "form": "caitanyam",
+              "parts": [
+                "caitanyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "awareness",
+              "confidence": "high"
+            },
+            {
+              "form": "śāśvatam",
+              "parts": [
+                "śāśvatam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "everlasting",
+              "confidence": "high"
+            },
+            {
+              "form": "śāntam",
+              "parts": [
+                "śāntam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "at peace",
+              "confidence": "high"
+            },
+            {
+              "form": "vyomātītam",
+              "parts": [
+                "vyoma",
+                "atītam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "beyond space",
+              "confidence": "high"
+            },
+            {
+              "form": "nirañjanam",
+              "parts": [
+                "nirañjanam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "without stain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nādabindukalātītaṃ tasmai śrīgurave namaḥ",
+          "easy": "nāda-bindu-kalātītaṃ tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "nādabindukalātītam",
+              "parts": [
+                "nāda",
+                "bindu",
+                "kalā",
+                "atītam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "beyond nāda, bindu and kalā: sound, point and part",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The guru is awareness, everlasting, at peace, beyond space, without stain, beyond sound, point and part. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jñānaśaktisamārūḍhastattvamālāvibhūṣitaḥ",
+          "easy": "jñāna-śakti-samārūḍhas-tattva-mālā-vibhūṣitaḥ",
+          "words": [
+            {
+              "form": "jñānaśaktisamārūḍhaḥ",
+              "parts": [
+                "jñāna",
+                "śakti",
+                "samārūḍhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who stands on the power of knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvamālāvibhūṣitaḥ",
+              "parts": [
+                "tattva",
+                "mālā",
+                "vibhūṣitaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "adorned with the garland of truth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhuktimuktipradātā yastasmai śrīgurave namaḥ",
+          "easy": "bhukti-mukti-pradātā yastasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "bhuktimuktipradātā",
+              "parts": [
+                "bhukti",
+                "mukti",
+                "pradātā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the giver of enjoyment and freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The guru stands on the power of knowledge and wears the garland of truth. The guru gives both enjoyment and freedom. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "anekajanmasamprāptasarvakarmavidāhine",
+          "easy": "aneka-janma-samprāpta-sarva-karma-vidāhine",
+          "words": [
+            {
+              "form": "anekajanmasamprāptasarvakarmavidāhine",
+              "parts": [
+                "an",
+                "eka",
+                "janma",
+                "samprāpta",
+                "sarva",
+                "karma",
+                "vidāhine"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the one who burns up all the actions gathered in many births",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "anekajanmasaṃprāptakarmabandhavidāhine",
+              "source": "Guru Gītā, long version, revision 37858 on Wikisource",
+              "note": "\"who burns up the bonds of action\""
+            }
+          ]
+        },
+        {
+          "printed": "svātmajñānaprabhāveṇa tasmai śrīgurave namaḥ",
+          "easy": "svātma-jñāna-prabhāveṇa tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "svātmajñānaprabhāveṇa",
+              "parts": [
+                "sva",
+                "ātma",
+                "jñāna",
+                "prabhāveṇa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "by the power of knowing the self",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "By the power of knowing the self, the guru burns up all the actions gathered over many births. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śoṣaṇaṃ bhavasindhośca dīpanaṃ kṣarasampadām",
+          "easy": "śoṣaṇaṃ bhava-sindhośca dīpanaṃ kṣara-sampadām",
+          "words": [
+            {
+              "form": "śoṣaṇam",
+              "parts": [
+                "śoṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the drying up",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavasindhoḥ",
+              "parts": [
+                "bhava",
+                "sindhoḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "of the ocean of worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "dīpanam",
+              "parts": [
+                "dīpanam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the lighting up",
+              "confidence": "medium",
+              "note": "It goes with the uncertain word after it."
+            },
+            {
+              "form": "kṣarasampadām",
+              "parts": [
+                "kṣara",
+                "sampadām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "of perishable wealth",
+              "confidence": "medium",
+              "note": "The sense is not certain. Many people sing jñāpanaṃ sārasampadaḥ, \"the making known of the true wealth\"."
+            }
+          ]
+        },
+        {
+          "printed": "guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
+          "easy": "guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "guroḥ",
+              "parts": [
+                "guroḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "pādodakam",
+              "parts": [
+                "pāda",
+                "udakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the water from the feet",
+              "confidence": "high"
+            },
+            {
+              "form": "yasya",
+              "parts": [
+                "yasya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "whose",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The water from the guru's feet dries up the ocean of worldly life and lights up what is perishable wealth. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "na guroradhikaṃ tattvaṃ na guroradhikaṃ tapaḥ",
+          "easy": "na guro-radhikaṃ tattvaṃ na guro-radhikaṃ tapaḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "guroḥ",
+              "parts": [
+                "guroḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "than the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "adhikam",
+              "parts": [
+                "adhikam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "higher",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvam",
+              "parts": [
+                "tattvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "truth",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "guroḥ",
+              "parts": [
+                "guroḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "than the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "adhikam",
+              "parts": [
+                "adhikam"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "higher",
+              "confidence": "high"
+            },
+            {
+              "form": "tapaḥ",
+              "parts": [
+                "tapaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "austerity",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na guroradhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
+          "easy": "na guro-radhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "guroḥ",
+              "parts": [
+                "guroḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "than the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "adhikam",
+              "parts": [
+                "adhikam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "higher",
+              "confidence": "high"
+            },
+            {
+              "form": "jñānam",
+              "parts": [
+                "jñānam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "tattvaṃ jñānātparaṃ nāsti tasmai śrīgurave namaḥ",
+              "source": "Guru Gītā, short version, revision 46998 on Wikisource",
+              "note": "\"No truth is higher than knowledge.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "No truth is higher than the guru. No austerity is higher than the guru. No knowledge is higher than the guru. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "mannāthaḥ śrījagannātho madguruḥ śrījagadguruḥ",
+          "easy": "mannāthaḥ śrījagan-nātho madguruḥ śrījagad-guruḥ",
+          "words": [
+            {
+              "form": "mannāthaḥ",
+              "parts": [
+                "mat",
+                "nāthaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "my lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śrījagannāthaḥ",
+              "parts": [
+                "śrī",
+                "jagat",
+                "nāthaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "the holy lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "madguruḥ",
+              "parts": [
+                "mat",
+                "guruḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "my guru",
+              "confidence": "high"
+            },
+            {
+              "form": "śrījagadguruḥ",
+              "parts": [
+                "śrī",
+                "jagat",
+                "guruḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "the holy guru of the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mamātmā sarvabhūtātmā tasmai śrīgurave namaḥ",
+          "easy": "mamātmā sarva-bhūtātmā tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "ātmā",
+              "parts": [
+                "ātmā"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + ā becomes ā",
+              "meaning": "self",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvabhūtātmā",
+              "parts": [
+                "sarva",
+                "bhūta",
+                "ātmā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the self of all beings",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "My lord is the holy lord of the world. My guru is the holy guru of the world. My self is the self of all beings. To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gururādiranādiśca guruḥ paramadaivatam",
+          "easy": "guru-rādira-nādiśca guruḥ parama-daivatam",
+          "words": [
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "ādiḥ",
+              "parts": [
+                "ādiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before ā becomes r",
+              "meaning": "the beginning",
+              "confidence": "high"
+            },
+            {
+              "form": "anādiḥ",
+              "parts": [
+                "an",
+                "ādiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "without beginning",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "guruḥ",
+              "parts": [
+                "guruḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "paramadaivatam",
+              "parts": [
+                "parama",
+                "daivatam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the highest god",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gurumantrasamo nāsti tasmai śrīgurave namaḥ",
+          "easy": "guru-mantra-samo nāsti tasmai śrīgurave namaḥ",
+          "words": [
+            {
+              "form": "gurumantrasamaḥ",
+              "parts": [
+                "guru",
+                "mantra",
+                "samaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "equal to the guru's mantra",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to that",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīgurave",
+              "parts": [
+                "śrī",
+                "gurave"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "holy guru",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "guroḥ parataraṃ nāsti tasmai śrīgurave namaḥ",
+              "source": "Guru Gītā, short version, revision 46998 on Wikisource",
+              "note": "\"Nothing is higher than the guru.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The guru is the beginning and has no beginning. The guru is the highest god. Nothing equals the mantra \"guru\". To that holy guru, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "guru-stotram-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "mandakranta",
+      "lines": [
+        {
+          "printed": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ",
+          "easy": "brahmānandaṃ parama-sukhadaṃ kevalaṃ jñānamūrtiṃ",
+          "words": [
+            {
+              "form": "brahmānandam",
+              "parts": [
+                "brahma",
+                "ānandam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the bliss of Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "paramasukhadam",
+              "parts": [
+                "parama",
+                "sukha",
+                "dam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the giver of the highest happiness",
+              "confidence": "high"
+            },
+            {
+              "form": "kevalam",
+              "parts": [
+                "kevalam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "jñānamūrtim",
+              "parts": [
+                "jñāna",
+                "mūrtim"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "knowledge in form",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam",
+          "easy": "dvandvātītaṃ gagana-sadṛśaṃ tattva-masyādi-lakṣyam",
+          "words": [
+            {
+              "form": "dvandvātītam",
+              "parts": [
+                "dvandva",
+                "atītam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "beyond pairs such as heat and cold",
+              "confidence": "high"
+            },
+            {
+              "form": "gaganasadṛśam",
+              "parts": [
+                "gagana",
+                "sadṛśam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "like the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "tattvamasyādilakṣyam",
+              "parts": [
+                "tat",
+                "tvam",
+                "asi",
+                "ādi",
+                "lakṣyam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "i + ā becomes yā"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the one meant by \"you are That\" and like sayings",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ",
+          "easy": "ekaṃ nityaṃ vimala-macalaṃ sarva-dhīsākṣi-bhūtaṃ",
+          "words": [
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "everlasting",
+              "confidence": "high"
+            },
+            {
+              "form": "vimalam",
+              "parts": [
+                "vi",
+                "malam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "without stain",
+              "confidence": "high"
+            },
+            {
+              "form": "acalam",
+              "parts": [
+                "a",
+                "calam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "unmoving",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadhīsākṣibhūtam",
+              "parts": [
+                "sarva",
+                "dhī",
+                "sākṣi",
+                "bhūtam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "the witness of every mind",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
+          "easy": "bhāvātītaṃ triguṇa-rahitaṃ sadguruṃ taṃ namāmi",
+          "words": [
+            {
+              "form": "bhāvātītam",
+              "parts": [
+                "bhāva",
+                "atītam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "beyond states and feelings",
+              "confidence": "high"
+            },
+            {
+              "form": "triguṇarahitam",
+              "parts": [
+                "tri",
+                "guṇa",
+                "rahitam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "free of the three qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "sadgurum",
+              "parts": [
+                "sat",
+                "gurum"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "to the true guru",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The bliss of Brahman, giver of the highest happiness, knowledge itself and nothing else, beyond all pairs, clear as the sky, the one meant by \"you are That\", one, everlasting, without stain, unmoving, the witness of every mind, beyond feeling, free of the three qualities: to that true guru I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

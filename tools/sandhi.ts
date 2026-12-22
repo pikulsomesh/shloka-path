@@ -39,6 +39,17 @@ const IRREGULAR = [
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
   // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
   ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
+  // Pauses in the hymns to Gaṇeśa and the guru, where the metre needs both syllables.
+  ['ca', 'ekadantam', 'caekadantam', 'a and e stay apart, because of the pause'],
+  ['sarve', 'ūcuḥ', 'sarveūcuḥ', 'e stays before ū, because of the pause'],
+  ['ca', 'ṛṣīṇām', 'caṛṣīṇām', 'a and ṛ stay apart, which is allowed before ṛ'],
+  ['ca', 'ṛṇahartā', 'caṛṇahartā', 'a and ṛ stay apart, because of the pause'],
+  ['tridhā', 'ṛgyajuḥsāmamūrtiḥ', 'tridhāṛgyajuḥsāmamūrtiḥ', 'ā and ṛ stay apart, which is allowed before ṛ'],
+  // Printed joined in the Subrahmaṇya Bhujaṅgam, where other texts print the n unchanged.
+  ['hatendrāriṣaṇḍān', 'jagattrāṇaśauṇḍān', 'hatendrāriṣaṇḍāñjagattrāṇaśauṇḍān', 'n before j becomes ñ'],
+  ['pracaṇḍān', 'śraye', 'pracaṇḍāñśraye', 'n before ś becomes ñ'],
+  ['jayānandabhūman', 'jaya', 'jayānandabhūmañjaya', 'n before j becomes ñ'],
+  ['jayāpāradhāman', 'jaya', 'jayāpāradhāmañjaya', 'n before j becomes ñ'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
   // The vowels that ai leaves behind. No other word in these texts needs it.
   ['kasyai', 'unnatyai', 'kasyāunnatyai', 'ai before u becomes ā'],
@@ -209,6 +220,11 @@ const SPECIAL: Record<string, Join> = {
   'lambita oṣṭhaḥ': { text: 'lambitoṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
   'tāmra oṣṭhaḥ': { text: 'tāmroṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
   'uttara oṣṭhe': { text: 'uttaroṣṭhe', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'jvalita oṣṭham': { text: 'jvalitoṣṭham', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'yaśas karam': { text: 'yaśaskaram', change: null },
+  'namas kṛtām': { text: 'namaskṛtām', change: null },
+  'namas karomi': { text: 'namaskaromi', change: null },
+  'manas karam': { text: 'manaskaram', change: null },
   'vācaḥ patiḥ': { text: 'vācaspatiḥ', change: 'ḥ before p becomes s in this title' },
 }
 
