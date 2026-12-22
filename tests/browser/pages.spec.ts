@@ -6,9 +6,13 @@ const shown = (page: Page) => page.locator('article').evaluateAll((all) => all.m
 const saved = (page: Page, settings: object) => page.addInitScript((value) => localStorage.setItem('shloka-path-settings', value), JSON.stringify(settings))
 const swipe = (page: Page, from: number, to: number) =>
   page.evaluate(([from, to]) => {
-    const touch = (x: number) => new Touch({ identifier: 1, target: document.body, clientX: x, clientY: 300 })
-    window.dispatchEvent(new TouchEvent('touchstart', { touches: [touch(from!)], changedTouches: [touch(from!)] }))
-    window.dispatchEvent(new TouchEvent('touchend', { changedTouches: [touch(to!)] }))
+    // Safari's engine lets no script make a Touch, so the events carry only what the app reads.
+    const finger = (type: string, x: number, down: boolean) => {
+      const at = { identifier: 1, clientX: x, clientY: 300 }
+      window.dispatchEvent(Object.assign(new Event(type), { touches: down ? [at] : [], changedTouches: [at] }))
+    }
+    finger('touchstart', from!, true)
+    finger('touchend', to!, false)
   }, [from, to])
 
 test('a book opens on one verse with its meaning in view, and turns page by page', async ({ page }) => {

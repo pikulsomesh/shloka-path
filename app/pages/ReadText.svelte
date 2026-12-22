@@ -56,6 +56,8 @@
   function noteScroll() {
     clearTimeout(waiting)
     waiting = setTimeout(() => {
+      // Turned, and not told yet: what is on the screen now is not where the reader was.
+      if (window.innerWidth !== width) return noteResize()
       const place = currentPlace(barEnd())
       savePlace(place)
       if (place) keepPlaceIn(text.id, place.id)

@@ -98,10 +98,19 @@ test('in Hindi, a Hindi word finds the meaning and the page, and both are shown 
 })
 
 test('verses, texts and pages are found when the stories cannot be loaded', async ({ page }) => {
-  await page.route(/assets\/vsn-[^/]*\.js/, (route) => route.abort())
+  let asked = 0
+  await page.route(/assets\/vsn-[^/]*\.js/, (route) => {
+    asked++
+    return route.abort()
+  })
   await page.goto('./#/read')
   await page.getByRole('searchbox').fill('birth star')
   await expect(page.getByRole('search').getByRole('listitem').first()).toContainText('Your birth star')
   await page.getByRole('searchbox').fill('zzzz')
   await expect(page.getByRole('search').getByRole('status')).toContainText('Nothing found')
+  // Only a change of the words asks again.
+  await page.waitForTimeout(300)
+  const before = asked
+  await page.waitForTimeout(500)
+  expect(asked).toBe(before)
 })
