@@ -13,6 +13,8 @@ export interface BookInfo {
   licence: string
   /** Which edition or division of the book this follows, as far as the source says. */
   edition: string
+  /** Set when every verse has its meaning in English. */
+  meanings?: true
   /** What is missing or damaged, in sentences for the reader. */
   gaps: string[]
   /** What a division is called, such as "Book" or "Part". */
@@ -39,4 +41,6 @@ export interface Chapter {
   note?: string
   /** The id of a text in content/texts that holds this chapter with word breaks and meanings. */
   detailed?: string
+  /** Which part of the chapter that text holds, where it is not the whole chapter, such as "the Daśāvatāra hymn". */
+  detailedPart?: string
 }

@@ -61,7 +61,7 @@
     {/if}
     <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. {index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise. No person has checked the text or the meanings yet.' : 'The text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.'}</p>
 
   {#each divisions as division (division.id)}
     <details bind:open={shown[division.id]}>
@@ -73,7 +73,7 @@
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
-              {#if chapter.detailed}<span class="tag">With meanings</span>{/if}
+              {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>

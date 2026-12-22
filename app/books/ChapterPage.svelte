@@ -26,6 +26,8 @@
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
+  /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
+  const isSong = (kind?: string) => !!kind?.startsWith('Song ')
 
   async function open() {
     problem = ''
@@ -80,7 +82,7 @@
   <p role="status">Loading the chapter</p>
 {:else}
   {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
-  {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
+  {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read {here.entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
   <div class="tools"><ScriptButton /><DisplayButton /></div>
 
@@ -89,11 +91,13 @@
       {const language = $derived(block.language ?? bookLanguage)}
       {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
-        {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
+        {#if isSong(block.kind)}
+          {#if block.kind !== blocks[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
+        {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
         {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
-            <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+            <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
           {:else}
             <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
           {/if}
