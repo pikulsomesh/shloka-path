@@ -486,7 +486,7 @@
       "lines": [
         {
           "printed": "lambālakaṃ lambitahārayaṣṭiṃ śṛṅgāralīlāṅkitadantapaṅktim",
-          "easy": "lambāla-kaṃ lambita-hāra-yaṣṭiṃ śṛṅgāra-līlāṅkita-danta-paṅktim",
+          "easy": "lambālakaṃ lambita-hāra-yaṣṭiṃ śṛṅgāra-līlāṅkita-danta-paṅktim",
           "words": [
             {
               "form": "lambālakam",
@@ -636,7 +636,7 @@
       "lines": [
         {
           "printed": "śikye nidhāyādyapayodadhīni bahirgatāyāṃ vrajanāyikāyām",
-          "easy": "śikye nidhāyā-dya-payo-dadhīni bahir-gatāyāṃ vraja-nāyikāyām",
+          "easy": "śikye nidhāyādya-payo-dadhīni bahir-gatāyāṃ vraja-nāyikāyām",
           "words": [
             {
               "form": "śikye",
@@ -675,7 +675,8 @@
               ],
               "join": "a + ā becomes ā",
               "meaning": "the fine milk and curds",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "\"ādya\" can mean \"first\" or \"fit to eat\"."
             },
             {
               "form": "bahirgatāyām",
@@ -886,7 +887,7 @@
         },
         {
           "printed": "tatpucchahastaṃ śaradinduvaktraṃ bālaṃ mukundaṃ manasā smarāmi",
-          "easy": "tatpuccha-hastaṃ śarad-indu-vaktraṃ bālaṃ mukundaṃ manasā smarāmi",
+          "easy": "tatpuccha-hastaṃ śara-dindu-vaktraṃ bālaṃ mukundaṃ manasā smarāmi",
           "words": [
             {
               "form": "tatpucchahastam",

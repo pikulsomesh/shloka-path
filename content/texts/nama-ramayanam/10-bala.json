@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "śuddhabrahmaparātpara rāma kālātmakaparameśvara rāma",
-          "easy": "śuddha-brahma-parātpara rāma kālātmaka-parameśvara rāma",
+          "easy": "śuddha-brahma-parātpara rāma kālātmaka-parameś-vara rāma",
           "words": [
             {
               "form": "śuddhabrahmaparātpara",
@@ -69,7 +69,7 @@
         },
         {
           "printed": "śeṣatalpasukhanidrita rāma brahmādyamaraprārthita rāma",
-          "easy": "śeṣa-talpa-sukha-nidrita rāma brahmādyamara-prārthita rāma",
+          "easy": "śeṣa-talpa-sukha-nidrita rāma brahmādya-mara-prārthita rāma",
           "words": [
             {
               "form": "śeṣatalpasukhanidrita",
@@ -328,7 +328,7 @@
         },
         {
           "printed": "kauśikamakhasaṃrakṣaka rāma śrīmadahalyoddhāraka rāma",
-          "easy": "kauśika-makha-saṃrakṣaka rāma śrīmada-halyoddhāraka rāma",
+          "easy": "kauśika-makha-saṃrakṣaka rāma śrīmada-halyod-dhāraka rāma",
           "words": [
             {
               "form": "kauśikamakhasaṃrakṣaka",
@@ -471,7 +471,8 @@
                 0
               ],
               "meaning": "whose soft feet the boatman washed",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "\"dhāvika\" is an unusual form. The boatman Guha washed Rāma's feet before he let him into the boat."
             },
             {
               "form": "rāma",

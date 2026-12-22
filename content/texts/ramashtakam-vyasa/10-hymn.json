@@ -398,13 +398,13 @@
       "metre": "anushtubh",
       "lines": [
         {
-          "printed": "saprapañcakalpitaṃ hyanāmarūpavāstavam",
-          "easy": "saprapañca-kalpitaṃ hyanāma-rūpa-vāstavam",
+          "printed": "sahaprapañcakalpitaṃ hyanāmarūpavāstavam",
+          "easy": "saha-prapañca-kalpitaṃ hyanāma-rūpa-vāstavam",
           "words": [
             {
-              "form": "saprapañcakalpitam",
+              "form": "sahaprapañcakalpitam",
               "parts": [
-                "sa",
+                "saha",
                 "prapañca",
                 "kalpitam"
               ],
@@ -412,7 +412,8 @@
                 0
               ],
               "meaning": "on whom the world of appearances is imagined",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "The old print has \"samapañca\" here, which is a syllable short."
             },
             {
               "form": "hi",
@@ -637,6 +638,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
+      "metreNote": "The first quarter begins with a long syllable and is one syllable short.",
       "meaning": "He is beyond the world of appearances, beyond all distinctions, pure and without sickness. He is unbroken, of the one nature of consciousness. I worship Rāma, without a second.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
@@ -691,7 +693,8 @@
               ],
               "join": "i + a becomes ya",
               "meaning": "on whom every body is imagined",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "It can also mean \"who took on every body\"."
             }
           ]
         },
@@ -905,6 +908,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
+      "metreNote": "The first and third quarters are each one syllable short.",
       "meaning": "The great sayings of the Upanishads, with their shining words, make him known. He is the highest Brahman, who fills all things. I worship Rāma, without a second.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },

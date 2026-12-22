@@ -77,7 +77,7 @@
         },
         {
           "printed": "nabhonīlakāyaṃ durāvāramāyaṃ supadmāsahāyaṃ bhaje’haṃ bhaje’ham",
-          "easy": "nabho-nīla-kāyaṃ durāvāra-māyaṃ supadmā-sahāyaṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "nabho-nīla-kāyaṃ durāvāra-māyaṃ supadmā-sahāyaṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "nabhonīlakāyam",
@@ -262,7 +262,7 @@
         },
         {
           "printed": "gadācakraśastraṃ lasatpītavastraṃ hasaccāruvaktraṃ bhaje’haṃ bhaje’ham",
-          "easy": "gadā-cakra-śastraṃ lasat-pīta-vastraṃ hasac-cāru-vaktraṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "gadā-cakra-śastraṃ lasat-pīta-vastraṃ hasac-cāru-vaktraṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "gadācakraśastram",
@@ -438,7 +438,7 @@
         },
         {
           "printed": "cidānandarūpaṃ manojñasvarūpaṃ dhṛtānekarūpaṃ bhaje’haṃ bhaje’ham",
-          "easy": "cidānanda-rūpaṃ manojña-svarūpaṃ dhṛtāneka-rūpaṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "cidānanda-rūpaṃ manojña-svarūpaṃ dhṛtāneka-rūpaṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "cidānandarūpam",
@@ -638,7 +638,7 @@
         },
         {
           "printed": "jagajjanmahetuṃ surānīkaketuṃ trilokaikasetuṃ bhaje’haṃ bhaje’ham",
-          "easy": "jagajjanma-hetuṃ surānīka-ketuṃ trilokaika-setuṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "jagajjanma-hetuṃ surānīka-ketuṃ trilokaika-setuṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "jagajjanmahetum",
@@ -837,7 +837,7 @@
         },
         {
           "printed": "svabhaktānukūlaṃ jagadvṛkṣamūlaṃ nirastārtaśūlaṃ bhaje’haṃ bhaje’ham",
-          "easy": "svabhaktānu-kūlaṃ jagad-vṛkṣa-mūlaṃ nirastārta-śūlaṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "svabhaktānu-kūlaṃ jagad-vṛkṣa-mūlaṃ nirastārta-śūlaṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "svabhaktānukūlam",
@@ -1006,7 +1006,8 @@
               ],
               "join": "m before j becomes ṃ",
               "meaning": "of whose image the world is a tiny part",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "It can also mean \"whose small image is the world\"."
             },
             {
               "form": "hṛdākāśadeśam",
@@ -1029,7 +1030,7 @@
         },
         {
           "printed": "sadā divyadehaṃ vimuktākhilehaṃ suvaikuṇṭhagehaṃ bhaje’haṃ bhaje’ham",
-          "easy": "sadā divya-dehaṃ vimuktā-khilehaṃ suvaikuṇṭha-gehaṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "sadā divya-dehaṃ vimuktā-khilehaṃ suvaikuṇṭha-gehaṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "sadā",
@@ -1229,7 +1230,7 @@
         },
         {
           "printed": "sadā yuddhadhīraṃ mahāvīravīraṃ mahāmbhodhitīraṃ bhaje’haṃ bhaje’ham",
-          "easy": "sadā yuddha-dhīraṃ mahā-vīra-vīraṃ mahāmbhodhi-tīraṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "sadā yuddha-dhīraṃ mahā-vīra-vīraṃ mahāmbhodhi-tīraṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "sadā",
@@ -1422,7 +1423,7 @@
         },
         {
           "printed": "munīndraiḥ sugītaṃ suraiḥ samparītaṃ guṇaughairatītaṃ bhaje’haṃ bhaje’ham",
-          "easy": "munīndraiḥ sugītaṃ suraiḥ samparītaṃ guṇau-ghairatītaṃ bhaje-’haṃ bhaje-’ham",
+          "easy": "munīndraiḥ sugītaṃ suraiḥ samparītaṃ guṇau-ghairatītaṃ bhaje’haṃ bhaje’ham",
           "words": [
             {
               "form": "munīndraiḥ",

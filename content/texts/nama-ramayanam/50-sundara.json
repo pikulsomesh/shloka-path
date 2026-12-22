@@ -69,7 +69,7 @@
         },
         {
           "printed": "sītāprāṇādhāraka rāma duṣṭadaśānanadūṣita rāma",
-          "easy": "sītā-prāṇādhāraka rāma duṣṭa-daśānana-dūṣita rāma",
+          "easy": "sītā-prāṇā-dhāraka rāma duṣṭa-daśānana-dūṣita rāma",
           "words": [
             {
               "form": "sītāprāṇādhāraka",
@@ -189,7 +189,8 @@
                 "a + a becomes ā"
               ],
               "meaning": "whose sparing of the crow Sītā told of",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Sītā told Hanumān how Rāma had spared a crow that hurt her. The copy has a short a in \"sīta\"."
             },
             {
               "form": "rāma",
@@ -261,22 +262,7 @@
               "confidence": "high"
             }
           ]
-        }
-      ],
-      "review": {
-        "breaks": "unreviewed",
-        "audio": "unreviewed"
-      },
-      "metreNote": "A song. Each name is counted in beats, not in syllables.",
-      "meaning": "O Rāma, honoured by the good Hanumān. O Rāma, whose sparing of the crow Sītā told of. O Rāma, who saw the crest jewel. O Rāma, comforted by the words of the best of monkeys.",
-      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
-    },
-    {
-      "id": "nama-ramayanam-sundara-3",
-      "section": "sundara",
-      "number": 3,
-      "metre": "song",
-      "lines": [
+        },
         {
           "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
           "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
@@ -399,7 +385,7 @@
         "audio": "unreviewed"
       },
       "metreNote": "A song. Each name is counted in beats, not in syllables.",
-      "meaning": "Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaning": "O Rāma, honoured by the good Hanumān. O Rāma, whose sparing of the crow Sītā told of. O Rāma, who saw the crest jewel. O Rāma, comforted by the words of the best of monkeys. Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]

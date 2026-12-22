@@ -97,8 +97,8 @@ test.for(texts)('$id: drafting it again gives the same lines and metres', ({ ver
   const again = versesOf(source)
   expect(again.flatMap((verse) => verse.lines.map((line) => line.printed))).toEqual(verses.flatMap((verse) => verse.lines.map((line) => line.printed)))
   // The program names a metre counted in beats only when every line is regular.
-  const measured = verses.map((verse) => verse.metre !== 'prose' && !(TIMED_METRES.has(verse.metre) && verse.metreNote))
-  const lengths = (list: typeof verses) => list.filter((_, i) => measured[i]).map((verse) => verse.lines.every((line) => fitsMetre(countSyllables(line.printed), verse.metre)))
+  const measured = verses.filter((verse) => verse.metre !== 'prose').map((verse) => !(TIMED_METRES.has(verse.metre) && verse.metreNote))
+  const lengths = (list: typeof verses) => list.filter((verse) => verse.metre !== 'prose').filter((_, i) => measured[i]).map((verse) => verse.metre !== 'unknown' && verse.lines.every((line) => fitsMetre(countSyllables(line.printed), verse.metre)))
   expect(lengths(again)).toEqual(lengths(verses))
 })
 

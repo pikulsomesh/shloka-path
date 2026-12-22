@@ -157,7 +157,8 @@
                 0
               ],
               "meaning": "to whose feet dear Guha offered himself",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "\"vinivedita\" means \"offered\". What was offered is not said."
             },
             {
               "form": "rāma",
@@ -200,7 +201,7 @@
         },
         {
           "printed": "bharadvājamukhānandaka rāma citrakūṭādriniketana rāma",
-          "easy": "bharadvāja-mukhānandaka rāma citrakūṭādri-niketana rāma",
+          "easy": "bharadvāja-mukhā-nandaka rāma citra-kūṭādri-niketana rāma",
           "words": [
             {
               "form": "bharadvājamukhānandaka",
@@ -276,7 +277,7 @@
       "lines": [
         {
           "printed": "daśarathasantatacintita rāma kaikeyītanayārpita rāma",
-          "easy": "daśaratha-santata-cintita rāma kaikeyī-tanayārpita rāma",
+          "easy": "daśaratha-santata-cintita rāma kaikeyī-tanayār-pita rāma",
           "words": [
             {
               "form": "daśarathasantatacintita",
@@ -316,7 +317,8 @@
                 "a + a becomes ā"
               ],
               "meaning": "to whom Kaikeyī's son gave the kingdom",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Bharata, Kaikeyī's son, offered him the kingdom. Another copy may read \"arthita\", \"begged by\"."
             },
             {
               "form": "rāma",
@@ -333,7 +335,7 @@
         },
         {
           "printed": "viracitanijapitṛkarmaka rāma bharatārpitanijapāduka rāma",
-          "easy": "viracita-nija-pitṛ-karmaka rāma bharatārpita-nija-pāduka rāma",
+          "easy": "viracita-nija-pitṛ-karmaka rāma bharatār-pita-nija-pāduka rāma",
           "words": [
             {
               "form": "viracitanijapitṛkarmaka",
@@ -389,22 +391,7 @@
               "confidence": "high"
             }
           ]
-        }
-      ],
-      "review": {
-        "breaks": "unreviewed",
-        "audio": "unreviewed"
-      },
-      "metreNote": "A song. Each name is counted in beats, not in syllables.",
-      "meaning": "O Rāma, always in Daśaratha's thoughts. O Rāma, to whom Kaikeyī's son gave the kingdom. O Rāma, who did the last rites for his father. O Rāma, who gave his own sandals to Bharata.",
-      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
-    },
-    {
-      "id": "nama-ramayanam-ayodhya-4",
-      "section": "ayodhya",
-      "number": 4,
-      "metre": "song",
-      "lines": [
+        },
         {
           "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
           "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
@@ -527,7 +514,7 @@
         "audio": "unreviewed"
       },
       "metreNote": "A song. Each name is counted in beats, not in syllables.",
-      "meaning": "Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaning": "O Rāma, always in Daśaratha's thoughts. O Rāma, to whom Kaikeyī's son gave the kingdom. O Rāma, who did the last rites for his father. O Rāma, who gave his own sandals to Bharata. Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
