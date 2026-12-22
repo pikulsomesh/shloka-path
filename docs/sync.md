@@ -24,6 +24,8 @@ Each text has a listening place of its own (`listening/<text id>`), so two devic
 Places are sent every 10 seconds while they move, and when the page is hidden. Other changes are sent after about 3 seconds. A device
 looks for changes when it is opened, when someone comes back to it, and every 5 minutes.
 
+Reading one part of a reading that was shared out is saved as an event too, so it syncs like a lesson.
+
 Deleting all data on one device deletes what syncs from the others. Notes on the others stay.
 
 ## Publishing the access rules

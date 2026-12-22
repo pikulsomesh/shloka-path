@@ -112,6 +112,7 @@
 
 <section aria-labelledby="backup-heading">
   <h2 id="backup-heading">Your progress</h2>
+  <p><a class="reached" href="#/progress">How far you have come</a></p>
   <p>
     Your progress is saved in this browser, which may clear it if space runs low. Export a file to keep a copy, or to
     import on another device. Importing adds to what is there and never removes anything. The file holds your favourites,
@@ -145,6 +146,7 @@
 </section>
 
 <style>
+  .reached { line-height: 2.75rem; }
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
   .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--accent); background: var(--accent-wash); }
   .delete { border-color: var(--accent); font-weight: 600; }
