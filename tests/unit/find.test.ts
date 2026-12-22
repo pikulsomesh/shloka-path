@@ -42,6 +42,7 @@ describe('a long book', () => {
     ['chandi', '#/book/devi-mahatmyam'], ['durga saptashati', '#/book/devi-mahatmyam'], ['devi mahatmyam', '#/book/devi-mahatmyam'],
     ['gita govinda', '#/book/gita-govinda'], ['gita govindam', '#/book/gita-govinda'], ['ashtapadi', '#/book/gita-govinda'], ['jayadeva', '#/book/gita-govinda'], ['dasavatara', '#/book/gita-govinda'],
     ['odia bhagabata', '#/book/odia-bhagabata'], ['bhagabata', '#/book/odia-bhagabata'], ['ଭାଗବତ', '#/book/odia-bhagabata'], ['laxmi purana', '#/book/lakshmi-purana'], ['salabega', '#/book/salabega'], ['padma purana', '#/book/padma-purana'],
+    ['mahabharat', '#/book/mahabharata'], ['srimad bhagavatam', '#/book/bhagavata'], ['bhagwat', '#/book/bhagavata'],
     ['purusha suktam', '#/book/purusha-suktam'], ['sri suktam', '#/book/sri-suktam'], ['rudram', '#/book/sri-rudram'], ['chamakam', '#/book/sri-rudram'],
     ['isha upanishad', '#/book/isha-upanishad'], ['kathopanishad', '#/book/katha-upanishad'], ['ganapati atharvashirsha', '#/book/ganapati-atharvashirsha'], ['peace chants', '#/book/shanti-mantras'],
   ])('%s', (query, href) => expect(results(query).slice(0, 2)).toContain(href))

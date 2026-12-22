@@ -62,6 +62,7 @@ export const pages: PageEntry[] = [
 /** Other names of the texts. */
 /** Words for the long books. The title and the line on what a book is are found without them. */
 export const bookWords: Record<string, string> = {
+  mahabharata: 'mahabharat, mahabharatam, mahabharatha, vyasa, epic, pandava, kaurava, kurukshetra, bhishma, arjuna, krishna, complete',
   bhagavata: 'srimad bhagavatam, shrimad bhagavata, bhagavatam, bhagwat, bhagavata mahapurana, krishna, shuka, parikshit, purana, complete',
   'padma-purana': 'padma puran, purana, complete',
   ramayana: 'ramayan, valmiki, rama, sita, hanuman, epic, complete',
@@ -69,7 +70,7 @@ export const bookWords: Record<string, string> = {
   'ramayana/5': 'sundarakanda, sundara kand, sundar kand, hanuman, lanka, ramayana, ramayan, valmiki',
   ramcharitmanas: 'ramcharitamanas, ramacharitamanasa, ramayan, tulsidas, tulasidasa, manas, sundar kand, chaupai, awadhi, hindi',
   'hanuman-chalisa': 'chalisa, hanuman chalisa, tulsidas, tulasidasa, bajrangbali, anjaneya, awadhi, hindi',
-  'devi-mahatmyam': 'chandi, chandi path, durga saptashati, saptasati, durga, devi, markandeya purana, navaratri, argala, kavacham, kilakam',
+  'devi-mahatmyam': 'chandi, chandi path, durga saptashati, saptasati, durga, devi, markandeya purana, navaratri',
   'gita-govinda': 'geeta govinda, gita govindam, ashtapadi, jayadeva, jayadev, radha, krishna, dashavatara, dasavatara, ten avatars, pralaya payodhi jale, jagannath, odisha',
   'odia-bhagabata': 'bhagavata, bhagavatam, bhagwat, bhagabat, jagannatha dasa, jagannath das, bhagabata tungi, krishna, odisha',
   'lakshmi-purana': 'laxmi purana, lakshmi puran, mahalakshmi, manabasa gurubar, balarama dasa, jagannath, odisha',

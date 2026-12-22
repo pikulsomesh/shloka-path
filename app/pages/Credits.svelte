@@ -88,8 +88,8 @@
 <p>
   The Mahābhārata is the Kumbakonam edition of T. R. Krishnacharya and T. R. Vyasacharya (Bombay, 1906 to 1910). Shrinivasa
   Varakhedi and his team made the e-text, and Dominik Wujastyk and Patrick Mc Allister prepared it for
-  <a href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
-  <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
+  <a class="within" href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
   signs and verse numbers regular, and left out the footnotes. Our version is shared under the same licence.
 </p>
 <p>
