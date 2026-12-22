@@ -2,14 +2,17 @@
   import './buttons.css'
   import Lesson from './Lesson.svelte'
   import Levels from './Levels.svelte'
+  import { noteVerse } from '../lib/shelf.svelte'
   import { progress } from './progress.svelte'
   import Review from './Review.svelte'
   import { lessonFor } from './verses'
 
-  /** Nothing for the levels, "review", or a verse id. */
+  /** Nothing for the levels, "text" and the id of a text for its levels, "review", or a verse id. */
   let { rest }: { rest: string[] } = $props()
 
   const verse = $derived(lessonFor(rest[0]))
+
+  $effect(() => noteVerse(verse))
 </script>
 
 {#if progress.state === 'loading'}
@@ -19,5 +22,5 @@
 {:else if verse}
   {#key verse}<Lesson {verse} />{/key}
 {:else}
-  <Levels />
+  <Levels textId={rest[0] === 'text' ? rest[1] : undefined} />
 {/if}

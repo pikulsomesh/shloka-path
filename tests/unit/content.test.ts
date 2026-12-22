@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest'
 import { fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
+import { shelves } from '../../app/lib/shelf.svelte'
 import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
 import { comparable, join, joinAll } from '../../tools/sandhi'
@@ -28,6 +29,11 @@ test('every verse has its own id, and the id starts with the text', () => {
 
 test('every text names its source and licence', () => {
   for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+test('every text stands on one shelf', () => {
+  expect(shelves.flatMap((shelf) => shelf.texts.map(({ id }) => id)).toSorted()).toEqual(texts.map(({ id }) => id).toSorted())
+  for (const shelf of shelves) expect(shelf.texts.length, shelf.title).toBeGreaterThan(0)
 })
 
 test('each text numbers its own names from 1, and every numbered word finds its name there', () => {

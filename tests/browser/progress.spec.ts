@@ -66,7 +66,10 @@ test('a level can be finished', async ({ page }) => {
   }
   await page.getByRole('link', { name: 'All levels' }).click()
   await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
-  // Another list of names has a Level 1 of its own, under its own heading, and it is untouched.
+  // Another list of names has a Level 1 of its own, and it is untouched.
+  await page.getByText('Choose another text', { exact: true }).click()
+  await expect(page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' })).toContainText('10 of ')
+  await page.getByRole('link', { name: 'Lalitā Sahasranāma' }).click()
   await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)
 })
@@ -115,6 +118,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.evaluate(() => {
     localStorage.setItem('shloka-path-ekadashi-place', 'x')
     localStorage.setItem('shloka-path-review', 'kept')
+    localStorage.setItem('shloka-path-texts', '["gita"]')
   })
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Keep my data' }).click()
@@ -122,7 +126,7 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
   await expect(page.getByLabel('Same as device')).toBeChecked()
-  expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
+  expect(await page.evaluate(() => ['shloka-path-ekadashi-place', 'shloka-path-review', 'shloka-path-texts'].map((key) => localStorage.getItem(key)))).toEqual([null, 'kept', null])
   await page.getByRole('link', { name: 'Today' }).click()
   await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('link', { name: 'Start reading: Verse 1' })).toBeVisible()

@@ -1,11 +1,26 @@
 <script lang="ts">
   import MoreLinks from '../lib/MoreLinks.svelte'
-  import { nextLesson, nextStep, versesDone } from './path'
+  import Shelf from '../lib/Shelf.svelte'
+  import { findText } from '../lib/text'
+  import { t } from '../lib/labels'
+  import { nextStep, versesDone } from './path'
   import { progress } from './progress.svelte'
-  import { path, titleOf } from './verses'
+  import { levelsOf, nextLessonIn, titleOf } from './verses'
 
+  /** The text asked for in the address. Without one, the text practised last. */
+  let { textId }: { textId?: string } = $props()
+
+  const text = $derived(findText(textId) ?? findText(progress.text)!)
+  const levels = $derived(levelsOf(text.id))
   const started = $derived(progress.done.size > 0)
-  const next = $derived(nextLesson(path, progress.done))
+  const next = $derived(nextLessonIn(text.id, progress.done))
+
+  /** Said beside each text that was begun. */
+  function progressIn(id: string): string {
+    const levels = levelsOf(id)
+    const count = levels.reduce((sum, level) => sum + versesDone(progress.done, level), 0)
+    return count ? t`${count} of ${levels.flatMap(({ verses }) => verses).length} done` : ''
+  }
 </script>
 
 <h1>Practise</h1>
@@ -20,11 +35,13 @@
 {/if}
 
 <MoreLinks on="practise" title="More to practise" brief />
+{#if started}<p><a href="#/progress">How far you have come</a></p>{/if}
+<Shelf title="Choose another text" open={text} href={({ id }) => `#/practise/text/${id}`} note={({ id }) => progressIn(id)} />
 
-{#each new Set(path.map(({ text }) => text)) as text (text)}
-  <section aria-label={text}>
-    <h2>{text}</h2>
-    {#each path.filter((level) => level.text === text) as level (level.id)}
+{#key text}
+  <section aria-label={text.title}>
+    <h2>{text.title}</h2>
+    {#each levels as level (level.id)}
       {const count = $derived(versesDone(progress.done, level))}
       <details open={level.id === next?.level.id}>
         <summary>
@@ -45,7 +62,7 @@
       </details>
     {/each}
   </section>
-{/each}
+{/key}
 
 <style>
   details { border-top: 1px solid var(--line); max-width: 40rem; }

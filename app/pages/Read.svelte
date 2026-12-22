@@ -8,6 +8,8 @@
   import { textPanels } from '../lib/plugins'
   import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
+  import Shelf from '../lib/Shelf.svelte'
+  import { noteText } from '../lib/shelf.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import { currentPlace, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
@@ -22,7 +24,9 @@
   let { rest }: { rest: string[] } = $props()
 
   const target = $derived(findVerse(rest[0] ?? ''))
-  const text = $derived(target?.text ?? texts[0]!)
+  /** Without a verse in the address, the text that was open last. */
+  const text = $derived(target?.text ?? findVerse(rest.length ? '' : ((placeInHistory() ?? lastPlace())?.id ?? ''))?.text ?? texts[0]!)
+  $effect(() => noteText(text.id))
 
   let picked = $state.raw<{ verse: Verse; line: number; words: Word[] } | null>(null)
 
@@ -114,6 +118,9 @@
 <!-- Above the text on a narrow screen. Beside it on a wide one, where it stays in view. -->
 <div class="side" bind:this={side}>
   <Search />
+  <Shelf title="All texts" open={text} href={({ verses }) => `#/read/${verses[0]?.id}`}>
+    <a href="#/my-verses">Read your own verse</a>
+  </Shelf>
   {#if picked}
     {#key [picked, wide.current]}<WordDetails {...picked} beside={wide.current} onclose={() => (picked = null)} />{/key}
   {/if}

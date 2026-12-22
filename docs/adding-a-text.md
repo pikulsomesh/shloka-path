@@ -28,6 +28,7 @@ The top has three lines that must be there, then an empty line.
 | `licence:` | Such as `Public domain` or `CC BY-SA 4.0` |
 | `script:` | Optional: `devanagari`, `iast`, `itrans` or `hk` (Harvard-Kyoto). Without it, the job works it out |
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
+| `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
 
 After that:
 

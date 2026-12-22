@@ -1,16 +1,16 @@
 import type { Line, Verse } from '../../content/types'
-import { texts, verseTitle } from '../lib/text'
+import { findVerse, texts, verseTitle } from '../lib/text'
 import { inText } from '../lib/titles'
-import type { WordKey } from './format'
-import { levels, verseOf, wordsOf, type Level } from './path'
+import { isKnown, type SavedEvent, type WordKey } from './format'
+import { levels, nextLesson, verseOf, wordsOf, type Lesson, type Level, type StepsDone } from './path'
 import { t } from '../lib/labels'
 
 export interface TitledLevel extends Level<Verse> {
   title: string
   /** The title under a heading that already names the text. */
   short: string
-  /** The title of the text that the level is part of. */
-  text: string
+  /** The text that the level is part of. */
+  textId: string
 }
 
 const range = (level: Level<Verse>): string => {
@@ -37,7 +37,7 @@ export const path: TitledLevel[] = texts.flatMap((text) => {
     return {
       ...level,
       id: `${text.id}-${level.id}`,
-      get text() { return text.title },
+      textId: text.id,
       get short() { return short() },
       get title() { return level.number ? inText(text, short()) : short() },
     }
@@ -52,6 +52,22 @@ const byId = new Map(inOrder.map((verse) => [verse.id, verse]))
 export const lessonFor = (id: string | undefined): Verse | undefined => (id ? byId.get(id) : undefined)
 export const levelOf = (verse: Verse): TitledLevel | undefined => path.find((level) => level.verses.includes(verse))
 export const verseAfter = (verse: Verse): Verse | undefined => inOrder[inOrder.indexOf(verse) + 1]
+
+export const levelsOf = (textId: string): TitledLevel[] => path.filter((level) => level.textId === textId)
+
+/** The text of the newest try at a verse, or the first text before anything is practised. */
+export function practisedLast(events: readonly SavedEvent[]): string {
+  let newest = { at: 0, text: texts[0]!.id }
+  for (const event of events) {
+    if (!isKnown(event) || event.kind !== 'step' || event.at < newest.at) continue
+    const text = findVerse(event.verse)?.text.id
+    if (text) newest = { at: event.at, text }
+  }
+  return newest.text
+}
+
+/** The next lesson in this text, and once the text is done, the next one anywhere. */
+export const nextLessonIn = (textId: string, done: StepsDone): Lesson<Verse> | null => nextLesson(levelsOf(textId), done) ?? nextLesson(path, done)
 
 export interface FoundWord {
   key: WordKey

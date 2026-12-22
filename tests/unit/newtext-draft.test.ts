@@ -17,7 +17,7 @@ const SECOND = 'यस्य द्विरदवक्त्राद्या
 
 test('a verse becomes Roman lines with breaks, a metre and an unreviewed label', () => {
   const { info, parts } = draft(`${FIRST}meaning: A prayer.\n`)
-  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, source: 'Traditional', licence: 'Public domain' })
+  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, kind: 'hymns', source: 'Traditional', licence: 'Public domain' })
   expect(parts).toHaveLength(1)
   const verse = parts[0]!.part.verses[0]!
   expect(verse).toMatchObject({

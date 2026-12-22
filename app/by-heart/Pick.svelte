@@ -1,12 +1,23 @@
 <script lang="ts">
   import { progress } from '../progress/progress.svelte'
-  import { path, titleOf } from '../progress/verses'
+  import { levelsOf, titleOf } from '../progress/verses'
+  import Shelf from '../lib/Shelf.svelte'
+  import { t } from '../lib/labels'
+  import { findText } from '../lib/text'
   import { isKnown, nextToLearn, toSayAgain } from './next'
 
+  /** The text asked for in the address. Without one, the text practised last. */
+  let { textId }: { textId?: string } = $props()
+
+  const text = $derived(findText(textId) ?? findText(progress.text)!)
+  const levels = $derived(levelsOf(text.id))
+  const verses = $derived(levels.flatMap((level) => level.verses))
+  const knownIn = (id: string) => levelsOf(id).flatMap((level) => level.verses).filter((verse) => isKnown(progress.done, verse)).length
+
   const again = $derived(toSayAgain(progress.dueVerses))
-  const next = $derived(again[0] ?? nextToLearn(progress.done))
-  const known = $derived(path.flatMap((level) => level.verses).filter((verse) => isKnown(progress.done, verse)).length)
-  const open = $derived(path.find((level) => next && level.verses.includes(next))?.id)
+  const next = $derived(again[0] ?? verses.find((verse) => !isKnown(progress.done, verse)) ?? nextToLearn(progress.done))
+  const known = $derived(knownIn(text.id))
+  const open = $derived(levels.find((level) => next && level.verses.includes(next))?.id)
 </script>
 
 <p class="back"><a href="#/practise">Practise</a></p>
@@ -15,6 +26,7 @@
 {#if next}
   <p><a class="progress-button main" href="#/by-heart/{next.id}">{again.length > 0 ? 'Say again' : known > 0 ? 'Continue' : 'Start'}: {titleOf(next)}</a></p>
 {/if}
+{#if text.kind !== 'prayers'}<p><a href="#/what-next/text/{text.id}">What comes next?</a></p>{/if}
 {#if again.length > 1}
   <h2>Say again today</h2>
   <ul>
@@ -22,12 +34,16 @@
   </ul>
 {/if}
 
-<h2>Choose a verse</h2>
-{#each path as level (level.id)}
+<Shelf title="Choose another text" open={text} href={({ id }) => `#/by-heart/text/${id}`} note={({ id }) => (knownIn(id) ? t`${knownIn(id)} by heart` : '')} />
+
+{#key text}
+<section aria-label={text.title}>
+<h2>{text.title}</h2>
+{#each levels as level (level.id)}
   {const count = $derived(level.verses.filter((verse) => isKnown(progress.done, verse)).length)}
   <details open={level.id === open}>
     <summary>
-      <h3>{level.title}</h3>
+      <h3>{level.short}</h3>
       <span class="count">{count} of {level.verses.length} by heart</span>
     </summary>
     <ul>
@@ -42,6 +58,8 @@
     </ul>
   </details>
 {/each}
+</section>
+{/key}
 
 <style>
   .back { margin: 0 0 0.25rem; }

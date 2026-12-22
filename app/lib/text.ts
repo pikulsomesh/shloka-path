@@ -34,6 +34,8 @@ export const texts: Text[] = Object.entries(infos)
   })
   .sort((a, b) => a.order - b.order)
 
+export const findText = (id: string | undefined): Text | undefined => texts.find((text) => text.id === id)
+
 const byId = new Map(texts.flatMap((text) => text.verses.map((verse) => [verse.id, { verse, text }] as const)))
 
 export const findVerse = (id: string): { verse: Verse; text: Text } | undefined => byId.get(id)

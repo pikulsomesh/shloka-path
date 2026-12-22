@@ -1,6 +1,6 @@
 <script lang="ts">
   import MoreLinks from '../lib/MoreLinks.svelte'
-  import { texts, type Section, type Text } from '../lib/text'
+  import type { Section, Text } from '../lib/text'
   import { t } from '../lib/labels'
 
   /** Beside the text the list is always open, under a heading. */
@@ -31,13 +31,6 @@
         {/if}
       </li>
     {/each}
-  </ul>
-  <h2>Other texts</h2>
-  <ul>
-    {#each texts.filter((other) => other !== text) as other (other.id)}
-      <li><a href="#/read/{other.verses[0]?.id}">{other.title}</a></li>
-    {/each}
-    <li><a href="#/my-verses">Read your own verse</a></li>
   </ul>
   <p><a href="#/print/{text.id}">Print or save as PDF</a></p>
 {/snippet}
