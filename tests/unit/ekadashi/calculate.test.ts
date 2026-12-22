@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { DALLAS, ekadashis, localDate, lunarMonth, tithiAt } from '../../../tools/ekadashi/calculate'
 import { datesFile } from '../../../tools/ekadashi/write'
-import { dallasSmarta2026, dallasVaishnava2026, houstonVaishnava } from './published'
+import { dallasBreakFast, dallasSmarta2026, dallasVaishnava2026, houstonBreakFast, houstonVaishnava } from './published'
 
 const HOUSTON = { latitude: 29.7667, longitude: -95.3667, timeZone: 'America/Chicago' }
 
@@ -23,6 +23,33 @@ test('Dallas dates agree with a published calendar', () => {
 test('Vaishnava dates agree with the Houston temple for two years', () => {
   const days = [...ekadashis(2024, 2027, HOUSTON)].map((date) => date.vaishnava)
   expect(inYears(days, '2025', '2026')).toEqual(houstonVaishnava)
+})
+
+test('times to break the fast agree with published ones to within 2 minutes', () => {
+  const minutes = (time: string) => Date.parse(`${time}Z`) / 60_000
+  const compare = (ours: [string, string][], published: [string, string][]) => {
+    for (const [from, to] of published) {
+      const window = ours.find(([start]) => start.slice(0, 10) === from.slice(0, 10))
+      expect(window, from).toBeDefined()
+      expect(Math.abs(minutes(window![0]) - minutes(from)), from).toBeLessThanOrEqual(2)
+      expect(Math.abs(minutes(window![1]) - minutes(to)), to).toBeLessThanOrEqual(2)
+    }
+  }
+  compare([...ekadashis(2025, 2026, HOUSTON)].map((date) => date.breakFast.vaishnava), houstonBreakFast)
+  compare([...ekadashis(2026, 2027, DALLAS)].map((date) => date.breakFast.smarta), dallasBreakFast)
+})
+
+test('every fast is broken on the next day, within a usable time', () => {
+  for (const date of ekadashis(2026, 2040, DALLAS)) {
+    for (const day of ['smarta', 'vaishnava'] as const) {
+      const [from, to] = date.breakFast[day]
+      expect(Date.parse(from.slice(0, 10)) - Date.parse(date[day]), from).toBe(86_400_000)
+      expect(to.slice(0, 10)).toBe(from.slice(0, 10))
+      const minutes = (Date.parse(`${to}Z`) - Date.parse(`${from}Z`)) / 60_000
+      // Only a Dvadashi that ends just after sunrise leaves less time. Both ends are rounded inwards.
+      expect(minutes, from).toBeGreaterThanOrEqual(from.slice(11) < '08:00' ? 1 : 8)
+    }
+  }
 })
 
 test('names follow the lunar month, with the extra month of 2026', () => {
