@@ -14,13 +14,15 @@
   import { savedVerses, saveVerses, type Saved } from './saved'
   import { fetchAll } from '../lib/chapters'
   import { t } from '../lib/labels'
+  import { wordsHere } from '../lib/late-words'
 
   /** The saved text that the address names. The text itself never goes in the address. */
   let { open }: { open?: string } = $props()
 
-  let words = $state.raw(publishedWords())
-  // Longer texts are fetched when they are needed. Their words help here too.
-  fetchAll()?.then(() => (words = publishedWords()), () => {})
+  // Read again when the words that come late arrive, and the chapters of longer texts.
+  let chapters = $state(0)
+  fetchAll()?.then(() => chapters++, () => {})
+  const words = $derived((wordsHere(), chapters, publishedWords()))
   let saved = $state.raw(savedVerses())
   let kept = $state(true)
   let typed = $state('')

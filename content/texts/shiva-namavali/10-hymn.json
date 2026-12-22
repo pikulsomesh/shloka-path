@@ -1,0 +1,1912 @@
+{
+  "section": "hymn",
+  "title": "Śiva Nāmāvalyaṣṭakam",
+  "verses": [
+    {
+      "id": "shiva-namavali-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "he candracūḍa madanāntaka śūlapāṇe",
+          "easy": "he candra-cūḍa mada-nāntaka śūla-pāṇe",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "candracūḍa",
+              "parts": [
+                "candra",
+                "cūḍa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "moon-crowned one",
+              "confidence": "high"
+            },
+            {
+              "form": "madanāntaka",
+              "parts": [
+                "madana",
+                "antaka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who ended the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "śūlapāṇe",
+              "parts": [
+                "śūla",
+                "pāṇe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with the trident in your hand",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sthāṇo girīśa girijeśa maheśa śambho",
+          "easy": "sthāṇo girīśa giri-jeśa maheśa śambho",
+          "words": [
+            {
+              "form": "sthāṇo",
+              "parts": [
+                "sthāṇo"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O steady one",
+              "confidence": "high"
+            },
+            {
+              "form": "girīśa",
+              "parts": [
+                "giri",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "lord of the mountain",
+              "confidence": "high"
+            },
+            {
+              "form": "girijeśa",
+              "parts": [
+                "giri",
+                "jā",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "lord of the mountain's daughter",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśa",
+              "parts": [
+                "mahā",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "great lord",
+              "confidence": "high"
+            },
+            {
+              "form": "śambho",
+              "parts": [
+                "śambho"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "O Śambhu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhūteśa bhītabhayasūdana māmanātham",
+          "easy": "bhūteśa bhīta-bhaya-sūdana māmanātham",
+          "words": [
+            {
+              "form": "bhūteśa",
+              "parts": [
+                "bhūta",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "bhītabhayasūdana",
+              "parts": [
+                "bhīta",
+                "bhaya",
+                "sūdana"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who destroys the fears of the frightened",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "anātham",
+              "parts": [
+                "anātham"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "without a protector",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O moon-crowned one, who ended the god of love, with the trident in your hand, O steady one, lord of the mountain, lord of the mountain's daughter, great lord, O Śambhu, lord of beings, who destroys the fears of the frightened: protect me, who have no protector, from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "he pārvatīhṛdayavallabha candramaule",
+          "easy": "he pārvatī-hṛdaya-vallabha candra-maule",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "pārvatīhṛdayavallabha",
+              "parts": [
+                "pārvatī",
+                "hṛdaya",
+                "vallabha"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "beloved of Pārvatī's heart",
+              "confidence": "high"
+            },
+            {
+              "form": "candramaule",
+              "parts": [
+                "candra",
+                "maule"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "moon-crowned one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhūtādhipa pramathanātha girīśacāpa",
+          "easy": "bhūtādhipa pramatha-nātha girīśa-cāpa",
+          "words": [
+            {
+              "form": "bhūtādhipa",
+              "parts": [
+                "bhūta",
+                "adhipa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "overlord of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "pramathanātha",
+              "parts": [
+                "pramatha",
+                "nātha"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lord of the Pramathas",
+              "confidence": "high"
+            },
+            {
+              "form": "girīśacāpa",
+              "parts": [
+                "giri",
+                "īśa",
+                "cāpa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "whose bow is the king of mountains",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "he vāmadeva bhava rudra pinākapāṇe",
+          "easy": "he vāmadeva bhava rudra pināka-pāṇe",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "vāmadeva",
+              "parts": [
+                "vāmadeva"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Vāmadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "bhava",
+              "parts": [
+                "bhava"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Bhava",
+              "confidence": "high"
+            },
+            {
+              "form": "rudra",
+              "parts": [
+                "rudra"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rudra",
+              "confidence": "high"
+            },
+            {
+              "form": "pinākapāṇe",
+              "parts": [
+                "pināka",
+                "pāṇe"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with the Pināka in your hand",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O beloved of Pārvatī's heart, moon-crowned one, overlord of beings, lord of the Pramathas, whose bow is the king of mountains, O Vāmadeva, Bhava, Rudra, with the Pināka in your hand: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "he nīlakaṇṭha vṛṣabhadhvaja pañcavaktra",
+          "easy": "he nīla-kaṇṭha vṛṣabha-dhvaja pañca-vaktra",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "nīlakaṇṭha",
+              "parts": [
+                "nīla",
+                "kaṇṭha"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "blue-throated one",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣabhadhvaja",
+              "parts": [
+                "vṛṣabha",
+                "dhvaja"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with the bull on your banner",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcavaktra",
+              "parts": [
+                "pañca",
+                "vaktra"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "five-faced one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lokeśa śeṣavalaya pramatheśa śarva",
+          "easy": "lokeśa śeṣa-valaya pramatheśa śarva",
+          "words": [
+            {
+              "form": "lokeśa",
+              "parts": [
+                "loka",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "śeṣavalaya",
+              "parts": [
+                "śeṣa",
+                "valaya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose bracelet is Śeṣa",
+              "confidence": "high"
+            },
+            {
+              "form": "pramatheśa",
+              "parts": [
+                "pramatha",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of the Pramathas",
+              "confidence": "high"
+            },
+            {
+              "form": "śarva",
+              "parts": [
+                "śarva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Śarva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "he dhūrjaṭe paśupate girijāpate mām",
+          "easy": "he dhūrjaṭe paśu-pate girijā-pate mām",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "dhūrjaṭe",
+              "parts": [
+                "dhūrjaṭe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Dhūrjaṭi",
+              "confidence": "high"
+            },
+            {
+              "form": "paśupate",
+              "parts": [
+                "paśu",
+                "pate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "lord of beings",
+              "confidence": "high"
+            },
+            {
+              "form": "girijāpate",
+              "parts": [
+                "giri",
+                "jā",
+                "pate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "lord of the mountain's daughter",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": [
+                "mām"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "me",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O blue-throated one, with the bull on your banner, five-faced one, lord of the worlds, whose bracelet is Śeṣa, lord of the Pramathas, O Śarva, O Dhūrjaṭi, lord of beings, lord of the mountain's daughter: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "he viśvanātha śiva śaṅkara devadeva",
+          "easy": "he viśva-nātha śiva śaṅkara deva-deva",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvanātha",
+              "parts": [
+                "viśva",
+                "nātha"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "śiva",
+              "parts": [
+                "śiva"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkara",
+              "parts": [
+                "śaṅkara"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Śaṅkara",
+              "confidence": "high"
+            },
+            {
+              "form": "devadeva",
+              "parts": [
+                "deva",
+                "deva"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "god of gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gaṅgādhara pramathanāyaka nandikeśa",
+          "easy": "gaṅgā-dhara pramatha-nāyaka nandikeśa",
+          "words": [
+            {
+              "form": "gaṅgādhara",
+              "parts": [
+                "gaṅgā",
+                "dhara"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who holds Gaṅgā",
+              "confidence": "high"
+            },
+            {
+              "form": "pramathanāyaka",
+              "parts": [
+                "pramatha",
+                "nāyaka"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "leader of the Pramathas",
+              "confidence": "high"
+            },
+            {
+              "form": "nandikeśa",
+              "parts": [
+                "nandika",
+                "īśa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of Nandi",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bāṇeśvarāndhakaripo hara lokanātha",
+          "easy": "bāṇeśva-rāndhaka-ripo hara loka-nātha",
+          "words": [
+            {
+              "form": "bāṇeśvara",
+              "parts": [
+                "bāṇa",
+                "īśvara"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of Bāṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "andhakaripo",
+              "parts": [
+                "andhaka",
+                "ripo"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "foe of Andhaka",
+              "confidence": "high"
+            },
+            {
+              "form": "hara",
+              "parts": [
+                "hara"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Hara",
+              "confidence": "high"
+            },
+            {
+              "form": "lokanātha",
+              "parts": [
+                "loka",
+                "nātha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "lord of the worlds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O lord of all, Śiva, Śaṅkara, god of gods, who holds Gaṅgā, leader of the Pramathas, lord of Nandi, lord of Bāṇa, foe of Andhaka, O Hara, lord of the worlds: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "vārāṇasīpurapate maṇikarṇikeśa",
+          "easy": "vārāṇasī-pura-pate maṇikarṇi-keśa",
+          "words": [
+            {
+              "form": "vārāṇasīpurapate",
+              "parts": [
+                "vārāṇasī",
+                "pura",
+                "pate"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O lord of the city Vārāṇasī",
+              "confidence": "high"
+            },
+            {
+              "form": "maṇikarṇikeśa",
+              "parts": [
+                "maṇikarṇikā",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "lord of Maṇikarṇikā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vīreśa dakṣamakhakāla vibho gaṇeśa",
+          "easy": "vīreśa dakṣa-makha-kāla vibho gaṇeśa",
+          "words": [
+            {
+              "form": "vīreśa",
+              "parts": [
+                "vīra",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of heroes",
+              "confidence": "high"
+            },
+            {
+              "form": "dakṣamakhakāla",
+              "parts": [
+                "dakṣa",
+                "makha",
+                "kāla"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the death of Dakṣa's sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "vibho",
+              "parts": [
+                "vibho"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "mighty one",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśa",
+              "parts": [
+                "gaṇa",
+                "īśa"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lord of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sarvajña sarvahṛdayaikanivāsa nātha",
+          "easy": "sarvajña sarva-hṛdayaika-nivāsa nātha",
+          "words": [
+            {
+              "form": "sarvajña",
+              "parts": [
+                "sarva",
+                "jña"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who knows all",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvahṛdayaikanivāsa",
+              "parts": [
+                "sarva",
+                "hṛdaya",
+                "eka",
+                "nivāsa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "the one who lives in every heart",
+              "confidence": "high"
+            },
+            {
+              "form": "nātha",
+              "parts": [
+                "nātha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O protector",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O lord of the city Vārāṇasī, lord of Maṇikarṇikā, lord of heroes, the death of Dakṣa's sacrifice, mighty one, lord of the Gaṇas, who knows all, the one who lives in every heart, O protector: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "śrīmanmaheśvara kṛpāmaya he dayālo",
+          "easy": "śrīman-maheśvara kṛpā-maya he dayālo",
+          "words": [
+            {
+              "form": "śrīmanmaheśvara",
+              "parts": [
+                "śrīmat",
+                "mahā",
+                "īśvara"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n",
+                "ā + ī becomes e"
+              ],
+              "meaning": "O glorious great lord",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpāmaya",
+              "parts": [
+                "kṛpā",
+                "maya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "full of mercy",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "dayālo",
+              "parts": [
+                "dayālo"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "kind one",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "he vyomakeśa śitikaṇṭha gaṇādhinātha",
+          "easy": "he vyoma-keśa śiti-kaṇṭha gaṇā-dhinātha",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "vyomakeśa",
+              "parts": [
+                "vyoma",
+                "keśa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sky-haired one",
+              "confidence": "high"
+            },
+            {
+              "form": "śitikaṇṭha",
+              "parts": [
+                "śiti",
+                "kaṇṭha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "dark-throated one",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇādhinātha",
+              "parts": [
+                "gaṇa",
+                "adhinātha"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "overlord of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhasmāṅgarāga nṛkapālakalāpamāla",
+          "easy": "bhasmāṅga-rāga nṛ-kapāla-kalāpa-māla",
+          "words": [
+            {
+              "form": "bhasmāṅgarāga",
+              "parts": [
+                "bhasma",
+                "aṅga",
+                "rāga"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose body is coloured with ash",
+              "confidence": "high"
+            },
+            {
+              "form": "nṛkapālakalāpamāla",
+              "parts": [
+                "nṛ",
+                "kapāla",
+                "kalāpa",
+                "māla"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who wears a string of human skulls",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O glorious great lord, full of mercy, O kind one, O sky-haired one, dark-throated one, overlord of the Gaṇas, whose body is coloured with ash, who wears a string of human skulls: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "kailāsaśailavinivāsa vṛṣākape he",
+          "easy": "kailāsa-śaila-vinivāsa vṛṣākape he",
+          "words": [
+            {
+              "form": "kailāsaśailavinivāsa",
+              "parts": [
+                "kailāsa",
+                "śaila",
+                "vinivāsa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who live on Mount Kailāsa",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛṣākape",
+              "parts": [
+                "vṛṣākape"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Vṛṣākapi",
+              "confidence": "high"
+            },
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mṛtyuñjaya trinayana trijagannivāsa",
+          "easy": "mṛtyuñjaya tri-nayana trijagan-nivāsa",
+          "words": [
+            {
+              "form": "mṛtyuñjaya",
+              "parts": [
+                "mṛtyuñjaya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "conqueror of death",
+              "confidence": "high"
+            },
+            {
+              "form": "trinayana",
+              "parts": [
+                "tri",
+                "nayana"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "three-eyed one",
+              "confidence": "high"
+            },
+            {
+              "form": "trijagannivāsa",
+              "parts": [
+                "tri",
+                "jagat",
+                "nivāsa"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "home of the three worlds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nārāyaṇapriya madāpaha śaktinātha",
+          "easy": "nārāyaṇa-priya madāpaha śakti-nātha",
+          "words": [
+            {
+              "form": "nārāyaṇapriya",
+              "parts": [
+                "nārāyaṇa",
+                "priya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "dear to Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "madāpaha",
+              "parts": [
+                "mada",
+                "apaha"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who takes away pride",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktinātha",
+              "parts": [
+                "śakti",
+                "nātha"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "lord of Śakti",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O you who live on Mount Kailāsa, O Vṛṣākapi, conqueror of death, three-eyed one, home of the three worlds, dear to Nārāyaṇa, who takes away pride, lord of Śakti: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "viśveśa viśvabhavanāśaka viśvarūpa",
+          "easy": "viśveśa viśva-bhava-nāśaka viśva-rūpa",
+          "words": [
+            {
+              "form": "viśveśa",
+              "parts": [
+                "viśva",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "O lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvabhavanāśaka",
+              "parts": [
+                "viśva",
+                "bhava",
+                "nāśaka"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who ends the round of existence for all",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvarūpa",
+              "parts": [
+                "viśva",
+                "rūpa"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whose form is all",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "viśvātmaka tribhuvanaikaguṇādhikeśa",
+          "easy": "viśvātmaka tri-bhuvanaika-guṇādhi-keśa",
+          "words": [
+            {
+              "form": "viśvātmaka",
+              "parts": [
+                "viśva",
+                "ātmaka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "Self of all",
+              "confidence": "high"
+            },
+            {
+              "form": "tribhuvanaikaguṇādhikeśa",
+              "parts": [
+                "tri",
+                "bhuvana",
+                "eka",
+                "guṇa",
+                "adhika",
+                "īśa"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + e becomes ai",
+                "a + a becomes ā",
+                "a + ī becomes e"
+              ],
+              "meaning": "the one lord rich in the qualities of the three worlds",
+              "confidence": "medium",
+              "note": "The other edition ends in guṇābhiveśa. The compound is hard to divide with certainty."
+            }
+          ]
+        },
+        {
+          "printed": "he viśvanātha karuṇāmaya dīnabandho",
+          "easy": "he viśva-nātha karuṇā-maya dīna-bandho",
+          "words": [
+            {
+              "form": "he",
+              "parts": [
+                "he"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvanātha",
+              "parts": [
+                "viśva",
+                "nātha"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lord of all",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāmaya",
+              "parts": [
+                "karuṇā",
+                "maya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "full of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "dīnabandho",
+              "parts": [
+                "dīna",
+                "bandho"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "friend of the poor",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "he viśvabandhukaruṇāmaya dīnabandho",
+              "source": "Bṛhat Stotra Ratnākara, 1912",
+              "note": "\"friend of all, full of compassion\""
+            }
+          ]
+        },
+        {
+          "printed": "saṃsāraduḥkhagahanājjagadīśa rakṣa",
+          "easy": "saṃsāra-duḥkha-gahanāj-jagadīśa rakṣa",
+          "words": [
+            {
+              "form": "saṃsāraduḥkhagahanāt",
+              "parts": [
+                "saṃsāra",
+                "duḥkha",
+                "gahanāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "from the thicket of the pain of rebirth",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśa",
+              "parts": [
+                "jagat",
+                "īśa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "O lord of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣa",
+              "parts": [
+                "rakṣa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O lord of all, who ends the round of existence for all, whose form is all, Self of all, the one lord rich in the qualities of the three worlds, O lord of all, full of compassion, friend of the poor: protect me from the thicket of the pain of rebirth, O lord of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-namavali-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "gaurīvilāsabhavanāya maheśvarāya",
+          "easy": "gaurī-vilāsa-bhavanāya mahe-śvarāya",
+          "words": [
+            {
+              "form": "gaurīvilāsabhavanāya",
+              "parts": [
+                "gaurī",
+                "vilāsa",
+                "bhavanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the home of Gaurī's play",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvarāya",
+              "parts": [
+                "mahā",
+                "īśvarāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "to the great lord",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pañcānanāya śaraṇāgatakalpakāya",
+          "easy": "pañcā-nanāya śara-ṇāgata-kalpakāya",
+          "words": [
+            {
+              "form": "pañcānanāya",
+              "parts": [
+                "pañca",
+                "ānanāya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "with five faces",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇāgatakalpakāya",
+              "parts": [
+                "śaraṇa",
+                "āgata",
+                "kalpakāya"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the wishing tree of those who come for shelter",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śarvāya sarvajagatāmadhipāya tasmai",
+          "easy": "śarvāya sarva-jagatā-madhipāya tasmai",
+          "words": [
+            {
+              "form": "śarvāya",
+              "parts": [
+                "śarvāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to Śarva",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvajagatām",
+              "parts": [
+                "sarva",
+                "jagatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of all the worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "adhipāya",
+              "parts": [
+                "adhipāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the overlord",
+              "confidence": "high"
+            },
+            {
+              "form": "tasmai",
+              "parts": [
+                "tasmai"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to him",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāridryaduḥkhadahanāya namaḥ śivāya",
+          "easy": "dāridrya-duḥkha-dahanāya namaḥ śivāya",
+          "words": [
+            {
+              "form": "dāridryaduḥkhadahanāya",
+              "parts": [
+                "dāridrya",
+                "duḥkha",
+                "dahanāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him who burns the pain of poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śivāya",
+              "parts": [
+                "śivāya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To the home of Gaurī's play, the great lord with five faces, the wishing tree of those who come for shelter, to Śarva, the overlord of all the worlds, to him who burns the pain of poverty, to Śiva, a bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -64,6 +64,12 @@ This step needs someone who knows Sanskrit, or Claude, and can wait until after 
 
 For a whole chapter, write a short draft instead and let [draft-passage.ts](../tools/draft-passage.ts) build the file. The draft lists each line, then its words with their parts and a short meaning. The format is explained at the top of that tool, and [padma-purana-6-40.txt](../content/drafts/padma-purana-6-40.txt) is a full example. It refuses a division that does not join back into the printed line. The file it makes replaces the drafted one, so keep the same verse ids.
 
+## Keeping the app quick to open
+
+Every text is part of what the app downloads first. The divided words and the meanings are most of its size, so a text with `"wordsLate": true` in its `text.json` opens without them, and they are fetched as soon as the first page is drawn (`tools/late-words.ts` and `app/lib/late-words.ts`). Set it for every new text, unless its names are numbered.
+
+Code that reads `line.words` or `verse.meaning` in a page is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `loadWords()`.
+
 ## Correcting a text
 
 Before the text is merged, edit your file in `texts/`. If you have already corrected the drafted files by hand, the job leaves them alone.

@@ -1,0 +1,2983 @@
+{
+  "section": "hymn",
+  "title": "Śiva Tāṇḍava Stotram",
+  "verses": [
+    {
+      "id": "shiva-tandava-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "jaṭāṭavīgalajjalapravāhapāvitasthale",
+          "easy": "jaṭā-ṭavī-galaj-jala-pravāha-pāvita-sthale",
+          "words": [
+            {
+              "form": "jaṭāṭavīgalajjalapravāhapāvitasthale",
+              "parts": [
+                "jaṭā",
+                "aṭavī",
+                "galat",
+                "jala",
+                "pravāha",
+                "pāvita",
+                "sthale"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā",
+                "t before j becomes j"
+              ],
+              "meaning": "on the place made pure by the stream of water flowing from the forest of his hair",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gale’valambya lambitāṃ bhujaṅgatuṅgamālikām",
+          "easy": "gale-’valambya lambitāṃ bhujaṅga-tuṅga-mālikām",
+          "words": [
+            {
+              "form": "gale",
+              "parts": [
+                "gale"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "on his neck",
+              "confidence": "high"
+            },
+            {
+              "form": "avalambya",
+              "parts": [
+                "avalambya"
+              ],
+              "at": [
+                0
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "having hung",
+              "confidence": "high"
+            },
+            {
+              "form": "lambitām",
+              "parts": [
+                "lambitām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "hanging down",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujaṅgatuṅgamālikām",
+              "parts": [
+                "bhujaṅga",
+                "tuṅga",
+                "mālikām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "a garland of tall snakes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ḍamaḍḍamaḍḍamaḍḍamanninādavaḍḍamarvayam",
+          "easy": "ḍamaḍ-ḍamaḍ-ḍamaḍ-ḍaman-nināda-vaḍ-ḍamarvayam",
+          "words": [
+            {
+              "form": "ḍamaḍḍamaḍḍamaḍḍamanninādavaḍḍamarvayam",
+              "parts": [
+                "ḍamat",
+                "ḍamat",
+                "ḍamat",
+                "ḍamat",
+                "nināda",
+                "vat",
+                "ḍamarvayam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before ḍ becomes ḍ",
+                "t before ḍ becomes ḍ",
+                "t before ḍ becomes ḍ",
+                "t before n becomes n",
+                "t before ḍ becomes ḍ"
+              ],
+              "meaning": "with his drum that sounds ḍamaḍ ḍamaḍ",
+              "confidence": "low",
+              "note": "The first part copies the sound of the drum. The last part, ḍamarvayam, is usually taken as \"with this drum\" (ḍamaru + ayam), but the grammar is loose."
+            }
+          ]
+        },
+        {
+          "printed": "cakāra caṇḍatāṇḍavaṃ tanotu naḥ śivaḥ śivam",
+          "easy": "cakāra caṇḍa-tāṇḍavaṃ tanotu naḥ śivaḥ śivam",
+          "words": [
+            {
+              "form": "cakāra",
+              "parts": [
+                "cakāra"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "he danced",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍatāṇḍavam",
+              "parts": [
+                "caṇḍa",
+                "tāṇḍavam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the fierce Tāṇḍava",
+              "confidence": "high"
+            },
+            {
+              "form": "tanotu",
+              "parts": [
+                "tanotu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "may he spread",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "for us",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "blessing",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His neck is a place made pure by the stream of water that flows from the forest of his matted hair, and on it hangs a garland of tall snakes. His drum sounds ḍamaḍ-ḍamaḍ-ḍamaḍ as he dances the fierce Tāṇḍava. May Śiva spread blessing over us.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "jaṭākaṭāhasambhramabhramannilimpanirjharīvilolavīcivallarīvirājamānamūrdhani",
+          "easy": "jaṭā-kaṭāha-sambhrama-bhraman-nilimpa-nirjharī-vilola-vīci-vallarī-virā-jamāna-mūrdhani",
+          "words": [
+            {
+              "form": "jaṭākaṭāhasambhramabhramannilimpanirjharīvilolavīcivallarīvirājamānamūrdhani",
+              "parts": [
+                "jaṭā",
+                "kaṭāha",
+                "sambhrama",
+                "bhramat",
+                "nilimpa",
+                "nirjharī",
+                "vilola",
+                "vīci",
+                "vallarī",
+                "virājamāna",
+                "mūrdhani"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "meaning": "in him on whose head shine the creeper-like restless waves of the river of the gods, whirling in the pan of his matted hair",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhagaddhagaddhagajjvalallalāṭapaṭṭapāvake",
+          "easy": "dhagad-dhagad-dhagaj-jvalal-lalāṭa-paṭṭa-pāvake",
+          "words": [
+            {
+              "form": "dhagaddhagaddhagajjvalallalāṭapaṭṭapāvake",
+              "parts": [
+                "dhagat",
+                "dhagat",
+                "dhagat",
+                "jvalat",
+                "lalāṭa",
+                "paṭṭa",
+                "pāvake"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before dh becomes d",
+                "t before dh becomes d",
+                "t before j becomes j",
+                "t before l becomes l"
+              ],
+              "meaning": "in him on whose broad forehead fire blazes, dhagad dhagad",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kiśoracandraśekhare ratiḥ pratikṣaṇaṃ mama",
+          "easy": "kiśora-candra-śekhare ratiḥ pratikṣaṇaṃ mama",
+          "words": [
+            {
+              "form": "kiśoracandraśekhare",
+              "parts": [
+                "kiśora",
+                "candra",
+                "śekhare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in him whose crest is the young moon",
+              "confidence": "high"
+            },
+            {
+              "form": "ratiḥ",
+              "parts": [
+                "ratiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "delight",
+              "confidence": "high"
+            },
+            {
+              "form": "pratikṣaṇam",
+              "parts": [
+                "pratikṣaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "every moment",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "In the whirling pan of his matted hair the river of the gods rushes round, and her restless waves shine like creepers on his head. Fire blazes on the surface of his forehead, and the young moon is his crest. Every moment my delight is in him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "dharādharendranandinīvilāsabandhubandhurasphuraddigantasantatipramodamānamānase",
+          "easy": "dharādha-rendra-nandinī-vilāsa-bandhu-bandhura-sphurad-diganta-santati-pramo-damāna-mānase",
+          "words": [
+            {
+              "form": "dharādharendranandinīvilāsabandhubandhurasphuraddigantasantatipramodamānamānase",
+              "parts": [
+                "dharādhara",
+                "indra",
+                "nandinī",
+                "vilāsa",
+                "bandhu",
+                "bandhura",
+                "sphurat",
+                "diganta",
+                "santati",
+                "pramodamāna",
+                "mānase"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e",
+                "t before d becomes d"
+              ],
+              "meaning": "in him whose mind rejoices in the daughter of the mountain king, his lovely companion in play, and in the shining far ends of the sky",
+              "confidence": "medium",
+              "note": "The parts are clear, but how \"far ends of the sky\" joins the rest is not. We follow the plain order."
+            }
+          ]
+        },
+        {
+          "printed": "kṛpākaṭākṣadhoraṇīniruddhadurdharāpadi",
+          "easy": "kṛpā-kaṭākṣa-dhoraṇī-niruddha-durdha-rāpadi",
+          "words": [
+            {
+              "form": "kṛpākaṭākṣadhoraṇīniruddhadurdharāpadi",
+              "parts": [
+                "kṛpā",
+                "kaṭākṣa",
+                "dhoraṇī",
+                "niruddha",
+                "durdhara",
+                "āpadi"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "in him the stream of whose kind looks holds back hard troubles",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kvaciddigambare mano vinodametu vastuni",
+          "easy": "kvacid-digambare mano vinoda-metu vastuni",
+          "words": [
+            {
+              "form": "kvacit",
+              "parts": [
+                "kvacit"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in some",
+              "confidence": "high"
+            },
+            {
+              "form": "digambare",
+              "parts": [
+                "digambare"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before d becomes d",
+              "meaning": "who wears the directions as clothing",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "my mind",
+              "confidence": "high"
+            },
+            {
+              "form": "vinodam",
+              "parts": [
+                "vinodam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "etu",
+              "parts": [
+                "etu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may it reach",
+              "confidence": "high"
+            },
+            {
+              "form": "vastuni",
+              "parts": [
+                "vastuni"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "being",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kvaciccidambare mano vinodametu vastuni",
+              "source": "Wikisource, revision 418609, in brackets",
+              "note": "\"whose clothing is consciousness\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His mind rejoices in the daughter of the mountain king, his lovely companion in play, and in the shining far ends of the sky. The stream of his kind looks holds back hard troubles. May my mind find joy in that one, who wears the directions as his clothing.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "jaṭābhujaṅgapiṅgalasphuratphaṇāmaṇiprabhākadambakuṅkumadravapraliptadigvadhūmukhe",
+          "easy": "jaṭā-bhujaṅga-piṅgala-sphurat-phaṇā-maṇi-prabhā-kadamba-kuṅkuma-drava-pralipta-digvadhū-mukhe",
+          "words": [
+            {
+              "form": "jaṭābhujaṅgapiṅgalasphuratphaṇāmaṇiprabhākadambakuṅkumadravapraliptadigvadhūmukhe",
+              "parts": [
+                "jaṭā",
+                "bhujaṅga",
+                "piṅgala",
+                "sphurat",
+                "phaṇā",
+                "maṇi",
+                "prabhā",
+                "kadamba",
+                "kuṅkuma",
+                "drava",
+                "pralipta",
+                "dik",
+                "vadhū",
+                "mukhe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "k before v becomes g"
+              ],
+              "meaning": "in him by whom the faces of the brides of the directions are smeared with liquid saffron, the mass of red-brown light from the jewels in the hoods of the snakes in his hair",
+              "confidence": "medium",
+              "note": "Kadamba can mean \"mass\" or the kadamba flower."
+            }
+          ]
+        },
+        {
+          "printed": "madāndhasindhurasphurattvaguttarīyamedure",
+          "easy": "madāndha-sindhura-sphurattva-guttarīya-medure",
+          "words": [
+            {
+              "form": "madāndhasindhurasphurattvaguttarīyamedure",
+              "parts": [
+                "mada",
+                "andha",
+                "sindhura",
+                "sphurat",
+                "tvak",
+                "uttarīya",
+                "medure"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "k before u becomes g"
+              ],
+              "meaning": "in him who is dense with an upper garment of the quivering skin of a rutting elephant",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "madāndhasindhurāsuratvaguttarīyamedure",
+              "source": "Wikisource, revision 418608",
+              "note": "\"the skin of the elephant demon\""
+            }
+          ]
+        },
+        {
+          "printed": "mano vinodamadbhutaṃ bibhartu bhūtabhartari",
+          "easy": "mano vinoda-madbhutaṃ bibhartu bhūta-bhartari",
+          "words": [
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "my mind",
+              "confidence": "high"
+            },
+            {
+              "form": "vinodam",
+              "parts": [
+                "vinodam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "adbhutam",
+              "parts": [
+                "adbhutam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "wonderful",
+              "confidence": "high"
+            },
+            {
+              "form": "bibhartu",
+              "parts": [
+                "bibhartu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "may it hold",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtabhartari",
+              "parts": [
+                "bhūta",
+                "bhartari"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the lord of beings",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The mass of red-brown light from the jewels in the hoods of the snakes in his hair smears the faces of the brides of the directions like liquid saffron. He is dense with an upper garment made from the quivering skin of a rutting elephant. May my mind find wonderful joy in the lord of beings.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "sahasralocanaprabhṛtyaśeṣalekhaśekharaprasūnadhūlidhoraṇīvidhūsarāṅghripīṭhabhūḥ",
+          "easy": "sahasra-locana-prabhṛ-tyaśeṣa-lekha-śekhara-prasūna-dhūli-dhoraṇī-vidhūsa-rāṅghri-pīṭhabhūḥ",
+          "words": [
+            {
+              "form": "sahasralocanaprabhṛtyaśeṣalekhaśekharaprasūnadhūlidhoraṇīvidhūsarāṅghripīṭhabhūḥ",
+              "parts": [
+                "sahasra",
+                "locana",
+                "prabhṛti",
+                "aśeṣa",
+                "lekha",
+                "śekhara",
+                "prasūna",
+                "dhūli",
+                "dhoraṇī",
+                "vidhūsara",
+                "aṅghri",
+                "pīṭha",
+                "bhūḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya",
+                "a + a becomes ā"
+              ],
+              "meaning": "one whose footstool is grey with streams of pollen from the flowers on the crowns of Indra and all the gods",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhujaṅgarājamālayā nibaddhajāṭajūṭakaḥ",
+          "easy": "bhujaṅga-rāja-mālayā nibaddha-jāṭa-jūṭakaḥ",
+          "words": [
+            {
+              "form": "bhujaṅgarājamālayā",
+              "parts": [
+                "bhujaṅga",
+                "rāja",
+                "mālayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with a garland of the king of snakes",
+              "confidence": "high"
+            },
+            {
+              "form": "nibaddhajāṭajūṭakaḥ",
+              "parts": [
+                "nibaddha",
+                "jāṭa",
+                "jūṭakaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one whose matted hair is bound",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śriyai cirāya jāyatāṃ cakorabandhuśekharaḥ",
+          "easy": "śriyai cirāya jāyatāṃ cakora-bandhu-śekharaḥ",
+          "words": [
+            {
+              "form": "śriyai",
+              "parts": [
+                "śriyai"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for good fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "cirāya",
+              "parts": [
+                "cirāya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "for a long time",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyatām",
+              "parts": [
+                "jāyatām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he be",
+              "confidence": "high"
+            },
+            {
+              "form": "cakorabandhuśekharaḥ",
+              "parts": [
+                "cakora",
+                "bandhu",
+                "śekharaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "one whose crest is the moon, friend of the cakora bird",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śriye cirāya jāyatāṃ cakorabandhuśekharaḥ",
+              "source": "Wikisource, revision 418608",
+              "note": "The same meaning, with the other form of \"for good fortune\"."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His footstool is grey with the streams of pollen from the flowers on the crowns of all the gods, beginning with thousand-eyed Indra. His matted hair is bound with a garland of the king of snakes. May he whose crest is the moon, the friend of the cakora bird, bring lasting good fortune.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "lalāṭacatvarajvaladdhanañjayasphuliṅgabhānipītapañcasāyakaṃ namannilimpanāyakam",
+          "easy": "lalāṭa-catvara-jvalad-dhanañjaya-sphuliṅga-bhā-nipīta-pañca-sāyakaṃ naman-nilimpa-nāyakam",
+          "words": [
+            {
+              "form": "lalāṭacatvarajvaladdhanañjayasphuliṅgabhānipītapañcasāyakam",
+              "parts": [
+                "lalāṭa",
+                "catvara",
+                "jvalat",
+                "dhanañjaya",
+                "sphuliṅga",
+                "bhā",
+                "nipīta",
+                "pañca",
+                "sāyakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before dh becomes d"
+              ],
+              "meaning": "who with the light of a spark of the fire blazing in the court of his forehead drank up the god of five arrows",
+              "confidence": "high"
+            },
+            {
+              "form": "namannilimpanāyakam",
+              "parts": [
+                "namat",
+                "nilimpa",
+                "nāyakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before n becomes n"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "to whom the lord of the gods bows",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sudhāmayūkhalekhayā virājamānaśekharam",
+          "easy": "sudhā-mayūkha-lekhayā virā-jamāna-śekharam",
+          "words": [
+            {
+              "form": "sudhāmayūkhalekhayā",
+              "parts": [
+                "sudhā",
+                "mayūkha",
+                "lekhayā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with a streak of the nectar-rayed moon",
+              "confidence": "high"
+            },
+            {
+              "form": "virājamānaśekharam",
+              "parts": [
+                "virājamāna",
+                "śekharam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose crest shines",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahākapālisampade śirojaṭālamastu naḥ",
+          "easy": "mahā-kapāli-sampade śiro-jaṭāla-mastu naḥ",
+          "words": [
+            {
+              "form": "mahākapālisampade",
+              "parts": [
+                "mahā",
+                "kapāli",
+                "sampade"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for the prosperity of the great skull-bearer",
+              "confidence": "medium",
+              "note": "The common wording is hard to construe. We give its general sense."
+            },
+            {
+              "form": "śirojaṭālam",
+              "parts": [
+                "śiras",
+                "jaṭālam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "as before j becomes o"
+              ],
+              "meaning": "whose head has matted hair",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may it be",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "ours",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "mahaḥ kapāli sampade sarijjaṭālamastu naḥ",
+              "source": "Wikisource, revision 418608",
+              "note": "\"May the light that bears a skull and has the river in its hair be for our prosperity.\" This is easier grammar."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "With a spark of the fire that blazes in the court of his forehead he drank up the god of five arrows. The lord of the gods bows to him. His crest shines with a streak of the nectar-rayed moon. May the great skull-bearer with matted hair on his head be our prosperity.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake",
+          "easy": "karāla-bhāla-paṭṭikā-dhagad-dhagad-dhagaj-jvalad-dhanañjayā-hutīkṛta-pracaṇḍa-pañca-sāyake",
+          "words": [
+            {
+              "form": "karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake",
+              "parts": [
+                "karāla",
+                "bhāla",
+                "paṭṭikā",
+                "dhagat",
+                "dhagat",
+                "dhagat",
+                "jvalat",
+                "dhanañjaya",
+                "āhutīkṛta",
+                "pracaṇḍa",
+                "pañca",
+                "sāyake"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before dh becomes d",
+                "t before dh becomes d",
+                "t before j becomes j",
+                "t before dh becomes d",
+                "a + ā becomes ā"
+              ],
+              "meaning": "in him who offered the fierce god of five arrows into the fire blazing dhagad dhagad on the surface of his terrible forehead",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dharādharendranandinīkucāgracitrapatrakaprakalpanaikaśilpini trilocane ratirmama",
+          "easy": "dharādha-rendra-nandinī-kucāgra-citra-patraka-prakalpanai-kaśilpini tri-locane ratir-mama",
+          "words": [
+            {
+              "form": "dharādharendranandinīkucāgracitrapatrakaprakalpanaikaśilpini",
+              "parts": [
+                "dharādhara",
+                "indra",
+                "nandinī",
+                "kuca",
+                "agra",
+                "citra",
+                "patraka",
+                "prakalpana",
+                "eka",
+                "śilpini"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e",
+                "a + a becomes ā",
+                "a + e becomes ai"
+              ],
+              "meaning": "in him who is the one artist for painting patterns on the tips of the breasts of the daughter of the mountain king",
+              "confidence": "high"
+            },
+            {
+              "form": "trilocane",
+              "parts": [
+                "tri",
+                "locane"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in the three-eyed one",
+              "confidence": "high"
+            },
+            {
+              "form": "ratiḥ",
+              "parts": [
+                "ratiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "delight",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "my",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Into the fire that blazes dhagad-dhagad on the surface of his terrible forehead he offered the fierce god of five arrows. He is the one artist who paints patterns on the breasts of the daughter of the mountain king. My delight is in the three-eyed one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "navīnameghamaṇḍalīniruddhadurdharasphuratkuhūniśīthinītamaḥprabandhabaddhakandharaḥ",
+          "easy": "navīna-megha-maṇḍalī-niruddha-durdhara-sphurat-kuhū-niśīthinī-tamaḥ-prabandha-baddha-kandharaḥ",
+          "words": [
+            {
+              "form": "navīnameghamaṇḍalīniruddhadurdharasphuratkuhūniśīthinītamaḥprabandhabaddhakandharaḥ",
+              "parts": [
+                "navīna",
+                "megha",
+                "maṇḍalī",
+                "niruddha",
+                "durdhara",
+                "sphurat",
+                "kuhū",
+                "niśīthinī",
+                "tamaḥ",
+                "prabandha",
+                "baddha",
+                "kandharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one whose throat is bound with a mass of darkness of a new-moon night, unbearable, closed in by a ring of new clouds",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nilimpanirjharīdharastanotu kṛttisindhuraḥ",
+          "easy": "nilimpa-nirjharī-dharas-tanotu kṛtti-sindhuraḥ",
+          "words": [
+            {
+              "form": "nilimpanirjharīdharaḥ",
+              "parts": [
+                "nilimpa",
+                "nirjharī",
+                "dharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the bearer of the river of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "tanotu",
+              "parts": [
+                "tanotu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "may he spread",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛttisindhuraḥ",
+              "parts": [
+                "kṛtti",
+                "sindhuraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who wears an elephant's skin",
+              "confidence": "medium",
+              "note": "The parts mean \"skin\" and \"elephant\". The usual order would be the other way round."
+            }
+          ]
+        },
+        {
+          "printed": "kalānidhānabandhuraḥ śriyaṃ jagaddhurandharaḥ",
+          "easy": "kalā-nidhāna-bandhuraḥ śriyaṃ jagad-dhurandharaḥ",
+          "words": [
+            {
+              "form": "kalānidhānabandhuraḥ",
+              "parts": [
+                "kalā",
+                "nidhāna",
+                "bandhuraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "lovely with the moon, the store of parts",
+              "confidence": "high"
+            },
+            {
+              "form": "śriyam",
+              "parts": [
+                "śriyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "good fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "jagaddhurandharaḥ",
+              "parts": [
+                "jagat",
+                "dhurandharaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before dh becomes d"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the bearer of the world's burden",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His throat is bound with darkness like a new-moon midnight that a ring of fresh clouds has closed in. He bears the river of the gods and wears an elephant's skin. He is lovely with the store of the moon's parts and carries the burden of the world. May he spread good fortune.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "praphullanīlapaṅkajaprapañcakālimaprabhāvalambikaṇṭhakandalīruciprabaddhakandharam",
+          "easy": "praphulla-nīla-paṅkaja-prapañca-kālima-prabhā-valambi-kaṇṭha-kandalī-ruci-prabaddha-kandharam",
+          "words": [
+            {
+              "form": "praphullanīlapaṅkajaprapañcakālimaprabhāvalambikaṇṭhakandalīruciprabaddhakandharam",
+              "parts": [
+                "praphulla",
+                "nīla",
+                "paṅkaja",
+                "prapañca",
+                "kālima",
+                "prabhā",
+                "avalambi",
+                "kaṇṭha",
+                "kandalī",
+                "ruci",
+                "prabaddha",
+                "kandharam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "whose neck is bound with a splendour, resting on the stem of his throat, like the dark light of a cluster of open blue lotuses",
+              "confidence": "medium",
+              "note": "The parts are clear. How they depend on each other can be read in more than one way."
+            }
+          ]
+        },
+        {
+          "printed": "smaracchidaṃ puracchidaṃ bhavacchidaṃ makhacchidam",
+          "easy": "smarac-chidaṃ purac-chidaṃ bhavac-chidaṃ makhac-chidam",
+          "words": [
+            {
+              "form": "smaracchidam",
+              "parts": [
+                "smara",
+                "chidam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "who cut down Smara, the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "puracchidam",
+              "parts": [
+                "pura",
+                "chidam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who cut down the three cities",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavacchidam",
+              "parts": [
+                "bhava",
+                "chidam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "who cuts off becoming",
+              "confidence": "high"
+            },
+            {
+              "form": "makhacchidam",
+              "parts": [
+                "makha",
+                "chidam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "who cut down Dakṣa's sacrifice",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gajacchidāndhakacchidaṃ tamantakacchidaṃ bhaje",
+          "easy": "gajacchi-dāndhakac-chidaṃ tamantakac-chidaṃ bhaje",
+          "words": [
+            {
+              "form": "gajacchidāndhakacchidam",
+              "parts": [
+                "gaja",
+                "chida",
+                "andhaka",
+                "chidam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch",
+                "a + a becomes ā",
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "who cut down the elephant demon and Andhaka",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "antakacchidam",
+              "parts": [
+                "antaka",
+                "chidam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "who cuts off Death, the ender",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "I worship",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His neck is bound with a splendour like the dark light of a wide-open cluster of blue lotuses, resting on the stem of his throat. He cut down Smara, he cut down the cities, he cuts off becoming, he cut down the sacrifice, he cut down the elephant and Andhaka, he cuts off even the ender. I worship him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "akharvasarvamaṅgalākalākadambamañjarīrasapravāhamādhurīvijṛmbhaṇāmadhuvratam",
+          "easy": "akharva-sarva-maṅgalā-kalā-kadamba-mañjarī-rasa-pravāha-mādhurī-vijṛmbhaṇā-madhu-vratam",
+          "words": [
+            {
+              "form": "akharvasarvamaṅgalākalākadambamañjarīrasapravāhamādhurīvijṛmbhaṇāmadhuvratam",
+              "parts": [
+                "akharva",
+                "sarvamaṅgalā",
+                "kalā",
+                "kadamba",
+                "mañjarī",
+                "rasa",
+                "pravāha",
+                "mādhurī",
+                "vijṛmbhaṇā",
+                "madhu",
+                "vratam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who is a bee at the spreading sweetness of the stream of juice from the clusters of blossoms, the arts of the great all-auspicious goddess",
+              "confidence": "medium",
+              "note": "Sarvamaṅgalā is taken here as a name of Pārvatī.",
+              "alternatives": [
+                "Not a name, but \"all blessings\": the arts that are full of every blessing."
+              ]
+            }
+          ]
+        },
+        {
+          "printed": "smarāntakaṃ purāntakaṃ bhavāntakaṃ makhāntakam",
+          "easy": "smarāntakaṃ purāntakaṃ bhavāntakaṃ makhāntakam",
+          "words": [
+            {
+              "form": "smarāntakam",
+              "parts": [
+                "smara",
+                "antakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the ender of Smara",
+              "confidence": "high"
+            },
+            {
+              "form": "purāntakam",
+              "parts": [
+                "pura",
+                "antakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the ender of the three cities",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavāntakam",
+              "parts": [
+                "bhava",
+                "antakam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "the ender of becoming",
+              "confidence": "high"
+            },
+            {
+              "form": "makhāntakam",
+              "parts": [
+                "makha",
+                "antakam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the ender of the sacrifice",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gajāntakāndhakāntakaṃ tamantakāntakaṃ bhaje",
+          "easy": "gajānta-kāndha-kāntakaṃ tamanta-kāntakaṃ bhaje",
+          "words": [
+            {
+              "form": "gajāntakāndhakāntakam",
+              "parts": [
+                "gaja",
+                "antaka",
+                "andhaka",
+                "antakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "the ender of the elephant demon and of Andhaka",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "antakāntakam",
+              "parts": [
+                "antaka",
+                "antakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the ender of the ender",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaje",
+              "parts": [
+                "bhaje"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "I worship",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is a bee that sips the sweet stream of juice from the blossom clusters of the arts of the ever-auspicious goddess. He is the ender of Smara, of the cities, of becoming, of the sacrifice, of the elephant and Andhaka, and of the ender himself. I worship him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "jayatvadabhravibhramabhramadbhujaṅgamaśvasadvinirgamatkramasphuratkarālabhālahavyavāṭ",
+          "easy": "jaya-tvadabhra-vibhrama-bhramad-bhujaṅgama-śvasad-vinirgamat-krama-sphurat-karāla-bhāla-havyavāṭ",
+          "words": [
+            {
+              "form": "jayatu",
+              "parts": [
+                "jayatu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "victory be to him",
+              "confidence": "high"
+            },
+            {
+              "form": "adabhravibhramabhramadbhujaṅgamaśvasadvinirgamatkramasphuratkarālabhālahavyavāṭ",
+              "parts": [
+                "adabhra",
+                "vibhrama",
+                "bhramat",
+                "bhujaṅgama",
+                "śvasat",
+                "vinirgamat",
+                "krama",
+                "sphurat",
+                "karāla",
+                "bhāla",
+                "havyavāṭ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before bh becomes d",
+                "t before v becomes d"
+              ],
+              "join": "u + a becomes va",
+              "meaning": "one whose fearful forehead-fire flares step by step with the breath that comes from the snakes whirling in his great turns",
+              "confidence": "medium",
+              "note": "The first word can be divided as jayatu + adabhra. The middle parts hang together loosely, and we give the general sense."
+            }
+          ]
+        },
+        {
+          "printed": "dhimiddhimiddhimiddhvananmṛdaṅgatuṅgamaṅgaladhvanikramapravartitapracaṇḍatāṇḍavaḥ śivaḥ",
+          "easy": "dhimid-dhimid-dhimid-dhvanan-mṛdaṅga-tuṅga-maṅgala-dhvani-krama-pravartita-pracaṇḍa-tāṇḍavaḥ śivaḥ",
+          "words": [
+            {
+              "form": "dhimiddhimiddhimiddhvananmṛdaṅgatuṅgamaṅgaladhvanikramapravartitapracaṇḍatāṇḍavaḥ",
+              "parts": [
+                "dhimit",
+                "dhimit",
+                "dhimit",
+                "dhvanat",
+                "mṛdaṅga",
+                "tuṅga",
+                "maṅgala",
+                "dhvani",
+                "krama",
+                "pravartita",
+                "pracaṇḍa",
+                "tāṇḍavaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before dh becomes d",
+                "t before dh becomes d",
+                "t before dh becomes d",
+                "t before m becomes n"
+              ],
+              "meaning": "one whose fierce Tāṇḍava is set going by the rising beats of the deep, blessed sound of the drum ringing dhimid dhimid",
+              "confidence": "high"
+            },
+            {
+              "form": "śivaḥ",
+              "parts": [
+                "śivaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The fearful fire of his forehead flares with the breath of the snakes that whirl in his quick turns. His fierce Tāṇḍava follows the rising beat of the deep, blessed sound of the drum: dhimid, dhimid, dhimid. Victory to Śiva!",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "dṛṣadvicitratalpayorbhujaṅgamauktikasrajoḥ",
+          "easy": "dṛṣad-vicitra-talpayor-bhujaṅga-mauktika-srajoḥ",
+          "words": [
+            {
+              "form": "dṛṣadvicitratalpayoḥ",
+              "parts": [
+                "dṛṣad",
+                "vicitra",
+                "talpayoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "between a stone and a fine bed",
+              "confidence": "high"
+            },
+            {
+              "form": "bhujaṅgamauktikasrajoḥ",
+              "parts": [
+                "bhujaṅga",
+                "mauktika",
+                "srajoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "between a snake and a string of pearls",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "gariṣṭharatnaloṣṭhayoḥ suhṛdvipakṣapakṣayoḥ",
+          "easy": "gariṣṭha-ratna-loṣṭhayoḥ suhṛd-vipakṣa-pakṣayoḥ",
+          "words": [
+            {
+              "form": "gariṣṭharatnaloṣṭhayoḥ",
+              "parts": [
+                "gariṣṭha",
+                "ratna",
+                "loṣṭhayoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "between a most precious gem and a lump of clay",
+              "confidence": "high"
+            },
+            {
+              "form": "suhṛdvipakṣapakṣayoḥ",
+              "parts": [
+                "suhṛt",
+                "vipakṣa",
+                "pakṣayoḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "t before v becomes d"
+              ],
+              "meaning": "between the side of a friend and of an enemy",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tṛṇāravindacakṣuṣoḥ prajāmahīmahendrayoḥ",
+          "easy": "tṛṇā-ravinda-cakṣuṣoḥ prajā-mahī-mahendrayoḥ",
+          "words": [
+            {
+              "form": "tṛṇāravindacakṣuṣoḥ",
+              "parts": [
+                "tṛṇa",
+                "aravinda",
+                "cakṣuṣoḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "between a blade of grass and a lotus-eyed woman",
+              "confidence": "high"
+            },
+            {
+              "form": "prajāmahīmahendrayoḥ",
+              "parts": [
+                "prajā",
+                "mahī",
+                "mahendrayoḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "between the common people and the great lord of the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "samapravṛttikaḥ kadā sadāśivaṃ bhajāmyaham",
+          "easy": "sama-pravṛttikaḥ kadā sadāśivaṃ bhajā-myaham",
+          "words": [
+            {
+              "form": "samapravṛttikaḥ",
+              "parts": [
+                "sama",
+                "pravṛttikaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "one who acts alike",
+              "confidence": "high"
+            },
+            {
+              "form": "kadā",
+              "parts": [
+                "kadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "when",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivam",
+              "parts": [
+                "sadāśivam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the eternal Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "bhajāmi",
+              "parts": [
+                "bhajāmi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "shall I worship",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A bare stone or a fine bed, a snake or a string of pearls, a priceless gem or a lump of clay, a friend or an enemy, a blade of grass or a lotus-eyed beauty, the common people or the emperor of the earth: when shall I treat them all alike and worship the eternal Śiva?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "kadā nilimpanirjharīnikuñjakoṭare vasan",
+          "easy": "kadā nilimpa-nirjharī-nikuñja-koṭare vasan",
+          "words": [
+            {
+              "form": "kadā",
+              "parts": [
+                "kadā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "when",
+              "confidence": "high"
+            },
+            {
+              "form": "nilimpanirjharīnikuñjakoṭare",
+              "parts": [
+                "nilimpa",
+                "nirjharī",
+                "nikuñja",
+                "koṭare"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in a hollow in a thicket by the river of the gods",
+              "confidence": "high"
+            },
+            {
+              "form": "vasan",
+              "parts": [
+                "vasan"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "living",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vimuktadurmatiḥ sadā śiraḥsthamañjaliṃ vahan",
+          "easy": "vimukta-durmatiḥ sadā śiraḥstha-mañjaliṃ vahan",
+          "words": [
+            {
+              "form": "vimuktadurmatiḥ",
+              "parts": [
+                "vimukta",
+                "durmatiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "free of bad thoughts",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "śiraḥstham",
+              "parts": [
+                "śiraḥ",
+                "stham"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "placed on the head",
+              "confidence": "high"
+            },
+            {
+              "form": "añjalim",
+              "parts": [
+                "añjalim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "joined hands",
+              "confidence": "high"
+            },
+            {
+              "form": "vahan",
+              "parts": [
+                "vahan"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "bearing",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vimuktalolalocano lalāmabhālalagnakaḥ",
+          "easy": "vimukta-lola-locano lalāma-bhāla-lagnakaḥ",
+          "words": [
+            {
+              "form": "vimuktalolalocanaḥ",
+              "parts": [
+                "vimukta",
+                "lola",
+                "locanaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose eyes are free of restlessness",
+              "confidence": "high"
+            },
+            {
+              "form": "lalāmabhālalagnakaḥ",
+              "parts": [
+                "lalāma",
+                "bhāla",
+                "lagnakaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before l becomes o",
+              "meaning": "fixed on the one with the beautiful forehead",
+              "confidence": "medium",
+              "note": "Others explain the mark on the forehead, or the forehead of the goddess."
+            }
+          ],
+          "variants": [
+            {
+              "reading": "vimuktalolalocanālalāmabhālalagnakaṃ",
+              "source": "Wikisource, revision 418608",
+              "note": "One compound, with \"restless-eyed women\" in it. The sense is not clear to us."
+            }
+          ]
+        },
+        {
+          "printed": "śiveti mantramuccarankadā sukhī bhavāmyaham",
+          "easy": "śiveti mantra-muccaran-kadā sukhī bhavā-myaham",
+          "words": [
+            {
+              "form": "śiveti",
+              "parts": [
+                "śiva",
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "\"Śiva\", thus",
+              "confidence": "high"
+            },
+            {
+              "form": "mantram",
+              "parts": [
+                "mantram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the mantra",
+              "confidence": "high"
+            },
+            {
+              "form": "uccaran",
+              "parts": [
+                "uccaran"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "saying",
+              "confidence": "high"
+            },
+            {
+              "form": "kadā",
+              "parts": [
+                "kadā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "when",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhī",
+              "parts": [
+                "sukhī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavāmi",
+              "parts": [
+                "bhavāmi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "shall I be",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "When shall I live in a hollow in a thicket by the river of the gods, free of bad thoughts, always holding my joined hands on my head? When shall I be happy, saying the mantra \"Śiva\", my eyes free of restlessness, my mind fixed on the one with the beautiful forehead?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "nilimpanāthanāgarīkadambamaulimallikānigumphanirbharakṣaranmadhūṣṇikāmanoharaḥ",
+          "easy": "nilimpa-nātha-nāgarī-kadamba-mauli-mallikā-nigumpha-nirbhara-kṣaranma-dhūṣṇikā-manoharaḥ",
+          "words": [
+            {
+              "form": "nilimpanāthanāgarīkadambamaulimallikānigumphanirbharakṣaranmadhūṣṇikāmanoharaḥ",
+              "parts": [
+                "nilimpa",
+                "nātha",
+                "nāgarī",
+                "kadamba",
+                "mauli",
+                "mallikā",
+                "nigumpha",
+                "nirbhara",
+                "kṣarat",
+                "madhu",
+                "uṣṇikā",
+                "manoharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before m becomes n",
+                "u + u becomes ū"
+              ],
+              "meaning": "charming with the warm honey dripping from the thick garlands of jasmine on the heads of the crowd of heavenly women",
+              "confidence": "medium",
+              "note": "Both saved copies have a misprint in this compound (maula, mola). We read mauli, \"head\"."
+            }
+          ]
+        },
+        {
+          "printed": "tanotu no manomudaṃ vinodinīmaharniśam",
+          "easy": "tanotu no mano-mudaṃ vinodinī-maharniśam",
+          "words": [
+            {
+              "form": "tanotu",
+              "parts": [
+                "tanotu"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "may it spread",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": [
+                "naḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "our",
+              "confidence": "high"
+            },
+            {
+              "form": "manomudam",
+              "parts": [
+                "manas",
+                "mudam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "as before m becomes o"
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "joy of mind",
+              "confidence": "high"
+            },
+            {
+              "form": "vinodinīm",
+              "parts": [
+                "vinodinīm"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "delighting",
+              "confidence": "high"
+            },
+            {
+              "form": "aharniśam",
+              "parts": [
+                "aharniśam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "day and night",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paraśriyaḥ paraṃ padaṃ tadaṅgajatviṣāṃ cayaḥ",
+          "easy": "para-śriyaḥ paraṃ padaṃ tadaṅga-jatviṣāṃ cayaḥ",
+          "words": [
+            {
+              "form": "paraśriyaḥ",
+              "parts": [
+                "para",
+                "śriyaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the highest beauty",
+              "confidence": "medium",
+              "note": "The word can be a genitive, \"of the highest beauty\". The other copy has pariśrayam, \"shelter\"."
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "padam",
+              "parts": [
+                "padam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "place",
+              "confidence": "high"
+            },
+            {
+              "form": "tadaṅgajatviṣām",
+              "parts": [
+                "tat",
+                "aṅga",
+                "ja",
+                "tviṣām"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "t before a becomes d"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "of the lights born from his limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "cayaḥ",
+              "parts": [
+                "cayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "the mass",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "pariśrayaṃ paraṃ padaṃ tadaṅgajatviṣāṃ cayaḥ",
+              "source": "Wikisource, revision 418609",
+              "note": "\"the shelter, the highest place\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It charms with the warm honey that drips from the thickly strung jasmine on the heads of the women of heaven. May that glow of light from his limbs, the highest place of the highest beauty, spread joy in our minds day and night.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-15",
+      "section": "hymn",
+      "number": 15,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "pracaṇḍavāḍavānalaprabhāśubhapracāraṇī",
+          "easy": "pracaṇḍa-vāḍa-vānala-prabhā-śubha-pracāraṇī",
+          "words": [
+            {
+              "form": "pracaṇḍavāḍavānalaprabhāśubhapracāraṇī",
+              "parts": [
+                "pracaṇḍa",
+                "vāḍava",
+                "anala",
+                "prabhā",
+                "śubha",
+                "pracāraṇī"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "moving bright with the light of the fierce fire under the sea",
+              "confidence": "medium",
+              "note": "This verse is not in every copy, and its grammar is loose. We give its general sense."
+            }
+          ]
+        },
+        {
+          "printed": "mahāṣṭasiddhikāminījanāvahūtajalpanā",
+          "easy": "mahāṣṭa-siddhi-kāminī-janā-vahūta-jalpanā",
+          "words": [
+            {
+              "form": "mahāṣṭasiddhikāminījanāvahūtajalpanā",
+              "parts": [
+                "mahā",
+                "aṣṭa",
+                "siddhi",
+                "kāminī",
+                "jana",
+                "avahūta",
+                "jalpanā"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose words are called up by the women who are the eight great powers",
+              "confidence": "medium",
+              "note": "This verse is not in every copy, and its grammar is loose. We give its general sense."
+            }
+          ]
+        },
+        {
+          "printed": "vimuktavāmalocanāvivāhakālikadhvaniḥ",
+          "easy": "vimukta-vāma-locanā-vivāha-kālika-dhvaniḥ",
+          "words": [
+            {
+              "form": "vimuktavāmalocanāvivāhakālikadhvaniḥ",
+              "parts": [
+                "vimukta",
+                "vāma",
+                "locanā",
+                "vivāha",
+                "kālika",
+                "dhvaniḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the sound at the time of the wedding of the lovely-eyed goddess",
+              "confidence": "medium",
+              "note": "This verse is not in every copy, and its grammar is loose. We give its general sense."
+            }
+          ]
+        },
+        {
+          "printed": "śiveti mantrabhūṣaṇā jagajjayāya jāyatām",
+          "easy": "śiveti mantra-bhūṣaṇā jagaj-jayāya jāyatām",
+          "words": [
+            {
+              "form": "śiveti",
+              "parts": [
+                "śiva",
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "\"Śiva\", thus",
+              "confidence": "high"
+            },
+            {
+              "form": "mantrabhūṣaṇā",
+              "parts": [
+                "mantra",
+                "bhūṣaṇā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "adorned with the mantra",
+              "confidence": "high"
+            },
+            {
+              "form": "jagajjayāya",
+              "parts": [
+                "jagat",
+                "jayāya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before j becomes j"
+              ],
+              "meaning": "for the victory of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyatām",
+              "parts": [
+                "jāyatām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it be",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Its sound goes out bright like the fierce fire under the sea, called up by the women who are the eight great powers. It rose at the wedding of the goddess with the lovely, freed eyes. May that sound, adorned with the mantra \"Śiva\", be for the victory of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-16",
+      "section": "hymn",
+      "number": 16,
+      "metre": "panchachamara",
+      "lines": [
+        {
+          "printed": "imaṃ hi nityamevamuktamuttamottamaṃ stavam",
+          "easy": "imaṃ hi nitya-meva-mukta-mutta-mottamaṃ stavam",
+          "words": [
+            {
+              "form": "imam",
+              "parts": [
+                "imam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in this way",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "spoken",
+              "confidence": "high"
+            },
+            {
+              "form": "uttamottamam",
+              "parts": [
+                "uttama",
+                "uttamam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "highest of the high",
+              "confidence": "high"
+            },
+            {
+              "form": "stavam",
+              "parts": [
+                "stavam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "hymn",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṭhansmaranbruvannaro viśuddhimeti santatam",
+          "easy": "paṭhan-smaran-bruvan-naro viśuddhi-meti santatam",
+          "words": [
+            {
+              "form": "paṭhan",
+              "parts": [
+                "paṭhan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reading",
+              "confidence": "high"
+            },
+            {
+              "form": "smaran",
+              "parts": [
+                "smaran"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "bruvan",
+              "parts": [
+                "bruvan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "speaking",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "viśuddhim",
+              "parts": [
+                "viśuddhim"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "purity",
+              "confidence": "high"
+            },
+            {
+              "form": "eti",
+              "parts": [
+                "eti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "santatam",
+              "parts": [
+                "santatam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "without end",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "hare gurau subhaktimāśu yāti nānyathā gatim",
+          "easy": "hare gurau subhakti-māśu yāti nānyathā gatim",
+          "words": [
+            {
+              "form": "hare",
+              "parts": [
+                "hare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to Hara",
+              "confidence": "medium",
+              "note": "As a locative the name would be harau, from Hari. From Hara it is hare, as we take it."
+            },
+            {
+              "form": "gurau",
+              "parts": [
+                "gurau"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to the teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "subhaktim",
+              "parts": [
+                "su",
+                "bhaktim"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "true devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "āśu",
+              "parts": [
+                "āśu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "soon",
+              "confidence": "high"
+            },
+            {
+              "form": "yāti",
+              "parts": [
+                "yāti"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "anyathā",
+              "parts": [
+                "anyathā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "other",
+              "confidence": "high"
+            },
+            {
+              "form": "gatim",
+              "parts": [
+                "gatim"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "path",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vimohanaṃ hi dehināṃ suśaṅkarasya cintanam",
+          "easy": "vimohanaṃ hi dehināṃ su-śaṅkarasya cintanam",
+          "words": [
+            {
+              "form": "vimohanam",
+              "parts": [
+                "vimohanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the taking away of delusion",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "dehinām",
+              "parts": [
+                "dehinām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of those who have bodies",
+              "confidence": "high"
+            },
+            {
+              "form": "suśaṅkarasya",
+              "parts": [
+                "su",
+                "śaṅkarasya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "of the good Śaṅkara",
+              "confidence": "high"
+            },
+            {
+              "form": "cintanam",
+              "parts": [
+                "cintanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the thought",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever always reads, remembers and speaks this highest of hymns, spoken in this way, becomes pure without end. That person soon finds true devotion to Hara, the teacher, and no other path. To think of the good Śaṅkara takes away the delusion of all who have bodies.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-tandava-17",
+      "section": "hymn",
+      "number": 17,
+      "metre": "vasantatilaka",
+      "lines": [
+        {
+          "printed": "pūjāvasānasamaye daśavaktragītam",
+          "easy": "pūjā-vasāna-samaye daśa-vaktra-gītam",
+          "words": [
+            {
+              "form": "pūjāvasānasamaye",
+              "parts": [
+                "pūjā",
+                "avasāna",
+                "samaye"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "at the end of worship",
+              "confidence": "high"
+            },
+            {
+              "form": "daśavaktragītam",
+              "parts": [
+                "daśa",
+                "vaktra",
+                "gītam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "sung by the ten-faced one, Rāvaṇa",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yaḥ śambhupūjanaparaṃ paṭhati pradoṣe",
+          "easy": "yaḥ śambhu-pūjana-paraṃ paṭhati pradoṣe",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhupūjanaparam",
+              "parts": [
+                "śambhu",
+                "pūjana",
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "devoted to the worship of Śambhu",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhati",
+              "parts": [
+                "paṭhati"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "pradoṣe",
+              "parts": [
+                "pradoṣe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "at dusk",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tasya sthirāṃ rathagajendraturaṅgayuktām",
+          "easy": "tasya sthirāṃ ratha-gajendra-turaṅga-yuktām",
+          "words": [
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to that person",
+              "confidence": "high"
+            },
+            {
+              "form": "sthirām",
+              "parts": [
+                "sthirām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "lasting",
+              "confidence": "high"
+            },
+            {
+              "form": "rathagajendraturaṅgayuktām",
+              "parts": [
+                "ratha",
+                "gaja",
+                "indra",
+                "turaṅga",
+                "yuktām"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "with chariots, great elephants and horses",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "lakṣmīṃ sadaiva sumukhīṃ pradadāti śambhuḥ",
+          "easy": "lakṣmīṃ sadaiva sumukhīṃ pradadāti śambhuḥ",
+          "words": [
+            {
+              "form": "lakṣmīm",
+              "parts": [
+                "lakṣmīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "sumukhīm",
+              "parts": [
+                "su",
+                "mukhīm"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "kind-faced",
+              "confidence": "high"
+            },
+            {
+              "form": "pradadāti",
+              "parts": [
+                "pradadāti"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "gives",
+              "confidence": "high"
+            },
+            {
+              "form": "śambhuḥ",
+              "parts": [
+                "śambhuḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Śambhu",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "lakṣmīṃ prasādasamaye pradadāti śambhuḥ",
+              "source": "Wikisource, revision 418608",
+              "note": "\"gives at the time of grace\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This is the song of the ten-faced one. Whoever recites it at dusk at the end of worship, as part of the worship of Śambhu, receives from Śambhu lasting fortune, with chariots, great elephants and horses, whose face is always kind.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

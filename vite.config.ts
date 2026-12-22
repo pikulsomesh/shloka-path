@@ -3,6 +3,7 @@ import { defineConfig } from 'vitest/config'
 import { lookUpLabels } from './tools/labels/plugin.ts'
 import { packBooks } from './tools/books/pack.ts'
 import { outlines } from './tools/outlines.ts'
+import { lateWords } from './tools/late-words.ts'
 import { splitNames } from './tools/split-names.ts'
 
 packBooks()
@@ -12,7 +13,7 @@ const base = '/shloka-path/'
 
 export default defineConfig({
   base,
-  plugins: [splitNames(), outlines(), lookUpLabels(), svelte()],
+  plugins: [splitNames(), lateWords(), outlines(), lookUpLabels(), svelte()],
   define: {
     __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
   },

@@ -6,6 +6,7 @@
   import type { Meanings } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import ScriptChoice from '../lib/ScriptChoice.svelte'
+  import { loadWords } from '../lib/late-words'
   import { meaningsOf } from '../lib/meanings'
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
@@ -34,7 +35,8 @@
   // Most verses keep their meaning in a file of its own, which is fetched only when it is wanted.
   let tries = $state(0)
   const none: Promise<Meanings> = Promise.resolve({ verses: {} })
-  const meanings = $derived((void tries, extra === 'none' ? none : meaningsOf(text.id)))
+  const everyMeaning = async (id: string) => (await loadWords(), meaningsOf(id))
+  const meanings = $derived((void tries, extra === 'none' ? none : everyMeaning(text.id)))
 
   const title = $derived(sections.length < text.sections.length ? `${text.title}: ${sections[0]!.title}` : text.title)
 

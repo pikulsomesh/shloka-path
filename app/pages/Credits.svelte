@@ -52,6 +52,19 @@
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-short-hymns.md">Every difference is listed</a>.
 </p>
 <p>
+  The 21 hymns to Śiva, such as the Liṅgāṣṭakam and the Śiva Mahimna Stotram, are from Sanskrit and Hindi Wikisource, shared
+  under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and added the word
+  breaks and meanings.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-shiva-hymns.md">Every page and every difference is listed</a>.
+</p>
+<p>
+  The Āditya Hṛdayam, Śiva Sahasranāma, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram are from
+  Sanskrit Wikisource, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected
+  misprints, compared the wording with scanned printed books, and added the word breaks and meanings. The Śiva Sahasranāma is
+  the version in the Mahābhārata.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-daily-hymns.md">Every important difference is listed</a>.
+</p>
+<p>
   The Lalitā Sahasranāma is from
   <a class="within" href="https://sa.wikisource.org/w/index.php?oldid=38076">Sanskrit Wikisource</a>. Its closing verses are from the scan
   there of the 1985 Tirupati edition with Bhāskararāya’s commentary, which we also used to divide the names. Both are shared

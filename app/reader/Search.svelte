@@ -4,6 +4,7 @@
   import { menuLanguage } from '../lib/language.svelte'
   import { sourceOf, verseSource, type Source } from '../meanings/sources'
   import { translate, translationsOf } from '../meanings/translations.svelte'
+  import { wordsHere } from '../lib/late-words'
   import { settings, show } from '../lib/settings.svelte'
   import { buildPlaces, type PlaceIndex } from './find'
   import { lastPlace } from './place'
@@ -38,9 +39,9 @@
     return savedPlaces.index
   }
 
-  /** Built the first time somebody searches, and again after a change of language. */
+  /** Built the first time somebody searches, and again after a change of language or when the last words arrive. */
   function everything(): SearchIndex {
-    const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
+    const made = [whole, menuLanguage(), wordsHere(), settings.meanings, translationsOf(settings.meanings)]
     if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
     return saved.index
   }

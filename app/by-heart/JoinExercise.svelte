@@ -22,9 +22,7 @@
     onsave: () => void
   } = $props()
 
-  const { from, to } = $derived(join)
-  const last = $derived(from.lines.length - 1)
-  const ending = $derived(SAME_ENDING.includes(from.id) ? [last - 1, last] : [last])
+  const { from, to, start } = $derived(join)
   const words = $derived(wordsOf(to)[0]!)
   const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
 
@@ -78,12 +76,14 @@
 <p class="message" role="status">
   {#if stage === 'missed'}Say the two lines together a few times, without stopping between them. They come back tomorrow.
   {:else if stage === 'compare'}Compare it with what you said.
-  {:else if saved}Saved. Now this one: say the line aloud, and go straight on into the next verse.
-  {:else}Say this line aloud, and go straight on into the next verse.{/if}
+  {:else if saved}Saved. Now this one: say it aloud, and go straight on into the next verse.
+  {:else}Say this aloud, and go straight on into the next verse.{/if}
 </p>
 
 <div class="lines" data-testid="what-next" tabindex="-1" bind:this={shownLines}>
-  {#each ending as at (at)}<SanskritLine line={from.lines[at]!} {view} metre={from.metre} end={dandaAfter(from, at)} />{/each}
+  {#each from.lines.slice(start) as line, i (i)}
+    <SanskritLine {line} {view} metre={from.metre} end={dandaAfter(from, start + i)} />
+  {/each}
   <h2>{titleOf(to)}</h2>
   {#if to.speaker}<div class="speaker"><SanskritLine line={to.speaker} {view} metre="prose" /></div>{/if}
   <SanskritLine line={to.lines[0]!} {view} metre={to.metre} end={dandaAfter(to, 0)} {hidden} onreveal={reveal} />
