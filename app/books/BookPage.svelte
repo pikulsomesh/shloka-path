@@ -71,7 +71,7 @@
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
-              {#if chapter.detailed}<span class="tag">With meanings</span>{/if}
+              {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Incomplete</span>{/if}
             </a>
           </li>

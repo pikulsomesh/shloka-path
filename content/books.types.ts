@@ -39,4 +39,6 @@ export interface Chapter {
   note?: string
   /** The id of a text in content/texts that holds this chapter with word breaks and meanings. */
   detailed?: string
+  /** Which part of the chapter that text holds, where it is not the whole chapter, such as "the Daśāvatāra hymn". */
+  detailedPart?: string
 }
