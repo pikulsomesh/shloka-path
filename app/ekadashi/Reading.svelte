@@ -2,13 +2,16 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
+  import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import SecondLine from '../reader/SecondLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
@@ -63,14 +66,13 @@
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
-    void [view, settings.size, settings.script, settings.longMarks, settings.marks]
+    void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() =>
-      requestAnimationFrame(() => {
-        if (verse) document.getElementById(verse)?.scrollIntoView()
-      }),
-    )
+    tick().then(() => {
+      const article = verse && document.getElementById(verse)
+      if (article) void holdInView(article)
+    })
   })
 
   $effect(() => saveView(view))
@@ -94,10 +96,11 @@
     const saved = savedPlace()
     // Lines move while the typefaces load, so the place is found after that.
     document.fonts.ready.then(() =>
-      requestAnimationFrame(() => {
+      requestAnimationFrame(async () => {
         const verse = saved && page && document.getElementById(saved)
-        if (verse) verse.scrollIntoView()
+        if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
+        if (!page) return
         ready = true
         place = describe(verseOnScreen())
       }),
@@ -110,7 +113,7 @@
   })
 </script>
 
-<svelte:window {onscroll} />
+<svelte:window {onscroll} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
@@ -150,7 +153,7 @@
   {#each text.sections as section (section.id)}
     <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
     {#each section.verses as verse (verse.id)}
-      <article id={verse.id} aria-label={verseTitle(verse, section)}>
+      <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
           <p class="note">
             {verse.number ?? ''}
@@ -160,6 +163,7 @@
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
+          <SecondLine {line} {view} />
         {/each}
       </article>
     {/each}
@@ -176,7 +180,8 @@
 </div>
 
 <style>
-  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  /* Wider with larger letters, so that half a verse still fits on one row where there is room. */
+  .page { max-width: calc(44rem * max(1, var(--scale))); margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
@@ -187,8 +192,23 @@
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
   .quiet, .note, .speaker { color: var(--muted); }
   h2 { margin: 2.5rem 0 0.5rem; }
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    /* A close guess at the height until then: the number, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.5rem * var(--scale)); }
+  }
+  @media (max-width: 40rem) {
+    article { --rows: 2; }
+  }
+  @media (min-width: 60rem) {
+    article { --rows: 1.15; } /* The letters are larger there. */
+  }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
+  @media print {
+    .bar, .quiet { display: none; }
+    .page { max-width: none; }
+  }
 </style>

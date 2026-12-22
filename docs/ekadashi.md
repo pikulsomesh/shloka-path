@@ -73,3 +73,14 @@ No ISKCON Dallas calendar was found, and Drik Panchang's Dallas pages could not 
 - **Late times to break the fast.** The last row of that table is our own choice, as no source was found for it. For Vaishnavas it is used five times before 2041, first on January 3, 2027. The 10-minute limit is our choice too.
 - **Special Vaishnava days.** When the full or new moon day that follows covers two sunrises, ISKCON fasts a day later than Ekadashi. The other Vaishnava calendars we read do not. The app keeps the earlier day and names ISKCON's beside it, first for Dallas on January 22, 2028. The calendar file has only the earlier day. Some calendars also move the fast for certain stars on Dvadashi, which we do not calculate.
 - **Dates that rest on a few minutes.** If moving sunrise by 5 minutes would change the day, the app says so. There are 2 for Dallas before 2041.
+
+## The guide for the day
+
+`app/ekadashi-day/` holds the guide. `customs.ts` lists each custom with its source, `content/ekadashi/stories.json` has a short retelling for each Ekadashi, and `content/ekadashi/day-verses.json` has the two verses to recite.
+
+- Claude wrote it on 2026-12-22 and no person has checked it. The page says so.
+- The sources were read online through a tool that summarises pages, not as whole books. Page numbers in Kane come from that reading, so check one before quoting it elsewhere.
+- The stories follow the Padma Purāṇa, Uttara Khaṇḍa 38 to 63, in N. A. Deshpande's translation. They are retold in new words, because that translation is under copyright. Chapter 41 was read on another site than the one linked.
+- The chapter for Pāpamocanī could not be opened. Its story comes from a retelling that the page names, and versions differ on the dancer's name.
+- No story was found for Paramā, which comes only in an extra month. The guide says so.
+- The wording of the intention follows Varāha Purāṇa 39.31. Nārada 1.23.15 and Skanda 2.5.14.8 differ by a word or two.

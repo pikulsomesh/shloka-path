@@ -55,7 +55,16 @@ export interface ReadingEvent extends EventBase {
   text: string
 }
 
-export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent
+/** One finished round of japa. */
+export interface JapaEvent extends EventBase {
+  kind: 'japa'
+  /** What was repeated: "<verse id>/<name number>", or "<verse id>/line-<n>" counting from 1. */
+  item: string
+  /** How many times. */
+  beads: number
+}
+
+export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */
 export interface UnknownEvent extends EventBase {
@@ -115,6 +124,8 @@ function isSavedEvent(event: unknown): event is SavedEvent {
       return isText(event.word) && isRating(event.rating)
     case 'reading':
       return isText(event.text)
+    case 'japa':
+      return isText(event.item) && typeof event.beads === 'number' && Number.isInteger(event.beads) && event.beads > 0
     default:
       return true
   }
@@ -188,5 +199,5 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
 }
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
-  return event.kind === 'step' || event.kind === 'review' || event.kind === 'reading'
+  return ['step', 'review', 'reading', 'japa'].includes(event.kind)
 }

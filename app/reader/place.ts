@@ -1,3 +1,5 @@
+import { holdInView } from '../lib/scroll'
+
 /** Where the learner is: the verse at the top of the screen, and how far down the screen it starts. */
 export interface Place {
   id: string
@@ -19,7 +21,7 @@ export function currentPlace(barHeight: number): Place | null {
 
 export function returnTo(place: Place | null): void {
   const article = place && document.getElementById(place.id)
-  if (article) window.scrollBy({ top: article.getBoundingClientRect().top - place.top, behavior: 'instant' })
+  if (article) void holdInView(article, place.top)
 }
 
 const KEY = 'shloka-path-reading-place'

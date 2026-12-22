@@ -1,6 +1,7 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
   import Controls from './Controls.svelte'
+  import EarTick from './EarTick.svelte'
   import { repeatCounts, speeds } from './preferences'
   import { playerSession } from './session.svelte'
   import { recordedVerse } from './source'
@@ -14,7 +15,7 @@
   const mine = $derived(player.items.length === 1 && player.item?.verse.id === verse)
 
   function start() {
-    if (item) player.start([item])
+    if (item) session.startLesson(item)
   }
 </script>
 
@@ -31,13 +32,15 @@
     <Choice
       label="Speed"
       options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
-      bind:value={() => String(session.preferences.speed), (value) => session.adjust({ speed: Number(value) })}
+      bind:value={() => String(session.preferences.lesson.speed), (value) => session.adjustLesson({ speed: Number(value) })}
     />
     <Choice
       label="Times to hear it"
       options={repeatCounts.map((value) => ({ value: String(value), label: String(value) }))}
-      bind:value={() => String(session.preferences.repeats), (value) => session.adjust({ repeats: Number(value) })}
+      bind:value={() => String(session.preferences.lesson.repeats), (value) => session.adjustLesson({ repeats: Number(value) })}
     />
+    <EarTick pause={session.preferences.lesson.pause} onchange={(pause) => session.adjustLesson({ pause })} />
+    {#if mine && player.cue?.kind === 'turn'}<p role="status">Your turn. {player.cue.times === 2 ? 'Say it twice.' : 'Say it aloud.'}</p>{/if}
     {#if item.verse.audioReview !== 'approved'}
       <p>Unreviewed. A computer voice made this chanting, and no person has checked it yet.</p>
     {/if}

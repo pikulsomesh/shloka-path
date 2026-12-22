@@ -49,3 +49,11 @@ Do this once the site has **Add to my calendar** on the Ekadashi page. Calendar 
 
 - Step B1, protecting `main`: 2026-12-21.
 - Step D2, the Firebase project and its access rules: 2026-12-21.
+
+## Read the Ekadashi guide once, before January 2 if you can
+
+Nothing waits for this. No person has checked the guide yet.
+
+1. Open <https://pikulsomesh.github.io/shloka-path/#/ekadashi-day> after it is live.
+2. Read the five parts and the story of Saphalā.
+3. In the project chat, say what your family does differently, and whether you follow the Smarta or the Vaishnava day.

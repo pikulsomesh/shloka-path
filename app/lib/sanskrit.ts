@@ -15,13 +15,14 @@ const VIRAMA = '्'
 export const isVowel = (sound: string | undefined): boolean => sound !== undefined && sound in VOWELS
 export const isConsonant = (sound: string | undefined): boolean => sound !== undefined && sound in CONSONANTS
 
-const SOUNDS = [...Object.keys(VOWELS), ...Object.keys(CONSONANTS), ...Object.keys(MARKS)].sort((a, b) => b.length - a.length)
+/** Every sound is written with one or two characters. */
+const SOUNDS = new Set([VOWELS, CONSONANTS, MARKS].flatMap(Object.keys))
 
 /** Splits Roman text into sounds. Spaces, hyphens and unknown characters come back as they are. */
 export function toSounds(text: string): string[] {
   const sounds: string[] = []
   for (let i = 0; i < text.length; ) {
-    const sound = SOUNDS.find((s) => text.startsWith(s, i)) ?? text[i]!
+    const sound = SOUNDS.has(text.slice(i, i + 2)) ? text.slice(i, i + 2) : text[i]!
     sounds.push(sound)
     i += sound.length
   }
@@ -78,7 +79,7 @@ export const withLongMarks = (roman: string): string =>
 
 // Consonant groups that can start a Sanskrit word, so a piece may start with them too.
 const STARTS = new Set(
-  `kr kl kv kṣ khy gr gl gn cy jñ jv jy ty tr tv ts dy dr dv dhy dhr dhv ny nr nṛ py pr pl ps br bhr bhy my mr ml
+  `kr kl kv kṣ khy chr gr gl gn cy jñ jv jy ty tr tv ts dy dr dv dhy dhr dhv ny nr nṛ py pr pl ps br bhr bhy my mr ml
    vy vr śy śr śl śv śm śn śc ṣṭ ṣṭh sk skh st sth sn sp sph sm sy sr sv hy hr hl hv hn str stry sty tvy kṣm kṣv`
     .split(/\s+/),
 )

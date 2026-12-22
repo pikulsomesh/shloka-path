@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { texts } from '../../app/lib/text'
 import { countSyllables, toDevanagari, toSounds } from '../../app/lib/sanskrit'
-import { changedSounds, markLine } from '../../app/reader/marks'
+import { changedSounds, markLine, runsToHtml } from '../../app/reader/marks'
 
 const lines = texts.flatMap(({ verses }) => verses.flatMap((verse) => verse.lines.map((line) => ({ verse, line }))))
 const lineOf = (id: string, line: number) => lines.find(({ verse, line: l }) => verse.id === id && verse.lines[line] === l)!.line
@@ -40,4 +40,9 @@ describe.each(['easy', 'printed'] as const)('%s', (view) => {
       }
     }
   })
+})
+
+test('escapes the text when the marks are drawn, so that a pasted verse cannot add tags', () => {
+  const html = runsToHtml([[{ at: 0, runs: [{ roman: '<img src=x onerror="a()">' }, { roman: '&ā', long: true }] }]], 0, 0, (roman) => roman)
+  expect(html).toBe('&#60;img src=x onerror=&#34;a()&#34;&#62;<span class="long">&#38;ā</span>')
 })

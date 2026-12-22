@@ -78,44 +78,65 @@ function testSound(): Float32Array {
   })
 }
 
-/** Loads the model once for each choice and times it. The model must already be saved, or each try downloads it again. */
-export async function measureSpeed(onStep: (done: number, total: number) => void): Promise<Speed> {
+export interface Timing {
+  ms: number
+  heard: string
+}
+
+export async function time(listener: Listener, sound = testSound()): Promise<Timing> {
+  const times: number[] = []
+  let heard = ''
+  // The first run also sets things up, so it does not count.
+  for (let run = 0; run <= RUNS; run++) {
+    const { output, ms } = await listener.listen(sound)
+    if (run) times.push(ms)
+    heard = gist(output)
+  }
+  return { ms: Math.round(times.sort((a, b) => a - b)[Math.floor(RUNS / 2)]!), heard }
+}
+
+/** Keeps the result of a device that only runs on one thread. */
+export function keepSingle({ ms }: Timing): Speed {
+  const speed = { threads: 1, tried: [{ threads: 1, ms }] }
+  keep({ device: device(), ...speed })
+  return speed
+}
+
+/** `single` is the time on one thread. Loads the saved model again for each other choice and times that. */
+export async function measureSpeed(single: Timing, onStep: (done: number, total: number) => void): Promise<Speed> {
   const kept = read()
-  const list = choices(cores(), crossOriginIsolated).filter((n) => n === 1 || !kept.trying || n < kept.trying)
+  const list = choices(cores(), crossOriginIsolated).filter((n) => n > 1 && (!kept.trying || n < kept.trying))
   const sound = testSound()
-  const tried: Speed['tried'] = []
-  let expected: string | undefined
+  const tried: Speed['tried'] = [{ threads: 1, ms: single.ms }]
+  // Leaving the page is not a failure, so it clears the mark.
+  const leave = () => keep({ device: device() })
+  addEventListener('pagehide', leave)
   for (const [n, threads] of list.entries()) {
     onStep(n, list.length)
-    if (threads > 1) keep({ device: device(), trying: threads })
+    keep({ device: device(), trying: threads })
     const listener = new Listener()
     // Closing it makes whatever it was doing fail, so a try that hangs is skipped.
     const timer = setTimeout(() => listener.close(), GIVE_UP_AFTER)
     try {
       await listener.load(() => {}, threads)
-      const times: number[] = []
-      let heard = ''
-      // The first run also sets things up, so it does not count.
-      for (let run = 0; run <= RUNS; run++) {
-        const { output, ms } = await listener.listen(sound)
-        if (run) times.push(ms)
-        heard = gist(output)
-      }
-      expected ??= heard
-      if (heard === expected) tried.push({ threads, ms: Math.round(times.sort((a, b) => a - b)[Math.floor(RUNS / 2)]!) })
+      const { ms, heard } = await time(listener, sound)
+      if (heard === single.heard) tried.push({ threads, ms })
       // Once more threads are clearly slower, even more will not help.
-      if (tried.at(-1)!.ms > 1.3 * Math.min(...tried.map((t) => t.ms))) break
-    } catch (error) {
-      if (threads === 1) throw error
+      if (ms > 1.3 * Math.min(...tried.map((t) => t.ms))) break
+    } catch {
+      // This number of threads does not work here. The others may.
     } finally {
       clearTimeout(timer)
       listener.close()
     }
   }
+  removeEventListener('pagehide', leave)
   const speed = { threads: fastest(tried), tried }
   keep({ device: device(), ...speed })
   return speed
 }
+
+export const canMeasure = () => choices(cores(), crossOriginIsolated).length > 1
 
 /**
  * A browser lets a page use several cores only if it arrives with special headers. The service worker adds them when the
