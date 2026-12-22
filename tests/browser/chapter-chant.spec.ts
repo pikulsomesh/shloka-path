@@ -5,12 +5,12 @@ const CHAPTER = './#/book/devi-mahatmyam/1/11'
 
 const verse = (page: Page, number: string) => page.locator('.block', { has: page.locator('.number', { hasText: new RegExp(`^(Verse )?${number}$`) }) })
 
-test('a recorded chapter plays from any verse without the computer voice, and says that nobody has checked it', async ({ page }) => {
+test('a recorded chapter plays from any verse without the computer voice, and says whose voice it is', async ({ page }) => {
   await page.goto(`${CHAPTER}/9`)
   await verse(page, '9').getByRole('button', { name: 'Play Verse 9' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(verse(page, '9').locator('.heard').first()).toBeVisible()
-  await expect(verse(page, '9')).toContainText('Unreviewed A computer voice made this chanting, and no person has checked it yet.')
+  await expect(verse(page, '9')).toContainText('Chanted by a computer voice.')
   await verse(page, '9').getByRole('button', { name: 'Pause Verse 9' }).click()
   await expect(verse(page, '9').getByRole('button', { name: 'Play Verse 9' })).toBeVisible()
 })
