@@ -1,13 +1,13 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'settings', 'status', 'credits']
+const pages = ['today', 'read', 'name/1', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'settings', 'status', 'credits']
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
 const cases = [
   ...['light', 'dark'].flatMap((theme) => ['roman', 'devanagari'].map((script) => ({ theme, script, pages }))),
   // Colours do not depend on the script, so the others are checked once, on the pages that differ.
-  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'help', 'settings'] })),
+  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'name/1', 'help', 'settings'] })),
 ]
 
 // One test for each page, because checking the whole text takes a few seconds by itself.

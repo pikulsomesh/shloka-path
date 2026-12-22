@@ -88,3 +88,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
+| 2026-12-22 | Longer meanings are in `content/meanings/<language>/<text>.json` and load when somebody asks for them | They would more than double the first download, and other languages can use the same shape |
+| 2026-12-22 | Claude wrote a plain explanation for all 1,000 names, following Śaṅkara's commentary, and the 1927 translation stays below it | The 1927 English is hard to read, and 136 names have no commentary there |
+| 2026-12-22 | Where two words are possible, the explanation is of the word that is printed, and the other reading is named beside it | The reader should not get the meaning of a different word |

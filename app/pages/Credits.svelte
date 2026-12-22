@@ -10,6 +10,10 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
 </p>
 <p>
+  Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
+  that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
+</p>
+<p>
   The commentary is Śaṅkara’s, in R. Ananthakrishna Sastry’s 1927 translation. That translation is in the public domain in
   the United States. Its status in India is unconfirmed, because the year the translator died is not known.
 </p>
