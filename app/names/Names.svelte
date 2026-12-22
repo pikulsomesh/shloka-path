@@ -71,6 +71,12 @@
       {/each}
     {:else}
       <ul class="themes">
+        <li>
+          <a href="#/birth-star">
+            <strong>Your birth star</strong>
+            <span class="about">Find it from your date, time and place of birth, and read the verse that goes with it.</span>
+          </a>
+        </li>
         {#each file.themes as item (item.id)}
           <li>
             <a href="#/names/{item.id}">

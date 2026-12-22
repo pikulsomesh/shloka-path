@@ -45,7 +45,7 @@ export function whenElongation(degrees: number, from: number, days: number): num
 }
 
 /** Lahiri ayanamsa, to well under a minute of arc in this century. */
-function ayanamsa(time: number): number {
+export function ayanamsa(time: number): number {
   const centuries = (time - Date.UTC(2000, 0, 1, 12)) / (36525 * DAY)
   return 23.85709 + 1.396971 * centuries + 0.0003086 * centuries ** 2
 }
