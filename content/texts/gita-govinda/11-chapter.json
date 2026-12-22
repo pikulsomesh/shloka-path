@@ -127,7 +127,7 @@
               "parts": ["api"],
               "at": [5],
               "join": "ā + a becomes ā",
-              "meaning": "one",
+              "meaning": "or other",
               "confidence": "high"
             },
             {
@@ -681,7 +681,7 @@
               "parts": ["api"],
               "at": [2],
               "join": "ḥ before a becomes r",
-              "meaning": "one",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -833,7 +833,7 @@
               "form": "api",
               "parts": ["api"],
               "at": [2],
-              "meaning": "one",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -1171,12 +1171,19 @@
               "confidence": "high"
             },
             {
-              "form": "nikṣipadañjanam",
-              "parts": ["nikṣipat", "añjanam"],
+              "form": "nikṣipat",
+              "parts": ["nikṣipat"],
               "at": [0],
-              "inside": ["t before a becomes d"],
               "join": "ḥ before n becomes r",
-              "meaning": "putting kohl",
+              "meaning": "putting",
+              "confidence": "high"
+            },
+            {
+              "form": "añjanam",
+              "parts": ["añjanam"],
+              "at": [0],
+              "join": "t before a becomes d",
+              "meaning": "kohl",
               "confidence": "high"
             },
             {
@@ -1875,7 +1882,7 @@
       "number": 20,
       "song": 21,
       "metre": "song",
-      "meaning": "Flocks of cuckoos, tipsy with honey, call loudly here. Your teeth shine like fine rubies.",
+      "meaning": "Flocks of cuckoos call here, loud and most sweet. Your teeth shine like fine rubies.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -3124,7 +3131,7 @@
               "parts": ["api"],
               "at": [4],
               "join": "ā + a becomes ā",
-              "meaning": "one",
+              "meaning": "even",
               "confidence": "high"
             },
             {
@@ -3236,7 +3243,7 @@
               "parts": ["rādhām"],
               "at": [5],
               "join": "m before r becomes ṃ",
-              "meaning": "to Rādhā",
+              "meaning": "Rādhā",
               "confidence": "high"
             },
             {

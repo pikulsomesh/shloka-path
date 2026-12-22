@@ -410,7 +410,7 @@
               "form": "tava",
               "parts": ["tava"],
               "at": [1],
-              "meaning": "from you",
+              "meaning": "your",
               "confidence": "high"
             },
             {
@@ -822,7 +822,7 @@
               "form": "tava",
               "parts": ["tava"],
               "at": [3],
-              "meaning": "from you",
+              "meaning": "your",
               "confidence": "high"
             },
             {
@@ -1100,7 +1100,7 @@
               "parts": ["api"],
               "at": [0],
               "join": "ā + a becomes ā",
-              "meaning": "even",
+              "meaning": "too",
               "confidence": "high"
             },
             {
@@ -2100,7 +2100,7 @@
       "section": "chapter-4",
       "number": 20,
       "metre": "trishtubh",
-      "meaning": "You are as dear as the physician of the gods. She is sick with love, and only the nectar of your touch can cure her. If you do not free Rādhā from her pain, Upendra, you are harder than the thunderbolt.",
+      "meaning": "You are as dear as the physicians of the gods. She is sick with love, and only the nectar of your touch can cure her. If you do not free Rādhā from her pain, Upendra, you are harder than the thunderbolt.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "lines": [
         {
@@ -2120,7 +2120,7 @@
               "parts": ["daivata", "vaidya", "hṛdya"],
               "at": [1],
               "join": "m before d becomes ṃ",
-              "meaning": "you who are dearer than the physicians of the gods",
+              "meaning": "you who are as dear as the physicians of the gods",
               "confidence": "high"
             },
             {
@@ -2464,7 +2464,7 @@
               "form": "te",
               "parts": ["te"],
               "at": [7],
-              "meaning": "your",
+              "meaning": "from you",
               "confidence": "high"
             }
           ]
