@@ -42,3 +42,6 @@ export function savedKeeps(): Keeps {
 export function saveKeeps(keeps: Keeps): void {
   if (savedKeeps() !== keeps) write(KEEPS, keeps)
 }
+
+/** The hymns that close the full reading, by the ids of their texts. */
+export const CLOSING = ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama']

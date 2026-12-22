@@ -1,6 +1,5 @@
 import type { Verse } from '../../content/types'
 import { meaningOfVerse } from '../lib/meanings'
-import { loadWords } from '../lib/late-words'
 import { settings } from '../lib/settings.svelte'
 import { findVerse } from '../lib/text'
 import { thisDevice } from '../lib/this-device.svelte'
@@ -27,7 +26,6 @@ export async function meaningToSpeak(id: string): Promise<Spoken | undefined> {
 async function meaningOf(verse: Verse): Promise<{ english: string; field: 'simple' | 'meaning' } | undefined> {
   const simple = settings.depth === 'simple' && (await simpleMeaningOf(verse))
   if (simple) return { english: simple, field: 'simple' }
-  await loadWords().catch(() => {}) // The meanings of some texts come late.
   const english = verse.meaning ?? (await meaningOfVerse(verse))?.meaning
   return english ? { english, field: 'meaning' } : undefined
 }

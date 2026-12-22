@@ -1,6 +1,5 @@
 import type { Plugin } from '../lib/plugin'
-import Booklet from './Booklet.svelte'
 
 export default {
-  pages: [{ route: 'print', component: Booklet, parent: 'read' }],
+  pages: [{ route: 'print', load: () => import('./Booklet.svelte'), parent: 'read' }],
 } satisfies Plugin

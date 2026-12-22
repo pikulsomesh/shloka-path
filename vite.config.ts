@@ -1,8 +1,7 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vitest/config'
-import { packBooks } from './tools/books/pack.ts'
-import { lateWords } from './tools/late-words.ts'
 import { lookUpLabels } from './tools/labels/plugin.ts'
+import { packBooks } from './tools/books/pack.ts'
 import { outlines } from './tools/outlines.ts'
 import { clipLists } from './tools/clips.ts'
 import { splitNames } from './tools/split-names.ts'
@@ -14,7 +13,7 @@ const base = '/shloka-path/'
 
 export default defineConfig({
   base,
-  plugins: [splitNames(), lateWords(), outlines(), clipLists(), lookUpLabels(), svelte()],
+  plugins: [splitNames(), clipLists(), outlines(), lookUpLabels(), svelte()],
   define: {
     __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
   },
@@ -24,6 +23,16 @@ export default defineConfig({
     assetsInlineLimit: 0,
     rolldownOptions: {
       output: {
+        codeSplitting: {
+          groups: [
+            // What every visit starts with is one file. Dozens of small ones would hold up the first page.
+            { name: 'app', tags: ['$initial'] },
+          ],
+        },
+        chunkFileNames: ({ facadeModuleId }) => {
+          const [, text] = /content\/texts\/([\w-]+)\/text\.json\?parts$/.exec(facadeModuleId ?? '') ?? []
+          return text ? `assets/text-${text}-[hash].js` : 'assets/[name]-[hash].js'
+        },
         // tools/build-sw.mjs knows the translations and the long books by these names.
         assetFileNames: ({ originalFileNames: [file = ''] }) => {
           const [, own] = /content\/labels\/(\w+)\.json$/.exec(file) ?? []

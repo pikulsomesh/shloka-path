@@ -6,8 +6,8 @@
   import { fetchVerses } from './lib/chapters'
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
-  import { bars, pluginPages } from './lib/plugins'
-  import { textAt } from './lib/text'
+  import { bars, fetchPage, fetchPages, pageAt, pluginPages } from './lib/plugins'
+  import { findText, textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
@@ -31,22 +31,30 @@
 
   const first = parseRoute(location.hash, pages)
   let route = $state(first)
-  /** What to say while the chapter of a long text is on its way. The page before it stays in sight. */
+  /** What to say while a page or its words are on their way. The page before it stays in sight. */
   let fetching = $state<'slow' | 'failed' | ''>('')
-  const firstChapter = fetchVerses(versesFor(first))
-  let open = $state(!firstChapter)
+  /** What the page of an address shows, where that is not here yet. */
+  function partsFor(next: typeof first): Promise<unknown> | undefined {
+    const needs = pluginPages.find((page) => page.route === next.page)?.needs?.(next.rest) ?? []
+    const page = fetchPage(next.page)
+    const words = fetchVerses([...versesFor(next), ...needs.flatMap((id) => findText(id)?.verses.map((verse) => verse.id) ?? [])])
+    return page && words ? Promise.all([page, words]) : (page ?? words)
+  }
+  const firstParts = partsFor(first)
+  let open = $state(!firstParts)
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
-  const Plugin = $derived(plugin?.component)
+  // An open page is always here, so this follows the route alone.
+  const Plugin = $derived(open ? pageAt(route.page) : undefined)
   const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
-  /** Waits for a chapter. False when it did not come, or when the reader has gone elsewhere in the meantime. */
-  async function arrival(chapter: Promise<unknown>): Promise<boolean> {
+  /** Waits for a page or its words. False when they did not come, or when the reader has gone elsewhere in the meantime. */
+  async function arrival(parts: Promise<unknown>): Promise<boolean> {
     const { hash } = location
-    const patience = setTimeout(() => (fetching = 'slow'), 400)
-    const arrived = await chapter.then(() => true, () => false)
+    const patience = setTimeout(() => location.hash === hash && (fetching = 'slow'), 400)
+    const arrived = await parts.then(() => true, () => false)
     clearTimeout(patience)
     if (location.hash !== hash) return false
     fetching = arrived ? '' : 'failed'
@@ -55,10 +63,10 @@
 
   onMount(() => {
     history.scrollRestoration = 'manual'
-    if (firstChapter) void arrival(firstChapter).then(tick).then(nameWindow)
+    if (firstParts) void arrival(firstParts).then(tick).then(nameWindow)
     else nameWindow()
     followLaunches()
-    prepareOffline((state) => (offline = state))
+    void prepareOffline((state) => (offline = state)).then(fetchPages).catch(() => {}) // A page that did not come is fetched when somebody goes there.
   })
 
   const papers = { light: '#fff8f1', dark: '#1a110d' }
@@ -95,9 +103,9 @@
 
   async function follow() {
     const next = parseRoute(location.hash, pages)
-    const chapter = fetchVerses(versesFor(next))
-    // Without a chapter to wait for there is no pause at all, because pages count on that.
-    if (chapter && !(await arrival(chapter))) return
+    const parts = partsFor(next)
+    // Without anything to wait for there is no pause at all, because pages count on that.
+    if (parts && !(await arrival(parts))) return
     open = true
     fetching = ''
     const before = route.page
@@ -155,12 +163,12 @@
 <div hidden={quiet}><UpdateNotice /></div>
 
 <main bind:this={main} tabindex="-1" class={{ quiet }}>
-  {#if fetching === 'slow'}<p role="status">Fetching the chapter…</p>{/if}
+  {#if fetching === 'slow'}<p role="status">Opening…</p>{/if}
   {#if fetching === 'failed'}
     <!-- Some browsers remember that a file failed until the page is loaded again. -->
-    <p role="alert">This chapter could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
+    <p role="alert">This page could not be fetched. Check your connection. <button type="button" onclick={() => location.reload()}>Try again</button></p>
   {:else if !open}
-    <!-- Nothing yet: the chapter is on its way. -->
+    <!-- Nothing yet: the page is on its way. -->
   {:else if Plugin}
     <Plugin rest={route.rest} />
   {:else if route.page === 'read'}

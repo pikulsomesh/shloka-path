@@ -66,9 +66,12 @@ For a whole chapter, write a short draft instead and let [draft-passage.ts](../t
 
 ## Keeping the app quick to open
 
-Every text is part of what the app downloads first. The divided words and the meanings are most of its size, so a text with `"wordsLate": true` in its `text.json` opens without them, and they are fetched as soon as the first page is drawn (`tools/late-words.ts` and `app/lib/late-words.ts`). Set it for every new text, unless its names are numbered.
+Nothing has to be set. Only the Viṣṇu Sahasranāma comes with the app. Of every other text it starts with an outline, made by `tools/outlines.ts`: which verses there are, their metre and how many lines each has. The words and meanings are fetched when they are first needed, and saved on the device after the first visit. [chapters.ts](../app/lib/chapters.ts) explains how.
 
-Code that reads `line.words` or `verse.meaning` in a page is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `loadWords()`.
+- A page is drawn once the text that its address names is here. If a page always needs other texts, name them in `needs` in its `plugin.ts`.
+- Code that reads `line.printed`, `line.words` or `verse.meaning` while a page is drawn starts the fetching, and is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `fetchVerses(ids)` or `fetchAll()`.
+- Do not read words when a file is first loaded, outside a function. That would fetch every text before the first page is drawn.
+- Name a part `<nn>-chapter.json` when a text is so long that its chapters should be fetched one at a time.
 
 ## Correcting a text
 
