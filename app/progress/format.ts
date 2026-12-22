@@ -255,11 +255,21 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
   const events = file.events.map((event) =>
     lastSaved(event) > current.clearedAt ? event : { ...event, restored: time },
   )
+  // What was kept in the file and taken off since is kept again. That takes a new event, because the newest one wins.
+  const newest = new Map(current.events.filter(isKeepEvent).map((event) => [event.name, event]))
+  for (const event of new Map(file.events.filter(isKeepEvent).map((event) => [event.name, event])).values()) {
+    const removal = newest.get(event.name)
+    if (event.value !== null && removal?.value === null && removal.at >= event.at) {
+      events.push({ ...event, id: `${event.id}-${removal.at}`, at: removal.at + 1 })
+    }
+  }
   const settings = Object.entries(file.settings).map(([key, setting]): [string, Setting] =>
     [key, setting.at > current.clearedAt ? setting : { ...setting, at: time }],
   )
   return mergeProgress(current, { ...file, clearedAt: 0, events, settings: Object.fromEntries(settings) })
 }
+
+const isKeepEvent = (event: SavedEvent): event is UnknownEvent & { name: string } => event.kind === 'keep' && isText(event.name)
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
   return ['step', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'vow-end'].includes(event.kind)
