@@ -6,12 +6,12 @@
 </script>
 
 <button type="button" {onclick} aria-label={playing ? t`Pause ${label}` : t`Play ${label}`}>
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    {#if playing}<path d="M6 5h4v14H6zM14 5h4v14h-4z" />{:else}<path d="M7 4.5v15L20 12z" />{/if}
-  </svg>
+  <span class={{ playing }} aria-hidden="true"></span>
 </button>
 
 <style>
   button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: -0.75rem 0; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
-  svg { width: 1.35rem; height: 1.35rem; fill: currentColor; }
+  /* Drawn without an image, because the page for pasted verses allows none. */
+  span { width: 0.9rem; height: 1rem; background: currentColor; clip-path: polygon(8% 0, 100% 50%, 8% 100%); }
+  .playing { clip-path: polygon(0 0, 33% 0, 33% 100%, 67% 100%, 67% 0, 100% 0, 100% 100%, 0 100%); }
 </style>
