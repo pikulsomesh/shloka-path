@@ -106,6 +106,8 @@
             </div>
           {/each}
         </div>
+      {:else if shown?.verse.href}
+        <p class="where"><strong>{describeRange(shown.verse, shown.verse)}</strong> <a href={shown.verse.href}>Show the words</a></p>
       {/if}
       <p class="turn" role="status">
         {#if player.state === 'failed'}

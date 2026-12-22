@@ -257,3 +257,7 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | A text opens as a book: one verse on each page with its meaning, or as many verses as the screen holds, with Back and Next. The menu is hidden meanwhile. The long scrolling page is a third choice under "Aa". The full reading uses the same pages | Somesh found one long list of closed verses tedious, and asked for a focus mode that turns pages and for a separate list to find a verse |
 | 2026-12-22 | Turning a page changes the address but adds no step to the browser history | Back on a phone then leaves the book at once, and does not go through every verse that was read |
 | 2026-12-22 | "All verses" is a list with one line for each verse, at `#/list/text/<id>`. Each text also remembers its own last page on the device | Finding a verse and reading are different tasks |
+| 2026-12-22 | Each new batch of chanting goes in a zip of its own in the `audio-v1` release, beside the first | Nobody has to download and upload the older clips again |
+| 2026-12-22 | The lists of clips are split by text when the app is built, and those of the long books are fetched when a chapter is opened | The first visit stays small however many books are chanted |
+| 2026-12-22 | Chanting can be saved for offline use one book at a time | All of it may soon be 160 MB |
+| 2026-12-22 | A chapter of a long book plays from its own page, not from Listen | Listen's lists hold every verse of a text, and a long book has too many for that |

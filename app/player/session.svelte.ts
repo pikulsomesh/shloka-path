@@ -26,7 +26,7 @@ class Session {
   sleep = $state(0)
 
   /** Whose playlist is in the player. A lesson has its own way of playing. */
-  private owner: 'listen' | 'lesson' = 'listen'
+  private owner: 'listen' | 'lesson' | 'book' = 'listen'
   private drone: Drone | undefined
   private voice: Teller | undefined
 
@@ -113,6 +113,16 @@ class Session {
     this.player.accompany(undefined)
     this.player.readMeanings(undefined)
     this.player.start([item])
+  }
+
+  /** Plays part of a long book, at the speed and with the pauses chosen in Listen. It leaves what was chosen there alone. */
+  startChapter(chapter: PlayerItem[], from: number): void {
+    const { speed, repeats, pause } = this.preferences
+    this.owner = 'book'
+    this.player.configure({ speed, repeats, pause, loop: false })
+    this.player.accompany(undefined)
+    this.player.readMeanings(undefined)
+    this.player.start(chapter, from)
   }
 
   /** Plays a whole text, whatever was chosen before. Without an id it is the first text. */
