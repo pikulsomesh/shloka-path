@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'settings', 'status', 'credits']
+const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'japa', 'japa/count', 'settings', 'status', 'credits']
 
 // One test for each page, because checking the whole text takes a few seconds by itself.
 for (const theme of ['light', 'dark']) {

@@ -28,6 +28,13 @@
   import { settings, show } from '../lib/settings.svelte'
   import { search, type Hit } from './search'
 
+  interface Props {
+    label?: string
+    /** Where a result leads. Without it, to its place in Read. */
+    address?: (hit: Hit) => string
+  }
+  let { label = 'Find a verse, name or meaning', address = inRead }: Props = $props()
+
   let query = $state('')
   const typed = $derived(query.trim())
   const found = $derived(typed ? search(everything(), typed) : { hits: [], total: 0 })
@@ -39,7 +46,9 @@
     return typed.length < 2 ? 'Type at least two letters, or a number.' : 'Nothing found. Try the start of the word, or an English word from its meaning.'
   })
 
-  const address = (hit: Hit) => `#/read/${hit.verse}${hit.kind === 'name' ? `/${hit.name}` : ''}`
+  function inRead(hit: Hit): string {
+    return `#/read/${hit.verse}${hit.kind === 'name' ? `/${hit.name}` : ''}`
+  }
 
   /** Closes the list, and goes to the verse even when it is already the page's address. */
   function open(hit: Hit) {
@@ -65,7 +74,7 @@
 
 <search data-script={settings.script}>
   <form onsubmit={submit}>
-    <label for="find">Find a verse, name or meaning</label>
+    <label for="find">{label}</label>
     <input
       id="find"
       type="search"
