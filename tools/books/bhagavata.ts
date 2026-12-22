@@ -69,6 +69,13 @@ export function keepStudy(chapter: string, old: string): string {
   return `${blocks.join('\n\n')}\n`
 }
 
+/** The lines that are corrected, from content/sources/bhagavata/corrections.tsv: chapter and verse, printed, corrected, why. */
+export function readCorrections(file: string): Map<string, string> {
+  const rows = file.trim().split('\n').map((row) => row.split('\t'))
+  for (const row of rows) if (row.length !== 4) throw new Error(`Not a correction: ${row.join(' | ')}`)
+  return new Map(rows.map(([at, printed, corrected]) => [`${at} ${printed}`, corrected!]))
+}
+
 const SPEAKER = /(uvāca|ovāca|ūcuḥ|ocuḥ|ūcatuḥ|ocatuḥ)$/
 const CLOSING = /^(iti|ityaṃ?) śr[īi] ?m ?ad ?bhāga/
 
@@ -206,6 +213,7 @@ const TITLES: Record<string, string> = {
   '10/53': 'Rukmiṇī', '10/80': 'Sudāmā', '10/81': 'Sudāmā', '10/87': 'Veda Stuti', '11/7': 'Avadhūta Gītā', '11/13': 'Haṃsa Gītā', '11/23': 'Bhikṣu Gītā', '11/26': 'Aila Gīta',
 }
 const SMALL_GAPS: Record<string, string> = {
+  '10/89': 'The source prints the same words for verses 55 and 56, so the real verse 56 may be missing.',
   '4/21': 'The source skips the number 45. We could not tell whether a verse is missing.',
   '8/7': 'The source skips the number 5. We could not tell whether a verse is missing.',
   '11/11': 'The source skips the number 13. We could not tell whether a verse is missing.',
@@ -227,7 +235,7 @@ function bookInfo(): BookInfo {
     meanings: true,
     state: STATE,
     gaps: [
-      'Every chapter is here. The source has typing mistakes, and most of them have not been corrected.',
+      'Every chapter is here. The source has typing mistakes. We corrected those that leave no doubt, and the lines still in doubt are listed with the source files.',
       'In many verses the source writes words apart that are recited joined, such as “yato’nvayāditarataḥ cārtheṣu”. A line can then have a syllable too many.',
       'Where two verses stood under one number, or a number was misprinted, a program put the numbers in order again.',
       'The English meanings were made from the Sanskrit by an AI. No person has checked them.',
@@ -259,8 +267,9 @@ if (process.argv[1]?.endsWith('bhagavata.ts')) {
   }
   const first = find(/^श्रीमद्भागवतपुराणम्\/स्कन्[धद]ः (\d+)\/(?:.*\/)?अध्यायः (\d+)$/)
   const second = find(/^श्रीमद्भागवत महापुराण\/स्कंध (\d+)\/अध्यायः (\d+)$/)
-  // The first copy of this chapter is full of typing mistakes, and the second is clean.
-  first.set('1/15', second.get('1/15')!)
+  // The first copy of these chapters is full of typing mistakes, and the second is clean.
+  for (const key of ['1/15', '7/2']) first.set(key, second.get(key)!)
+  const corrections = readCorrections(readFileSync(new URL('../../content/sources/bhagavata/corrections.tsv', import.meta.url), 'utf8'))
   const lengths: Record<number, number> = {}
   const speakers: Record<string, number> = {}
   for (const [b, chapters] of CHAPTERS.entries()) {
@@ -282,6 +291,14 @@ if (process.argv[1]?.endsWith('bhagavata.ts')) {
       count += verses.length
       const other = second.get(key) && readPage(second.get(key)!)
       if (other && other.verses.at(-1)?.number !== verses.at(-1)?.number) console.log(`${key}: ends at ${verses.at(-1)?.number}, the second copy at ${other.verses.at(-1)?.number}`)
+      for (const verse of verses)
+        verse.lines = verse.lines.flatMap((line) => {
+          const at = `${key}/${verse.number} ${line}`
+          const corrected = corrections.get(at)
+          if (corrected === undefined) return [line]
+          corrections.delete(at)
+          return corrected ? [corrected] : [] // Nothing in place of a line: it is not part of the verse.
+        })
       if (closing) verses.push({ prose: true, lines: [closing] })
       mkdirSync(new URL(`${b + 1}/`, OUT), { recursive: true })
       const at = new URL(`${key}.txt`, OUT)
@@ -289,6 +306,7 @@ if (process.argv[1]?.endsWith('bhagavata.ts')) {
     }
     console.log(`\n${b + 1}: ${count} verses, jumps ${jumps.length}: ${jumps.join(' ')}`)
   }
+  if (corrections.size) throw new Error(`No such line: ${[...corrections.keys()].join('\n')}`)
   console.log('\nlengths', JSON.stringify(lengths), '\nspeakers', JSON.stringify(speakers))
   // Every page used, with the version that was read. An address in place of a name is a person who gave none.
   const nameless = /^(\d+\.){3}\d+$|:|^~/
