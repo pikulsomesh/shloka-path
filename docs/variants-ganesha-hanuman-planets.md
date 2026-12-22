@@ -14,21 +14,23 @@ Everything is on Sanskrit Wikisource, whose text is under CC BY-SA 4.0. Some of 
 | Gaṇeśa Bhujaṅgam | [286227](https://sa.wikisource.org/w/index.php?oldid=286227), [286229](https://sa.wikisource.org/w/index.php?oldid=286229), [286231](https://sa.wikisource.org/w/index.php?oldid=286231) | [54838](https://sa.wikisource.org/w/index.php?oldid=54838) |
 | Gaṇeśāṣṭakam | [404167](https://sa.wikisource.org/w/index.php?oldid=404167), Gaṇeśa Purāṇa 1.91 and 1.92 | [377714](https://sa.wikisource.org/w/index.php?oldid=377714), [377715](https://sa.wikisource.org/w/index.php?oldid=377715), [377716](https://sa.wikisource.org/w/index.php?oldid=377716) |
 | Hanumat Pañcaratnam | [288089](https://sa.wikisource.org/w/index.php?oldid=288089), [288088](https://sa.wikisource.org/w/index.php?oldid=288088) | Nothing |
-| The twelve names of Hanumān | [32426](https://sa.wikisource.org/w/index.php?oldid=32426) | Nothing |
+| The twelve names of Hanumān | [32426](https://sa.wikisource.org/w/index.php?oldid=32426) | [91600](https://sa.wikisource.org/w/index.php?oldid=91600) |
 | Subrahmaṇya Bhujaṅgam | [289302](https://sa.wikisource.org/w/index.php?oldid=289302), [289303](https://sa.wikisource.org/w/index.php?oldid=289303), [371378](https://sa.wikisource.org/w/index.php?oldid=371378), [371382](https://sa.wikisource.org/w/index.php?oldid=371382), [371383](https://sa.wikisource.org/w/index.php?oldid=371383), [371384](https://sa.wikisource.org/w/index.php?oldid=371384), [371385](https://sa.wikisource.org/w/index.php?oldid=371385), [371386](https://sa.wikisource.org/w/index.php?oldid=371386), [371388](https://sa.wikisource.org/w/index.php?oldid=371388) | [38125](https://sa.wikisource.org/w/index.php?oldid=38125) |
 | Subrahmaṇyāṣṭakam | [318655](https://sa.wikisource.org/w/index.php?oldid=318655), [318691](https://sa.wikisource.org/w/index.php?oldid=318691), [318712](https://sa.wikisource.org/w/index.php?oldid=318712) | Nothing |
-| Prajñāvivardhana Kārtikeya Stotram | [91928](https://sa.wikisource.org/w/index.php?oldid=91928) | Nothing |
+| Prajñāvivardhana Kārtikeya Stotram | [91928](https://sa.wikisource.org/w/index.php?oldid=91928) | [405239](https://sa.wikisource.org/w/index.php?oldid=405239) |
 | Sūryāṣṭakam | [318934](https://sa.wikisource.org/w/index.php?oldid=318934), [318911](https://sa.wikisource.org/w/index.php?oldid=318911) | [377844](https://sa.wikisource.org/w/index.php?oldid=377844), [336157](https://sa.wikisource.org/w/index.php?oldid=336157) |
 | Navagraha Stotram | [409357](https://sa.wikisource.org/w/index.php?oldid=409357) | [378037](https://sa.wikisource.org/w/index.php?oldid=378037), [378038](https://sa.wikisource.org/w/index.php?oldid=378038) |
-| Navagraha Pīḍāhara Stotram | [409357](https://sa.wikisource.org/w/index.php?oldid=409357) | Nothing |
+| Navagraha Pīḍāhara Stotram | [409357](https://sa.wikisource.org/w/index.php?oldid=409357) | [224227](https://sa.wikisource.org/w/index.php?oldid=224227) |
 | Śani Stotram | [378038](https://sa.wikisource.org/w/index.php?oldid=378038), [378039](https://sa.wikisource.org/w/index.php?oldid=378039) | Nothing |
 | Ṛṇamocana Maṅgala Stotram | [378039](https://sa.wikisource.org/w/index.php?oldid=378039), [378064](https://sa.wikisource.org/w/index.php?oldid=378064) | Nothing |
 | Gurvaṣṭakam | [377899](https://sa.wikisource.org/w/index.php?oldid=377899) | Nothing |
 | Guru Stotram | [47000](https://sa.wikisource.org/w/index.php?oldid=47000) | [46998](https://sa.wikisource.org/w/index.php?oldid=46998), [37858](https://sa.wikisource.org/w/index.php?oldid=37858) |
 
-The eight hymns that were compared with nothing rest on a single copy, so a slip in that copy would not show.
+The five hymns that were compared with nothing rest on a single copy, so a slip in that copy would not show.
 
 Who wrote a hymn is given as tradition has it. "Attributed to Ādi Śaṅkara" means that the hymn is printed among his works, not that it is proved.
+
+All the pages listed above were checked on 22 December 2026 for signs of having been copied from sanskritdocuments.org, which this project does not use: a link to it, leftover codes such as {\म्+}, or च्ह for च्छ. The typed pages that the app follows were checked in their older versions too. None was found. That does not prove where a typed page without a named book comes from.
 
 ## Where the app differs from the copy it follows
 
@@ -37,9 +39,9 @@ Who wrote a hymn is given as tradition has it. "Attributed to Ādi Śaṅkara" m
 | Hanumat 2 | sañjīvanam | sajīvanam | One beat is missing without the ñ |
 | Hanumat 5 | dānavakulakumudaravikarasadṛkṣam | -sadṛśam | The metre and the rhyme need it |
 | Subrahmaṇyāṣṭakam 5 | nagaram | nakaram | Taken as a slip |
-| Kārtikeya 1 | senānīḥ | senānī | The regular form |
-| Kārtikeya 4 | gaṇādhīśapūrvajaḥ, "elder brother of Gaṇeśa" | guṇādīśaḥ pūrvajaḥ | The hymn says that it has 28 names, and the count comes out right only this way. **Claude's correction** |
-| Navagraha Pīḍāhara 3 | vṛṣṭihartā, "who takes rain away" | dṛṣṭihartā, "who takes sight away" | The Maṅgala hymn has the same thought with rain. **Claude's correction** |
+| Kārtikeya 1 | senānīḥ | senānī | The other copy has the regular form |
+| Kārtikeya 4 | gaṇādhīśapūrvajaḥ, "elder brother of Gaṇeśa" | guṇādīśaḥ pūrvajaḥ | The other copy, [405239](https://sa.wikisource.org/w/index.php?oldid=405239), has it, and only so do the names come to 28 |
+| Navagraha Pīḍāhara 3 | vṛṣṭihartā, "who takes rain away" | dṛṣṭihartā, "who takes sight away" | The printed book has rain twice |
 | Navagraha Pīḍāhara 8 | varṇaiśca | varṇeśca | A typing slip |
 | Navagraha Pīḍāhara 9 | śikhī | śikhīḥ | A typing slip |
 | Śani 1 | raudrayamo | raudyamo | Verse 10 names Raudra and Yama |
@@ -66,6 +68,10 @@ Who wrote a hymn is given as tradition has it. "Attributed to Ādi Śaṅkara" m
 | Guru Stotram 9 | sarvakarmavidāhine | karmabandhavidāhine (37858) |
 | Guru Stotram 11 | na guroradhikaṃ jñānam | tattvaṃ jñānātparaṃ nāsti (46998) |
 | Guru Stotram 13 | gurumantrasamo nāsti | guroḥ parataraṃ nāsti (46998) |
+
+The printed book for the Navagraha Pīḍāhara is the Saṃskāraratnamālā, volume 1, page 161. It gives these verses as blessings said over somebody else: dahatu te, "may he burn your trouble", for haratu me, "may he take away my trouble". It has mandacāraḥ, "moving slowly", in verse 7, and it gives verse 8 to Ketu and verse 9 to Rāhu, with sahasraśaḥ for sahasradṛk. The app follows the form that people recite for themselves.
+
+The other copy of the twelve names of Hanumān ends differently after the names, and has vināśakaḥ for vināśanaḥ.
 
 ## Doubts for somebody who knows the hymns
 
