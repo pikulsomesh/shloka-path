@@ -31,6 +31,11 @@ function load(): City {
 
 let place = $state.raw(load())
 
+// Another tab chose a city, or everything was deleted.
+globalThis.addEventListener?.('storage', ({ key }) => {
+  if (key === KEY || key === null) place = load()
+})
+
 /** The reader's city. It is chosen from a list, kept on this device and never sent anywhere. */
 export const chosen = {
   get place(): City {

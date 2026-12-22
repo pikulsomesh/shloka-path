@@ -1,18 +1,19 @@
 import { KEEPS, PLACE as EKADASHI_PLACE, savedKeeps, savedPlace, savedView, saveKeeps, savePlace, saveView, VIEW } from '../ekadashi/saved'
 import { ARRIVED } from '../lib/local'
-import { KEY as PLAYER, listsIn, loadPreferences, placesIn, savePreferences } from '../player/preferences'
+import { KEY as PLAYER, listsIn, loadPreferences, savePreferences } from '../player/preferences'
 import { KEY as READING_PLACE, keepPlace, lastPlace } from '../reader/place'
 import { change, KEY as SAVED, readKept } from '../saved/format'
-import type { Entries, Single } from './reconcile'
+import { LISTENING, type Entries, type Single } from './reconcile'
 
-/** Names are "favourite/<verse id>", "list/<list id>" and "lesson/<lesson id>", and the rest are in `single`. */
+/**
+ * Names are "favourite/<verse id>", "list/<list id>", "lesson/<lesson id>" and "listening/<text id>", and the rest are in
+ * `single`.
+ */
 const FAVOURITE = 'favourite/'
 const LIST = 'list/'
 const LESSON = 'lesson/'
 /** Finished lessons on sounds and letters. */
 const LESSONS = 'shloka-path-sounds'
-
-const sorted = (record: Record<string, string>) => Object.fromEntries(Object.entries(record).sort(([a], [b]) => (a < b ? -1 : 1)))
 
 function parsed(text: string): unknown {
   try {
@@ -37,7 +38,7 @@ export function readBrowser(): Entries {
   const { lists, places } = loadPreferences()
   for (const { id, ...list } of lists) found.set(LIST + id, JSON.stringify(list))
   for (const id of readLessons()) found.set(LESSON + id, 'finished')
-  if (Object.keys(places).length) found.set('listeningPlaces' satisfies Single, JSON.stringify(sorted(places)))
+  for (const [text, verse] of Object.entries(places)) if (verse) found.set(LISTENING + text, verse)
   const choices: Partial<Record<Single, string | null>> = {
     readingPlace: lastPlace()?.id,
     ekadashiPlace: savedPlace(),
@@ -74,8 +75,9 @@ export function writeBrowser(changes: ReadonlyMap<string, string | null>): void 
       const id = name.slice(LESSON.length)
       lessons = [...lessons.filter((other) => other !== id), ...(value === null ? [] : [id])]
       keys.add(LESSONS)
-    } else if (name === 'listeningPlaces') {
-      places = value === null ? {} : placesIn(parsed(value))
+    } else if (name.startsWith(LISTENING)) {
+      const { [name.slice(LISTENING.length)]: _, ...others } = places
+      places = value === null ? others : { ...others, [name.slice(LISTENING.length)]: value }
       keys.add(PLAYER)
     } else if (name === 'readingPlace') {
       keepPlace(value)
