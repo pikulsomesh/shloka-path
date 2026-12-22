@@ -162,7 +162,7 @@
     .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }
     .text { grid-area: 2 / 1; min-width: 0; }
     /* Room at the edges for the rings around what has the focus, and below for the bar that shows what is playing. */
-    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: 0; align-self: start; max-height: 100dvh; margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
+    .side { grid-area: 1 / 2 / 3 / 3; position: sticky; top: var(--above); align-self: start; max-height: calc(100dvh - var(--above)); margin: 0 -0.5rem; padding: 0 0.5rem 4rem; overflow-y: auto; }
     .side :global(search) { margin-top: 0.5rem; }
   }
   @media print {
