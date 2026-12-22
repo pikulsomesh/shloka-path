@@ -62,7 +62,7 @@ export function packBooks(): void {
     save(join(folder, 'index.json'), index)
     for (const [name, chapters] of Object.entries(files)) save(join(folder, `${name}.json`), chapters)
     const bytes = Object.values(files).reduce((sum, chapters) => sum + Buffer.byteLength(JSON.stringify(chapters)), 0)
-    return { id, title: info.title, about: info.about, order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes }
+    return { id, title: info.title, about: info.about, language: info.language ?? 'sa', order: info.order, chapters: index.divisions.reduce((sum, division) => sum + division.chapters.length, 0), bytes }
   })
   save(join(out, 'list.json'), list.sort((a, b) => a.order - b.order))
 }

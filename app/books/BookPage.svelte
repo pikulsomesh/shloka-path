@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import { LANGUAGES } from './languages'
   import type { BookEntry } from './list'
   import { loadIndex, removeBook, savedPart, saveBook } from './load'
   import { placeIn } from './place'
@@ -66,6 +67,7 @@
 </script>
 
 <h1>{book.title}</h1>
+{#if book.language !== 'sa'}<p class="language">{LANGUAGES[book.language]}</p>{/if}
 <p>{book.about}.</p>
 
 {#if failed}
@@ -80,7 +82,7 @@
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
   </p>
-  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The Sanskrit text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
+  <p class="quiet">{count(book.chapters)}, {verses.toLocaleString('en')} verses. The {LANGUAGES[book.language]} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.</p>
 
   {#each index.divisions as division (division.id)}
     <details open={division.id === (opened ?? last?.division.id) || index.divisions.length === 1}>
@@ -90,7 +92,7 @@
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
-              <span class="n">{chapter.id}</span>{#if chapter.title}<span lang="sa">{chapter.title}</span>{/if}
+              <span class="n">{chapter.id}</span>{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
               {#if chapter.detailed}<span class="tag">With meanings</span>{/if}
               {#if chapter.note}<span class="tag">Incomplete</span>{/if}
             </a>
@@ -121,6 +123,7 @@
 {/if}
 
 <style>
+  .language { display: inline-block; margin: 0; padding: 0.1rem 0.6rem; border-radius: 1rem; background: var(--accent-wash); }
   .quiet { color: var(--muted); }
   .start { margin: 1rem 0; }
   details { border-top: 1px solid var(--line); }

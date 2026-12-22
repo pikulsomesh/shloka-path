@@ -1,6 +1,9 @@
 <script lang="ts">
   import DisplayOptions from './DisplayOptions.svelte'
 
+  /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
+  let { sanskrit = true }: { sanskrit?: boolean } = $props()
+
   /** The "Aa" button. Its choices open over the page, below the nearest positioned block. */
   let open = $state(false)
   let button: HTMLButtonElement
@@ -19,7 +22,7 @@
 <button bind:this={button} type="button" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
   <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
 </button>
-<div {id} class="card" hidden={!open}><DisplayOptions /></div>
+<div {id} class="card" hidden={!open}><DisplayOptions {sanskrit} /></div>
 
 <style>
   button { flex: none; min-width: 2.25rem; padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); text-align: end; cursor: pointer; }

@@ -4,10 +4,14 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
+  import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings, show } from '../lib/settings.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
+  import { LANGUAGES } from './languages'
+  import OdiaLettersButton from './OdiaLettersButton.svelte'
+  import { odia, odiaLetters } from './odia-letters.svelte'
   import { keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
 
@@ -21,6 +25,14 @@
   const at = $derived(every.findIndex(({ part, entry }) => part.id === division && entry.id === chapter))
   const here = $derived(every[at])
   const bookLanguage = $derived(index?.language ?? 'sa')
+  const inOdia = $derived(bookLanguage === 'or')
+  const letters = $derived(odiaLetters[odia.letters])
+  $effect.pre(() => {
+    if (inOdia && odia.letters === 'odia') useScriptFont('odia')
+  })
+  $effect(() => {
+    if (inOdia && odia.letters === 'odia') saveScriptFont('odia')
+  })
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
@@ -68,7 +80,7 @@
   </nav>
 {/snippet}
 
-<p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
+<p class="book"><a href="#/book/{book.id}">{book.title}</a>{#if bookLanguage !== 'sa'}{' '}<span class="language">{LANGUAGES[bookLanguage]}</span>{/if}</p>
 <h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
 
 {#if problem === 'missing'}
@@ -78,21 +90,26 @@
 {:else if !blocks || !here}
   <p role="status">Loading the chapter</p>
 {:else}
-  {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
+  {#if here.entry.title}<p class="title" lang={inOdia ? 'en' : 'sa'}>{here.entry.title}</p>{/if}
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
-  <div class="tools"><ScriptButton /><DisplayButton /></div>
+  <div class="tools">
+    {#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}
+    <DisplayButton sanskrit={bookLanguage === 'sa'} />
+  </div>
 
-  <div class="text">
+  <div class={{ text: true, odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>
     {#each blocks as block, i (i)}
       {const language = $derived(block.language ?? bookLanguage)}
       {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
         {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
-        {#if block.speaker}<p class="speaker" lang={language}>{sanskrit ? show(block.speaker) : block.speaker}</p>{/if}
+        {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{sanskrit ? show(block.speaker) : language === 'or' ? letters.show(block.speaker) : block.speaker}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
             <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+          {:else if language === 'or'}
+            <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
           {:else}
             <p class="plain" lang={language}>{line}</p>
           {/if}
@@ -107,6 +124,7 @@
 
 <style>
   .book { margin: 0; }
+  .language { padding: 0.1rem 0.6rem; border-radius: 1rem; background: var(--accent-wash); font-size: 0.85rem; }
   .book a { line-height: 2.75rem; }
   h1 { margin-top: 0; }
   .title, .speaker { color: var(--muted); font-family: var(--script); }
@@ -116,6 +134,8 @@
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
   .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  /* Both halves of a short couplet share a row where they fit, as they are printed. */
+  .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
     .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
