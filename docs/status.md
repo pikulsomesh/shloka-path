@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31. Pull requests 34 and 37 have merged since.
+Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is pull request 31. Pull requests 34 and 37 have merged since, and the release with the long books.
 
 ## Live
 
@@ -14,12 +14,13 @@ Updated 2026-12-22 (UTC). The live test last passed on version 5d9cfb4, which is
 - **Audio (M3), since pull request 34:** a computer voice for the Viṣṇu Sahasranāma and its closing stotrams. All of it is unreviewed. Lines whose clip failed its check are passed over.
 - **Also since pull request 34:** a sign-in button on every page, and the birth star.
 - **Since pull request 37:** the app in Hindi and Odia, a shelf of texts, page-by-page reading, a wider search and links without underlines.
+- **Since the fourth release:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, downloads as PDF or e-book, and chanting for Lalitā, two Gītā chapters, the Veṅkaṭeśa hymns and the daily prayers.
 - **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
 ## Next
 
-- **This release:** long books, such as the whole Bhagavad Gītā, the Rāmāyaṇa and the Padma Purāṇa, downloads as PDF or e-book, and chanting for Lalitā, two Gītā chapters, the Veṅkaṭeśa hymns and the daily prayers.
-- **The release after that:** a Library page for all books, about 86 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, and a voice that chants on the device.
+- **This release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and for books 1 to 8 of the Odia Bhāgabata, a voice that chants on the device, and a quicker first visit.
+- **The release after that:** more chanting clips, and the rest of the Odia Bhāgabata's meanings.
 - **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
 
 ## Unreviewed
