@@ -4,7 +4,9 @@ import type { Chapter, Division } from '../../content/books.types'
 export const chapterName = (chapter: Chapter, division?: Division): string => {
   if (chapter.name) return division && division.title !== chapter.name ? `${division.title}, ${chapter.name}` : chapter.name
   if (division?.chapters.length === 1) return division.title
-  return division ? `${division.title} ${chapter.id}` : `Chapter ${chapter.id}`
+  if (!division) return `Chapter ${chapter.id}`
+  // The two numbers stay apart in "Book 10, chapter 5".
+  return /\d$/.test(division.title) ? `${division.title}, chapter ${chapter.id}` : `${division.title} ${chapter.id}`
 }
 
 const KINDS: Record<string, string> = { chaupai: 'Chaupāī', doha: 'Dohā', soratha: 'Soraṭhā', chhand: 'Chhand', shloka: 'Shloka' }

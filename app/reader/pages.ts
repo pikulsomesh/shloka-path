@@ -62,6 +62,7 @@ export const pages: PageEntry[] = [
 /** Other names of the texts. */
 /** Words for the long books. The title and the line on what a book is are found without them. */
 export const bookWords: Record<string, string> = {
+  bhagavata: 'srimad bhagavatam, shrimad bhagavata, bhagavatam, bhagwat, bhagavata mahapurana, krishna, shuka, parikshit, purana, complete',
   'padma-purana': 'padma puran, purana, complete',
   ramayana: 'ramayan, valmiki, rama, sita, hanuman, epic, complete',
   'ramcharitmanas/sundara': 'sundara kanda, sundar kand, sunderkand, sundarkand path, hanuman, lanka, ramcharitmanas, tulsidas, awadhi, hindi',
