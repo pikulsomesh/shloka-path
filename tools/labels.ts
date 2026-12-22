@@ -3,7 +3,6 @@
 //   node tools/labels.ts todo hi > todo.tsv     what is missing: the English, and where it is used
 //   node tools/labels.ts add hi done.tsv        puts translations in, and drops those whose English is gone
 // Columns of the second file: the English, the translation.
-import type { BookInfo } from '../content/books.types.ts'
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
