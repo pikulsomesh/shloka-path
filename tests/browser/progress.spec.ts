@@ -61,7 +61,7 @@ test('a level can be finished', async ({ page }) => {
     if (verse < 10) await page.getByRole('link', { name: /^Next: / }).click()
   }
   await page.getByRole('link', { name: 'All levels' }).click()
-  await expect(page.locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
+  await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
   await noSideways(page)
 })
 

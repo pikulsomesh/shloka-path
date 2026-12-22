@@ -64,6 +64,8 @@ export interface Word {
   inside?: string[]
   /** Sound change where it meets the word before it. */
   join?: string
+  /** True when the printed line keeps it apart from the word before it, against the usual sound change. Needs a note. */
+  apart?: true
   /** A short meaning, for words that are not names. */
   meaning?: string
   confidence: Confidence
@@ -83,6 +85,10 @@ export interface Name {
   meaningSource?: string
   /** The open data's form and its meaning, where the verse we print has another reading. */
   other?: { roman: string; meaning: string; meaningSource?: string }
+}
+
+/** Kept with the name in names.data.json. The app loads it separately, see tools/split-names.ts. */
+export interface Commentary {
   /** Śaṅkara's commentary. Where there is another reading, it usually explains the open data's. */
   commentary?: string
   /** The Vyākhyā that Sastry prints after it, mostly from Parāśara Bhaṭṭar. */
