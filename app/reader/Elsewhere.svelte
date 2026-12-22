@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onArrival } from '../lib/local'
+  import { onArrival, takeArrival } from '../lib/local'
   import { holdInView } from '../lib/scroll'
   import { findVerse, verseTitle } from '../lib/text'
   import { inText } from '../lib/titles'
@@ -22,10 +22,22 @@
     return found && section ? inText(found.text, verseTitle(found.verse, section)) : ''
   })
 
-  $effect(() => onArrival([key], () => {
-    const id = there()
-    reached = id && id !== here() ? id : ''
-  }))
+  const offer = (id: string | null | undefined) => (reached = id && id !== here() ? id : '')
+
+  $effect(() => {
+    const stop = onArrival([key], () => {
+      takeArrival(key)
+      offer(there())
+    })
+    // Sync can be quicker than the page. The place is read now, before the page saves its own, and compared once the
+    // page has settled on its verse.
+    const early = takeArrival(key) ? there() : null
+    const settled = early ? setTimeout(() => offer(early), 1_000) : undefined
+    return () => {
+      stop()
+      clearTimeout(settled)
+    }
+  })
 
   function go() {
     const article = document.getElementById(reached)

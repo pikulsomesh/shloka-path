@@ -24,7 +24,7 @@ export function resetSettings(): void {
  */
 export function linkSettings(store: ProgressStore, saved: () => Record<string, Setting>): void {
   const applied: Record<string, number> = {}
-  let keepOwn = remembered
+  let own = remembered
   $effect.root(() => {
     $effect(() => {
       const values = saved()
@@ -35,9 +35,9 @@ export function linkSettings(store: ProgressStore, saved: () => Record<string, S
           if (!setting || setting.at <= (applied[key] ?? 0) || !usable(key, setting.value)) continue
           applied[key] = setting.at
           known[key] = setting.value
-          if (!keepOwn) Object.assign(settings, { [key]: setting.value })
+          if (!own.has(key)) Object.assign(settings, { [key]: setting.value })
         }
-        keepOwn = false
+        own = new Set()
       })
     })
     $effect(() => {

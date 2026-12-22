@@ -1,9 +1,10 @@
-import { expect, test } from 'vitest'
+import { expect, test, vi } from 'vitest'
 import { letterGroups } from '../../app/help/letters'
 import { texts } from '../../app/lib/text'
 import { notesFor } from '../../app/sounds/beat'
 import { inside, lineOf, meeting, wordExample } from '../../app/sounds/examples'
-import { readFinished } from '../../app/sounds/finished.svelte'
+import { CHANGED } from '../../app/lib/local'
+import { finished, readFinished } from '../../app/sounds/finished.svelte'
 import { lessons } from '../../app/sounds/lessons'
 import { syllablesOf } from '../../app/sounds/syllables'
 import { weights } from '../../tools/newtext/metre'
@@ -70,4 +71,14 @@ test('a heavy syllable lasts two beats', () => {
 test('damaged records start the course again', () => {
   expect(readFinished('["breath", 3]')).toEqual(['breath'])
   for (const text of [null, '{', '{}', 'null']) expect(readFinished(text)).toEqual([])
+})
+
+test('a finished lesson is announced, so that it can follow the learner to other devices', () => {
+  const told: string[] = []
+  const kept = new Map<string, string>()
+  vi.stubGlobal('localStorage', { getItem: (key: string) => kept.get(key) ?? null, setItem: (key: string, value: string) => kept.set(key, value) })
+  vi.stubGlobal('dispatchEvent', (event: Event) => told.push(event.type))
+  finished.add('vowels')
+  vi.unstubAllGlobals()
+  expect(told).toEqual([CHANGED])
 })

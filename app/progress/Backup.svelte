@@ -1,7 +1,9 @@
 <script lang="ts">
   import { thisDevice } from '../lib/this-device.svelte'
   import './buttons.css'
+  import { carryNow } from '../carry/carry'
   import { withoutRemoved } from '../carry/reconcile'
+  import { deleteAllTakes } from '../coach/takes'
   import { dayOf } from './days'
   import { FormatError, parseProgress } from './format'
   import { noteExport, progress } from './progress.svelte'
@@ -17,7 +19,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial']
 
   function clearDevice() {
     thisDevice.choose('auto')
@@ -51,9 +53,12 @@
 
   const exportFile = () =>
     attempt(async () => {
+      const store = saving()
+      // A place that has only just moved belongs in the file too.
+      await carryNow()
       const now = Date.now()
       const name = `shloka-path-progress-${dayOf(now)}.json`
-      const url = URL.createObjectURL(new Blob([JSON.stringify({ ...withoutRemoved(await saving().read()), kept: saved.all })], { type: 'application/json' }))
+      const url = URL.createObjectURL(new Blob([JSON.stringify({ ...withoutRemoved(await store.read()), kept: saved.all })], { type: 'application/json' }))
       const link = document.createElement('a')
       link.href = url
       link.download = name
@@ -92,8 +97,11 @@
 
   const remove = () =>
     attempt(async () => {
-      if (voices.list.length) await voices.removeAll()
-      await saving().clear()
+      const store = saving()
+      // Always, because this page may not know of a recording made in another tab, or of one it failed to list.
+      await voices.removeAll()
+      await deleteAllTakes()
+      await store.clear()
       resetSettings()
       clearDevice()
       saved.clear()
@@ -118,8 +126,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak, settings, reading places, playlists, favourites, notes, unfinished japa rounds, birth star, the verses you pasted and the voices you recorded.
-        Export a file first if you might want your history, settings, playlists, favourites and notes back. The file does not hold your birth star, pasted verses, unfinished rounds or recorded voices. Saved audio and any answers from review mode stay on this device.
+        This deletes your practice history, streak, settings, reading places, playlists, favourites, notes, unfinished japa rounds, birth star, chosen city, the verses you pasted and the voices you recorded.
+        Export a file first if you might want your history, settings, playlists, favourites and notes back. The file does not hold your birth star, chosen city, pasted verses, unfinished rounds or recorded voices. Saved audio and any answers from review mode stay on this device.
         If you use sync, everything that syncs is deleted from your other devices too. Notes on them stay.
       </p>
       <div class="actions">
