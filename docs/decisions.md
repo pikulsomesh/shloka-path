@@ -146,3 +146,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The keys are the arrows, Space, Escape and Ctrl or Command with K. No single letters | A letter key can be set off by dictation, and would need a setting to turn it off |
 | 2026-12-22 | Opening the installed app again on a computer brings its window forward | A second window would stop the sound and lose the place |
 | 2026-12-22 | Listen does not offer Drive mode to someone with a mouse and a wide window. Its address still works | Nobody drives with a laptop |
+| 2026-12-22 | Search reads every script the app can show, and puts the text being read first. Tamil is matched by rows of sounds, because it has one letter for k, kh, g and gh | Several texts number their verses from 1, so a bare number has to mean the open one |
