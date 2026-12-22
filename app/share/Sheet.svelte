@@ -19,6 +19,9 @@
   }
 </script>
 
+<!-- The way back leads to another page, which the panel would cover. -->
+<svelte:window onhashchange={onclose} />
+
 <!-- Escape closes this alone, and not also the panel it was opened from. -->
 <dialog
   {@attach open}

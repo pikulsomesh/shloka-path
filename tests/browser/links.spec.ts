@@ -123,6 +123,16 @@ test('the app is shared in a language for somebody else, and the reader’s own 
   expect(await saved(page)).toEqual(['roman', 'en'])
 })
 
+test('the way back closes the sheet for sharing', async ({ page }) => {
+  await page.goto('./#/library')
+  await page.goto('./#/credits')
+  await page.getByRole('button', { name: 'Share the app' }).click()
+  await expect(page.getByRole('dialog', { name: 'Share the app' })).toBeVisible()
+  await page.goBack()
+  await expect(page.getByRole('heading', { level: 1, name: 'Library' })).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+})
+
 test('a page being read is shared from the panel behind the gear, which stays open', async ({ page }) => {
   await page.goto('./#/read/vsn-names-7')
   await page.getByRole('button', { name: 'Reading settings' }).click()

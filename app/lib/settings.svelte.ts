@@ -149,7 +149,7 @@ export function leaveLink(): void {
 /** What the reader has chosen, whatever a link shows at the moment. This is what is saved. */
 export const ownSettings = (): Settings => ({ ...settings, ...link.own })
 
-/** English beside Roman or Devanagari letters is how the app starts, so that says nothing about other scripts. */
+/** For a link: English beside Roman or Devanagari letters is how the app starts, so that says nothing about other scripts. */
 const cameFrom = (language: Language, script: Script) => (language === 'en' && !languageOfScript(script) ? 'script' : 'reader')
 
 /** Makes a choice of the reader's own. While a link's choices are shown, only the one just made changes among them. */
@@ -176,7 +176,7 @@ export function chooseScript(script: Script): void {
 
 /**
  * Changes the language of the meanings, and of the menus where they are translated. The verses come in its script, unless
- * the reader has chosen other letters. From then on the language stays when the script changes.
+ * the reader has chosen other letters. From then on the language stays when the script changes, English too.
  */
 export function chooseLanguage(language: Language): void {
   const { script } = languages[language]
@@ -184,7 +184,7 @@ export function chooseLanguage(language: Language): void {
     to.meanings = language
     to.menus = 'on'
     if (to.scriptFrom === 'language') to.script = script
-    to.languageFrom = cameFrom(language, to.script)
+    to.languageFrom = 'reader'
   }, { meanings: language, menus: 'on', ...(settings.scriptFrom === 'language' && { script }) })
 }
 
