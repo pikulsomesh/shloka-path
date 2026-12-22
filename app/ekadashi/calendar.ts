@@ -48,6 +48,9 @@ export interface Ending {
 export const endingsOf = ({ breakFast }: Ekadashi): Ending[] =>
   (['smarta', 'vaishnava'] as const).map((tradition) => ({ tradition, window: breakFast[tradition] }))
 
+/** True once the time to break a fast has passed. "now" is the local time in the same city, as YYYY-MM-DDTHH:MM. */
+export const isOver = ({ window }: Ending, now: string): boolean => now > window[1]
+
 /** The fasts that are broken on a day. */
 export const breaksOn = (day: string, dates = cityDates()): Ending[] =>
   dates.flatMap(endingsOf).filter(({ window }) => window[0].startsWith(day))
