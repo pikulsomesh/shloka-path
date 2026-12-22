@@ -60,6 +60,8 @@ Revisions are on [Sanskrit Wikisource](https://sa.wikisource.org) unless Telugu 
 
 Other wordings of a whole line are shown in the app beside that line.
 
+A second reading by Claude on 22 December 2026 asked about four more lines. Each was compared with its page again and stays as printed, with a note on the word: Lakṣmī 9 puṣṭiṃ (another version has tuṣṭiṃ), Durgā, first line of the opening verse, asya (yasya), Subrahmaṇya 11 rogaghno (coraghno) and Subrahmaṇya 14 brāhmaṇyo (brahmaṇyo). The other versions were seen by the second reader on shlokam.org, and nothing was copied from there.
+
 ## What was left out, and why
 
 - **The 108 names of Viṣṇu that begin with viṣṇur jiṣṇur vaṣaṭkāraḥ**, and **the hymn in verse of Hanumān’s names**: no copy was found that is free to use. A copy of the second one on Sanskrit Wikisource seems to come from sanskritdocuments.org, so nothing was taken from it.
