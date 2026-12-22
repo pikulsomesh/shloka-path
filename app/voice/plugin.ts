@@ -1,4 +1,3 @@
 import type { Plugin } from '../lib/plugin'
-import VoicePage from './VoicePage.svelte'
 
-export default { pages: [{ route: 'voice', component: VoicePage, parent: 'read' }] } satisfies Plugin
+export default { pages: [{ route: 'voice', load: () => import('./VoicePage.svelte'), parent: 'read' }] } satisfies Plugin

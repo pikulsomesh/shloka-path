@@ -2,17 +2,18 @@ import { createSubscriber } from 'svelte/reactivity'
 import type { Line, Part, Verse, Word } from '../../content/types'
 
 /**
- * Chapters that are fetched when they are needed: every content/texts/<id>/<nn>-chapter.json. The app starts with an
- * outline of each, made by tools/outlines.ts: which verses there are and how many lines each has.
+ * Verses that are fetched when they are needed: every file of every text but the Viṣṇu Sahasranāma. The app starts with an
+ * outline of each file, made by tools/outlines.ts: which verses there are and how many lines each has. "Chapter" stands for
+ * such a file here.
  *
  * A verse from an outline can be used like any other. Reading its words, its meaning or who speaks fetches the chapter.
  * Until it is here the words are empty, and whatever was drawn from them is drawn again when they arrive.
- * App.svelte fetches the chapter of a verse named in the address before it opens the page.
+ * App.svelte fetches what the address names, and what a page says it needs, before it opens the page.
  */
 export interface Outline {
   section: string
   title: string
-  verses: (Pick<Verse, 'id' | 'number' | 'metre' | 'metreNote' | 'review'> & { speaker?: true; lines: number })[]
+  verses: (Pick<Verse, 'id' | 'number' | 'metre' | 'metreNote' | 'review'> & { speaker?: true; lines: number; opening?: string })[]
 }
 
 interface Chapter {
@@ -52,10 +53,15 @@ function chapter(load: () => Promise<Part>): Chapter {
 
 const NO_WORDS: Word[] = []
 
+const openings = new Map<string, string>()
+/** How a verse without a number begins, which is what lists call it by. It is here before the verse itself. */
+export const openingOf = (verse: Verse): string | undefined => openings.get(verse.id) ?? verse.lines[0]?.printed
+
 /** The verses of an outline, which fill themselves when `load` has fetched the chapter. */
 export function versesOf(outline: Outline, load: () => Promise<Part>): Verse[] {
   const own = chapter(load)
-  return outline.verses.map(({ speaker, lines, ...known }) => {
+  return outline.verses.map(({ speaker, lines, opening, ...known }) => {
+    if (opening) openings.set(known.id, opening)
     chapterOf.set(known.id, own)
     const whole = (): Verse | undefined => {
       own.follow()
@@ -84,9 +90,6 @@ export function versesOf(outline: Outline, load: () => Promise<Part>): Verse[] {
     }
   })
 }
-
-/** Whether a verse belongs to a chapter that is fetched when it is needed. */
-export const isFetched = (verseId: string): boolean => chapterOf.has(verseId)
 
 /** Fetches the chapters of these verses. Nothing to wait for when they are here already or when an id is not a verse. */
 export function fetchVerses(ids: readonly string[]): Promise<unknown> | undefined {

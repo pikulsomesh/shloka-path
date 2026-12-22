@@ -1,4 +1,3 @@
 import type { Plugin } from '../lib/plugin'
-import OwnPage from './OwnPage.svelte'
 
-export default { pages: [{ route: 'my-verses', component: OwnPage, parent: 'read' }] } satisfies Plugin
+export default { pages: [{ route: 'my-verses', load: () => import('./OwnPage.svelte'), parent: 'read' }] } satisfies Plugin

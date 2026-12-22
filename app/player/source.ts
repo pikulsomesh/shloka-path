@@ -1,4 +1,5 @@
 import { METRES } from '../lib/metre'
+import { openingOf } from '../lib/chapters'
 import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
 import { voices, voiceSamples } from '../voice/voices.svelte'
@@ -14,7 +15,7 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
   text.sections.flatMap((section) =>
     section.verses.map((verse) => ({
       id: verse.id,
-      get label() { return verse.number ? t`Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title) },
+      get label() { return verse.number ? t`Verse ${verse.number}` : opening(openingOf(verse) ?? section.title) },
       number: verse.number,
       text: { id: text.id, get title() { return text.title } },
       sectionId: section.id,

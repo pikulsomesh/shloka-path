@@ -16,7 +16,7 @@
   import { findText, findVerse, texts, verseTitle } from '../lib/text'
   import { currentPlace, keepPlaceIn, KEY as PLACE, lastPlace, placeInHistory, returnTo, savePlace } from '../reader/place'
   import Elsewhere from '../reader/Elsewhere.svelte'
-  import { chapterToOpen, isByChapter } from '../reader/chapter'
+  import { chapterToOpen } from '../reader/chapter'
   import Contents from '../reader/Contents.svelte'
   import Search from '../reader/Search.svelte'
   import PageChoice from '../reader/PageChoice.svelte'
@@ -32,7 +32,7 @@
   $effect(() => noteText(text.id))
 
   /** A long text shows one chapter at a time, so that a phone is not kept busy with all of it. */
-  const chapter = $derived((void rest, isByChapter(text)) ? chapterToOpen(text, target?.verse) : undefined)
+  const chapter = $derived((void rest, text.byChapter) ? chapterToOpen(text, target?.verse) : undefined)
   // The address of the book opens the chapter read last, which is another one later. Back must return to this one.
   $effect(() => {
     if (chapter && !target) history.replaceState(history.state, '', `#/read/${chapter.verses[0]!.id}`)

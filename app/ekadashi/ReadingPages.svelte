@@ -4,7 +4,7 @@
   import Elsewhere from '../reader/Elsewhere.svelte'
   import TextPages from '../reader/TextPages.svelte'
   import { cameFrom } from './came-from'
-  import { PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { CLOSING, PLACE, savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
 
   /** The full reading, one page after another. Reading.svelte is the same on one long page. */
   let { onfinish }: { onfinish: () => void } = $props()
@@ -12,7 +12,7 @@
   const from = cameFrom()
 
   const text = texts.find(({ id }) => id === 'vsn')!
-  const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
+  const closing = texts.filter(({ id }) => CLOSING.includes(id))
 
   let view = $state<ReadingView>(savedView())
   $effect(() => saveView(view))
