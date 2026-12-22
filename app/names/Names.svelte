@@ -4,16 +4,17 @@
   import { show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
   import TranslationNote from '../meanings/TranslationNote.svelte'
+  import Commentaries from './Commentaries.svelte'
   import NameRow from './NameRow.svelte'
   import Repeat from './Repeat.svelte'
   import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
 
-  /** Nothing, a theme, "repeats" (with the number of a name to open at), or "others". */
+  /** Nothing, a theme, "repeats" (with the number of a name to open at), "others" or "commentaries". */
   let { rest }: { rest: string[] } = $props()
 
   const same = repeated(names)
   const page = $derived(rest[0] ?? '')
-  const titles: Record<string, string> = { repeats: 'Names that repeat', others: 'Names without a theme' }
+  const titles: Record<string, string> = { repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side' }
 
   let file = $state.raw<ThemeFile | null>(null)
   let failed = $state(false)
@@ -47,6 +48,8 @@
   <p>{same.length} of the names are printed more than once. Open one to see how Śaṅkara’s commentary explains it in each place.</p>
   <p class="quiet">Translated by R. A. Sastry, 1927. The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
   {#each same as group (group[0]!.n)}<Repeat same={group} />{/each}
+{:else if page === 'commentaries'}
+  <Commentaries />
 {:else if failed}
   <p>The themes could not be loaded. Check your connection, then open this page again.</p>
 {:else if file}
@@ -87,6 +90,18 @@
             <strong>{titles.repeats}</strong>
             <span class="quiet">{same.length} names</span>
             <span class="about">The same name in different places, such as <span class="sanskrit" lang="sa">{show(same[0]![0]!.roman)}</span>, and what the commentary says each time.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#/names/commentaries">
+            <strong>{titles.commentaries}</strong>
+            <span class="about">Names that Śaṅkara explains one way and another commentary explains differently.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#/offering">
+            <strong>The names, one by one</strong>
+            <span class="about">Say all thousand in order, each with “namaḥ”, a bow.</span>
           </a>
         </li>
       </ul>

@@ -22,6 +22,9 @@ const pages = [
   'names/avatars',
   'names/repeats',
   'names/others',
+  'names/commentaries',
+  'offering',
+  'offering/say',
   'name/1',
 ]
 
