@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "grahāṇāmādirādityo lokarakṣaṇakārakaḥ",
-          "easy": "grahāṇā-mādirā-dityo loka-rakṣaṇa-kārakaḥ",
+          "easy": "grahāṇā-mādi-rādityo loka-rakṣaṇa-kārakaḥ",
           "words": [
             {
               "form": "grahāṇām",
@@ -143,7 +143,7 @@
       "lines": [
         {
           "printed": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ",
-          "easy": "rohiṇīśaḥ sudhā-mūrtiḥ sudhā-gātraḥ sudhā-śanaḥ",
+          "easy": "rohiṇīśaḥ sudhāmūrtiḥ sudhāgātraḥ sudhāśanaḥ",
           "words": [
             {
               "form": "rohiṇīśaḥ",
@@ -282,7 +282,7 @@
       "lines": [
         {
           "printed": "bhūmiputro mahātejā jagatāṃ bhayakṛtsadā",
-          "easy": "bhūmi-putro mahā-tejā jagatāṃ bhaya-kṛtsadā",
+          "easy": "bhūmiputro mahātejā jagatāṃ bhayakṛt-sadā",
           "words": [
             {
               "form": "bhūmiputraḥ",
@@ -349,7 +349,7 @@
         },
         {
           "printed": "vṛṣṭikṛdvṛṣṭihartā ca pīḍāṃ haratu me kujaḥ",
-          "easy": "vṛṣṭi-kṛdvṛṣṭi-hartā ca pīḍāṃ haratu me kujaḥ",
+          "easy": "vṛṣṭikṛd-vṛṣṭi-hartā ca pīḍāṃ haratu me kujaḥ",
           "words": [
             {
               "form": "vṛṣṭikṛt",
@@ -458,7 +458,7 @@
       "lines": [
         {
           "printed": "utpātarūpo jagatāṃ candraputro mahādyutiḥ",
-          "easy": "utpāta-rūpo jagatāṃ candra-putro mahā-dyutiḥ",
+          "easy": "utpāta-rūpo jagatāṃ candraputro mahādyutiḥ",
           "words": [
             {
               "form": "utpātarūpaḥ",
@@ -470,7 +470,8 @@
                 0
               ],
               "meaning": "whose form is an omen",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Utpāta is an unusual sign in the sky or on earth, often a warning."
             },
             {
               "form": "jagatām",
@@ -514,7 +515,7 @@
         },
         {
           "printed": "sūryapriyakaro vidvānpīḍāṃ haratu me budhaḥ",
-          "easy": "sūrya-priya-karo vidvān-pīḍāṃ haratu me budhaḥ",
+          "easy": "sūrya-priya-karo vidvānpīḍāṃ haratu me budhaḥ",
           "words": [
             {
               "form": "sūryapriyakaraḥ",
@@ -604,7 +605,7 @@
       "lines": [
         {
           "printed": "devamantrī viśālākṣaḥ sadā lokahite rataḥ",
-          "easy": "deva-mantrī viśālākṣaḥ sadā loka-hite rataḥ",
+          "easy": "devamantrī viśālākṣaḥ sadā lokahite rataḥ",
           "words": [
             {
               "form": "devamantrī",
@@ -750,7 +751,7 @@
       "lines": [
         {
           "printed": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ",
-          "easy": "daitya-mantrī gurus-teṣāṃ prāṇadaśca mahā-matiḥ",
+          "easy": "daityamantrī gurusteṣāṃ prāṇadaśca mahāmatiḥ",
           "words": [
             {
               "form": "daityamantrī",
@@ -852,7 +853,8 @@
               ],
               "join": "ḥ before t becomes s",
               "meaning": "of the bright planets",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Taken as the planets that look like stars, without the Sun and the Moon."
             },
             {
               "form": "ca",
@@ -929,7 +931,7 @@
       "lines": [
         {
           "printed": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ",
-          "easy": "sūrya-putro dīrgha-deho viśālākṣaḥ śiva-priyaḥ",
+          "easy": "sūryaputro dīrghadeho viśālākṣaḥ śivapriyaḥ",
           "words": [
             {
               "form": "sūryaputraḥ",
@@ -988,7 +990,7 @@
         },
         {
           "printed": "dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
-          "easy": "dīrghā-cāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
+          "easy": "dīrghācāraḥ prasannātmā pīḍāṃ haratu me śaniḥ",
           "words": [
             {
               "form": "dīrghācāraḥ",
@@ -1003,7 +1005,8 @@
                 "a + ā becomes ā"
               ],
               "meaning": "whose course is long",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "It can be divided as dīrgha and ācāra, or dīrgha and cāra. Saturn takes the longest to go round the sky."
             },
             {
               "form": "prasannātmā",
@@ -1083,7 +1086,7 @@
       "lines": [
         {
           "printed": "anekarūpavarṇaiśca śataśo’tha sahasradṛk",
-          "easy": "aneka-rūpa-varṇaiśca śataśo’tha sahasra-dṛk",
+          "easy": "aneka-rūpa-varṇaiśca śataśo’tha sahasradṛk",
           "words": [
             {
               "form": "anekarūpavarṇaiḥ",
@@ -1162,7 +1165,8 @@
                 0
               ],
               "meaning": "whose form is an omen",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Utpāta is an unusual sign in the sky or on earth, often a warning."
             },
             {
               "form": "jagatām",
@@ -1240,7 +1244,7 @@
       "lines": [
         {
           "printed": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ",
-          "easy": "mahā-śirā mahā-vaktro dīrgha-daṃṣṭro mahā-balaḥ",
+          "easy": "mahāśirā mahāvaktro dīrghadaṃṣṭro mahābalaḥ",
           "words": [
             {
               "form": "mahāśirāḥ",

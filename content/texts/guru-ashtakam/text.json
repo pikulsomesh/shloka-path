@@ -1,7 +1,10 @@
 {
   "id": "guru-ashtakam",
   "title": "Gurvaṣṭakam",
-  "order": 44,
-  "source": "Sanskrit Wikisource, details to follow",
-  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0"
+  "order": 65,
+  "kind": "hymns",
+  "language": "sa",
+  "source": "Traditional, attributed to Ādi Śaṅkara. Typed from Sanskrit Wikisource, revision 377899: the page of the Bṛhatstotraratnākara of 1912. Differences are listed in docs/variants-ganesha-hanuman-planets.md",
+  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0",
+  "wordsLate": true
 }

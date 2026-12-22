@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "akhaṇḍamaṇḍalākāraṃ vyāptaṃ yena carācaram",
-          "easy": "akhaṇḍa-maṇḍalā-kāraṃ vyāptaṃ yena carā-caram",
+          "easy": "akhaṇḍa-maṇḍalā-kāraṃ vyāptaṃ yena carācaram",
           "words": [
             {
               "form": "akhaṇḍamaṇḍalākāram",
@@ -71,7 +71,7 @@
         },
         {
           "printed": "tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
-          "easy": "tatpadaṃ darśitaṃ yena tasmai śrī-gurave namaḥ",
+          "easy": "tatpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "tatpadam",
@@ -200,7 +200,7 @@
         },
         {
           "printed": "cakṣurunmīlitaṃ yena tasmai śrīgurave namaḥ",
-          "easy": "cakṣu-runmī-litaṃ yena tasmai śrī-gurave namaḥ",
+          "easy": "cakṣu-runmīlitaṃ yena tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "cakṣuḥ",
@@ -289,7 +289,7 @@
       "lines": [
         {
           "printed": "gururbrahmā gururviṣṇurgururdevo maheśvaraḥ",
-          "easy": "gurur-brahmā gurur-viṣṇur-gurur-devo maheśvaraḥ",
+          "easy": "gururbrahmā gurur-viṣṇur-gurur-devo maheśvaraḥ",
           "words": [
             {
               "form": "guruḥ",
@@ -381,7 +381,7 @@
         },
         {
           "printed": "gurureva paraṃ brahma tasmai śrīgurave namaḥ",
-          "easy": "guru-reva paraṃ brahma tasmai śrī-gurave namaḥ",
+          "easy": "gurureva paraṃ brahma tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "guruḥ",
@@ -551,7 +551,7 @@
         },
         {
           "printed": "tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
-          "easy": "tvaṃpadaṃ darśitaṃ yena tasmai śrī-gurave namaḥ",
+          "easy": "tvaṃpadaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "tvaṃpadam",
@@ -719,7 +719,7 @@
         },
         {
           "printed": "asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
-          "easy": "asitvaṃ darśitaṃ yena tasmai śrī-gurave namaḥ",
+          "easy": "asitvaṃ darśitaṃ yena tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "asitvam",
@@ -731,7 +731,8 @@
                 0
               ],
               "meaning": "the being of \"you are\"",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "A made-up noun from asi, \"you are\", the last word of the saying tat tvam asi."
             },
             {
               "form": "darśitam",
@@ -809,7 +810,7 @@
       "lines": [
         {
           "printed": "sarvaśrutiśiroratnavirājitapadāmbujaḥ",
-          "easy": "sarva-śruti-śiro-ratna-virājita-padām-bujaḥ",
+          "easy": "sarva-śruti-śiro-ratna-virājita-padāmbujaḥ",
           "words": [
             {
               "form": "sarvaśrutiśiroratnavirājitapadāmbujaḥ",
@@ -836,7 +837,7 @@
         },
         {
           "printed": "vedāntāmbujasūryo yastasmai śrīgurave namaḥ",
-          "easy": "vedān-tāmbuja-sūryo yas-tasmai śrī-gurave namaḥ",
+          "easy": "vedān-tāmbuja-sūryo yastasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "vedāntāmbujasūryaḥ",
@@ -919,7 +920,7 @@
       "lines": [
         {
           "printed": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam",
-          "easy": "caitanyaṃ śāśvataṃ śāntaṃ vyomā-tītaṃ nirañ-janam",
+          "easy": "caitanyaṃ śāśvataṃ śāntaṃ vyomātītaṃ nirañjanam",
           "words": [
             {
               "form": "caitanyam",
@@ -988,7 +989,7 @@
         },
         {
           "printed": "nādabindukalātītaṃ tasmai śrīgurave namaḥ",
-          "easy": "nāda-bindu-kalā-tītaṃ tasmai śrī-gurave namaḥ",
+          "easy": "nāda-bindu-kalātītaṃ tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "nādabindukalātītam",
@@ -1060,7 +1061,7 @@
       "lines": [
         {
           "printed": "jñānaśaktisamārūḍhastattvamālāvibhūṣitaḥ",
-          "easy": "jñāna-śakti-samā-rūḍhas-tattva-mālā-vibhū-ṣitaḥ",
+          "easy": "jñāna-śakti-samārūḍhas-tattva-mālā-vibhūṣitaḥ",
           "words": [
             {
               "form": "jñānaśaktisamārūḍhaḥ",
@@ -1093,7 +1094,7 @@
         },
         {
           "printed": "bhuktimuktipradātā yastasmai śrīgurave namaḥ",
-          "easy": "bhukti-mukti-pradātā yas-tasmai śrī-gurave namaḥ",
+          "easy": "bhukti-mukti-pradātā yastasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "bhuktimuktipradātā",
@@ -1172,7 +1173,7 @@
       "lines": [
         {
           "printed": "anekajanmasamprāptasarvakarmavidāhine",
-          "easy": "aneka-janma-samprāpta-sarva-karma-vidā-hine",
+          "easy": "aneka-janma-samprāpta-sarva-karma-vidāhine",
           "words": [
             {
               "form": "anekajanmasamprāptasarvakarmavidāhine",
@@ -1202,7 +1203,7 @@
         },
         {
           "printed": "svātmajñānaprabhāveṇa tasmai śrīgurave namaḥ",
-          "easy": "svātma-jñāna-prabhā-veṇa tasmai śrī-gurave namaḥ",
+          "easy": "svātma-jñāna-prabhāveṇa tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "svātmajñānaprabhāveṇa",
@@ -1320,7 +1321,8 @@
                 2
               ],
               "meaning": "the lighting up",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "It goes with the uncertain word after it."
             },
             {
               "form": "kṣarasampadām",
@@ -1340,7 +1342,7 @@
         },
         {
           "printed": "guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
-          "easy": "guroḥ pādo-dakaṃ yasya tasmai śrī-gurave namaḥ",
+          "easy": "guroḥ pādodakaṃ yasya tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "guroḥ",
@@ -1531,7 +1533,7 @@
         },
         {
           "printed": "na guroradhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
-          "easy": "na guro-radhikaṃ jñānaṃ tasmai śrī-gurave namaḥ",
+          "easy": "na guro-radhikaṃ jñānaṃ tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "na",
@@ -1639,7 +1641,7 @@
       "lines": [
         {
           "printed": "mannāthaḥ śrījagannātho madguruḥ śrījagadguruḥ",
-          "easy": "mannāthaḥ śrī-jagan-nātho mad-guruḥ śrī-jagad-guruḥ",
+          "easy": "mannāthaḥ śrījagan-nātho madguruḥ śrījagad-guruḥ",
           "words": [
             {
               "form": "mannāthaḥ",
@@ -1708,7 +1710,7 @@
         },
         {
           "printed": "mamātmā sarvabhūtātmā tasmai śrīgurave namaḥ",
-          "easy": "mamātmā sarva-bhūtātmā tasmai śrī-gurave namaḥ",
+          "easy": "mamātmā sarva-bhūtātmā tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "mama",
@@ -1878,7 +1880,7 @@
         },
         {
           "printed": "gurumantrasamo nāsti tasmai śrīgurave namaḥ",
-          "easy": "guru-mantra-samo nāsti tasmai śrī-gurave namaḥ",
+          "easy": "guru-mantra-samo nāsti tasmai śrīgurave namaḥ",
           "words": [
             {
               "form": "gurumantrasamaḥ",
@@ -1976,7 +1978,7 @@
       "lines": [
         {
           "printed": "brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ",
-          "easy": "brahmā-nandaṃ parama-sukhadaṃ kevalaṃ jñāna-mūrtiṃ",
+          "easy": "brahmānandaṃ parama-sukhadaṃ kevalaṃ jñānamūrtiṃ",
           "words": [
             {
               "form": "brahmānandam",
@@ -2036,7 +2038,7 @@
         },
         {
           "printed": "dvandvātītaṃ gaganasadṛśaṃ tattvamasyādilakṣyam",
-          "easy": "dvandvā-tītaṃ gagana-sadṛśaṃ tattva-masyādi-lakṣyam",
+          "easy": "dvandvātītaṃ gagana-sadṛśaṃ tattva-masyādi-lakṣyam",
           "words": [
             {
               "form": "dvandvātītam",
@@ -2089,7 +2091,7 @@
         },
         {
           "printed": "ekaṃ nityaṃ vimalamacalaṃ sarvadhīsākṣibhūtaṃ",
-          "easy": "ekaṃ nityaṃ vimala-macalaṃ sarvadhī-sākṣi-bhūtaṃ",
+          "easy": "ekaṃ nityaṃ vimala-macalaṃ sarva-dhīsākṣi-bhūtaṃ",
           "words": [
             {
               "form": "ekam",
@@ -2158,7 +2160,7 @@
         },
         {
           "printed": "bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
-          "easy": "bhāvā-tītaṃ triguṇa-rahitaṃ sad-guruṃ taṃ namāmi",
+          "easy": "bhāvātītaṃ triguṇa-rahitaṃ sadguruṃ taṃ namāmi",
           "words": [
             {
               "form": "bhāvātītam",

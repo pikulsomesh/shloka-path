@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "yogīśvaro mahāsenaḥ kārtikeyo’gninandanaḥ",
-          "easy": "yogīśvaro mahā-senaḥ kārti-keyo’gni-nandanaḥ",
+          "easy": "yogīśvaro mahāsenaḥ kārtikeyo-’gninandanaḥ",
           "words": [
             {
               "form": "yogīśvaraḥ",
@@ -79,7 +79,8 @@
                 0
               ],
               "meaning": "Skanda",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Different old sources explain the name in different ways, such as \"the one who leaps\" or \"the one who was spilled\"."
             },
             {
               "form": "kumāraḥ",
@@ -182,7 +183,7 @@
       "lines": [
         {
           "printed": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ",
-          "easy": "gāṅgeyas-tāmra-cūḍaśca brahma-cārī śikhi-dhvajaḥ",
+          "easy": "gāṅgeyas-tāmra-cūḍaśca brahmacārī śikhidhvajaḥ",
           "words": [
             {
               "form": "gāṅgeyaḥ",
@@ -206,7 +207,8 @@
               ],
               "join": "ḥ before t becomes s",
               "meaning": "the one with the rooster, \"copper crest\"",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Tāmracūḍa is a word for a rooster. Here it is taken as the one who has it on the banner."
             },
             {
               "form": "ca",
@@ -248,7 +250,7 @@
         },
         {
           "printed": "tārakārirumāputraḥ krauñcāriśca ṣaḍānanaḥ",
-          "easy": "tārakā-rirumā-putraḥ krauñcā-riśca ṣaḍā-nanaḥ",
+          "easy": "tārakā-rirumā-putraḥ krauñcāriśca ṣaḍānanaḥ",
           "words": [
             {
               "form": "tārakāriḥ",
@@ -461,7 +463,7 @@
       "lines": [
         {
           "printed": "śarajanmā gaṇādhīśapūrvajo muktimārgakṛt",
-          "easy": "śara-janmā gaṇā-dhīśa-pūrvajo mukti-mārga-kṛt",
+          "easy": "śarajanmā gaṇādhīśa-pūrvajo mukti-mārgakṛt",
           "words": [
             {
               "form": "śarajanmā",
@@ -490,7 +492,8 @@
                 "a + a becomes ā"
               ],
               "meaning": "the elder brother of Gaṇeśa",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "This reading is a correction. The page has guṇādīśaḥ pūrvajaḥ."
             },
             {
               "form": "muktimārgakṛt",
@@ -517,7 +520,7 @@
         },
         {
           "printed": "sarvāgamapraṇetā ca vāñchitārthapradarśanaḥ",
-          "easy": "sarvā-gama-praṇetā ca vāñchi-tārtha-pradar-śanaḥ",
+          "easy": "sarvāgama-praṇetā ca vāñchitārtha-pradarśanaḥ",
           "words": [
             {
               "form": "sarvāgamapraṇetā",
@@ -747,7 +750,7 @@
       "lines": [
         {
           "printed": "mahāmantramayānīti mama nāmānukīrtanam",
-          "easy": "mahā-mantra-mayā-nīti mama nāmānu-kīrtanam",
+          "easy": "mahā-mantra-mayānīti mama nāmā-nukīrtanam",
           "words": [
             {
               "form": "mahāmantramayāni",
@@ -804,7 +807,7 @@
         },
         {
           "printed": "mahāprajñāmavāpnoti nātra kāryā vicāraṇā",
-          "easy": "mahā-prajñā-mavāp-noti nātra kāryā vicā-raṇā",
+          "easy": "mahā-prajñā-mavāpnoti nātra kāryā vicāraṇā",
           "words": [
             {
               "form": "mahāprajñām",

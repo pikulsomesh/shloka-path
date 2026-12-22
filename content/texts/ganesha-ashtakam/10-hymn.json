@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "yato’nantaśakteranantāśca jīvā yato nirguṇādaprameyā guṇāste",
-          "easy": "yato’nanta-śakter-anantāśca jīvā yato nirguṇā-dapra-meyā guṇāste",
+          "easy": "yato’nanta-śakte-ranantāśca jīvā yato nirguṇāda-prameyā guṇāste",
           "words": [
             {
               "form": "yataḥ",
@@ -136,7 +136,7 @@
         },
         {
           "printed": "yato bhāti sarvaṃ tridhā bhedabhinnaṃ",
-          "easy": "yato bhāti sarvaṃ tridhā bheda-bhinnaṃ",
+          "easy": "yato bhāti sarvaṃ tridhā bhedabhinnaṃ",
           "words": [
             {
               "form": "yataḥ",
@@ -311,7 +311,7 @@
       "lines": [
         {
           "printed": "yataścāvirāsījjagatsarvametat",
-          "easy": "yataścāvi-rāsīj-jagat-sarva-metat",
+          "easy": "yataś-cāvirāsīj-jagat-sarvametat",
           "words": [
             {
               "form": "yataḥ",
@@ -386,7 +386,7 @@
         },
         {
           "printed": "tathābjāsano viśvago viśvagoptā",
-          "easy": "tathābjā-sano viśvago viśva-goptā",
+          "easy": "tathābjā-sano viśvago viśvagoptā",
           "words": [
             {
               "form": "tathā",
@@ -445,7 +445,7 @@
         },
         {
           "printed": "tathendrādayo devasaṅghā manuṣyāḥ",
-          "easy": "tathendrā-dayo deva-saṅghā manuṣyāḥ",
+          "easy": "tathendrā-dayo devasaṅghā manuṣyāḥ",
           "words": [
             {
               "form": "tathā",
@@ -592,7 +592,7 @@
       "lines": [
         {
           "printed": "yato vahnibhānū bhavo bhūrjalaṃ ca",
-          "easy": "yato vahni-bhānū bhavo bhūr-jalaṃ ca",
+          "easy": "yato vahnibhānū bhavo bhūrjalaṃ ca",
           "words": [
             {
               "form": "yataḥ",
@@ -627,7 +627,8 @@
                 2
               ],
               "meaning": "Śiva",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Bhava is a name of Śiva. It can also mean \"existence\"."
             },
             {
               "form": "bhūḥ",
@@ -669,7 +670,7 @@
         },
         {
           "printed": "yataḥ sāgarāścandramā vyoma vāyuḥ",
-          "easy": "yataḥ sāgarāścandramā vyoma vāyuḥ",
+          "easy": "yataḥ sāgarāś-candramā vyoma vāyuḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -732,7 +733,7 @@
         },
         {
           "printed": "yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ",
-          "easy": "yataḥ sthāvarā jaṅgamā vṛkṣa-saṅghāḥ",
+          "easy": "yataḥ sthāvarā jaṅgamā vṛkṣasaṅghāḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -867,7 +868,7 @@
       "lines": [
         {
           "printed": "yato dānavāḥ kinnarā yakṣasaṅghā yataścāraṇā vāraṇāḥ śvāpadāśca",
-          "easy": "yato dānavāḥ kinnarā yakṣa-saṅghā yataścāraṇā vāraṇāḥ śvā-padāśca",
+          "easy": "yato dānavāḥ kinnarā yakṣasaṅghā yataś-cāraṇā vāraṇāḥ śvāpadāśca",
           "words": [
             {
               "form": "yataḥ",
@@ -979,7 +980,7 @@
         },
         {
           "printed": "yataḥ pakṣikīṭā yato vīrudhaśca",
-          "easy": "yataḥ pakṣi-kīṭā yato vīru-dhaśca",
+          "easy": "yataḥ pakṣikīṭā yato vīrudhaśca",
           "words": [
             {
               "form": "yataḥ",
@@ -1126,7 +1127,7 @@
       "lines": [
         {
           "printed": "yato buddhirajñānanāśo mumukṣoryataḥ sampado bhaktasantoṣakāḥ syuḥ",
-          "easy": "yato buddhi-rajñāna-nāśo mumukṣor-yataḥ sampado bhakta-santo-ṣakāḥ syuḥ",
+          "easy": "yato buddhira-jñāna-nāśo mumukṣor-yataḥ sampado bhakta-santoṣakāḥ syuḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -1211,7 +1212,8 @@
               ],
               "join": "aḥ before bh becomes o",
               "meaning": "which contents the devotees",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "The ending agrees with sampadaḥ, \"good fortune\", so it is taken to describe that."
             },
             {
               "form": "syuḥ",
@@ -1235,7 +1237,7 @@
         },
         {
           "printed": "yato vighnanāśo yataḥ kāryasiddhiḥ",
-          "easy": "yato vighna-nāśo yataḥ kārya-siddhiḥ",
+          "easy": "yato vighnanāśo yataḥ kāryasiddhiḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -1371,7 +1373,7 @@
       "lines": [
         {
           "printed": "yataḥ putrasampadyato vāñchitārtho yato’bhaktavighnāstathānekarūpāḥ",
-          "easy": "yataḥ putra-sampad-yato vāñchi-tārtho yato’bhakta-vighnās-tathāneka-rūpāḥ",
+          "easy": "yataḥ putra-sampad-yato vāñchitārtho yato’-bhakta-vighnās-tathāneka-rūpāḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -1487,7 +1489,7 @@
         },
         {
           "printed": "yataḥ śokamohau yataḥ kāma eva",
-          "easy": "yataḥ śoka-mohau yataḥ kāma eva",
+          "easy": "yataḥ śokamohau yataḥ kāma eva",
           "words": [
             {
               "form": "yataḥ",
@@ -1697,7 +1699,7 @@
         },
         {
           "printed": "dharādhāraṇe’nekarūpe ca śaktaḥ",
-          "easy": "dharā-dhāraṇe’neka-rūpe ca śaktaḥ",
+          "easy": "dharā-dhāraṇe-’neka-rūpe ca śaktaḥ",
           "words": [
             {
               "form": "dharādhāraṇe",
@@ -1722,7 +1724,8 @@
               ],
               "join": "after e, the a falls silent",
               "meaning": "of many forms",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "The ending is taken to go with the holding up of the earth. The sense is not certain."
             },
             {
               "form": "ca",
@@ -1750,7 +1753,7 @@
         },
         {
           "printed": "yato’nekadhā svargalokā hi nānā",
-          "easy": "yato’nekadhā svarga-lokā hi nānā",
+          "easy": "yato-’nekadhā svargalokā hi nānā",
           "words": [
             {
               "form": "yataḥ",
@@ -1896,7 +1899,7 @@
       "lines": [
         {
           "printed": "yato vedavāco vikuṇṭhā manobhiḥ",
-          "easy": "yato veda-vāco vikuṇṭhā manobhiḥ",
+          "easy": "yato vedavāco vikuṇṭhā manobhiḥ",
           "words": [
             {
               "form": "yataḥ",
@@ -2185,7 +2188,7 @@
       "lines": [
         {
           "printed": "punarūce gaṇādhīśaḥ stotrametatpaṭhennaraḥ",
-          "easy": "punarūce gaṇā-dhīśaḥ stotra-metat-paṭhen-naraḥ",
+          "easy": "punarūce gaṇādhīśaḥ stotrametat-paṭhen-naraḥ",
           "words": [
             {
               "form": "punaḥ",
@@ -2274,7 +2277,7 @@
         },
         {
           "printed": "trisandhyaṃ tridinaṃ tasya sarvakāryaṃ bhaviṣyati",
-          "easy": "tri-sandhyaṃ tri-dinaṃ tasya sarva-kāryaṃ bhavi-ṣyati",
+          "easy": "trisandhyaṃ tridinaṃ tasya sarvakāryaṃ bhaviṣyati",
           "words": [
             {
               "form": "trisandhyam",
@@ -2355,7 +2358,7 @@
       "lines": [
         {
           "printed": "yo japedaṣṭadivasaṃ ślokāṣṭakamidaṃ śubham",
-          "easy": "yo japedaṣṭa-divasaṃ ślokā-ṣṭakamidaṃ śubham",
+          "easy": "yo japedaṣṭa-divasaṃ ślokāṣṭaka-midaṃ śubham",
           "words": [
             {
               "form": "yaḥ",
@@ -2436,7 +2439,7 @@
         },
         {
           "printed": "aṣṭavāraṃ caturthyāṃ tu so’ṣṭasiddhīravāpnuyāt",
-          "easy": "aṣṭa-vāraṃ caturthyāṃ tu so’ṣṭa-siddhī-ravāp-nuyāt",
+          "easy": "aṣṭavāraṃ caturthyāṃ tu so’ṣṭa-siddhī-ravāpnuyāt",
           "words": [
             {
               "form": "aṣṭavāram",
@@ -2528,7 +2531,7 @@
       "lines": [
         {
           "printed": "yaḥ paṭhenmāsamātraṃ tu daśavāraṃ dine dine",
-          "easy": "yaḥ paṭhen-māsa-mātraṃ tu daśa-vāraṃ dine dine",
+          "easy": "yaḥ paṭhen-māsa-mātraṃ tu daśavāraṃ dine dine",
           "words": [
             {
               "form": "yaḥ",
@@ -2616,7 +2619,7 @@
         },
         {
           "printed": "sa mocayedbandhagataṃ rājavadhyaṃ na saṃśayaḥ",
-          "easy": "sa mocayed-bandha-gataṃ rāja-vadhyaṃ na saṃśayaḥ",
+          "easy": "sa mocayed-bandha-gataṃ rājavadhyaṃ na saṃśayaḥ",
           "words": [
             {
               "form": "saḥ",
@@ -2708,7 +2711,7 @@
       "lines": [
         {
           "printed": "vidyākāmo labhedvidyāṃ putrārthī putramāpnuyāt",
-          "easy": "vidyā-kāmo labhed-vidyāṃ putrārthī putra-māpnuyāt",
+          "easy": "vidyākāmo labhedvidyāṃ putrārthī putra-māpnuyāt",
           "words": [
             {
               "form": "vidyākāmaḥ",
@@ -2788,7 +2791,7 @@
         },
         {
           "printed": "vāñchitaṃ labhate sarvamekaviṃśativārataḥ",
-          "easy": "vāñchitaṃ labhate sarva-meka-viṃśati-vārataḥ",
+          "easy": "vāñchitaṃ labhate sarvameka-viṃśati-vārataḥ",
           "words": [
             {
               "form": "vāñchitam",
@@ -2855,7 +2858,7 @@
       "lines": [
         {
           "printed": "yo japetparayā bhaktyā gajānanaparo naraḥ",
-          "easy": "yo japet-parayā bhaktyā gajā-nana-paro naraḥ",
+          "easy": "yo japet-parayā bhaktyā gajānana-paro naraḥ",
           "words": [
             {
               "form": "yaḥ",
@@ -2934,7 +2937,7 @@
         },
         {
           "printed": "evamuktvā tato devaścāntardhānaṃ gataḥ prabhuḥ",
-          "easy": "evamuktvā tato devaścāntar-dhānaṃ gataḥ prabhuḥ",
+          "easy": "evamuktvā tato devaś-cāntardhānaṃ gataḥ prabhuḥ",
           "words": [
             {
               "form": "evam",

@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam",
-          "easy": "praṇamya śirasā devaṃ gaurī-putraṃ vinā-yakam",
+          "easy": "praṇamya śirasā devaṃ gaurīputraṃ vināyakam",
           "words": [
             {
               "form": "praṇamya",
@@ -74,7 +74,7 @@
         },
         {
           "printed": "bhaktāvāsaṃ smarennityamāyuḥkāmārthasiddhaye",
-          "easy": "bhaktā-vāsaṃ smaren-nitya-māyuḥ-kāmārtha-siddhaye",
+          "easy": "bhaktāvāsaṃ smaren-nityamāyuḥ-kāmārtha-siddhaye",
           "words": [
             {
               "form": "bhaktāvāsam",
@@ -186,7 +186,7 @@
       "lines": [
         {
           "printed": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
-          "easy": "prathamaṃ vakra-tuṇḍaṃ ca eka-dantaṃ dvitīyakam",
+          "easy": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
           "words": [
             {
               "form": "prathamam",
@@ -254,7 +254,7 @@
         },
         {
           "printed": "tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
-          "easy": "tṛtīyaṃ kṛṣṇa-piṅgākṣaṃ gaja-vaktraṃ caturthakam",
+          "easy": "tṛtīyaṃ kṛṣṇa-piṅgākṣaṃ gajavaktraṃ caturthakam",
           "words": [
             {
               "form": "tṛtīyam",
@@ -282,7 +282,8 @@
               ],
               "join": "m before k becomes ṃ",
               "meaning": "the one with dark, tawny eyes",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Kṛṣṇa, \"dark\", and piṅga, \"tawny\", can both describe the eyes, or the first can stand by itself: \"dark, with tawny eyes\"."
             },
             {
               "form": "gajavaktram",
@@ -327,7 +328,7 @@
       "lines": [
         {
           "printed": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭameva ca",
-          "easy": "lambo-daraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭa-meva ca",
+          "easy": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭa-meva ca",
           "words": [
             {
               "form": "lambodaram",
@@ -389,7 +390,8 @@
               ],
               "join": "m before v becomes ṃ",
               "meaning": "the huge, unusual one",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Vikaṭa can mean huge, strange or fearsome. The sense here is a choice."
             },
             {
               "form": "eva",
@@ -417,7 +419,7 @@
         },
         {
           "printed": "saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
-          "easy": "saptamaṃ vighna-rājendraṃ dhūmra-varṇaṃ tathā-ṣṭamam",
+          "easy": "saptamaṃ vighna-rājendraṃ dhūmravarṇaṃ tathāṣṭamam",
           "words": [
             {
               "form": "saptamam",
@@ -509,7 +511,7 @@
       "lines": [
         {
           "printed": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
-          "easy": "navamaṃ bhāla-candraṃ ca daśamaṃ tu vinā-yakam",
+          "easy": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
           "words": [
             {
               "form": "navamam",
@@ -585,7 +587,7 @@
         },
         {
           "printed": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
-          "easy": "ekā-daśaṃ gaṇa-patiṃ dvā-daśaṃ tu gajā-nanam",
+          "easy": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
           "words": [
             {
               "form": "ekādaśam",
@@ -668,7 +670,7 @@
       "lines": [
         {
           "printed": "dvādaśaitāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ",
-          "easy": "dvā-daśaitāni nāmāni tri-sandhyaṃ yaḥ paṭhen-naraḥ",
+          "easy": "dvādaśai-tāni nāmāni trisandhyaṃ yaḥ paṭhennaraḥ",
           "words": [
             {
               "form": "dvādaśa",
@@ -755,7 +757,7 @@
         },
         {
           "printed": "na ca vighnabhayaṃ tasya sarvasiddhikaraṃ prabho",
-          "easy": "na ca vighna-bhayaṃ tasya sarva-siddhi-karaṃ prabho",
+          "easy": "na ca vighnabhayaṃ tasya sarva-siddhi-karaṃ prabho",
           "words": [
             {
               "form": "na",
@@ -826,7 +828,7 @@
               ],
               "join": "m before p becomes ṃ",
               "meaning": "O lord",
-              "confidence": "medium"
+              "confidence": "high"
             }
           ],
           "variants": [
@@ -1028,7 +1030,7 @@
       "lines": [
         {
           "printed": "japedgaṇapatistotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet",
-          "easy": "japed-gaṇa-pati-stotraṃ ṣaḍbhir-māsaiḥ phalaṃ labhet",
+          "easy": "japed-gaṇa-pati-stotraṃ ṣaḍbhirmāsaiḥ phalaṃ labhet",
           "words": [
             {
               "form": "japet",
@@ -1106,7 +1108,7 @@
         },
         {
           "printed": "saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
-          "easy": "saṃvatsareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
+          "easy": "saṃvat-sareṇa siddhiṃ ca labhate nātra saṃśayaḥ",
           "words": [
             {
               "form": "saṃvatsareṇa",
@@ -1205,7 +1207,7 @@
       "lines": [
         {
           "printed": "aṣṭabhyo brāhmaṇebhyaśca likhitvā yaḥ samarpayet",
-          "easy": "aṣṭabhyo brāhmaṇe-bhyaśca likhitvā yaḥ samar-payet",
+          "easy": "aṣṭabhyo brāhma-ṇebhyaśca likhitvā yaḥ samarpayet",
           "words": [
             {
               "form": "aṣṭabhyaḥ",
@@ -1286,7 +1288,7 @@
         },
         {
           "printed": "tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
-          "easy": "tasya vidyā bhavet-sarvā gaṇe-śasya prasā-dataḥ",
+          "easy": "tasya vidyā bhavetsarvā gaṇeśasya prasādataḥ",
           "words": [
             {
               "form": "tasya",

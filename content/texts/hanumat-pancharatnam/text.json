@@ -1,7 +1,10 @@
 {
   "id": "hanumat-pancharatnam",
   "title": "Hanumat Pañcaratnam",
-  "order": 34,
-  "source": "Sanskrit Wikisource, details to follow",
-  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0"
+  "order": 55,
+  "kind": "hymns",
+  "language": "sa",
+  "source": "Traditional, attributed to Ādi Śaṅkara. Typed from Sanskrit Wikisource, revisions 288089 and 288088: the pages of the works of Śaṅkarācārya, volume 2. Differences are listed in docs/variants-ganesha-hanuman-planets.md",
+  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0",
+  "wordsLate": true
 }

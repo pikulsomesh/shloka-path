@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "he svāminātha karuṇākara dīnabandho",
-          "easy": "he svāmi-nātha karuṇā-kara dīna-bandho",
+          "easy": "he svāminātha karuṇā-kara dīnabandho",
           "words": [
             {
               "form": "he",
@@ -63,7 +63,7 @@
         },
         {
           "printed": "śrīpārvatīśamukhapaṅkajapadmabandho",
-          "easy": "śrī-pārva-tīśa-mukha-paṅkaja-padma-bandho",
+          "easy": "śrīpārvatī-śamukha-paṅkaja-padma-bandho",
           "words": [
             {
               "form": "śrīpārvatīśamukhapaṅkajapadmabandho",
@@ -117,7 +117,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -130,7 +130,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -187,7 +187,7 @@
       "lines": [
         {
           "printed": "devādhidevasuta devagaṇādhinātha",
-          "easy": "devā-dhideva-suta deva-gaṇādhi-nātha",
+          "easy": "devā-dhideva-suta deva-gaṇā-dhinātha",
           "words": [
             {
               "form": "devādhidevasuta",
@@ -278,7 +278,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -291,7 +291,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -385,7 +385,7 @@
         },
         {
           "printed": "bhāgyapradātaparipūritabhaktakāma",
-          "easy": "bhāgya-pradāta-pari-pūrita-bhakta-kāma",
+          "easy": "bhāgya-pradāta-paripū-rita-bhakta-kāma",
           "words": [
             {
               "form": "bhāgyapradāta",
@@ -417,7 +417,7 @@
         },
         {
           "printed": "śrutyāgamapraṇavavācyanijasvarūpa",
-          "easy": "śrutyā-gama-praṇava-vācya-nija-svarūpa",
+          "easy": "śrutyāgama-praṇava-vācya-nija-svarūpa",
           "words": [
             {
               "form": "śrutyāgamapraṇavavācyanijasvarūpa",
@@ -442,7 +442,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -455,7 +455,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -557,7 +557,7 @@
         },
         {
           "printed": "śrīkuṇḍalīśadharatuṇḍaśikhīndravāha",
-          "easy": "śrī-kuṇḍa-līśa-dhara-tuṇḍa-śikhīn-dravāha",
+          "easy": "śrīkuṇḍalī-śadhara-tuṇḍa-śikhīndra-vāha",
           "words": [
             {
               "form": "śrīkuṇḍalīśadharatuṇḍaśikhīndravāha",
@@ -579,13 +579,14 @@
                 "i + i becomes ī"
               ],
               "meaning": "O you who ride the best of peacocks, with a great snake in its beak",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Kuṇḍalīśa is taken as \"lord of coiled ones\", a great snake."
             }
           ]
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -598,7 +599,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -735,7 +736,7 @@
         },
         {
           "printed": "śūraṃ nihatya surakoṭibhirīḍyamāna",
-          "easy": "śūraṃ nihatya sura-koṭi-bhirīḍya-māna",
+          "easy": "śūraṃ nihatya sura-koṭibhi-rīḍyamāna",
           "words": [
             {
               "form": "śūram",
@@ -788,7 +789,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -801,7 +802,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -878,13 +879,14 @@
                 "a + ā becomes ā"
               ],
               "meaning": "O you with necklaces and a crown set with jewels",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Hāra, \"necklace\", comes twice in this compound, so how its parts go together is not certain."
             }
           ]
         },
         {
           "printed": "keyūrakuṇḍalalasatkavacābhirāma",
-          "easy": "keyūra-kuṇḍala-lasat-kava-cābhi-rāma",
+          "easy": "keyūra-kuṇḍala-lasat-kavacā-bhirāma",
           "words": [
             {
               "form": "keyūrakuṇḍalalasatkavacābhirāma",
@@ -962,7 +964,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -975,7 +977,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -1060,7 +1062,7 @@
         },
         {
           "printed": "pañcāmṛtaiḥ pramuditendramukhairmunīndraiḥ",
-          "easy": "pañcāmṛtaiḥ pramudi-tendra-mukhair-munīndraiḥ",
+          "easy": "pañcāmṛtaiḥ pramu-ditendra-mukhair-munīndraiḥ",
           "words": [
             {
               "form": "pañcāmṛtaiḥ",
@@ -1113,7 +1115,7 @@
         },
         {
           "printed": "paṭṭābhiṣikta hariyukta parāsanātha",
-          "easy": "paṭṭā-bhiṣikta hari-yukta parā-sanātha",
+          "easy": "paṭṭā-bhiṣikta hariyukta parā-sanātha",
           "words": [
             {
               "form": "paṭṭābhiṣikta",
@@ -1161,7 +1163,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -1174,7 +1176,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -1231,7 +1233,7 @@
       "lines": [
         {
           "printed": "śrīkārtikeya karuṇāmṛtapūrṇadṛṣṭyā",
-          "easy": "śrī-kārti-keya karuṇā-mṛta-pūrṇa-dṛṣṭyā",
+          "easy": "śrīkār-tikeya karuṇā-mṛta-pūrṇa-dṛṣṭyā",
           "words": [
             {
               "form": "śrīkārtikeya",
@@ -1355,7 +1357,7 @@
         },
         {
           "printed": "vallīsanātha mama dehi karāvalambam",
-          "easy": "vallī-sanātha mama dehi karāva-lambam",
+          "easy": "vallī-sanātha mama dehi karā-valambam",
           "words": [
             {
               "form": "vallīsanātha",
@@ -1368,7 +1370,7 @@
                 0
               ],
               "meaning": "O lord who is with Vallī",
-              "confidence": "medium"
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -1425,7 +1427,7 @@
       "lines": [
         {
           "printed": "subrahmaṇyāṣṭakaṃ puṇyaṃ ye paṭhanti dvijottamāḥ",
-          "easy": "subrahmaṇyā-ṣṭakaṃ puṇyaṃ ye paṭhanti dvijot-tamāḥ",
+          "easy": "subrahmaṇyā-ṣṭakaṃ puṇyaṃ ye paṭhanti dvijottamāḥ",
           "words": [
             {
               "form": "subrahmaṇyāṣṭakam",
@@ -1497,7 +1499,7 @@
         },
         {
           "printed": "te sarve muktimāyānti subrahmaṇyaprasādataḥ",
-          "easy": "te sarve mukti-māyānti subrahmaṇya-prasā-dataḥ",
+          "easy": "te sarve mukti-māyānti subrahmaṇya-prasādataḥ",
           "words": [
             {
               "form": "te",
@@ -1573,7 +1575,7 @@
       "lines": [
         {
           "printed": "subrahmaṇyāṣṭakamidaṃ prātarutthāya yaḥ paṭhet",
-          "easy": "subrahmaṇyā-ṣṭaka-midaṃ prātar-utthāya yaḥ paṭhet",
+          "easy": "subrahmaṇyā-ṣṭakamidaṃ prāta-rutthāya yaḥ paṭhet",
           "words": [
             {
               "form": "subrahmaṇyāṣṭakam",

@@ -109,7 +109,7 @@
         },
         {
           "printed": "vidhīndrādimṛgyā gaṇeśābhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇamūrtiḥ",
-          "easy": "vidhīn-drādi-mṛgyā gaṇeśā-bhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇa-mūrtiḥ",
+          "easy": "vidhīndrādi-mṛgyā gaṇe-śābhidhā me vidhattāṃ śriyaṃ kāpi kalyāṇa-mūrtiḥ",
           "words": [
             {
               "form": "vidhīndrādimṛgyā",
@@ -387,7 +387,7 @@
         },
         {
           "printed": "cidekā ṣaḍāsyā hṛdi dyotate me mukhānniḥsarante giraścāpi citram",
-          "easy": "cidekā ṣaḍāsyā hṛdi dyotate me mukhān-niḥsa-rante giraś-cāpi citram",
+          "easy": "cidekā ṣaḍāsyā hṛdi dyotate me mukhān-niḥsarante giraścāpi citram",
           "words": [
             {
               "form": "cit",
@@ -616,7 +616,7 @@
         },
         {
           "printed": "mahīdevadevaṃ mahāvedabhāvaṃ mahādevabālaṃ bhaje lokapālam",
-          "easy": "mahī-deva-devaṃ mahā-veda-bhāvaṃ mahā-deva-bālaṃ bhaje loka-pālam",
+          "easy": "mahī-deva-devaṃ mahā-veda-bhāvaṃ mahā-deva-bālaṃ bhaje lokapālam",
           "words": [
             {
               "form": "mahīdevadevam",
@@ -643,7 +643,8 @@
               ],
               "join": "m before m becomes ṃ",
               "meaning": "the meaning of the great Veda",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Bhāva can mean \"meaning\", \"being\" or \"feeling\"."
             },
             {
               "form": "mahādevabālam",
@@ -701,7 +702,7 @@
       "lines": [
         {
           "printed": "yadā sannidhānaṃ gatā mānavā me bhavāmbhodhipāraṃ gatāste tadaiva",
-          "easy": "yadā sannidhānaṃ gatā mānavā me bhavām-bhodhi-pāraṃ gatāste tadaiva",
+          "easy": "yadā sannidhānaṃ gatā mānavā me bhavāmbhodhi-pāraṃ gatāste tadaiva",
           "words": [
             {
               "form": "yadā",
@@ -1099,7 +1100,7 @@
         },
         {
           "printed": "itīvormipaṅktīrnṛṇāṃ darśayantaṃ sadā bhāvaye hṛtsaroje guhaṃ tam",
-          "easy": "itīvormi-paṅktīr-nṛṇāṃ darśa-yantaṃ sadā bhāvaye hṛt-saroje guhaṃ tam",
+          "easy": "itīvormi-paṅktīr-nṛṇāṃ darśayantaṃ sadā bhāvaye hṛtsaroje guhaṃ tam",
           "words": [
             {
               "form": "iti",
@@ -1237,7 +1238,7 @@
       "lines": [
         {
           "printed": "girau mannivāse narā ye’dhirūḍhāstadā parvate rājate te’dhirūḍhāḥ",
-          "easy": "girau mannivāse narā ye’dhi-rūḍhās-tadā parvate rājate te’dhi-rūḍhāḥ",
+          "easy": "girau mannivāse narā ye’dhirūḍhās-tadā parvate rājate te’dhirūḍhāḥ",
           "words": [
             {
               "form": "girau",
@@ -1361,7 +1362,7 @@
         },
         {
           "printed": "itīva bruvangandhaśailādhirūḍhaḥ sa devo mude me sadā ṣaṇmukho’stu",
-          "easy": "itīva bruvan-gandha-śailā-dhirūḍhaḥ sa devo mude me sadā ṣaṇ-mukho’stu",
+          "easy": "itīva bruvan-gandha-śailā-dhirūḍhaḥ sa devo mude me sadā ṣaṇmukho’stu",
           "words": [
             {
               "form": "iti",
@@ -1511,7 +1512,7 @@
       "lines": [
         {
           "printed": "mahāmbhodhitīre mahāpāpacore munīndrānukūle sugandhākhyaśaile",
-          "easy": "mahām-bhodhi-tīre mahā-pāpa-core munīn-drānu-kūle sugandhā-khya-śaile",
+          "easy": "mahāmbhodhi-tīre mahā-pāpa-core munīndrā-nukūle sugandhākhya-śaile",
           "words": [
             {
               "form": "mahāmbhodhitīre",
@@ -1710,7 +1711,7 @@
       "lines": [
         {
           "printed": "lasatsvarṇagehe nṛṇāṃ kāmadohe sumastomasañchannamāṇikyamañce",
-          "easy": "lasat-svarṇa-gehe nṛṇāṃ kāma-dohe suma-stoma-sañchanna-māṇikya-mañce",
+          "easy": "lasat-svarṇa-gehe nṛṇāṃ kāmadohe suma-stoma-sañchanna-māṇikya-mañce",
           "words": [
             {
               "form": "lasatsvarṇagehe",
@@ -1768,7 +1769,7 @@
         },
         {
           "printed": "samudyatsahasrārkatulyaprakāśaṃ sadā bhāvaye kārtikeyaṃ sureśam",
-          "easy": "samudyat-sahas-rārka-tulya-prakāśaṃ sadā bhāvaye kārti-keyaṃ sureśam",
+          "easy": "samudyat-sahasrārka-tulya-prakāśaṃ sadā bhāvaye kārtikeyaṃ sureśam",
           "words": [
             {
               "form": "samudyatsahasrārkatulyaprakāśam",
@@ -1856,7 +1857,7 @@
       "lines": [
         {
           "printed": "raṇaddhaṃsake mañjule’tyantaśoṇe manohārilāvaṇyapīyūṣapūrṇe",
-          "easy": "raṇad-dhaṃsake mañjule’tyanta-śoṇe mano-hāri-lāvaṇya-pīyūṣa-pūrṇe",
+          "easy": "raṇad-dhaṃsake mañjule-’tyanta-śoṇe mano-hāri-lāvaṇya-pīyūṣa-pūrṇe",
           "words": [
             {
               "form": "raṇaddhaṃsake",
@@ -1919,7 +1920,7 @@
         },
         {
           "printed": "manaḥṣaṭpado me bhavakleśataptaḥ sadā modatāṃ skanda te pādapadme",
-          "easy": "manaḥ-ṣaṭpado me bhava-kleśa-taptaḥ sadā modatāṃ skanda te pāda-padme",
+          "easy": "manaḥ-ṣaṭpado me bhava-kleśa-taptaḥ sadā modatāṃ skanda te pādapadme",
           "words": [
             {
               "form": "manaḥṣaṭpadaḥ",
@@ -2034,7 +2035,7 @@
       "lines": [
         {
           "printed": "suvarṇābhadivyāmbarairbhāsamānāṃ kvaṇatkiṅkiṇīmekhalāśobhamānām",
-          "easy": "suvar-ṇābha-divyām-barair-bhāsa-mānāṃ kvaṇat-kiṅkiṇī-mekhalā-śobha-mānām",
+          "easy": "suvarṇābha-divyāmbarair-bhāsamānāṃ kvaṇat-kiṅkiṇī-mekhalā-śobhamānām",
           "words": [
             {
               "form": "suvarṇābhadivyāmbaraiḥ",
@@ -2085,7 +2086,7 @@
         },
         {
           "printed": "lasaddhemapaṭṭena vidyotamānāṃ kaṭiṃ bhāvaye skanda te dīpyamānām",
-          "easy": "lasad-dhema-paṭṭena vidyota-mānāṃ kaṭiṃ bhāvaye skanda te dīpya-mānām",
+          "easy": "lasad-dhema-paṭṭena vidyo-tamānāṃ kaṭiṃ bhāvaye skanda te dīpyamānām",
           "words": [
             {
               "form": "lasaddhemapaṭṭena",
@@ -2189,7 +2190,7 @@
       "lines": [
         {
           "printed": "pulindeśakanyāghanābhogatuṅgastanāliṅganāsaktakāśmīrarāgam",
-          "easy": "pulin-deśa-kanyā-ghanā-bhoga-tuṅga-stanā-liṅga-nāsakta-kāśmīra-rāgam",
+          "easy": "pulindeśa-kanyā-ghanābhoga-tuṅga-stanā-liṅganā-sakta-kāśmīra-rāgam",
           "words": [
             {
               "form": "pulindeśakanyāghanābhogatuṅgastanāliṅganāsaktakāśmīrarāgam",
@@ -2222,7 +2223,7 @@
         },
         {
           "printed": "namasyāmyahaṃ tārakāre tavoraḥ svabhaktāvane sarvadā sānurāgam",
-          "easy": "namas-yāmyahaṃ tāra-kāre tavoraḥ svabhak-tāvane sarvadā sānu-rāgam",
+          "easy": "nama-syāmyahaṃ tārakāre tavoraḥ svabhaktā-vane sarvadā sānurāgam",
           "words": [
             {
               "form": "namasyāmi",
@@ -2428,7 +2429,7 @@
         },
         {
           "printed": "hatendrāriṣaṇḍāñjagattrāṇaśauṇḍānsadā te pracaṇḍāñśraye bāhudaṇḍān",
-          "easy": "hatendrāri-ṣaṇḍāñ-jagat-trāṇa-śauṇḍān-sadā te pracaṇḍāñ-śraye bāhu-daṇḍān",
+          "easy": "hatendrāri-ṣaṇḍāñ-jagat-trāṇa-śauṇḍān-sadā te pracaṇḍāñ-śraye bāhudaṇḍān",
           "words": [
             {
               "form": "hatendrāriṣaṇḍān",
@@ -2537,7 +2538,7 @@
       "lines": [
         {
           "printed": "sadā śāradāḥ ṣaṇmṛgāṅkā yadi syuḥ samudyanta eva sthitāścetsamantāt",
-          "easy": "sadā śāradāḥ ṣaṇ-mṛgāṅkā yadi syuḥ samud-yanta eva sthitāścet-saman-tāt",
+          "easy": "sadā śāradāḥ ṣaṇmṛgāṅkā yadi syuḥ samudyanta eva sthitāścet-samantāt",
           "words": [
             {
               "form": "sadā",
@@ -2660,7 +2661,7 @@
         },
         {
           "printed": "sadā pūrṇabimbāḥ kalaṅkaiśca hīnāstadā tvanmukhānāṃ bruve skanda sāmyam",
-          "easy": "sadā pūrṇa-bimbāḥ kalaṅkaiśca hīnās-tadā tvan-mukhānāṃ bruve skanda sāmyam",
+          "easy": "sadā pūrṇabimbāḥ kalaṅkaiśca hīnāstadā tvanmukhānāṃ bruve skanda sāmyam",
           "words": [
             {
               "form": "sadā",
@@ -2798,7 +2799,7 @@
       "lines": [
         {
           "printed": "sphuranmandahāsaiḥ sahaṃsāni cañcatkaṭākṣāvalībhṛṅgasaṅghojjvalāni",
-          "easy": "sphuran-manda-hāsaiḥ sahaṃsāni cañcat-kaṭā-kṣāvalī-bhṛṅga-saṅghoj-jvalāni",
+          "easy": "sphuran-manda-hāsaiḥ sahaṃsāni cañcat-kaṭākṣā-valī-bhṛṅga-saṅghojjva-lāni",
           "words": [
             {
               "form": "sphuranmandahāsaiḥ",
@@ -2852,7 +2853,7 @@
         },
         {
           "printed": "sudhāsyandibimbādharāṇīśasūno tavālokaye ṣaṇmukhāmbhoruhāṇi",
-          "easy": "sudhā-syandi-bimbā-dharā-ṇīśa-sūno tavā-lokaye ṣaṇ-mukhām-bhoru-hāṇi",
+          "easy": "sudhā-syandi-bimbā-dharāṇīśa-sūno tavā-lokaye ṣaṇmukhām-bhoruhāṇi",
           "words": [
             {
               "form": "sudhāsyandibimbādharāṇi",
@@ -2942,7 +2943,7 @@
       "lines": [
         {
           "printed": "viśāleṣu karṇāntadīrgheṣvajasraṃ dayāsyandiṣu dvādaśasvīkṣaṇeṣu",
-          "easy": "viśāleṣu karṇānta-dīrgheṣva-jasraṃ dayā-syandiṣu dvā-daśasvī-kṣaṇeṣu",
+          "easy": "viśāleṣu karṇānta-dīrgheṣva-jasraṃ dayā-syandiṣu dvādaśasvī-kṣaṇeṣu",
           "words": [
             {
               "form": "viśāleṣu",
@@ -3024,7 +3025,7 @@
         },
         {
           "printed": "mayīṣatkaṭākṣaḥ sakṛtpātitaścedbhavette dayāśīla kā nāma hāniḥ",
-          "easy": "mayīṣat-kaṭākṣaḥ sakṛt-pātitaśced-bhavette dayā-śīla kā nāma hāniḥ",
+          "easy": "mayīṣat-kaṭākṣaḥ sakṛt-pātitaś-cedbhavette dayāśīla kā nāma hāniḥ",
           "words": [
             {
               "form": "mayi",
@@ -3170,7 +3171,7 @@
       "lines": [
         {
           "printed": "sutāṅgodbhavo me’si jīveti ṣaḍdhā japanmantramīśo mudā jighrate yān",
-          "easy": "sutāṅ-godbhavo me’si jīveti ṣaḍ-dhā japan-mantra-mīśo mudā jighrate yān",
+          "easy": "sutāṅ-godbhavo me’si jīveti ṣaḍdhā japan-mantramīśo mudā jighrate yān",
           "words": [
             {
               "form": "suta",
@@ -3331,7 +3332,7 @@
         },
         {
           "printed": "jagadbhārabhṛdbhyo jagannātha tebhyaḥ kirīṭojjvalebhyo namo mastakebhyaḥ",
-          "easy": "jagad-bhāra-bhṛdbhyo jagan-nātha tebhyaḥ kirī-ṭojjvale-bhyo namo masta-kebhyaḥ",
+          "easy": "jagad-bhāra-bhṛdbhyo jagannātha tebhyaḥ kirīṭoj-jvalebhyo namo mastakebhyaḥ",
           "words": [
             {
               "form": "jagadbhārabhṛdbhyaḥ",
@@ -3433,7 +3434,7 @@
       "lines": [
         {
           "printed": "sphuradratnakeyūrahārābhirāmaścalatkuṇḍalaśrīlasadgaṇḍabhāgaḥ",
-          "easy": "sphurad-ratna-keyūra-hārā-bhirā-maścalat-kuṇḍala-śrī-lasad-gaṇḍa-bhāgaḥ",
+          "easy": "sphurad-ratna-keyūra-hārā-bhirāmaś-calat-kuṇḍala-śrīlasad-gaṇḍa-bhāgaḥ",
           "words": [
             {
               "form": "sphuradratnakeyūrahārābhirāmaḥ",
@@ -3478,7 +3479,7 @@
         },
         {
           "printed": "kaṭau pītavāsāḥ kare cāruśaktiḥ purastānmamāstāṃ purārestanūjaḥ",
-          "easy": "kaṭau pīta-vāsāḥ kare cāru-śaktiḥ puras-tānma-māstāṃ purāres-tanūjaḥ",
+          "easy": "kaṭau pītavāsāḥ kare cāruśaktiḥ purastān-mamāstāṃ purāres-tanūjaḥ",
           "words": [
             {
               "form": "kaṭau",
@@ -3608,7 +3609,7 @@
       "lines": [
         {
           "printed": "ihāyāhi vatseti hastānprasāryāhvayatyādarācchaṅkare māturaṅkāt",
-          "easy": "ihāyāhi vatseti hastān-prasāryāhva-yatyā-darāc-chaṅkare mātu-raṅkāt",
+          "easy": "ihāyāhi vatseti hastān-prasāryā-hvayatyā-darāc-chaṅkare māturaṅkāt",
           "words": [
             {
               "form": "iha",
@@ -3741,7 +3742,7 @@
         },
         {
           "printed": "samutpatya tātaṃ śrayantaṃ kumāraṃ harāśliṣṭagātraṃ bhaje bālamūrtim",
-          "easy": "samut-patya tātaṃ śrayantaṃ kumāraṃ harā-śliṣṭa-gātraṃ bhaje bāla-mūrtim",
+          "easy": "samutpatya tātaṃ śrayantaṃ kumāraṃ harāśliṣṭa-gātraṃ bhaje bālamūrtim",
           "words": [
             {
               "form": "samutpatya",
@@ -3848,7 +3849,7 @@
       "lines": [
         {
           "printed": "kumāreśasūno guha skanda senāpate śaktipāṇe mayūrādhirūḍha",
-          "easy": "kumā-reśa-sūno guha skanda senā-pate śakti-pāṇe mayūrā-dhirūḍha",
+          "easy": "kumāreśa-sūno guha skanda senāpate śaktipāṇe mayūrā-dhirūḍha",
           "words": [
             {
               "form": "kumāra",
@@ -3939,7 +3940,7 @@
         },
         {
           "printed": "pulindātmajākānta bhaktārtihārinprabho tārakāre sadā rakṣa māṃ tvam",
-          "easy": "pulin-dātmajā-kānta bhaktārti-hārin-prabho tāra-kāre sadā rakṣa māṃ tvam",
+          "easy": "pulindātma-jākānta bhaktārti-hārin-prabho tārakāre sadā rakṣa māṃ tvam",
           "words": [
             {
               "form": "pulindātmajākānta",
@@ -4063,7 +4064,7 @@
       "lines": [
         {
           "printed": "praśāntendriye naṣṭasaṃjñe viceṣṭe kaphodgārivaktre bhayotkampigātre",
-          "easy": "praśān-tendriye naṣṭa-saṃjñe viceṣṭe kapho-dgāri-vaktre bhayot-kampi-gātre",
+          "easy": "praśān-tendriye naṣṭasaṃjñe viceṣṭe kaphodgāri-vaktre bhayotkampi-gātre",
           "words": [
             {
               "form": "praśāntendriye",
@@ -4139,7 +4140,7 @@
         },
         {
           "printed": "prayāṇonmukhe mayyanāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
-          "easy": "prayā-ṇonmukhe mayya-nāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
+          "easy": "prayā-ṇonmukhe mayyanāthe tadānīṃ drutaṃ me dayālo bhavāgre guha tvam",
           "words": [
             {
               "form": "prayāṇonmukhe",
@@ -4289,7 +4290,7 @@
       "lines": [
         {
           "printed": "kṛtāntasya dūteṣu caṇḍeṣu kopāddaha cchinddhi bhinddhīti māṃ tarjayatsu",
-          "easy": "kṛtān-tasya dūteṣu caṇḍeṣu kopād-daha cchinddhi bhinddhīti māṃ tarja-yatsu",
+          "easy": "kṛtāntasya dūteṣu caṇḍeṣu kopāddaha cchinddhi bhinddhīti māṃ tarjayatsu",
           "words": [
             {
               "form": "kṛtāntasya",
@@ -4415,7 +4416,7 @@
         },
         {
           "printed": "mayūraṃ samāruhya mā bhairiti tvaṃ puraḥ śaktipāṇirmamāyāhi śīghram",
-          "easy": "mayūraṃ samā-ruhya mā bhairiti tvaṃ puraḥ śakti-pāṇir-mamāyāhi śīghram",
+          "easy": "mayūraṃ samāruhya mā bhairiti tvaṃ puraḥ śakti-pāṇir-mamāyāhi śīghram",
           "words": [
             {
               "form": "mayūram",
@@ -4562,7 +4563,7 @@
       "lines": [
         {
           "printed": "praṇamyāsakṛtpādayoste patitvā prasādya prabho prārthaye’nekavāram",
-          "easy": "praṇamyā-sakṛt-pādayoste patitvā prasādya prabho prārthaye’neka-vāram",
+          "easy": "praṇamyā-sakṛt-pādayoste patitvā prasādya prabho prārthaye’-neka-vāram",
           "words": [
             {
               "form": "praṇamya",
@@ -4673,7 +4674,7 @@
         },
         {
           "printed": "na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryāntakāle manāgapyupekṣā",
-          "easy": "na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryānta-kāle manā-gapyu-pekṣā",
+          "easy": "na vaktuṃ kṣamo’haṃ tadānīṃ kṛpābdhe na kāryānta-kāle manā-gapyupekṣā",
           "words": [
             {
               "form": "na",
@@ -4837,7 +4838,7 @@
       "lines": [
         {
           "printed": "sahasrāṇḍabhoktā tvayā śūranāmā hatastārakaḥ siṃhavaktraśca daityaḥ",
-          "easy": "sahas-rāṇḍa-bhoktā tvayā śūra-nāmā hatas-tārakaḥ siṃha-vaktraśca daityaḥ",
+          "easy": "sahasrāṇḍa-bhoktā tvayā śūranāmā hatas-tārakaḥ siṃha-vaktraśca daityaḥ",
           "words": [
             {
               "form": "sahasrāṇḍabhoktā",
@@ -4940,7 +4941,7 @@
         },
         {
           "printed": "mamāntarhṛdisthaṃ manaḥkleśamekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
-          "easy": "mamāntar-hṛdisthaṃ manaḥ-kleśa-mekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
+          "easy": "mamāntar-hṛdisthaṃ manaḥ-kleśamekaṃ na haṃsi prabho kiṃ karomi kva yāmi",
           "words": [
             {
               "form": "mama",
@@ -5088,7 +5089,7 @@
       "lines": [
         {
           "printed": "ahaṃ sarvadā duḥkhabhārāvasanno bhavāndīnabandhustvadanyaṃ na yāce",
-          "easy": "ahaṃ sarvadā duḥkha-bhārāva-sanno bhavān-dīna-bandhus-tvadan-yaṃ na yāce",
+          "easy": "ahaṃ sarvadā duḥkha-bhārā-vasanno bhavān-dīna-bandhus-tvadanyaṃ na yāce",
           "words": [
             {
               "form": "aham",
@@ -5196,7 +5197,7 @@
         },
         {
           "printed": "bhavadbhaktirodhaṃ sadā kḷptabādhaṃ mamādhiṃ drutaṃ nāśayomāsuta tvam",
-          "easy": "bhavad-bhakti-rodhaṃ sadā kḷpta-bādhaṃ mamādhiṃ drutaṃ nāśayo-māsuta tvam",
+          "easy": "bhavad-bhakti-rodhaṃ sadā kḷptabādhaṃ mamādhiṃ drutaṃ nāśayomā-suta tvam",
           "words": [
             {
               "form": "bhavadbhaktirodham",
@@ -5328,7 +5329,7 @@
       "lines": [
         {
           "printed": "apasmārakuṣṭhakṣayārśaḥpramehajvaronmādagulmādirogā mahāntaḥ",
-          "easy": "apas-māra-kuṣṭha-kṣayārśaḥ-prameha-jvaron-māda-gulmādi-rogā mahāntaḥ",
+          "easy": "apasmāra-kuṣṭha-kṣayārśaḥ-prameha-jvaronmāda-gulmādi-rogā mahāntaḥ",
           "words": [
             {
               "form": "apasmārakuṣṭhakṣayārśaḥpramehajvaronmādagulmādirogāḥ",
@@ -5371,7 +5372,7 @@
         },
         {
           "printed": "piśācāśca sarve bhavatpatrabhūtiṃ vilokya kṣaṇāttārakāre dravante",
-          "easy": "piśā-cāśca sarve bhavat-patra-bhūtiṃ vilokya kṣaṇāt-tāra-kāre dravante",
+          "easy": "piśācāśca sarve bhavat-patra-bhūtiṃ vilokya kṣaṇāt-tārakāre dravante",
           "words": [
             {
               "form": "piśācāḥ",
@@ -5488,7 +5489,7 @@
       "lines": [
         {
           "printed": "dṛśi skandamūrtiḥ śrutau skandakīrtirmukhe me pavitraṃ sadā taccaritram",
-          "easy": "dṛśi skanda-mūrtiḥ śrutau skanda-kīrtir-mukhe me pavitraṃ sadā taccaritram",
+          "easy": "dṛśi skandamūrtiḥ śrutau skanda-kīrtir-mukhe me pavitraṃ sadā taccaritram",
           "words": [
             {
               "form": "dṛśi",
@@ -5601,7 +5602,7 @@
         },
         {
           "printed": "kare tasya kṛtyaṃ vapustasya bhṛtyaṃ guhe santu līnā mamāśeṣabhāvāḥ",
-          "easy": "kare tasya kṛtyaṃ vapus-tasya bhṛtyaṃ guhe santu līnā mamā-śeṣa-bhāvāḥ",
+          "easy": "kare tasya kṛtyaṃ vapustasya bhṛtyaṃ guhe santu līnā mamā-śeṣa-bhāvāḥ",
           "words": [
             {
               "form": "kare",
@@ -5858,7 +5859,7 @@
         },
         {
           "printed": "nṛṇāmantyajānāmapi svārthadāne guhāddevamanyaṃ na jāne na jāne",
-          "easy": "nṛṇā-mantya-jānā-mapi svārtha-dāne guhād-deva-manyaṃ na jāne na jāne",
+          "easy": "nṛṇāmantya-jānāmapi svārthadāne guhād-devamanyaṃ na jāne na jāne",
           "words": [
             {
               "form": "nṛṇām",
@@ -6007,7 +6008,7 @@
       "lines": [
         {
           "printed": "kalatraṃ sutā bandhuvargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ",
-          "easy": "kalatraṃ sutā bandhu-vargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ",
+          "easy": "kalatraṃ sutā bandhuvargaḥ paśurvā naro vātha nārī gṛhe ye madīyāḥ",
           "words": [
             {
               "form": "kalatram",
@@ -6151,7 +6152,7 @@
         },
         {
           "printed": "yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
-          "easy": "yajanto namantaḥ stuvanto bhavantaṃ smaran-taśca te santu sarve kumāra",
+          "easy": "yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra",
           "words": [
             {
               "form": "yajantaḥ",
@@ -6285,7 +6286,7 @@
       "lines": [
         {
           "printed": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭāstathā vyādhayo bādhakā ye madaṅge",
-          "easy": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭās-tathā vyādhayo bādhakā ye madaṅge",
+          "easy": "mṛgāḥ pakṣiṇo daṃśakā ye ca duṣṭāstathā vyādhayo bādhakā ye madaṅge",
           "words": [
             {
               "form": "mṛgāḥ",
@@ -6421,7 +6422,7 @@
         },
         {
           "printed": "bhavacchaktitīkṣṇāgrabhinnāḥ sudūre vinaśyantu te cūrṇitakrauñcaśaila",
-          "easy": "bhavac-chakti-tīkṣṇāgra-bhinnāḥ sudūre vinaś-yantu te cūrṇita-krauñca-śaila",
+          "easy": "bhavac-chakti-tīkṣṇāgra-bhinnāḥ sudūre vinaśyantu te cūrṇita-krauñca-śaila",
           "words": [
             {
               "form": "bhavacchaktitīkṣṇāgrabhinnāḥ",
@@ -6612,7 +6613,7 @@
         },
         {
           "printed": "ahaṃ cātibālo bhavānlokatātaḥ kṣamasvāparādhaṃ samastaṃ maheśa",
-          "easy": "ahaṃ cāti-bālo bhavān-loka-tātaḥ kṣamasvā-parādhaṃ samastaṃ maheśa",
+          "easy": "ahaṃ cātibālo bhavān-loka-tātaḥ kṣamasvā-parādhaṃ samastaṃ maheśa",
           "words": [
             {
               "form": "aham",
@@ -6743,7 +6744,7 @@
       "lines": [
         {
           "printed": "namaḥ kekine śaktaye cāpi tubhyaṃ namaśchāga tubhyaṃ namaḥ kukkuṭāya",
-          "easy": "namaḥ kekine śaktaye cāpi tubhyaṃ namaś-chāga tubhyaṃ namaḥ kukku-ṭāya",
+          "easy": "namaḥ kekine śaktaye cāpi tubhyaṃ namaśchāga tubhyaṃ namaḥ kukkuṭāya",
           "words": [
             {
               "form": "namaḥ",
@@ -6874,7 +6875,7 @@
         },
         {
           "printed": "namaḥ sindhave sindhudeśāya tubhyaṃ punaḥ skandamūrte namaste namo’stu",
-          "easy": "namaḥ sindhave sindhu-deśāya tubhyaṃ punaḥ skanda-mūrte namaste namo’stu",
+          "easy": "namaḥ sindhave sindhu-deśāya tubhyaṃ punaḥ skandamūrte namaste namo’stu",
           "words": [
             {
               "form": "namaḥ",
@@ -7009,7 +7010,7 @@
       "lines": [
         {
           "printed": "jayānandabhūmañjayāpāradhāmañjayāmoghakīrte jayānandamūrte",
-          "easy": "jayā-nanda-bhūmañ-jayāpāra-dhāmañ-jayāmogha-kīrte jayā-nanda-mūrte",
+          "easy": "jayānanda-bhūmañ-jayā-pāra-dhāmañ-jayāmogha-kīrte jayānanda-mūrte",
           "words": [
             {
               "form": "jaya",
@@ -7114,7 +7115,7 @@
         },
         {
           "printed": "jayānandasindho jayāśeṣabandho jaya tvaṃ sadā muktidāneśasūno",
-          "easy": "jayā-nanda-sindho jayāśeṣa-bandho jaya tvaṃ sadā mukti-dāneśa-sūno",
+          "easy": "jayānanda-sindho jayā-śeṣa-bandho jaya tvaṃ sadā mukti-dāneśa-sūno",
           "words": [
             {
               "form": "jaya",
@@ -7209,7 +7210,8 @@
                 5
               ],
               "meaning": "O giver of freedom",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "Literally \"giving of freedom\", used here for the one who gives it."
             },
             {
               "form": "īśasūno",
@@ -7249,7 +7251,7 @@
       "lines": [
         {
           "printed": "bhujaṅgākhyavṛttena kḷptaṃ stavaṃ yaḥ paṭhedbhaktiyukto guhaṃ sampraṇamya",
-          "easy": "bhujaṅgākhya-vṛttena kḷptaṃ stavaṃ yaḥ paṭhed-bhakti-yukto guhaṃ sampra-ṇamya",
+          "easy": "bhujaṅgākhya-vṛttena kḷptaṃ stavaṃ yaḥ paṭhed-bhakti-yukto guhaṃ sampraṇamya",
           "words": [
             {
               "form": "bhujaṅgākhyavṛttena",
@@ -7354,7 +7356,7 @@
         },
         {
           "printed": "sa putrānkalatraṃ dhanaṃ dīrghamāyurlabhetskandasāyujyamante naraḥ saḥ",
-          "easy": "sa putrān-kalatraṃ dhanaṃ dīrgha-māyur-labhet-skanda-sāyujya-mante naraḥ saḥ",
+          "easy": "sa putrān-kalatraṃ dhanaṃ dīrghamāyur-labhet-skanda-sāyujya-mante naraḥ saḥ",
           "words": [
             {
               "form": "saḥ",

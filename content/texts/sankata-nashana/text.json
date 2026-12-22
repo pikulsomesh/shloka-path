@@ -1,7 +1,10 @@
 {
   "id": "sankata-nashana",
   "title": "Saṅkaṭanāśana Gaṇeśa Stotram",
-  "order": 29,
-  "source": "Sanskrit Wikisource, details to follow",
-  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0"
+  "order": 50,
+  "kind": "hymns",
+  "language": "sa",
+  "source": "From the Nārada Purāṇa, by tradition. Typed from Sanskrit Wikisource, revision 37846: compared with three more copies there. Differences are listed in docs/variants-ganesha-hanuman-planets.md",
+  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0",
+  "wordsLate": true
 }

@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "ādideva namastubhyaṃ prasīda mama bhāskara",
-          "easy": "ādi-deva namas-tubhyaṃ prasīda mama bhāskara",
+          "easy": "ādideva namastubhyaṃ prasīda mama bhāskara",
           "words": [
             {
               "form": "ādideva",
@@ -85,7 +85,7 @@
         },
         {
           "printed": "divākara namastubhyaṃ prabhākara namo’stu te",
-          "easy": "divā-kara namas-tubhyaṃ prabhā-kara namo’stu te",
+          "easy": "divākara namastubhyaṃ prabhākara namo’stu te",
           "words": [
             {
               "form": "divākara",
@@ -371,7 +371,7 @@
       "lines": [
         {
           "printed": "lohitaṃ rathamārūḍhaṃ sarvalokapitāmaham",
-          "easy": "lohitaṃ ratha-mārūḍhaṃ sarva-loka-pitā-maham",
+          "easy": "lohitaṃ ratha-mārūḍhaṃ sarva-loka-pitāmaham",
           "words": [
             {
               "form": "lohitam",
@@ -518,7 +518,7 @@
       "lines": [
         {
           "printed": "traiguṇyaṃ ca mahāśūraṃ brahmaviṣṇumaheśvaram",
-          "easy": "trai-guṇyaṃ ca mahā-śūraṃ brahma-viṣṇu-maheśvaram",
+          "easy": "traiguṇyaṃ ca mahāśūraṃ brahma-viṣṇu-maheśvaram",
           "words": [
             {
               "form": "traiguṇyam",
@@ -529,7 +529,8 @@
                 0
               ],
               "meaning": "made of the three qualities",
-              "confidence": "medium"
+              "confidence": "medium",
+              "note": "The word is a noun, \"the three qualities together\", used here to describe the Sun."
             },
             {
               "form": "ca",
@@ -670,7 +671,7 @@
       "lines": [
         {
           "printed": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumākāśameva ca",
-          "easy": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumā-kāśa-meva ca",
+          "easy": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyu-mākāśa-meva ca",
           "words": [
             {
               "form": "bṛṃhitam",
@@ -999,7 +1000,7 @@
       "lines": [
         {
           "printed": "taṃ sūryaṃ jagatkartāraṃ mahātejaḥpradīpanam",
-          "easy": "taṃ sūryaṃ jagat-kartāraṃ mahā-tejaḥ-pradī-panam",
+          "easy": "taṃ sūryaṃ jagat-kartāraṃ mahā-tejaḥ-pradīpanam",
           "words": [
             {
               "form": "tam",
@@ -1144,7 +1145,6 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "metreNote": "The first quarter has a heavy fifth syllable, where a light one is usual. Both printed books have it.",
       "meaning": "That Sun made the world and lights it up with great fire. He is the god who takes away great wrongs. To that Sun I bow.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
@@ -1324,7 +1324,7 @@
       "lines": [
         {
           "printed": "sūryāṣṭakaṃ paṭhennityaṃ grahapīḍāpraṇāśanam",
-          "easy": "sūryā-ṣṭakaṃ paṭhen-nityaṃ graha-pīḍā-praṇā-śanam",
+          "easy": "sūryāṣṭakaṃ paṭhennityaṃ graha-pīḍā-praṇāśanam",
           "words": [
             {
               "form": "sūryāṣṭakam",
@@ -1383,7 +1383,7 @@
         },
         {
           "printed": "aputro labhate putraṃ daridro dhanavānbhavet",
-          "easy": "aputro labhate putraṃ daridro dhana-vān-bhavet",
+          "easy": "aputro labhate putraṃ daridro dhanavān-bhavet",
           "words": [
             {
               "form": "aputraḥ",
@@ -1473,7 +1473,7 @@
       "lines": [
         {
           "printed": "āmiṣaṃ madhupānaṃ ca yaḥ karoti raverdine",
-          "easy": "āmiṣaṃ madhu-pānaṃ ca yaḥ karoti raver-dine",
+          "easy": "āmiṣaṃ madhupānaṃ ca yaḥ karoti raverdine",
           "words": [
             {
               "form": "āmiṣam",
@@ -1560,7 +1560,7 @@
         },
         {
           "printed": "saptajanma bhavedrogī janmajanma daridratā",
-          "easy": "sapta-janma bhaved-rogī janma-janma daridratā",
+          "easy": "saptajanma bhavedrogī janmajanma daridratā",
           "words": [
             {
               "form": "saptajanma",
@@ -1648,7 +1648,7 @@
       "lines": [
         {
           "printed": "strītailamadhumāṃsāni yastyajettu raverdine",
-          "easy": "strī-taila-madhu-māṃsāni yas-tyajettu raver-dine",
+          "easy": "strītaila-madhu-māṃsāni yastyajettu raverdine",
           "words": [
             {
               "form": "strītailamadhumāṃsāni",
@@ -1725,7 +1725,7 @@
         },
         {
           "printed": "na vyādhiḥ śokadāridryaṃ sūryalokaṃ sa gacchati",
-          "easy": "na vyādhiḥ śoka-dāridryaṃ sūrya-lokaṃ sa gacchati",
+          "easy": "na vyādhiḥ śoka-dāridryaṃ sūryalokaṃ sa gacchati",
           "words": [
             {
               "form": "na",
