@@ -1,5 +1,5 @@
 import { daysBetween, writeDate } from '../ekadashi/calendar'
-import { festivalDays } from './city-days.svelte'
+import { festivalDays } from './days.svelte'
 
 export type FestivalId =
   | 'bhishma-ashtami' | 'bhishma-ekadashi' | 'rama-navami' | 'narasimha-jayanti'

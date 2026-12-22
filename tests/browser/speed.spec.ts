@@ -34,13 +34,14 @@ test('the commentary is loaded when a name is opened, and not before', async ({ 
 })
 
 test('the commentary opens without a connection', async ({ page }) => {
-  // The site goes away, instead of the connection: the test version of Safari cannot open saved pages with the connection off.
+  // The site goes away, so only what was saved can open. This works in the test version of Safari too.
   const site = await serveCopy()
   await page.goto(site.url)
   await expect(page.locator('[data-offline=ready]')).toBeVisible()
   site.close()
-  await page.goto(`${site.url}#/read/vsn-names-1/1`)
-  await page.reload()
+  // One visit, at a new address. Reloading would return to the saved place in the text, which does not open the word again.
+  await page.goto(`${site.url}?again#/read/vsn-names-1/1`)
+  await expect(page.getByRole('dialog')).toContainText('Śaṅkara’s commentary')
   await page.getByRole('dialog').getByText('Śaṅkara’s commentary').click()
   await expect(page.getByRole('dialog')).toContainText('the cause of origin, preservation')
 })

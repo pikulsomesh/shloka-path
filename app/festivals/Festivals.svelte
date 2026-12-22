@@ -6,7 +6,7 @@
   import { daysBetween } from '../ekadashi/calendar'
   import { currentDay } from '../ekadashi/today.svelte'
   import { about } from './about'
-  import { festivalDays } from './city-days.svelte'
+  import { festivalDays } from './days.svelte'
   import { festivalEvents } from './events'
   import { firstDay, upcomingFestivals, whenFestival } from './festivals'
   import Observed from './Observed.svelte'
