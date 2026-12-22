@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import { tick } from 'svelte'
   import type { Meanings } from '../../content/types'
   import { install } from '../help/install.svelte'
@@ -45,7 +46,7 @@
   let before = ''
   function name() {
     before ||= document.title
-    document.title = `${title} (${scripts[settings.script].name})`
+    document.title = `${title} (${t(scripts[settings.script].name)})`
   }
   function unname() {
     if (before) document.title = before

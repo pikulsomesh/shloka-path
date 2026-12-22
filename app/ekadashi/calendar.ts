@@ -1,5 +1,6 @@
 import { ekadashiDays } from './city-days.svelte'
-import { locales, t } from '../lib/labels'
+import { writeTime } from '../lib/dates'
+import { t } from '../lib/labels'
 
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
@@ -61,7 +62,7 @@ export const daysBetween = (from: string, to: string): number => Math.round((Dat
 
 /** "Saturday, January 2", or "Sat, Jan 2, 2027" for lists that run into the next year. */
 export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string =>
-  new Date(day).toLocaleDateString(locales(), {
+  writeTime(new Date(day), {
     timeZone: 'UTC',
     weekday: style,
     month: style,
@@ -72,8 +73,8 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
 /** "7:29 AM to 10:54 AM", with "Tue, Jan 19, " in front when asked. */
 export function writeWindow([from, to]: Window, dated = false): string {
   const time = (at: string) =>
-    new Date(`${at}Z`).toLocaleTimeString(locales(), { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
-  return t`${dated ? `${new Date(from.slice(0, 10)).toLocaleDateString(locales(), { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' })}, ` : ''}${time(from)} to ${time(to)}`
+    writeTime(new Date(`${at}Z`), { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
+  return t`${dated ? `${writeTime(new Date(from.slice(0, 10)), { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' })}, ` : ''}${time(from)} to ${time(to)}`
 }
 
 /** True from the day before the first day to the end of the last. */

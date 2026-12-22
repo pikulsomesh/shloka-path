@@ -5,8 +5,8 @@ import { markWords } from './markup.ts'
 
 const labels = fileURLToPath(new URL('../../app/lib/labels.ts', import.meta.url))
 
-/** Pages that stay in English: the page where breaks and audio are checked, and the hidden speech trial. */
-export const inEnglish = (file: string): boolean => /(^|\/)app\/(coach|review)\//.test(file)
+/** Pages that stay in English: the page where breaks and audio are checked, and the hidden speech trial. Readers see MeaningLabel in Read. */
+export const inEnglish = (file: string): boolean => /(^|\/)app\/(coach|review)\/(?!MeaningLabel)/.test(file)
 
 /** Has the English in every screen looked up in the reader's language. markup.ts explains how. */
 export function lookUpLabels(): Plugin {

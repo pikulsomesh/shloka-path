@@ -7,6 +7,7 @@
   import { kept } from './saved.svelte'
   import { fullName, quarterName, starName, starOf, stars } from './stars'
   import StarVerse from './StarVerse.svelte'
+  import { writeTime } from '../lib/dates'
   import { t } from '../lib/labels'
 
   const MINUTE = 60_000
@@ -45,9 +46,9 @@
     heading?.focus()
   }
 
-  const clock = (at: number, zone: string) => new Intl.DateTimeFormat('en-US', { timeZone: zone, hour: 'numeric', minute: '2-digit' }).format(at)
+  const clock = (at: number, zone: string) => writeTime(at, { timeZone: zone, hour: 'numeric', minute: '2-digit' })
   const when = (at: number, zone: string) =>
-    new Intl.DateTimeFormat('en-US', { timeZone: zone, month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(at)
+    writeTime(at, { timeZone: zone, month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })
   const isOn = (at: number, day: string, zone: string) => new Intl.DateTimeFormat('en-CA', { timeZone: zone }).format(at) === day
 
   function offset(minutes: number): string {

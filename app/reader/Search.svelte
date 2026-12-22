@@ -53,7 +53,7 @@
     /** Where a result leads. Without it, to its place in Read. */
     address?: (hit: Hit) => string
   }
-  let { label = 'Find a verse, name or meaning', address = inRead }: Props = $props()
+  let { label = t('Find a verse, name or meaning'), address = inRead }: Props = $props()
 
   let query = $state('')
   const typed = $derived(query.trim())

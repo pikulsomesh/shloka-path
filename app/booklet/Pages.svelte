@@ -4,6 +4,7 @@
 </script>
 
 <script lang="ts">
+  import { writeTime } from '../lib/dates'
   import { t } from '../lib/labels'
   import type { Meanings, Verse } from '../../content/types'
   import { dandaAfter } from '../lib/metre'
@@ -33,7 +34,7 @@
   const every = $derived(verses.every(isUnreviewed))
   const some = $derived(verses.some(isUnreviewed))
   const meaningOf = (verse: Verse) => verse.meaning ?? meanings.verses[verse.id]?.meaning
-  const today = new Intl.DateTimeFormat('en', { dateStyle: 'long' }).format(new Date())
+  const today = $derived(writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' }))
 </script>
 
 <div class="pages" style:--line-size="{letters}pt">

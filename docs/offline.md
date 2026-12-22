@@ -6,7 +6,7 @@
 |---|---|---|
 | The app and the whole text | Cache `shloka-path-app-<version>`, one per release | Three newer releases have been saved |
 | Audio | Cache `shloka-path-audio`, saved from Settings | The learner removes it, or saves audio again after a clip was remade or dropped |
-| The typeface of a chosen script, and the meanings in a chosen language | Cache `shloka-path-fonts`, saved when the script or language is chosen | A release brings a newer file of the same font or translation |
+| The typeface of a chosen script, and the meanings and menus in a chosen language | Cache `shloka-path-fonts`, saved when the script or language is chosen | A release brings a newer file of the same font or translation |
 | Progress and settings | IndexedDB and `localStorage` | Never by an update |
 
 ## Rules the service worker keeps

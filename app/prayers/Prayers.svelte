@@ -56,7 +56,7 @@
           <p>Some people say a line differently. If your family does, keep to theirs.</p>
           <ul>
             {#each otherWordings(verse) as { reading, note, source } (reading)}
-              <li><span class="reading" lang="sa">{show(reading)}</span> {note} <span class="source">Seen in: {source}.</span></li>
+              <li><span class="reading" lang="sa">{show(reading)}</span> <span lang="en">{note}</span> <span class="source">Seen in: {source}.</span></li>
             {/each}
           </ul>
         {/if}

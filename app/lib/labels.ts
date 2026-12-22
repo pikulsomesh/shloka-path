@@ -13,11 +13,8 @@ let current = (): { language: string; labels?: Labels } => ({ language: 'en' })
 /** app/lib/language.svelte.ts says which language is in use. This file stays free of Svelte, because tools run it too. */
 export const useLabels = (read: typeof current): void => void (current = read)
 
-/** For dates and times. A browser that does not know the first writes them in English. */
-export const locales = (): string[] => {
-  const { language } = current()
-  return language === 'en' ? ['en-US'] : [`${language}-IN`, 'en-US']
-}
+/** The language that menus and buttons are in now. */
+export const language = (): string => current().language
 
 const fill = (text: string, values: readonly unknown[]): string =>
   values.length ? text.replace(/\{(\d+)\}/g, (_, n) => String(values[Number(n) - 1] ?? '')) : text

@@ -6,6 +6,8 @@
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
+import { lessons as lettersLessons } from '../app/learn-script/lessons.ts'
+import { courses } from '../app/learn-script/scripts.ts'
 import { scripts } from '../app/lib/scripts.ts'
 import { languages as meaningLanguages } from '../app/meanings/languages.ts'
 import { markedInScript, markWords, sentencesIn } from './labels/markup.ts'
@@ -17,11 +19,11 @@ const json = <T>(path: string): T => JSON.parse(read(path)) as T
 /** Files whose every sentence is shown with t(). */
 const TABLES = [
   'app/devices/guides.ts', 'app/festivals/about.ts', 'app/help/guides.ts', 'app/help/letters.ts', 'app/player/lists.ts', 'app/prayers/origins.ts',
-  'app/birth-star/stars.ts',
+  'app/birth-star/stars.ts', 'app/lib/dates.ts',
 ]
 
 /** Long texts that stay in English for now, by the reason docs/languages.md gives. */
-const LATER = /^app\/(sounds\/lessons|learn-script\/(lessons|scripts))\.ts$/
+const LATER = /^app\/sounds\/lessons\.ts$/
 
 /** Every English label, and where it is used. */
 export function englishLabels(): Map<string, string> {
@@ -39,6 +41,8 @@ export function englishLabels(): Map<string, string> {
     ...Object.values(customs).flat().flatMap(({ text, from }) => [text, ...from.map(({ label }) => label)]),
     ...[...intentionSources, ...prayerSources].map(({ label }) => label),
   ])
+  add('app/learn-script/lessons.ts', lettersLessons.flatMap(({ group, about }) => [group, about]))
+  add('app/learn-script/scripts.ts', Object.values(courses).flatMap(({ notes }) => Object.values(notes)))
   add('app/lib/scripts.ts', Object.values(scripts).map(({ name }) => name))
   add('app/meanings/languages.ts', Object.values(meaningLanguages).map(({ name }) => name))
 

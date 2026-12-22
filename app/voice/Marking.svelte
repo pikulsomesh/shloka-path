@@ -116,7 +116,7 @@
 
 {#if file}
   <!-- svelte-ignore a11y_media_has_caption -->
-  <audio bind:this={audio} src={url} controls onloadedmetadata={checkLength} onerror={() => (message = 'This recording cannot be played here. Try an MP3, M4A or WAV file.')}></audio>
+  <audio bind:this={audio} src={url} controls onloadedmetadata={checkLength} onerror={() => (message = t('This recording cannot be played here. Try an MP3, M4A or WAV file.'))}></audio>
   <h2>{titleOf(shown)}</h2>
   <div class="verse">
     {#each shown.lines as each, i (i)}

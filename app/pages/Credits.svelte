@@ -12,7 +12,7 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
-  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu. No reader
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons into Hindi and Odia. No reader
   of those languages has checked them yet.
 </p>
 <p>

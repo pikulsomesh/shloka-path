@@ -47,25 +47,25 @@
     <p class="meaning"><WordMeaning {word} /></p>
   {/if}
   {#if translated}
-    <p class="english">In English: {english}. The {t(languages[settings.meanings].name)} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
+    <p class="english">In English: <span lang="en">{english}</span>. The {t(languages[settings.meanings].name)} is an <a href="#/help/unreviewed">unreviewed translation</a>.</p>
   {/if}
   {#if word.parts.length > 1}
     <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>
   {/if}
   {#if word.inside || word.join}
     <ul>
-      {#each word.inside ?? [] as change (change)}<li>Inside the word: {change}</li>{/each}
-      {#if word.join}<li>With the word before it: {word.join}</li>{/if}
+      {#each word.inside ?? [] as change (change)}<li>Inside the word: <span lang="en">{change}</span></li>{/each}
+      {#if word.join}<li>With the word before it: <span lang="en">{word.join}</span></li>{/if}
     </ul>
   {/if}
-  {#if word.note}<p>{word.note}</p>{/if}
+  {#if word.note}<p lang="en">{word.note}</p>{/if}
   {#if word.confidence !== 'high' || word.alternatives}
     <p class="doubt">{word.confidence === 'high' ? 'The commentary also gives another reading.' : t(sure[word.confidence])}</p>
   {/if}
   {#if word.alternatives}
     <p>Also explained as:</p>
     <ul>
-      {#each word.alternatives as other (other)}<li>{other}</li>{/each}
+      {#each word.alternatives as other (other)}<li lang="en">{other}</li>{/each}
     </ul>
   {/if}
   {#await name && commentaryOn(name) then about}
@@ -75,7 +75,7 @@
     {#if about?.vyakhya}
       <details>
         <summary>Notes from another commentary</summary>
-        <p>{about.vyakhya}</p>
+        <p lang="en">{about.vyakhya}</p>
         <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
       </details>
     {/if}

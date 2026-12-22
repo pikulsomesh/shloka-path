@@ -124,6 +124,8 @@ export function markWords(code: string, filename?: string): Marked {
     const isOutside = (node: Node) => !isPart(node) || (node.type === 'Text' && !(node.data as string).trim())
     while (from < to && isOutside(nodes[from]!)) from++
     while (to > from && isOutside(nodes[to - 1]!)) to--
+    // They can hold sentences of their own.
+    ;[...nodes.slice(0, from), ...nodes.slice(to)].forEach(visit)
 
     let message = ''
     let tags = 0
@@ -165,11 +167,13 @@ export function markWords(code: string, filename?: string): Marked {
     const [, before, middle, after] = /^(\s*)(.*?)(\s*)$/s.exec(message) as unknown as [string, string, string, string]
     const key = found(middle)
     const rest = values.map((value) => `, ${value}`).join('')
+    // Svelte drops plain space at the edge of a block, so a space written as {' '} stays written that way.
+    const edge = (node: Node, space: string) => (space && node.type === 'ExpressionTag' ? `{' '}` : space)
     pieces.forEach(({ start, end }, i) => {
       if (start < 0) return
       const call = pieces.length === 1 ? `t__(${key}${rest})` : `part__(${key}, ${i}${rest})`
       // The spaces at the ends of the sentence stay outside it.
-      edits.push({ start, end, text: `${i === 0 ? before : ''}{${call}}${i === pieces.length - 1 ? after : ''}` })
+      edits.push({ start, end, text: `${i === 0 ? edge(nodes[from]!, before) : ''}{${call}}${i === pieces.length - 1 ? edge(nodes[to - 1]!, after) : ''}` })
     })
   }
 

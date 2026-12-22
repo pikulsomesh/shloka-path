@@ -95,7 +95,7 @@
   <p>Families, teachers and temples differ in how they keep it. Follow yours first. Each custom here says where it comes from.</p>
 
   <p class="actions">
-    <a class="filled" href="#/ekadashi/read">{started ? 'Continue' : 'Start'} the full reading</a>
+    <a class="filled" href="#/ekadashi/read">{started ? 'Continue the full reading' : 'Start the full reading'}</a>
     <a href="#/listen">Listen instead</a>
   </p>
 

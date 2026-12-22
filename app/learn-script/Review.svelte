@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import { untrack } from 'svelte'
   import { scripts } from '../lib/scripts'
   import { progress } from '../progress/progress.svelte'
@@ -16,7 +17,7 @@
 
 <p class="back"><a href="#/learn-script/{course}">All lessons</a></p>
 <h1>Letters to look at again</h1>
-<p class="quiet">{scripts[course].name}</p>
+<p class="quiet">{t(scripts[course].name)}</p>
 
 {#if some}
   <Round {course} make={() => reviewRound(due, course)} save={(right, missed) => progress.record({ kind: 'letters', script: course, right, missed })}>
