@@ -1,6 +1,7 @@
 <script lang="ts">
   import ScriptButton from '../lib/ScriptButton.svelte'
-  import { show } from '../lib/settings.svelte'
+  import { settings, show } from '../lib/settings.svelte'
+  import WordMeaning from '../meanings/WordMeaning.svelte'
   import KeepButtons from './KeepButtons.svelte'
   import { saved } from './saved.svelte'
   import { findSubject } from './subject'
@@ -40,7 +41,10 @@
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
-          {#if subject.name}<p class="quiet">{subject.name.about.meaning}</p>{/if}
+          {#if subject.name}
+            <p class="quiet"><WordMeaning word={subject.name.word} /></p>
+            {#if settings.meanings !== 'en'}<p class="translation"><a href="#/help/unreviewed">Unreviewed translation</a></p>{/if}
+          {/if}
           <KeepButtons {id} what={subject.name ? 'name' : 'verse'} />
         {:else}
           <p>This verse is no longer in the app.</p>
@@ -58,6 +62,7 @@
   li > a { display: block; color: var(--ink); text-decoration: none; }
   .title { display: block; color: var(--muted); font-size: 0.9rem; }
   .opening { display: block; font: calc(1.35rem * var(--scale)) / 1.6 var(--script); overflow-wrap: anywhere; }
+  .translation { margin: 0.35rem 0 0; font-size: 0.9rem; }
   .quiet { color: var(--muted); }
   .lost { white-space: pre-wrap; }
   @media (hover: hover) {

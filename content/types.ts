@@ -92,3 +92,35 @@ export interface Commentary {
   /** The Vyākhyā that Sastry prints after it, mostly from Parāśara Bhaṭṭar. */
   vyakhya?: string
 }
+
+/**
+ * content/meanings/en/<text id>.json. It adds to the meanings above: whatever is already in a verse
+ * or a name stays there. It is loaded when somebody asks for it, so it does not slow the first visit.
+ */
+export interface Meanings {
+  /** By verse id. */
+  verses: Record<string, Meaning>
+  /** By the number of the name. */
+  names?: Record<string, Meaning>
+}
+
+export interface Meaning {
+  meaning?: string
+  explanation?: string
+  /** What is uncertain or disputed about this reading. */
+  uncertain?: string
+}
+
+/** content/meanings/<language>/<text id>.json for languages other than English. Written by tools/translations.ts. */
+export interface Translations {
+  verses: Record<string, Translation>
+  /** By the number of the name. "65-other" is the other reading of name 65. */
+  names: Record<string, Translation>
+  /** By form and English meaning, such as "ca | and". */
+  words: Record<string, string>
+}
+
+export interface Translation extends Meaning {
+  /** The fingerprint of the English that each field was translated from. */
+  of: { [K in keyof Meaning]?: string }
+}

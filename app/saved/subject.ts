@@ -1,8 +1,11 @@
 import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
-import { show } from '../lib/settings.svelte'
+import { settings, show } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
 import { findVerse, nameOf, names, verseTitle } from '../lib/text'
+import { languages } from '../meanings/languages'
+import { translate, type Source } from '../meanings/translations.svelte'
+import { sourceOf } from '../meanings/WordMeaning.svelte'
 import { markLine, soundsBefore } from '../reader/marks'
 
 /** The public address of the app. A shared verse links to it, wherever it was shared from. */
@@ -88,6 +91,22 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
   const sources = !meaning ? [] : name ? [nameSource(name.about)] : verse.meaning ? [verseSource(verse)] : words.map((word) => (word.name ? nameSource(nameOf(word)!) : OURS))
   const parts = name && breaks && name.word.parts.length > 1 ? name.word.parts.map((part) => show(part)).join(' + ') : undefined
 
+  let translated = false
+  /** In the language the learner chose, or in English where there is no translation. */
+  const inLanguage = (source: Source, english: string) => {
+    const text = translate(source, english)
+    if (text) translated = true
+    return text ?? english
+  }
+  const about = name
+    ? inLanguage(sourceOf(name.word), name.about.meaning)
+    : verse.meaning && inLanguage({ kind: 'verses', text: findVerse(verse.id)!.text.id, key: verse.id, field: 'meaning' }, verse.meaning)
+  const list = listed ? words.flatMap((word) => {
+    const english = nameOf(word)?.meaning ?? word.meaning
+    return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []
+  }) : []
+  const translator = translated ? `. ${languages[settings.meanings].name} translation by ${OURS}, unreviewed` : ''
+
   const breaksShown = verse.review.breaks === 'unreviewed' && breaks && (!name || !!parts)
   const unchecked = [breaksShown && 'word breaks', meaning && (listed ? 'meanings' : 'meaning')].filter(Boolean).join(' and ')
 
@@ -105,13 +124,10 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
           return end ? [...written.slice(0, -1), `${written.at(-1)}\u00a0${end}`] : written
         }),
     ...(parts && { parts }),
-    ...(meaning && !listed && { meaning: name ? name.about.meaning : verse.meaning! }),
-    words: meaning && listed ? words.flatMap((word) => {
-      const text = nameOf(word)?.meaning ?? word.meaning
-      return text ? [{ word: show(word.form), meaning: text }] : []
-    }) : [],
+    ...(meaning && about && { meaning: about }),
+    words: meaning ? list : [],
     ...(unchecked && { unreviewed: `Unreviewed: ${unchecked} not checked by a person yet.` }),
-    ...(sources.length && { by: `${words.length > 1 && listed ? 'Meanings' : 'Meaning'} by ${[...new Set(sources)].join('; ')}` }),
+    ...(sources.length && { by: `${words.length > 1 && listed ? 'Meanings' : 'Meaning'} by ${[...new Set(sources)].join('; ')}${translator}` }),
     licence,
     link: APP + href,
   }

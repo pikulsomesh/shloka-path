@@ -121,6 +121,22 @@ test('a newly chosen script is drawn in its own typeface', async ({ page }) => {
   expect(first!.files![0]!.size).toBe(second!.files![0]!.size)
 })
 
+for (const [language, name, universe] of [['hi', 'Hindi', 'यह सारा जगत'], ['or', 'Odia', 'ସମଗ୍ର ଜଗତ']] as const) {
+  test(`meanings are shared in ${name} when that is the chosen language`, async ({ page }) => {
+    await withShareSheet(page)
+    await page.addInitScript((meanings) => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings })), language)
+    await page.goto('./#/read/vsn-names-1')
+    const first = page.locator('#vsn-names-1')
+    await first.getByRole('button', { name: 'Share', exact: true }).click()
+    const shareText = page.getByRole('button', { name: 'Share text' })
+    await expect(async () => {
+      await shareText.click()
+      expect((await given(page)).at(-1)!.text).toContain(`viśvam: ${universe}`)
+    }).toPass()
+    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Claude (AI), unreviewed`)
+  })
+}
+
 test('without a share sheet, the picture is saved as a file', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'share', { value: undefined }))
   await page.goto('./#/read/vsn-names-7/58')
