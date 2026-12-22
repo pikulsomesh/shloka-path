@@ -1,0 +1,31 @@
+<script lang="ts">
+  import { books } from './list'
+
+  /** A book id, or a book id with a division, a chapter and perhaps a verse number. */
+  let { rest }: { rest: string[] } = $props()
+  /** A part that is offered by itself, when its own page is asked for. */
+  const alone = $derived(books.find(({ id, division }) => id === rest[0] && division !== undefined && division === rest[1]))
+  const book = $derived(books.find(({ id, division }) => id === rest[0] && !division))
+</script>
+
+{#if !book}
+  <h1>Long books</h1>
+  <ul>
+    {#each books as { title, about, href } (href)}<li><a {href}>{title}</a> <span>{about}</span></li>{/each}
+  </ul>
+{:else if rest[2]}
+  {#await import('./ChapterPage.svelte') then { default: ChapterPage }}
+    {#key rest.slice(0, 3).join('/')}<ChapterPage {book} division={rest[1]!} chapter={rest[2]} verse={rest[3]} />{/key}
+  {:catch}<p role="alert">This page could not be loaded. Check your connection and try again.</p>{/await}
+{:else}
+  {#await import('./BookPage.svelte') then { default: BookPage }}
+    {#key (alone ?? book).href}<BookPage book={alone ?? book} opened={rest[1]} />{/key}
+  {:catch}<p role="alert">This page could not be loaded. Check your connection and try again.</p>{/await}
+{/if}
+
+<style>
+  ul { list-style: none; padding: 0; }
+  li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
+  a { line-height: 2.75rem; }
+  span { color: var(--muted); }
+</style>

@@ -7,10 +7,11 @@ const LIMIT_MB = 15
 const out = process.argv[2] ?? 'dist'
 
 // Everything the app needs is saved at once. Audio is saved by choice, speech models are far too large, and the calendar to follow is read by calendar apps.
-// Fonts and translations are saved when their script or language is chosen. app/lib/script-fonts.ts uses the same ones.
+// Fonts and translations are saved when their script or language is chosen, and long books as they are opened. app/lib/script-fonts.ts uses the same ones.
 const SCRIPT_FONTS = ['tiro-bangla', 'tiro-kannada', 'tiro-tamil', 'tiro-telugu', 'noto-serif-gujarati', 'noto-serif-oriya', 'gayathri']
 const isScriptFont = (file) => file.endsWith('.woff2') && SCRIPT_FONTS.some((font) => file.startsWith(`assets/${font}-`))
 const isTranslation = (file) => /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/.test(file)
+const isBook = (file) => /^assets\/book-.*\.json$/.test(file)
 const leftOut = (file) => file === 'sw.js' || file.startsWith('audio/') || file.startsWith('calendar/') || /\.(map|wasm|onnx)$/.test(file)
 
 const sha256 = (data) => createHash('sha256').update(data).digest('hex')
@@ -24,7 +25,7 @@ const paths = readdirSync(out, { recursive: true, withFileTypes: true })
   .sort()
 for (const path of paths) {
   const data = readFileSync(join(out, path))
-  if (isScriptFont(path) || isTranslation(path)) {
+  if (isScriptFont(path) || isTranslation(path) || isBook(path)) {
     chosen[path] = sha256(data)
     continue
   }
