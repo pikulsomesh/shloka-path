@@ -12,6 +12,13 @@ Whenever it suits you. This only removes "unreviewed" labels and holds nothing u
 
 Answers stay on the device you used until you hand over the file.
 
+**To share the work with someone who reads Sanskrit:**
+
+1. On the same page, under **Ask someone to check**, choose word breaks or meanings and a text, then **Make a link**. Each link holds the next 25 items.
+2. They open it, answer without an account, press **Send my answers** and send you the small file.
+3. Choose **Add answers from a file** and pick it. Their answers appear under **From checkers**, with disagreements first.
+4. Decide on each one. Nothing changes until you do. Then save the review file as above.
+
 ## Try sync with your own Google account
 
 The tests use a stand-in for Google's window, so only you can check the real one. Do this once the site offers sync.
