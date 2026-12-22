@@ -10,9 +10,10 @@ test('Today counts down to the next Ekadashi', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1, name: 'Ekadashi' })).toBeVisible()
   await expect(page.getByText('Saturday, January 2')).toBeVisible()
   await expect(page.getByText('Vaishnava: Wed, Feb 17, 2027')).toBeVisible()
-  await expect(page.getByRole('listitem')).toHaveCount(6)
+  const dates = page.getByRole('listitem').filter({ has: page.locator('strong') }) // Other lists hold links.
+  await expect(dates).toHaveCount(6)
   await page.getByRole('button', { name: 'Show more dates' }).click()
-  await expect(page.getByRole('listitem')).toHaveCount(24)
+  await expect(dates).toHaveCount(24)
 })
 
 test('both days are shown when they differ', async ({ page }) => {
@@ -22,6 +23,16 @@ test('both days are shown when they differ', async ({ page }) => {
   await page.goto('./#/ekadashi')
   await expect(page.getByRole('heading', { name: 'Mokṣadā Ekadashi is today for Vaishnavas' })).toBeVisible()
   await expect(page.getByText('Smarta: Saturday, December 19')).toBeVisible()
+})
+
+test('the day after a fast, the time to break it comes first', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 0, 19, 6))
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: 'Break the Ekadashi fast today' })).toBeVisible()
+  await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'When to break the fast' })).toBeVisible()
 })
 
 test('the reading keeps its place until it is finished', async ({ page }) => {

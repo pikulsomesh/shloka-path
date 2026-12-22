@@ -46,6 +46,7 @@ const VERSES: [string, string, string][] = [
   ['drutavilambita', 'drutavilambita', 'nigamakalpatarorgalitaṃ phalaṃ'],
   ['sragvini', 'sragviṇī', 'acyutaṃ keśavaṃ rāmanārāyaṇaṃ'],
   ['praharshini', 'praharṣiṇī', 'mnau jrau gas tridaśayatiḥ praharṣiṇīyam'],
+  ['manjubhashini', 'mañjubhāṣiṇī', 'tava suprabhātam aravindalocane'],
   ['vasantatilaka', 'vasantatilakā', 'govindam ādipuruṣaṃ tam ahaṃ bhajāmi'],
   ['malini', 'mālinī', 'asitagirisamaṃ syāt kajjalaṃ sindhupātre'],
   ['panchachamara', 'pañcacāmara', 'jaṭākaṭāhasambhramabhramannilimpanirjharī'],

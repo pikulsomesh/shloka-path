@@ -19,7 +19,7 @@
   const below = versePanels.filter(({ place }) => place === 'below')
 </script>
 
-<article id={verse.id} data-script={settings.script} aria-labelledby="{verse.id}-title">
+<article id={verse.id} style:--lines={verse.lines.length} data-script={settings.script} aria-labelledby="{verse.id}-title">
   <header>
     <h3 id="{verse.id}-title"><a href="#/verse/{verse.id}">{title}</a></h3>
     {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
@@ -43,6 +43,17 @@
 </article>
 
 <style>
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    /* A close guess at the height until then: the heading, the row of buttons, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(4.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+  }
+  @media (max-width: 40rem) {
+    article { --rows: 2; }
+  }
+  @media (min-width: 60rem) {
+    article { --rows: 1.15; } /* The letters are larger there. */
+  }
   article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   .beside { display: inline-flex; align-self: center; margin-left: auto; }
