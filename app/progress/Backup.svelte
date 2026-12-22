@@ -6,6 +6,7 @@
   import { keptInFile } from '../saved/format'
   import { saved } from '../saved/saved.svelte'
   import { resetSettings } from './settings-link.svelte'
+  import { voices } from '../voice/voices.svelte'
 
   let message = $state('')
   let asking = $state(false)
@@ -81,6 +82,7 @@
 
   const remove = () =>
     attempt(async () => {
+      if (voices.list.length) await voices.removeAll()
       await saving().clear()
       resetSettings()
       clearDevice()
@@ -106,8 +108,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak, settings, reading places, favourites, notes, unfinished japa rounds and the verses you pasted.
-        Export a file first if you might want your history, settings, favourites and notes back. The file does not hold your pasted verses or unfinished rounds. Saved audio and any answers from review mode stay on this device.
+        This deletes your practice history, streak, settings, reading places, favourites, notes, unfinished japa rounds, the verses you pasted and the voices you recorded.
+        Export a file first if you might want your history, settings, favourites and notes back. The file does not hold your pasted verses, unfinished rounds or recorded voices. Saved audio and any answers from review mode stay on this device.
       </p>
       <div class="actions">
         <button type="button" class="progress-button" onclick={() => (asking = false)} disabled={busy}>Keep my data</button>

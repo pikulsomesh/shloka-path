@@ -14,6 +14,7 @@
   import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
   import { turnText } from './sound'
+  import { voices } from '../voice/voices.svelte'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
   let { rest }: { rest: string[] } = $props()
@@ -107,7 +108,9 @@
       {/if}
       <a class="drive" href="#/drive">Drive mode</a>
       <div class="notes">
-        {#if catalog.placeholder}
+        {#if shown?.voice}
+          <p>In the voice “{shown.voice}”, recorded on this device.</p>
+        {:else if catalog.placeholder}
           <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
         {:else if shown && shown.verse.audioReview !== 'approved'}
           <p><span class="label">Unreviewed</span> A computer voice made this chanting, and no person has checked it yet.</p>
@@ -195,6 +198,16 @@
               </label>
             </div>
           {/if}
+          {#if voices.list.length}
+            <label class="field">
+              <span>Voice</span>
+              <select value={voices.chosen} onchange={(event) => session.chooseVoice(event.currentTarget.value)}>
+                <option value="">Computer voice</option>
+                {#each voices.list as voice (voice.id)}<option value={voice.id}>{voice.name}</option>{/each}
+              </select>
+            </label>
+          {/if}
+          <a class="voices" href="#/voice">{voices.list.length ? 'Your voices' : 'Use a voice you know'}</a>
           <h2>How it plays</h2>
           <Choice
             label="Speed"
@@ -270,6 +283,7 @@
   .notes { margin-top: 1rem; color: var(--muted); }
   .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   .choices { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+  .voices { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
