@@ -3,6 +3,7 @@
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
   import { dandaAfter } from '../lib/metre'
+  import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
@@ -67,11 +68,10 @@
     void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() =>
-      requestAnimationFrame(() => {
-        if (verse) document.getElementById(verse)?.scrollIntoView()
-      }),
-    )
+    tick().then(() => {
+      const article = verse && document.getElementById(verse)
+      if (article) void holdInView(article)
+    })
   })
 
   $effect(() => saveView(view))
@@ -95,10 +95,11 @@
     const saved = savedPlace()
     // Lines move while the typefaces load, so the place is found after that.
     document.fonts.ready.then(() =>
-      requestAnimationFrame(() => {
+      requestAnimationFrame(async () => {
         const verse = saved && page && document.getElementById(saved)
-        if (verse) verse.scrollIntoView()
+        if (verse) await holdInView(verse)
         else window.scrollTo(0, 0)
+        if (!page) return
         ready = true
         place = describe(verseOnScreen())
       }),
@@ -151,7 +152,7 @@
   {#each text.sections as section (section.id)}
     <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
     {#each section.verses as verse (verse.id)}
-      <article id={verse.id} aria-label={verseTitle(verse, section)}>
+      <article id={verse.id} style:--lines={verse.lines.length} aria-label={verseTitle(verse, section)}>
         {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
           <p class="note">
             {verse.number ?? ''}
@@ -189,6 +190,17 @@
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
   .quiet, .note, .speaker { color: var(--muted); }
   h2 { margin: 2.5rem 0 0.5rem; }
+  /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
+  @supports (overflow-anchor: auto) {
+    /* A close guess at the height until then: the number, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.5rem * var(--scale)); }
+  }
+  @media (max-width: 40rem) {
+    article { --rows: 2; }
+  }
+  @media (min-width: 60rem) {
+    article { --rows: 1.15; } /* The letters are larger there. */
+  }
   article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }

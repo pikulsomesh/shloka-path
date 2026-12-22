@@ -2,7 +2,7 @@
   import type { Word } from '../../content/types'
   import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
-  import { nameOf } from '../lib/text'
+  import { commentaryOn, nameOf } from '../lib/text'
   import Commentary from './Commentary.svelte'
 
   let { word }: { word: Word } = $props()
@@ -45,16 +45,20 @@
       {#each word.alternatives as other (other)}<li>{other}</li>{/each}
     </ul>
   {/if}
-  {#if name?.commentary}
-    <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={name.commentary} />
-  {/if}
-  {#if name?.vyakhya}
-    <details>
-      <summary>Notes from another commentary</summary>
-      <p>{name.vyakhya}</p>
-      <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
-    </details>
-  {/if}
+  {#await name && commentaryOn(name) then about}
+    {#if about?.commentary}
+      <Commentary title="Śaṅkara’s commentary" source="Translated by R. A. Sastry, 1927." text={about.commentary} />
+    {/if}
+    {#if about?.vyakhya}
+      <details>
+        <summary>Notes from another commentary</summary>
+        <p>{about.vyakhya}</p>
+        <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
+      </details>
+    {/if}
+  {:catch}
+    <p>The commentary could not be loaded. Check your connection, then open the name again.</p>
+  {/await}
   {#if name}{#each namePanels as { component: Panel }, i (i)}<Panel {name} />{/each}{/if}
 </section>
 
