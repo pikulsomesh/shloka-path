@@ -114,7 +114,7 @@
   .tap:active { background: color-mix(in srgb, var(--action) 10%, transparent); }
   .tap:focus-visible { outline-offset: -5px; }
   .text { max-width: 100%; }
-  .mala { position: relative; display: grid; place-items: center; width: min(15rem, 70vw); aspect-ratio: 1; }
+  .mala { position: relative; display: grid; place-items: center; width: clamp(9rem, 32dvh, min(15rem, 70vw)); aspect-ratio: 1; }
   svg { position: absolute; inset: 0; transform: rotate(-90deg); }
   circle { fill: none; stroke: color-mix(in srgb, var(--action) 22%, transparent); stroke-width: 6; }
   .done { stroke: var(--action); }
