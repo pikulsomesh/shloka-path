@@ -127,7 +127,7 @@ function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
 const LONG: Record<string, string> = { a: 'ā', ā: 'ā', i: 'ī', ī: 'ī', u: 'ū', ū: 'ū' }
 
 /** Hyphens where a word or part starts, moved to the start of a syllable, and then in what is still too long to say. */
-function easyLine(printed: string, words: string[][]): string {
+export function easyLine(printed: string, words: string[][]): string {
   // The letter where each word or part starts, and whether its first vowel has merged with the vowel before it.
   const borders = new Map<number, boolean>()
   let line = ''

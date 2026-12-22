@@ -1,6 +1,8 @@
 // Makes content/books/devi-mahatmyam from the saved Wikisource pages: node tools/books/devi-mahatmyam.ts
 // Typing slips are listed in content/corrections/devi-mahatmyam.json and corrected here, so the saved pages stay as they were.
+// Word breaks and meanings come from content/drafts/devi-mahatmyam. Nothing in the chapter files is edited by hand.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { addBreaks } from './add-breaks.ts'
 import { chapterText, convertPage, plainText } from './wikisource.ts'
 
 const FIRST = 81 // The Devi Mahatmyam is chapters 81 to 93 of the Markandeya Purana.
@@ -37,7 +39,7 @@ chapters.forEach((rows, c) => {
     .replace(/(?<![।॥\d]\s*|उवाच|वाच|ऊचुः)\n(?!इति श्रीमार्क)/g, ' ')
     .replace(/-/g, '')
     // The page leaves a space after the visarga inside a word.
-    .replace(/(दुः|निः) (?=ख|श्वास|सह|स्व[नप]|सृत)|(उच्चैः) (?=श्रव)|(कौशाम्भः) (?=क्षरिके)|(न्तः) (?=स्मिता)/g, '$1$2$3$4')
+    .replace(/(दुः|निः) (?=ख|श्वास|शेष|सह|स्व[नप]|सृत)|(च्चैः) (?=श्रव)|(कौशाम्भः) (?=क्षरिके)|(न्तः) (?=स्मिता)/g, '$1$2$3$4')
   const vowels: Record<string, string> = { अ: '', आ: 'ा', इ: 'ि', ई: 'ी', उ: 'ु', ऊ: 'ू', ऋ: 'ृ', ए: 'े', ऐ: 'ै', ओ: 'ो', औ: 'ौ' }
   text = text.replace(/्\u0001([अ-औ])/g, (_, vowel: string) => vowels[vowel]!)
   // Each verse ends with its number, so a correction is looked for between the number before it and its own.
@@ -60,7 +62,10 @@ chapters.forEach((rows, c) => {
   })
   const folder = new URL('content/books/devi-mahatmyam/1/', root)
   mkdirSync(folder, { recursive: true })
-  writeFileSync(new URL(`${chapter}.txt`, folder), chapterText(verses))
+  const draft = readFileSync(new URL(`content/drafts/devi-mahatmyam/${chapter}.txt`, root), 'utf8')
+  const { text: whole, problems: breaks } = addBreaks(chapterText(verses), draft)
+  problems.push(...breaks.map((problem) => `${chapter}: ${problem}`))
+  writeFileSync(new URL(`${chapter}.txt`, folder), whole)
   console.log(chapter, numbers.length, 'verses')
 })
 if (used.size !== corrections.length) throw new Error('A correction names a chapter that does not exist')
