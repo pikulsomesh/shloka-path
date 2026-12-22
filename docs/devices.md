@@ -39,10 +39,10 @@ These figures describe the world, not the readers of this app. The app does not 
 |---|---|---|---|---|---|---|
 | Install | From the browser's menu, or the app's own button in Chrome | As the phone | Share, Add to Home Screen | As the iPhone | From the address bar, or the app's own button in Chrome and Edge | As Windows. In Safari, Add to Dock |
 | Progress in the installed app | Shared with the browser | Shared | Separate | Separate | Shared | Shared. Separate for Safari |
-| Browser may delete saved progress | When storage runs out | As the phone | In Safari after 7 days without a visit, unless installed | As the iPhone | When storage runs out | In Safari as on the iPhone |
+| Browser may delete saved progress | When storage runs out | As the phone | In Safari after 7 days without a visit, unless installed | As the iPhone | When storage runs out | In Safari after 7 days without a visit. Whether the app in the Dock is exempt is not known |
 | Help on the keyboard | No | Yes | No | Yes | Yes | Yes, with Command |
 
-The seven days are days on which the browser is used, and tracking prevention has to be on, which is the default ([MDN](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)). Settings warns about this only where it applies.
+The seven days are days on which the browser is used, and tracking prevention has to be on, which is the default ([MDN](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria)). WebKit [exempts apps on the Home Screen](https://webkit.org/tracking-prevention/) and says nothing about the Dock. Settings warns about this only where it applies.
 
 ## Layout follows the window
 
@@ -83,5 +83,5 @@ Everything so far was tried with browsers that imitate a device. Nothing has bee
 
 1. Open Settings and read "This device". Is it right? On a Galaxy Tab, try with and without the keyboard cover.
 2. Follow the install steps shown under Help. Does each menu have the name given there?
-3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen.
+3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen. On an iPhone or iPad do this in the installed app: if verse 2 does not start, tell "Build the audio player and driving mode", which has a remedy ready.
 4. Turn on flight mode and open the installed app.
