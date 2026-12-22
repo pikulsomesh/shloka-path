@@ -5,6 +5,7 @@
   import { translate, translationsOf } from '../meanings/translations.svelte'
   import { settings, show } from '../lib/settings.svelte'
   import { buildPlaces, type PlaceIndex } from './find'
+  import { lastPlace } from './place'
   import { loadLibrary, placesToFind, type Library } from './places'
   import { buildIndex, type SearchIndex } from './search'
 
@@ -65,8 +66,8 @@
       ),
     )
 
-  /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
-  const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
+  /** The text on the page. Its address is #/read/<verse id>, or just #/read for the text that was open last. */
+  const reading = (): string => findVerse(location.hash.split('/')[2] ?? lastPlace()?.id ?? '')?.text.id ?? texts[0]!.id
 </script>
 
 <script lang="ts">
