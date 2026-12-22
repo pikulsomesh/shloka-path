@@ -252,6 +252,31 @@ describe('player', () => {
 
   const playing = () => audio.src.replace(/^blob:/, '').split('/')[0]
 
+  test('tries a sound again that the browser refuses, and passes over it only after three refusals', async () => {
+    vi.useFakeTimers()
+    try {
+      player.configure(options)
+      player.start(items)
+      await vi.advanceTimersByTimeAsync(0)
+      const first = audio.src
+      const refuse = async () => {
+        audio.paused = true
+        audio.dispatchEvent(new Event('error'))
+        await vi.advanceTimersByTimeAsync(400)
+      }
+      audio.currentTime = 4
+      await refuse()
+      expect([player.index, audio.src, audio.paused, audio.currentTime]).toEqual([0, first, false, 4])
+      await refuse()
+      expect([player.index, audio.src, audio.paused]).toEqual([0, first, false])
+      await refuse()
+      expect(player.index).toBe(1)
+      expect(player.skipped).toHaveLength(1)
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
   test('starts sound inside the tap, then plays to the end with no further tap', async () => {
     player.start(items)
     expect(audio.paused).toBe(false)
