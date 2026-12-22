@@ -13,24 +13,42 @@
           "easy": "raṇat-kṣudra-ghaṇṭā-ninā-dābhi-rāmaṃ calat-tāṇḍa-voddaṇḍa-vat-padma-tālam",
           "words": [
             {
-              "form": "raṇatkṣudraghaṇṭāninādābhirāmaṃ",
+              "form": "raṇatkṣudraghaṇṭāninādābhirāmam",
               "parts": [
-                "raṇatkṣudraghaṇṭāninādābhirāmaṃ"
+                "raṇat",
+                "kṣudra",
+                "ghaṇṭā",
+                "nināda",
+                "abhirāmam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lovely with the sound of small bells ringing",
+              "confidence": "high"
             },
             {
               "form": "calattāṇḍavoddaṇḍavatpadmatālam",
               "parts": [
-                "calattāṇḍavoddaṇḍavatpadmatālam"
+                "calat",
+                "tāṇḍava",
+                "uddaṇḍavat",
+                "padma",
+                "tālam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "in whose wild, moving dance the lotus feet beat time",
+              "confidence": "low",
+              "note": "This compound is hard to divide with certainty."
             }
           ]
         },
@@ -39,34 +57,75 @@
           "easy": "lasat-tundi-lāṅgo-pari-vyāla-hāraṃ gaṇā-dhīśa-mīśāna-sūnuṃ tamīḍe",
           "words": [
             {
-              "form": "lasattundilāṅgoparivyālahāraṃ",
+              "form": "lasattundilāṅgoparivyālahāram",
               "parts": [
-                "lasattundilāṅgoparivyālahāraṃ"
+                "lasat",
+                "tundila",
+                "aṅga",
+                "upari",
+                "vyāla",
+                "hāram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + u becomes o"
+              ],
+              "meaning": "who wears a snake as a garland on his glowing, big-bellied body",
+              "confidence": "high"
             },
             {
-              "form": "gaṇādhīśamīśānasūnuṃ",
+              "form": "gaṇādhīśam",
               "parts": [
-                "gaṇādhīśamīśānasūnuṃ"
+                "gaṇa",
+                "adhīśam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "īśānasūnum",
               "parts": [
-                "tamīḍe"
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -74,7 +133,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The small bells he wears ring sweetly. In his wild dance his feet and hands, like lotuses, keep the beat. A snake lies as a garland across his glowing big belly. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-2",
@@ -87,24 +148,45 @@
           "easy": "dhvani-dhvaṃsa-vīṇā-layollāsi-vaktraṃ sphurac-chuṇḍa-daṇḍolla-sadbīja-pūram",
           "words": [
             {
-              "form": "dhvanidhvaṃsavīṇālayollāsivaktraṃ",
+              "form": "dhvanidhvaṃsavīṇālayollāsivaktram",
               "parts": [
-                "dhvanidhvaṃsavīṇālayollāsivaktraṃ"
+                "dhvani",
+                "dhvaṃsa",
+                "vīṇā",
+                "laya",
+                "ullāsi",
+                "vaktram"
               ],
               "at": [
                 0
               ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "whose face lights up at the vīṇā's rhythm, which outdoes every sound",
               "confidence": "low"
             },
             {
               "form": "sphuracchuṇḍadaṇḍollasadbījapūram",
               "parts": [
-                "sphuracchuṇḍadaṇḍollasadbījapūram"
+                "sphurat",
+                "śuṇḍa",
+                "daṇḍa",
+                "ullasat",
+                "bīja",
+                "pūram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "t + ś becomes cch",
+                "a + u becomes o",
+                "t before b becomes d"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "in whose playful trunk a citron shines",
+              "confidence": "high"
             }
           ]
         },
@@ -113,34 +195,75 @@
           "easy": "galad-darpa-saugandhya-lolāli-mālaṃ gaṇā-dhīśa-mīśāna-sūnuṃ tamīḍe",
           "words": [
             {
-              "form": "galaddarpasaugandhyalolālimālaṃ",
+              "form": "galaddarpasaugandhyalolālimālam",
               "parts": [
-                "galaddarpasaugandhyalolālimālaṃ"
+                "galat",
+                "darpa",
+                "saugandhya",
+                "lola",
+                "ali",
+                "mālam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before d becomes d",
+                "a + a becomes ā"
+              ],
+              "meaning": "round whom rows of bees hover for the scent of his dripping rut fluid",
+              "confidence": "medium"
             },
             {
-              "form": "gaṇādhīśamīśānasūnuṃ",
+              "form": "gaṇādhīśam",
               "parts": [
-                "gaṇādhīśamīśānasūnuṃ"
+                "gaṇa",
+                "adhīśam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "īśānasūnum",
               "parts": [
-                "tamīḍe"
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -148,7 +271,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The vīṇā's melody outdoes every other sound and lights up his face. His playful, raised trunk holds a citron. Swarms of bees hover round the scent of the fluid that drips from his cheeks. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-3",
@@ -161,14 +286,39 @@
           "easy": "prakāśaj-japā-rakta-ratna-prasūna-pravāla-prabhā-tāruṇa-jyoti-rekam",
           "words": [
             {
-              "form": "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotirekam",
+              "form": "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotiḥ",
               "parts": [
-                "prakāśajjapāraktaratnaprasūnapravālaprabhātāruṇajyotirekam"
+                "prakāśat",
+                "japā",
+                "rakta",
+                "ratna",
+                "prasūna",
+                "pravāla",
+                "prabhāta",
+                "aruṇa",
+                "jyotiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before j becomes j",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose red light is like shining hibiscus, red jewels, flowers, coral and dawn",
+              "confidence": "medium"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before e becomes r",
+              "meaning": "the one",
+              "confidence": "high"
             }
           ]
         },
@@ -177,44 +327,88 @@
           "easy": "pralambo-daraṃ vakra-tuṇḍaika-dantaṃ gaṇā-dhīśa-mīśāna-sūnuṃ tamīḍe",
           "words": [
             {
-              "form": "pralambodaraṃ",
+              "form": "pralambodaram",
               "parts": [
-                "pralambodaraṃ"
+                "pralamba",
+                "udaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "whose belly hangs low",
+              "confidence": "high"
             },
             {
-              "form": "vakratuṇḍaikadantaṃ",
+              "form": "vakratuṇḍaikadantam",
               "parts": [
-                "vakratuṇḍaikadantaṃ"
+                "vakra",
+                "tuṇḍa",
+                "eka",
+                "dantam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who has a curved trunk and a single tusk",
+              "confidence": "high"
             },
             {
-              "form": "gaṇādhīśamīśānasūnuṃ",
+              "form": "gaṇādhīśam",
               "parts": [
-                "gaṇādhīśamīśānasūnuṃ"
+                "gaṇa",
+                "adhīśam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "īśānasūnum",
               "parts": [
-                "tamīḍe"
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -222,7 +416,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "His one red glow is like shining hibiscus, red jewels and flowers, coral and dawn. His belly hangs low, his trunk is curved, and he has a single tusk. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-4",
@@ -235,24 +431,42 @@
           "easy": "vicitra-sphurad-ratna-mālā-kirīṭaṃ kirīṭolla-saccandra-rekhā-vibhūṣam",
           "words": [
             {
-              "form": "vicitrasphuradratnamālākirīṭaṃ",
+              "form": "vicitrasphuradratnamālākirīṭam",
               "parts": [
-                "vicitrasphuradratnamālākirīṭaṃ"
+                "vicitra",
+                "sphurat",
+                "ratna",
+                "mālā",
+                "kirīṭam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before r becomes d"
+              ],
+              "meaning": "whose crown has a string of many-coloured, sparkling jewels",
+              "confidence": "high"
             },
             {
               "form": "kirīṭollasaccandrarekhāvibhūṣam",
               "parts": [
-                "kirīṭollasaccandrarekhāvibhūṣam"
+                "kirīṭa",
+                "ullasat",
+                "candra",
+                "rekhā",
+                "vibhūṣam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o",
+                "t before c becomes c"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "whose ornament is the crescent moon shining on the crown",
+              "confidence": "high"
             }
           ]
         },
@@ -261,44 +475,85 @@
           "easy": "vibhūṣaika-bhūṣaṃ bhava-dhvaṃsa-hetuṃ gaṇā-dhīśa-mīśāna-sūnuṃ tamīḍe",
           "words": [
             {
-              "form": "vibhūṣaikabhūṣaṃ",
+              "form": "vibhūṣaikabhūṣam",
               "parts": [
-                "vibhūṣaikabhūṣaṃ"
+                "vibhūṣā",
+                "eka",
+                "bhūṣam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + e becomes ai"
+              ],
+              "meaning": "the one ornament of ornaments",
+              "confidence": "high"
             },
             {
-              "form": "bhavadhvaṃsahetuṃ",
+              "form": "bhavadhvaṃsahetum",
               "parts": [
-                "bhavadhvaṃsahetuṃ"
+                "bhava",
+                "dhvaṃsa",
+                "hetum"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before bh becomes ṃ",
+              "meaning": "the cause of the ending of worldly life",
+              "confidence": "high"
             },
             {
-              "form": "gaṇādhīśamīśānasūnuṃ",
+              "form": "gaṇādhīśam",
               "parts": [
-                "gaṇādhīśamīśānasūnuṃ"
+                "gaṇa",
+                "adhīśam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "īśānasūnum",
               "parts": [
-                "tamīḍe"
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -306,7 +561,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "On his head is a crown with a string of many-coloured, sparkling jewels, and on the crown shines the crescent moon. He is the one ornament of all ornaments, and he brings worldly suffering to an end. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-5",
@@ -321,11 +578,28 @@
             {
               "form": "udañcadbhujāvallarīdṛśyamūloccaladbhrūlatāvibhramabhrājadakṣam",
               "parts": [
-                "udañcadbhujāvallarīdṛśyamūloccaladbhrūlatāvibhramabhrājadakṣam"
+                "udañcat",
+                "bhujā",
+                "vallarī",
+                "dṛśya",
+                "mūla",
+                "uccalat",
+                "bhrū",
+                "latā",
+                "vibhrama",
+                "bhrājat",
+                "akṣam"
               ],
               "at": [
                 0
               ],
+              "inside": [
+                "t before bh becomes d",
+                "a + u becomes o",
+                "t before bh becomes d",
+                "t before a becomes d"
+              ],
+              "meaning": "whose raised, creeper-like arms show their base, and whose eyes sparkle with the play of his vine-like brows",
               "confidence": "low"
             }
           ]
@@ -337,42 +611,77 @@
             {
               "form": "marutsundarīcāmaraiḥ",
               "parts": [
-                "marutsundarīcāmaraiḥ"
+                "marut",
+                "sundarī",
+                "cāmaraiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "with the fans of the gods' wives",
+              "confidence": "high"
             },
             {
-              "form": "sevyamānaṃ",
+              "form": "sevyamānam",
               "parts": [
-                "sevyamānaṃ"
+                "sevyamānam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "being served",
+              "confidence": "high"
             },
             {
-              "form": "gaṇādhīśamīśānasūnuṃ",
+              "form": "gaṇādhīśam",
               "parts": [
-                "gaṇādhīśamīśānasūnuṃ"
+                "gaṇa",
+                "adhīśam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "īśānasūnum",
               "parts": [
-                "tamīḍe"
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -380,7 +689,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "His creeper-like arms rise up and show their base. His brows move like vines, and his eyes sparkle in play. The wives of the gods wave fans over him. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-6",
@@ -393,24 +704,45 @@
           "easy": "sphuran-niṣṭhurā-lola-piṅgākṣi-tāraṃ kṛpā-komalodāra-līlāva-tāram",
           "words": [
             {
-              "form": "sphuranniṣṭhurālolapiṅgākṣitāraṃ",
+              "form": "sphuranniṣṭhurālolapiṅgākṣitāram",
               "parts": [
-                "sphuranniṣṭhurālolapiṅgākṣitāraṃ"
+                "sphurat",
+                "niṣṭhura",
+                "ālola",
+                "piṅga",
+                "akṣi",
+                "tāram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before n becomes n",
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "whose tawny eyes flash, stern and restless",
+              "confidence": "high"
             },
             {
               "form": "kṛpākomalodāralīlāvatāram",
               "parts": [
-                "kṛpākomalodāralīlāvatāram"
+                "kṛpā",
+                "komala",
+                "udāra",
+                "līlā",
+                "avatāram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o",
+                "ā + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "whose coming down is a play, tender with compassion and generous",
+              "confidence": "high"
             }
           ]
         },
@@ -419,14 +751,17 @@
           "easy": "kalā-bindugaṃ gīyate yogi-varyair-gaṇā-dhīśa-mīśāna-sūnuṃ tamīḍe",
           "words": [
             {
-              "form": "kalābindugaṃ",
+              "form": "kalābindugam",
               "parts": [
-                "kalābindugaṃ"
+                "kalā",
+                "bindu",
+                "gam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "present in the kalā and the bindu, parts of the sound of Om",
+              "confidence": "medium"
             },
             {
               "form": "gīyate",
@@ -436,27 +771,72 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before g becomes ṃ",
+              "meaning": "is sung",
+              "confidence": "high"
             },
             {
-              "form": "yogivaryairgaṇādhīśamīśānasūnuṃ",
+              "form": "yogivaryaiḥ",
               "parts": [
-                "yogivaryairgaṇādhīśamīśānasūnuṃ"
+                "yogi",
+                "varyaiḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "by the best yogis",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "gaṇādhīśam",
               "parts": [
-                "tamīḍe"
+                "gaṇa",
+                "adhīśam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before g becomes r",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
+            },
+            {
+              "form": "īśānasūnum",
+              "parts": [
+                "īśāna",
+                "sūnum"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the son of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -464,7 +844,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "His tawny eyes flash, stern and restless, yet he came down in play, tender with compassion and generous. The best of yogis sing of him as present in the bindu, the point of sound. I praise the lord of the hosts, the son of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-7",
@@ -477,44 +859,94 @@
           "easy": "yame-kākṣaraṃ nirmalaṃ nirvi-kalpaṃ guṇā-tīta-mānanda-mākāra-śūnyam",
           "words": [
             {
-              "form": "yamekākṣaraṃ",
+              "form": "yam",
               "parts": [
-                "yamekākṣaraṃ"
+                "yam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "whom",
+              "confidence": "high"
             },
             {
-              "form": "nirmalaṃ",
+              "form": "ekākṣaram",
               "parts": [
-                "nirmalaṃ"
+                "eka",
+                "a",
+                "kṣaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the one syllable",
+              "confidence": "high"
+            },
+            {
+              "form": "nirmalam",
+              "parts": [
+                "nirmalam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "pure",
+              "confidence": "high"
             },
             {
-              "form": "nirvikalpaṃ",
+              "form": "nirvikalpam",
               "parts": [
-                "nirvikalpaṃ"
+                "nirvikalpam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "without distinctions",
+              "confidence": "high"
             },
             {
-              "form": "guṇātītamānandamākāraśūnyam",
+              "form": "guṇātītam",
               "parts": [
-                "guṇātītamānandamākāraśūnyam"
+                "guṇa",
+                "atītam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "beyond the qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "ānandam",
+              "parts": [
+                "ānandam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "ākāraśūnyam",
+              "parts": [
+                "ākāra",
+                "śūnyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "without form",
+              "confidence": "high"
             }
           ]
         },
@@ -523,24 +955,54 @@
           "easy": "paraṃ pāra-moṃkāra-māmnāya-garbhaṃ vadanti pragalbhaṃ purāṇaṃ tamīḍe",
           "words": [
             {
-              "form": "paraṃ",
+              "form": "param",
               "parts": [
-                "paraṃ"
+                "param"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the highest",
+              "confidence": "high"
             },
             {
-              "form": "pāramoṃkāramāmnāyagarbhaṃ",
+              "form": "pāram",
               "parts": [
-                "pāramoṃkāramāmnāyagarbhaṃ"
+                "pāram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "the far shore",
+              "confidence": "high"
+            },
+            {
+              "form": "oṃkāram",
+              "parts": [
+                "om",
+                "kāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "m before k becomes ṃ"
+              ],
+              "meaning": "the sound Om",
+              "confidence": "high"
+            },
+            {
+              "form": "āmnāyagarbham",
+              "parts": [
+                "āmnāya",
+                "garbham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in whom are the Vedas",
+              "confidence": "high"
             },
             {
               "form": "vadanti",
@@ -550,37 +1012,55 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "they call",
+              "confidence": "high"
             },
             {
-              "form": "pragalbhaṃ",
+              "form": "pragalbham",
               "parts": [
-                "pragalbhaṃ"
+                "pragalbham"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "the bold one",
+              "confidence": "high"
             },
             {
-              "form": "purāṇaṃ",
+              "form": "purāṇam",
               "parts": [
-                "purāṇaṃ"
+                "purāṇam"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "the ancient one",
+              "confidence": "high"
             },
             {
-              "form": "tamīḍe",
+              "form": "tam",
               "parts": [
-                "tamīḍe"
+                "tam"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "him",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍe",
+              "parts": [
+                "īḍe"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "I praise",
+              "confidence": "high"
             }
           ]
         }
@@ -588,7 +1068,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "They speak of him as the one syllable, pure, without distinctions, beyond the qualities, joy itself, without form. He is the highest, the far shore, the sound Om, with the Vedas inside him. I praise that ancient one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-8",
@@ -603,12 +1085,18 @@
             {
               "form": "cidānandasāndrāya",
               "parts": [
-                "cidānandasāndrāya"
+                "cit",
+                "ānanda",
+                "sāndrāya"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "to the one dense with awareness and joy",
+              "confidence": "high"
             },
             {
               "form": "śāntāya",
@@ -618,37 +1106,44 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "to the peaceful one",
+              "confidence": "high"
             },
             {
-              "form": "tubhyaṃ",
+              "form": "tubhyam",
               "parts": [
-                "tubhyaṃ"
+                "tubhyam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "to you",
+              "confidence": "high"
             },
             {
-              "form": "namo",
+              "form": "namaḥ",
               "parts": [
-                "namo"
+                "namaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow",
+              "confidence": "high"
             },
             {
               "form": "viśvakartre",
               "parts": [
-                "viśvakartre"
+                "viśva",
+                "kartre"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "aḥ before v becomes o",
+              "meaning": "to the maker of the world",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -658,7 +1153,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "hartre",
@@ -668,7 +1164,8 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "to the one who takes it back",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -678,7 +1175,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "tubhyam",
@@ -688,7 +1186,8 @@
               "at": [
                 8
               ],
-              "confidence": "low"
+              "meaning": "to you",
+              "confidence": "high"
             }
           ]
         },
@@ -697,54 +1196,88 @@
           "easy": "namo’nanta-līlāya kaivalya-bhāse namo viśva-bīja prasīdeśa-sūno",
           "words": [
             {
-              "form": "namo’nantalīlāya",
+              "form": "namaḥ",
               "parts": [
-                "namo’nantalīlāya"
+                "namaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "anantalīlāya",
+              "parts": [
+                "ananta",
+                "līlāya"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "to the one whose play has no end",
+              "confidence": "high"
             },
             {
               "form": "kaivalyabhāse",
               "parts": [
-                "kaivalyabhāse"
+                "kaivalya",
+                "bhāse"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "to the one whose light is freedom",
+              "confidence": "high"
             },
             {
-              "form": "namo",
+              "form": "namaḥ",
               "parts": [
-                "namo"
+                "namaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "a bow",
+              "confidence": "high"
             },
             {
               "form": "viśvabīja",
               "parts": [
-                "viśvabīja"
+                "viśva",
+                "bīja"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "aḥ before v becomes o",
+              "meaning": "O seed of the world",
+              "confidence": "high"
             },
             {
-              "form": "prasīdeśasūno",
+              "form": "prasīda",
               "parts": [
-                "prasīdeśasūno"
+                "prasīda"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "be kind",
+              "confidence": "high"
+            },
+            {
+              "form": "īśasūno",
+              "parts": [
+                "īśa",
+                "sūno"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + ī becomes e",
+              "meaning": "O son of Śiva",
+              "confidence": "high"
             }
           ]
         }
@@ -752,7 +1285,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to you, the peaceful one, dense with awareness and joy. A bow to you, who make the world and take it back. A bow to you, whose play has no end and whose light is freedom. Seed of the world, son of Śiva, be kind.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-bhujangam-9",
@@ -765,34 +1300,52 @@
           "easy": "imaṃ su-stavaṃ prātar-utthāya bhaktyā paṭhed-yastu martyo labhet-sarva-kāmān",
           "words": [
             {
-              "form": "imaṃ",
+              "form": "imam",
               "parts": [
-                "imaṃ"
+                "imam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "this",
+              "confidence": "high"
             },
             {
-              "form": "sustavaṃ",
+              "form": "sustavam",
               "parts": [
-                "sustavaṃ"
+                "su",
+                "stavam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "good hymn",
+              "confidence": "high"
             },
             {
-              "form": "prātarutthāya",
+              "form": "prātaḥ",
               "parts": [
-                "prātarutthāya"
+                "prātaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "at dawn",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "having risen",
+              "confidence": "high"
             },
             {
               "form": "bhaktyā",
@@ -802,37 +1355,78 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "with devotion",
+              "confidence": "high"
             },
             {
-              "form": "paṭhedyastu",
+              "form": "paṭhet",
               "parts": [
-                "paṭhedyastu"
+                "paṭhet"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
             },
             {
-              "form": "martyo",
+              "form": "yaḥ",
               "parts": [
-                "martyo"
+                "yaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before y becomes d",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "martyaḥ",
+              "parts": [
+                "martyaḥ"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "a mortal",
+              "confidence": "high"
             },
             {
-              "form": "labhetsarvakāmān",
+              "form": "labhet",
               "parts": [
-                "labhetsarvakāmān"
+                "labhet"
               ],
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "aḥ before l becomes o",
+              "meaning": "would gain",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvakāmān",
+              "parts": [
+                "sarva",
+                "kāmān"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "all wishes",
+              "confidence": "high"
             }
           ]
         },
@@ -843,12 +1437,18 @@
             {
               "form": "gaṇeśaprasādena",
               "parts": [
-                "gaṇeśaprasādena"
+                "gaṇa",
+                "īśa",
+                "prasādena"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "by the grace of Gaṇeśa",
+              "confidence": "high"
             },
             {
               "form": "sidhyanti",
@@ -858,27 +1458,35 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "come true",
+              "confidence": "high"
             },
             {
-              "form": "vāco",
+              "form": "vācaḥ",
               "parts": [
-                "vāco"
+                "vācaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "words",
+              "confidence": "high"
             },
             {
               "form": "gaṇeśe",
               "parts": [
-                "gaṇeśe"
+                "gaṇa",
+                "īśe"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "when Gaṇeśa",
+              "confidence": "high"
             },
             {
               "form": "vibhau",
@@ -888,27 +1496,31 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "the mighty",
+              "confidence": "high"
             },
             {
-              "form": "durlabhaṃ",
+              "form": "durlabham",
               "parts": [
-                "durlabhaṃ"
+                "durlabham"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "hard to gain",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "prasanne",
@@ -918,7 +1530,9 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "is pleased",
+              "confidence": "high"
             }
           ]
         }
@@ -926,7 +1540,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Whoever rises at dawn and recites this good hymn with devotion gains every wish. By the grace of Gaṇeśa that person's words come true. When mighty Gaṇeśa is pleased, what is hard to gain?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

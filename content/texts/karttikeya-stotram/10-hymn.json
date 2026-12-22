@@ -13,34 +13,56 @@
           "easy": "yogīśvaro mahā-senaḥ kārti-keyo’gni-nandanaḥ",
           "words": [
             {
-              "form": "yogīśvaro",
+              "form": "yogīśvaraḥ",
               "parts": [
-                "yogīśvaro"
+                "yogi",
+                "īśvaraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "meaning": "the lord of yogis",
+              "confidence": "high"
             },
             {
               "form": "mahāsenaḥ",
               "parts": [
-                "mahāsenaḥ"
+                "mahā",
+                "senaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "the one with the great army",
+              "confidence": "high"
             },
             {
-              "form": "kārtikeyo’gninandanaḥ",
+              "form": "kārtikeyaḥ",
               "parts": [
-                "kārtikeyo’gninandanaḥ"
+                "kārtikeyaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the son of the Kṛttikās",
+              "confidence": "high"
+            },
+            {
+              "form": "agninandanaḥ",
+              "parts": [
+                "agni",
+                "nandanaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the son of Agni",
+              "confidence": "high"
             }
           ]
         },
@@ -56,7 +78,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "Skanda",
+              "confidence": "medium"
             },
             {
               "form": "kumāraḥ",
@@ -66,17 +89,20 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the boy",
+              "confidence": "high"
             },
             {
               "form": "senānīḥ",
               "parts": [
-                "senānīḥ"
+                "senā",
+                "nīḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the leader of the army",
+              "confidence": "high"
             },
             {
               "form": "svāmī",
@@ -86,17 +112,27 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "the master",
+              "confidence": "high"
             },
             {
               "form": "śaṅkarasambhavaḥ",
               "parts": [
-                "śaṅkarasambhavaḥ"
+                "śaṅkara",
+                "sambhavaḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "the one born of Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "skandaḥ kumāraḥ senānī svāmī śaṅkarasambhavaḥ",
+              "source": "Sanskrit Wikisource, revision 91928",
+              "note": "As the page prints it, without the ḥ."
             }
           ]
         }
@@ -105,19 +141,23 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
+      "meaning": "Skanda said: Lord of yogis. Mahāsena, of the great army. Kārtikeya, son of the Kṛttikās. Son of Agni. Skanda. Kumāra, the boy. Leader of the army. Master. Born of Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "speaker": {
         "printed": "śrīskanda uvāca",
         "easy": "śrīskanda uvāca",
         "words": [
           {
-            "form": "śrīskanda",
+            "form": "śrīskandaḥ",
             "parts": [
-              "śrīskanda"
+              "śrī",
+              "skandaḥ"
             ],
             "at": [
               0
             ],
-            "confidence": "low"
+            "meaning": "holy Skanda",
+            "confidence": "high"
           },
           {
             "form": "uvāca",
@@ -127,7 +167,9 @@
             "at": [
               1
             ],
-            "confidence": "low"
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
           }
         ]
       }
@@ -143,34 +185,64 @@
           "easy": "gāṅgeyas-tāmra-cūḍaśca brahma-cārī śikhi-dhvajaḥ",
           "words": [
             {
-              "form": "gāṅgeyastāmracūḍaśca",
+              "form": "gāṅgeyaḥ",
               "parts": [
-                "gāṅgeyastāmracūḍaśca"
+                "gāṅgeyaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the son of the Ganges",
+              "confidence": "high"
+            },
+            {
+              "form": "tāmracūḍaḥ",
+              "parts": [
+                "tāmra",
+                "cūḍaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "the one with the rooster, \"copper crest\"",
+              "confidence": "medium"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "brahmacārī",
               "parts": [
-                "brahmacārī"
+                "brahma",
+                "cārī"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the celibate student",
+              "confidence": "high"
             },
             {
               "form": "śikhidhvajaḥ",
               "parts": [
-                "śikhidhvajaḥ"
+                "śikhi",
+                "dhvajaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the one with a peacock on his banner",
+              "confidence": "high"
             }
           ]
         },
@@ -179,34 +251,74 @@
           "easy": "tārakā-rirumā-putraḥ krauñcā-riśca ṣaḍā-nanaḥ",
           "words": [
             {
-              "form": "tārakārirumāputraḥ",
+              "form": "tārakāriḥ",
               "parts": [
-                "tārakārirumāputraḥ"
+                "tāraka",
+                "ariḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the enemy of Tāraka",
+              "confidence": "high"
             },
             {
-              "form": "krauñcāriśca",
+              "form": "umāputraḥ",
               "parts": [
-                "krauñcāriśca"
+                "umā",
+                "putraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "the son of Umā",
+              "confidence": "high"
+            },
+            {
+              "form": "krauñcāriḥ",
+              "parts": [
+                "krauñca",
+                "ariḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the enemy of Krauñca",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "ṣaḍānanaḥ",
               "parts": [
-                "ṣaḍānanaḥ"
+                "ṣaṭ",
+                "ānanaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "ṭ before ā becomes ḍ"
+              ],
+              "meaning": "the six-faced one",
+              "confidence": "high"
             }
           ]
         }
@@ -214,7 +326,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Son of the Ganges. The one with a rooster on his banner. The celibate student. The one with a peacock on his banner. The enemy of Tāraka. Son of Umā. The enemy of Krauñca. The six-faced one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "karttikeya-stotram-3",
@@ -227,14 +341,29 @@
           "easy": "śabda-brahma-samudraśca siddhaḥ sārasvato guhaḥ",
           "words": [
             {
-              "form": "śabdabrahmasamudraśca",
+              "form": "śabdabrahmasamudraḥ",
               "parts": [
-                "śabdabrahmasamudraśca"
+                "śabda",
+                "brahma",
+                "samudraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the ocean of Brahman as sound",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "siddhaḥ",
@@ -244,17 +373,19 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the perfected one",
+              "confidence": "high"
             },
             {
-              "form": "sārasvato",
+              "form": "sārasvataḥ",
               "parts": [
-                "sārasvato"
+                "sārasvataḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the one of Sarasvatī, of learning",
+              "confidence": "high"
             },
             {
               "form": "guhaḥ",
@@ -264,7 +395,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "aḥ before g becomes o",
+              "meaning": "the hidden one",
+              "confidence": "high"
             }
           ]
         },
@@ -273,24 +406,42 @@
           "easy": "sanat-kumāro bhagavān-bhoga-mokṣa-phala-pradaḥ",
           "words": [
             {
-              "form": "sanatkumāro",
+              "form": "sanatkumāraḥ",
               "parts": [
-                "sanatkumāro"
+                "sanat",
+                "kumāraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "Sanatkumāra, \"always a youth\"",
+              "confidence": "high"
             },
             {
-              "form": "bhagavānbhogamokṣaphalapradaḥ",
+              "form": "bhagavān",
               "parts": [
-                "bhagavānbhogamokṣaphalapradaḥ"
+                "bhagavān"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before bh becomes o",
+              "meaning": "the holy one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogamokṣaphalapradaḥ",
+              "parts": [
+                "bhoga",
+                "mokṣa",
+                "phala",
+                "pradaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the giver of enjoyment and of freedom",
+              "confidence": "high"
             }
           ]
         }
@@ -298,7 +449,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The ocean of Brahman as sound. The perfected one. The one of Sarasvatī, of learning. Guha, the hidden one. The holy Sanatkumāra. The giver of enjoyment and of freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "karttikeya-stotram-4",
@@ -313,32 +466,52 @@
             {
               "form": "śarajanmā",
               "parts": [
-                "śarajanmā"
+                "śara",
+                "janmā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the one born among the reeds",
+              "confidence": "high"
             },
             {
-              "form": "gaṇādhīśapūrvajo",
+              "form": "gaṇādhīśapūrvajaḥ",
               "parts": [
-                "gaṇādhīśapūrvajo"
+                "gaṇa",
+                "adhīśa",
+                "pūrva",
+                "jaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the elder brother of Gaṇeśa",
+              "confidence": "medium"
             },
             {
               "form": "muktimārgakṛt",
               "parts": [
-                "muktimārgakṛt"
+                "mukti",
+                "mārga",
+                "kṛt"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "the maker of the path to freedom",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śarajanmā guṇādīśaḥ pūrvajo muktimārgakṛt",
+              "source": "Sanskrit Wikisource, revision 91928",
+              "note": "As the page prints it. It makes no clear sense, and with it the names come to more than 28."
             }
           ]
         },
@@ -349,12 +522,18 @@
             {
               "form": "sarvāgamapraṇetā",
               "parts": [
-                "sarvāgamapraṇetā"
+                "sarva",
+                "āgama",
+                "praṇetā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the one who taught all the Āgamas",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -364,17 +543,24 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "vāñchitārthapradarśanaḥ",
               "parts": [
-                "vāñchitārthapradarśanaḥ"
+                "vāñchita",
+                "artha",
+                "pradarśanaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the one who shows the way to what is wished",
+              "confidence": "high"
             }
           ]
         }
@@ -382,7 +568,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The one born among the reeds. The elder brother of Gaṇeśa. The maker of the path to freedom. The one who taught all the Āgamas. The one who shows the way to what one wishes.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "karttikeya-stotram-5",
@@ -402,7 +590,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "twenty-eight",
+              "confidence": "high"
             },
             {
               "form": "nāmāni",
@@ -412,17 +601,31 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "names",
+              "confidence": "high"
             },
             {
-              "form": "madīyānīti",
+              "form": "madīyāni",
               "parts": [
-                "madīyānīti"
+                "madīyāni"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "mine",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "so",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -432,7 +635,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "paṭhet",
@@ -442,7 +646,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
             }
           ]
         },
@@ -451,14 +656,15 @@
           "easy": "pratyūṣaṃ śraddhayā yukto mūko vācas-patir-bhavet",
           "words": [
             {
-              "form": "pratyūṣaṃ",
+              "form": "pratyūṣam",
               "parts": [
-                "pratyūṣaṃ"
+                "pratyūṣam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "at daybreak",
+              "confidence": "high"
             },
             {
               "form": "śraddhayā",
@@ -468,37 +674,60 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before ś becomes ṃ",
+              "meaning": "with trust",
+              "confidence": "high"
             },
             {
-              "form": "yukto",
+              "form": "yuktaḥ",
               "parts": [
-                "yukto"
+                "yuktaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "filled",
+              "confidence": "high"
             },
             {
-              "form": "mūko",
+              "form": "mūkaḥ",
               "parts": [
-                "mūko"
+                "mūkaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "one who cannot speak",
+              "confidence": "high"
             },
             {
-              "form": "vācaspatirbhavet",
+              "form": "vācaspatiḥ",
               "parts": [
-                "vācaspatirbhavet"
+                "vācaḥ",
+                "patiḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "inside": [
+                "ḥ before p becomes s in this title"
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "a master of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "would become",
+              "confidence": "high"
             }
           ]
         }
@@ -506,7 +735,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "\"These are my twenty-eight names.\" Whoever recites them at daybreak with trust, even one who cannot speak, becomes a master of speech.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "karttikeya-stotram-6",
@@ -519,14 +750,29 @@
           "easy": "mahā-mantra-mayā-nīti mama nāmānu-kīrtanam",
           "words": [
             {
-              "form": "mahāmantramayānīti",
+              "form": "mahāmantramayāni",
               "parts": [
-                "mahāmantramayānīti"
+                "mahā",
+                "mantra",
+                "mayāni"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "made of the great mantras",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "so",
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -536,17 +782,23 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "nāmānukīrtanam",
               "parts": [
-                "nāmānukīrtanam"
+                "nāma",
+                "anukīrtanam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "repeating of names",
+              "confidence": "high"
             }
           ]
         },
@@ -555,24 +807,50 @@
           "easy": "mahā-prajñā-mavāp-noti nātra kāryā vicā-raṇā",
           "words": [
             {
-              "form": "mahāprajñāmavāpnoti",
+              "form": "mahāprajñām",
               "parts": [
-                "mahāprajñāmavāpnoti"
+                "mahā",
+                "prajñām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "great understanding",
+              "confidence": "high"
             },
             {
-              "form": "nātra",
+              "form": "avāpnoti",
               "parts": [
-                "nātra"
+                "avāpnoti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "atra",
+              "parts": [
+                "atra"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "here",
+              "confidence": "high"
             },
             {
               "form": "kāryā",
@@ -582,7 +860,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "to be done",
+              "confidence": "high"
             },
             {
               "form": "vicāraṇā",
@@ -592,7 +871,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "doubt",
+              "confidence": "high"
             }
           ]
         }
@@ -600,7 +880,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Saying my names again and again is itself the great mantras. By it one gains great understanding. There is no need to doubt this.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

@@ -15,22 +15,37 @@
             {
               "form": "ādideva",
               "parts": [
-                "ādideva"
+                "ādi",
+                "deva"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O first of gods",
+              "confidence": "high"
             },
             {
-              "form": "namastubhyaṃ",
+              "form": "namaḥ",
               "parts": [
-                "namastubhyaṃ"
+                "namaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
             },
             {
               "form": "prasīda",
@@ -40,7 +55,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "be kind",
+              "confidence": "high"
             },
             {
               "form": "mama",
@@ -50,7 +67,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "to me",
+              "confidence": "high"
             },
             {
               "form": "bhāskara",
@@ -60,7 +78,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "O maker of light",
+              "confidence": "high"
             }
           ]
         },
@@ -71,42 +90,73 @@
             {
               "form": "divākara",
               "parts": [
-                "divākara"
+                "divā",
+                "kara"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O maker of the day",
+              "confidence": "high"
             },
             {
-              "form": "namastubhyaṃ",
+              "form": "namaḥ",
               "parts": [
-                "namastubhyaṃ"
+                "namaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "tubhyam",
+              "parts": [
+                "tubhyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "to you",
+              "confidence": "high"
             },
             {
               "form": "prabhākara",
               "parts": [
-                "prabhākara"
+                "prabhā",
+                "kara"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "O maker of brightness",
+              "confidence": "high"
             },
             {
-              "form": "namo’stu",
+              "form": "namaḥ",
               "parts": [
-                "namo’stu"
+                "namaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "may there be",
+              "confidence": "high"
             },
             {
               "form": "te",
@@ -116,7 +166,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "to you",
+              "confidence": "high"
             }
           ]
         }
@@ -125,19 +176,22 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
+      "meaning": "Sāmba said: First of gods, a bow to you. Be kind to me, maker of light. Maker of the day, a bow to you. Maker of brightness, may there be a bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
       "speaker": {
         "printed": "sāmba uvāca",
         "easy": "sāmba uvāca",
         "words": [
           {
-            "form": "sāmba",
+            "form": "sāmbaḥ",
             "parts": [
-              "sāmba"
+              "sāmbaḥ"
             ],
             "at": [
               0
             ],
-            "confidence": "low"
+            "meaning": "Sāmba, the son of Kṛṣṇa",
+            "confidence": "high"
           },
           {
             "form": "uvāca",
@@ -147,7 +201,9 @@
             "at": [
               1
             ],
-            "confidence": "low"
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
           }
         ]
       }
@@ -163,34 +219,60 @@
           "easy": "saptāśva-ratha-mārūḍhaṃ pracaṇḍaṃ kaśya-pātmajam",
           "words": [
             {
-              "form": "saptāśvarathamārūḍhaṃ",
+              "form": "saptāśvaratham",
               "parts": [
-                "saptāśvarathamārūḍhaṃ"
+                "sapta",
+                "aśva",
+                "ratham"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the chariot with seven horses",
+              "confidence": "high"
             },
             {
-              "form": "pracaṇḍaṃ",
+              "form": "ārūḍham",
               "parts": [
-                "pracaṇḍaṃ"
+                "ārūḍham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who has mounted",
+              "confidence": "high"
+            },
+            {
+              "form": "pracaṇḍam",
+              "parts": [
+                "pracaṇḍam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "fierce",
+              "confidence": "high"
             },
             {
               "form": "kaśyapātmajam",
               "parts": [
-                "kaśyapātmajam"
+                "kaśyapa",
+                "ātma",
+                "jam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the son of Kaśyapa",
+              "confidence": "high"
             }
           ]
         },
@@ -199,54 +281,77 @@
           "easy": "śveta-padma-dharaṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "śvetapadmadharaṃ",
+              "form": "śvetapadmadharam",
               "parts": [
-                "śvetapadmadharaṃ"
+                "śveta",
+                "padma",
+                "dharam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who holds a white lotus",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -254,7 +359,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He rides a chariot with seven horses. He is fierce, the son of Kaśyapa, the god who holds a white lotus. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-3",
@@ -267,34 +374,52 @@
           "easy": "lohitaṃ ratha-mārūḍhaṃ sarva-loka-pitā-maham",
           "words": [
             {
-              "form": "lohitaṃ",
+              "form": "lohitam",
               "parts": [
-                "lohitaṃ"
+                "lohitam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "red",
+              "confidence": "high"
             },
             {
-              "form": "rathamārūḍhaṃ",
+              "form": "ratham",
               "parts": [
-                "rathamārūḍhaṃ"
+                "ratham"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before r becomes ṃ",
+              "meaning": "a chariot",
+              "confidence": "high"
+            },
+            {
+              "form": "ārūḍham",
+              "parts": [
+                "ārūḍham"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who has mounted",
+              "confidence": "high"
             },
             {
               "form": "sarvalokapitāmaham",
               "parts": [
-                "sarvalokapitāmaham"
+                "sarva",
+                "loka",
+                "pitāmaham"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "the grandfather of all the worlds",
+              "confidence": "high"
             }
           ]
         },
@@ -303,54 +428,77 @@
           "easy": "mahā-pāpa-haraṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "mahāpāpaharaṃ",
+              "form": "mahāpāpaharam",
               "parts": [
-                "mahāpāpaharaṃ"
+                "mahā",
+                "pāpa",
+                "haram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who takes away great wrongs",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -358,7 +506,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He rides a red chariot. He is the grandfather of all the worlds, the god who takes away great wrongs. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-4",
@@ -371,14 +521,15 @@
           "easy": "trai-guṇyaṃ ca mahā-śūraṃ brahma-viṣṇu-maheśvaram",
           "words": [
             {
-              "form": "traiguṇyaṃ",
+              "form": "traiguṇyam",
               "parts": [
-                "traiguṇyaṃ"
+                "traiguṇyam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "made of the three qualities",
+              "confidence": "medium"
             },
             {
               "form": "ca",
@@ -388,27 +539,39 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "mahāśūraṃ",
+              "form": "mahāśūram",
               "parts": [
-                "mahāśūraṃ"
+                "mahā",
+                "śūram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "a great hero",
+              "confidence": "high"
             },
             {
               "form": "brahmaviṣṇumaheśvaram",
               "parts": [
-                "brahmaviṣṇumaheśvaram"
+                "brahma",
+                "viṣṇu",
+                "mahā",
+                "īśvaram"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "who is Brahmā, Viṣṇu and Śiva",
+              "confidence": "high"
             }
           ]
         },
@@ -417,54 +580,77 @@
           "easy": "mahā-pāpa-haraṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "mahāpāpaharaṃ",
+              "form": "mahāpāpaharam",
               "parts": [
-                "mahāpāpaharaṃ"
+                "mahā",
+                "pāpa",
+                "haram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who takes away great wrongs",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -472,7 +658,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He is the three qualities of nature and a great hero. He is Brahmā, Viṣṇu and Śiva, the god who takes away great wrongs. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-5",
@@ -485,44 +673,73 @@
           "easy": "bṛṃhitaṃ tejasāṃ puñjaṃ vāyumā-kāśa-meva ca",
           "words": [
             {
-              "form": "bṛṃhitaṃ",
+              "form": "bṛṃhitam",
               "parts": [
-                "bṛṃhitaṃ"
+                "bṛṃhitam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "grown vast",
+              "confidence": "high"
             },
             {
-              "form": "tejasāṃ",
+              "form": "tejasām",
               "parts": [
-                "tejasāṃ"
+                "tejasām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "of fires",
+              "confidence": "high"
             },
             {
-              "form": "puñjaṃ",
+              "form": "puñjam",
               "parts": [
-                "puñjaṃ"
+                "puñjam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "a mass",
+              "confidence": "high"
             },
             {
-              "form": "vāyumākāśameva",
+              "form": "vāyum",
               "parts": [
-                "vāyumākāśameva"
+                "vāyum"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "wind",
+              "confidence": "high"
+            },
+            {
+              "form": "ākāśam",
+              "parts": [
+                "ākāśam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "space",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "also",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -532,7 +749,15 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "bṛṃhitaṃ tejaḥpuñjaṃ ca vāyurākāśameva ca",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "The same sense."
             }
           ]
         },
@@ -541,14 +766,15 @@
           "easy": "prabhuṃ ca sarva-lokānāṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "prabhuṃ",
+              "form": "prabhum",
               "parts": [
-                "prabhuṃ"
+                "prabhum"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the lord",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -558,47 +784,76 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "sarvalokānāṃ",
+              "form": "sarvalokānām",
               "parts": [
-                "sarvalokānāṃ"
+                "sarva",
+                "lokānām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "of all the worlds",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "prabhustvaṃ sarvalokānāṃ taṃ sūryaṃ praṇamāmyaham",
+              "source": "Bṛhatstotraratnākara, 1912",
+              "note": "\"You are the lord of all the worlds.\""
             }
           ]
         }
@@ -606,7 +861,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He is a vast mass of fire. He is wind and space too, and the lord of all the worlds. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-6",
@@ -619,24 +876,31 @@
           "easy": "bandhūka-puṣpa-saṅkāśaṃ hāra-kuṇḍala-bhūṣitam",
           "words": [
             {
-              "form": "bandhūkapuṣpasaṅkāśaṃ",
+              "form": "bandhūkapuṣpasaṅkāśam",
               "parts": [
-                "bandhūkapuṣpasaṅkāśaṃ"
+                "bandhūka",
+                "puṣpa",
+                "saṅkāśam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who is like the bandhūka flower",
+              "confidence": "high"
             },
             {
               "form": "hārakuṇḍalabhūṣitam",
               "parts": [
-                "hārakuṇḍalabhūṣitam"
+                "hāra",
+                "kuṇḍala",
+                "bhūṣitam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before h becomes ṃ",
+              "meaning": "adorned with necklaces and earrings",
+              "confidence": "high"
             }
           ]
         },
@@ -645,54 +909,77 @@
           "easy": "eka-cakra-dharaṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "ekacakradharaṃ",
+              "form": "ekacakradharam",
               "parts": [
-                "ekacakradharaṃ"
+                "eka",
+                "cakra",
+                "dharam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who has a single wheel",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -700,7 +987,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He is like the red bandhūka flower. Necklaces and earrings adorn him. He is the god with the single wheel. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-7",
@@ -713,44 +1002,61 @@
           "easy": "taṃ sūryaṃ jagat-kartāraṃ mahā-tejaḥ-pradī-panam",
           "words": [
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "jagatkartāraṃ",
+              "form": "jagatkartāram",
               "parts": [
-                "jagatkartāraṃ"
+                "jagat",
+                "kartāram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before j becomes ṃ",
+              "meaning": "the maker of the world",
+              "confidence": "high"
             },
             {
               "form": "mahātejaḥpradīpanam",
               "parts": [
-                "mahātejaḥpradīpanam"
+                "mahā",
+                "tejaḥ",
+                "pradīpanam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "who lights up with great fire",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "viśveśaṃ viśvakartāraṃ mahātejaḥpradīpanam",
+              "source": "Sanskrit Wikisource, revision 336157",
+              "note": "\"the lord of all, the maker of all\""
             }
           ]
         },
@@ -759,54 +1065,77 @@
           "easy": "mahā-pāpa-haraṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "mahāpāpaharaṃ",
+              "form": "mahāpāpaharam",
               "parts": [
-                "mahāpāpaharaṃ"
+                "mahā",
+                "pāpa",
+                "haram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who takes away great wrongs",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -814,7 +1143,10 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "metreNote": "The first quarter has a heavy fifth syllable, where a light one is usual. Both printed books have it.",
+      "meaning": "That Sun made the world and lights it up with great fire. He is the god who takes away great wrongs. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-8",
@@ -827,54 +1159,73 @@
           "easy": "taṃ sūryaṃ jagatāṃ nāthaṃ jñāna-vijñāna-mokṣadam",
           "words": [
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "jagatāṃ",
+              "form": "jagatām",
               "parts": [
-                "jagatāṃ"
+                "jagatām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before j becomes ṃ",
+              "meaning": "of the worlds",
+              "confidence": "high"
             },
             {
-              "form": "nāthaṃ",
+              "form": "nātham",
               "parts": [
-                "nāthaṃ"
+                "nātham"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "the lord",
+              "confidence": "high"
             },
             {
               "form": "jñānavijñānamokṣadam",
               "parts": [
-                "jñānavijñānamokṣadam"
+                "jñāna",
+                "vijñāna",
+                "mokṣa",
+                "dam"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before j becomes ṃ",
+              "meaning": "who gives knowledge, understanding and freedom",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śrīviṣṇuṃ jagatāṃ nāthaṃ jñānavijñānamokṣadam",
+              "source": "Sanskrit Wikisource, revision 336157",
+              "note": "\"holy Viṣṇu, the lord of the worlds\""
             }
           ]
         },
@@ -883,54 +1234,77 @@
           "easy": "mahā-pāpa-haraṃ devaṃ taṃ sūryaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "mahāpāpaharaṃ",
+              "form": "mahāpāpaharam",
               "parts": [
-                "mahāpāpaharaṃ"
+                "mahā",
+                "pāpa",
+                "haram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who takes away great wrongs",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "sūryaṃ",
+              "form": "sūryam",
               "parts": [
-                "sūryaṃ"
+                "sūryam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Sun",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -938,7 +1312,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "That Sun is the lord of the worlds. He gives knowledge, understanding and freedom. He is the god who takes away great wrongs. To that Sun I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-9",
@@ -951,34 +1327,57 @@
           "easy": "sūryā-ṣṭakaṃ paṭhen-nityaṃ graha-pīḍā-praṇā-śanam",
           "words": [
             {
-              "form": "sūryāṣṭakaṃ",
+              "form": "sūryāṣṭakam",
               "parts": [
-                "sūryāṣṭakaṃ"
+                "sūrya",
+                "aṣṭakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to the Sun",
+              "confidence": "high"
             },
             {
-              "form": "paṭhennityaṃ",
+              "form": "paṭhet",
               "parts": [
-                "paṭhennityaṃ"
+                "paṭhet"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "one should recite",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "always",
+              "confidence": "high"
             },
             {
               "form": "grahapīḍāpraṇāśanam",
               "parts": [
-                "grahapīḍāpraṇāśanam"
+                "graha",
+                "pīḍā",
+                "praṇāśanam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before g becomes ṃ",
+              "meaning": "which ends the troubles of the planets",
+              "confidence": "high"
             }
           ]
         },
@@ -987,14 +1386,16 @@
           "easy": "aputro labhate putraṃ daridro dhana-vān-bhavet",
           "words": [
             {
-              "form": "aputro",
+              "form": "aputraḥ",
               "parts": [
-                "aputro"
+                "a",
+                "putraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "one without children",
+              "confidence": "high"
             },
             {
               "form": "labhate",
@@ -1004,37 +1405,55 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before l becomes o",
+              "meaning": "gains",
+              "confidence": "high"
             },
             {
-              "form": "putraṃ",
+              "form": "putram",
               "parts": [
-                "putraṃ"
+                "putram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "a child, literally \"a son\"",
+              "confidence": "high"
             },
             {
-              "form": "daridro",
+              "form": "daridraḥ",
               "parts": [
-                "daridro"
+                "daridraḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "a poor person",
+              "confidence": "high"
             },
             {
-              "form": "dhanavānbhavet",
+              "form": "dhanavān",
               "parts": [
-                "dhanavānbhavet"
+                "dhanavān"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "aḥ before dh becomes o",
+              "meaning": "rich",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": [
+                "bhavet"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "would become",
+              "confidence": "high"
             }
           ]
         }
@@ -1042,7 +1461,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "One should always recite these eight verses to the Sun. They end the troubles that the planets bring. One without children gains a child, and a poor person becomes rich.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-10",
@@ -1055,24 +1476,28 @@
           "easy": "āmiṣaṃ madhu-pānaṃ ca yaḥ karoti raver-dine",
           "words": [
             {
-              "form": "āmiṣaṃ",
+              "form": "āmiṣam",
               "parts": [
-                "āmiṣaṃ"
+                "āmiṣam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "meat",
+              "confidence": "high"
             },
             {
-              "form": "madhupānaṃ",
+              "form": "madhupānam",
               "parts": [
-                "madhupānaṃ"
+                "madhu",
+                "pānam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "drinking of liquor",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1082,7 +1507,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -1092,7 +1519,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "karoti",
@@ -1102,17 +1530,31 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "does",
+              "confidence": "high"
             },
             {
-              "form": "raverdine",
+              "form": "raveḥ",
               "parts": [
-                "raverdine"
+                "raveḥ"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "of the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "dine",
+              "parts": [
+                "dine"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "on the day",
+              "confidence": "high"
             }
           ]
         },
@@ -1123,32 +1565,59 @@
             {
               "form": "saptajanma",
               "parts": [
-                "saptajanma"
+                "sapta",
+                "janma"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "for seven births",
+              "confidence": "high"
             },
             {
-              "form": "bhavedrogī",
+              "form": "bhavet",
               "parts": [
-                "bhavedrogī"
+                "bhavet"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "would be",
+              "confidence": "high"
             },
             {
-              "form": "janmajanma",
+              "form": "rogī",
               "parts": [
-                "janmajanma"
+                "rogī"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before r becomes d",
+              "meaning": "ill",
+              "confidence": "high"
+            },
+            {
+              "form": "janma",
+              "parts": [
+                "janma"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "birth",
+              "confidence": "high"
+            },
+            {
+              "form": "janma",
+              "parts": [
+                "janma"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "after birth",
+              "confidence": "high"
             },
             {
               "form": "daridratā",
@@ -1158,7 +1627,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "poverty",
+              "confidence": "high"
             }
           ]
         }
@@ -1166,7 +1636,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Whoever eats meat or drinks liquor on the Sun's day would be ill for seven births and poor in birth after birth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-ashtakam-11",
@@ -1181,32 +1653,73 @@
             {
               "form": "strītailamadhumāṃsāni",
               "parts": [
-                "strītailamadhumāṃsāni"
+                "strī",
+                "taila",
+                "madhu",
+                "māṃsāni"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "sex (literally \"women\"), oil, liquor and meat",
+              "confidence": "high"
             },
             {
-              "form": "yastyajettu",
+              "form": "yaḥ",
               "parts": [
-                "yastyajettu"
+                "yaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
-              "form": "raverdine",
+              "form": "tyajet",
               "parts": [
-                "raverdine"
+                "tyajet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "would give up",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "raveḥ",
+              "parts": [
+                "raveḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "of the Sun",
+              "confidence": "high"
+            },
+            {
+              "form": "dine",
+              "parts": [
+                "dine"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "on the day",
+              "confidence": "high"
             }
           ]
         },
@@ -1222,7 +1735,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "vyādhiḥ",
@@ -1232,37 +1746,45 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "illness",
+              "confidence": "high"
             },
             {
-              "form": "śokadāridryaṃ",
+              "form": "śokadāridryam",
               "parts": [
-                "śokadāridryaṃ"
+                "śoka",
+                "dāridryam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "sorrow and poverty",
+              "confidence": "high"
             },
             {
-              "form": "sūryalokaṃ",
+              "form": "sūryalokam",
               "parts": [
-                "sūryalokaṃ"
+                "sūrya",
+                "lokam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "to the world of the Sun",
+              "confidence": "high"
             },
             {
-              "form": "sa",
+              "form": "saḥ",
               "parts": [
-                "sa"
+                "saḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "that person",
+              "confidence": "high"
             },
             {
               "form": "gacchati",
@@ -1272,7 +1794,9 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "goes",
+              "confidence": "high"
             }
           ]
         }
@@ -1280,7 +1804,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "But whoever gives up sex, oil, liquor and meat on the Sun's day has no illness, sorrow or poverty, and goes to the world of the Sun.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

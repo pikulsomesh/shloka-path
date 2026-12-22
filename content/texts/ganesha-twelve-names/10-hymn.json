@@ -13,34 +13,77 @@
           "easy": "su-mukhaścaika-dantaśca kapilo gaja-karṇakaḥ",
           "words": [
             {
-              "form": "sumukhaścaikadantaśca",
+              "form": "sumukhaḥ",
               "parts": [
-                "sumukhaścaikadantaśca"
+                "su",
+                "mukhaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the one with the kind face",
+              "confidence": "high"
             },
             {
-              "form": "kapilo",
+              "form": "ca",
               "parts": [
-                "kapilo"
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ekadantaḥ",
+              "parts": [
+                "eka",
+                "dantaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "the one with a single tusk",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kapilaḥ",
+              "parts": [
+                "kapilaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the tawny one",
+              "confidence": "high"
             },
             {
               "form": "gajakarṇakaḥ",
               "parts": [
-                "gajakarṇakaḥ"
+                "gaja",
+                "karṇakaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "aḥ before g becomes o",
+              "meaning": "the one with an elephant's ears",
+              "confidence": "high"
             }
           ]
         },
@@ -49,44 +92,71 @@
           "easy": "lambo-daraśca vikaṭo vighna-nāśo gaṇā-dhipaḥ",
           "words": [
             {
-              "form": "lambodaraśca",
+              "form": "lambodaraḥ",
               "parts": [
-                "lambodaraśca"
+                "lamba",
+                "udaraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the one with the big belly",
+              "confidence": "high"
             },
             {
-              "form": "vikaṭo",
+              "form": "ca",
               "parts": [
-                "vikaṭo"
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vikaṭaḥ",
+              "parts": [
+                "vikaṭaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the huge, unusual one",
+              "confidence": "medium"
             },
             {
-              "form": "vighnanāśo",
+              "form": "vighnanāśaḥ",
               "parts": [
-                "vighnanāśo"
+                "vighna",
+                "nāśaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "aḥ before v becomes o",
+              "meaning": "the one who ends obstacles",
+              "confidence": "high"
             },
             {
               "form": "gaṇādhipaḥ",
               "parts": [
-                "gaṇādhipaḥ"
+                "gaṇa",
+                "adhipaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             }
           ]
         }
@@ -94,7 +164,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Sumukha, of the kind face. Ekadanta, of the single tusk. Kapila, the tawny one. Gajakarṇaka, with an elephant's ears. Lambodara, of the big belly. Vikaṭa, the huge one. Vighnanāśa, who ends obstacles. Gaṇādhipa, lord of the hosts.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-twelve-names-2",
@@ -107,34 +179,61 @@
           "easy": "dhūmra-ketur-gaṇā-dhyakṣo bhāla-candro gajā-nanaḥ",
           "words": [
             {
-              "form": "dhūmraketurgaṇādhyakṣo",
+              "form": "dhūmraketuḥ",
               "parts": [
-                "dhūmraketurgaṇādhyakṣo"
+                "dhūmra",
+                "ketuḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the one with a banner of smoke",
+              "confidence": "medium"
             },
             {
-              "form": "bhālacandro",
+              "form": "gaṇādhyakṣaḥ",
               "parts": [
-                "bhālacandro"
+                "gaṇa",
+                "adhyakṣaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before g becomes r",
+              "meaning": "the one who watches over the hosts",
+              "confidence": "high"
+            },
+            {
+              "form": "bhālacandraḥ",
+              "parts": [
+                "bhāla",
+                "candraḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before bh becomes o",
+              "meaning": "the one with the moon on his forehead",
+              "confidence": "high"
             },
             {
               "form": "gajānanaḥ",
               "parts": [
-                "gajānanaḥ"
+                "gaja",
+                "ānanaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "aḥ before g becomes o",
+              "meaning": "the elephant-faced",
+              "confidence": "high"
             }
           ]
         },
@@ -143,14 +242,27 @@
           "easy": "dvā-daśaitāni nāmāni yaḥ paṭhec-chṛṇuyā-dapi",
           "words": [
             {
-              "form": "dvādaśaitāni",
+              "form": "dvādaśa",
               "parts": [
-                "dvādaśaitāni"
+                "dvādaśa"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "twelve",
+              "confidence": "high"
+            },
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "these",
+              "confidence": "high"
             },
             {
               "form": "nāmāni",
@@ -160,7 +272,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "names",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -170,17 +283,43 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
-              "form": "paṭhecchṛṇuyādapi",
+              "form": "paṭhet",
               "parts": [
-                "paṭhecchṛṇuyādapi"
+                "paṭhet"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "śṛṇuyāt",
+              "parts": [
+                "śṛṇuyāt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t + ś becomes cch",
+              "meaning": "would hear",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before a becomes d",
+              "meaning": "even",
+              "confidence": "high"
             }
           ]
         }
@@ -188,7 +327,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Dhūmraketu, with a banner of smoke. Gaṇādhyakṣa, who watches over the hosts. Bhālacandra, with the moon on his forehead. Gajānana, the elephant-faced. These are the twelve names. Whoever recites them, or even hears them,",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-twelve-names-3",
@@ -203,12 +344,17 @@
             {
               "form": "vidyārambhe",
               "parts": [
-                "vidyārambhe"
+                "vidyā",
+                "ārambhe"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "at the beginning of study",
+              "confidence": "high"
             },
             {
               "form": "vivāhe",
@@ -218,7 +364,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "at a wedding",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -228,7 +375,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "praveśe",
@@ -238,7 +386,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "on entering",
+              "confidence": "high"
             },
             {
               "form": "nirgame",
@@ -248,7 +397,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "on going out",
+              "confidence": "high"
             },
             {
               "form": "tathā",
@@ -258,7 +408,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "likewise",
+              "confidence": "high"
             }
           ]
         },
@@ -274,7 +425,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "in battle",
+              "confidence": "high"
             },
             {
               "form": "saṅkaṭe",
@@ -284,27 +436,54 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "in danger",
+              "confidence": "high"
             },
             {
-              "form": "caiva",
+              "form": "ca",
               "parts": [
-                "caiva"
+                "ca"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "vighnastasya",
+              "form": "eva",
               "parts": [
-                "vighnastasya"
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "vighnaḥ",
+              "parts": [
+                "vighnaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "an obstacle",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "for that person",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -314,7 +493,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "jāyate",
@@ -324,7 +504,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "arises",
+              "confidence": "high"
             }
           ]
         }
@@ -332,7 +513,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "when beginning to study, at a wedding, on entering or setting out, in battle and in danger, no obstacle arises for that person.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-twelve-names-4",
@@ -345,44 +528,61 @@
           "easy": "śuklāmbara-dharaṃ devaṃ śaśi-varṇaṃ catur-bhujam",
           "words": [
             {
-              "form": "śuklāmbaradharaṃ",
+              "form": "śuklāmbaradharam",
               "parts": [
-                "śuklāmbaradharaṃ"
+                "śukla",
+                "ambara",
+                "dharam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who wears white clothes",
+              "confidence": "high"
             },
             {
-              "form": "devaṃ",
+              "form": "devam",
               "parts": [
-                "devaṃ"
+                "devam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "the god",
+              "confidence": "high"
             },
             {
-              "form": "śaśivarṇaṃ",
+              "form": "śaśivarṇam",
               "parts": [
-                "śaśivarṇaṃ"
+                "śaśi",
+                "varṇam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before ś becomes ṃ",
+              "meaning": "moon-coloured",
+              "confidence": "high"
             },
             {
               "form": "caturbhujam",
               "parts": [
-                "caturbhujam"
+                "catuḥ",
+                "bhujam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "ḥ before bh becomes r"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who has four arms",
+              "confidence": "high"
             }
           ]
         },
@@ -391,24 +591,44 @@
           "easy": "prasanna-vadanaṃ dhyāyet-sarva-vighnopa-śāntaye",
           "words": [
             {
-              "form": "prasannavadanaṃ",
+              "form": "prasannavadanam",
               "parts": [
-                "prasannavadanaṃ"
+                "prasanna",
+                "vadanam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "whose face is kind",
+              "confidence": "high"
             },
             {
-              "form": "dhyāyetsarvavighnopaśāntaye",
+              "form": "dhyāyet",
               "parts": [
-                "dhyāyetsarvavighnopaśāntaye"
+                "dhyāyet"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before dh becomes ṃ",
+              "meaning": "one should picture",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvavighnopaśāntaye",
+              "parts": [
+                "sarva",
+                "vighna",
+                "upaśāntaye"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "for the calming of all obstacles",
+              "confidence": "high"
             }
           ]
         }
@@ -416,7 +636,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "One should picture the god who wears white, bright as the moon, with four arms and a kind face, so that all obstacles may settle.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

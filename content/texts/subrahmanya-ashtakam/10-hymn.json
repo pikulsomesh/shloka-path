@@ -20,37 +20,44 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O",
+              "confidence": "high"
             },
             {
               "form": "svāminātha",
               "parts": [
-                "svāminātha"
+                "svāmi",
+                "nātha"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "Svāminātha",
+              "confidence": "high"
             },
             {
               "form": "karuṇākara",
               "parts": [
-                "karuṇākara"
+                "karuṇā",
+                "kara"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "O maker of mercy",
+              "confidence": "high"
             },
             {
               "form": "dīnabandho",
               "parts": [
-                "dīnabandho"
+                "dīna",
+                "bandho"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "O friend of the helpless",
+              "confidence": "high"
             }
           ]
         },
@@ -61,12 +68,22 @@
             {
               "form": "śrīpārvatīśamukhapaṅkajapadmabandho",
               "parts": [
-                "śrīpārvatīśamukhapaṅkajapadmabandho"
+                "śrī",
+                "pārvatī",
+                "īśa",
+                "mukha",
+                "paṅkaja",
+                "padma",
+                "bandho"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "meaning": "O sun, friend of lotuses, to the lotus faces of Pārvatī and Śiva",
+              "confidence": "high"
             }
           ]
         },
@@ -77,12 +94,24 @@
             {
               "form": "śrīśādidevagaṇapūjitapādapadma",
               "parts": [
-                "śrīśādidevagaṇapūjitapādapadma"
+                "śrī",
+                "īśa",
+                "ādi",
+                "deva",
+                "gaṇa",
+                "pūjita",
+                "pāda",
+                "padma"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ī + ī becomes ī",
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you whose lotus feet are worshipped by Viṣṇu and the other gods",
+              "confidence": "high"
             }
           ]
         },
@@ -93,12 +122,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -108,7 +140,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -118,17 +151,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -136,7 +175,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Lord Swaminatha, maker of mercy, friend of the helpless, sun to the lotus faces of Pārvatī and Śiva, whose lotus feet Viṣṇu and the other gods worship: lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-2",
@@ -151,22 +192,34 @@
             {
               "form": "devādhidevasuta",
               "parts": [
-                "devādhidevasuta"
+                "deva",
+                "adhideva",
+                "suta"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O son of the god above gods",
+              "confidence": "high"
             },
             {
               "form": "devagaṇādhinātha",
               "parts": [
-                "devagaṇādhinātha"
+                "deva",
+                "gaṇa",
+                "adhinātha"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O lord over the hosts of gods",
+              "confidence": "high"
             }
           ]
         },
@@ -177,12 +230,22 @@
             {
               "form": "devendravandyamṛdupaṅkajamañjupāda",
               "parts": [
-                "devendravandyamṛdupaṅkajamañjupāda"
+                "deva",
+                "indra",
+                "vandya",
+                "mṛdu",
+                "paṅkaja",
+                "mañju",
+                "pāda"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "O you whose soft, lovely lotus feet Indra honours",
+              "confidence": "high"
             }
           ]
         },
@@ -193,12 +256,23 @@
             {
               "form": "devarṣināradamunīndrasugītakīrte",
               "parts": [
-                "devarṣināradamunīndrasugītakīrte"
+                "deva",
+                "ṛṣi",
+                "nārada",
+                "muni",
+                "indra",
+                "sugīta",
+                "kīrte"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ṛ becomes ar",
+                "i + i becomes ī"
+              ],
+              "meaning": "O you whose fame is sung well by the divine sage Nārada and the best of sages",
+              "confidence": "high"
             }
           ]
         },
@@ -209,12 +283,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -224,7 +301,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -234,17 +312,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -252,7 +336,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Son of the god above gods, lord over the hosts of gods, whose soft, lovely lotus feet Indra honours, whose fame the divine sage Nārada and the best of sages sing: lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-3",
@@ -265,14 +351,35 @@
           "easy": "nityānna-dāna-niratā-khila-roga-hārin",
           "words": [
             {
-              "form": "nityānnadānaniratākhilarogahārin",
+              "form": "nityānnadānanirata",
               "parts": [
-                "nityānnadānaniratākhilarogahārin"
+                "nitya",
+                "anna",
+                "dāna",
+                "nirata"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who always delight in giving food",
+              "confidence": "high"
+            },
+            {
+              "form": "akhilarogahārin",
+              "parts": [
+                "akhila",
+                "roga",
+                "hārin"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "O you who take away every illness",
+              "confidence": "high"
             }
           ]
         },
@@ -281,14 +388,30 @@
           "easy": "bhāgya-pradāta-pari-pūrita-bhakta-kāma",
           "words": [
             {
-              "form": "bhāgyapradātaparipūritabhaktakāma",
+              "form": "bhāgyapradāta",
               "parts": [
-                "bhāgyapradātaparipūritabhaktakāma"
+                "bhāgya",
+                "pradāta"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O giver of good fortune",
+              "confidence": "low",
+              "note": "This is not the regular form of address, which would be pradātar. The printed book has it like this."
+            },
+            {
+              "form": "paripūritabhaktakāma",
+              "parts": [
+                "paripūrita",
+                "bhakta",
+                "kāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who fulfil the devotees' wishes",
+              "confidence": "high"
             }
           ]
         },
@@ -299,12 +422,21 @@
             {
               "form": "śrutyāgamapraṇavavācyanijasvarūpa",
               "parts": [
-                "śrutyāgamapraṇavavācyanijasvarūpa"
+                "śruti",
+                "āgama",
+                "praṇava",
+                "vācya",
+                "nija",
+                "svarūpa"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "i + ā becomes yā"
+              ],
+              "meaning": "O you whose own form is what the Vedas, the Āgamas and Om speak of",
+              "confidence": "high"
             }
           ]
         },
@@ -315,12 +447,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -330,7 +465,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -340,17 +476,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -358,7 +500,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "You always delight in giving food, and you take away every illness. You give good fortune and fulfil the wishes of your devotees. Your own form is what the Vedas, the Āgamas and Om speak of. Lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-4",
@@ -373,22 +517,41 @@
             {
               "form": "krauñcāsurendraparikhaṇḍana",
               "parts": [
-                "krauñcāsurendraparikhaṇḍana"
+                "krauñca",
+                "asura",
+                "indra",
+                "parikhaṇḍana"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + i becomes e"
+              ],
+              "meaning": "O you who broke the great demon Krauñca",
+              "confidence": "high"
             },
             {
               "form": "śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe",
               "parts": [
-                "śaktiśūlacāpādiśastraparimaṇḍitadivyapāṇe"
+                "śakti",
+                "śūla",
+                "cāpa",
+                "ādi",
+                "śastra",
+                "parimaṇḍita",
+                "divya",
+                "pāṇe"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you whose divine hands are adorned with spear, trident, bow and other weapons",
+              "confidence": "high"
             }
           ]
         },
@@ -399,12 +562,24 @@
             {
               "form": "śrīkuṇḍalīśadharatuṇḍaśikhīndravāha",
               "parts": [
-                "śrīkuṇḍalīśadharatuṇḍaśikhīndravāha"
+                "śrī",
+                "kuṇḍalī",
+                "īśa",
+                "dhara",
+                "tuṇḍa",
+                "śikhi",
+                "indra",
+                "vāha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ī + ī becomes ī",
+                "i + i becomes ī"
+              ],
+              "meaning": "O you who ride the best of peacocks, with a great snake in its beak",
+              "confidence": "medium"
             }
           ]
         },
@@ -415,12 +590,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -430,7 +608,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -440,17 +619,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -458,7 +643,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "You broke the demon Krauñca. Your divine hands are adorned with the spear, the trident, the bow and other weapons. You ride the best of peacocks, which holds a snake in its beak. Lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-5",
@@ -471,14 +658,33 @@
           "easy": "devā-dhideva-ratha-maṇḍala-madhya-vedya",
           "words": [
             {
-              "form": "devādhidevarathamaṇḍalamadhyavedya",
+              "form": "devādhideva",
               "parts": [
-                "devādhidevarathamaṇḍalamadhyavedya"
+                "deva",
+                "adhideva"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O god above gods",
+              "confidence": "high"
+            },
+            {
+              "form": "rathamaṇḍalamadhyavedya",
+              "parts": [
+                "ratha",
+                "maṇḍala",
+                "madhya",
+                "vedya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who are known in the middle of the chariot's circle",
+              "confidence": "high"
             }
           ]
         },
@@ -487,24 +693,43 @@
           "easy": "devendra-pīṭha-nagaraṃ dṛḍha-cāpa-hastam",
           "words": [
             {
-              "form": "devendrapīṭhanagaraṃ",
+              "form": "devendrapīṭhanagaram",
               "parts": [
-                "devendrapīṭhanagaraṃ"
+                "deva",
+                "indra",
+                "pīṭha",
+                "nagaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "the city of Indra's seat",
+              "confidence": "low",
+              "note": "The sentence is not clear here. The words describe Śūra, or the place of the battle."
             },
             {
               "form": "dṛḍhacāpahastam",
               "parts": [
-                "dṛḍhacāpahastam"
+                "dṛḍha",
+                "cāpa",
+                "hastam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "with a strong bow in hand",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "devendrapīṭhanakaraṃ dṛḍhacāpahastam",
+              "source": "Bṛhatstotraratnākara, volume 1, on Wikisource",
+              "note": "As the page prints it. Taken as a slip for nagaram, \"city\"."
             }
           ]
         },
@@ -513,14 +738,15 @@
           "easy": "śūraṃ nihatya sura-koṭi-bhirīḍya-māna",
           "words": [
             {
-              "form": "śūraṃ",
+              "form": "śūram",
               "parts": [
-                "śūraṃ"
+                "śūram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "Śūra, the demon",
+              "confidence": "high"
             },
             {
               "form": "nihatya",
@@ -530,17 +756,33 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "having killed",
+              "confidence": "high"
             },
             {
-              "form": "surakoṭibhirīḍyamāna",
+              "form": "surakoṭibhiḥ",
               "parts": [
-                "surakoṭibhirīḍyamāna"
+                "sura",
+                "koṭibhiḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "by millions of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "īḍyamāna",
+              "parts": [
+                "īḍyamāna"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before ī becomes r",
+              "meaning": "O you who are praised",
+              "confidence": "high"
             }
           ]
         },
@@ -551,12 +793,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -566,7 +811,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -576,17 +822,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -594,7 +846,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "God above gods, who are seen in the middle of the chariot's circle, whom millions of gods praise for killing Śūra, strong bow in hand, at the city of Indra's seat: lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-6",
@@ -609,12 +863,22 @@
             {
               "form": "hārādiratnamaṇiyuktakirīṭahāra",
               "parts": [
-                "hārādiratnamaṇiyuktakirīṭahāra"
+                "hāra",
+                "ādi",
+                "ratna",
+                "maṇi",
+                "yukta",
+                "kirīṭa",
+                "hāra"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O you with necklaces and a crown set with jewels",
+              "confidence": "medium"
             }
           ]
         },
@@ -625,12 +889,20 @@
             {
               "form": "keyūrakuṇḍalalasatkavacābhirāma",
               "parts": [
-                "keyūrakuṇḍalalasatkavacābhirāma"
+                "keyūra",
+                "kuṇḍala",
+                "lasat",
+                "kavaca",
+                "abhirāma"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who are lovely with armlets, earrings and gleaming armour",
+              "confidence": "high"
             }
           ]
         },
@@ -646,7 +918,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O",
+              "confidence": "high"
             },
             {
               "form": "vīra",
@@ -656,17 +929,34 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "hero",
+              "confidence": "high"
             },
             {
-              "form": "tārakajayāmaravṛndavandya",
+              "form": "tārakajaya",
               "parts": [
-                "tārakajayāmaravṛndavandya"
+                "tāraka",
+                "jaya"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "O you who defeated Tāraka",
+              "confidence": "high"
+            },
+            {
+              "form": "amaravṛndavandya",
+              "parts": [
+                "amara",
+                "vṛnda",
+                "vandya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "O you whom the hosts of gods honour",
+              "confidence": "high"
             }
           ]
         },
@@ -677,12 +967,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -692,7 +985,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -702,17 +996,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -720,7 +1020,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "You wear necklaces and other ornaments, and a crown set with jewels. You are lovely with armlets, earrings and gleaming armour. Hero, who defeated Tāraka, whom the gods honour: lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-7",
@@ -735,12 +1037,24 @@
             {
               "form": "pañcākṣarādimanumantritagāṅgatoyaiḥ",
               "parts": [
-                "pañcākṣarādimanumantritagāṅgatoyaiḥ"
+                "pañca",
+                "a",
+                "kṣara",
+                "ādi",
+                "manu",
+                "mantrita",
+                "gāṅga",
+                "toyaiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "with Ganges water blessed by the five-syllable mantra and others",
+              "confidence": "high"
             }
           ]
         },
@@ -751,22 +1065,49 @@
             {
               "form": "pañcāmṛtaiḥ",
               "parts": [
-                "pañcāmṛtaiḥ"
+                "pañca",
+                "amṛtaiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with the five nectars",
+              "confidence": "high"
             },
             {
-              "form": "pramuditendramukhairmunīndraiḥ",
+              "form": "pramuditendramukhaiḥ",
               "parts": [
-                "pramuditendramukhairmunīndraiḥ"
+                "pramudita",
+                "indra",
+                "mukhaiḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "led by a glad Indra",
+              "confidence": "high"
+            },
+            {
+              "form": "munīndraiḥ",
+              "parts": [
+                "muni",
+                "indraiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "by the best of sages",
+              "confidence": "high"
             }
           ]
         },
@@ -777,32 +1118,44 @@
             {
               "form": "paṭṭābhiṣikta",
               "parts": [
-                "paṭṭābhiṣikta"
+                "paṭṭa",
+                "abhiṣikta"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "O you who were anointed as leader",
+              "confidence": "high"
             },
             {
               "form": "hariyukta",
               "parts": [
-                "hariyukta"
+                "hari",
+                "yukta"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "O you who are with Hari",
+              "confidence": "low",
+              "note": "The sense of this word here is not certain."
             },
             {
               "form": "parāsanātha",
               "parts": [
-                "parāsanātha"
+                "parā",
+                "sa",
+                "nātha"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with the highest Power",
+              "confidence": "low",
+              "note": "The division of this word is a guess."
             }
           ]
         },
@@ -813,12 +1166,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -828,7 +1184,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -838,17 +1195,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -856,7 +1219,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "With Ganges water blessed by the five-syllable mantra and others, and with the five nectars, the best of sages, with Indra glad at their head, anointed you as leader. Lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-8",
@@ -871,22 +1236,31 @@
             {
               "form": "śrīkārtikeya",
               "parts": [
-                "śrīkārtikeya"
+                "śrī",
+                "kārtikeya"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O holy Kārtikeya",
+              "confidence": "high"
             },
             {
               "form": "karuṇāmṛtapūrṇadṛṣṭyā",
               "parts": [
-                "karuṇāmṛtapūrṇadṛṣṭyā"
+                "karuṇā",
+                "amṛta",
+                "pūrṇa",
+                "dṛṣṭyā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "with a look full of the nectar of mercy",
+              "confidence": "high"
             }
           ]
         },
@@ -897,12 +1271,21 @@
             {
               "form": "kāmādirogakaluṣīkṛtaduṣṭacittam",
               "parts": [
-                "kāmādirogakaluṣīkṛtaduṣṭacittam"
+                "kāma",
+                "ādi",
+                "roga",
+                "kaluṣīkṛta",
+                "duṣṭa",
+                "cittam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whose spoiled mind is clouded by desire and other illnesses",
+              "confidence": "high"
             }
           ]
         },
@@ -918,7 +1301,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "having bathed",
+              "confidence": "high"
             },
             {
               "form": "tu",
@@ -928,27 +1312,44 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "māmava",
+              "form": "mām",
               "parts": [
-                "māmava"
+                "mām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "ava",
+              "parts": [
+                "ava"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "protect",
+              "confidence": "high"
             },
             {
               "form": "kalādharakāntikāntyā",
               "parts": [
-                "kalādharakāntikāntyā"
+                "kalā",
+                "dhara",
+                "kānti",
+                "kāntyā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "with a glow lovely as the moon's",
+              "confidence": "high"
             }
           ]
         },
@@ -959,12 +1360,15 @@
             {
               "form": "vallīsanātha",
               "parts": [
-                "vallīsanātha"
+                "vallī",
+                "sa",
+                "nātha"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "O lord who is with Vallī",
+              "confidence": "medium"
             },
             {
               "form": "mama",
@@ -974,7 +1378,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
               "form": "dehi",
@@ -984,17 +1389,23 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "give",
+              "confidence": "high"
             },
             {
               "form": "karāvalambam",
               "parts": [
-                "karāvalambam"
+                "kara",
+                "avalambam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the support of your hand",
+              "confidence": "high"
             }
           ]
         }
@@ -1002,7 +1413,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Holy Kārtikeya, my mind is spoiled, made cloudy by desire and other illnesses. Bathe me in a look that is full of the nectar of mercy, with a glow as lovely as the moon's, and protect me. Lord with Vallī, give me the support of your hand.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-9",
@@ -1015,24 +1428,31 @@
           "easy": "subrahmaṇyā-ṣṭakaṃ puṇyaṃ ye paṭhanti dvijot-tamāḥ",
           "words": [
             {
-              "form": "subrahmaṇyāṣṭakaṃ",
+              "form": "subrahmaṇyāṣṭakam",
               "parts": [
-                "subrahmaṇyāṣṭakaṃ"
+                "subrahmaṇya",
+                "aṣṭakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Subrahmaṇya",
+              "confidence": "high"
             },
             {
-              "form": "puṇyaṃ",
+              "form": "puṇyam",
               "parts": [
-                "puṇyaṃ"
+                "puṇyam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "holy",
+              "confidence": "high"
             },
             {
               "form": "ye",
@@ -1042,7 +1462,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "paṭhanti",
@@ -1052,17 +1474,24 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "recite",
+              "confidence": "high"
             },
             {
               "form": "dvijottamāḥ",
               "parts": [
-                "dvijottamāḥ"
+                "dvi",
+                "ja",
+                "uttamāḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "the best of the twice-born",
+              "confidence": "high"
             }
           ]
         },
@@ -1078,7 +1507,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "they",
+              "confidence": "high"
             },
             {
               "form": "sarve",
@@ -1088,27 +1518,42 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "all",
+              "confidence": "high"
             },
             {
-              "form": "muktimāyānti",
+              "form": "muktim",
               "parts": [
-                "muktimāyānti"
+                "muktim"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "to freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "āyānti",
+              "parts": [
+                "āyānti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "come",
+              "confidence": "high"
             },
             {
               "form": "subrahmaṇyaprasādataḥ",
               "parts": [
-                "subrahmaṇyaprasādataḥ"
+                "subrahmaṇya",
+                "prasādataḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "by the grace of Subrahmaṇya",
+              "confidence": "high"
             }
           ]
         }
@@ -1116,7 +1561,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The best of the twice-born who recite this holy hymn of eight verses to Subrahmaṇya all come to freedom, by his grace.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "subrahmanya-ashtakam-10",
@@ -1129,24 +1576,54 @@
           "easy": "subrahmaṇyā-ṣṭaka-midaṃ prātar-utthāya yaḥ paṭhet",
           "words": [
             {
-              "form": "subrahmaṇyāṣṭakamidaṃ",
+              "form": "subrahmaṇyāṣṭakam",
               "parts": [
-                "subrahmaṇyāṣṭakamidaṃ"
+                "subrahmaṇya",
+                "aṣṭakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the eight verses to Subrahmaṇya",
+              "confidence": "high"
             },
             {
-              "form": "prātarutthāya",
+              "form": "idam",
               "parts": [
-                "prātarutthāya"
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "prātaḥ",
+              "parts": [
+                "prātaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "at dawn",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "having risen",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -1156,7 +1633,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "paṭhet",
@@ -1166,7 +1644,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
             }
           ]
         },
@@ -1175,34 +1654,54 @@
           "easy": "koṭi-janma-kṛtaṃ pāpaṃ tatkṣaṇā-deva naśyati",
           "words": [
             {
-              "form": "koṭijanmakṛtaṃ",
+              "form": "koṭijanmakṛtam",
               "parts": [
-                "koṭijanmakṛtaṃ"
+                "koṭi",
+                "janma",
+                "kṛtam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "done in ten million births",
+              "confidence": "high"
             },
             {
-              "form": "pāpaṃ",
+              "form": "pāpam",
               "parts": [
-                "pāpaṃ"
+                "pāpam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "wrong",
+              "confidence": "high"
             },
             {
-              "form": "tatkṣaṇādeva",
+              "form": "tatkṣaṇāt",
               "parts": [
-                "tatkṣaṇādeva"
+                "tat",
+                "kṣaṇāt"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "at that moment",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before e becomes d",
+              "meaning": "very",
+              "confidence": "high"
             },
             {
               "form": "naśyati",
@@ -1212,7 +1711,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "vanishes",
+              "confidence": "high"
             }
           ]
         }
@@ -1220,7 +1720,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Whoever rises at dawn and recites these eight verses to Subrahmaṇya, the wrongs of ten million births vanish at that very moment.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

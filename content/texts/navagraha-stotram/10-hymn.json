@@ -13,34 +13,42 @@
           "easy": "japā-kusuma-saṅkāśaṃ kāśya-peyaṃ mahā-dyutim",
           "words": [
             {
-              "form": "japākusumasaṅkāśaṃ",
+              "form": "japākusumasaṅkāśam",
               "parts": [
-                "japākusumasaṅkāśaṃ"
+                "japā",
+                "kusuma",
+                "saṅkāśam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who is like the hibiscus flower",
+              "confidence": "high"
             },
             {
-              "form": "kāśyapeyaṃ",
+              "form": "kāśyapeyam",
               "parts": [
-                "kāśyapeyaṃ"
+                "kāśyapeyam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "the son of Kaśyapa",
+              "confidence": "high"
             },
             {
               "form": "mahādyutim",
               "parts": [
-                "mahādyutim"
+                "mahā",
+                "dyutim"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "of great brightness",
+              "confidence": "high"
             }
           ]
         },
@@ -49,44 +57,69 @@
           "easy": "tamo’riṃ sarva-pāpa-ghnaṃ praṇato’smi divā-karam",
           "words": [
             {
-              "form": "tamo’riṃ",
+              "form": "tamo’rim",
               "parts": [
-                "tamo’riṃ"
+                "tamaḥ",
+                "arim"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "aḥ + a becomes o, and the a falls silent"
+              ],
+              "meaning": "the enemy of darkness",
+              "confidence": "high"
             },
             {
-              "form": "sarvapāpaghnaṃ",
+              "form": "sarvapāpaghnam",
               "parts": [
-                "sarvapāpaghnaṃ"
+                "sarva",
+                "pāpa",
+                "ghnam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "who ends all wrongs",
+              "confidence": "high"
             },
             {
-              "form": "praṇato’smi",
+              "form": "praṇataḥ",
               "parts": [
-                "praṇato’smi"
+                "praṇataḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "bowed",
+              "confidence": "high"
+            },
+            {
+              "form": "asmi",
+              "parts": [
+                "asmi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I am",
+              "confidence": "high"
             },
             {
               "form": "divākaram",
               "parts": [
-                "divākaram"
+                "divā",
+                "karam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "to the maker of the day",
+              "confidence": "high"
             }
           ]
         }
@@ -94,7 +127,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The Sun: He is like the hibiscus flower, the son of Kaśyapa, of great brightness. He is the enemy of darkness and ends all wrongs. I bow to the maker of the day.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-2",
@@ -107,24 +142,40 @@
           "easy": "dadhi-śaṅkha-tuṣārābhaṃ kṣīro-dārṇava-sambhavam",
           "words": [
             {
-              "form": "dadhiśaṅkhatuṣārābhaṃ",
+              "form": "dadhiśaṅkhatuṣārābham",
               "parts": [
-                "dadhiśaṅkhatuṣārābhaṃ"
+                "dadhi",
+                "śaṅkha",
+                "tuṣāra",
+                "ābham"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who glows like curd, a conch and snow",
+              "confidence": "high"
             },
             {
               "form": "kṣīrodārṇavasambhavam",
               "parts": [
-                "kṣīrodārṇavasambhavam"
+                "kṣīra",
+                "uda",
+                "arṇava",
+                "sambhavam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o",
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "born from the ocean of milk",
+              "confidence": "high"
             }
           ]
         },
@@ -140,37 +191,56 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
-              "form": "śaśinaṃ",
+              "form": "śaśinam",
               "parts": [
-                "śaśinaṃ"
+                "śaśinam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "to the one marked with a hare",
+              "confidence": "high"
             },
             {
-              "form": "somaṃ",
+              "form": "somam",
               "parts": [
-                "somaṃ"
+                "somam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "Soma, the Moon",
+              "confidence": "high"
             },
             {
-              "form": "śambhormukuṭabhūṣaṇam",
+              "form": "śambhoḥ",
               "parts": [
-                "śambhormukuṭabhūṣaṇam"
+                "śambhoḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before ś becomes ṃ",
+              "meaning": "of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "mukuṭabhūṣaṇam",
+              "parts": [
+                "mukuṭa",
+                "bhūṣaṇam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "the ornament on the crown",
+              "confidence": "high"
             }
           ]
         }
@@ -178,7 +248,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The Moon: He glows like curd, a conch and snow. He was born from the ocean of milk. I bow to Soma, marked with the hare, the ornament on Śiva's crown.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-3",
@@ -191,24 +263,32 @@
           "easy": "dharaṇī-garbha-sambhūtaṃ vidyut-kānti-sama-prabham",
           "words": [
             {
-              "form": "dharaṇīgarbhasambhūtaṃ",
+              "form": "dharaṇīgarbhasambhūtam",
               "parts": [
-                "dharaṇīgarbhasambhūtaṃ"
+                "dharaṇī",
+                "garbha",
+                "sambhūtam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "born from the womb of the Earth",
+              "confidence": "high"
             },
             {
               "form": "vidyutkāntisamaprabham",
               "parts": [
-                "vidyutkāntisamaprabham"
+                "vidyut",
+                "kānti",
+                "sama",
+                "prabham"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "whose glow is like lightning",
+              "confidence": "high"
             }
           ]
         },
@@ -217,54 +297,76 @@
           "easy": "kumāraṃ śakti-hastaṃ taṃ maṅgalaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "kumāraṃ",
+              "form": "kumāram",
               "parts": [
-                "kumāraṃ"
+                "kumāram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "a youth",
+              "confidence": "high"
             },
             {
-              "form": "śaktihastaṃ",
+              "form": "śaktihastam",
               "parts": [
-                "śaktihastaṃ"
+                "śakti",
+                "hastam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before ś becomes ṃ",
+              "meaning": "with a spear in his hand",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "maṅgalaṃ",
+              "form": "maṅgalam",
               "parts": [
-                "maṅgalaṃ"
+                "maṅgalam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "Maṅgala, Mars",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -272,7 +374,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Mars: He was born from the womb of the Earth. He glows like a flash of lightning. He is a youth with a spear in his hand. I bow to Maṅgala.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-4",
@@ -285,24 +389,42 @@
           "easy": "priyaṅgu-kalikā-śyāmaṃ rūpeṇā-pratimaṃ budham",
           "words": [
             {
-              "form": "priyaṅgukalikāśyāmaṃ",
+              "form": "priyaṅgukalikāśyāmam",
               "parts": [
-                "priyaṅgukalikāśyāmaṃ"
+                "priyaṅgu",
+                "kalikā",
+                "śyāmam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "dark as the bud of the priyaṅgu creeper",
+              "confidence": "high"
             },
             {
-              "form": "rūpeṇāpratimaṃ",
+              "form": "rūpeṇa",
               "parts": [
-                "rūpeṇāpratimaṃ"
+                "rūpeṇa"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before r becomes ṃ",
+              "meaning": "in form",
+              "confidence": "high"
+            },
+            {
+              "form": "apratimam",
+              "parts": [
+                "a",
+                "pratimam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "without equal",
+              "confidence": "high"
             },
             {
               "form": "budham",
@@ -312,7 +434,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before b becomes ṃ",
+              "meaning": "wise",
+              "confidence": "medium"
             }
           ]
         },
@@ -321,54 +445,80 @@
           "easy": "saumyaṃ saumya-guṇo-petaṃ taṃ budhaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "saumyaṃ",
+              "form": "saumyam",
               "parts": [
-                "saumyaṃ"
+                "saumyam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the gentle son of the Moon",
+              "confidence": "medium"
             },
             {
-              "form": "saumyaguṇopetaṃ",
+              "form": "saumyaguṇopetam",
               "parts": [
-                "saumyaguṇopetaṃ"
+                "saumya",
+                "guṇa",
+                "upetam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who has gentle qualities",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "budhaṃ",
+              "form": "budham",
               "parts": [
-                "budhaṃ"
+                "budham"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before b becomes ṃ",
+              "meaning": "Budha, Mercury",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -376,7 +526,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Mercury: He is dark as the bud of the priyaṅgu. No one is like him in form. He is wise, the gentle son of the Moon, with gentle ways. I bow to Budha.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-5",
@@ -389,14 +541,15 @@
           "easy": "devānāṃ ca ṛṣīṇāṃ ca guruṃ kāñcana-sanni-bham",
           "words": [
             {
-              "form": "devānāṃ",
+              "form": "devānām",
               "parts": [
-                "devānāṃ"
+                "devānām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the gods",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -406,17 +559,21 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "ṛṣīṇāṃ",
+              "form": "ṛṣīṇām",
               "parts": [
-                "ṛṣīṇāṃ"
+                "ṛṣīṇām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "a and ṛ stay apart, which is allowed before ṛ",
+              "meaning": "of the sages",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -426,27 +583,33 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "guruṃ",
+              "form": "gurum",
               "parts": [
-                "guruṃ"
+                "gurum"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "the teacher",
+              "confidence": "high"
             },
             {
               "form": "kāñcanasannibham",
               "parts": [
-                "kāñcanasannibham"
+                "kāñcana",
+                "sannibham"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "who is like gold",
+              "confidence": "high"
             }
           ]
         },
@@ -455,34 +618,45 @@
           "easy": "buddhi-bhūtaṃ tri-lokeśaṃ taṃ namāmi bṛhas-patim",
           "words": [
             {
-              "form": "buddhibhūtaṃ",
+              "form": "buddhibhūtam",
               "parts": [
-                "buddhibhūtaṃ"
+                "buddhi",
+                "bhūtam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who is understanding itself",
+              "confidence": "high"
             },
             {
-              "form": "trilokeśaṃ",
+              "form": "trilokeśam",
               "parts": [
-                "trilokeśaṃ"
+                "tri",
+                "loka",
+                "īśam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "the lord of the three worlds",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -492,7 +666,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
               "form": "bṛhaspatim",
@@ -502,7 +678,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "Bṛhaspati, Jupiter",
+              "confidence": "high"
             }
           ]
         }
@@ -510,7 +687,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Jupiter: He is the teacher of the gods and of the sages. He shines like gold. He is understanding itself, the lord of the three worlds. I bow to Bṛhaspati.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-6",
@@ -523,34 +702,45 @@
           "easy": "hima-kunda-mṛṇālābhaṃ daityānāṃ paramaṃ gurum",
           "words": [
             {
-              "form": "himakundamṛṇālābhaṃ",
+              "form": "himakundamṛṇālābham",
               "parts": [
-                "himakundamṛṇālābhaṃ"
+                "hima",
+                "kunda",
+                "mṛṇāla",
+                "ābham"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who glows like snow, jasmine and a lotus stalk",
+              "confidence": "high"
             },
             {
-              "form": "daityānāṃ",
+              "form": "daityānām",
               "parts": [
-                "daityānāṃ"
+                "daityānām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "of the demons",
+              "confidence": "high"
             },
             {
-              "form": "paramaṃ",
+              "form": "paramam",
               "parts": [
-                "paramaṃ"
+                "paramam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "the highest",
+              "confidence": "high"
             },
             {
               "form": "gurum",
@@ -560,7 +750,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before g becomes ṃ",
+              "meaning": "teacher",
+              "confidence": "high"
             }
           ]
         },
@@ -569,34 +761,53 @@
           "easy": "sarva-śāstra-pravaktāraṃ bhārgavaṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "sarvaśāstrapravaktāraṃ",
+              "form": "sarvaśāstrapravaktāram",
               "parts": [
-                "sarvaśāstrapravaktāraṃ"
+                "sarva",
+                "śāstra",
+                "pravaktāram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who explains all the sciences",
+              "confidence": "high"
             },
             {
-              "form": "bhārgavaṃ",
+              "form": "bhārgavam",
               "parts": [
-                "bhārgavaṃ"
+                "bhārgavam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before bh becomes ṃ",
+              "meaning": "to the son of Bhṛgu, Venus",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -604,7 +815,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Venus: He glows like snow, jasmine and a lotus stalk. He is the highest teacher of the demons. He explains all the sciences. I bow to Bhārgava.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-7",
@@ -617,34 +830,52 @@
           "easy": "nīlāñjana-samābhāsaṃ ravi-putraṃ yamā-grajam",
           "words": [
             {
-              "form": "nīlāñjanasamābhāsaṃ",
+              "form": "nīlāñjanasamābhāsam",
               "parts": [
-                "nīlāñjanasamābhāsaṃ"
+                "nīla",
+                "añjana",
+                "sama",
+                "ābhāsam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "who glows like dark kohl",
+              "confidence": "high"
             },
             {
-              "form": "raviputraṃ",
+              "form": "raviputram",
               "parts": [
-                "raviputraṃ"
+                "ravi",
+                "putram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before r becomes ṃ",
+              "meaning": "the son of the Sun",
+              "confidence": "high"
             },
             {
               "form": "yamāgrajam",
               "parts": [
-                "yamāgrajam"
+                "yama",
+                "agra",
+                "jam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "the elder brother of Yama",
+              "confidence": "high"
             }
           ]
         },
@@ -653,24 +884,29 @@
           "easy": "chāyā-mārtaṇḍa-sambhūtaṃ taṃ namāmi śanaiś-caram",
           "words": [
             {
-              "form": "chāyāmārtaṇḍasambhūtaṃ",
+              "form": "chāyāmārtaṇḍasambhūtam",
               "parts": [
-                "chāyāmārtaṇḍasambhūtaṃ"
+                "chāyā",
+                "mārtaṇḍa",
+                "sambhūtam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "born of Chāyā, \"shadow\", and the Sun",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -680,7 +916,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
               "form": "śanaiścaram",
@@ -690,7 +928,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "Śanaiścara, Saturn, \"slow mover\"",
+              "confidence": "high"
             }
           ]
         }
@@ -698,7 +937,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Saturn: He glows like dark kohl. He is the son of the Sun and the elder brother of Yama, born of Chāyā and the Sun. I bow to Śanaiścara, the slow mover.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-8",
@@ -711,34 +952,46 @@
           "easy": "ardha-kāyaṃ mahā-vīryaṃ candrā-ditya-vimar-danam",
           "words": [
             {
-              "form": "ardhakāyaṃ",
+              "form": "ardhakāyam",
               "parts": [
-                "ardhakāyaṃ"
+                "ardha",
+                "kāyam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who has half a body",
+              "confidence": "high"
             },
             {
-              "form": "mahāvīryaṃ",
+              "form": "mahāvīryam",
               "parts": [
-                "mahāvīryaṃ"
+                "mahā",
+                "vīryam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "of great strength",
+              "confidence": "high"
             },
             {
               "form": "candrādityavimardanam",
               "parts": [
-                "candrādityavimardanam"
+                "candra",
+                "āditya",
+                "vimardanam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "who troubles the Moon and the Sun",
+              "confidence": "high"
             }
           ]
         },
@@ -747,44 +1000,65 @@
           "easy": "siṃhikā-garbha-sambhūtaṃ taṃ rāhuṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "siṃhikāgarbhasambhūtaṃ",
+              "form": "siṃhikāgarbhasambhūtam",
               "parts": [
-                "siṃhikāgarbhasambhūtaṃ"
+                "siṃhikā",
+                "garbha",
+                "sambhūtam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "born from the womb of Siṃhikā",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "rāhuṃ",
+              "form": "rāhum",
               "parts": [
-                "rāhuṃ"
+                "rāhum"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before r becomes ṃ",
+              "meaning": "Rāhu",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -792,7 +1066,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Rāhu: He has half a body and great strength. He troubles the Moon and the Sun. He was born from the womb of Siṃhikā. I bow to Rāhu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-9",
@@ -805,24 +1081,31 @@
           "easy": "palāśa-puṣpa-saṅkāśaṃ tārakā-graha-mastakam",
           "words": [
             {
-              "form": "palāśapuṣpasaṅkāśaṃ",
+              "form": "palāśapuṣpasaṅkāśam",
               "parts": [
-                "palāśapuṣpasaṅkāśaṃ"
+                "palāśa",
+                "puṣpa",
+                "saṅkāśam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who is like the palāśa flower",
+              "confidence": "high"
             },
             {
               "form": "tārakāgrahamastakam",
               "parts": [
-                "tārakāgrahamastakam"
+                "tārakā",
+                "graha",
+                "mastakam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "the head of the stars and planets",
+              "confidence": "medium"
             }
           ]
         },
@@ -831,64 +1114,91 @@
           "easy": "raudraṃ raudrāt-makaṃ ghoraṃ taṃ ketuṃ praṇa-māmyaham",
           "words": [
             {
-              "form": "raudraṃ",
+              "form": "raudram",
               "parts": [
-                "raudraṃ"
+                "raudram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "fierce",
+              "confidence": "high"
             },
             {
-              "form": "raudrātmakaṃ",
+              "form": "raudrātmakam",
               "parts": [
-                "raudrātmakaṃ"
+                "raudra",
+                "ātmakam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "fierce by nature",
+              "confidence": "high"
             },
             {
-              "form": "ghoraṃ",
+              "form": "ghoram",
               "parts": [
-                "ghoraṃ"
+                "ghoram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before gh becomes ṃ",
+              "meaning": "awesome",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "to that",
+              "confidence": "high"
             },
             {
-              "form": "ketuṃ",
+              "form": "ketum",
               "parts": [
-                "ketuṃ"
+                "ketum"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "Ketu",
+              "confidence": "high"
             },
             {
-              "form": "praṇamāmyaham",
+              "form": "praṇamāmi",
               "parts": [
-                "praṇamāmyaham"
+                "praṇamāmi"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                5
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
             }
           ]
         }
@@ -896,7 +1206,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Ketu: He is like the red palāśa flower. He is at the head of the stars and planets. He is fierce, fierce to the core, and awesome. I bow to Ketu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-10",
@@ -916,17 +1228,24 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "so",
+              "confidence": "high"
             },
             {
-              "form": "vyāsamukhodgītaṃ",
+              "form": "vyāsamukhodgītam",
               "parts": [
-                "vyāsamukhodgītaṃ"
+                "vyāsa",
+                "mukha",
+                "udgītam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "sung from Vyāsa's mouth",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -936,17 +1255,32 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
             },
             {
-              "form": "paṭhetsusamāhitaḥ",
+              "form": "paṭhet",
               "parts": [
-                "paṭhetsusamāhitaḥ"
+                "paṭhet"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "susamāhitaḥ",
+              "parts": [
+                "su",
+                "samāhitaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "with a well-settled mind",
+              "confidence": "high"
             }
           ]
         },
@@ -962,7 +1296,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "by day",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -972,7 +1307,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "or",
+              "confidence": "high"
             },
             {
               "form": "yadi",
@@ -982,7 +1318,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "if",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -992,7 +1329,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "or",
+              "confidence": "high"
             },
             {
               "form": "rātrau",
@@ -1002,17 +1340,32 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "by night",
+              "confidence": "high"
             },
             {
-              "form": "vighnaśāntirbhaviṣyati",
+              "form": "vighnaśāntiḥ",
               "parts": [
-                "vighnaśāntirbhaviṣyati"
+                "vighna",
+                "śāntiḥ"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "the calming of obstacles",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaviṣyati",
+              "parts": [
+                "bhaviṣyati"
+              ],
+              "at": [
+                5
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "there will be",
+              "confidence": "high"
             }
           ]
         }
@@ -1020,7 +1373,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "So it was sung from Vyāsa's own mouth. Whoever recites it with a settled mind, by day or by night, will find obstacles calmed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-11",
@@ -1033,14 +1388,17 @@
           "easy": "nara-nārī-nṛpāṇāṃ ca bhaved-duḥsvapna-nāśanam",
           "words": [
             {
-              "form": "naranārīnṛpāṇāṃ",
+              "form": "naranārīnṛpāṇām",
               "parts": [
-                "naranārīnṛpāṇāṃ"
+                "nara",
+                "nārī",
+                "nṛpāṇām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of men, women and kings",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1050,17 +1408,33 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "bhavedduḥsvapnanāśanam",
+              "form": "bhavet",
               "parts": [
-                "bhavedduḥsvapnanāśanam"
+                "bhavet"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "there would be",
+              "confidence": "high"
+            },
+            {
+              "form": "duḥsvapnanāśanam",
+              "parts": [
+                "duḥsvapna",
+                "nāśanam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t before d becomes d",
+              "meaning": "an end of bad dreams",
+              "confidence": "high"
             }
           ]
         },
@@ -1069,34 +1443,63 @@
           "easy": "aiśvarya-matulaṃ teṣā-mārogyaṃ puṣṭi-vardhanam",
           "words": [
             {
-              "form": "aiśvaryamatulaṃ",
+              "form": "aiśvaryam",
               "parts": [
-                "aiśvaryamatulaṃ"
+                "aiśvaryam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "power",
+              "confidence": "high"
             },
             {
-              "form": "teṣāmārogyaṃ",
+              "form": "atulam",
               "parts": [
-                "teṣāmārogyaṃ"
+                "a",
+                "tulam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without equal",
+              "confidence": "high"
+            },
+            {
+              "form": "teṣām",
+              "parts": [
+                "teṣām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "theirs",
+              "confidence": "high"
+            },
+            {
+              "form": "ārogyam",
+              "parts": [
+                "ārogyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "good health",
+              "confidence": "high"
             },
             {
               "form": "puṣṭivardhanam",
               "parts": [
-                "puṣṭivardhanam"
+                "puṣṭi",
+                "vardhanam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "growth in strength",
+              "confidence": "high"
             }
           ]
         }
@@ -1104,7 +1507,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The bad dreams of men, women and kings would end. They would have power beyond compare and good health, and would grow stronger.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "navagraha-stotram-12",
@@ -1119,22 +1524,43 @@
             {
               "form": "grahanakṣatrajāḥ",
               "parts": [
-                "grahanakṣatrajāḥ"
+                "graha",
+                "nakṣatra",
+                "jāḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "born of planets and stars",
+              "confidence": "high"
             },
             {
-              "form": "pīḍāstaskarāgnisamudbhavāḥ",
+              "form": "pīḍāḥ",
               "parts": [
-                "pīḍāstaskarāgnisamudbhavāḥ"
+                "pīḍāḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "troubles",
+              "confidence": "high"
+            },
+            {
+              "form": "taskarāgnisamudbhavāḥ",
+              "parts": [
+                "taskara",
+                "agni",
+                "samudbhavāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "arising from thieves and fire",
+              "confidence": "high"
             }
           ]
         },
@@ -1150,7 +1576,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "they",
+              "confidence": "high"
             },
             {
               "form": "sarvāḥ",
@@ -1160,17 +1587,19 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "all",
+              "confidence": "high"
             },
             {
-              "form": "praśamaṃ",
+              "form": "praśamam",
               "parts": [
-                "praśamaṃ"
+                "praśamam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "to rest",
+              "confidence": "high"
             },
             {
               "form": "yānti",
@@ -1180,17 +1609,20 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "go",
+              "confidence": "high"
             },
             {
-              "form": "vyāso",
+              "form": "vyāsaḥ",
               "parts": [
-                "vyāso"
+                "vyāsaḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "Vyāsa",
+              "confidence": "high"
             },
             {
               "form": "brūte",
@@ -1200,7 +1632,9 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "join": "aḥ before b becomes o",
+              "meaning": "says",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -1210,7 +1644,8 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "saṃśayaḥ",
@@ -1220,7 +1655,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "doubt",
+              "confidence": "high"
             }
           ]
         }
@@ -1228,7 +1664,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Troubles that come from planets and stars, from thieves and from fire: all of them settle. Vyāsa says so, and there is no doubt.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

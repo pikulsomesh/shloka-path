@@ -13,24 +13,53 @@
           "easy": "hanu-mānañjanā-sūnur-vāyu-putro mahā-balaḥ",
           "words": [
             {
-              "form": "hanumānañjanāsūnurvāyuputro",
+              "form": "hanumān",
               "parts": [
-                "hanumānañjanāsūnurvāyuputro"
+                "hanumān"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "añjanāsūnuḥ",
+              "parts": [
+                "añjanā",
+                "sūnuḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the son of Añjanā",
+              "confidence": "high"
+            },
+            {
+              "form": "vāyuputraḥ",
+              "parts": [
+                "vāyu",
+                "putraḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before v becomes r",
+              "meaning": "the son of the Wind",
+              "confidence": "high"
             },
             {
               "form": "mahābalaḥ",
               "parts": [
-                "mahābalaḥ"
+                "mahā",
+                "balaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "the one of great strength",
+              "confidence": "high"
             }
           ]
         },
@@ -41,32 +70,58 @@
             {
               "form": "rāmeṣṭaḥ",
               "parts": [
-                "rāmeṣṭaḥ"
+                "rāma",
+                "iṣṭaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "the one dear to Rāma",
+              "confidence": "high"
             },
             {
               "form": "phālgunasakhaḥ",
               "parts": [
-                "phālgunasakhaḥ"
+                "phālguna",
+                "sakhaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the friend of Arjuna",
+              "confidence": "high"
             },
             {
-              "form": "piṅgākṣo’mitavikramaḥ",
+              "form": "piṅgākṣaḥ",
               "parts": [
-                "piṅgākṣo’mitavikramaḥ"
+                "piṅga",
+                "akṣaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the one with tawny eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "amitavikramaḥ",
+              "parts": [
+                "a",
+                "mita",
+                "vikramaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the one of boundless courage",
+              "confidence": "high"
             }
           ]
         }
@@ -74,7 +129,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Hanumān. The son of Añjanā. The son of the Wind. The one of great strength. The one dear to Rāma. The friend of Arjuna. The one with tawny eyes. The one of boundless courage.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "hanuman-twelve-names-2",
@@ -87,24 +144,53 @@
           "easy": "udadhi-kramaṇaścaiva sītā-śoka-vinā-śanaḥ",
           "words": [
             {
-              "form": "udadhikramaṇaścaiva",
+              "form": "udadhikramaṇaḥ",
               "parts": [
-                "udadhikramaṇaścaiva"
+                "udadhi",
+                "kramaṇaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the one who strode over the ocean",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
             },
             {
               "form": "sītāśokavināśanaḥ",
               "parts": [
-                "sītāśokavināśanaḥ"
+                "sītā",
+                "śoka",
+                "vināśanaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the one who ended Sītā's grief",
+              "confidence": "high"
             }
           ]
         },
@@ -115,12 +201,15 @@
             {
               "form": "lakṣmaṇaprāṇadātā",
               "parts": [
-                "lakṣmaṇaprāṇadātā"
+                "lakṣmaṇa",
+                "prāṇa",
+                "dātā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the giver of Lakṣmaṇa's life",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -130,27 +219,32 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "daśagrīvasya",
               "parts": [
-                "daśagrīvasya"
+                "daśa",
+                "grīvasya"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "of the ten-necked one",
+              "confidence": "high"
             },
             {
               "form": "darpahā",
               "parts": [
-                "darpahā"
+                "darpa",
+                "hā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "the one who broke the pride",
+              "confidence": "high"
             }
           ]
         }
@@ -158,7 +252,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The one who strode over the ocean. The one who ended Sītā's grief. The one who gave Lakṣmaṇa back his life. The one who broke the pride of ten-headed Rāvaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "hanuman-twelve-names-3",
@@ -171,14 +267,15 @@
           "easy": "evaṃ dvā-daśa nāmāni kapīn-drasya mahāt-manaḥ",
           "words": [
             {
-              "form": "evaṃ",
+              "form": "evam",
               "parts": [
-                "evaṃ"
+                "evam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "so",
+              "confidence": "high"
             },
             {
               "form": "dvādaśa",
@@ -188,7 +285,9 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "twelve",
+              "confidence": "high"
             },
             {
               "form": "nāmāni",
@@ -198,27 +297,38 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "names",
+              "confidence": "high"
             },
             {
               "form": "kapīndrasya",
               "parts": [
-                "kapīndrasya"
+                "kapi",
+                "indrasya"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "meaning": "of the king of monkeys",
+              "confidence": "high"
             },
             {
               "form": "mahātmanaḥ",
               "parts": [
-                "mahātmanaḥ"
+                "mahā",
+                "ātmanaḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "great-souled",
+              "confidence": "high"
             }
           ]
         },
@@ -229,12 +339,14 @@
             {
               "form": "svāpakāle",
               "parts": [
-                "svāpakāle"
+                "svāpa",
+                "kāle"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "at the time of sleep",
+              "confidence": "high"
             },
             {
               "form": "prabodhe",
@@ -244,7 +356,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "on waking",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -254,17 +367,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "yātrākāle",
               "parts": [
-                "yātrākāle"
+                "yātrā",
+                "kāle"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "at the time of a journey",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -274,7 +390,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -284,7 +401,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "paṭhet",
@@ -294,7 +412,8 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
             }
           ]
         }
@@ -302,7 +421,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "These are the twelve names of the great-souled king of monkeys. Whoever recites them on going to sleep, on waking and on setting out",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "hanuman-twelve-names-4",
@@ -322,27 +443,44 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "for that person",
+              "confidence": "high"
             },
             {
-              "form": "sarvabhayaṃ",
+              "form": "sarvabhayam",
               "parts": [
-                "sarvabhayaṃ"
+                "sarva",
+                "bhayam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "any fear",
+              "confidence": "high"
             },
             {
-              "form": "nāsti",
+              "form": "na",
               "parts": [
-                "nāsti"
+                "na"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "is",
+              "confidence": "high"
             },
             {
               "form": "raṇe",
@@ -352,7 +490,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "in battle",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -362,7 +501,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "vijayī",
@@ -372,7 +512,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "victorious",
+              "confidence": "high"
             },
             {
               "form": "bhavet",
@@ -382,7 +523,8 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "would be",
+              "confidence": "high"
             }
           ]
         },
@@ -393,12 +535,14 @@
             {
               "form": "rājadvāre",
               "parts": [
-                "rājadvāre"
+                "rāja",
+                "dvāre"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "at the king's door",
+              "confidence": "high"
             },
             {
               "form": "gahvare",
@@ -408,7 +552,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "in a deep, hidden place",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -418,27 +563,43 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
-              "form": "bhayaṃ",
+              "form": "bhayam",
               "parts": [
-                "bhayaṃ"
+                "bhayam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "fear",
+              "confidence": "high"
             },
             {
-              "form": "nāsti",
+              "form": "na",
               "parts": [
-                "nāsti"
+                "na"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asti",
+              "parts": [
+                "asti"
+              ],
+              "at": [
+                4
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "is",
+              "confidence": "high"
             },
             {
               "form": "kadācana",
@@ -448,7 +609,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "ever",
+              "confidence": "high"
             }
           ]
         }
@@ -456,7 +618,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "has no fear at all and wins in battle. At the king's door or in a deep, dark place, there is never any fear.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

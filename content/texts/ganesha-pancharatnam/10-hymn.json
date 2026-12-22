@@ -20,17 +20,24 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "with joy",
+              "confidence": "high"
             },
             {
-              "form": "karāttamodakaṃ",
+              "form": "karāttamodakam",
               "parts": [
-                "karāttamodakaṃ"
+                "kara",
+                "ātta",
+                "modakam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who holds a modaka sweet in his hand",
+              "confidence": "high"
             },
             {
               "form": "sadā",
@@ -40,17 +47,21 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
             },
             {
-              "form": "vimuktisādhakaṃ",
+              "form": "vimuktisādhakam",
               "parts": [
-                "vimuktisādhakaṃ"
+                "vimukti",
+                "sādhakam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "who brings about freedom",
+              "confidence": "high"
             }
           ]
         },
@@ -59,24 +70,41 @@
           "easy": "kalā-dharāva-taṃsakaṃ vilāsi-loka-rakṣakam",
           "words": [
             {
-              "form": "kalādharāvataṃsakaṃ",
+              "form": "kalādharāvataṃsakam",
               "parts": [
-                "kalādharāvataṃsakaṃ"
+                "kalā",
+                "dhara",
+                "avataṃsakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose ornament is the moon",
+              "confidence": "high"
             },
             {
               "form": "vilāsilokarakṣakam",
               "parts": [
-                "vilāsilokarakṣakam"
+                "vilāsi",
+                "loka",
+                "rakṣakam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "who protects the people who delight in him",
+              "confidence": "medium"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "kalādharāvataṃsakaṃ vilāsilokarañjakam",
+              "source": "Sanskrit Wikisource, revision 84578",
+              "note": "\"who gladdens the people who delight in him\""
             }
           ]
         },
@@ -85,24 +113,37 @@
           "easy": "anā-yakaika-nāyakaṃ vināśi-tebha-daityakaṃ",
           "words": [
             {
-              "form": "anāyakaikanāyakaṃ",
+              "form": "anāyakaikanāyakam",
               "parts": [
-                "anāyakaikanāyakaṃ"
+                "anāyaka",
+                "eka",
+                "nāyakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "the one leader of those without a leader",
+              "confidence": "high"
             },
             {
-              "form": "vināśitebhadaityakaṃ",
+              "form": "vināśitebhadaityakam",
               "parts": [
-                "vināśitebhadaityakaṃ"
+                "vināśita",
+                "ibha",
+                "daityakam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "who destroyed the elephant demon",
+              "confidence": "high"
             }
           ]
         },
@@ -111,14 +152,22 @@
           "easy": "natā-śubhāśu-nāśakaṃ namāmi taṃ vinā-yakam",
           "words": [
             {
-              "form": "natāśubhāśunāśakaṃ",
+              "form": "natāśubhāśunāśakam",
               "parts": [
-                "natāśubhāśunāśakaṃ"
+                "nata",
+                "aśubha",
+                "āśu",
+                "nāśakam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "who quickly ends the troubles of those who bow",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -128,17 +177,20 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "tam",
               "parts": [
-                "taṃ"
+                "tam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "to him",
+              "confidence": "high"
             },
             {
               "form": "vināyakam",
@@ -148,7 +200,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "Vināyaka",
+              "confidence": "high"
             }
           ]
         }
@@ -156,7 +210,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I bow to Vināyaka. In joy he holds a sweet modaka in his hand. He always helps us to freedom. He wears the crescent moon as an ornament and protects people who delight in him. He alone leads those who have no leader. He destroyed the elephant demon, and he quickly ends the troubles of those who bow to him.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-pancharatnam-2",
@@ -169,24 +225,41 @@
           "easy": "nate-tarāti-bhīkaraṃ navodi-tārka-bhāsvaraṃ",
           "words": [
             {
-              "form": "natetarātibhīkaraṃ",
+              "form": "natetarātibhīkaram",
               "parts": [
-                "natetarātibhīkaraṃ"
+                "nata",
+                "itara",
+                "ati",
+                "bhīkaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e",
+                "a + a becomes ā"
+              ],
+              "meaning": "most terrible to those who do not bow",
+              "confidence": "high"
             },
             {
-              "form": "navoditārkabhāsvaraṃ",
+              "form": "navoditārkabhāsvaram",
               "parts": [
-                "navoditārkabhāsvaraṃ"
+                "nava",
+                "udita",
+                "arka",
+                "bhāsvaram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + u becomes o",
+                "a + a becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "bright as the newly risen sun",
+              "confidence": "high"
             }
           ]
         },
@@ -195,24 +268,40 @@
           "easy": "namat-surāri-nirjaraṃ natādhi-kāpa-duddharam",
           "words": [
             {
-              "form": "namatsurārinirjaraṃ",
+              "form": "namatsurārinirjaram",
               "parts": [
-                "namatsurārinirjaraṃ"
+                "namat",
+                "sura",
+                "ari",
+                "nirjaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to whom the gods' enemies and the gods bow",
+              "confidence": "medium"
             },
             {
               "form": "natādhikāpaduddharam",
               "parts": [
-                "natādhikāpaduddharam"
+                "nata",
+                "adhika",
+                "āpad",
+                "uddharam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who lifts those who bow out of great danger",
+              "confidence": "high"
             }
           ]
         },
@@ -221,44 +310,67 @@
           "easy": "sureśvaraṃ nidhīśvaraṃ gajeśvaraṃ gaṇeśvaraṃ",
           "words": [
             {
-              "form": "sureśvaraṃ",
+              "form": "sureśvaram",
               "parts": [
-                "sureśvaraṃ"
+                "sura",
+                "īśvaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the lord of the gods",
+              "confidence": "high"
             },
             {
-              "form": "nidhīśvaraṃ",
+              "form": "nidhīśvaram",
               "parts": [
-                "nidhīśvaraṃ"
+                "nidhi",
+                "īśvaram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "i + ī becomes ī"
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "the lord of treasures",
+              "confidence": "high"
             },
             {
-              "form": "gajeśvaraṃ",
+              "form": "gajeśvaram",
               "parts": [
-                "gajeśvaraṃ"
+                "gaja",
+                "īśvaram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of elephants",
+              "confidence": "high"
             },
             {
-              "form": "gaṇeśvaraṃ",
+              "form": "gaṇeśvaram",
               "parts": [
-                "gaṇeśvaraṃ"
+                "gaṇa",
+                "īśvaram"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
             }
           ]
         },
@@ -267,34 +379,54 @@
           "easy": "maheśvaraṃ tamā-śraye parāt-paraṃ niran-taram",
           "words": [
             {
-              "form": "maheśvaraṃ",
+              "form": "maheśvaram",
               "parts": [
-                "maheśvaraṃ"
+                "mahā",
+                "īśvaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "the great lord",
+              "confidence": "high"
             },
             {
-              "form": "tamāśraye",
+              "form": "tam",
               "parts": [
-                "tamāśraye"
+                "tam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "in him",
+              "confidence": "high"
             },
             {
-              "form": "parātparaṃ",
+              "form": "āśraye",
               "parts": [
-                "parātparaṃ"
+                "āśraye"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I take refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "parātparam",
+              "parts": [
+                "parāt",
+                "param"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "higher than the highest",
+              "confidence": "high"
             },
             {
               "form": "nirantaram",
@@ -304,7 +436,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "without a break",
+              "confidence": "high"
             }
           ]
         }
@@ -312,7 +446,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Those who will not bow find him terrible. He shines like the newly risen sun. The gods and their enemies bow to him, and he lifts those who bow out of great danger. In him I always take refuge: lord of the gods, lord of treasures, lord of elephants, lord of the hosts, great lord, higher than the highest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-pancharatnam-3",
@@ -325,24 +461,35 @@
           "easy": "samasta-loka-śaṅkaraṃ nirasta-daitya-kuñjaraṃ",
           "words": [
             {
-              "form": "samastalokaśaṅkaraṃ",
+              "form": "samastalokaśaṃkaram",
               "parts": [
-                "samastalokaśaṅkaraṃ"
+                "samasta",
+                "loka",
+                "śam",
+                "karam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "m before k becomes ṃ"
+              ],
+              "meaning": "who brings good to all the worlds",
+              "confidence": "high"
             },
             {
-              "form": "nirastadaityakuñjaraṃ",
+              "form": "nirastadaityakuñjaram",
               "parts": [
-                "nirastadaityakuñjaraṃ"
+                "nirasta",
+                "daitya",
+                "kuñjaram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "who struck down the elephant demon",
+              "confidence": "high"
             }
           ]
         },
@@ -351,34 +498,62 @@
           "easy": "dare-tarodaraṃ varaṃ varebha-vaktra-makṣaram",
           "words": [
             {
-              "form": "daretarodaraṃ",
+              "form": "daretarodaram",
               "parts": [
-                "daretarodaraṃ"
+                "dara",
+                "itara",
+                "udaram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e",
+                "a + u becomes o"
+              ],
+              "meaning": "whose belly is not small",
+              "confidence": "medium"
             },
             {
-              "form": "varaṃ",
+              "form": "varam",
               "parts": [
-                "varaṃ"
+                "varam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "the best",
+              "confidence": "high"
             },
             {
-              "form": "varebhavaktramakṣaram",
+              "form": "varebhavaktram",
               "parts": [
-                "varebhavaktramakṣaram"
+                "vara",
+                "ibha",
+                "vaktram"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + i becomes e"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "whose face is that of a fine elephant",
+              "confidence": "high"
+            },
+            {
+              "form": "akṣaram",
+              "parts": [
+                "a",
+                "kṣaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who never perishes",
+              "confidence": "high"
             }
           ]
         },
@@ -387,44 +562,55 @@
           "easy": "kṛpā-karaṃ kṣamā-karaṃ mudā-karaṃ yaśas-karaṃ",
           "words": [
             {
-              "form": "kṛpākaraṃ",
+              "form": "kṛpākaram",
               "parts": [
-                "kṛpākaraṃ"
+                "kṛpā",
+                "karam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who gives mercy",
+              "confidence": "high"
             },
             {
-              "form": "kṣamākaraṃ",
+              "form": "kṣamākaram",
               "parts": [
-                "kṣamākaraṃ"
+                "kṣamā",
+                "karam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "who gives patience",
+              "confidence": "high"
             },
             {
-              "form": "mudākaraṃ",
+              "form": "mudākaram",
               "parts": [
-                "mudākaraṃ"
+                "mudā",
+                "karam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "who gives joy",
+              "confidence": "high"
             },
             {
-              "form": "yaśaskaraṃ",
+              "form": "yaśaskaram",
               "parts": [
-                "yaśaskaraṃ"
+                "yaśas",
+                "karam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "who gives fame",
+              "confidence": "high"
             }
           ]
         },
@@ -433,34 +619,45 @@
           "easy": "manas-karaṃ namas-kṛtāṃ namas-karomi bhāsvaram",
           "words": [
             {
-              "form": "manaskaraṃ",
+              "form": "manaskaram",
               "parts": [
-                "manaskaraṃ"
+                "manas",
+                "karam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "who gives a clear mind",
+              "confidence": "medium",
+              "alternatives": [
+                "Many people sing namaskaram here, \"the one who is bowed to\"."
+              ]
             },
             {
-              "form": "namaskṛtāṃ",
+              "form": "namaskṛtām",
               "parts": [
-                "namaskṛtāṃ"
+                "namas",
+                "kṛtām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "to those who bow",
+              "confidence": "high"
             },
             {
               "form": "namaskaromi",
               "parts": [
-                "namaskaromi"
+                "namas",
+                "karomi"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
               "form": "bhāsvaram",
@@ -470,7 +667,15 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "to the shining one",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "namaskaraṃ namaskṛtāṃ namaskaromi bhāsvaram",
+              "source": "Sanskrit Wikisource, revision 84578",
+              "note": "\"the one who is bowed to\""
             }
           ]
         }
@@ -478,7 +683,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He brings good to all the worlds, and he struck down the elephant demon. His belly is big, he is the best, and his fine face is an elephant's. He never perishes. He gives mercy, patience, joy and fame, and a clear mind to those who bow. To that shining one I bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-pancharatnam-4",
@@ -491,24 +698,39 @@
           "easy": "akiñca-nārti-mārjanaṃ ciran-tanokti-bhājanaṃ",
           "words": [
             {
-              "form": "akiñcanārtimārjanaṃ",
+              "form": "akiñcanārtimārjanam",
               "parts": [
-                "akiñcanārtimārjanaṃ"
+                "akiñcana",
+                "ārti",
+                "mārjanam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who wipes away the pain of those who have nothing",
+              "confidence": "high"
             },
             {
-              "form": "cirantanoktibhājanaṃ",
+              "form": "ciraṃtanoktibhājanam",
               "parts": [
-                "cirantanoktibhājanaṃ"
+                "ciram",
+                "tana",
+                "ukti",
+                "bhājanam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "m before t becomes ṃ",
+                "a + u becomes o"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "of whom the old sayings speak",
+              "confidence": "high"
             }
           ]
         },
@@ -517,24 +739,39 @@
           "easy": "purāri-pūrva-nandanaṃ surāri-garva-carvaṇam",
           "words": [
             {
-              "form": "purāripūrvanandanaṃ",
+              "form": "purāripūrvanandanam",
               "parts": [
-                "purāripūrvanandanaṃ"
+                "pura",
+                "ari",
+                "pūrva",
+                "nandanam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the first son of Śiva, enemy of the three cities",
+              "confidence": "high"
             },
             {
               "form": "surārigarvacarvaṇam",
               "parts": [
-                "surārigarvacarvaṇam"
+                "sura",
+                "ari",
+                "garva",
+                "carvaṇam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who chews up the pride of the gods' enemies",
+              "confidence": "high"
             }
           ]
         },
@@ -543,24 +780,39 @@
           "easy": "prapañca-nāśa-bhīṣaṇaṃ dhanañjayādi-bhūṣaṇaṃ",
           "words": [
             {
-              "form": "prapañcanāśabhīṣaṇaṃ",
+              "form": "prapañcanāśabhīṣaṇam",
               "parts": [
-                "prapañcanāśabhīṣaṇaṃ"
+                "prapañca",
+                "nāśa",
+                "bhīṣaṇam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "awesome at the ending of the world of appearances",
+              "confidence": "high"
             },
             {
-              "form": "dhanañjayādibhūṣaṇaṃ",
+              "form": "dhanaṃjayādibhūṣaṇam",
               "parts": [
-                "dhanañjayādibhūṣaṇaṃ"
+                "dhanam",
+                "jaya",
+                "ādi",
+                "bhūṣaṇam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "inside": [
+                "m before j becomes ṃ",
+                "a + ā becomes ā"
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "the ornament of Arjuna and others",
+              "confidence": "medium",
+              "alternatives": [
+                "Dhanañjaya can also be the name of a serpent. Then it means \"whose ornaments are Dhanañjaya and other serpents\"."
+              ]
             }
           ]
         },
@@ -569,14 +821,17 @@
           "easy": "kapola-dāna-vāraṇaṃ bhaje purāṇa-vāraṇam",
           "words": [
             {
-              "form": "kapoladānavāraṇaṃ",
+              "form": "kapoladānavāraṇam",
               "parts": [
-                "kapoladānavāraṇaṃ"
+                "kapola",
+                "dāna",
+                "vāraṇam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the elephant with rut fluid on his cheeks",
+              "confidence": "medium"
             },
             {
               "form": "bhaje",
@@ -586,17 +841,21 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before bh becomes ṃ",
+              "meaning": "I praise",
+              "confidence": "high"
             },
             {
               "form": "purāṇavāraṇam",
               "parts": [
-                "purāṇavāraṇam"
+                "purāṇa",
+                "vāraṇam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the ancient elephant",
+              "confidence": "high"
             }
           ]
         }
@@ -604,7 +863,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I praise the ancient elephant. He wipes away the pain of the poor, and the old sayings speak of him. He is the first son of Śiva, enemy of the three cities. He crushes the pride of the gods' enemies, and he is awesome when the world of appearances comes to its end. He is the ornament of Arjuna and others, and the scented fluid flows from his cheeks.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-pancharatnam-5",
@@ -617,14 +878,37 @@
           "easy": "nitānta-kānta-danta-kānti-manta-kānta-kātmajam",
           "words": [
             {
-              "form": "nitāntakāntadantakāntimantakāntakātmajam",
+              "form": "nitāntakāntadantakāntim",
               "parts": [
-                "nitāntakāntadantakāntimantakāntakātmajam"
+                "nitānta",
+                "kānta",
+                "danta",
+                "kāntim"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "whose tusk glows with great beauty",
+              "confidence": "high"
+            },
+            {
+              "form": "antakāntakātmajam",
+              "parts": [
+                "antaka",
+                "anta",
+                "ka",
+                "ātma",
+                "jam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "the son of Śiva, who put an end to Death",
+              "confidence": "high"
             }
           ]
         },
@@ -633,14 +917,41 @@
           "easy": "acintya-rūpa-manta-hīna-manta-rāya-kṛntanam",
           "words": [
             {
-              "form": "acintyarūpamantahīnamantarāyakṛntanam",
+              "form": "acintyarūpam",
               "parts": [
-                "acintyarūpamantahīnamantarāyakṛntanam"
+                "a",
+                "cintya",
+                "rūpam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "whose form is beyond thought",
+              "confidence": "high"
+            },
+            {
+              "form": "antahīnam",
+              "parts": [
+                "anta",
+                "hīnam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without end",
+              "confidence": "high"
+            },
+            {
+              "form": "antarāyakṛntanam",
+              "parts": [
+                "antarāya",
+                "kṛntanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who cuts through obstacles",
+              "confidence": "high"
             }
           ]
         },
@@ -651,42 +962,59 @@
             {
               "form": "hṛdantare",
               "parts": [
-                "hṛdantare"
+                "hṛd",
+                "antare"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "within the heart",
+              "confidence": "high"
             },
             {
-              "form": "nirantaraṃ",
+              "form": "nirantaram",
               "parts": [
-                "nirantaraṃ"
+                "nirantaram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "without a break",
+              "confidence": "high"
             },
             {
-              "form": "vasantameva",
+              "form": "vasantam",
               "parts": [
-                "vasantameva"
+                "vasantam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "living",
+              "confidence": "high"
             },
             {
-              "form": "yogināṃ",
+              "form": "eva",
               "parts": [
-                "yogināṃ"
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "yoginām",
+              "parts": [
+                "yoginām"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "of yogis",
+              "confidence": "high"
             }
           ]
         },
@@ -695,24 +1023,49 @@
           "easy": "tameka-danta-meva taṃ vicinta-yāmi santatam",
           "words": [
             {
-              "form": "tamekadantameva",
+              "form": "tam",
               "parts": [
-                "tamekadantameva"
+                "tam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "him",
+              "confidence": "high"
             },
             {
-              "form": "taṃ",
+              "form": "ekadantam",
               "parts": [
-                "taṃ"
+                "eka",
+                "dantam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one with a single tusk",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "alone",
+              "confidence": "high"
+            },
+            {
+              "form": "tam",
+              "parts": [
+                "tam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "him",
+              "confidence": "high"
             },
             {
               "form": "vicintayāmi",
@@ -722,7 +1075,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before v becomes ṃ",
+              "meaning": "I keep in mind",
+              "confidence": "high"
             },
             {
               "form": "santatam",
@@ -732,7 +1087,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "always",
+              "confidence": "high"
             }
           ]
         }
@@ -740,7 +1096,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The glow of his tusk is lovely beyond measure. He is the son of Śiva, who ended Death. His form is beyond thought and without end, and he cuts through obstacles. He lives always in the hearts of yogis. On him, the one with a single tusk, I keep my mind at all times.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-pancharatnam-6",
@@ -753,24 +1111,56 @@
           "easy": "mahā-gaṇeśa-pañca-ratna-mādareṇa yo’nvahaṃ",
           "words": [
             {
-              "form": "mahāgaṇeśapañcaratnamādareṇa",
+              "form": "mahāgaṇeśapañcaratnam",
               "parts": [
-                "mahāgaṇeśapañcaratnamādareṇa"
+                "mahā",
+                "gaṇa",
+                "īśa",
+                "pañca",
+                "ratnam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the five jewels to the great Gaṇeśa",
+              "confidence": "high"
             },
             {
-              "form": "yo’nvahaṃ",
+              "form": "ādareṇa",
               "parts": [
-                "yo’nvahaṃ"
+                "ādareṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with care",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "anvaham",
+              "parts": [
+                "anvaham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "every day",
+              "confidence": "high"
             }
           ]
         },
@@ -786,7 +1176,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "says aloud",
+              "confidence": "high"
             },
             {
               "form": "prabhātake",
@@ -796,7 +1187,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "at dawn",
+              "confidence": "high"
             },
             {
               "form": "hṛdi",
@@ -806,17 +1198,41 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "in the heart",
+              "confidence": "high"
             },
             {
-              "form": "smarangaṇeśvaram",
+              "form": "smaran",
               "parts": [
-                "smarangaṇeśvaram"
+                "smaran"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "remembering",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇeśvaram",
+              "parts": [
+                "gaṇa",
+                "īśvaram"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the lord of the hosts",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "pragāyati prabhātake hṛdi smaran gaṇeśvaram",
+              "source": "Sanskrit Wikisource, revision 84578",
+              "note": "\"sings aloud\""
             }
           ]
         },
@@ -825,34 +1241,54 @@
           "easy": "arogatā-madoṣatāṃ susāhitīṃ suputratāṃ",
           "words": [
             {
-              "form": "arogatāmadoṣatāṃ",
+              "form": "arogatām",
               "parts": [
-                "arogatāmadoṣatāṃ"
+                "a",
+                "rogatām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "freedom from illness",
+              "confidence": "high"
             },
             {
-              "form": "susāhitīṃ",
+              "form": "adoṣatām",
               "parts": [
-                "susāhitīṃ"
+                "a",
+                "doṣatām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "freedom from faults",
+              "confidence": "high"
+            },
+            {
+              "form": "susāhitīm",
+              "parts": [
+                "su",
+                "sāhitīm"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "good learning, good poetry",
+              "confidence": "medium"
             },
             {
-              "form": "suputratāṃ",
+              "form": "suputratām",
               "parts": [
-                "suputratāṃ"
+                "su",
+                "putratām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "having good children",
+              "confidence": "high"
             }
           ]
         },
@@ -861,24 +1297,67 @@
           "easy": "samā-hitāyu-raṣṭa-bhūti-mabhyu-paiti so’cirāt",
           "words": [
             {
-              "form": "samāhitāyuraṣṭabhūtimabhyupaiti",
+              "form": "samāhitāyuḥ",
               "parts": [
-                "samāhitāyuraṣṭabhūtimabhyupaiti"
+                "samāhita",
+                "āyuḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "a full, settled life",
+              "confidence": "medium"
             },
             {
-              "form": "so’cirāt",
+              "form": "aṣṭabhūtim",
               "parts": [
-                "so’cirāt"
+                "aṣṭa",
+                "bhūtim"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "the eight powers",
+              "confidence": "high"
+            },
+            {
+              "form": "abhyupaiti",
+              "parts": [
+                "abhyupaiti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "that person",
+              "confidence": "high"
+            },
+            {
+              "form": "acirāt",
+              "parts": [
+                "a",
+                "cirāt"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "before long",
+              "confidence": "high"
             }
           ]
         }
@@ -886,7 +1365,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Whoever recites these five jewels to the great Gaṇeśa with care each day at dawn, remembering the lord of the hosts in the heart, soon gains health, freedom from faults, good learning and good children, a full life, and the eight powers.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

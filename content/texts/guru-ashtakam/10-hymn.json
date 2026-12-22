@@ -13,24 +13,28 @@
           "easy": "śarīraṃ surūpaṃ tathā vā kalatraṃ",
           "words": [
             {
-              "form": "śarīraṃ",
+              "form": "śarīram",
               "parts": [
-                "śarīraṃ"
+                "śarīram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the body",
+              "confidence": "high"
             },
             {
-              "form": "surūpaṃ",
+              "form": "surūpam",
               "parts": [
-                "surūpaṃ"
+                "su",
+                "rūpam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "handsome",
+              "confidence": "high"
             },
             {
               "form": "tathā",
@@ -40,7 +44,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "likewise",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -50,17 +56,19 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "or",
+              "confidence": "high"
             },
             {
-              "form": "kalatraṃ",
+              "form": "kalatram",
               "parts": [
-                "kalatraṃ"
+                "kalatram"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "the wife",
+              "confidence": "high"
             }
           ]
         },
@@ -69,44 +77,63 @@
           "easy": "yaśaścāru citraṃ dhanaṃ meru-tulyam",
           "words": [
             {
-              "form": "yaśaścāru",
+              "form": "yaśaḥ",
               "parts": [
-                "yaśaścāru"
+                "yaśaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "fame",
+              "confidence": "high"
             },
             {
-              "form": "citraṃ",
+              "form": "cāru",
               "parts": [
-                "citraṃ"
+                "cāru"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "fine",
+              "confidence": "high"
+            },
+            {
+              "form": "citram",
+              "parts": [
+                "citram"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "varied",
+              "confidence": "high"
             },
             {
-              "form": "dhanaṃ",
+              "form": "dhanam",
               "parts": [
-                "dhanaṃ"
+                "dhanam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before dh becomes ṃ",
+              "meaning": "wealth",
+              "confidence": "high"
             },
             {
               "form": "merutulyam",
               "parts": [
-                "merutulyam"
+                "meru",
+                "tulyam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before m becomes ṃ",
+              "meaning": "equal to Mount Meru",
+              "confidence": "high"
             }
           ]
         },
@@ -115,34 +142,76 @@
           "easy": "manaścenna lagnaṃ hare-raṅghri-padme",
           "words": [
             {
-              "form": "manaścenna",
+              "form": "manaḥ",
               "parts": [
-                "manaścenna"
+                "manaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             },
             {
-              "form": "hareraṅghripadme",
+              "form": "hareḥ",
               "parts": [
-                "hareraṅghripadme"
+                "hareḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before h becomes ṃ",
+              "meaning": "of Hari",
+              "confidence": "high",
+              "note": "The other verses say \"the guru's lotus feet\", and many people sing it so here too."
+            },
+            {
+              "form": "aṅghripadme",
+              "parts": [
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
             }
           ]
         },
@@ -158,17 +227,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -178,17 +249,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -198,17 +272,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -218,7 +295,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -228,7 +307,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -236,7 +316,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Your body may be handsome, your partner too. Your fame may be fine and varied, your wealth high as Mount Meru. If the mind does not hold to Hari's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-2",
@@ -249,44 +331,55 @@
           "easy": "kalatraṃ dhanaṃ putra-pautrādi sarvaṃ",
           "words": [
             {
-              "form": "kalatraṃ",
+              "form": "kalatram",
               "parts": [
-                "kalatraṃ"
+                "kalatram"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "a wife",
+              "confidence": "high"
             },
             {
-              "form": "dhanaṃ",
+              "form": "dhanam",
               "parts": [
-                "dhanaṃ"
+                "dhanam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before dh becomes ṃ",
+              "meaning": "wealth",
+              "confidence": "high"
             },
             {
               "form": "putrapautrādi",
               "parts": [
-                "putrapautrādi"
+                "putra",
+                "pautra",
+                "ādi"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "children, grandchildren and so on",
+              "confidence": "high"
             },
             {
-              "form": "sarvaṃ",
+              "form": "sarvam",
               "parts": [
-                "sarvaṃ"
+                "sarvam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "all",
+              "confidence": "high"
             }
           ]
         },
@@ -295,14 +388,15 @@
           "easy": "gṛhaṃ bāndhavāḥ sarva-metaddhi jātam",
           "words": [
             {
-              "form": "gṛhaṃ",
+              "form": "gṛham",
               "parts": [
-                "gṛhaṃ"
+                "gṛham"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "a home",
+              "confidence": "high"
             },
             {
               "form": "bāndhavāḥ",
@@ -312,17 +406,43 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before b becomes ṃ",
+              "meaning": "relatives",
+              "confidence": "high"
             },
             {
-              "form": "sarvametaddhi",
+              "form": "sarvam",
               "parts": [
-                "sarvametaddhi"
+                "sarvam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "t + h becomes ddh",
+              "meaning": "indeed",
+              "confidence": "high"
             },
             {
               "form": "jātam",
@@ -332,7 +452,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "has come",
+              "confidence": "high"
             }
           ]
         },
@@ -341,34 +462,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -384,17 +545,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -404,17 +567,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -424,17 +590,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -444,7 +613,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -454,7 +625,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -462,7 +634,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A partner, wealth, children, grandchildren and all the rest, a home and relatives: all this may have come to you. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-3",
@@ -475,14 +649,22 @@
           "easy": "ṣaḍaṅgādi-vedo mukhe śāstra-vidyā",
           "words": [
             {
-              "form": "ṣaḍaṅgādivedo",
+              "form": "ṣaḍaṅgādivedaḥ",
               "parts": [
-                "ṣaḍaṅgādivedo"
+                "ṣaṭ",
+                "aṅga",
+                "ādi",
+                "vedaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "ṭ before a becomes ḍ",
+                "a + ā becomes ā"
+              ],
+              "meaning": "the Vedas with their six limbs and more",
+              "confidence": "high"
             },
             {
               "form": "mukhe",
@@ -492,17 +674,21 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "in the mouth",
+              "confidence": "high"
             },
             {
               "form": "śāstravidyā",
               "parts": [
-                "śāstravidyā"
+                "śāstra",
+                "vidyā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "knowledge of the sciences",
+              "confidence": "high"
             }
           ]
         },
@@ -513,32 +699,41 @@
             {
               "form": "kavitvādi",
               "parts": [
-                "kavitvādi"
+                "kavitva",
+                "ādi"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "poetry and more",
+              "confidence": "high"
             },
             {
-              "form": "gadyaṃ",
+              "form": "gadyam",
               "parts": [
-                "gadyaṃ"
+                "gadyam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "prose",
+              "confidence": "high"
             },
             {
-              "form": "supadyaṃ",
+              "form": "supadyam",
               "parts": [
-                "supadyaṃ"
+                "su",
+                "padyam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before s becomes ṃ",
+              "meaning": "good verse",
+              "confidence": "high"
             },
             {
               "form": "karoti",
@@ -548,7 +743,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "makes",
+              "confidence": "high"
             }
           ]
         },
@@ -557,34 +754,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -600,17 +837,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -620,17 +859,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -640,17 +882,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -660,7 +905,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -670,7 +917,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -678,7 +926,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The Vedas with their six limbs and the knowledge of the sciences may be on your lips. You may write poetry, prose and good verse. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-4",
@@ -698,7 +948,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "in other lands",
+              "confidence": "high"
             },
             {
               "form": "mānyaḥ",
@@ -708,17 +959,20 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "honoured",
+              "confidence": "high"
             },
             {
               "form": "svadeśeṣu",
               "parts": [
-                "svadeśeṣu"
+                "sva",
+                "deśeṣu"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "in one's own land",
+              "confidence": "high"
             },
             {
               "form": "dhanyaḥ",
@@ -728,7 +982,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "fortunate",
+              "confidence": "high"
             }
           ]
         },
@@ -739,22 +994,29 @@
             {
               "form": "sadācāravṛtteṣu",
               "parts": [
-                "sadācāravṛtteṣu"
+                "sat",
+                "ācāra",
+                "vṛtteṣu"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "among those of right conduct",
+              "confidence": "high"
             },
             {
-              "form": "matto",
+              "form": "mattaḥ",
               "parts": [
-                "matto"
+                "mattaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "than I",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -764,17 +1026,32 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
             },
             {
-              "form": "cānyaḥ",
+              "form": "ca",
               "parts": [
-                "cānyaḥ"
+                "ca"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "anyaḥ",
+              "parts": [
+                "anyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "another",
+              "confidence": "high"
             }
           ]
         },
@@ -783,34 +1060,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -826,17 +1143,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -846,17 +1165,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -866,17 +1188,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -886,7 +1211,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -896,7 +1223,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -904,7 +1232,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "\"I am honoured abroad and lucky at home. No one lives more rightly than I do.\" If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-5",
@@ -919,22 +1249,29 @@
             {
               "form": "kṣamāmaṇḍale",
               "parts": [
-                "kṣamāmaṇḍale"
+                "kṣamā",
+                "maṇḍale"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "on the circle of the earth",
+              "confidence": "high"
             },
             {
               "form": "bhūpabhūpālavṛndaiḥ",
               "parts": [
-                "bhūpabhūpālavṛndaiḥ"
+                "bhū",
+                "pa",
+                "bhū",
+                "pāla",
+                "vṛndaiḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "by hosts of kings and emperors",
+              "confidence": "high"
             }
           ]
         },
@@ -950,17 +1287,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "always",
+              "confidence": "high"
             },
             {
-              "form": "sevitaṃ",
+              "form": "sevitam",
               "parts": [
-                "sevitaṃ"
+                "sevitam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "served",
+              "confidence": "high"
             },
             {
               "form": "yasya",
@@ -970,17 +1309,24 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "whose",
+              "confidence": "high"
             },
             {
               "form": "pādāravindam",
               "parts": [
-                "pādāravindam"
+                "pāda",
+                "aravindam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lotus foot",
+              "confidence": "high"
             }
           ]
         },
@@ -989,34 +1335,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -1032,17 +1418,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1052,17 +1440,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1072,17 +1463,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1092,7 +1486,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -1102,7 +1498,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -1110,7 +1507,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Hosts of kings and emperors all over the earth may always serve at your lotus feet. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-6",
@@ -1119,18 +1518,19 @@
       "metre": "bhujangaprayata",
       "lines": [
         {
-          "printed": "yaśo me gataṃ dikṣu dānapratāpāj",
-          "easy": "yaśo me gataṃ dikṣu dāna-pratāpāj",
+          "printed": "yaśo me gataṃ dikṣu dānapratāpājjagadvastu sarvaṃ kare yatprasādāt",
+          "easy": "yaśo me gataṃ dikṣu dāna-pratāpāj-jagad-vastu sarvaṃ kare yat-prasādāt",
           "words": [
             {
-              "form": "yaśo",
+              "form": "yaśaḥ",
               "parts": [
-                "yaśo"
+                "yaśaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "fame",
+              "confidence": "high"
             },
             {
               "form": "me",
@@ -1140,17 +1540,20 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "aḥ before m becomes o",
+              "meaning": "my",
+              "confidence": "high"
             },
             {
-              "form": "gataṃ",
+              "form": "gatam",
               "parts": [
-                "gataṃ"
+                "gatam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "gone",
+              "confidence": "high"
             },
             {
               "form": "dikṣu",
@@ -1160,43 +1563,48 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "m before d becomes ṃ",
+              "meaning": "to all sides",
+              "confidence": "high"
             },
             {
-              "form": "dānapratāpāj",
+              "form": "dānapratāpāt",
               "parts": [
-                "dānapratāpāj"
+                "dāna",
+                "pratāpāt"
               ],
               "at": [
                 4
               ],
-              "confidence": "low"
-            }
-          ]
-        },
-        {
-          "printed": "jagadvastu sarvaṃ kare yatprasādāt",
-          "easy": "jagad-vastu sarvaṃ kare yat-prasādāt",
-          "words": [
+              "meaning": "by the power of giving",
+              "confidence": "high"
+            },
             {
               "form": "jagadvastu",
               "parts": [
-                "jagadvastu"
+                "jagat",
+                "vastu"
               ],
               "at": [
-                0
+                4
               ],
-              "confidence": "low"
+              "inside": [
+                "t before v becomes d"
+              ],
+              "join": "t before j becomes j",
+              "meaning": "thing in the world",
+              "confidence": "high"
             },
             {
-              "form": "sarvaṃ",
+              "form": "sarvam",
               "parts": [
-                "sarvaṃ"
+                "sarvam"
               ],
               "at": [
-                1
+                5
               ],
-              "confidence": "low"
+              "meaning": "every",
+              "confidence": "high"
             },
             {
               "form": "kare",
@@ -1204,19 +1612,26 @@
                 "kare"
               ],
               "at": [
-                2
+                6
               ],
-              "confidence": "low"
+              "join": "m before k becomes ṃ",
+              "meaning": "in the hand",
+              "confidence": "high"
             },
             {
               "form": "yatprasādāt",
               "parts": [
-                "yatprasādāt"
+                "yat",
+                "prasādāt"
               ],
               "at": [
-                3
+                7
               ],
-              "confidence": "low"
+              "meaning": "by its grace",
+              "confidence": "medium",
+              "alternatives": [
+                "\"By whose grace\", that is, by the grace of the guru."
+              ]
             }
           ]
         },
@@ -1225,34 +1640,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -1268,17 +1723,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1288,17 +1745,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1308,17 +1768,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1328,7 +1791,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -1338,7 +1803,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -1346,7 +1812,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "\"My fame has gone to every side by the power of my giving, and by its grace everything in the world is in my hand.\" If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-7",
@@ -1366,7 +1834,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "bhoge",
@@ -1376,7 +1845,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "on pleasure",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -1386,7 +1856,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "yoge",
@@ -1396,7 +1867,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "on yoga",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -1406,7 +1878,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -1416,17 +1889,23 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "or",
+              "confidence": "high"
             },
             {
               "form": "vājirājau",
               "parts": [
-                "vājirājau"
+                "vāji",
+                "rājau"
               ],
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "on fine horses",
+              "confidence": "medium",
+              "alternatives": [
+                "\"On rows of horses\", from rāji, \"row\"."
+              ]
             }
           ]
         },
@@ -1442,27 +1921,43 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "kāntāmukhe",
               "parts": [
-                "kāntāmukhe"
+                "kāntā",
+                "mukhe"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "on a lover's face",
+              "confidence": "high"
             },
             {
-              "form": "naiva",
+              "form": "na",
               "parts": [
-                "naiva"
+                "na"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "at all",
+              "confidence": "high"
             },
             {
               "form": "vitteṣu",
@@ -1472,7 +1967,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "on wealth",
+              "confidence": "high"
             },
             {
               "form": "cittam",
@@ -1482,7 +1978,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             }
           ]
         },
@@ -1491,34 +1988,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -1534,17 +2071,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1554,17 +2093,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1574,17 +2116,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1594,7 +2139,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -1604,7 +2151,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -1612,7 +2160,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The mind may not be set on pleasure, nor on yoga, nor on fine horses, nor on a lover's face, nor on wealth. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-8",
@@ -1632,7 +2182,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "on the forest",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -1642,7 +2193,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -1652,7 +2204,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "or",
+              "confidence": "high"
             },
             {
               "form": "svasya",
@@ -1662,7 +2215,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "one's own",
+              "confidence": "high"
             },
             {
               "form": "gehe",
@@ -1672,7 +2226,8 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "on the home",
+              "confidence": "high"
             },
             {
               "form": "na",
@@ -1682,7 +2237,8 @@
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "kārye",
@@ -1692,7 +2248,8 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "meaning": "on work",
+              "confidence": "high"
             }
           ]
         },
@@ -1708,7 +2265,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "not",
+              "confidence": "high"
             },
             {
               "form": "dehe",
@@ -1718,17 +2276,19 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "on the body",
+              "confidence": "high"
             },
             {
-              "form": "mano",
+              "form": "manaḥ",
               "parts": [
-                "mano"
+                "manaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
               "form": "vartate",
@@ -1738,7 +2298,9 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "join": "aḥ before v becomes o",
+              "meaning": "stays",
+              "confidence": "high"
             },
             {
               "form": "me",
@@ -1748,17 +2310,33 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "meaning": "my",
+              "confidence": "high"
             },
             {
-              "form": "tvanarghye",
+              "form": "tu",
               "parts": [
-                "tvanarghye"
+                "tu"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "anarghye",
+              "parts": [
+                "an",
+                "arghye"
+              ],
+              "at": [
+                5
+              ],
+              "join": "u + a becomes va",
+              "meaning": "on what is priceless",
+              "confidence": "medium",
+              "note": "The scan of the 1912 book is damaged in this word."
             }
           ]
         },
@@ -1767,34 +2345,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -1810,17 +2428,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1830,17 +2450,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1850,17 +2473,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -1870,7 +2496,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -1880,7 +2508,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -1888,7 +2517,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "My mind may not stay on the forest, nor on my own home, nor on work, nor on the body, nor on anything precious. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-9",
@@ -1903,12 +2534,14 @@
             {
               "form": "anarghyāṇi",
               "parts": [
-                "anarghyāṇi"
+                "an",
+                "arghyāṇi"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "priceless",
+              "confidence": "high"
             },
             {
               "form": "ratnāni",
@@ -1918,7 +2551,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "jewels",
+              "confidence": "high"
             },
             {
               "form": "muktāni",
@@ -1928,7 +2562,11 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "enjoyed, or pearls",
+              "confidence": "medium",
+              "alternatives": [
+                "Some copies are said to have bhuktāni, \"enjoyed\"."
+              ]
             },
             {
               "form": "samyak",
@@ -1938,7 +2576,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "well",
+              "confidence": "high"
             }
           ]
         },
@@ -1954,7 +2593,8 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "embraced",
+              "confidence": "high"
             },
             {
               "form": "kāminī",
@@ -1964,7 +2604,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "a loving woman",
+              "confidence": "high"
             },
             {
               "form": "yāminīṣu",
@@ -1974,7 +2615,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "in the nights",
+              "confidence": "high"
             }
           ]
         },
@@ -1983,34 +2625,74 @@
           "easy": "guro-raṅghri-padme manaścenna lagnaṃ",
           "words": [
             {
-              "form": "guroraṅghripadme",
+              "form": "guroḥ",
               "parts": [
-                "guroraṅghripadme"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "manaścenna",
+              "form": "aṅghripadme",
               "parts": [
-                "manaścenna"
+                "aṅghri",
+                "padme"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "to the lotus feet",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
-              "form": "lagnaṃ",
+              "form": "cet",
               "parts": [
-                "lagnaṃ"
+                "cet"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "lagnam",
+              "parts": [
+                "lagnam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         },
@@ -2026,17 +2708,19 @@
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -2046,17 +2730,20 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -2066,17 +2753,20 @@
               "at": [
                 4
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
-              "form": "kiṃ",
+              "form": "kim",
               "parts": [
-                "kiṃ"
+                "kim"
               ],
               "at": [
                 5
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             },
             {
               "form": "tataḥ",
@@ -2086,7 +2776,9 @@
               "at": [
                 6
               ],
-              "confidence": "low"
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
             },
             {
               "form": "kim",
@@ -2096,7 +2788,8 @@
               "at": [
                 7
               ],
-              "confidence": "low"
+              "meaning": "what",
+              "confidence": "high"
             }
           ]
         }
@@ -2104,7 +2797,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Priceless jewels and pearls may have been well enjoyed, and a loving partner embraced at night. If the mind does not hold to the guru's lotus feet, what then? What then? What then? What then?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "guru-ashtakam-10",
@@ -2117,14 +2812,27 @@
           "easy": "guro-raṣṭakaṃ yaḥ paṭhet-puṇya-dehī",
           "words": [
             {
-              "form": "guroraṣṭakaṃ",
+              "form": "guroḥ",
               "parts": [
-                "guroraṣṭakaṃ"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭakam",
+              "parts": [
+                "aṣṭakam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before a becomes r",
+              "meaning": "the eight verses",
+              "confidence": "high"
             },
             {
               "form": "yaḥ",
@@ -2134,17 +2842,32 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
             },
             {
-              "form": "paṭhetpuṇyadehī",
+              "form": "paṭhet",
               "parts": [
-                "paṭhetpuṇyadehī"
+                "paṭhet"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "would recite",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyadehī",
+              "parts": [
+                "puṇya",
+                "dehī"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a person of good life",
+              "confidence": "high"
             }
           ]
         },
@@ -2153,14 +2876,41 @@
           "easy": "yatir-bhūpatir-brahma-cārī ca gehī",
           "words": [
             {
-              "form": "yatirbhūpatirbrahmacārī",
+              "form": "yatiḥ",
               "parts": [
-                "yatirbhūpatirbrahmacārī"
+                "yatiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "a monk",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūpatiḥ",
+              "parts": [
+                "bhū",
+                "patiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before bh becomes r",
+              "meaning": "a king",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmacārī",
+              "parts": [
+                "brahma",
+                "cārī"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "a student",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -2170,7 +2920,8 @@
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "gehī",
@@ -2180,7 +2931,8 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "meaning": "a householder",
+              "confidence": "high"
             }
           ]
         },
@@ -2189,34 +2941,56 @@
           "easy": "labhed-vāñchi-tārthaṃ padaṃ brahma-saṃjñaṃ",
           "words": [
             {
-              "form": "labhedvāñchitārthaṃ",
+              "form": "labhet",
               "parts": [
-                "labhedvāñchitārthaṃ"
+                "labhet"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "would gain",
+              "confidence": "high"
             },
             {
-              "form": "padaṃ",
+              "form": "vāñchitārtham",
               "parts": [
-                "padaṃ"
+                "vāñchita",
+                "artham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "t before v becomes d",
+              "meaning": "the thing wished for",
+              "confidence": "high"
+            },
+            {
+              "form": "padam",
+              "parts": [
+                "padam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "join": "m before p becomes ṃ",
+              "meaning": "the state",
+              "confidence": "high"
             },
             {
-              "form": "brahmasaṃjñaṃ",
+              "form": "brahmasaṃjñam",
               "parts": [
-                "brahmasaṃjñaṃ"
+                "brahma",
+                "saṃjñam"
               ],
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "m before b becomes ṃ",
+              "meaning": "called Brahman",
+              "confidence": "high"
             }
           ]
         },
@@ -2225,24 +2999,39 @@
           "easy": "guro-rukta-vākye mano yasya lagnam",
           "words": [
             {
-              "form": "guroruktavākye",
+              "form": "guroḥ",
               "parts": [
-                "guroruktavākye"
+                "guroḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low"
+              "meaning": "of the guru",
+              "confidence": "high"
             },
             {
-              "form": "mano",
+              "form": "uktavākye",
               "parts": [
-                "mano"
+                "ukta",
+                "vākye"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "on the words spoken",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": [
+                "manaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low"
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
               "form": "yasya",
@@ -2252,7 +3041,9 @@
               "at": [
                 2
               ],
-              "confidence": "low"
+              "join": "aḥ before y becomes o",
+              "meaning": "whose",
+              "confidence": "high"
             },
             {
               "form": "lagnam",
@@ -2262,7 +3053,8 @@
               "at": [
                 3
               ],
-              "confidence": "low"
+              "meaning": "held fast",
+              "confidence": "high"
             }
           ]
         }
@@ -2270,7 +3062,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A person of good life who recites these eight verses on the guru, whether monk, king, student or householder, and whose mind holds to the guru's words, would gain what they wish for, the state that is called Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }
