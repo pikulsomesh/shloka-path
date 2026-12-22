@@ -31,8 +31,8 @@ jobs:
           names = ['पृष्ठम्:गीतगोविन्दम् - जयदेवः.pdf/' + str(i).translate(digits) for i in range(1, 210)]
           names += [p['title'] for p in ask(list='allpages', apprefix='गीतगोविन्दम्', aplimit=100)['query']['allpages']]
           out = []
-          for i in range(0, len(names), 40):
-              for p in ask(prop='revisions', rvprop='ids|timestamp|content', rvslots='main', titles='|'.join(names[i:i + 40]))['query']['pages']:
+          for i in range(0, len(names), 12):
+              for p in ask(prop='revisions', rvprop='ids|timestamp|content', rvslots='main', titles='|'.join(names[i:i + 12]))['query']['pages']:
                   if 'revisions' in p:
                       r = p['revisions'][0]
                       out.append({'title': p['title'], 'rev': r['revid'], 'time': r['timestamp'], 'text': r['slots']['main']['content']})
