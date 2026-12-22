@@ -56,7 +56,7 @@ It has its own window. Opening it again brings that window forward, in browsers 
 ### Printing
 Read and the full reading print as dark text on white, without menus and buttons, and no verse is cut across two pages. The whole Sahasranama with meanings is about 39 A4 pages, and the full reading about 28.
 
-Print or save as PDF, under "More to read", makes a copy of any text or part of it: script, size of the letters, meanings, and full or small (A5) pages. Page numbers and the word "Unreviewed" at the foot of each page need a browser that can draw in the margin, such as Chrome or Edge 131 and later. The note on the first page prints everywhere. The code is in `app/booklet`.
+Download or print makes a copy of any text or part of it: script, size of the letters, meanings, and full or small (A5) pages. The downloaded PDF and e-book are described in [downloads.md](../downloads.md). For the Print button, page numbers and the word "Unreviewed" at the foot of each page need a browser that can draw in the margin, such as Chrome or Edge 131 and later. The note on the first page prints everywhere. The code is in `app/booklet`.
 
 ### Letters
 The app brings its own typefaces, so the marks and the Indian scripts look the same everywhere. A script other than Devanagari is downloaded when it is first chosen. Until then, or if that fails, the computer's own typeface is used.

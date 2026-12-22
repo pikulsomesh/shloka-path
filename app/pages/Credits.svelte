@@ -64,6 +64,27 @@
   word breaks and meanings.
 </p>
 <p>
+  The complete Padma Purāṇa was typed by the volunteers of
+  <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
+  The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
+  the volunteers of <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
+  <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and wrote the English meanings.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
+</p>
+<p>
+  The Lakṣmī Purāṇa and the Odia Bhāgabata, both in Odia, were typed by the volunteers of
+  <a class="within" href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
+  (<a class="within" href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings.
+</p>
+<p>
   The <a class="within" href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>

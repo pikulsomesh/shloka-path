@@ -1,0 +1,49 @@
+{
+  "id": "lakshmi-purana",
+  "title": "Lakṣmī Purāṇa",
+  "about": "Balarāma Dāsa's story of how Lakṣmī was sent away from the temple at Puri, read on Thursdays in Mārgaśīra",
+  "order": 20,
+  "language": "or",
+  "script": "odia",
+  "source": "Odia Wikisource, page ମାଣବସା ଲକ୍ଷ୍ମୀ ପୁରାଣ, revision 57790",
+  "licence": "CC BY-SA 4.0",
+  "edition": "By Balarāma Dāsa, of the late 15th and 16th centuries. This is the wording that volunteers typed at Odia Wikisource. They do not name the printed edition, and other printings differ in places. The six parts and their titles are the app's, not the book's.",
+  "state": "The whole Odia text, with a first English meaning for each couplet. No person has checked the text or the meanings yet.",
+  "gaps": [
+    "The numbers in the source jump back in several places, so the couplets are counted afresh in each part.",
+    "The English meanings were drafted by an AI. No reader of Odia has checked them."
+  ],
+  "divisionName": "Part",
+  "divisions": [
+    {
+      "id": "1",
+      "title": "Lakṣmī Purāṇa",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "The vow of Lakshmi"
+        },
+        {
+          "id": "2",
+          "title": "In Shriya's house"
+        },
+        {
+          "id": "3",
+          "title": "Lakshmi is sent away"
+        },
+        {
+          "id": "4",
+          "title": "The two brothers go hungry"
+        },
+        {
+          "id": "5",
+          "title": "A meal at Lakshmi's house"
+        },
+        {
+          "id": "6",
+          "title": "Lakshmi returns to the temple"
+        }
+      ]
+    }
+  ]
+}

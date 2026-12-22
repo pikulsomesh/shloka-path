@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "downloads",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Download any book", "about": "Save it as a PDF or an e-book, in your script, all of it or one part.", "href": "#/download" }
+      ]
+    },
+    {
       "id": "app-in-hindi-and-odia",
       "date": "2026-12-22",
       "notes": [
