@@ -1,6 +1,6 @@
 # Chanting clips
 
-There are 8,291 clips of printed lines (664 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama and Trishati, the Shiva Sahasranama, the Soundarya Lahari, the whole Bhagavad Gita, the whole Devi Mahatmya, chapter 40 of the Padma Purana's last book, the Venkatesha hymns, the daily prayers, ten lists of names and about 80 other hymns. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
+There are 8,291 clips of printed lines (664 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama and Trishati, the Shiva Sahasranama, the Soundarya Lahari, the whole Bhagavad Gita, the whole Devi Mahatmya, chapter 40 of the Padma Purana's last book, the Venkatesha hymns, the daily prayers, ten lists of names and about 80 other hymns. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**.
 
 ## Where they are
 
