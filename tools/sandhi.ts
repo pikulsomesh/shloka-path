@@ -60,6 +60,9 @@ const IRREGULAR = [
   ['mahāduḥkhabhīruḥ', 'papāta', 'mahāduḥkhabhīrupapāta', 'ḥ is missing before p, as the copies print it (irregular)'],
   ['nakhān', 'śūleśvarī', 'nakhāñchūleśvarī', 'n + ś becomes ñch'],
   ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
+  // Printed with n unchanged before l, which is allowed.
+  ['devāsuragaṇān', 'lokān', 'devāsuragaṇānlokān', null],
+  ['bhavān', 'lokatātaḥ', 'bhavānlokatātaḥ', null],
   // The edition writes n before st as it is written before t.
   ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
 ] as const
@@ -107,7 +110,7 @@ const APART: Record<string, '' | 'a' | 'o'> = {
   'ca anantā': '',
 }
 /** Words whose ḥ stands for an older r, which returns before a soft sound. The second kind are only whole words. */
-const HIDDEN_R = /punaḥ$/
+const HIDDEN_R = /(punaḥ|jaganmātaḥ)$/
 const HIDDEN_R_WORDS = new Set(['prātaḥ', 'mātaḥ', 'bhrātaḥ'])
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))

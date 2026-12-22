@@ -21,6 +21,7 @@ test('the Library holds every book, and leads straight to each way of using one'
   await page.goto('./#/today')
   await menu(page, 'Library').click()
   await expect(title(page)).toHaveText('Library')
+  await expect(row(page, 'Viṣṇu Sahasranāma')).toBeVisible()
   const all = await shelf(page, 'Books').getByRole('listitem').count()
   await expect(page.getByRole('status').filter({ hasText: 'books' })).toHaveText(`${all} books`)
   await expect(row(page, 'Viṣṇu Sahasranāma')).toContainText('A good first one')

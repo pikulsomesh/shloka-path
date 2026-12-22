@@ -24,9 +24,9 @@ test('a chapter that is not there says so', async ({ page }) => {
   await expect(page.getByText('This chapter is not in the book.')).toBeVisible()
 })
 
-test('the long books stand on the shelf, and a part can be kept for reading without a connection', async ({ page }) => {
-  await page.goto('#/read')
-  await page.getByRole('list', { name: 'Long books' }).getByRole('link', { name: 'Padma Purāṇa' }).click()
+test('the long books stand in the Library, and a part can be kept for reading without a connection', async ({ page }) => {
+  await page.goto('#/library')
+  await page.getByRole('list', { name: 'Books' }).getByRole('link', { name: 'Padma Purāṇa', exact: true }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Padma Purāṇa')
   await page.waitForFunction(() => navigator.serviceWorker.controller)
   await page.locator('summary', { hasText: 'Brahma Khaṇḍa' }).click()

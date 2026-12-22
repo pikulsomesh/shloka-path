@@ -9,7 +9,6 @@ import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/cu
 import { MESSAGES } from '../app/coach/messages.ts'
 import { lessons as lettersLessons } from '../app/learn-script/lessons.ts'
 import { sentencesOf, withoutLastNumber, withoutNumbers } from '../app/books/notes.ts'
-import type { BookInfo } from '../content/books.types.ts'
 import { courses } from '../app/learn-script/scripts.ts'
 import { scripts } from '../app/lib/scripts.ts'
 import { languages as meaningLanguages } from '../app/meanings/languages.ts'

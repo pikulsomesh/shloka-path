@@ -86,8 +86,8 @@ test.for(nameVerses)('$id: the printed lines match the open data, or say how the
 })
 
 test.for(verses)('$id: the metre is right, or the reason is given', ({ metre, metreNote, lines: printed }) => {
-  // Beats are measured on the whole verse, syllables line by line.
-  const fits = TIMED_METRES.has(metre) ? identifyMetre(printed.map((line) => line.printed))?.id === metre : printed.every((line) => fitsMetre(countSyllables(line.printed), metre))
+  // Beats are measured on the whole verse, syllables line by line. Each song has a beat of its own, which songs.test.ts counts.
+  const fits = TIMED_METRES.has(metre) && metre !== 'song' ? identifyMetre(printed.map((line) => line.printed))?.id === metre : printed.every((line) => fitsMetre(countSyllables(line.printed), metre))
   if (metreNote) expect(fits, 'has a metreNote that it does not need').toBe(false)
   else expect(printed.map((line) => countSyllables(line.printed)), metre).toSatisfy(() => fits)
 })
