@@ -36,7 +36,7 @@ export function readDraft(text: string): Map<string, Draft> {
 }
 
 /** Other forms that a word can have in the line, beside the one in the draft. */
-const FORMS: Record<string, string[]> = { saḥ: ['sa'], eṣaḥ: ['eṣa'], sa: ['saḥ'], eṣa: ['eṣaḥ'], punaḥ: ['punar'], antaḥ: ['antar'], prātaḥ: ['prātar'], muhuḥ: ['muhur'], ahaḥ: ['ahar'], svaḥ: ['svar'] }
+const FORMS: Record<string, string[]> = { saḥ: ['sa'], eṣaḥ: ['eṣa'], sa: ['saḥ'], eṣa: ['eṣaḥ'], punaḥ: ['punar'], antaḥ: ['antar'], prātaḥ: ['prātar'], muhuḥ: ['muhur'], ahaḥ: ['ahar'], svaḥ: ['svar'], vai: ['vā'], tasmai: ['tasmā'], yasmai: ['yasmā'] }
 
 /** The hyphens for a stretch of the line and its words, or nothing when they do not fit. */
 function divideStretch(printed: string, words: string[][]): string | undefined {
