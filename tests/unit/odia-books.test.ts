@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { BookInfo } from '../../content/books.types.ts'
 import { readChapter } from '../../tools/books/format.ts'
-import { couplets, ending, pages, rows, settle, skandha, withMeanings, write } from '../../tools/books/odia-wikisource.ts'
+import { couplets, ending, pages, rows, settle, skandha, withMeanings, withNumberedMeanings, write } from '../../tools/books/odia-wikisource.ts'
 
 const letters = (text: string) => text.replace(/[^\u0b00-\u0b65\u0b70-\u0b7f]/g, '')
 const book = (id: string): BookInfo => JSON.parse(readFileSync(`content/books/${id}/book.json`, 'utf8'))
@@ -21,6 +21,13 @@ describe('the two Odia books', () => {
     expect(settle([1, 2, 33, 4, 5, undefined, 7, 9, 10, 11, 11, 12], report)).toEqual(['1', '2', '3', '4', '5', '6', '7', '9', '10', '11', '11a', '12'])
     expect(report.slips).toHaveLength(1)
     expect(report.jumps).toHaveLength(2)
+  })
+
+  it('places a meaning under a couplet without a number, and stops when one is missing or has no couplet', () => {
+    const blocks = [{ number: '1', lines: ['a'] }, { lines: ['b'] }, { lines: ['c'] }, { number: '2', lines: ['d'] }, { lines: ['end'] }]
+    expect(withNumberedMeanings(blocks, '1 A\n1+2 C\n2 D', 'x').map((block) => block.meaning)).toEqual(['A', undefined, 'C', 'D', undefined])
+    expect(() => withNumberedMeanings(blocks, '1 A', 'x')).toThrow('no meaning for 2;')
+    expect(() => withNumberedMeanings(blocks, '1 A\n2 D\n2+2 E', 'x')).toThrow('no couplet for 2+2')
   })
 
   it('has every letter of the source, in order', () => {
