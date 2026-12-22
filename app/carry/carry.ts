@@ -1,13 +1,13 @@
 import { CHANGED } from '../lib/local'
 import type { ProgressStore } from '../progress/store'
 import { readBrowser, writeBrowser } from './browser'
-import { isSingle, reconcile, storedEntries, type Agreed } from './reconcile'
+import { isSingle, LISTENING, reconcile, storedEntries, type Agreed } from './reconcile'
 
 const KEY = 'shloka-path-carried'
 const SOON = 1_000
 /** Reading and listening move the place all the time, so it is sent only now and then. */
 const NOW_AND_THEN = 10_000
-const moving = (name: string) => name === 'readingPlace' || name === 'ekadashiPlace' || name === 'listeningPlaces'
+const moving = (name: string) => name === 'readingPlace' || name === 'ekadashiPlace' || name.startsWith(LISTENING)
 
 function readAgreed(): Record<string, Agreed> {
   try {
@@ -70,5 +70,8 @@ export function startCarrying(store: ProgressStore): void {
     if (document.visibilityState === 'hidden') void run(true)
   })
   store.subscribe(() => void run(false))
-  void run(true)
+  // Read may already have saved the verse it opened on. Sent at once, it would replace a place reached on another
+  // device before the learner was offered it. Where the last visit ended was sent when that page was hidden.
+  void run(false)
+  later = setTimeout(() => void run(true), NOW_AND_THEN)
 }

@@ -28,6 +28,7 @@ test('one verse leads into the next, and a try goes straight on to the next pair
 
 test('a blank gives its first syllable, then the word', async ({ page }) => {
   await page.goto('./#/what-next/vsn-names-1')
+  await expect(blanks(page).first()).toBeVisible()
   const all = await blanks(page).count()
   await blanks(page).first().click()
   await expect(blanks(page).first()).toHaveText('pū')

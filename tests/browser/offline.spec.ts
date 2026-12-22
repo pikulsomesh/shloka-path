@@ -104,7 +104,8 @@ test('every file of the build is saved, apart from those left out on purpose', a
     const requests = await (await caches.open(name)).keys()
     return requests.map((request) => new URL(request.url).pathname.replace('/shloka-path/', ''))
   })
-  expect(kept.sort()).toEqual(built.sort())
+  // The page is there twice: as index.html, and under the address of the site.
+  expect(kept.sort()).toEqual(['', ...built].sort())
 })
 
 test('a first visit downloads each file once', async ({ page, site }) => {
@@ -160,6 +161,20 @@ test('a new release replaces the old copy and keeps progress and audio', async (
     }),
   ])
   expect(kept).toEqual(['kept', 'kept', 'kept'])
+})
+
+test('no visit hangs while a new release takes over', async ({ page, site }) => {
+  test.slow()
+  await page.goto(site.url)
+  await saved(page)
+  retitle(site, 'Second release')
+  site.release()
+  // Chrome stops the old worker a second or two after the new one is saved, so some of these visits fall in between.
+  for (let visit = 0; visit < 12 && !(await page.title()).endsWith('Second release'); visit++) {
+    await page.waitForTimeout(1_500)
+    await page.reload({ timeout: 10_000 })
+  }
+  await expect(page).toHaveTitle(/Second release$/)
 })
 
 test('a page left open through an update can still load its own files', async ({ page, context, site }) => {

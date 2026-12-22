@@ -19,7 +19,7 @@ The old-fashioned English, the translator's spellings and the scripture referenc
 
 ## Short meanings we replaced
 
-Six of the book's short meanings do not fit the Sanskrit word, or have a spelling slip: names 64, 398, 436, 443, 844 and 898. The app shows our own words there. The book's words and the reasons are in [`content/sources/vsn-name-meaning-edits.json`](../content/sources/vsn-name-meaning-edits.json). They are unreviewed.
+Ten of the book's short meanings do not fit the Sanskrit word, are easily misread, or have a spelling slip: names 64, 121, 139, 398, 436, 443, 607, 844, 882 and 898. The app shows our own words there. The book's words and the reasons are in [`content/sources/vsn-name-meaning-edits.json`](../content/sources/vsn-name-meaning-edits.json). They are unreviewed.
 
 ## Left out of the commentary
 
