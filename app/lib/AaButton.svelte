@@ -1,6 +1,7 @@
 <script lang="ts">
   import { languages, type Language } from '../meanings/languages'
   import { hasLabels } from './language.svelte'
+  import ShareLink from '../share/ShareLink.svelte'
   import LanguageLetters from './LanguageLetters.svelte'
   import { chooseLanguage, chooseScript, settings } from './settings.svelte'
 
@@ -44,6 +45,7 @@
     <div class="body">
       <LanguageLetters language={settings.meanings} script={settings.script} onlanguage={chooseLanguage} onscript={chooseScript} {letters} />
       {#if settings.meanings !== 'en' && !hasLabels(settings.meanings)}<p>The meanings are in this language. Menus and buttons are in English.</p>{/if}
+      <p class="share"><ShareLink label="Share the app" name="Shloka Path" hash="#/today" plain /></p>
       <button type="button" class="filled" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Done</button>
     </div>
   </dialog>
@@ -56,6 +58,7 @@
   dialog::backdrop { background: rgb(24 14 8 / 0.2); }
   .body { padding: 1rem 1.25rem 1.25rem; }
   p { color: var(--muted); }
+  .share { margin: 0; }
   .filled { display: block; width: 100%; margin-top: 0.75rem; }
   @media (max-width: 29.99rem) {
     dialog { inset-inline: 0.5rem; }

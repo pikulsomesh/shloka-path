@@ -1,6 +1,5 @@
-import { tick } from 'svelte'
 import { familyOf } from '../lib/script-fonts'
-import { settings } from '../lib/settings.svelte'
+import type { Preset } from '../lib/preset'
 import { languages } from '../meanings/languages'
 import type { Share } from './subject'
 
@@ -29,9 +28,10 @@ interface Row {
 }
 
 /** Resolves the app's own colours and typefaces, by day, whatever the learner's theme is. */
-function readLook() {
+function readLook(reader: Required<Preset>) {
   const probe = document.createElement('span')
   probe.style.colorScheme = 'light'
+  probe.dataset.script = reader.script
   document.body.append(probe)
   const colour = (name: string) => {
     probe.style.color = `var(--${name})`
@@ -41,7 +41,7 @@ function readLook() {
     probe.style.fontFamily = `${first ? `'${first}', ` : ''}var(--${name})`
     return getComputedStyle(probe).fontFamily
   }
-  const { script } = languages[settings.meanings]
+  const { script } = languages[reader.language]
   const look = {
     paper: colour('paper'), ink: colour('ink'), muted: colour('muted'), accent: colour('accent'),
     line: colour('line'), mark: colour('mark'), panel: colour('panel'), panelEnd: colour('panel-end'),
@@ -68,10 +68,9 @@ function wrap(context: CanvasRenderingContext2D, text: string, room: number, atH
   return row.trim() ? [...rows, row.trimEnd()] : rows
 }
 
-/** Draws the verse on a canvas, on this device. It is as tall as the text needs, and at least square. */
-export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Promise<void> {
-  await tick() // The page takes on a newly chosen script, and its typeface, a moment after this is called.
-  const look = readLook()
+/** Draws the verse on a canvas, on this device, for a reader of this language and script. It is as tall as the text needs, and at least square. */
+export async function drawPicture(canvas: HTMLCanvasElement, share: Share, reader: Required<Preset>): Promise<void> {
+  const look = readLook(reader)
   const sanskrit = [share.speaker, ...share.lines.flat(), share.parts, ...share.words.map(({ word }) => word)].join(' ')
   const meanings = [share.meaning, ...share.words.map(({ meaning }) => meaning)].join(' ')
   // A canvas does not wait for typefaces by itself. If one cannot be loaded, the device's own is used.
@@ -138,7 +137,7 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   add(`Licence: ${share.licence}`, small)
   y += 12
   add('Shloka Path', { size: 34, leading: 1.4, colour: look.accent, family: look.roman, weight: 700 })
-  add(share.link.replace('https://', '').split('#')[0]!, small)
+  add(share.link.replace('https://', '').split('?')[0]!, small)
   y += EDGE - 24
 
   const height = Math.ceil(Math.max(y, WIDTH))

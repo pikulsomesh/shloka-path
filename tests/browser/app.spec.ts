@@ -201,6 +201,7 @@ test('the script changes in one place wherever a verse is shown', async ({ page 
     ['read/text/vsn', 'देवनागरी', /[\u0900-\u097f]/], ['listen/now', 'ಕನ್ನಡ', /[\u0c80-\u0cff]/], ['ekadashi/read', 'తెలుగు', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'தமிழ்', /[\u0b80-\u0bff]/],
   ] as const) {
     await page.goto(`./#/${name}`)
+    await page.reload() // Or the button of the page before is still there.
     await pick(page, page.locator('body'), { letters: script })
     await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(looks)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)

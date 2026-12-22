@@ -1,5 +1,5 @@
 import { beforeEach, expect, test } from 'vitest'
-import { chooseLanguage, chooseScript, openWith, readSettings, settings } from '../../app/lib/settings.svelte'
+import { chooseLanguage, chooseScript, readSettings, settings } from '../../app/lib/settings.svelte'
 
 beforeEach(() => { Object.assign(settings, readSettings(null)) })
 const now = () => [settings.script, settings.meanings, settings.menus]
@@ -51,13 +51,6 @@ test('the script goes with the language until the reader chooses another', () =>
   chooseScript('devanagari')
   chooseLanguage('ta')
   expect(settings.script).toBe('tamil')
-})
-
-test('a link sets language and letters as given, and neither brings the other', () => {
-  openWith({ language: 'en', script: 'odia' })
-  expect(now()).toEqual(['odia', 'en', 'on'])
-  openWith({ language: 'hi', script: 'roman' })
-  expect(now()).toEqual(['roman', 'hi', 'on'])
 })
 
 test('letters chosen before the script followed the language stay', () => {

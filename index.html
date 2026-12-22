@@ -35,11 +35,12 @@
         const { theme } = JSON.parse(localStorage.getItem('shloka-path-settings')) ?? {}
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
       } catch {}
-      // Somebody who has been here before has the app on the device, where it opens at once.
+      // Somebody who has been here before has the app on the device, where it opens at once. A link that sets the language
+      // shows no English welcome first.
       try {
         if (localStorage.length === 0) {
           document.querySelector('.arriving').hidden = false
-          document.querySelector('.welcome').hidden = !/^(#\/?(today)?)?$/.test(location.hash)
+          document.querySelector('.welcome').hidden = !/^(#\/?(today)?)?$/.test(location.hash) || /[?&](language|script)=/.test(location.search)
         }
       } catch {}
     </script>

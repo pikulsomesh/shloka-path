@@ -1,7 +1,7 @@
 <script lang="ts">
   import { t } from '../lib/labels'
   import { hasLabels } from '../lib/language.svelte'
-  import { chooseLanguage, settings } from '../lib/settings.svelte'
+  import { chooseLanguage, chooseMenus, settings } from '../lib/settings.svelte'
   import { languages, type Language } from './languages'
   import { loadFailed } from './translations.svelte'
 
@@ -21,7 +21,7 @@
   </select>
   {#if both}
     <label class="tick">
-      <input type="checkbox" bind:checked={() => settings.menus === 'on', (on) => (settings.menus = on ? 'on' : 'off')} />
+      <input type="checkbox" bind:checked={() => settings.menus === 'on', (on) => chooseMenus(on ? 'on' : 'off')} />
       Menus and buttons too
     </label>
   {/if}

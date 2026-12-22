@@ -4,7 +4,7 @@
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
   import { scripts, toScript } from '../lib/scripts'
-  import { settings, showIn } from '../lib/settings.svelte'
+  import { chooseScript, settings, showIn } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
   import { lessons, type Lesson } from './lessons'
   import { kindOf, romanOf, wordsFor } from './letters'
@@ -57,7 +57,7 @@
     <a class="filled" href="#/learn-script/{course}/{next.id}">Next: Lesson {number + 1}</a>
   {:else}
     <p>That was the last lesson. Less common joined letters are left, and most of them show their parts.</p>
-    <a class="filled" href="#/read/text/vsn" onclick={() => (settings.script = course)}>Read the verses in {t(scripts[course].name)}</a>
+    <a class="filled" href="#/read/text/vsn" onclick={() => chooseScript(course)}>Read the verses in {t(scripts[course].name)}</a>
   {/if}
 </Round>
 

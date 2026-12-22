@@ -1,5 +1,6 @@
 <script lang="ts">
   import { gear } from '../lib/icons'
+  import ShareLink from '../share/ShareLink.svelte'
 
   let { page }: { page: string } = $props()
 
@@ -14,6 +15,7 @@
 <!-- On every page that has the menu. App.svelte adds the room for a menu along the bottom. -->
 <footer class="site">
   <nav aria-label="About this app">
+    <ShareLink plain label="Share the app" name="Shloka Path" hash="#/today" />
     {#each links as link (link.page)}
       <a href="#/{link.page}" aria-current={page === link.page ? 'page' : undefined}>{link.label}</a>
     {/each}

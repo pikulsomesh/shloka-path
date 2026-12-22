@@ -5,6 +5,7 @@
   import { arrow } from '../lib/keys'
   import { bars } from '../lib/plugins'
   import { settings } from '../lib/settings.svelte'
+  import ShareLink from '../share/ShareLink.svelte'
   import { howManyFit } from './fit'
   import PageChoice from './PageChoice.svelte'
   import { direction } from './swipe'
@@ -149,7 +150,7 @@
       </div>
       <span class="tools">
         <AaButton {letters} />
-        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}{/snippet}</DisplayButton>
+        <DisplayButton {sanskrit}>{#snippet page()}<PageChoice />{@render choices?.()}<ShareLink label="Share this page" name={title} />{/snippet}</DisplayButton>
       </span>
     </div>
     {@render notice?.()}

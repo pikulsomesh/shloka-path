@@ -8,6 +8,7 @@
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
+  import ShareLink from '../share/ShareLink.svelte'
   import { chapterName } from './names'
   import { placeIn } from './place'
   import type { BookIndex, IndexedChapter } from './types'
@@ -79,6 +80,7 @@
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
     <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
+    <ShareLink label="Share this book" name={sayName(book.title)} hash="#/book/{book.id}{book.division ? `/${book.division}` : ''}" />
   </p>
   <p class="quiet">{#if book.chapters > 1}{count(book.chapters)},{' '}{/if}{verses.toLocaleString('en')} verses. {index.state ? sayAbout(index.state) : (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise.' : `The ${t(textLanguages[book.language])} text only: word breaks and meanings are still to come, except where a chapter says otherwise.`)}</p>
 
