@@ -13,6 +13,7 @@
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
   import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
+  import { turnText } from './sound'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
   let { rest }: { rest: string[] } = $props()
@@ -95,7 +96,7 @@
         {:else if player.state === 'playing' && player.loading}
           Loading the sound…
         {:else if player.active && player.cue?.kind === 'turn'}
-          Your turn. {player.cue.times === 2 ? 'Say it twice.' : 'Say it aloud.'}
+          {turnText(player.cue)}
         {/if}
       </p>
       <Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} />
