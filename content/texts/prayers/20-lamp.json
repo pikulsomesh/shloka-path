@@ -1,0 +1,364 @@
+{
+  "section": "lamp",
+  "title": "Lighting the lamp",
+  "verses": [
+    {
+      "id": "prayers-3",
+      "section": "lamp",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śubhaṃ karoti kalyāṇamārogyaṃ dhanasaṃpadā",
+          "easy": "śubhaṃ karoti kalyāṇa-mārogyaṃ dhana-saṃpadā",
+          "words": [
+            {
+              "form": "śubham",
+              "parts": [
+                "śubham"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "good",
+              "confidence": "high"
+            },
+            {
+              "form": "karoti",
+              "parts": [
+                "karoti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "makes",
+              "confidence": "high"
+            },
+            {
+              "form": "kalyāṇam",
+              "parts": [
+                "kalyāṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "well-being",
+              "confidence": "high"
+            },
+            {
+              "form": "ārogyam",
+              "parts": [
+                "ārogyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "health",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanasaṃpadā",
+              "parts": [
+                "dhana",
+                "saṃpadā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "wealth in plenty",
+              "confidence": "medium",
+              "note": "The ending is unusual. It is read here as one more thing that the lamp brings.",
+              "alternatives": [
+                "As a regular form it would mean \"together with plenty of wealth\"."
+              ]
+            }
+          ]
+        },
+        {
+          "printed": "śatrubuddhivināśāya dīpajyotirnamo’stu te",
+          "easy": "śatru-buddhi-vināśāya dīpa-jyotir-namo’stu te",
+          "words": [
+            {
+              "form": "śatrubuddhivināśāya",
+              "parts": [
+                "śatru",
+                "buddhi",
+                "vināśāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for the ending of thoughts of enmity",
+              "confidence": "medium",
+              "note": "Literally \"for the destruction of enemy-thought\". It can be our own thoughts of enmity, or the ill will of others."
+            },
+            {
+              "form": "dīpajyotiḥ",
+              "parts": [
+                "dīpa",
+                "jyotiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O light of the lamp",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "śatrubuddhivināśāya dīpakāya namo’stu te",
+              "source": "brah.ma",
+              "note": "\"A bow to you, the lamp.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It brings good, well-being, health and wealth. Light of the lamp, I bow to you, so that thoughts of enmity may end.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "prayers-4",
+      "section": "lamp",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dīpajyotiḥ paraṃ brahma dīpajyotirjanārdanaḥ",
+          "easy": "dīpa-jyotiḥ paraṃ brahma dīpa-jyotir-janār-danaḥ",
+          "words": [
+            {
+              "form": "dīpajyotiḥ",
+              "parts": [
+                "dīpa",
+                "jyotiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the light of the lamp",
+              "confidence": "high"
+            },
+            {
+              "form": "param",
+              "parts": [
+                "param"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "brahma",
+              "parts": [
+                "brahma"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "Brahman",
+              "confidence": "high"
+            },
+            {
+              "form": "dīpajyotiḥ",
+              "parts": [
+                "dīpa",
+                "jyotiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the light of the lamp",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdanaḥ",
+              "parts": [
+                "jana",
+                "ardanaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "ḥ before j becomes r",
+              "meaning": "Janārdana, a name of Viṣṇu",
+              "confidence": "medium",
+              "note": "The second part comes from a root meaning \"to stir\" or \"to ask\". The commentaries on this name explain it in more than one way."
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dīpo jyotiḥ paraṃ brahma dīpo jyotirjanārdanaḥ",
+              "source": "A copy in vishvAsa/puranam_vaishnavam",
+              "note": "\"The lamp is light, the highest Brahman. The lamp is light, Janārdana.\""
+            },
+            {
+              "reading": "dīpajyotiḥ parabrahma dīpajyotirjanārdanaḥ",
+              "source": "shlokam.org",
+              "note": "The same sense, with \"highest Brahman\" as one word."
+            }
+          ]
+        },
+        {
+          "printed": "dīpo haratu me pāpaṃ dīpajyotirnamo’stu te",
+          "easy": "dīpo haratu me pāpaṃ dīpa-jyotir-namo’stu te",
+          "words": [
+            {
+              "form": "dīpaḥ",
+              "parts": [
+                "dīpaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the lamp",
+              "confidence": "high"
+            },
+            {
+              "form": "haratu",
+              "parts": [
+                "haratu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "may it take away",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "wrongdoing",
+              "confidence": "high"
+            },
+            {
+              "form": "dīpajyotiḥ",
+              "parts": [
+                "dīpa",
+                "jyotiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "O light of the lamp",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "astu",
+              "parts": [
+                "astu"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "let there be",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": [
+                "te"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "dīpo haratu me pāpaṃ sandhyādīpa namo’stu te",
+              "source": "A copy in vishvAsa/puranam_vaishnavam",
+              "note": "\"Evening lamp, I bow to you.\""
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The light of the lamp is the highest Brahman. The light of the lamp is Janārdana. May the lamp take away my wrongdoing. Light of the lamp, I bow to you.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

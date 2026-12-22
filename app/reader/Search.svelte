@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { nameOf, texts, verseTitle } from '../lib/text'
+  import { findVerse, nameOf, texts, verseTitle } from '../lib/text'
   import { buildIndex, type SearchIndex } from './search'
 
   let saved: SearchIndex | undefined
@@ -11,7 +11,8 @@
         text.sections.flatMap((section) =>
           section.verses.map((verse) => ({
             id: verse.id,
-            title: section.id === 'names' || !verse.number ? verseTitle(verse, section) : `${section.title}, verse ${verse.number}`,
+            text: text.id,
+            title: [text.title, section.id !== 'names' && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
             number: verse.number,
             meaning: verse.meaning,
             lines: verse.lines.map((line) => ({
@@ -22,15 +23,25 @@
         ),
       ),
     ))
+
+  /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
+  const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
 </script>
 
 <script lang="ts">
   import { settings, show } from '../lib/settings.svelte'
   import { search, type Hit } from './search'
 
+  interface Props {
+    label?: string
+    /** Where a result leads. Without it, to its place in Read. */
+    address?: (hit: Hit) => string
+  }
+  let { label = 'Find a verse, name or meaning', address = inRead }: Props = $props()
+
   let query = $state('')
   const typed = $derived(query.trim())
-  const found = $derived(typed ? search(everything(), typed) : { hits: [], total: 0 })
+  const found = $derived(typed ? search(everything(), typed, 40, reading()) : { hits: [], total: 0 })
 
   const message = $derived.by(() => {
     if (!typed) return ''
@@ -39,7 +50,9 @@
     return typed.length < 2 ? 'Type at least two letters, or a number.' : 'Nothing found. Try the start of the word, or an English word from its meaning.'
   })
 
-  const address = (hit: Hit) => `#/read/${hit.verse}${hit.kind === 'name' ? `/${hit.name}` : ''}`
+  function inRead(hit: Hit): string {
+    return `#/read/${hit.verse}${hit.kind === 'name' ? `/${hit.name}` : ''}`
+  }
 
   /** Closes the list, and goes to the verse even when it is already the page's address. */
   function open(hit: Hit) {
@@ -65,7 +78,7 @@
 
 <search data-script={settings.script}>
   <form onsubmit={submit}>
-    <label for="find">Find a verse, name or meaning</label>
+    <label for="find">{label}</label>
     <input
       id="find"
       type="search"
@@ -113,8 +126,7 @@
   ul { list-style: none; margin: 0.5rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
-  .sanskrit { font: 1.35rem/1.5 var(--verse); overflow-wrap: anywhere; }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
+  .sanskrit { font: 1.35rem/1.5 var(--script); overflow-wrap: anywhere; }
   .place { font-size: 0.9rem; }
   @media (hover: hover) {
     a:hover { background: var(--accent-wash); }

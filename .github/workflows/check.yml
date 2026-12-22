@@ -11,9 +11,9 @@ concurrency:
   group: check-${{ github.ref }}
   cancel-in-progress: true
 
+# The parts run side by side, because one after another they take longer than half an hour.
 jobs:
-  check:
-    name: check
+  code:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -25,14 +25,45 @@ jobs:
       - run: npm ci
       - run: npm run check:types
       - run: npm test
-      - run: npm run build
-      - run: npx playwright install --with-deps chromium webkit
-      - run: npm run test:browser
+      - run: npx playwright install --with-deps chromium
       # The Firebase emulator needs Java 21 or newer, which GitHub's machines already have.
       - run: JAVA_HOME="$JAVA_HOME_21_X64" PATH="$JAVA_HOME_21_X64/bin:$PATH" npm run test:sync
+
+  browser:
+    name: browser (${{ matrix.device }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [phone, laptop, iphone] # Every project in playwright.config.ts
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:browser -- --project ${{ matrix.device }}
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: browser-test-report
+          name: browser-test-report-${{ matrix.device }}
           path: playwright-report/
           retention-days: 7
+
+  # The one result that a pull request must have. It passes only when every part above has passed. "always" matters:
+  # without it this job would be skipped after a failure, and GitHub counts a skipped check as passed.
+  check:
+    name: check
+    if: always()
+    needs: [code, browser]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: test "$CODE" = success && test "$BROWSER" = success
+        env:
+          CODE: ${{ needs.code.result }}
+          BROWSER: ${{ needs.browser.result }}

@@ -1,15 +1,17 @@
-// Makes the app work without a connection. tools/build-sw.mjs fills in the two values below.
+// Makes the app work without a connection. tools/build-sw.mjs fills in the three values below.
 // The rules it keeps are explained in docs/offline.md.
 const VERSION = '__VERSION__'
 const FILES = __FILES__ // path: SHA-256
+const CHOSEN = __CHOSEN__ // the same, for fonts and translations, which are saved when they are first used
 const PREFIX = 'shloka-path-app-'
 const CACHE = PREFIX + VERSION
 const AUDIO = 'shloka-path-audio'
+const CHOSEN_CACHE = 'shloka-path-fonts' // Translations came later, and a new name would lose the fonts people have.
 const ROOT = self.registration.scope
 const INDEX = ROOT + 'index.html'
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(saveRelease().then(() => self.skipWaiting()))
+  event.waitUntil(saveRelease().then(renewChosen).then(() => self.skipWaiting()))
 })
 
 self.addEventListener('activate', (event) => {
@@ -22,6 +24,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || !address.startsWith(ROOT)) return
   if (address.startsWith(ROOT + 'audio/')) event.respondWith(openAudio(request))
   else if (request.mode === 'navigate' && (address === ROOT || address === INDEX)) event.respondWith(openApp(request))
+  else if (CHOSEN[address.slice(ROOT.length)]) event.respondWith(openChosen(request, address.slice(ROOT.length)))
   else event.respondWith(openFile(request))
 })
 
@@ -117,6 +120,37 @@ async function openFile(request) {
   const file = own ?? (await caches.match(request, { ignoreVary: true })) ?? (await fetch(request))
   // A strict page refuses to start a worker without this. Other pages ignore it.
   return request.destination === 'worker' ? withHeaders(file, EMBEDDER) : file
+}
+
+/** The name of such a file without the part that changes with its contents. */
+const plainName = (path) => path.replace(/-.{8}\.(woff2|json)$/, '')
+
+async function openChosen(request, path) {
+  try {
+    const cache = await caches.open(CHOSEN_CACHE)
+    await saveChosen(cache, path)
+    return await cache.match(ROOT + path)
+  } catch {
+    return fetch(request)
+  }
+}
+
+/** Saves a file whole, then removes older versions of it. */
+async function saveChosen(cache, path) {
+  if (await cache.match(ROOT + path)) return
+  await saveFile(cache, [], path, CHOSEN[path])
+  for (const { url } of await cache.keys()) {
+    if (url !== ROOT + path && plainName(url) === plainName(ROOT + path)) await cache.delete(url)
+  }
+}
+
+/** A learner who chose a script or language gets its new files with the release. Failing here must not hold the release back. */
+async function renewChosen() {
+  if (!(await caches.has(CHOSEN_CACHE))) return
+  const cache = await caches.open(CHOSEN_CACHE)
+  const kept = new Set((await cache.keys()).map(({ url }) => plainName(url)))
+  const wanted = Object.keys(CHOSEN).filter((path) => kept.has(plainName(ROOT + path)))
+  await Promise.all(wanted.map((path) => saveChosen(cache, path).catch(() => {})))
 }
 
 async function openAudio(request) {

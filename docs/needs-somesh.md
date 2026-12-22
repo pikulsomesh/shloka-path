@@ -2,17 +2,6 @@
 
 Each item has exact steps. Nothing here stops other work unless it says so.
 
-## Add the chanting clips to a release
-
-This puts the chanting on the site. Claude may not create releases, so it needs you once.
-
-1. Download `clips-1.zip` (about 20 MB) from the thread "Make chanting audio for every verse". Do not unpack it. On a Mac, Safari may unpack it by itself, so use Chrome.
-2. Open <https://github.com/pikulsomesh/shloka-path/releases/new?tag=audio-v1&title=Chanting%20clips>.
-3. If the tag `audio-v1` is not chosen already, open the tag menu, type `audio-v1` and choose **Create new tag**.
-4. Drag `clips-1.zip` into the box marked **Attach binaries**, and wait until it has finished uploading.
-5. Untick **Set as the latest release** if it is shown, then choose **Publish release**.
-6. Say so in the thread. Claude then checks the file and publishes the site. You can delete the zip from your computer.
-
 ## Check breaks and audio (step D4)
 
 Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
@@ -45,17 +34,27 @@ Nothing else waits for this. The page is not linked from the app.
 6. Press **Save the results file** and add the file to the Claude project. It holds your voice, so never add it to this repository.
 
 If the page reloads by itself, or will not record, note the phone model and what you had just pressed. A phone with little memory may not manage the model.
-## Check breaks and audio (step D4)
 
-Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
+## Try the calendar reminders on your Pixel
 
-1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
-2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
-3. Choose **Save review file** and attach the file in the project chat.
+Do this once the site has **Add to my calendar** on the Ekadashi page. Calendar apps could not be tried from the cloud machine.
 
-Answers stay on the device you used until you hand over the file.
+1. On your Mac, open <https://pikulsomesh.github.io/shloka-path/#/ekadashi/calendar> and choose **Follow in Google Calendar**. Google asks whether to add the calendar. Say yes.
+2. On your Pixel, open Google Calendar and look at January 1 to 3, 2027. You should see Saphalā Ekadashi, the evening before, and the time to break the fast. New calendars can take some hours to appear.
+3. If they are missing, open **Settings** in the Calendar app and check that **Ekadashi in Dallas** is switched on.
+4. To get alerts, open Google Calendar on your Mac, choose **Settings**, then **Ekadashi in Dallas**, and add a notification.
+5. Only if you want to test the file as well: on the Pixel, tap **Add to my calendar** and say what happens. This adds up to 12 months of entries that you would have to delete one by one, so stop before confirming if you followed the calendar in step 1.
 
 ## Done
 
+- 2026-12-22: `clips-1.zip` published in the [`audio-v1` release](https://github.com/pikulsomesh/shloka-path/releases/tag/audio-v1), with Somesh\'s go ahead, from their Mac.
 - Step B1, protecting `main`: 2026-12-21.
 - Step D2, the Firebase project and its access rules: 2026-12-21.
+
+## Read the Ekadashi guide once, before January 2 if you can
+
+Nothing waits for this. No person has checked the guide yet.
+
+1. Open <https://pikulsomesh.github.io/shloka-path/#/ekadashi-day> after it is live.
+2. Read the five parts and the story of Saphalā.
+3. In the project chat, say what your family does differently, and whether you follow the Smarta or the Vaishnava day.

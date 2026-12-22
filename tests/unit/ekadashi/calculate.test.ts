@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { DALLAS, ekadashis, localDate, lunarMonth, tithiAt } from '../../../tools/ekadashi/calculate'
-import { datesFile } from '../../../tools/ekadashi/write'
+import { DALLAS, ekadashis, localDate, lunarMonth, tithiAt } from '../../../app/almanac/calculate'
+import { calendarToFollow, datesFile } from '../../../tools/ekadashi/write'
 import { dallasBreakFast, dallasSmarta2026, dallasVaishnava2026, houstonBreakFast, houstonVaishnava } from './published'
+import { cities, delhiBreakFast, melbourneBreakFast, published } from './published-cities'
 
 const HOUSTON = { latitude: 29.7667, longitude: -95.3667, timeZone: 'America/Chicago' }
 
@@ -10,6 +11,7 @@ const inYears = (days: string[], ...years: string[]) => days.filter((day) => yea
 
 test('the saved dates are what the calculation gives', () => {
   expect(readFileSync('content/ekadashi/dallas.json', 'utf8')).toBe(datesFile())
+  expect(readFileSync('public/calendar/ekadashi-dallas.ics', 'utf8')).toBe(calendarToFollow())
 })
 
 test('Dallas dates agree with a published calendar', () => {
@@ -18,6 +20,38 @@ test('Dallas dates agree with a published calendar', () => {
   // The one known difference is explained in docs/ekadashi.md.
   const published = dallasVaishnava2026.map((day) => (day === '2026-02-28' ? '2026-02-27' : day))
   expect(inYears(dates.map((date) => date.vaishnava), '2026')).toEqual(published)
+})
+
+/** Where a published list differs from ours. docs/ekadashi.md says why we keep ours. */
+const known = [
+  // One website gives a Vaishnava day later. No other Vaishnava list we read does.
+  ...['New Delhi', 'Chennai', 'London', 'New York', 'Singapore', 'Dubai'].map((city) => `${city} vaishnava 2026-02-28`),
+  ...['New Delhi', 'Chennai', 'Sydney', 'Singapore', 'Dubai'].map((city) => `${city} vaishnava 2026-09-23`),
+  // A few minutes decide it, and the app says so.
+  'Sydney smarta 2027-07-29',
+]
+
+test('dates agree with published ones for ten other cities', { timeout: 60_000 }, () => {
+  const differ = new Set<string>()
+  let compared = 0
+  for (const [city, place] of Object.entries(cities)) {
+    const dates = [...ekadashis(2026, 2027, place)]
+    for (const list of published.filter((one) => one.city === city)) {
+      const ours = new Set(dates.map((date) => (list.tradition === 'smarta' ? date.smarta : (list.tradition === 'iskcon' && date.iskcon) || date.vaishnava)))
+      for (const [year, days] of Object.entries(list.days)) {
+        for (const day of days.split(' ')) {
+          compared++
+          if (!ours.has(`${year}-${day}`)) differ.add(`${city} ${list.tradition} ${year}-${day}`)
+        }
+      }
+    }
+  }
+  expect(compared).toBeGreaterThan(700)
+  expect([...differ].sort()).toEqual([...known].sort())
+})
+
+test('a date that rests on a few minutes says so', () => {
+  expect([...ekadashis(2027, 2027, cities['Sydney']!)].find(({ smarta }) => smarta === '2027-07-30')?.close).toBe(true)
 })
 
 test('Vaishnava dates agree with the Houston temple for two years', () => {
@@ -36,6 +70,7 @@ test('times to break the fast agree with published ones to within 2 minutes', ()
     }
   }
   compare([...ekadashis(2025, 2026, HOUSTON)].map((date) => date.breakFast.vaishnava), houstonBreakFast)
+  compare([...ekadashis(2026, 2028, cities['New Delhi']!)].map((date) => date.breakFast.smarta), delhiBreakFast)
   compare([...ekadashis(2026, 2027, DALLAS)].map((date) => date.breakFast.smarta), dallasBreakFast)
 })
 
