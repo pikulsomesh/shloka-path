@@ -7,7 +7,7 @@
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import Meaning from '../meanings/Meaning.svelte'
-  import { verseSource } from '../meanings/sources'
+  import { verseSource, type Piece } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import '../progress/buttons.css'
   import SanskritLine from '../reader/SanskritLine.svelte'
@@ -19,6 +19,7 @@
 
   const view = $derived(settings.view === 'printed' ? 'printed' : 'easy')
   const verses = $derived(versesOf(choices.find(([first]) => first === saved.verse)!))
+  const meanings = $derived(verses.flatMap((verse): Piece[] => (verse.meaning ? [[verseSource(verse), verse.meaning]] : [])))
   const others = $derived(choices.filter(([first]) => first !== saved.verse).map(versesOf).filter(({ length }) => length > 0))
 
   function change(change: Partial<typeof saved>) {
@@ -56,9 +57,9 @@
     {/each}
   {/each}
   <p>
-    {#each verses as verse (verse.id)}{#if verse.meaning}<Meaning source={verseSource(verse)} english={verse.meaning} />{' '}{/if}{/each}
+    {#each meanings as [source, english] (english)}<Meaning {source} {english} />{' '}{/each}
   </p>
-  <TranslationNote />
+  <TranslationNote of={meanings} />
   <p class="quiet">
     <a href="#/read/{verses[0]?.id}">See the verse</a>
     {#if view === 'easy' && verses.some(({ review }) => review.breaks === 'unreviewed')}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}

@@ -121,3 +121,13 @@ test('the silence fits a small phone, with nothing to scroll', async ({ page }) 
   await silence(page)
   expect(await page.evaluate(() => document.documentElement.scrollHeight - innerHeight)).toBeLessThanOrEqual(0)
 })
+
+test('the page and the silence can be read in Odia', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or', menus: true })))
+  await page.goto('./#/japa/sit')
+  const verse = page.locator('main section')
+  await expect(verse.locator('.translated')).toHaveAttribute('lang', 'or')
+  await expect(verse.locator('a[href="#/help/unreviewed"]').first()).toBeVisible()
+  await page.locator('button.filled').click()
+  await expect(page.getByTestId('left')).toHaveText('10 ମିନିଟ୍ ବାକି')
+})
