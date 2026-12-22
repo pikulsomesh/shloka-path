@@ -60,7 +60,7 @@ function explain(error: unknown): string {
 /** Before anyone is signed in, nothing is synced or tried again later. */
 function explainSignIn(error: unknown): string {
   if (codeOf(error) === 'auth/popup-blocked') return explain(error)
-  return 'Signing in did not work. Your progress is saved on this device. Check the connection, and any blocker of ads or trackers, then try again.'
+  return t('Signing in did not work. Your progress is saved on this device. Check the connection, and any blocker of ads or trackers, then try again.')
 }
 
 /** Signing in worked, but the first sync did not. */
@@ -68,7 +68,7 @@ class JoinFailed extends Error {}
 /** Another tab signed out or changed account while this one was syncing. */
 class Switched extends Error {}
 
-const SIGNED_OUT = 'You were signed out. Your progress is still on this device.'
+const signedOut = () => t('You were signed out. Your progress is still on this device.')
 
 const cancelled = (error: unknown) =>
   ['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(codeOf(error))
@@ -106,7 +106,7 @@ class Sync {
   async connect(): Promise<void> {
     if (this.#canSignIn()) return this.signIn()
     await this.prepare()
-    if (this.#canSignIn()) await this.signIn('Tap “Sign in with Google” once more to open Google’s window.')
+    if (this.#canSignIn()) await this.signIn(t('Tap “Sign in with Google” once more to open Google’s window.'))
   }
 
   #canSignIn = () => this.state === 'ready'
@@ -142,7 +142,7 @@ class Sync {
   /** The sign-in saved in this browser, or its end, including when it changed in another tab. */
   #restore(user: Firebase.User | null) {
     if (this.#user && user?.uid !== this.#user.uid && (this.state === 'on' || this.state === 'deleting')) {
-      return this.#stop(SIGNED_OUT)
+      return this.#stop(signedOut())
     }
     if (this.state !== 'loading') return
     const before = remembered()
@@ -154,7 +154,7 @@ class Sync {
       this.#soon(0)
     } else {
       this.state = 'ready'
-      if (before?.signedIn) this.message = SIGNED_OUT
+      if (before?.signedIn) this.message = signedOut()
     }
   }
 
@@ -242,6 +242,8 @@ class Sync {
 
   syncNow = async () => {
     await carryNow()
+    // Said at once: a sync that was under way when the connection broke can take a while to fail.
+    if (this.state === 'on' && navigator.onLine === false) this.message = explain(undefined)
     this.#soon(0)
   }
 
@@ -331,12 +333,14 @@ class Sync {
       update: async (change) => { check(); return saved.update(change) },
     }
     try {
+      // Google's code would try again for a long time before it says so.
+      if (navigator.onLine === false) throw new Error('No connection.')
       const memory = await sync(store, this.#firebase!.openCloud(user.uid), check().memory ?? newMemory())
       check()
       await this.#finished(user.uid, memory)
     } catch (error) {
       if (this.#user !== user) return
-      if (error instanceof Switched) return this.#stop(SIGNED_OUT)
+      if (error instanceof Switched) return this.#stop(signedOut())
       if (error instanceof AccountGone) {
         this.#stop(t('This account was deleted. Your progress is still on this device.'))
         await this.#firebase!.leave()

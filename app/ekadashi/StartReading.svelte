@@ -1,5 +1,6 @@
 <script lang="ts">
   import '../progress/buttons.css'
+  import { t } from '../lib/labels'
   import { onArrival } from '../lib/local'
   import { findVerse } from '../lib/text'
   import { PLACE, savedPlace } from './saved'
@@ -9,6 +10,11 @@
   let placeId = $state(savedPlace())
   $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
   const place = $derived(findVerse(placeId ?? '')?.verse)
+  const label = $derived(
+    !place ? t('Start the full reading')
+    : place.section === 'names' ? t`Continue the full reading from verse ${place.number}`
+    : t('Continue the full reading'),
+  )
 </script>
 
-<a class={outlined ? 'progress-button' : 'filled'} href="#/ekadashi/read">{place?.section === 'names' ? `Continue the full reading from verse ${place.number}` : place ? 'Continue the full reading' : 'Start the full reading'}</a>
+<a class={outlined ? 'progress-button' : 'filled'} href="#/ekadashi/read">{label}</a>

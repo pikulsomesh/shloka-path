@@ -2,7 +2,7 @@
 
 The meanings, explanations, notes on doubts and word meanings of all chapters were translated by Claude from the app's own English, and read a second time by another Claude. Nothing comes from a published translation. **No reader of any of these languages has checked them**, and the app shows them as unreviewed.
 
-Done so far: Odia, Hindi, Bengali, Gujarati, Telugu. In a language that is not done, the app shows the English for every chapter except 12 and 15.
+Done so far: Odia, Hindi, Bengali, Gujarati, Telugu, Tamil, Kannada, Malayalam. In a language that is not done, the app shows the English for every chapter except 12 and 15.
 
 For each language, this page gives the wording that was settled, and then the places where a reader's opinion would help most. Chapters 12 and 15 are also in [the second check of the other texts](meanings-second-check.md).
 
@@ -408,3 +408,288 @@ Settled after the first round:
 | 18-34, meaning | ధర్మాన్ని, కోరికను, సంపదను | The three aims of life are given in plain words. Readers know them as ధర్మం, అర్థం, కామం; should 18-34, explanation name them so? |
 | 18-47, meaning | గుణం లేకపోయినా | English "even without merit" (viguṇa), as in 3-35. In a chapter about the three guṇas, గుణం may be heard as one of them; "లోపాలు ఉన్నా" (even with faults) would be clearer, but both verses would have to change. |
 | 18-61, meaning | యంత్రంపై ఎక్కించిన బొమ్మల్లా | "Dolls" is added; the English meaning says only "as if mounted on a machine", and the figures come in the explanation. It reads naturally. Keep it? |
+
+## Tamil
+
+### Settled wording
+
+Use these in every part, in words, meanings and explanations, unless the sentence clearly needs another. Chapters 12 and 15 agree with them.
+#### Voice and names
+- Kṛṣṇa speaks to Arjuna with நீ, உன், and singular verbs (அறிந்துகொள், போரிடு). Arjuna speaks to Kṛṣṇa with நீங்கள், உங்கள், சொல்லுங்கள். Sañjaya to Dhṛtarāṣṭra: நீங்கள்; Dhṛtarāṣṭra to Sañjaya: நீ. Duryodhana to Droṇa: நீங்கள். The reader is நீங்கள்.
+- Narrator: Kṛṣṇa, Bhīṣma, Droṇa, Kṛpa, Vyāsa, Yudhiṣṭhira, Dhṛtarāṣṭra take அவர், சொல்கிறார், தம்; Arjuna, Duryodhana, Sañjaya, Bhīma, Karṇa and the other warriors take அவன், கேட்கிறான், தன். Kṛṣṇa of himself: நான் ... அறிந்தவன், இருப்பவன் (-அவன், never -அவர்).
+- "One who ..." of a person: எவர் ... அவர், -அவர் (not -அவன்). The Self and the one in the body: அது. "O ..." is the vocative ending alone, no ஓ or ஹே.
+- To Arjuna, plain -ஆ or -னே: அர்ஜுனா, பார்த்தா (not as first word of a sentence, where it sounds like "if you look"), கௌந்தேயா, பாரதா, தனஞ்ஜயா, குடாகேசா, பரந்தபா, பாண்டவா, சவ்யசாசியே. To Kṛṣṇa, respectful -ரே: கிருஷ்ணரே, கேசவரே, கோவிந்தரே, மதுசூதனரே, ஜனார்த்தனரே, மாதவரே, வார்ஷ்ணேயரே, ரிஷிகேசரே, அச்யுதரே, புருஷோத்தமரே, விஷ்ணுவே, பகவானே. Only in 11.41, where Arjuna quotes his old familiar talk: கிருஷ்ணா, யாதவா, நண்பா.
+- As words, epithets are translated with the name in brackets: பிருதையின் மகனே (அர்ஜுனா), குந்தியின் மகனே, பரதனின் வழித்தோன்றலே, செல்வத்தை வென்றவனே, பகைவரை வாட்டுபவனே, புலன்களின் தலைவரே (கிருஷ்ணரே), மதுவை வதைத்தவரே. "Mighty-armed": வலிமைமிக்க கரங்களை உடையவனே, to Kṛṣṇa உடையவரே. "Blameless/sinless": குற்றமற்றவனே. "O king": அரசே. "Blessed Lord": பகவான்; "Lord": இறைவன்.
+- "Bull of the Bharatas / among men": literal, பரதர்களின் காளையே, மனிதர்களுள் காளை போன்றவர். "Tiger": மனிதர்களுள் புலியே. "Best of": சிறந்தவனே.
+- Chapter 1: திருதராஷ்டிரர், சஞ்சயன், துரியோதனன், துரோணர், பீஷ்மர், துருபதன், திருஷ்டத்யும்னன், யுயுதானன், விராடன், திருஷ்டகேது, சேகிதானன், புருஜித், குந்திபோஜன், சைப்யன், யுதாமன்யு, உத்தமௌஜஸ், சுபத்திரையின் மகன் (அபிமன்யு), திரௌபதி, விகர்ணன், அசுவத்தாமன், சிகண்டி, சாத்யகி, கர்ணன், கிருபர், பீமன், யுதிஷ்டிரர், நகுலன், சகதேவன், பாண்டு, பாண்டவர்கள், கௌரவர்கள், குருக்கள் only as குரு வம்சத்தினர் (குருக்கள் is a temple priest), காசி.
+- Conches, bow: பாஞ்சஜன்யம், தேவதத்தம், பௌண்ட்ரம், அனந்தவிஜயம், சுகோஷம், மணிபுஷ்பகம், காண்டீவம். Kurukṣetra: குருக்ஷேத்திரம். "Great chariot warrior": மாபெரும் தேர்வீரர்.
+- Epithets in the third person: ரிஷிகேசர், குடாகேசன், கேசவர், கோவிந்தர், மதுசூதனர், ஜனார்த்தனர், மாதவர், வார்ஷ்ணேயர், வாசுதேவர், பார்த்தன், கௌந்தேயன், பாரதன், பரந்தபன், தனஞ்ஜயன். Others: விவஸ்வான், மனு, இக்ஷ்வாகு, ஜனகர், வியாசர், நாரதர், பிரகலாதன், கருடன், கங்கை, விருஷ்ணிகள், பிரஜாபதி.
+- Brahman: பிரம்மம்; Brahmā: பிரம்மா; brāhmaṇa: பிராமணர். Gītā: கீதை. Verse: சுலோகம் (19ஆம் சுலோகம்); chapter: அத்தியாயம். Sāṃkhya: சாங்கியம். Commentators: உரையாசிரியர்கள்.
+#### Feelings and faults
+- rāga "passion": வேட்கை (ராகம் is a tune); rāga and dveṣa: வேட்கையும் வெறுப்பும்; where the English says "liking": விருப்பு. saṅga "attachment": பற்று; non-attachment: பற்றின்மை; dispassion (vairāgya): வேட்கையின்மை (வைராக்கியம் is stubborn resolve today). kāma "desire": ஆசை, never காமம் (lust). Craving (tṛṣṇā): தணியாத ஆசை; longing: ஏக்கம். Aversion, hatred: வெறுப்பு.
+- moha "delusion": மயக்கம், the deluded: மயங்கியவர்கள்; add குழப்பம் where the sense is confusion or மயக்கம் could mean fainting.
+- kṛpā (Arjuna's pity): இரக்கம். Compassion (karuṇā, dayā): கருணை.
+- ahaṃkāra: ‘நான்’ என்னும் உணர்வு for "sense of I"; அகந்தை for "ego". Pride (māna): செருக்கு. Arrogance (darpa): இறுமாப்பு. Self-conceit (abhimāna): தற்பெருமை (அபிமானம் is fondness). mada: "conceit" அகம்பாவம், "intoxication" போதை, never மதம் (religion). Hypocrisy (dambha): போலித்தனம்; "show": பகட்டு.
+- Sin, evil: பாவம், தீமை. So never பாவம் for bhāva. Stain: மாசு; "is not stained": மாசுபடுவதில்லை.
+#### Knowing and steadiness
+- jñāna: ஞானம் where it frees or is the yoga of knowledge; அறிவு for knowing in general, for the three kinds in 18.18-22, and as in 12.12. vijñāna "realised knowledge": அனுபவத்தில் உணர்ந்த ஞானம், never விஞ்ஞானம் (science). Ignorance: அறியாமை. "Steady wisdom" (prajñā): நிலைத்த மெய்யறிவு.
+- buddhi "understanding": புத்தி; "without understanding": புரிதல் இல்லாதவர்கள். Mind (manas, citta, cetas): மனம், மனத்தை (not மனதை). Heart: இதயம். Senses: புலன்கள்; sense objects: புலன்கள் நாடும் பொருள்கள்.
+- "Self": ஆன்மா (never ஆத்மா, except in பரமாத்மா "supreme Self"). "self": தன்னை, தம்மை, தானே; உள்ளம் where it is the inner person (பக்குவப்பட்ட உள்ளம்). adhyātma: ஆன்மா பற்றியது; adhibhūta: உயிர்களைப் பற்றியது; adhidaiva: தேவர்களைப் பற்றியது; adhiyajña: வேள்வியைப் பற்றியது.
+- dhṛti "steadfastness": மன உறுதி. Resolve: தீர்மானம். "Steady person" (dhīra): கலங்காதவர். "Steady" (sthira): உறுதியான. Patience: பொறுமை; forgiving: மன்னிப்பவர்; to endure: பொறுத்துக்கொள்.
+- prasāda "calm clarity": அமைதியான தெளிவு; "grace": அருள்; never பிரசாதம் (temple food). śānti "peace": அமைதி. śama "calm": மன அமைதி. Self-restraint, self-control: தன்னடக்கம்.
+- samādhi: ஆழ்ந்த மன ஒருமை, never bare சமாதி (a tomb). yukta "joined": இணைந்தவர், யோகத்தில் இணைந்தவர். Even-minded: சமமான மனம் உடையவர். Pairs of opposites: இரட்டைகள் (named, as in 15.5). Faith: நம்பிக்கை (சிரத்தை is diligence); āstikya "faith": வேதத்திலும் இறைவனிடமும் நம்பிக்கை if the English does not say more.
+- nirvāṇa: never bare நிர்வாணம் (nakedness). பேரமைதி; "nirvāṇa in Brahman": பிரம்மத்தில் பேரமைதி. Where an explanation discusses the word itself: ‘நிர்வாணம்’ in quotes with its gloss at once.
+- siddhi "perfection, success": நிறைவு, வெற்றி, never சித்தி (aunt). siddhas "perfected ones": சித்தர்கள். Release, liberation: விடுதலை.
+#### The world
+- akṣara "imperishable": அழிவற்றது; avyaya "undying": அழியாதது, அழியாத; avināśi "indestructible": அழிக்க முடியாதது. avyakta: "unmanifest" வெளிப்படாதது, "unseen" காண முடியாதது.
+- prakṛti: இயற்கை; svabhāva "one's own nature": இயல்பு. puruṣa: "Person" (God) புருஷர், highest Person மிக உயர்ந்த புருஷர், but புருஷோத்தமர் where the Sanskrit has puruṣottama, and ஆதி புருஷர் for the first. "Spirit" beside nature (13.19-23): புருஷ தத்துவம், pronoun அது (புருஷன் alone is a husband). An ordinary person: மனிதர், ஒருவர்.
+- bhāva "state of being": நிலை, or இருப்பு நிலை where நிலை is unclear; madbhāva: என் நிலை.
+- bhūta "beings": உயிர்கள், never பூதங்கள் (ghosts); the elements: பஞ்சபூதங்கள்; "spirits, ghosts" (9.25, 17.4): பூதகணங்கள்; "spirits of the dead": இறந்தவர்களின் ஆவிகள். "The embodied one, the one in the body": உடலில் உறைவது, or உடல் கொண்ட உயிர் where a noun is needed. The living self (jīva): ஜீவன்.
+- "Field" in chapter 13: களம், with (க்ஷேத்திரம்) the first time in 13.1; knower of the field: களத்தை அறிபவர், of Kṛṣṇa களத்தை அறிபவன். "Field of dharma": தர்மக்களம். Battlefield: போர்க்களம்.
+- ākāśa "space": ஆகாயம்; "space between": இடைவெளி. World(s): உலகம், உலகங்கள், மூவுலகங்கள்; loka as people: மக்கள். Age: யுகம். Womb: கருப்பை, or பிறவி where it means a kind of birth; never யோனி.
+- guṇas: குணங்கள், in explanations இயற்கையின் மூன்று குணங்கள் the first time. சத்துவ குணம், ரஜோ குணம், தமோ குணம்; the bare word quoted or glossed: சத்துவம், ரஜஸ், தமஸ். "Of sattva": சத்துவ குணத்தைச் சேர்ந்தது; people of sattva: சத்துவ குணம் உடையவர்கள்; likewise the others.
+- vibhūti "manifestation of power": ஆற்றலின் வெளிப்பாடு, never bare விபூதி (sacred ash). yoga as power: யோக ஆற்றல். "Lordly form": இறைத்தன்மை நிறைந்த வடிவம். māyā: மாயை. Gods: தேவர்கள்; demons: அசுரர்கள், demonic: அசுரத்தன்மை கொண்ட.
+#### Acts and people
+- karma: செயல் (கர்மம் only where the Sanskrit word is quoted; கர்ம யோகம், ஞான யோகம், பக்தி யோகம் stay). Fruit: பலன். Doer: செயலைச் செய்பவர். "Enjoyment" (bhoga): இன்ப நுகர்வு, not போகம்.
+- yajña "sacrifice": வேள்வி; to sacrifice: வேள்வி செய். Offering: ஆகுதி in the fire, otherwise அர்ப்பணம். tapas: தவம். dāna: தானம். Worship: வழிபடு.
+- saṃnyāsa "renunciation": துறவு, renouncer: துறவி, to renounce: துற. tyāga "giving up, letting go": விடுதல், விட்டுவிடு; தியாகம் (heroic self-sacrifice) only as a quoted Sanskrit word, as in chapter 18 where the two are compared.
+- Undertakings: தொடங்கும் காரியங்கள்; keep எல்லா முயற்சிகளையும் விட்டவர் as in 12.16 for sarvārambhaparityāgī. Self-willed intention (saṃkalpa): தன் விருப்பத்தால் எழும் எண்ணம்; plain "intention": எண்ணம் (சங்கற்பம் only as a quoted word).
+- dharma: தர்மம், adharma: அதர்மம், svadharma: தனக்குரிய தர்மம். varṇa "class": வர்ணம், with (சமூகப் பிரிவு) the first time in a verse; not சாதி. "Dharmas of birth": பிறப்பு சார்ந்த தர்மங்கள். பிராமணர், க்ஷத்திரியர், வைசியர், சூத்திரர். "Outcaste": சமூகத்தால் ஒதுக்கப்பட்டவர்; no caste name and no சண்டாளர் or புலையர்.
+- muni "sage": முனிவர். ṛṣi "seer": ரிஷி, மகரிஷி, தேவரிஷி, ராஜரிஷி. kavi "seer": ஞானி (கவி is a poet). The seer as witness (draṣṭā): காண்பவர். Wise: ஞானி; learned (paṇḍita): கற்றறிந்தவர். Ascetic (yati): துறவி. Great-souled: மகாத்மா.
+
+Settled after the first round:
+- "self" (ātman) in 6.5 to 6.7: தான்/தன்னை and their forms, as in 4.41, not உள்ளம்; "Self": ஆன்மா.
+- deva in address and singular: தெய்வமே, தெய்வம், because தேவரே is also a caste name; the plural stays தேவர்கள். kalpa: கல்பம் glossed as an age of the world. saṃkalpa: one wording in 4.19, 6.2, 6.4 and 6.24, no stronger than the English.
+- Sañjaya addresses the king politely (பாரதரே).
+
+### Doubtful places
+
+| Place | Now | Question |
+|---|---|---|
+| 1-41, meaning | நெறி தவறுகிறார்கள் | "Become corrupt", said of the women of the family. The phrase is a polite one for sexual misconduct. Is it the right strength for a book read at home? |
+| 1-43, explanation | ‘ஜாதி’, அதாவது பிறப்பு | The Sanskrit word jāti is quoted and glossed as "birth", but in Tamil it is the everyday word for caste. Is the gloss enough? |
+| 2-3, meaning | ஆண்மைக்கு ஒவ்வாத கோழைத்தனம் | "Unmanliness" (klaibya) is put as "cowardice unfit for manhood". "Cowardice" is added to make the taunt clear. Keep it, or say only ஆண்மையின்மை, which can also mean impotence? |
+| 2-39, meaning | இந்தப் புத்தி சாங்கியத்தின்படி உனக்குச் சொல்லப்பட்டது | "This understanding" (buddhi). In everyday Tamil புத்தி சொல்வது means to give someone good advice. Does the sentence still read as "understanding"? |
+| 2-59, meaning | அவற்றின் மீதுள்ள சுவை | "The taste for them" (rasa). சுவை is mostly the flavour of a thing, not a liking for it. The explanation needs the food image; would நாட்டம் be clearer in the meaning? |
+| 4-19, meaning | தன் விருப்பத்தால் எழும் எண்ணம் | The English here says only "intention". The Tamil uses the fuller wording of 6.2, 6.4 and 6.24 ("intention arising from one's own wish") so that saṃkalpa is the same everywhere. Is it too strong here? |
+| 5-14, meaning | தலைவன் | Used for "the lord" because it is debated whether the self or God is meant. Does it sound too much like a human leader, or too plain if God is meant? |
+| 6-6, meaning | தமக்குத் தாமே பகைமையுடன் நடந்துகொள்வார் | The self is said with தான் and தம்மை, not உள்ளம், as in 6.5. Is it clear that a person's own self acts as the enemy? |
+| 7-8, explanation | புனித எழுத்து | Om as "syllable" is எழுத்து here and in 8.11, 8.13, 9.17 and 10.25, because அசை is also "move". எழுத்து usually means a letter. Is it the natural word? |
+| 7-27, meaning | ஏக்கத்திலிருந்தும் வெறுப்பிலிருந்தும் | "Longing and hatred" (icchā, dveṣa). ஏக்கம் can sound like wistful yearning. Would விருப்பு and வெறுப்பு be more natural, though weaker than the English? |
+| 8-3, meaning | வெளியே அனுப்புதலே செயல் | "Sending forth" (visarga). The literal wording was kept because the sense is debated. Is it too bare to be understood? |
+| 8-12, meaning | யோகத்தின் உறுதியான ஒருநிலை | "The steady holding of yoga" (yogadhāraṇā). Does ஒருநிலை carry the sense of holding the mind steady? |
+| 9-12, explanation | ‘மோக’ | The Sanskrit mogha (empty, in vain) is written like moha (delusion, infatuation) in Tamil. The text says that it means "empty". Is that enough, or should the word be left out? |
+| 9-32, meaning | பாவப் பிறவி உடையவர்கள் | "Of sinful birth" is translated literally, as in the English. Is the wording acceptable to family readers beside the explanation that follows? |
+| 9-33, explanation | புரோகிதர்களும் | "Priests", for the brāhmaṇa class. பூசாரி was replaced because it often means the priest of a village temple. Is புரோகிதர் right, or is பிராமணர்கள் better? |
+| 10-15, meaning | தேவர்களின் தெய்வமே | "God of gods" (devadeva). தேவரே was avoided because it is also a caste name. Does the phrase sound natural in an address? |
+| 10-25, meaning | அமைதியாக ஓதும் ஜபம் | "Quiet recitation". It read மெதுவாக, which is mostly heard as "slowly". Is அமைதியாக natural, or would மெல்லிய குரலில் (in a low voice) be better? |
+| 10-35, meaning | மார்கசீரிஷம் | Tamil readers know this line with மார்கழி, but the Tamil month of that name runs from mid-December to mid-January, not November to December. Should மார்கழி be mentioned? |
+| 11-39, meaning | கொள்ளுத் தாத்தா | "Great-grandfather". The family word is homely; is it respectful enough here, or would முப்பாட்டனார் or another word be better? |
+| 11-41, meaning | ஏய் கிருஷ்ணா! ஏய் யாதவா! | "Hey". ஏய் can sound rude. That suits the confession, but is it too rough for a family reader? |
+| 13-7, meaning | அறிவுணர்வு | "Awareness" (cetanā). Bare உணர்வு beside joy and sorrow is heard as emotion, so it was changed. Is the compound clear? |
+| 13-22, meaning | நல்ல கருப்பைகளிலும் தீய கருப்பைகளிலும் | "Good and bad wombs" is literal and could be heard as a judgement on mothers. Would பிறவிகள் (births) be better? Similar in 14-15, meaning. |
+| 14-6, meaning | கேடற்றது | "Free from ill" (anāmaya). It read நோயற்றது (free of disease). Is கேடற்றது plain enough? |
+| 16-3 to 16-5, meaning | தெய்வீகச் செல்வத்துடன் பிறந்தவர்; அசுரத்தன்மை கொண்ட செல்வம் | "Endowment" (sampad) is given as செல்வம், which is heard first as money. The explanation of 16-3 says that a wealth of character is meant. Would பண்புச் செல்வம் be clearer in the verses themselves? |
+| 16-3, meaning | உள்ளாற்றல் | "Vigour" (tejas). வீரியம் was replaced because today it suggests potency or virility. Is "inner energy" the right plain word? |
+| 16-18 and 18-53, meaning | வலுவந்தம் | "Force" (bala), now the same in both verses. It means coercion and is rather colloquial; பலம் alone would sound like a good quality. Is there a better word? |
+| 16-19 and 16-20, meaning | அசுரத்தன்மை கொண்ட கருப்பை | "Demonic wombs" is literal and could be heard as a judgement on mothers. Would பிறவி (birth) be better? |
+| 18-14, meaning | விதி | "Fate" (daiva). In chapters 16 and 17 the same word is used for the rule of scripture. Is the sense clear here, or would ஊழ் or தெய்வச் செயல் be better? |
+| 18-34, meaning | இன்ப ஆசை | "Desire" (kāma) as one of the aims of life. The Tamil set term is அறம், பொருள், இன்பம். Would plain இன்பம் be more natural here? |
+| 18-62, meaning | உன் முழு உள்ளத்தோடும் உயிரோடும் | "With your whole being" (sarvabhāvena), literally "with your whole heart and life". Is it natural, or would முழுமனத்துடன் be plainer? |
+
+## Kannada
+
+### Settled wording
+
+Use these in every part, in words, meanings and explanations, unless the sentence clearly needs another. Chapters 12 and 15 already follow them.
+#### Feelings and faults
+- "bull of the Bharatas / among men": literal ವೃಷಭ (ಭರತವಂಶದ ವೃಷಭನೇ, ಪುರುಷರಲ್ಲಿ ವೃಷಭನೇ), not ಶ್ರೇಷ್ಠ and never ಎತ್ತು or ಗೂಳಿ. "tiger": ಹುಲಿ. "best of the ...": ಶ್ರೇಷ್ಠ.
+- rāga "passion": ವ್ಯಾಮೋಹ (ರಾಗ alone is a tune); with dveṣa: ವ್ಯಾಮೋಹ ಮತ್ತು ದ್ವೇಷ. Where the English says "liking": ಇಷ್ಟ. saṅga "attachment": ಅಂಟಿಕೊಳ್ಳುವಿಕೆ and forms of ಅಂಟಿಕೊಳ್ಳು, never ಆಸಕ್ತಿ (interest) or ಸಂಗ (company); "non-attachment": ನಿರ್ಲಿಪ್ತತೆ.
+- kāma "desire": ಬಯಕೆ, never bare ಕಾಮ (lust). icchā "wish, longing": ಇಚ್ಛೆ, ಹಂಬಲ. tṛṣṇā "craving": ತೀವ್ರ ಹಂಬಲ. lobha "greed": ದುರಾಸೆ. krodha "anger": ಕೋಪ.
+- dveṣa "aversion, hatred": ದ್ವೇಷ. moha "delusion": ಭ್ರಮೆ, "deluded": ಭ್ರಮೆಗೊಳಗಾದ, "undeluded": ಭ್ರಮೆಯಿಲ್ಲದ. ಮೋಹ (often infatuation) only in the pair ಗರ್ವ ಮೋಹ, as in 15.5.
+- kṛpā (Arjuna's pity): ಕನಿಕರ (ಕೃಪೆ is grace). karuṇa "compassion": ಕರುಣೆ; dayā: ದಯೆ. "despair": ಹತಾಶೆ (ವಿಷಾದ is regret).
+- dambha "hypocrisy": ಬೂಟಾಟಿಕೆ. māna "pride": ಗರ್ವ (ಮಾನ is honour). darpa "arrogance": ಸೊಕ್ಕು. mada "conceit, intoxication": ಮದ, ಅಮಲು. abhimāna "self-conceit": ತಾನೇ ದೊಡ್ಡವನೆಂಬ ಭಾವ (ಅಭಿಮಾನ is fondness).
+- ahaṃkāra "sense of I": “ನಾನು” ಎಂಬ ಭಾವ; ಅಹಂಕಾರ (arrogance) only as an added gloss.
+- "evil, sin": ಪಾಪ. "wrong, fault": ದೋಷ. "stained" (lipyate): ಕಳಂಕ ತಗಲು, "is not stained": ಕಳಂಕ ತಗಲದು, so that it stays apart from "attached" (ಅಂಟಿಕೊಳ್ಳು).
+#### Mind, knowledge, Self
+- jñāna: ಜ್ಞಾನ. vijñāna "realised knowledge": ಅನುಭವಕ್ಕೆ ಬಂದ ಜ್ಞಾನ, never ವಿಜ್ಞಾನ alone (science). ajñāna "ignorance": ಅಜ್ಞಾನ.
+- buddhi "understanding": ಬುದ್ಧಿ; where it is plainly insight or a view: ತಿಳಿವಳಿಕೆ. manas "mind": ಮನಸ್ಸು; citta: ಮನಸ್ಸು, or ಚಿತ್ತ in a word entry.
+- ātman: ಆತ್ಮ when the English says "Self" (neuter, ಅದು, as in 15.7 to 15.10); ತಾನು, ತನ್ನನ್ನು, ತನ್ನೊಳಗೆ when it says "self". "embodied self": ದೇಹದಲ್ಲಿ ನೆಲೆಸಿರುವ ಆತ್ಮ. paramātman: ಪರಮಾತ್ಮ. "living self": ಜೀವಾತ್ಮ.
+- akṣara "imperishable": ನಾಶವಿಲ್ಲದ (ಅಕ್ಷರ is a letter; keep it only for Om or the letter "a"). avyaya "undying": ಅಳಿವಿಲ್ಲದ. avināśin "indestructible": ನಾಶಪಡಿಸಲಾಗದ. "eternal": ಸನಾತನ or ಶಾಶ್ವತ, not ನಿತ್ಯ (daily). "deathlessness": ಸಾವಿಲ್ಲದ ಸ್ಥಿತಿ.
+- avyakta: "unseen" ಕಾಣದ; "unmanifest" ಪ್ರಕಟವಾಗದ; as a noun, "the Unmanifest": ಅವ್ಯಕ್ತ, with ಪ್ರಕಟವಾಗದ ತತ್ತ್ವ added where it is first met in a verse.
+- adhyātma "what concerns the Self": ಆತ್ಮಕ್ಕೆ ಸಂಬಂಧಿಸಿದ್ದು. adhibhūta, adhidaiva, adhiyajña: ಜೀವಿಗಳಿಗೆ / ದೇವತೆಗಳಿಗೆ / ಯಜ್ಞಕ್ಕೆ ಸಂಬಂಧಿಸಿದ್ದು.
+- samādhi "deep concentration": ಆಳವಾದ ಏಕಾಗ್ರತೆ (ಸಮಾಧಿ alone is a tomb). prasāda "calm clarity": ಶಾಂತ ನಿರ್ಮಲತೆ, not ಪ್ರಸಾದ (temple food); where the English says "grace" (11.44 and most of 18): ಕೃಪೆ; "clearness" (17.16, 18.37): ನಿರ್ಮಲತೆ.
+- dhṛti "steadfastness": ದೃಢತೆ (ಧೈರ್ಯ is courage). kṣamā, kṣānti "patience": ತಾಳ್ಮೆ; "forgiveness": ಕ್ಷಮೆ. "steady": ಸ್ಥಿರ. sthitaprajña: ಸ್ಥಿರಬುದ್ಧಿಯವನು. "even-minded": ಸಮಬುದ್ಧಿಯ; "sameness": ಸಮತೆ. śama "calm, peace": ಶಾಂತಿ.
+#### World and nature
+- prakṛti "nature": ಪ್ರಕೃತಿ; svabhāva "one's own nature": ಸ್ವಭಾವ. puruṣa "spirit" (chapter 13): ಪುರುಷ, with (ಚೇತನ) the first time in a verse, since alone it is "a man"; puruṣa "Person": ಪುರುಷ; "highest Person": ಅತ್ಯುನ್ನತ ಪುರುಷ, as a name ಪುರುಷೋತ್ತಮ.
+- bhāva "state of being": ಸ್ಥಿತಿ (ಭಾವ is a feeling, ಅವಸ್ಥೆ a plight). "beings, creatures": ಜೀವಿಗಳು, "all beings": ಸಕಲ ಜೀವಿಗಳು, never ಭೂತ or ಪ್ರಾಣಿ. bhūta "spirits, ghosts" (9.25, 17.4): ಭೂತಗಳು; preta: ಪ್ರೇತಗಳು. "elements": ಮಹಾಭೂತಗಳು in 13.5, otherwise ಮೂಲತತ್ತ್ವಗಳು.
+- kṣetra "field": ಕ್ಷೇತ್ರ, with ಹೊಲ where the image is explained; "knower of the field": ಕ್ಷೇತ್ರವನ್ನು ಅರಿತವನು. In 1.1 ಧರ್ಮಕ್ಷೇತ್ರ, ಕುರುಕ್ಷೇತ್ರ. "battlefield": ರಣರಂಗ.
+- ākāśa "space": ಆಕಾಶ; "space between": ನಡುವಿನ ಜಾಗ. loka "world": ಲೋಕ; jagat: ಜಗತ್ತು; "people": ಜನರು. "sense objects": ಇಂದ್ರಿಯ ವಿಷಯಗಳು. prāṇa "breath": ಪ್ರಾಣವಾಯು or ಉಸಿರು.
+- guṇa: ಗುಣ (nature's three). sattva, rajas, tamas: ಸತ್ತ್ವಗುಣ, ರಜೋಗುಣ, ತಮೋಗುಣ; "of sattva": ಸತ್ತ್ವಗುಣದ, "people of sattva": ಸತ್ತ್ವಗುಣದವರು, and so for the others. ಸಾತ್ತ್ವಿಕ, ರಾಜಸ, ತಾಮಸ may stand beside these in word entries.
+- vibhūti "manifestation of power": ಶಕ್ತಿಯ ಪ್ರಕಟರೂಪ (ವಿಭೂತಿ is sacred ash; only when the Sanskrit word itself is quoted).
+- Brahman: ಬ್ರಹ್ಮ, neuter (ಬ್ರಹ್ಮವು, ಬ್ರಹ್ಮವನ್ನು), or ಪರಬ್ರಹ್ಮ where it could be mistaken; the god Brahmā: ಬ್ರಹ್ಮದೇವ. nirvāṇa: ನಿರ್ವಾಣ, always with ಬ್ರಹ್ಮ or a gloss such as ಪರಮ ಶಾಂತಿ, since alone it can mean nakedness. mokṣa "release": ಬಿಡುಗಡೆ, ಮೋಕ್ಷ.
+- sat, asat: quoted “ಸತ್”, “ಅಸತ್”, glossed ಇರುವುದು, ಇಲ್ಲದ್ದು; never ಸತ್ತು (having died).
+#### Practice
+- yoga: ಯೋಗ. karma "action": ಕರ್ಮ; "inaction": ಕರ್ಮ ಮಾಡದಿರುವುದು. "fruit": ಫಲ. svadharma: ಸ್ವಧರ್ಮ, "one's own dharma": ತನ್ನ ಸ್ವಂತ ಧರ್ಮ.
+- yukta "joined": ಕೂಡಿಕೊಂಡ (ಯೋಗದೊಡನೆ ಕೂಡಿಕೊಂಡ), not ಯುಕ್ತ (fitting); horses "yoked": ಹೂಡಿದ.
+- yajña "sacrifice": ಯಜ್ಞ, not ತ್ಯಾಗ or ಬಲಿ. tapas "austerity": ತಪಸ್ಸು. dāna "giving, gift": ದಾನ. śraddhā "faith": ಶ್ರದ್ಧೆ. "worship": ಉಪಾಸಿಸು, ಭಜಿಸು, ಪೂಜಿಸು, by the Sanskrit verb.
+- saṃnyāsa "renunciation": ಸಂನ್ಯಾಸ (this spelling), "renouncer": ಸಂನ್ಯಾಸಿ. tyāga "giving up": ತ್ಯಾಗ, verb ತ್ಯಜಿಸು; "letting go": ಬಿಟ್ಟುಬಿಡು. vairāgya "dispassion": ವೈರಾಗ್ಯ.
+- "undertakings": ಕೈಗೊಳ್ಳುವ ಕಾರ್ಯಗಳು, never ಉದ್ಯಮ. siddhi "success, perfection": ಸಿದ್ಧಿ.
+#### People
+- varṇa "class": ವರ್ಣ, "the four classes": ನಾಲ್ಕು ವರ್ಣಗಳು (add ಸಮಾಜದ once, since ವರ್ಣ is also colour), not ಜಾತಿ. "mixing of classes": ವರ್ಣಗಳ ಮಿಶ್ರಣ. ಬ್ರಾಹ್ಮಣ, ಕ್ಷತ್ರಿಯ, ವೈಶ್ಯ, ಶೂದ್ರ. kula "family": ಕುಟುಂಬ or ವಂಶ.
+- "outcaste" (5.18): ಸಮಾಜದಿಂದ ಹೊರಗಿಡಲ್ಪಟ್ಟವನು, with ನಾಯಿಮಾಂಸ ಬೇಯಿಸುವ; ಚಂಡಾಲ and every other caste name of abuse are out.
+- muni "sage": ಮುನಿ. ṛṣi "seer": ಋಷಿ, "great seer": ಮಹರ್ಷಿ, "royal seer": ರಾಜರ್ಷಿ. kavi "seer": ಜ್ಞಾನಿ or ದ್ರಷ್ಟಾರ, not ಕವಿ (poet). jñānin, "wise": ಜ್ಞಾನಿ. dhīra "steady, wise": ಸ್ಥಿರಮನಸ್ಸಿನವನು, not ಧೀರ (brave). "learned": ತಿಳಿದವರು. yati "ascetic": ಯತಿ. "great-souled": ಮಹಾತ್ಮ. deva: ದೇವತೆಗಳು; God: ದೇವರು; bhagavān: ಭಗವಂತ.
+#### Names
+- ಧೃತರಾಷ್ಟ್ರ, ಸಂಜಯ, ದುರ್ಯೋಧನ, ದ್ರೋಣ, ಭೀಷ್ಮ, ಕರ್ಣ, ಕೃಪ, ಅಶ್ವತ್ಥಾಮ, ವಿಕರ್ಣ, ಸೋಮದತ್ತನ ಮಗ (ಭೂರಿಶ್ರವ), ಪಾಂಡು, ಪಾಂಡವರು, ಕೌರವರು, ಯುಧಿಷ್ಠಿರ, ಭೀಮ, ಅರ್ಜುನ, ನಕುಲ, ಸಹದೇವ, ಕುಂತಿ, ಪೃಥೆ, ಮಾದ್ರಿ, ದ್ರೌಪದಿ, ಸುಭದ್ರೆ, ಅಭಿಮನ್ಯು.
+- ದ್ರುಪದ, ಧೃಷ್ಟದ್ಯುಮ್ನ, ಯುಯುಧಾನ (ಸಾತ್ಯಕಿ), ವಿರಾಟ, ಧೃಷ್ಟಕೇತು, ಚೇಕಿತಾನ, ಕಾಶಿಯ ರಾಜ, ಪುರುಜಿತ್, ಕುಂತಿಭೋಜ, ಶೈಬ್ಯ, ಯುಧಾಮನ್ಯು, ಉತ್ತಮೌಜ, ಶಿಖಂಡಿ. Saubhadra: ಸುಭದ್ರೆಯ ಮಗ. "great chariot warrior": ಮಹಾರಥಿ.
+- Conches (ಶಂಖ): ಪಾಂಚಜನ್ಯ, ದೇವದತ್ತ, ಪೌಂಡ್ರ, ಅನಂತವಿಜಯ, ಸುಘೋಷ, ಮಣಿಪುಷ್ಪಕ. Bow: ಗಾಂಡೀವ.
+- Kṛṣṇa: ಕೃಷ್ಣ, ಹೃಷೀಕೇಶ, ಕೇಶವ, ಗೋವಿಂದ, ಮಧುಸೂದನ, ಜನಾರ್ದನ, ಮಾಧವ, ವಾರ್ಷ್ಣೇಯ, ವಾಸುದೇವ, ಅಚ್ಯುತ, ಯಾದವ, ಹರಿ, ವಿಷ್ಣು. Arjuna: ಪಾರ್ಥ, ಕೌಂತೇಯ, ಭಾರತ, ಪರಂತಪ, ಧನಂಜಯ, ಗುಡಾಕೇಶ, ಸವ್ಯಸಾಚಿ, ಪಾಂಡವ.
+- ವಿವಸ್ವಂತ, ಮನು, ಇಕ್ಷ್ವಾಕು, ವ್ಯಾಸ, ನಾರದ, ಬೃಹಸ್ಪತಿ, ಭೃಗು, ಮರೀಚಿ, ಪ್ರಜಾಪತಿ, ವರುಣ, ವಾಸವ, ವಾಸುಕಿ, ಉಶನ, ಪ್ರಹ್ಲಾದ, ವಿನತೆ, ಗರುಡ, ಐರಾವತ, ಉಚ್ಚೈಃಶ್ರವಸ್, ಅಶ್ವಿನೀ ದೇವತೆಗಳು, ಸಾಂಖ್ಯ, ಗೀತೆ, ಮಹಾಭಾರತ, ಶಂಕರರು.
+#### Address and grammar
+- "O ...": in verse meanings the bare name (ಪಾರ್ಥ, ಭಾರತ, ಕೃಷ್ಣ), with no ಓ; described titles take -ನೇ (ಪಾಪವಿಲ್ಲದವನೇ, ಮಹಾಬಾಹುವೇ). In word entries: ಓ ...ನೇ, then the person in brackets: ಓ ಪೃಥೆಯ ಮಗನೇ (ಅರ್ಜುನ), ಓ ಭರತವಂಶದವನೇ (ಅರ್ಜುನ), ಓ ಸಂಪತ್ತನ್ನು ಗೆದ್ದವನೇ (ಅರ್ಜುನ), ಓ ಶತ್ರುಗಳನ್ನು ಸುಡುವವನೇ. Dhṛtarāṣṭra: ರಾಜನೇ; in word entries ಓ ರಾಜನೇ.
+- Kṛṣṇa and Arjuna say ನೀನು to each other, with singular verbs (ತಿಳಿ, ಮಾಡು, ಪಡೆಯುವೆ). The narrator says ಅವನು of both, with -ಆನೆ / -ದನು verbs. Dhṛtarāṣṭra to Sañjaya: ನೀನು. Duryodhana to Droṇa: ನೀವು. Commands to a reader in explanations: ನೀನು or impersonal, as in chapter 12.
+- Respectful plural for ಭೀಷ್ಮರು, ದ್ರೋಣರು, ಕೃಪರು, ವ್ಯಾಸರು, the seers and the commentators; singular for Dhṛtarāṣṭra, Sañjaya, Duryodhana, Yudhiṣṭhira and the other warriors.
+- "verse": ಶ್ಲೋಕ. "chapter": ಅಧ್ಯಾಯ (ಹನ್ನೊಂದನೆಯ ಅಧ್ಯಾಯ, in digits: 9ನೇ ಅಧ್ಯಾಯ). "line": ಸಾಲು. "metre": ಛಂದಸ್ಸು. "commentators": ವ್ಯಾಖ್ಯಾನಕಾರರು. "Sanskrit": ಸಂಸ್ಕೃತ. "literally": ಪದಶಃ.
+
+Settled after the first round:
+- saṃkalpa: one wording in 4.19, 6.2, 6.4 and 6.24, no stronger than the English. "Self" and "self" as in the sheet, also in 6.5 to 6.7.
+- sukha: "joy" ಆನಂದ and "pleasure/ease" ಸುಖ, following the English word. "lordly" (aiśvara): a word for ruling power where one reads naturally, because ಈಶ್ವರೀಯ may be heard as "of Śiva".
+- prajñā "insight": ತಿಳಿವಳಿಕೆ in 2.54 to 2.72 alike.
+
+### Doubtful places
+
+| Place | Now | Question |
+|---|---|---|
+| 1-5, meaning (also 2-15) | ಪುರುಷರಲ್ಲಿ ವೃಷಭ | "Bull among men", kept literal. Does it still sound like praise to a modern reader, or only odd? |
+| 1-41, meaning | ಸ್ತ್ರೀಯರು ದಾರಿತಪ್ಪುತ್ತಾರೆ | "The women become corrupt". The Kannada phrase usually suggests sexual misconduct, which the English leaves open. Is it too pointed? |
+| 2-3, meaning | ಪೌರುಷವಿಲ್ಲದವನಂತೆ ಆಗಬೇಡ | "Do not fall into unmanliness". The phrase softens the taunt to "do not be like one without manly courage". Is it strong enough, and free of any insult to others? |
+| 2-48, meaning | ಸಿದ್ಧಿಯಲ್ಲೂ ಸೋಲಿನಲ್ಲೂ | "In success and failure". ಸಿದ್ಧಿ keeps the settled word, but it can also suggest spiritual attainment or special powers. Would ಯಶಸ್ಸು be clearer beside ಸೋಲು? |
+| 2-54 and 2-55, meaning | ಸ್ಥಿರಬುದ್ಧಿಯವನು | "Of steady insight" (sthitaprajña). Elsewhere in this passage insight (prajñā) is ತಿಳಿವಳಿಕೆ, while ಬುದ್ಧಿ stands for buddhi. Is the familiar title worth the overlap? |
+| 2-56, meaning | ಆನಂದಕ್ಕಾಗಿ ಹಂಬಲವಿಲ್ಲದ | "No longing for joys" (sukha). ಆನಂದ follows the English "joy", but it can also mean spiritual bliss, and ದುಃಖ is usually paired with ಸುಖ. Would ಸುಖ be better? |
+| 3-35, meaning | ಗುಣವಿಲ್ಲದಿದ್ದರೂ | "Even without merit" (viguṇa). In a chapter about the three guṇas, ಗುಣ may be heard as one of them. Would "with faults" (ಕೊರತೆಯಿದ್ದರೂ) be clearer? 18-47 repeats the line and would have to change too. |
+| 4-6, meaning | ನನ್ನ ಆತ್ಮವು | The English has "my self", not "my Self". Is ಆತ್ಮ right here, or is a plain "I am undying" better? |
+| 4-19, meaning | ಪಂಡಿತನೆಂದು | The everyday sense is a scholar of books, which the explanation sets aside. Would ತಿಳಿದವನು be better in the meaning, as in 5-4 and 5-18? |
+| 5-22, explanation | “ಯೋನಿ” | The Sanskrit word is quoted and glossed as womb or source, but its everyday sense is anatomical. Is it acceptable for a family, or should only the gloss stay? |
+| 6-1, meaning | ಇಟ್ಟುಕೊಳ್ಳದವನಲ್ಲ, ಮಾಡದವನೂ ಅಲ್ಲ | The double negatives follow the verse. Is it clear at once that giving up the fire does not by itself make a renouncer? |
+| 6-2, meaning | ಸ್ವಂತ ಇಚ್ಛೆಯ ಸಂಕಲ್ಪ | For "self-willed intention", also in 6-4 and 6-24. ಸ್ವಾರ್ಥದ (selfish) was stronger than the English. Does the new phrase sound natural? |
+| 6-40, meaning | ಮಗೂ | "My dear" (tāta). The word means "child" and is tender, but Kṛṣṇa says it to a grown friend. Does it sound warm, or condescending? |
+| 7-24, meaning | ಅವ್ಯಕ್ತವು ... ಈಗ ಪ್ರಕಟಗೊಂಡು ನಾನಾಗಿದೆ | "The unmanifest that has become manifest" was unclear and has been recast as "the unmanifest has now become manifest as me". Is it clear at first reading? |
+| 8-4, meaning | ಪುರುಷ | "The Person" who concerns the gods. Standing alone, the word may be heard as "a man"; only the explanation adds ಚೇತನ. Is a gloss needed in the meaning too? |
+| 9-5, meaning (also 10-2, 11-3, 11-8, 11-9) | ಪ್ರಭುತ್ವದ ಯೋಗ, ಪ್ರಭುತ್ವದ ರೂಪ | "Lordly" (aiśvara). ಈಶ್ವರೀಯ was replaced because it may be heard as "of Śiva", but ಪ್ರಭುತ್ವ can also suggest government. Does it read well of God? |
+| 9-11 and 10-3, meaning | ಮಹಾ ಒಡೆಯ | "Great lord" (maheśvara). ಮಹೇಶ್ವರ was replaced because it is a name of Śiva, and to match 5-29. Is the plain phrase dignified enough? |
+| 9-26, meaning | ತಿನ್ನುತ್ತೇನೆ | "I eat", said by Kṛṣṇa of an offering that may be water. Is the everyday verb warm, or would ಸ್ವೀಕರಿಸುತ್ತೇನೆ or ಆರೋಗಿಸುತ್ತೇನೆ be better? |
+| 9-32, meaning | ಪಾಪದ ಜನ್ಮದವರು | "Of sinful birth" (pāpayoni) is literal. Is it clear that the verse's wording is being reported and not approved? |
+| 10-25, meaning | ಮೆಲುದನಿಯಲ್ಲಿ ಜಪಿಸುವ | "Quiet recitation". ಮೆಲ್ಲನೆ was replaced because it also means slowly. Japa may also be silent; is "in a low voice" too narrow? |
+| 10-38, meaning | ದಮನ ಮಾಡುವವರ ದಂಡ | "The rod of those who subdue". ದಂಡ is also a fine, and ದಮನ can suggest oppression. Is the sense of just punishment clear? |
+| 11-41, meaning | ಏ ಕೃಷ್ಣ! ಏ ಯಾದವ! | "Hey" is casual and can sound rude. It suits Arjuna's confession, but is it too rough for a family reader? |
+| 13-28 and 13-29, meaning | ಪರಮ ಪ್ರಭು, ಈಶ್ವರ | "Supreme Lord" (parameśvara) is now ಪರಮ ಪ್ರಭು, because ಪರಮೇಶ್ವರ is a common name of Śiva. "The Lord" (īśvara) in 13-29 stays ಈಶ್ವರ, as in 15-17 and 18-61. Is the change of word between the two verses acceptable? |
+| 14-3 and 14-4, meaning | ಗರ್ಭ | "Womb" (yoni). In everyday Kannada the word also means the embryo or pregnancy. Is it clear here that the womb is meant? |
+| 14-13, meaning (also 2-41, word kurunandana) | ಕುರುಗಳ ಆನಂದವೇ | "Joy of the Kurus" is literal, and a form of address like this is unusual in Kannada. Would "one who gladdens the Kurus" read better? |
+| 16-3 to 16-5, meaning | ದೈವೀ ಸಂಪತ್ತು, ಆಸುರೀ ಸಂಪತ್ತು | "Endowment" (sampad), a wealth of character. ಸಂಪತ್ತು is everyday money or property, and only the explanation of 16-3 clears this up. Is it plain enough in the meaning? |
+| 16-19, meaning | ಆಸುರೀ ಗರ್ಭಗಳಿಗೇ ಎಸೆಯುತ್ತೇನೆ | "I throw into demonic wombs", kept literal. Is it too harsh or odd in Kannada, and would "births" (ಜನ್ಮಗಳಿಗೆ) be better? 16-20 would have to change too. |
+| 17-9, meaning | ಕಹಿ | "Bitter" (kaṭu) follows the English. In Kannada ಕಟು and the Āyurvedic list suggest pungent (ಖಾರ). Which would a reader expect? |
+| 17-14, meaning | ದ್ವಿಜರನ್ನು | "The twice-born". The usual term is kept and explained below the verse. In everyday use it often means only brahmins; is that acceptable? |
+| 18-26 to 18-28, meaning | ಕರ್ತೃವನ್ನು | "Doer". ಕರ್ತೃ replaces ಮಾಡುವವನು in these three verses, where the plain word made a clumsy sentence; 18-14 to 18-19 keep the plain word. Is the change of word disturbing? |
+| 18-62, meaning | ನಿನ್ನ ಪೂರ್ಣ ಮನಸ್ಸಿನಿಂದ | "With your whole being" (sarvabhāvena). The Kannada says "with your whole mind", which is idiomatic but narrower. Would ಸರ್ವಭಾವದಿಂದ be better? |
+
+## Malayalam
+
+### Settled wording
+
+Use these in every part, in words, meanings and explanations, unless the sentence clearly needs another. Case endings change freely. Chapters 12 and 15 are the model.
+#### Voice, address, spelling
+- Kṛṣṇa, spoken to: അങ്ങ് (അങ്ങയെ, അങ്ങയുടെ, അങ്ങേക്ക്), plain verbs. Kṛṣṇa, spoken about: കൃഷ്ണൻ or അവിടുന്ന് (അവിടുത്തെ, അവിടുത്തേക്ക്), plain verbs (പറയുന്നു), never അവൻ in running text. Of himself he says ഞാൻ.
+- Kṛṣṇa to Arjuna: നീ (നിന്റെ, നിനക്ക്), commands in -ുക (അറിയുക, ചെയ്യുക), not -ൂ or -ണം. Sañjaya to the king and Duryodhana to Droṇa: അങ്ങ്. The king to Sañjaya: only സഞ്ജയാ.
+- Narrator: verbs in the plain form; Arjuna, the king, Sañjaya and the elders are അദ്ദേഹം. "Whoever ...", the devotee, the yogi: -ുന്നവൻ, അവൻ or ഒരാൾ, as in 12 and 15.
+- "O ...": the vocative alone (പാർഥാ, രാജാവേ, ആചാര്യാ), never ഓ or ഹേ. English name in a meaning: name (ധനഞ്ജയാ). Epithet in a word entry: translated, name in brackets: സമ്പത്തു ജയിച്ചവനേ (അർജുനാ).
+- Translated epithets of Kṛṣṇa avoid -വനേ where a noun works: ഇന്ദ്രിയങ്ങളുടെ നാഥാ, മധുവിന്റെ സംഹാരകാ, ദേവന്മാരുടെ ദേവാ, മഹാത്മാവേ. "O god / lord": ദേവാ / പ്രഭോ. "The blessed Lord": ഭഗവാൻ.
+- Verse: ശ്ലോകം. Chapter: അധ്യായം (11-ാം അധ്യായം). Spell without doubling after ർ: കർമം, ധർമം, അർഥം, അർജുനൻ, പൂർണം; but സന്ന്യാസം, സത്ത്വം.
+#### People and passions
+- "bull": literal ഋഷഭം (ഭരതവംശത്തിലെ ഋഷഭമേ, മനുഷ്യരിലെ ഋഷഭമേ), with കാള beside it only where an explanation speaks of the animal. "tiger": മനുഷ്യരിലെ വ്യാഘ്രമേ; the animal is കടുവ. Not ശ്രേഷ്ഠൻ, which is "best".
+- rāga "passion": അഭിനിവേശം (രാഗം is a tune); rāga and dveṣa: അഭിനിവേശവും ദ്വേഷവും; "liking": ഇഷ്ടം. saṅga "attachment": ആസക്തി. kāma "desire": ആഗ്രഹം, stronger അതിയായ ആഗ്രഹം in 3.37 and 16; never bare കാമം (lust).
+- dveṣa "aversion, hatred": ദ്വേഷം. krodha: കോപം. lobha "greed": അത്യാഗ്രഹം, not ലോഭം.
+- moha "delusion": മോഹം as in chapter 15, but daily speech hears "longing". Write മോഹം, മിഥ്യാബോധം in word entries, and മിഥ്യാബോധം in a meaning where desire stands near or മോഹം could mean a wish. Mere confusion: ആശയക്കുഴപ്പം.
+- kṛpā (Arjuna's pity): കരുണ. Grace: അനുഗ്രഹം. viṣāda: വിഷാദം.
+- Pride (māna): ഗർവ്; excessive pride: അമിതഗർവ്. Arrogance (darpa): ധാർഷ്ട്യം. Self-conceit: ദുരഭിമാനം (അഭിമാനം alone is good pride). Hypocrisy: കാപട്യം, not ദംഭം. mada: മത്ത്, not മദം; "conceit" in 18.35: അഹന്ത.
+- dhṛti "steadfastness": ദൃഢത, never ധൃതി (hurry). kṣamā, kṣānti: ക്ഷമ. prasāda "calm clarity": തെളിഞ്ഞ ശാന്തത (പ്രസാദം is temple food).
+#### Knowing and the Self
+- jñāna: ജ്ഞാനം. vijñāna "realised knowledge": അനുഭവജ്ഞാനം, in explanations also അനുഭവിച്ചറിഞ്ഞ ജ്ഞാനം; not വിജ്ഞാനം alone (learning).
+- buddhi: ബുദ്ധി. manas, citta, cetas: മനസ്സ്. śraddhā: വിശ്വാസം, never ശ്രദ്ധ alone (attention). śāstra "scripture": ധർമശാസ്ത്രം (ശാസ്ത്രം alone is science).
+- ātman: ആത്മാവ് when the English says "Self"; താൻ, തന്നെത്തന്നെ, സ്വയം when it says "self". Supreme Self: പരമാത്മാവ്. Embodied or living self: ജീവാത്മാവ്.
+- adhyātma "what concerns the Self": ആത്മാവിനെ സംബന്ധിച്ചത്; the term itself ‘അധ്യാത്മം’.
+- "sense of I": ‘ഞാൻ’ എന്ന ഭാവം; അഹങ്കാരം only beside it, for alone it is arrogance. "Without mine": ‘എന്റെ’ എന്ന ഭാവമില്ലാത്ത.
+- samādhi: ആഴമുള്ള ഏകാഗ്രത (‘സമാധി’ in quotes if named; alone it is a tomb). yukta "joined": (യോഗത്തിൽ) ചേർന്നവൻ, steadfast ഉറച്ചവൻ; "measured" (6.17): മിതത്വമുള്ള. Not യുക്തൻ.
+- akṣara, avyaya "imperishable, undying": നാശമില്ലാത്ത. Where avināśin, akṣara and avyaya meet (2.17 to 2.21, 11.18): നശിക്കാത്ത / നാശമില്ലാത്ത / ക്ഷയമില്ലാത്ത. The syllable: അക്ഷരം.
+- avyakta: വെളിപ്പെടാത്ത, "unseen" കാണാനാവാത്ത (as in 12); not അവ്യക്തം (unclear). vyakta: വെളിപ്പെട്ട.
+- Brahman: ബ്രഹ്മം. Brahmā: ബ്രഹ്മാവ്. Release: മോക്ഷം. Peace: ശാന്തി. siddhi: പൂർണത for "perfection", വിജയം for "success".
+#### World and nature
+- prakṛti: പ്രകൃതി. puruṣa "spirit" (13): ‘പുരുഷൻ’ in quotes, with ചൈതന്യം beside it the first time in an entry (alone it is a male). Highest Person: പരമപുരുഷൻ, as a name പുരുഷോത്തമൻ.
+- "state of being": അവസ്ഥ (ഭാവം is a mood or look); "being" (sat): ഉണ്മ; "feeling, disposition": ഭാവം. svabhāva: സ്വഭാവം.
+- Beings: ജീവികൾ; "all beings": സകല ജീവജാലങ്ങൾ. Elements: മഹാഭൂതങ്ങൾ. Spirits, ghosts: ഭൂതങ്ങൾ, ഭൂതഗണങ്ങൾ. Spirits of the dead: പ്രേതങ്ങൾ.
+- Field (13): ‘ക്ഷേത്രം’ with നിലം or ശരീരം beside it, never alone (temple); its knower: ‘ക്ഷേത്രജ്ഞൻ’, ക്ഷേത്രത്തെ അറിയുന്നവൻ. "Field of dharma" (1.1): ധർമഭൂമി. Battlefield: പോർക്കളം.
+- ākāśa "space": ആകാശം; add ഇടം in an explanation if "sky" would mislead. Worlds: ലോകങ്ങൾ. Rebirth: പുനർജന്മം, saṃsāra: പുനർജന്മചക്രം, not സംസാരം (talk).
+- guṇa: ഗുണം; the three: സത്ത്വഗുണം, രജോഗുണം, തമോഗുണം. "Of sattva / rajas / tamas": സത്ത്വഗുണമുള്ള, രജോഗുണമുള്ള, തമോഗുണമുള്ള, not താമസം (delay).
+- vibhūti "manifestation of power": ശക്തിയുടെ ആവിഷ്കാരം; the term in quotes only (വിഭൂതി is sacred ash).
+- Womb: ഗർഭം, as source ഉത്ഭവസ്ഥാനം, "into wombs" ജന്മങ്ങളിൽ; avoid യോനി. Seed: വിത്ത്. Dissolution: ലയം, not പ്രളയം (flood). Modifications: മാറ്റങ്ങൾ. Enjoyments: സുഖാനുഭവങ്ങൾ, not ഭോഗം.
+#### Acts and society
+- Sacrifice: യജ്ഞം, not ബലി or ത്യാഗം. Austerity: തപസ്സ്. Gift: ദാനം. Offering: ആഹുതി in fire, else അർപ്പണം. Purity: ശുദ്ധി, of a person പരിശുദ്ധൻ; not ശൗചം.
+- Renunciation (saṃnyāsa): സന്ന്യാസം. Giving up (tyāga): ത്യാഗം, ത്യജിക്കൽ; "letting go": വിട്ടുകളയൽ. "Give up every undertaking" (12.16, 14.25): എല്ലാ സംരംഭങ്ങളും ത്യജിച്ചവൻ; elsewhere തുടങ്ങുന്ന പ്രവൃത്തികൾ (സംരംഭം is also a business).
+- Classes (varṇa): ‘വർണം’ (also "colour", "letter"), glossed സാമൂഹികവിഭാഗം, not ജാതി; mixing: വർണങ്ങളുടെ കൂടിക്കലരൽ. ബ്രാഹ്മണൻ, ക്ഷത്രിയൻ, വൈശ്യൻ, ശൂദ്രൻ. "Dharmas of birth": ജന്മംകൊണ്ടുള്ള ധർമങ്ങൾ.
+- Outcaste (5.18): സമൂഹം പുറത്തുനിർത്തിയ ആൾ; "who cooks dogs": നായയെ പാകംചെയ്യുന്നവൻ. No name of a real community, no ചണ്ഡാളൻ.
+- Sage (muni): മുനി. Seer (ṛṣi): ഋഷി, മഹർഷി, ദേവർഷി, രാജർഷി. kavi "seer": ക്രാന്തദർശി, "poet": കവി. Wise, learned: ജ്ഞാനി. dhīra "steady": മനസ്സുറപ്പുള്ളവൻ, not ധീരൻ (brave). Great-souled: മഹാത്മാവ്.
+#### Names (vocative -ൻ to -ാ)
+- ധൃതരാഷ്ട്രർ, സഞ്ജയൻ, ദുര്യോധനൻ, ദ്രോണർ, ഭീഷ്മർ, കൃപർ (respectful -ർ), കർണൻ, ദ്രുപദൻ, ധൃഷ്ടദ്യുമ്നൻ, യുയുധാനൻ, വിരാടൻ, ധൃഷ്ടകേതു, ചേകിതാനൻ, പുരുജിത്ത്, കുന്തിഭോജൻ, ശൈബ്യൻ, യുധാമന്യു, ഉത്തമൗജസ്സ്, സൗഭദ്രൻ (അഭിമന്യു), വികർണൻ, അശ്വത്ഥാമാവ്, ശിഖണ്ഡി, സാത്യകി.
+- യുധിഷ്ഠിരൻ, ഭീമൻ, നകുലൻ, സഹദേവൻ, ദ്രൗപദി, സുഭദ്ര, കുന്തി, പൃഥ, പാണ്ഡു, പാണ്ഡവർ, കൗരവർ, കുരുവംശജർ (not കുരുക്കൾ, boils), കുരുക്ഷേത്രം, കാശിരാജാവ്, സോമദത്തന്റെ പുത്രൻ. Conches: പാഞ്ചജന്യം, ദേവദത്തം, പൗണ്ഡ്രം, അനന്തവിജയം, സുഘോഷം, മണിപുഷ്പകം.
+- Kṛṣṇa: ഹൃഷീകേശൻ, കേശവൻ, ഗോവിന്ദൻ, മധുസൂദനൻ, ജനാർദനൻ, മാധവൻ, അച്യുതൻ, വാർഷ്ണേയൻ, വാസുദേവൻ. Arjuna: ഗുഡാകേശൻ, പാർഥൻ, കൗന്തേയൻ, ഭാരതൻ, പരന്തപൻ, ധനഞ്ജയൻ. Words: ഭരതവംശജനേ, ശത്രുക്കളെ തപിപ്പിക്കുന്നവനേ.
+- വിവസ്വാൻ (വിവസ്വാനോട്), മനു, ഇക്ഷ്വാകു, വ്യാസൻ, നാരദൻ, അസിതൻ, ദേവലൻ, ഉശനസ്സ്.
+
+Settled after the first round:
+- adhikāra "claim" (2.47): not അധികാരം alone, which is power; aiśvarya "power" may keep അധികാരം. aiśvara "lordly": a word for ruling power, because ഈശ്വരീയം may be heard as "of God/Śiva"; "great lord" മഹാനാഥൻ.
+- dhṛti: ദൃഢത everywhere; the quoted ധൃതി always with its sense, because it is "hurry" today. daiva: glossed as fate. vairāgya "dispassion": വിരക്തി.
+- saṃkalpa: one wording in 4.19, 6.2, 6.4 and 6.24, no stronger than the English. yoni "womb": ഗർഭം in 14.3 and 14.4; one wording for wombs of rebirth in 13.22, 14.15, 14.18, 16.19 and 16.20.
+- prajñā "insight": ഉൾക്കാഴ്ച in 2.54 to 2.72; medhā in 10.34 another word.
+
+### Doubtful places
+
+| Place | Now | Question |
+|---|---|---|
+| 1-28, 2-1 and 2-10, meaning | നിരാശ | "Despair" (viṣīdan). The everyday sense may be closer to disappointment. Would വിഷാദം, the word in the traditional name of chapter 1, be better? |
+| 1-43, explanation | ‘ജാതി’യുടെ, അതായതു ജന്മത്തിന്റെ, ധർമങ്ങളും | The Sanskrit word jāti is quoted and glossed as birth, but today it means caste. Is the gloss enough? |
+| 2-3, meaning | പൗരുഷമില്ലായ്മ | "Unmanliness" (klaibya). Is it a natural taunt to a warrior, or can it be heard as a remark about impotence? |
+| 2-15, meaning (also 1-5) | മനുഷ്യരിലെ ഋഷഭമേ | "Bull among men" is kept literally. Do readers at home know ഋഷഭം as a bull, and is it heard as praise? |
+| 2-39, meaning | ഈ ബുദ്ധി നിനക്കു പറഞ്ഞുതന്നുകഴിഞ്ഞു | "This understanding has been told to you." ബുദ്ധി in daily speech is intelligence, which cannot be told. Would ഈ അറിവ് or ഈ ബോധം be clearer here? |
+| 2-46, meaning | അറിവുള്ള ബ്രാഹ്മണന് എല്ലാ വേദങ്ങൾകൊണ്ടുമുള്ള പ്രയോജനം | The verse is disputed, and the English leaves it open how much use the Vedas have. Does the Malayalam leave it equally open? |
+| 2-59, meaning | ദേഹിയിൽനിന്ന് | "The embodied one." Is ദേഹി understood without a gloss, or is ശരീരമുള്ളവനിൽനിന്ന് better? |
+| 3-29, meaning | മന്ദബുദ്ധികളെ | For "dull people". The word is also an insult for people with an intellectual disability. The explanation calls it blunt; is a milder word better? |
+| 4-12, explanation | അവിടുന്നിലേക്കു | The polite pronoun with a case ending ("towards him"), used in several chapters. Is it natural, or is അവിടുത്തേക്ക് or കൃഷ്ണനിലേക്ക് better? |
+| 4-19, meaning | ആഗ്രഹവും ഉദ്ദേശ്യവുമില്ലാത്തവ | For saṃkalpa "intention". സങ്കല്പം is "imagination" in daily speech, but "without ഉദ്ദേശ്യം" may be heard as "aimless". Chapter 6 has the longer സ്വന്തം ഇച്ഛയിൽനിന്നുള്ള ഉദ്ദേശ്യം; should it stand here too? |
+| 4-32, meaning | ബ്രഹ്മത്തിന്റെ വായിൽ | Literal "in the mouth". മുഖത്ത് would be heard as "on the face". Is വായിൽ too blunt for Brahman? |
+| 5-29, meaning | മഹാനാഥനായും | "Great lord" of all worlds. മഹേശ്വരൻ, the Sanskrit word, is a common name of Śiva, so it was replaced as in chapters 9 and 10. Is that right? |
+| 6-15, meaning | നിർവാണം കൊടുമുടിയായതുമായ ശാന്തി | Literal "peace that has nirvāṇa as its summit". Does the picture work in Malayalam, or is "ends in nirvāṇa" clearer? |
+| 6-16, meaning | അധികം തിന്നുന്നവനുള്ളതല്ല | തിന്നുക for "eat" here and in 5-8. In some regions it sounds coarse for people; is കഴിക്കുക or ഭക്ഷിക്കുക better? |
+| 6-34, meaning | അക്രമാസക്തം | "Violent" (pramāthi), said of the mind, now the same word as in 2.60. Is it too strong, as in news of violent crowds? |
+| 6-44, meaning | പവിത്രമായ വചനം | "The sacred word" (śabdabrahma). It read ശബ്ദം, which is mostly heard as "sound" or "noise". Is വചനം right, or does it sound like Bible language? |
+| 7-15, meaning | ആസുരമായ അവസ്ഥ | "A demonic way of being". Is this natural, or would ആസുരസ്വഭാവം be clearer? |
+| 8-3, meaning | പുറത്തേക്കുള്ള വിടൽ | "Sending forth" (visarga). The literal wording was kept because the sense is debated. Is it too bare or awkward to be understood? |
+| 9-3, explanation | ഉറച്ച ആശ്രയം | "Trust", given as a second translation of śraddhā beside വിശ്വാസം. The phrase can be heard as "firm support". Is there a better word for trust? |
+| 9-5, meaning | പ്രഭുത്വം നിറഞ്ഞ യോഗം | "Lordly yoga" (aiśvara). ഈശ്വരീയം was replaced because it may be heard only as "of God"; പ്രഭുത്വം can also suggest nobility of rank. Which is better? The choice should be the same in chapter 11. |
+| 9-26, meaning | ഉപഹാരം | "Gift" brought to God. It read കാഴ്ച, which is an offering but also "sight". Is ഉപഹാരം warm enough here? |
+| 9-32, meaning | പാപജന്മമുള്ളവർ | "Of sinful birth" is translated literally, as in the English. Is the wording acceptable to family readers beside the explanation that follows? |
+| 10-8, meaning | ഭാവം നിറഞ്ഞ് | "Filled with feeling" (bhāva). ഭാവം alone may be heard as a facial expression or mood. Is the feeling of love clear? |
+| 10-31, meaning | മകരമത്സ്യം | The makara is a legendary creature, part crocodile and part fish. Does "makara fish" mislead, so that മകരം alone would be better, although that is also a month? |
+| 10-34, meaning | മേധാശക്തി | For "insight" (medhā), kept apart from ഉൾക്കാഴ്ച, which stands for prajñā in chapter 2. Is it plain enough for a family, or would ധാരണാശക്തി be better? |
+| 11-3, meaning (also 11-8, 11-9) | അധീശത്വമുള്ള രൂപം | For "lordly form" (aiśvara). ഈശ്വരീയമായ was avoided because it is heard as "of God". Does the new phrase sound natural, or too political? 9-5 has the same word and must match. |
+| 13-22, meaning (also 14-15) | നല്ലതും ചീത്തയുമായ ഗർഭങ്ങളിൽ | "Good and bad wombs". ഗർഭം in daily speech is a pregnancy. Would ജന്മങ്ങൾ (births) be clearer? |
+| 14-3, meaning (also 14-4) | ഗർഭസ്ഥാനം | "The great Brahman is my womb". ഗർഭം alone would say "my pregnancy", so "place of the womb" is used. Is it natural and respectful? |
+| 14-5, meaning | മഹാബാഹോ | "Mighty-armed one" stays a Sanskrit form here and in most chapters, but is കരുത്തുറ്റ കൈകളുള്ളവനേ in 2-26, 2-68 and 10-1. Which should stand everywhere? |
+| 16-3, meaning | സ്വഭാവസമ്പത്ത് | "Endowment" (sampad), used throughout 16-3 to 16-5. The word adds "of character", because സമ്പത്ത് alone is money. Is it natural, also for the demonic side? |
+| 16-17, meaning | സ്വയം മഹത്ത്വം കല്പിക്കുന്നവർ | "Esteemed by themselves". സ്വയം ബഹുമാനിക്കുന്നവർ was replaced because it can be heard as healthy self-respect. Does the new phrase sound natural? |
+| 16-19, meaning | ആസുരമായ ഗർഭങ്ങളിലേക്കു | "Into demonic wombs" is literal here and in 16-20, as in chapter 14. Would ജന്മങ്ങൾ (births) be easier for a family reader? |
+| 16-21, meaning | ആഗ്രഹം, കോപം, അത്യാഗ്രഹം | "Desire, anger and greed". അത്യാഗ്രഹം is literally "excessive desire". Are the first and third clearly two different faults? |
+| 17-14, meaning | ബ്രഹ്മചര്യം | "Chastity". In daily speech this is lifelong celibacy. Is the wider sense of a disciplined life clear enough? |
+| 18-7, meaning | നിശ്ചയിക്കപ്പെട്ട കർമം | "Prescribed action" (niyata), also in 18-9 and 18-23. വിധിക്കപ്പെട്ട was replaced because it can mean fated or sentenced. Is it clear that a duty is meant? |
+| 18-14, explanation | ‘ദൈവം’ | The Sanskrit word daiva is quoted and glossed as fate, but ദൈവം is "God" today. Is the note that it is the Sanskrit word enough? |
+| 18-14, meaning | കർമത്തിന്റെ ഇരിപ്പിടം | "The seat of action". ഇരിപ്പിടം is also an ordinary seat or chair. Would ആധാരം be better? |
+| 18-34, meaning | ആഗ്രഹത്തെയും | "Desire" as one of the three aims of life, with dharma and wealth. Is the aim recognised without the word കാമം, which is heard as lust? |
+| 18-58, meaning | പ്രതിസന്ധികളും | "Difficulty" (durga, a place hard to get through). പ്രതിസന്ധി is close to "crisis". Would കടമ്പ or പ്രയാസം fit "cross over" better? |
+| 18-78, meaning | ഉറച്ച സദാചാരവും | "Firm right conduct" (nīti). നീതി was replaced because it is "justice" today, though it is the verse's own word. Which is better? |

@@ -6,6 +6,7 @@
 import { globSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { customs, intentionSources, prayerSources } from '../app/ekadashi-day/customs.ts'
+import { MESSAGES } from '../app/coach/messages.ts'
 import { lessons as lettersLessons } from '../app/learn-script/lessons.ts'
 import { courses } from '../app/learn-script/scripts.ts'
 import { scripts } from '../app/lib/scripts.ts'
@@ -37,6 +38,8 @@ export function englishLabels(): Map<string, string> {
     add(file, loose(code))
     if (TABLES.includes(file)) add(file, sentencesIn(code))
   }
+  // Recording your own voice shows these too. The rest of app/coach stays in English.
+  add('app/coach/messages.ts', Object.values(MESSAGES))
   add('app/ekadashi-day/customs.ts', [
     ...Object.values(customs).flat().flatMap(({ text, from }) => [text, ...from.map(({ label }) => label)]),
     ...[...intentionSources, ...prayerSources].map(({ label }) => label),
@@ -54,9 +57,12 @@ export function englishLabels(): Map<string, string> {
   const stories = json<Record<string, { story?: string; custom?: string }>>('content/ekadashi/stories.json')
   add('content/ekadashi/stories.json', Object.entries(stories).flatMap(([name, { story, custom }]) => [name, story, custom]))
   add('content/ekadashi/day-verses.json', Object.values(json<Record<string, { meaning: string }>>('content/ekadashi/day-verses.json')).map(({ meaning }) => meaning))
-  add('content/roadmap.json', json<{ milestones: { title: string }[] }>('content/roadmap.json').milestones.map(({ title }) => title))
-  const { themes } = json<{ themes: { title: string; about: string; groups: { title?: string }[] }[] }>('content/themes/vsn.json')
-  add('content/themes/vsn.json', themes.flatMap(({ title, about, groups }) => [title, about, ...groups.map((group) => group.title)]))
+  const { releases } = json<{ releases: { notes: { title: string; about: string }[] }[] }>('content/news.json')
+  add('content/news.json', releases.flatMap(({ notes }) => notes.flatMap(({ title, about }) => [title, about])))
+  for (const file of readdirSync('content/themes').sort().reverse()) {
+    const { themes } = json<{ themes: { title: string; about: string; groups: { title?: string }[] }[] }>(`content/themes/${file}`)
+    add(`content/themes/${file}`, themes.flatMap(({ title, about, groups }) => [title, about, ...groups.map((group) => group.title)]))
+  }
   return labels
 }
 

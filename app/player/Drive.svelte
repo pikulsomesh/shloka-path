@@ -25,6 +25,8 @@
         ? t('learning by ear')
         : t(rests[choices.pause]),
       choices.loop ? t('starting again at the end') : '',
+      session.preferences.spoken ? t('with the meaning read after each verse') : '',
+      session.preferences.drone ? t('with a soft drone') : '',
     ].filter(Boolean).join(', '),
   )
 </script>
@@ -61,7 +63,7 @@
       <p>Some of this chanting is unreviewed. A computer voice made it, and no person has checked it yet.</p>
     {/if}
   {/if}
-  <p><a href="#/listen/now">Change what plays</a></p>
+  <p><a class="go" href="#/listen/now">Change what plays</a></p>
 {/if}
 
 <style>

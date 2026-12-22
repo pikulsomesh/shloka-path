@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onArrival, takeArrival } from '../lib/local'
+  import { keepOffer, keptOffer, onArrival, takeArrival } from '../lib/local'
   import { holdInView } from '../lib/scroll'
   import { findVerse, verseTitle } from '../lib/text'
   import { inText } from '../lib/titles'
@@ -11,8 +11,10 @@
     there: () => string | null | undefined
     /** The verse on the screen now. */
     here: () => string | null | undefined
+    /** Shows a verse. Without it, the page is scrolled there. */
+    show?: (id: string) => void
   }
-  let { key, there, here }: Props = $props()
+  let { key, there, here, show }: Props = $props()
 
   // Kept apart from the saved place, which moves on as soon as the learner scrolls here.
   let reached = $state('')
@@ -22,7 +24,11 @@
     return found && section ? inText(found.text, verseTitle(found.verse, section)) : ''
   })
 
-  const offer = (id: string | null | undefined) => (reached = id && id !== here() ? id : '')
+  /** The offer is kept until it is answered, because the page may be reloaded before that. */
+  function offer(id: string | null | undefined) {
+    reached = id && id !== here() ? id : ''
+    keepOffer(key, reached)
+  }
 
   $effect(() => {
     const stop = onArrival([key], () => {
@@ -31,7 +37,8 @@
     })
     // Sync can be quicker than the page. The place is read now, before the page saves its own, and compared once the
     // page has settled on its verse.
-    const early = takeArrival(key) ? there() : null
+    const early = takeArrival(key) ? there() : keptOffer(key)
+    if (early) keepOffer(key, early)
     const settled = early ? setTimeout(() => offer(early), 1_000) : undefined
     return () => {
       stop()
@@ -40,10 +47,11 @@
   })
 
   function go() {
-    const article = document.getElementById(reached)
-    if (article) void holdInView(article)
+    const article = !show && document.getElementById(reached)
+    if (show) show(reached)
+    else if (article) void holdInView(article)
     else location.hash = `#/read/${reached}`
-    reached = ''
+    offer('')
   }
 </script>
 
@@ -52,8 +60,8 @@
   {#if title}
     <p>
       <span>On another device: {title}</span>
-      <button type="button" onclick={go}>Go there</button>
-      <button type="button" onclick={() => (reached = '')}>Stay here</button>
+      <button type="button" class="chip" onclick={go}>Go there</button>
+      <button type="button" class="chip" onclick={() => offer('')}>Stay here</button>
     </p>
   {/if}
 </div>
@@ -61,5 +69,4 @@
 <style>
   p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0.25rem 0 0; padding: 0 0.75rem; background: var(--accent-wash); border-radius: 0.5rem; }
   span { flex: 1 1 auto; }
-  button { min-height: 2.75rem; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
 </style>

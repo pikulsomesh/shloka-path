@@ -31,14 +31,14 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 ## Adding a language
 
 1. Translate the list from `node tools/labels.ts todo bn`, and put it in with `add bn`. The app finds the new file by itself.
-2. Look at every screen at 320 pixels wide. The five menu entries must stay on one row.
+2. Look at every screen at 320 pixels wide. The menu entries must stay on one row.
 3. Add the language to the offer in `app/meanings/LanguageOffer.svelte`, to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
 
 ## What stays in English
 
 | Where | Why |
 |---|---|
-| The lessons on sounds, the story behind each text, the stories behind names, notes on words, and the notes on the offering forms and prayers | Long texts, which need a careful round of their own. Their buttons and headings are translated |
+| The lessons on sounds, the story behind each text, notes on words, and the notes on the offering forms and prayers | Long texts, which need a careful round of their own. Their buttons and headings are translated |
 | The 1927 commentary | It is a published English book |
 | The pages for checking breaks and audio, and the hidden speech trial | Only for the people who check the app |
 | Names of cities, sources and people | They are names |

@@ -15,6 +15,7 @@
   import EarTick from './EarTick.svelte'
   import ListEditor from './ListEditor.svelte'
   import Meanings from './Meanings.svelte'
+  import SpokenTick from './SpokenTick.svelte'
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
   import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
@@ -121,9 +122,9 @@
       </p>
       <div class="play"><Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} /></div>
       {#if !player.active && session.place > 0}
-        <button type="button" class="quiet" onclick={() => session.start(0)}>Start from the beginning</button>
+        <button type="button" class="quiet chip" onclick={() => session.start(0)}>Start from the beginning</button>
       {:else if !player.active && choices.kind !== 'whole'}
-        <button type="button" class="quiet" onclick={() => session.playWhole()}>Play the whole {texts[0]?.title}</button>
+        <button type="button" class="quiet chip" onclick={() => session.playWhole()}>Play the whole {texts[0]?.title}</button>
       {/if}
       <a class="drive" href="#/drive">Drive mode</a>
       <div class="notes">
@@ -146,7 +147,7 @@
     </section>
 
     <section class="choices" aria-label="Choices">
-      <Shelf fold="All texts" open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
+      <Shelf folded open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
       <div>
         <label class="tick">
           <input type="checkbox" checked={choices.meanings} onchange={(event) => session.showMeanings(event.currentTarget.checked)} />
@@ -229,7 +230,7 @@
               </select>
             </label>
           {/if}
-          <a class="voices" href="#/voice">{voices.list.length ? 'Your voices' : 'Use a voice you know'}</a>
+          <a class="voices go" href="#/voice">{voices.list.length ? 'Your voices' : 'Use a voice you know'}</a>
           <h2>How it plays</h2>
           <Choice
             label="Speed"
@@ -253,6 +254,14 @@
             <input type="checkbox" checked={how.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
             Start again after the last verse
           </label>
+          <SpokenTick spoken={choices.spoken} onchange={(spoken) => session.speakMeanings(spoken)} />
+          <div>
+            <label class="tick">
+              <input type="checkbox" checked={choices.drone} aria-describedby="drone-about" onchange={(event) => session.useDrone(event.currentTarget.checked)} />
+              Soft drone under the chanting
+            </label>
+            <p class="about" id="drone-about">A steady sound like a tanpura, made on this device and tuned to the computer voice.</p>
+          </div>
           <label class="field">
             <span>Sleep timer</span>
             <select value={session.sleep} onchange={(event) => session.setSleep(Number(event.currentTarget.value))}>
@@ -286,19 +295,9 @@
     border: 1px solid var(--accent);
     border-radius: 1.65rem;
     font-weight: 600;
-    text-decoration: none;
   }
   .outline { min-height: 2.75rem; border: 1px solid var(--accent); border-radius: 1.4rem; background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
-  .quiet {
-    display: block;
-    width: 100%;
-    min-height: 2.75rem;
-    margin-top: 0.5rem;
-    border: 0;
-    background: none;
-    color: var(--accent);
-    cursor: pointer;
-  }
+  .quiet { width: 100%; margin-top: 0.5rem; }
   summary { min-height: 2.75rem; line-height: 2.75rem; color: var(--accent); font-weight: 600; cursor: pointer; }
   .more { display: grid; gap: 1.25rem; padding-top: 0.75rem; }
   h2 { margin-top: 0.5rem; }
@@ -306,7 +305,7 @@
   .label { padding: 0.1rem 0.45rem; border: 1px solid var(--accent); border-radius: 0.3rem; color: var(--accent); font-size: 0.875rem; }
   /* The column may be narrower than the longest word beside a meaning. Safari would widen the page instead. */
   .choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; min-width: 0; }
-  .voices { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .voices { justify-self: start; }
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
@@ -318,6 +317,7 @@
     border-radius: 0.5rem;
     background: var(--raised);
   }
+  .about { margin: 0; color: var(--muted); }
   .tick { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
   .tick input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
   @media (min-width: 52rem) {

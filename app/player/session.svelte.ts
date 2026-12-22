@@ -1,4 +1,6 @@
 import { between, describeRange, setsOfTen, type PlayerItem } from './catalog'
+import { Drone } from './drone'
+import { canSpeak, Teller } from './speak'
 import { listItems, readyLists, type PlayList } from './lists'
 import { sharedPlayer, type PlayerOptions } from './player.svelte'
 import { KEY, loadPreferences, plain, savePreferences, type ChoiceKind, type Preferences } from './preferences'
@@ -25,6 +27,8 @@ class Session {
 
   /** Whose playlist is in the player. A lesson has its own way of playing. */
   private owner: 'listen' | 'lesson' = 'listen'
+  private drone: Drone | undefined
+  private voice: Teller | undefined
 
   constructor() {
     this.player.configure(this.how)
@@ -83,6 +87,8 @@ class Session {
 
   /** Seconds left to hear from there. */
   get length(): number | undefined {
+    // Nobody can say how long the device's voice takes.
+    if (this.preferences.spoken) return undefined
     return playingSeconds(this.playable.slice(this.place), this.how)
   }
 
@@ -91,6 +97,9 @@ class Session {
     const asleepAt = this.player.active ? this.player.sleepAt : undefined
     this.owner = 'listen'
     this.player.configure(this.how)
+    this.player.accompany(this.company)
+    this.player.readMeanings(this.teller)
+    this.teller?.prepare()
     this.player.start(this.playable, from, kind === 'whole' ? (item) => this.remember(text, item) : undefined)
     this.player.sleepAfter(this.sleep)
     // Starting a verse again must not give the timer a new full length.
@@ -101,6 +110,8 @@ class Session {
   startLesson(item: PlayerItem): void {
     this.owner = 'lesson'
     this.player.configure(this.preferences.lesson)
+    this.player.accompany(undefined)
+    this.player.readMeanings(undefined)
     this.player.start([item])
   }
 
@@ -124,6 +135,28 @@ class Session {
 
   showMeanings(meanings: boolean): void {
     this.save({ ...this.preferences, meanings })
+  }
+
+  private get company(): Drone | undefined {
+    return this.preferences.drone ? (this.drone ??= new Drone()) : undefined
+  }
+
+  /** The drone starts and stops at once. Must be called from a tap. */
+  useDrone(drone: boolean): void {
+    this.save({ ...this.preferences, drone })
+    if (this.owner === 'listen') this.player.accompany(this.company)
+  }
+
+  private get teller(): Teller | undefined {
+    return this.preferences.spoken && canSpeak() ? (this.voice ??= new Teller()) : undefined
+  }
+
+  /** Meanings are read from the next verse on. Must be called from a tap. */
+  speakMeanings(spoken: boolean): void {
+    this.save({ ...this.preferences, spoken })
+    if (this.owner !== 'listen') return
+    this.player.readMeanings(this.teller)
+    if (this.player.active) this.teller?.prepare()
   }
 
   chooseText(text: string): void {

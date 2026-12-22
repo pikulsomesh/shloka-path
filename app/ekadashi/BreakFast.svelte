@@ -13,7 +13,7 @@
 
 <p>
   {#each endings as ending, i (ending.tradition)}
-    {#if i > 0}<br />{/if}{t(names[ending.tradition])}: {writeWindow(ending.window, dated)}{now && isOver(ending, now) ? ` (${t('passed')})` : ''}
+    {#if i > 0}<br />{/if}{t(names[ending.tradition])}: {writeWindow(ending.window, dated)}{now && isOver(ending, now) ? ` ${t('(passed)')}` : ''}
   {/each}
 </p>
 

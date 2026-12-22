@@ -83,6 +83,15 @@ test('one tap at the top of any page signs in, and sign out is one tap away', as
   await page.reload()
   await page.getByRole('banner').getByRole('button', { name: 'Signed in' }).click()
   await expect(panel).toContainText('Last synced')
+  // A sync that fails is said in words, and goes away once it works again.
+  await page.context().setOffline(true)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).toContainText('No connection.')
+  await panel.getByRole('button', { name: 'Close' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'Not synced' }).click()
+  await page.context().setOffline(false)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).not.toContainText('No connection.')
   await panel.getByRole('button', { name: 'Sign out' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
   await expect(page.getByRole('banner').getByRole('button', { name: 'Sign in' })).toBeVisible()
@@ -154,8 +163,9 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   const offer = laptop.getByText(/On another device: Verse 4[23]/)
   await expect(offer).toBeVisible({ timeout: 15_000 })
   await expect(laptop.locator('#vsn-names-2')).toBeInViewport()
+  const [, offered] = (await offer.textContent())!.match(/Verse (\d+)/)!
   await laptop.getByRole('button', { name: 'Go there' }).click()
-  await expect(laptop.locator('#vsn-names-43')).toBeInViewport()
+  await expect(laptop.locator(`#vsn-names-${offered}`)).toBeInViewport()
   await expect(offer).toBeHidden()
 
   await openAt(laptop, 'listen/now')

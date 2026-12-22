@@ -15,14 +15,18 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 - **First browsers:** Chrome, then Samsung Internet. Both are built on the same engine.
 - **Installing:** Chrome gives the app its own install button. Samsung Internet does not always do so, and its steps are shown instead.
 - **Saved data:** an origin may use up to [60% of the disk](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria). The app asks the browser to keep its data. Chrome decides without asking the reader. Chrome and Samsung Internet do not share progress.
-- **Sound:** Listen uses the phone's own media controls. A test with a locked phone is still to be done.
+- **Sound:** Listen uses the phone's own media controls. A test with a locked phone is still to be done. Spoken meanings stop with the screen: Chrome speaks only while the app can be seen ([source](https://chromium.googlesource.com/chromium/src/+/main/content/browser/speech/tts_environment_android_impl.h)). The chanting goes on without them.
 
 ## iPhone
 
 - **Every browser uses Safari's engine** in most countries, so limits are mostly the same in Chrome.
 - **Installing first matters most here.** Safari may delete saved progress after seven days of use without a visit, and the installed app does not share progress with Safari. That is why the iPhone guide begins with this.
 - **Space:** from version 17, up to about 60% of the disk, also when installed ([WebKit](https://webkit.org/?p=14403)).
-- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). Listen plays one clip for each verse, so chanting may stop after a verse. Whether current versions still do this is unknown. The report says that an ordinary Safari tab is not affected, so the guide suggests Safari for listening with the screen off.
+- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). The report says that an ordinary Safari tab is not affected, so the guide suggests Safari if the chanting stops.
+  - **What other developers found:** the app's sound is closed when a track plays to its *end* in the background, not when it is paused or moved ([Andy Yeung](https://amsyn.org/articles/iphone-music-pwa-lock-screen-playback), and a [report from Safari 27](https://github.com/ChadFarrow/boostmebitch/pull/651)). Apple has not confirmed this.
+  - **What Listen does on an iPhone or iPad:** it joins about five minutes of verses into one track. Repeats, starting again and the change to the next track happen in the silence half a second before the end, so no track ends while more is to come. The buttons for the lock screen are set again whenever sound begins.
+  - **State:** untested on a real iPhone or iPad. In Chromium that was told it is an iPhone, and in WebKitGTK, a relative of Safari for Linux, ten verses played as one track without an end, and the lit words matched. Other devices keep one track for each verse.
+  - **Spoken meanings and the drone:** Safari stops the device's voice when the screen goes off ([report](https://weboutloud.io/bulletin/speech_synthesis_in_safari/)), so the meanings are passed over until it is on again. Whether the drone goes on with the screen off, and whether iOS lowers the chanting while the voice speaks, is untested.
 - **Keeping the screen on:** works in installed apps from iOS 18.4 ([254545](https://bugs.webkit.org/show_bug.cgi?id=254545)).
 
 ## What was tried

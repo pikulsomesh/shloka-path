@@ -99,6 +99,7 @@
   <button class="progress-button main" disabled={busy || !valid}>Begin</button>
   {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
 </form>
+<p><a class="family go" href="#/vow/family">Share out a reading in your family</a></p>
 
 <style>
   .back { margin: 0 0 0.25rem; }

@@ -1,4 +1,5 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
+import { test } from './scroll'
 import AxeBuilder from '@axe-core/playwright'
 
 test('Read leads to the story behind a text, and its sources lead back to the verses', async ({ page }) => {

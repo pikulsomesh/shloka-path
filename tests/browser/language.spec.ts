@@ -104,7 +104,39 @@ test.describe('with a browser that asks for Hindi', () => {
 
 test('search finds a verse by a Hindi word, and says so in Hindi', async ({ page }) => {
   await start(page, { meanings: 'hi', menus: 'on' })
-  await page.goto('./#/read/text/vsn')
-  await page.getByLabel('श्लोक, नाम या अर्थ खोजें').fill('जगत')
+  await page.goto('./#/list/text/vsn')
+  await page.getByLabel('ग्रंथ, श्लोक, कथा या पन्ना खोजें').fill('जगत')
   await expect(page.getByRole('status').filter({ hasText: /मिले|मिला/ })).toBeVisible()
+})
+
+for (const language of ['hi', 'or']) for (const signedIn of [false, true]) {
+  test(`in ${language}, the top of the page stays on one row when signed ${signedIn ? 'in' : 'out'}`, async ({ page }) => {
+    await page.route(/assets\/firebase/, (route) => route.abort())
+    await start(page, { meanings: language, menus: 'on' })
+    if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
+    await page.goto('./#/credits')
+    await expect(page.locator('html')).toHaveAttribute('lang', language)
+    const parts = [page.locator('header .name'), page.locator('header .theme'), page.locator('header .settings'), page.locator('header .account')]
+    for (const width of [320, 360, 412, 700, 768, 800, 1000, 1100]) {
+      await page.setViewportSize({ width, height: 800 })
+      const middles = await Promise.all(parts.map(async (part) => { const box = (await part.boundingBox())!; return Math.round(box.y + box.height / 2) }))
+      if (width >= 360) expect(Math.max(...middles) - Math.min(...middles), `${width}: ${middles}`).toBeLessThanOrEqual(2)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), String(width)).toBeLessThanOrEqual(0)
+      const menu = (await page.locator('header nav').boundingBox())!
+      if (width >= 768 && !(await page.evaluate(() => matchMedia('(pointer: coarse)').matches))) expect(menu.y, String(width)).toBeLessThan(middles[0]!)
+    }
+  })
+}
+
+test.describe('on a tablet held sideways', () => {
+  test.use({ viewport: { width: 1180, height: 820 }, hasTouch: true, isMobile: true })
+
+  test('the page keeps clear of the menu at the left, whatever the language', async ({ page }) => {
+    await start(page, { meanings: 'hi', menus: 'on' })
+    await page.goto('./#/read')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'hi')
+    const menu = (await page.locator('header nav').boundingBox())!
+    const heading = (await page.getByRole('heading', { level: 1 }).boundingBox())!
+    expect(heading.x).toBeGreaterThanOrEqual(menu.x + menu.width)
+  })
 })

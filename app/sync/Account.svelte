@@ -56,7 +56,7 @@
 {:else}
   <p>
     Practise on your phone and carry on from your laptop. What syncs is kept in a record at Google that no other learner
-    can open. The app works without signing in too.
+    can open. Your notes, recordings, birth star and pasted verses stay on this device. The app works without signing in too.
   </p>
   <p>New here? The same button makes your account.</p>
   <div class="actions">

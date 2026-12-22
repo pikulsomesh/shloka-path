@@ -5,4 +5,4 @@
   let { text }: { text: Text } = $props()
 </script>
 
-{#if hasAbout(text.id)}<p><a href="#/about/{text.id}">The story behind this text</a></p>{/if}
+{#if hasAbout(text.id)}<p><a class="go" href="#/about/{text.id}">The story behind this text</a></p>{/if}

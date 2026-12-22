@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import Features from './Features.svelte'
   import { install } from './install.svelte'
   import InstallSteps from './InstallSteps.svelte'
   import Keys from './Keys.svelte'
@@ -11,6 +12,7 @@
   let { rest }: { rest: string[] } = $props()
 
   const sections = [
+    { id: 'features', title: 'What you can do here' },
     { id: 'marks', title: 'Reading the marks' },
     { id: 'letters', title: 'Saying the letters' },
     { id: 'scripts', title: 'Reading in other scripts' },
@@ -34,7 +36,7 @@
 <nav aria-label="On this page">
   <ul>
     {#each sections as { id, title } (id)}
-      <li><a href="#/help/{id}" onclick={() => show(id)}>{title}</a></li>
+      <li><a class="opens" href="#/help/{id}" onclick={() => show(id)}>{title}</a></li>
     {/each}
   </ul>
 </nav>
@@ -42,7 +44,9 @@
 {#each sections as { id, title } (id)}
   <section id="help-{id}" aria-labelledby="help-{id}-title">
     <h2 id="help-{id}-title">{title}</h2>
-    {#if id === 'marks'}
+    {#if id === 'features'}
+      <Features />
+    {:else if id === 'marks'}
       <Marks />
     {:else if id === 'letters'}
       <Letters />
@@ -64,8 +68,9 @@
 {/each}
 
 <style>
-  nav ul { margin: 0.5rem 0 0; padding: 0; list-style: none; }
-  nav a { display: inline-block; line-height: 2.75rem; }
+  nav ul { max-width: 40rem; margin: 0.5rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  nav li { border-bottom: 1px solid var(--line); }
+  nav a { display: block; font-weight: 600; line-height: 2.75rem; }
   section { margin-top: 2rem; padding-top: 0.25rem; border-top: 1px solid var(--line); scroll-margin-top: 0.5rem; }
   h2 { margin-top: 1.25rem; }
 </style>
