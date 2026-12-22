@@ -111,6 +111,19 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 .card > :first-child { margin-top: 0; }
 .card > :last-child { margin-bottom: 0; }
 
+/*
+ * The first moments of a first visit, in index.html. Things stand where the app then puts them. It uses the letters
+ * that the device has: fetching the app's typefaces now would hold up the app itself, by 1.4 seconds on a slow phone.
+ */
+.arriving { --verse: Georgia, 'Noto Serif', serif; --deva: serif; max-width: var(--page); margin: 0 auto; padding: max(0.5rem, var(--above)) 1.25rem; }
+.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--verse); }
+.arriving .today { margin: 1.25rem 0 1rem; font: 700 clamp(2rem, 1.6rem + 1.8vw, 2.75rem)/1.2 var(--verse); letter-spacing: -0.01em; }
+.arriving section { min-height: 15rem; padding: 1.5rem; border-radius: 1.5rem; background: linear-gradient(150deg, var(--panel), var(--panel-end)); }
+.arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
+.arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
+.arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving [role='status'] { color: var(--muted); }
+
 /* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */
 @media print {
   :root, :root[data-theme='dark'] { color-scheme: light; }

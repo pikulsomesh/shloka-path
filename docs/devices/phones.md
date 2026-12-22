@@ -62,4 +62,8 @@ Measured on 2026-12-21 in Chromium, middle of three runs, first with the app as 
 | Changing to By meaning | 1.5 s, now 0.3 s | 0.3 s, now 0.1 s |
 | Opening the full reading | 1.7 s, now 0.5 s | 0.3 s, now 0.2 s |
 
+A first visitor also sees the welcome from `index.html` while the app itself loads. On the slow phone with all eight texts in, on 2026-12-22, it appears after 0.6 s and the app is ready after 2.6 s. Before, the screen stayed empty until then.
+
+Every text is part of the first download. Loading the others only when they are opened would save about 0.7 s of those 2.6 s, on a first visit only. It has not been done: Search, Practise, Listen, Review and saved verses all expect every text to be there from the start.
+
 An iPhone gets the quicker opening of long texts from Safari 27. Older versions lay out the whole text at once, because they would otherwise jump while scrolling ([release notes](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes)).
