@@ -15,8 +15,8 @@
 
 <h2>How it is made</h2>
 <p>
-  The texts come from open libraries and old printed books. Claude, an AI model by Anthropic, prepared the word breaks and wrote
-  most of the meanings. The chanting is made with a computer voice called Vāgdhenu.
+  The texts come from open libraries and old printed books. The word breaks and most of the meanings were prepared for this app, and
+  the chanting is made with a computer voice called Vāgdhenu. Credits names every source, and who did what.
 </p>
 <p><a class="go" href="#/credits">Sources and credits</a></p>
 

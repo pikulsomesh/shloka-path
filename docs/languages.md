@@ -8,7 +8,7 @@ English is the language of the app. A reader can put the menus, buttons, help an
 - A script that belongs to one language brings the meanings in that language, and leaves the menus as they are. Roman and Devanagari are used for all Sanskrit, so with them the meanings go back to English. This stops once the reader chooses another language, or chooses English beside such a script. The rule is in `app/lib/settings.svelte.ts`.
 - For Hindi and Odia there is a tick below it, **Menus and buttons too**, on at first.
 - Somebody who chose Hindi or Odia when the choice was only for meanings keeps English menus until they tick it.
-- Somebody whose browser asks for Hindi or Odia is offered it once on Today, in that language. The app never changes its language by itself.
+- On a first visit Home shows the nine languages as buttons, each by its own name. It goes once one is chosen, or once the welcome is closed. Somebody who has been here before sees it only if their browser asks for one of the other languages, which is then marked. The app never changes its language by itself.
 - A label with no translation is shown in English.
 
 ## How it works
@@ -34,7 +34,7 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 
 1. Translate the list from `node tools/labels.ts todo bn`, and put it in with `add bn`. The app finds the new file by itself.
 2. Look at every screen at 320 pixels wide. The menu entries must stay on one row.
-3. Add the language to the offer in `app/meanings/LanguageOffer.svelte`, to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
+3. Add the language to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
 
 ## What stays in English
 
