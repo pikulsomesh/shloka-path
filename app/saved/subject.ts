@@ -2,7 +2,7 @@ import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
 import { settings, show } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
-import { findVerse, nameOf, namesOf, texts, verseTitle } from '../lib/text'
+import { findVerse, nameOf, namesOf, pageOfName, texts, verseTitle } from '../lib/text'
 import { languages } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
@@ -52,9 +52,7 @@ function findName(id: string): Subject | undefined {
   for (const verse of text.verses) {
     const word = verse.lines.flatMap(({ words }) => words).find((word) => nameOf(word) === about)
     if (!word) continue
-    // Only the names of the Viṣṇu Sahasranāma have pages of their own.
-    const href = textId === 'vsn' ? `#/name/${about.n}` : `#/read/${verse.id}/${about.n}`
-    return { id, verse, licence: text.licence, title: t`${text.title}, name ${about.n}`, href, opening: word.form, name: { about, word } }
+    return { id, verse, licence: text.licence, title: t`${text.title}, name ${about.n}`, href: pageOfName(about), opening: word.form, name: { about, word } }
   }
 }
 
