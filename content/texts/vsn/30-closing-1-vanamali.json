@@ -1,0 +1,226 @@
+{
+  "section": "vanamali",
+  "title": "After the thousand names",
+  "verses": [
+    {
+      "id": "vsn-vanamali-names-refrain",
+      "section": "vanamali",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīsarvapraharaṇāyudha oṃ nama iti",
+          "easy": "śrīsarva-praharaṇā-yudha oṃ nama iti",
+          "words": [
+            {
+              "form": "śrīsarvapraharaṇāyudhaḥ",
+              "parts": ["śrī", "sarva", "praharaṇa", "āyudhaḥ"],
+              "at": [0],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "who has every weapon for striking",
+              "confidence": "high"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [1],
+              "join": "ḥ drops before o",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-vanamali-1",
+      "section": "vanamali",
+      "metre": "anushtubh",
+      "meaning": "May Śrīmān Nārāyaṇa, Viṣṇu, Vāsudeva — who wears the forest-garland and bears the mace, the bow Śārṅga, the conch, the discus and the sword Nandaka — protect us.",
+      "meaningSource": "open data",
+      "lines": [
+        {
+          "printed": "vanamālī gadī śārṅgī śaṅkhī cakrī ca nandakī",
+          "easy": "vanamālī gadī śārṅgī śaṅkhī cakrī ca nandakī",
+          "words": [
+            {
+              "form": "vanamālī",
+              "parts": ["vana", "mālī"],
+              "at": [0],
+              "meaning": "wearing a garland of forest flowers",
+              "confidence": "high",
+              "note": "wearing the vanamālā, the garland of forest flowers"
+            },
+            {
+              "form": "gadī",
+              "parts": ["gadī"],
+              "at": [1],
+              "meaning": "bearer of the mace",
+              "confidence": "high"
+            },
+            {
+              "form": "śārṅgī",
+              "parts": ["śārṅgī"],
+              "at": [2],
+              "meaning": "bearer of the bow Śārṅga",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhī",
+              "parts": ["śaṅkhī"],
+              "at": [3],
+              "meaning": "bearer of the conch",
+              "confidence": "high"
+            },
+            {
+              "form": "cakrī",
+              "parts": ["cakrī"],
+              "at": [4],
+              "meaning": "bearer of the discus",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [5],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "nandakī",
+              "parts": ["nandakī"],
+              "at": [6],
+              "meaning": "bearer of the sword Nandaka",
+              "confidence": "high",
+              "note": "bearer of the sword Nandaka"
+            }
+          ]
+        },
+        {
+          "printed": "śrīmān nārāyaṇo viṣṇurvāsudevo’bhirakṣatu",
+          "easy": "śrīmān nārāyaṇo viṣṇur-vāsu-devo-’bhirakṣatu",
+          "words": [
+            {
+              "form": "śrīmān",
+              "parts": ["śrīmān"],
+              "at": [0],
+              "meaning": "glorious, ever with Śrī",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇaḥ",
+              "parts": ["nārāyaṇaḥ"],
+              "at": [1],
+              "meaning": "Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣṇuḥ",
+              "parts": ["viṣṇuḥ"],
+              "at": [2],
+              "join": "aḥ before v becomes o",
+              "meaning": "Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "vāsudevaḥ",
+              "parts": ["vāsudevaḥ"],
+              "at": [2],
+              "join": "ḥ before v becomes r",
+              "meaning": "Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "abhirakṣatu",
+              "parts": ["abhirakṣatu"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "may he protect",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "vsn-vanamali-1-refrain",
+      "section": "vanamali",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "śrīvāsudevo’bhirakṣatu oṃ nama iti",
+          "easy": "śrīvāsu-devo-’bhirakṣatu oṃ nama iti",
+          "words": [
+            {
+              "form": "śrīvāsudevaḥ",
+              "parts": ["śrī", "vāsudevaḥ"],
+              "at": [0],
+              "meaning": "glorious Vāsudeva",
+              "confidence": "high"
+            },
+            {
+              "form": "abhirakṣatu",
+              "parts": ["abhirakṣatu"],
+              "at": [0],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "om",
+              "parts": ["om"],
+              "at": [1],
+              "join": "u stays before om, because of the pause",
+              "meaning": "the sacred syllable Om",
+              "confidence": "high",
+              "note": "u and o are left unjoined because there is a pause before om"
+            },
+            {
+              "form": "namaḥ",
+              "parts": ["namaḥ"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "a bow, salutation",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [3],
+              "join": "ḥ drops before i",
+              "meaning": "thus, marks what was quoted",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

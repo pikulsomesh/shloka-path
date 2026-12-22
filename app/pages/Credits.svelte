@@ -17,6 +17,11 @@
   Name derivations from <a href="https://github.com/tbdasap/vyutpatti">Vyutpatti</a> (MIT) are used as evidence for the
   word breaks.
 </p>
+<p>
+  The three closing stotrams are traditional. They were typed from the
+  <a href="https://www.prapatti.com/slokas/english/vishnusahasranaamam.pdf">Prapatti PDF</a>, prepared by Sunder Kidāmbi, and
+  compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
+</p>
 
 <h2>This app</h2>
 <p>
@@ -24,9 +29,22 @@
   <a href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
 <p>
+  Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
+  Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
+</p>
+<p>
   Typefaces: Gentium Plus by SIL International and Tiro Devanagari Sanskrit by Tiro Typeworks, both under the SIL Open Font
   License.
 </p>
 
 <h2>Privacy</h2>
-<p>The app has no analytics and no tracking. What you do in it stays on your device.</p>
+<p>
+  The app has no analytics and no tracking. What you do in it stays on your device, unless you turn on sync in
+  <a href="#/settings">Settings</a>.
+</p>
+<p>
+  With sync on, you sign in with Google, and your practice history and settings are also kept in this app’s Google Firebase
+  project. Other learners can’t open them. The person who runs the app could, because they manage that project. Your email
+  address is kept by the sign-in service and is not copied into your progress. Deleting your account in Settings removes
+  all of it.
+</p>

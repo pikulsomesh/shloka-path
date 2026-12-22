@@ -1,9 +1,11 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import Lotus from './lib/Lotus.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
-  import { pluginPages } from './lib/plugins'
+  import { bars, pluginPages } from './lib/plugins'
   import { parseRoute } from './lib/route'
   import { saveSettings, settings } from './lib/settings.svelte'
+  import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
@@ -11,9 +13,8 @@
   import Today from './pages/Today.svelte'
 
   const links = [
-    { page: 'today', label: 'Today', order: 10 },
-    { page: 'read', label: 'Read', order: 20 },
-    { page: 'settings', label: 'Settings', order: 90 },
+    { page: 'today', label: 'Today', order: 10, icon: 'M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z' },
+    { page: 'read', label: 'Read', order: 20, icon: 'M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14' },
     ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
@@ -21,9 +22,14 @@
   let route = $state(parseRoute(location.hash, pages))
   let offline = $state<OfflineState>('preparing')
   let main: HTMLElement
-  const Plugin = $derived(pluginPages.find((page) => page.route === route.page)?.component)
+  const plugin = $derived(pluginPages.find((page) => page.route === route.page))
+  const Plugin = $derived(plugin?.component)
+  const quiet = $derived(plugin?.quiet?.(route.rest) ?? false)
+  const lit = $derived(plugin?.parent ?? route.page)
 
   onMount(() => {
+    history.scrollRestoration = 'manual'
+    nameWindow()
     prepareOffline((state) => (offline = state))
   })
 
@@ -37,28 +43,48 @@
     saveSettings()
   })
 
+  const appTitle = document.title
+
+  /** Names the page for screen readers, tabs and history. */
+  function nameWindow() {
+    const heading = main.querySelector('h1')?.textContent?.trim()
+    document.title = heading ? `${heading} · ${appTitle}` : appTitle
+  }
+
   async function follow() {
     const before = route.page
     route = parseRoute(location.hash, pages)
-    if (route.page === before) return
+    if (route.page === before) return tick().then(nameWindow)
+    window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
-    window.scrollTo(0, 0)
+    nameWindow()
     main.focus({ preventScroll: true })
   }
 </script>
 
 <svelte:window onhashchange={follow} />
 
-<header>
-  <a class="name" href="#/today">Shloka Path</a>
-  <nav aria-label="Main">
-    {#each links as link (link.page)}
-      <a href="#/{link.page}" aria-current={route.page === link.page ? 'page' : undefined}>{link.label}</a>
-    {/each}
-  </nav>
-</header>
+<!-- A button, because a link to #main would be read as a page address. -->
+<button type="button" class="skip" onclick={() => main.focus()}>Skip to the page</button>
 
-<main bind:this={main} tabindex="-1">
+{#if !quiet}
+  <header>
+    <a class="name" href="#/today"><Lotus />Shloka Path</a>
+    <a class="settings" href="#/settings" aria-current={route.page === 'settings' ? 'page' : undefined}>Settings</a>
+    <nav aria-label="Main">
+      {#each links as link (link.page)}
+        <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={link.icon} /></svg>
+          {link.label}
+        </a>
+      {/each}
+    </nav>
+  </header>
+{/if}
+<!-- Always here, so that no release is missed, but out of sight during a full reading or a drive. -->
+<div hidden={quiet}><UpdateNotice /></div>
+
+<main bind:this={main} tabindex="-1" class={{ quiet }}>
   {#if Plugin}
     <Plugin rest={route.rest} />
   {:else if route.page === 'read'}
@@ -74,47 +100,75 @@
   {/if}
 </main>
 
-<footer>
-  <a href="#/status">Progress</a>
-  <a href="#/credits">Credits</a>
-</footer>
+{#if !quiet}
+  {#each bars.filter(({ hideOn }) => !hideOn.includes(route.page)) as { component: Bar }, i (i)}
+    <div class="bar"><Bar /></div>
+  {/each}
+{/if}
 
 <style>
+  .skip { position: absolute; top: 0; left: 0; z-index: 20; padding: 0.75rem 1.25rem; border: 0; background: var(--action); color: var(--on-action); }
+  .skip:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; overflow: hidden; }
   header {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
+    align-items: center;
     gap: 0 1.5rem;
     max-width: 60rem;
     margin: 0 auto;
     padding: max(0.5rem, env(safe-area-inset-top)) 1.25rem 0;
   }
-  .name {
-    font: 700 1.25rem/2.75rem var(--verse);
-    color: var(--ink);
-    text-decoration: none;
-  }
-  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-  nav a {
-    line-height: 2.75rem;
-    color: var(--muted);
-    text-decoration: none;
-    border-bottom: 2px solid transparent;
-  }
-  nav a[aria-current] { color: var(--ink); border-color: var(--mark); }
+  header a { line-height: 2.75rem; color: var(--muted); text-decoration: none; }
+  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); margin-right: auto; display: flex; align-items: center; gap: 0.5rem; }
+  .name :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
+  header a[aria-current] { color: var(--accent); }
+  nav { display: flex; gap: 0 1.5rem; }
+  nav a { display: flex; align-items: center; gap: 0.4rem; border-bottom: 2px solid transparent; }
+  nav a[aria-current] { border-color: var(--accent); }
+  nav svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  .settings { order: 1; }
   main {
     max-width: 60rem;
     margin: 0 auto;
-    padding: 1.75rem 1.25rem 2rem;
+    padding: 1.25rem 1.25rem 2.5rem;
     outline: none;
   }
-  footer {
-    display: flex;
-    gap: 1.5rem;
-    max-width: 60rem;
-    margin: 0 auto;
-    padding: 0 1.25rem max(1.5rem, env(safe-area-inset-bottom));
+  main.quiet { padding-top: max(0.75rem, env(safe-area-inset-top)); }
+  .bar { position: sticky; bottom: 0; z-index: 5; }
+
+  @media (max-width: 47.99rem) {
+    /* Within reach of the thumb. It wraps onto two rows when the letters are very large. */
+    nav {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 5;
+      flex-wrap: wrap;
+      gap: 0;
+      padding: 0 0.25rem env(safe-area-inset-bottom);
+      background: var(--raised);
+      border-top: 1px solid var(--line);
+    }
+    nav a {
+      flex: 1 0 auto;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.15rem;
+      min-height: 3.5rem;
+      padding: 0 0.25rem;
+      border-bottom: 0;
+      font-size: 0.8rem;
+      line-height: 1.2;
+    }
+    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
+    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: var(--accent-wash); }
+    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
   }
-  footer a { line-height: 2.75rem; color: var(--muted); }
+  /* On a short screen, such as a phone on its side, the menu scrolls away and leaves the room to the text. */
+  @media (max-width: 47.99rem) and (max-height: 24rem) {
+    nav { position: static; width: 100%; }
+    main:not(.quiet) { padding-bottom: 2.5rem; }
+    .bar { inset: auto 0 0; }
+  }
 </style>

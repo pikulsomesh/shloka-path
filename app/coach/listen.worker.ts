@@ -4,7 +4,7 @@ import { CACHE_PREFIX, cacheName, type ModelFile, type ModelFiles } from './mode
 import type { ModelOutput } from './types.ts'
 
 export type ToWorker =
-  | { type: 'load'; files: ModelFiles; runtimeUrl: string }
+  | { type: 'load'; files: ModelFiles; runtimeUrl: string; threadUrl: string; threads: number }
   | { type: 'listen'; pcm: Float32Array }
 
 export type FromWorker = { id: number } & (
@@ -40,7 +40,7 @@ self.onmessage = ({ data }: MessageEvent<ToWorker & { id: number }>) => {
   // One at a time, because the runtime cannot do two things at once.
   queue = queue.then(async () => {
     try {
-      if (data.type === 'load') await load(data.id, data.files, data.runtimeUrl)
+      if (data.type === 'load') await load(data.id, data)
       else await listen(data.id, data.pcm)
     } catch (error) {
       const fallback = data.type === 'load' ? CANNOT_START : CANNOT_LISTEN
@@ -51,7 +51,7 @@ self.onmessage = ({ data }: MessageEvent<ToWorker & { id: number }>) => {
   })
 }
 
-async function load(id: number, files: ModelFiles, runtimeUrl: string) {
+async function load(id: number, { files, runtimeUrl, threadUrl, threads }: Extract<ToWorker, { type: 'load' }>) {
   const cache = await openCache(files)
   let saved = true
   const total = RUNTIME_SIZE + (files.preprocessor.size ?? 0) + (files.model.size ?? 0)
@@ -74,7 +74,9 @@ async function load(id: number, files: ModelFiles, runtimeUrl: string) {
 
   // The small files go first, so that a device that cannot run the model finds out before the big download.
   ort.env.logLevel = 'error'
-  ort.env.wasm.numThreads = 1
+  ort.env.wasm.numThreads = threads
+  // Each extra thread starts from this small file. Without it they would start from this worker and never answer.
+  if (threads > 1) ort.env.wasm.wasmPaths = { mjs: threadUrl }
   ort.env.wasm.wasmBinary = (await get(runtimeUrl, {}, isWasm)).buffer
   const small = await get(files.baseUrl + files.preprocessor.name, files.preprocessor)
   preprocessor = await ort.InferenceSession.create(small, { executionProviders: ['wasm'] })

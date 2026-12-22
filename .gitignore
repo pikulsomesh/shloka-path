@@ -9,5 +9,9 @@ screenshots/
 .env*
 # The reading PDF is for comparison only and must never be published.
 *.pdf
-__pycache__/
-public/audio/
+firestore-debug.log
+firebase-debug.log
+ui-debug.log
+dist-sync/
+# Saved by hand or by the speech page workflow. Never published.
+speech-model-cache/

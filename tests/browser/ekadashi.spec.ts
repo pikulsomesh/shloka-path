@@ -1,0 +1,110 @@
+import { expect, test, type Page } from '@playwright/test'
+
+const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => verse.getBoundingClientRect().top)
+
+test('Today counts down to the next Ekadashi', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 11, 21, 9))
+  await page.goto('./')
+  await expect(page.getByText('Saphalā Ekadashi is in 12 days.')).toBeVisible()
+  await page.getByRole('link', { name: 'Saphalā Ekadashi' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Ekadashi' })).toBeVisible()
+  await expect(page.getByText('Saturday, January 2')).toBeVisible()
+  await expect(page.getByText('Vaishnava: Wed, Feb 17, 2027')).toBeVisible()
+  await expect(page.getByRole('listitem')).toHaveCount(6)
+  await page.getByRole('button', { name: 'Show more dates' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(24)
+})
+
+test('both days are shown when they differ', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 11, 20, 9))
+  await page.goto('./')
+  await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Mokṣadā Ekadashi is today for Vaishnavas' })).toBeVisible()
+  await expect(page.getByText('Smarta: Saturday, December 19')).toBeVisible()
+})
+
+test('the day after a fast, the time to break it comes first', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 0, 19, 6))
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: 'Break the Ekadashi fast today' })).toBeVisible()
+  await expect(page.getByText('Vaishnava: 7:29 AM to 10:54 AM')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('heading', { name: 'Break the fast today' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'When to break the fast' })).toBeVisible()
+})
+
+test('the reading keeps its place until it is finished', async ({ page }) => {
+  await page.goto('./#/ekadashi')
+  await page.getByRole('link', { name: 'Start the full reading' }).click()
+  await expect(page.locator('#vsn-names-1')).toContainText('viśvaṃ')
+  await page.getByRole('button', { name: 'Display' }).click()
+  await expect(page.getByRole('radio', { name: 'Easy to say' })).toBeChecked()
+  await page.getByRole('button', { name: 'Display' }).click()
+  await expect(page.getByText('Unreviewed').first()).toBeVisible()
+
+  const place = () => page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))
+  await expect(async () => {
+    await page.locator('#vsn-names-5').evaluate((verse) => verse.scrollIntoView())
+    expect(await place()).toBe('vsn-names-5')
+  }).toPass()
+
+  await expect(page.getByText('Verse 5 of')).toBeVisible()
+
+  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('radio', { name: 'Huge' }).check()
+  await page.getByRole('button', { name: 'Display' }).click()
+  await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
+  expect(await place()).toBe('vsn-names-5')
+
+  await page.reload()
+  await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
+  expect(await topOf(page, 'vsn-names-5')).toBeGreaterThan(-5)
+
+  await page.goto('./#/ekadashi')
+  await page.getByRole('link', { name: 'Continue the full reading from verse 5' }).click()
+  await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
+
+  await page.getByRole('button', { name: 'Finish the reading' }).click()
+  await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Reading finished. That makes 1 full reading.' })).toBeVisible()
+  expect(await place()).toBeNull()
+  await page.goto('./#/today')
+  await expect(page.getByText('Full readings: 1')).toBeVisible()
+  await page.goto('./#/ekadashi')
+  await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
+  await expect(page.getByText('Reading finished.')).toHaveCount(0)
+})
+
+test('the screen is kept on only while reading', async ({ page }) => {
+  // Test browsers refuse the real lock, so this one only counts.
+  await page.addInitScript(() => {
+    const held = { count: 0 }
+    const request = async () => {
+      held.count++
+      return { released: false, release: async () => void held.count-- }
+    }
+    Object.assign(window, { held })
+    Object.defineProperty(navigator, 'wakeLock', { value: { request } })
+  })
+  const held = () => page.evaluate(() => (window as unknown as { held: { count: number } }).held.count)
+  await page.goto('./#/ekadashi/read')
+  await expect.poll(held).toBe(1)
+  await page.getByRole('link', { name: 'Close' }).click()
+  await expect.poll(held).toBe(0)
+})
+
+test('the Ekadashi pages fit the screen', async ({ page }) => {
+  for (const address of ['ekadashi', 'ekadashi/read']) {
+    await page.goto(`./#/${address}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), address).toBeLessThanOrEqual(0)
+  }
+})
+
+test('on the day before, the full reading has the only filled button on Today', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-01T18:00:00Z'))
+  await page.goto('./')
+  await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
+  await expect(page.locator('main .filled, main .progress-button.main')).toHaveCount(1)
+})

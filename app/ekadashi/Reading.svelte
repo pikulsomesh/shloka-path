@@ -1,0 +1,189 @@
+<script lang="ts">
+  import { onMount, tick } from 'svelte'
+  import Choice from '../lib/Choice.svelte'
+  import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { dandaAfter } from '../lib/metre'
+  import { settings } from '../lib/settings.svelte'
+  import { texts, verseTitle, type Section } from '../lib/text'
+  import { progress } from '../progress/progress.svelte'
+  import MarksKey from '../reader/MarksKey.svelte'
+  import SanskritLine from '../reader/SanskritLine.svelte'
+  import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
+  import { keepScreenOn, type ScreenState } from './wake-lock'
+
+  let { onfinish }: { onfinish: () => void } = $props()
+
+  const text = texts.find(({ id }) => id === 'vsn')!
+  const closing = texts.filter(({ id }) => ['pancayudha', 'dvadasanama-panjara', 'apaduddharaka-rama'].includes(id))
+  const isUnreviewed = (section: Section) => section.verses.every(({ review }) => review.breaks === 'unreviewed')
+  const namesHere = new Set(text.verses.flatMap(({ lines }) => lines.flatMap(({ words }) => words.flatMap(({ name }) => name ?? [])))).size
+
+  let view = $state<ReadingView>(savedView())
+  let screen = $state<ScreenState>('asking')
+  let page: HTMLElement
+  let ready = false
+  let waiting = false
+
+  let place = $state('')
+  let displayOpen = $state(false)
+  let finishing = $state<'no' | 'saving' | 'failed'>('no')
+
+  /** Where a verse is in the text, such as "Verse 43 of 107". */
+  function describe(id: string | null): string {
+    const section = text.sections.find(({ verses }) => verses.some((verse) => verse.id === id))
+    const verse = section?.verses.find((item) => item.id === id)
+    if (!section || !verse) return ''
+    return section.id === 'names' ? `Verse ${verse.number} of ${section.verses.at(-1)?.number}` : section.title
+  }
+
+  const articles = () => [...page.querySelectorAll<HTMLElement>('article')]
+
+  /** The verse at the top of the screen, below the bar, or none before the first verse. */
+  function verseOnScreen(): string | null {
+    const all = articles()
+    const line = all[0] ? parseFloat(getComputedStyle(all[0]).scrollMarginTop) + 8 : 0
+    return all.findLast((article) => article.getBoundingClientRect().top <= line)?.id ?? null
+  }
+
+  function remember() {
+    const verse = verseOnScreen()
+    savePlace(verse)
+    place = describe(verse)
+  }
+
+  function onscroll() {
+    if (!ready || waiting) return
+    waiting = true
+    requestAnimationFrame(() => {
+      waiting = false
+      if (ready) remember()
+    })
+  }
+
+  /** Keeps the same verse at the top when a display choice changes the length of the lines. */
+  $effect.pre(() => {
+    void [view, settings.size, settings.script, settings.longMarks, settings.marks]
+    if (!ready) return
+    const verse = verseOnScreen()
+    tick().then(() =>
+      requestAnimationFrame(() => {
+        if (verse) document.getElementById(verse)?.scrollIntoView()
+      }),
+    )
+  })
+
+  $effect(() => saveView(view))
+
+  /** Counts as a full reading, because the learner says so. The place is kept if it could not be saved. */
+  async function finish() {
+    finishing = 'saving'
+    try {
+      await progress.record({ kind: 'reading', text: text.id })
+    } catch {
+      finishing = 'failed'
+      return
+    }
+    ready = false
+    savePlace(null)
+    onfinish()
+    location.hash = '#/ekadashi'
+  }
+
+  onMount(() => {
+    const saved = savedPlace()
+    // Lines move while the typefaces load, so the place is found after that.
+    document.fonts.ready.then(() =>
+      requestAnimationFrame(() => {
+        const verse = saved && page && document.getElementById(saved)
+        if (verse) verse.scrollIntoView()
+        else window.scrollTo(0, 0)
+        ready = true
+        place = describe(verseOnScreen())
+      }),
+    )
+    const letScreenSleep = keepScreenOn((state) => (screen = state))
+    return () => {
+      ready = false
+      letScreenSleep()
+    }
+  })
+</script>
+
+<svelte:window {onscroll} />
+
+<div bind:this={page} class="page">
+  <div class="bar">
+    <div class="row">
+      <a href="#/ekadashi">Close</a>
+      <span class="place">{place}</span>
+      <button type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
+        <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
+      </button>
+    </div>
+    <div id="display" hidden={!displayOpen}>
+      <Choice
+        label="View"
+        options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]}
+        bind:value={view}
+      />
+      <DisplayOptions />
+    </div>
+  </div>
+  <h1>{text.title}</h1>
+  {#if namesHere < 1000}
+    <p class="quiet">The text is still being added. {namesHere} of the 1,000 names are here so far.</p>
+  {/if}
+  <p class="quiet">
+    {#if text.verses.some(({ review }) => review.breaks === 'unreviewed')}
+      “Unreviewed” means that the word breaks are not checked by a person yet.
+    {/if}
+    {#if screen === 'unavailable'}
+      This browser will not keep the screen on, so you may want a longer screen timeout on your device.
+    {/if}
+  </p>
+  <MarksKey />
+
+  {#each text.sections as section (section.id)}
+    <h2>{section.title} {#if isUnreviewed(section)}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}</h2>
+    {#each section.verses as verse (verse.id)}
+      <article id={verse.id} aria-label={verseTitle(verse, section)}>
+        {#if verse.number || (verse.review.breaks === 'unreviewed' && !isUnreviewed(section))}
+          <p class="note">
+            {verse.number ?? ''}
+            {#if verse.review.breaks === 'unreviewed' && !isUnreviewed(section)}<span class="unreviewed">Unreviewed</span>{/if}
+          </p>
+        {/if}
+        {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
+        {#each verse.lines as line, i (i)}
+          <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
+        {/each}
+      </article>
+    {/each}
+  {/each}
+
+  <p class="end"><button class="filled" type="button" disabled={finishing === 'saving'} onclick={finish}>Finish the reading</button></p>
+  <p role="status">{finishing === 'failed' ? 'The reading could not be saved on this device. Please try again.' : ''}</p>
+  {#if closing.length > 0}
+    <p>Closing stotrams:</p>
+    <ul>
+      {#each closing as stotram (stotram.id)}<li><a href="#/read/{stotram.verses[0]?.id}">{stotram.title}</a></li>{/each}
+    </ul>
+  {/if}
+</div>
+
+<style>
+  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
+  .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
+  .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
+  .row button { padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
+  .place { overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+  .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }
+  .quiet, .note, .speaker { color: var(--muted); }
+  h2 { margin: 2.5rem 0 0.5rem; }
+  article { padding: 0.75rem 0; scroll-margin-top: calc(3.5rem + env(safe-area-inset-top)); }
+  h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
+  .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
+  .end { margin: 2.5rem 0 1rem; }
+</style>

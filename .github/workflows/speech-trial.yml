@@ -3,8 +3,10 @@ name: Speech trial
 # Runs the browser's listening model over the trial clips and scores what it heard.
 # The clips are the ones in tools/speech-trial/clips.json, chanted by tools/audio/render.py with
 # --tries 1. They are kept as they first come out: remaking the ones the model mishears would
-# flatter the result. They wait as zip files in the speech-trial release.
+# flatter the result. They are in trial-clips/ on this branch only.
 on:
+  push:
+    branches: [claude/project-thread-leaexv]
   workflow_dispatch:
 
 permissions:
@@ -26,12 +28,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
-      - run: |
-          gh release download speech-trial --pattern '*.zip' --dir zips
-          for z in zips/*.zip; do unzip -qo "$z" 'trial-*' -d clips; done
-        env:
-          GH_TOKEN: ${{ github.token }}
-      - run: node tools/speech-trial/listen.ts clips heard
+      - run: node tools/speech-trial/listen.ts trial-clips heard
       - run: node tools/speech-trial/score.ts heard heard/results.json
       - uses: actions/upload-artifact@v7
         if: always()

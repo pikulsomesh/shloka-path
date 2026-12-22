@@ -1,0 +1,75 @@
+<script lang="ts">
+  import { isSoon, upcoming, whenIs } from '../ekadashi/calendar'
+  import Days from '../ekadashi/Days.svelte'
+  import { currentDay } from '../ekadashi/today.svelte'
+  import { install } from '../help/install.svelte'
+  import { welcome } from '../help/welcome.svelte'
+  import Lotus from '../lib/Lotus.svelte'
+  import { toDevanagari } from '../lib/sanskrit'
+  import { texts } from '../lib/text'
+  import type { Step } from '../progress/format'
+  import { nextLesson } from '../progress/path'
+  import { progress } from '../progress/progress.svelte'
+  import { path, titleOf } from '../progress/verses'
+
+  const doing: Record<Step, string> = {
+    hear: 'hear it', pieces: 'say it in pieces', line: 'say whole lines', memory: 'recite it from memory',
+  }
+
+  const day = currentDay()
+  const ekadashi = $derived(upcoming(day.value)[0])
+  const soon = $derived(ekadashi && isSoon(ekadashi, day.value))
+  const lesson = $derived(nextLesson(path, progress.done))
+  const started = $derived(progress.done.size > 0)
+  const first = texts[0]!.verses.find((verse) => verse.id === 'vsn-names-1')!
+  const words = toDevanagari(first.lines[0]!.printed.split(' ').slice(0, 2).join(' '))
+</script>
+
+<!-- The one main thing to do today. -->
+<section aria-label="Start here">
+  <div class="flower"><Lotus /></div>
+  <p class="words" lang="sa">{words}</p>
+  {#if ekadashi && soon}
+    <h2>{ekadashi.name} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
+    <Days date={ekadashi} />
+    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
+  {:else if welcome.open && !started}
+    <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
+    <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
+    <a class="filled" href="#/read/{first.id}" onclick={() => welcome.close()}>Start with verse 1</a>
+    <span class="more">
+      <a href="#/help/marks">How to read the marks</a>
+      {#if !install.installed && install.device !== 'computer'}<a href="#/help/install">Put it on your phone</a>{/if}
+      <button type="button" onclick={() => welcome.close()}>Not now</button>
+    </span>
+  {:else if progress.state === 'loading'}
+    <h2>Your next lesson</h2>
+  {:else if lesson}
+    <h2>{started ? 'Your next lesson' : 'Your first lesson'}</h2>
+    <p>Next step: {doing[lesson.step]}.</p>
+    <a class="filled" href="#/practise/{lesson.verse.id}">{started ? 'Continue' : 'Start learning'}: {titleOf(lesson.verse)}</a>
+  {:else}
+    <h2>You have finished every lesson</h2>
+    <a class="filled" href="#/ekadashi/read">Start the full reading</a>
+  {/if}
+</section>
+
+<style>
+  section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 15rem;
+    margin: 1rem 0 1.25rem;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(150deg, var(--panel), var(--panel-end));
+  }
+  .flower { position: absolute; z-index: -1; top: -5rem; right: -5rem; width: 17rem; color: var(--action); opacity: 0.16; }
+  .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
+  h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
+  p { max-width: 30rem; margin: 0 0 1.1rem; }
+  .filled { margin-right: 1.25rem; }
+  .more { display: inline-flex; flex-wrap: wrap; gap: 0 1.25rem; }
+  .more a, .more button { padding: 0; border: 0; background: none; color: var(--ink); line-height: 3rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+</style>

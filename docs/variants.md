@@ -1,57 +1,89 @@
-# Differences from the reading PDF
+# Differences between the sources
 
-The app's printed text comes from the open data. This page lists where it differs from the Prapatti PDF, for the 107 name verses. It is written by `tools/compare-pdf.ts`. Differences in ē and ō, and in spaces, are left out.
+Made by `tools/variants-doc.ts` from `content/sources/vsn-readings.json`. Edit that file, not this one.
 
-## Different sounds
+All 107 name verses were compared, word by word, between the open source text ([pbommidi/vishnu-sahasra-namam](https://github.com/pbommidi/vishnu-sahasra-namam), commit `ce9541a4`) and the Prapatti PDF.
 
-Some are different readings. Others only show whether a word is joined to the next one or left separate, such as mantraḥ candrāṃśuḥ for mantraścandrāṃśuḥ.
+- **We print the PDF’s wording.** The project uses it as the guide for wording and order.
+- **The commentary explains the other reading in many of these places**, because it follows Śaṅkara. The app shows both forms.
+- **Spelling follows the usual standard.** The PDF often writes amṛtaśśāśvataḥ or pauses between words (viṣṇuḥ vṛṣaparvā). We write amṛtaḥ śāśvataḥ and join the words (viṣṇurvṛṣaparvā). Those places are not listed. Nor is trikakubdhāma in verse 7, which the PDF spells trikakuddhāma.
+- Meanings given for the PDF’s readings are ours and unreviewed.
 
-| Verse | In the app | In the PDF |
-|---|---|---|
-| 7 | prabhūtastrikakubdhāma pavitraṃ maṅgalaṃ param | prabhūta strikakuddhāma pavitraṃ maṅgaḻaṃ param |
-| 12 | vasurvasumanāḥ satyaḥ samātmā’sammitaḥ samaḥ | vasurvasumanāssatyassamātmā sammitassamaḥ |
-| 14 | sarvagaḥ sarvavidbhānurviṣvakseno janārdanaḥ | sarvagaḥ sarvavidbhānuḥ viṣvakseno janārdanaḥ |
-| 17 | upendro vāmanaḥ prāṃśuramoghaḥ śucirūrjitaḥ | upendro vāmanaḥ prāṃśuḥ amoghaḥ śucirūrjitaḥ |
-| 19 | anirdeśyavapuḥ śrīmānameyātmā mahādridhṛk | anirdeśyavapuḥ śrīmān ameyātmā mahādridhṛt |
-| 26 | suprasādaḥ prasannātmā viśvadhṛgviśvabhugvibhuḥ | suprasādaḥ prasannātmā viśvasṛgviśvabhugvibhuḥ |
-| 28 | vṛṣāhī vṛṣabho viṣṇurvṛṣaparvā vṛṣodaraḥ | vṛṣāhī vṛṣabho viṣṇuḥ vṛṣaparvā vṛṣodaraḥ |
-| 30 | ṛddhaḥ spaṣṭākṣaro mantraścandrāṃśurbhāskaradyutiḥ | ṛddhasspaṣṭākṣaro mantraḥ candrāṃśurbhāskaradyutiḥ |
-| 35 | apāṃnidhiradhiṣṭhānamapramattaḥ pratiṣṭhitaḥ | apānnidhi radhiṣṭhānamapramattaḥ pratiṣṭhitaḥ |
-| 42 | pararddhiḥ paramaspaṣṭastuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ | pararddhiḥ paramaspaṣṭaḥ tuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ |
-| 43 | rāmo virāmo virajo (or virato) mārgo neyo nayo’nayaḥ | rāmo virāmo virato mārgo neyo nayo’nayaḥ |
-| 44 | vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇavaḥ pṛthuḥ | vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇamaḥ pṛthuḥ |
-| 47 | anirviṇṇaḥ sthaviṣṭho’bhūrdharmayūpo mahāmakhaḥ | anirviṇṇaḥ sthaviṣṭho bhūrdharmayūpo mahāmakhaḥ |
-| 48 | sarvadarśī vimuktātmā sarvajño jñānamuttamam | sarvadarśī nivṛttātmā sarvajño jñānamuttamam |
-| 51 | dharmagubdharmakṛddharmī sadasatkṣaramakṣaram | dharmagubdharmakṛddharmī sadakṣaramasatkṣaram |
-| 51 | avijñātā sahasrāṃśurvidhātā kṛtalakṣaṇaḥ | avijñātā sahasrāṃśuḥ vidhātā kṛtalakṣaṇaḥ |
-| 54 | vinayo jayaḥ satyasaṃdho dāśārhaḥ sāttvatāṃpatiḥ | vinayo jayaḥ satyasandho dāśārhaḥ sātvatāṃ patiḥ |
-| 60 | bhagavān bhagahā’’nandī vanamālī halāyudhaḥ | bhagavān bhagahā nandī vanamālī halāyudhaḥ |
-| 61 | divaḥspṛk sarvadṛgvyāso vācaspatirayonijaḥ | divispṛksarvadṛgvyāso vācaspatirayonijaḥ |
-| 62 | saṃnyāsakṛcchamaḥ śānto niṣṭhā śāntiḥ parāyaṇam | sannyāsakṛcchamaḥ śānto niṣṭhā śāntiḥ parāyaṇam |
-| 65 | śrīdharaḥ śrīkaraḥ śreyaḥ śrīmām̐llokatrayāśrayaḥ | śrīdharaḥ śrīkaraḥ śreyaḥ śrīmān lokatrayāśrayaḥ |
-| 66 | vijitātmā’vidheyātmā satkīrtiśchinnasaṃśayaḥ | vijitātmā vidheyātmā satkīrtiśchinnasaṃśayaḥ |
-| 67 | bhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ | bhūśayo bhūṣaṇo bhūtiraśokaḥ śokanāśanaḥ |
-| 69 | kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ | kālaneminihā śauriḥ śūraḥ śūrajaneśvaraḥ |
-| 70 | anirdeśyavapurviṣṇurvīro’nanto dhanaṃjayaḥ | anirdeśyavapurviṣṇuḥ vīro’nanto dhanañjayaḥ |
-| 73 | stavyaḥ stavapriyaḥ stotraṃ stutiḥ stotā raṇapriyaḥ | stavyaḥ stavapriyaḥ stotraṃ stutaḥ stotā raṇapriyaḥ |
-| 76 | darpahā darpado dṛpto durdharo’thāparājitaḥ | darpahā darpado’dṛpto durdharo’thāparājitaḥ |
-| 77 | viśvamūrtirmahāmūrtirdīptamūrtiramūrtimān | viśvamūrtirmahāmūrtiḥ dīptamūrtiramūrtimān |
-| 80 | amānī mānado mānyo lokasvāmī trilokadhṛk | amānī mānado mānyo lokasvāmī trilokadhṛt |
-| 83 | samāvarto’nivṛttātmā durjayo duratikramaḥ | samāvarto nivṛttātmā durjayo duratikramaḥ |
-| 85 | arko vājasanaḥ śṛṅgī jayantaḥ sarvavijjayī | arko vājasaniḥ śṛṅgī jayantaḥ sarvavijjayī |
-| 86 | mahāhrado mahāgarto mahābhūto mahānidhiḥ | mahāhṛdo mahāgarto mahābhūto mahānidhiḥ |
-| 87 | kumudaḥ kundaraḥ kundaḥ parjanyaḥ pāvano’nilaḥ | kumudaḥ kundaraḥ kundaḥ parjanyaḥ pavano’nilaḥ |
-| 87 | amṛtāṃśo’mṛtavapuḥ sarvajñaḥ sarvatomukhaḥ | amṛtāśo’mṛtavapuḥ sarvajñaḥ sarvatomukhaḥ |
-| 88 | nyagrodho’dumbaro’śvatthaścāṇūrāndhraniṣūdanaḥ | nyagrodhodumbaro’śvatthaḥ cāṇūrāndhraniṣūdanaḥ |
-| 92 | dhanurdharo dhanurvedo daṇḍo damayitā damaḥ | dhanurdharo dhanurvedo daṇḍo damayitā’damaḥ |
-| 92 | aparājitaḥ sarvasaho niyantā’niyamo’yamaḥ | aparājitaḥ sarvasaho niyantā niyamo yamaḥ |
-| 95 | ananto hutabhugbhoktā sukhado naikajo’grajaḥ | ananta hutabhugbhoktā sukhado naikado’grajaḥ |
-| 100 | caturaśro gabhīrātmā vidiśo vyādiśo diśaḥ | caturasro gabhīrātmā vidiśo vyādiśo diśaḥ |
-| 101 | janano janajanmādirbhīmo bhīmaparākramaḥ | janano janajanmādiḥ bhīmo bhīmaparākramaḥ |
-| 102 | ādhāranilayo’dhātā puṣpahāsaḥ prajāgaraḥ | ādhāranilayo dhātā puṣpahāsaḥ prajāgaraḥ |
-| 103 | pramāṇaṃ prāṇanilayaḥ prāṇabhṛtprāṇajīvanaḥ | pramāṇaṃ prāṇanilayaḥ prāṇadhṛtprāṇajīvanaḥ |
-| 105 | yajñabhṛd yajñakṛd yajñī yajñabhuk yajñasādhanaḥ | yajñabhṛdyajñakṛdyajñī yajñabhugyajñasādhanaḥ |
+Verses 54 and 92 have 17 syllables in their second line in both sources, so that is not an error. Verse 43 only looked too long because the source prints two readings in one line.
 
-## Same sounds, spelled differently
+## Different words
 
-The PDF writes ḻ for some l sounds, and joins a final ḥ to a following s, ś or ṣ. This happens in verses 10, 11, 13, 15, 17, 20, 21, 22, 23, 25, 26, 27, 31, 34, 36, 43, 44, 45, 47, 48, 49, 50, 52.
+The two sources have different words here, so the sound or the sense changes. We print the PDF’s word.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 19 | mahādridhṛt | mahādridhṛk | -dhṛt and -dhṛk both mean 'holding'. |
+| 26 | viśvasṛgviśvabhugvibhuḥ | viśvadhṛgviśvabhugvibhuḥ | 'Creator of all' rather than 'supporter of all'. |
+| 43 | virato | virajo (or virato) | The source prints both and names virajaḥ, 'free from passion'. The PDF has virato, 'withdrawn, at rest'. |
+| 44 | praṇamaḥ | praṇavaḥ | From pra + nam, 'bow'. praṇavaḥ is the syllable Om. The PDF itself has praṇavaḥ in verse 102. |
+| 48 | nivṛttātmā | vimuktātmā | 'Whose self is turned away' rather than 'whose self is freed'. |
+| 61 | divispṛksarvadṛgvyāso | divaḥspṛk sarvadṛgvyāso | The same sense, 'touching the sky', with a different case ending inside. |
+| 67 | bhūtiraśokaḥ | bhūtirviśokaḥ | Both mean 'free from sorrow'. |
+| 73 | stutaḥ | stutiḥ | 'The praised one' rather than 'praise'. |
+| 80 | trilokadhṛt | trilokadhṛk | -dhṛt and -dhṛk both mean 'holding'. |
+| 85 | vājasaniḥ | vājasanaḥ | Both come from vāja and the root san, 'win' or 'give'. |
+| 86 | mahāhṛdo | mahāhrado | 'Great lake' (hrada). The PDF's hṛda may be a spelling of the same word. |
+| 87 | pavano’nilaḥ | pāvano’nilaḥ | 'The wind' or 'the purifier'. The source has pāvanaḥ, 'the purifier'. |
+| 87 | amṛtāśo’mṛtavapuḥ | amṛtāṃśo’mṛtavapuḥ | The source's own name list also has amṛtāśaḥ. |
+| 95 | anantahutabhugbhoktā | ananto hutabhugbhoktā | The PDF has ananta without an ending, and a space after it, so it joins the next word as a compound. The source has the separate word anantaḥ. The syllables are the same in number. |
+| 95 | naikado’grajaḥ | naikajo’grajaḥ | 'Giver of many things' rather than 'born many times'. |
+| 103 | prāṇadhṛtprāṇajīvanaḥ | prāṇabhṛtprāṇajīvanaḥ | Both mean 'bearing life'. |
+
+## Different order
+
+We print the PDF’s order. The names keep the numbers they have in the source, so the numbers are out of order here.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 51 | sadakṣaramasatkṣaram | sadasatkṣaramakṣaram | The same four names. The PDF has 481 before 479 and 480. |
+| 69 | śauriḥ śūraḥ śūrajaneśvaraḥ | vīraḥ śauriḥ śūrajaneśvaraḥ | The PDF has śauriḥ first, then śūraḥ where the source has vīraḥ. |
+
+## Same sound, different division
+
+After e or o a first a is dropped, and two vowels can merge, so the ear cannot tell these apart. We print the PDF’s division.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 12 | samātmā sammitaḥ | samātmā’sammitaḥ | The same sounds. asammitaḥ 'not measured' or sammitaḥ 'measured'. |
+| 47 | sthaviṣṭho bhūrdharmayūpo | sthaviṣṭho’bhūrdharmayūpo | The same sounds. abhūḥ 'unborn' or bhūḥ 'the support, earth'. |
+| 60 | bhagahā nandī | bhagahā’’nandī | The same sounds. ānandī 'blissful' or nandī. |
+| 66 | vijitātmā vidheyātmā | vijitātmā’vidheyātmā | The same sounds. avidheyātmā 'not subject to any' or vidheyātmā. |
+| 76 | darpado’dṛpto | darpado dṛpto | The same sounds. dṛptaḥ or adṛptaḥ 'not proud'. |
+| 83 | samāvarto nivṛttātmā | samāvarto’nivṛttātmā | The same sounds. anivṛttātmā 'never turning away' or nivṛttātmā. The source's own name list has nivṛttātmā. |
+| 92 | damayitā’damaḥ | damayitā damaḥ | The same sounds. damaḥ or adamaḥ. |
+| 92 | niyantā niyamo yamaḥ | niyantā’niyamo’yamaḥ | The same sounds. aniyamaḥ and ayamaḥ, 'not restrained', or niyamaḥ and yamaḥ. The source's own name list has the forms without a. |
+| 102 | ādhāranilayo dhātā | ādhāranilayo’dhātā | The same sounds. adhātā or dhātā. |
+
+## Spelling
+
+The words are the same.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 54 | satyasaṃdho dāśārhaḥ sātvatāṃ patiḥ | satyasaṃdho dāśārhaḥ sāttvatāṃpatiḥ | Sātvata, the clan name, has one t before v. |
+| 65 | śrīmān lokatrayāśrayaḥ | śrīmām̐llokatrayāśrayaḥ | The same words without the change of n before l. |
+| 88 | nyagrodhodumbaro’śvatthaścāṇūrāndhraniṣūdanaḥ | nyagrodho’dumbaro’śvatthaścāṇūrāndhraniṣūdanaḥ | Both run nyagrodhaḥ and udumbaraḥ together irregularly. The source marks a dropped vowel that the PDF does not. |
+| 100 | caturasro | caturaśro | Two spellings of one word, 'four-cornered'. |
+
+## Spacing
+
+The letters are the same and only the spaces differ.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 30 | ojastejo dyutidharaḥ | ojastejodyutidharaḥ | The same letters. The PDF leaves a space. The source counts one name. |
+| 105 | yajñabhṛdyajñakṛdyajñī yajñabhugyajñasādhanaḥ | yajñabhṛd yajñakṛd yajñī yajñabhuk yajñasādhanaḥ | Only the joining differs. |
+| 105 | yajñāntakṛdyajñaguhyamannamannāda | yajñāntakṛd yajñaguhyamannamannāda | Only the joining differs. |
+
+## Name list and verse
+
+Here the source’s list of names differs from its own verse.
+
+| Verse | We print | The source has | Note |
+|---|---|---|---|
+| 46 | sthāvarasthāṇuḥ | sthāvarasthāṇuḥ | The verse has one compound in both sources. The source's name list has two words, sthāvaraḥ sthāṇuḥ. |
