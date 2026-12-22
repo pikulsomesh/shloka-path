@@ -8,7 +8,7 @@ There is one app at one address. It recognises the kind of device it runs on and
 | iPad, Android tablet such as Galaxy Tab | devices/tablets.md, being written |
 | Windows, Mac, Linux, Chromebook | [devices/computers.md](devices/computers.md) |
 | Installing, on every device and browser | [installing.md](installing.md) |
-| Speech checking, a trial on a hidden page | devices/speech.md, on its way in with that page |
+| Speech checking, a trial on a hidden page | [devices/speech.md](devices/speech.md) |
 
 ## Which devices people use
 
