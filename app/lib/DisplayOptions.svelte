@@ -31,12 +31,12 @@
   />
   {#each displayPanels as { component: Panel }, i (i)}<Panel />{/each}
   <Choice
-    label="Colours"
+    label="Light or dark"
     bind:value={settings.theme}
     options={[
       { value: 'auto', label: 'Same as device' },
-      { value: 'light', label: 'Day' },
-      { value: 'dark', label: 'Night' },
+      { value: 'light', label: 'Light' },
+      { value: 'dark', label: 'Dark' },
     ]}
   />
 </div>

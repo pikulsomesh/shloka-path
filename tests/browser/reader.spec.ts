@@ -47,7 +47,7 @@ test('an address opens a verse and a name', async ({ page }) => {
 test('settings change the text and are remembered', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
-  await page.getByRole('radio', { name: 'Night' }).check()
+  await page.getByRole('radio', { name: 'Dark' }).check()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.getByRole('link', { name: 'Read', exact: true }).click()
