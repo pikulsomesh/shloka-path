@@ -31,12 +31,13 @@ export interface Bank {
   y0_seed60: { byte_offset: number; frames: number }
 }
 
-/** Where a short reference begins, in frames and in letters, and how long one syllable lasts in it. */
+/** The recording for "jaya jaya jaya" is left out: cut short, it made one syllable in twelve right.
+ * Where a short reference begins, in frames and in letters, and how long one syllable lasts in it. */
 const SHORT: Record<string, [frame: number, letter: number, seconds: number]> = {
   anuṣṭubh: [282, 23, 0.24], vasantatilakā: [315, 37, 0.259], upajāti: [323, 26, 0.24], indravajrā: [367, 35, 0.24],
   vaṃśastha: [322, 35, 0.24], rathoddhatā: [969, 72, 0.24], śālinī: [311, 27, 0.248], indravaṃśā: [381, 43, 0.2484],
   drutavilambita: [395, 22, 0.2427], bhujaṅgaprayāta: [347, 29, 0.24], mālinī: [508, 48, 0.2575],
-  śārdūlavikrīḍita: [731, 67, 0.24], sragdharā: [938, 92, 0.31], gadya: [497, 50, 0.26], prime_jaya: [454, 38, 0.24],
+  śārdūlavikrīḍita: [731, 67, 0.24], sragdharā: [938, 92, 0.31], gadya: [497, 50, 0.26],
 }
 
 const grid = Array.from({ length: 13 }, (_, i) => {
@@ -71,8 +72,9 @@ export interface Piece {
   bare: boolean
 }
 
-export function piecesOf(printed: string, melody: string, way: Way): Piece[] {
-  const parts = divide(printed, way === 'full' ? 24 : quarterOf(melody) + 1)
+/** Half a line at a time is quicker on a processor, where twice the length takes more than twice the work. */
+export function piecesOf(printed: string, melody: string, halves: boolean): Piece[] {
+  const parts = divide(printed, halves ? quarterOf(melody) + 1 : 24)
   return parts.map((part, i) => ({
     text: toVoice(part),
     syllables: countSyllables(part),

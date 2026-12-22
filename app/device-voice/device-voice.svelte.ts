@@ -16,7 +16,7 @@ declare global {
 }
 
 export const STORE = 'shloka-path-device-voice'
-/** Set while the page opens itself again to start the download with several processor cores. */
+/** Set while the page opens itself again to start the download with several processor cores. It holds the verse that was asked for. */
 const RESUME = 'shloka-path-voice-start'
 /** The voice needs much memory, so it is let go when nothing has been made for a while. */
 const IDLE = 180_000
@@ -159,24 +159,25 @@ class DeviceVoice {
 
   /** Called when the app opens. */
   startUp(): void {
-    if (this.resuming) {
+    if (this.resuming !== undefined) {
       sessionStorage.removeItem(RESUME)
       void this.download()
-    } else if (this.on && this.backend === 'cpu' && !crossOriginIsolated && !globalThis.voiceTest) {
+    } else if (this.on && mayUseCores() && !globalThis.voiceTest) {
       void isolate(() => false)
     }
   }
 
-  get resuming(): boolean {
+  /** The verse that the listener was waiting for when the page opened itself again, or nothing if it did not. */
+  get resuming(): string | undefined {
     try {
-      return !!sessionStorage.getItem(RESUME)
+      return sessionStorage.getItem(RESUME) ?? undefined
     } catch {
-      return false // Storage is blocked.
+      return undefined // Storage is blocked.
     }
   }
 
   /** Must be asked for by the listener. */
-  async download(): Promise<void> {
+  async download(verse = ''): Promise<void> {
     if (this.state === 'downloading') return
     this.trouble = undefined
     this.received = 0
@@ -186,9 +187,10 @@ class DeviceVoice {
     this.save({ backend, declined: false })
     const space = await spaceUsed()
     if (space && space.quota - space.usage < this.bytes + SPARE && !(await this.isComplete())) return this.stopDownload('space')
-    if (backend === 'cpu' && !crossOriginIsolated && canIsolate() && mayUseCores() && !new URL(location.href).searchParams.has('isolated')) {
+    // The voice is more than twice as quick on several cores, also where the graphics chip does most of the work.
+    if (!crossOriginIsolated && canIsolate() && mayUseCores() && !new URL(location.href).searchParams.has('isolated')) {
       // The page opens again, and startUp goes on from here.
-      sessionStorage.setItem(RESUME, 'yes')
+      sessionStorage.setItem(RESUME, verse)
       await isolate(() => false)
       return
     }
@@ -216,16 +218,16 @@ class DeviceVoice {
   /** Takes the voice off this device, with everything it made. */
   async remove(): Promise<void> {
     this.close(new Error('The voice was removed'))
-    this.saved = { on: false, backend: 'cpu', declined: false, pace: {} }
     this.state = 'idle'
     this.trouble = undefined
-    this.kept = 0
     try {
       localStorage.removeItem(STORE)
       for (const name of await caches.keys()) if (name.startsWith(CACHE_PREFIX) || name === KEPT_CACHE) await caches.delete(name)
     } catch {
       // Storage is blocked, so there was nothing to remove.
     }
+    this.kept = 0
+    this.saved = { on: false, backend: 'cpu', declined: false, pace: {} }
   }
 
   async count(): Promise<void> {

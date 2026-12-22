@@ -28,7 +28,7 @@
 
 {#if !item}
   {#if couldBeMade(verse)}
-    <button type="button" class="ask" onclick={() => offerVoice(start)}>Chant this verse</button>
+    <button type="button" class="ask" onclick={() => offerVoice(verse)}>Chant this verse</button>
   {:else}
     <p>There is no recording of this verse yet.</p>
   {/if}

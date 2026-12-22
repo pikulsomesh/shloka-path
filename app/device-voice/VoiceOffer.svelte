@@ -4,7 +4,7 @@
   import { megabytes } from './words'
 
   /** Asks whether to download the voice, after a tap on something that has no chanting yet. */
-  let { play, onclose }: { play?: () => void; onclose: () => void } = $props()
+  let { verse, play, onclose }: { verse: string; play: () => void; onclose: () => void } = $props()
 
   let dialog: HTMLDialogElement
   // As it was when the question came up, so that "Not now" does not change the words on its way out.
@@ -32,7 +32,7 @@
     {#if deviceVoice.on}
       <p role="status">The voice is ready. It works without a connection from now on.</p>
       <div class="actions">
-        {#if play}
+        {#if verse}
           <button type="button" class="progress-button main" onclick={() => { dialog.close(); play() }}>Play</button>
         {/if}
         <button type="button" class="progress-button" onclick={() => dialog.close()}>Close</button>
@@ -49,7 +49,7 @@
       </p>
       <Download />
       <div class="actions">
-        <button type="button" class="progress-button main" onclick={() => deviceVoice.download()}>Download the voice</button>
+        <button type="button" class="progress-button main" onclick={() => deviceVoice.download(verse)}>Download the voice</button>
         <button type="button" class="progress-button" onclick={refuse}>Not now</button>
       </div>
     {/if}

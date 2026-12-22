@@ -144,7 +144,7 @@
           <p>{session.missing} {session.missing === 1 ? 'line has' : 'lines have'} no sound yet and will be passed over.</p>
         {/if}
         {#if session.missing > 0 && !player.active && deviceVoice.possible && !deviceVoice.on && session.chosen.some(({ verse }) => verse.text.sanskrit)}
-          <button type="button" class="quiet" onclick={() => offerVoice(() => session.start())}>Chant them on this device</button>
+          <button type="button" class="quiet" onclick={() => offerVoice()}>Chant them on this device</button>
         {/if}
         {#if deviceVoice.trouble && player.skipped.length > 0}
           <p>{troubleText(deviceVoice.trouble)}</p>

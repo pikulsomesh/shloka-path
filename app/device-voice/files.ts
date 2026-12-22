@@ -22,7 +22,7 @@ export interface VoiceFiles {
 }
 
 const bank = { name: 'baked_bank.bin', size: 2_973_800, sha256: 'c2fb846b5f3691a8d64be75ec49032776d0538360d7bcc74c9a9b0451471c182' }
-const list = { name: 'baked_bank.json', size: 62_386 }
+const list = { name: 'baked_bank.json', size: 62_386, sha256: '7234abf8fbb77640d539bbf11e5de559bad60be29016c9a3a3ddeff76775fdd3' }
 const singer = { name: 'vagdhenu_vocos_q8.onnx', size: 58_357_660, sha256: 'd5791eb245783dd013303709022d796fc223039fc6d2740d0ffd4d4d4bdef879' }
 
 const pinned = (repository: string, revision: string, reader: Omit<VoiceFile, 'name'>, painter: Omit<VoiceFile, 'name'>): VoiceFiles => ({

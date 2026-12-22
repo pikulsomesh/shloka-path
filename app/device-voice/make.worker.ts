@@ -20,6 +20,7 @@ export type FromWorker = { id: number } & (
 
 type Session = Ort.InferenceSession
 interface Voice {
+  backend: Backend
   ort: typeof Ort
   bank: Bank
   bytes: ArrayBuffer
@@ -87,7 +88,7 @@ async function load(id: number, { backend, files, runtimeUrl, threadUrl, threads
   const reader = await start(files.reader)
   ort.env.wasm.wasmBinary = undefined
   const painter = await start(files.painter, backend === 'gpu' ? 'webgpu' : 'wasm')
-  voice = { ort, bank, bytes, reader, painter, singer }
+  voice = { backend, ort, bank, bytes, reader, painter, singer }
   send({ id, type: 'ready', saved })
 }
 
@@ -95,7 +96,7 @@ async function make(id: number, { printed, melody, way }: Extract<ToWorker, { ty
   if (!voice) throw new Error('The voice is not ready yet')
   const start = performance.now()
   const parts = []
-  for (const piece of piecesOf(printed, melody, way)) parts.push({ sound: await sing(voice, melody, piece, way), bare: piece.bare })
+  for (const piece of piecesOf(printed, melody, way === 'short' && voice.backend === 'cpu')) parts.push({ sound: await sing(voice, melody, piece, way), bare: piece.bare })
   const sound = join(parts) as Float32Array<ArrayBuffer>
   if (sound.length < 0.2 * RATE || !sound.every(Number.isFinite)) throw new Error('The voice made no usable sound')
   send({ id, type: 'made', sound, ms: performance.now() - start }, [sound.buffer])

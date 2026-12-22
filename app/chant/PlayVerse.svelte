@@ -18,7 +18,7 @@
   function tap() {
     if (mine) player.toggle()
     else if (item) player.start([item])
-    else offerVoice(tap)
+    else offerVoice(verse.id)
   }
 </script>
 
