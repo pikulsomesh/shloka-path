@@ -1,7 +1,8 @@
 import { beforeEach, expect, it, vi } from 'vitest'
 import { carry } from '../../../app/carry/carry'
 import { readBrowser } from '../../../app/carry/browser'
-import { emptyProgress, mergeProgress, type SavedProgress } from '../../../app/progress/format'
+import { emptyProgress, importProgress, mergeProgress, type SavedProgress } from '../../../app/progress/format'
+import { withoutRemoved } from '../../../app/carry/reconcile'
 import type { PlayList } from '../../../app/player/lists'
 import { loadPreferences, savePreferences } from '../../../app/player/preferences'
 
@@ -105,7 +106,7 @@ it('carries places and Ekadashi choices, and settles', async () => {
   use(mac)
   expect(Object.fromEntries(readBrowser())).toEqual({
     readingPlace: 'vsn-names-42', ekadashiPlace: 'vsn-names-9', ekadashiView: 'printed', ekadashiKeeps: 'vaishnava',
-    listeningPlaces: '{"gita":"g1","vsn":"vsn-names-5"}',
+    'listening/vsn': 'vsn-names-5', 'listening/gita': 'g1',
   })
   const before = structuredClone(mac.saved)
   await sync()
@@ -118,6 +119,57 @@ it('combines finished lessons', async () => {
   await sync()
   expect(JSON.parse(phone.storage.get('shloka-path-sounds')!).sort()).toEqual(['rhythm', 'vowels'])
   expect(JSON.parse(mac.storage.get('shloka-path-sounds')!).sort()).toEqual(['rhythm', 'vowels'])
+})
+
+const setPlaces = (places: Record<string, string>) => () => savePreferences({ ...loadPreferences(), places })
+const places = (device: Device) => { use(device); return loadPreferences().places }
+
+it('keeps the listening place in each text when two devices sync for the first time', async () => {
+  await phone.use(setPlaces({ vsn: 'vsn-names-5' }))
+  await mac.use(setPlaces({ gita: 'g1' }))
+  await sync()
+  await sync()
+  expect(places(phone)).toEqual({ vsn: 'vsn-names-5', gita: 'g1' })
+  expect(places(mac)).toEqual({ vsn: 'vsn-names-5', gita: 'g1' })
+  const before = structuredClone(mac.saved)
+  await sync()
+  expect(mac.saved).toEqual(before)
+})
+
+it('keeps both listening places when each device moved on in a different text, and forgets a finished one', async () => {
+  await phone.use(setPlaces({ vsn: 'vsn-names-5', gita: 'g1', lalita: 'l1' }))
+  await sync()
+  await phone.use(setPlaces({ vsn: 'vsn-names-9', gita: 'g1' }))
+  await mac.use(setPlaces({ vsn: 'vsn-names-5', gita: 'g7', lalita: 'l1' }))
+  await sync()
+  await sync()
+  expect(places(phone)).toEqual({ vsn: 'vsn-names-9', gita: 'g7' })
+  expect(places(mac)).toEqual({ vsn: 'vsn-names-9', gita: 'g7' })
+})
+
+it('brings back a playlist from a file after it was deleted', async () => {
+  await phone.use(setLists(list('own-1', 'Morning')))
+  const file = withoutRemoved(phone.saved)
+  await phone.use(setLists())
+  expect(lists(phone)).toEqual([])
+  phone.saved = importProgress(phone.saved, file)
+  const once = phone.saved
+  expect(importProgress(once, file)).toEqual(once)
+  await phone.use()
+  expect(lists(phone)).toEqual([list('own-1', 'Morning')])
+  await phone.use(setLists())
+  phone.saved = importProgress(phone.saved, file)
+  await phone.use()
+  expect(lists(phone)).toEqual([list('own-1', 'Morning')])
+})
+
+it('leaves a playlist that changed since the file was made', async () => {
+  await phone.use(setLists(list('own-1', 'Morning')))
+  const file = withoutRemoved(phone.saved)
+  await phone.use(setLists(list('own-1', 'Dawn')))
+  phone.saved = importProgress(phone.saved, file)
+  await phone.use()
+  expect(lists(phone)).toEqual([list('own-1', 'Dawn')])
 })
 
 it('sends a moving place only now and then', async () => {

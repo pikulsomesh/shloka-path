@@ -22,10 +22,12 @@ export interface Plan {
   agreed: Record<string, Agreed>
 }
 
-/** The names kept as settings. Each has one value, and the newest wins. */
-export const single = ['readingPlace', 'ekadashiPlace', 'ekadashiView', 'ekadashiKeeps', 'listeningPlaces'] as const
+/** The names kept as settings, along with "listening/<text id>". Each has one value, and the newest wins. */
+export const single = ['readingPlace', 'ekadashiPlace', 'ekadashiView', 'ekadashiKeeps'] as const
+/** Where listening stopped in one text. Each text has its own, so that two devices never lose each other's places. */
+export const LISTENING = 'listening/'
 export type Single = (typeof single)[number]
-export const isSingle = (name: string): name is Single => (single as readonly string[]).includes(name)
+export const isSingle = (name: string): boolean => (single as readonly string[]).includes(name) || name.startsWith(LISTENING)
 
 const textOrNull = (value: unknown): value is string | null => value === null || typeof value === 'string'
 
@@ -36,9 +38,8 @@ export function storedEntries({ events, settings }: SavedProgress): Map<string, 
   for (const event of events) {
     if (isKeep(event)) found.set(event.name, { value: event.value, at: event.at })
   }
-  for (const name of single) {
-    const setting = settings[name]
-    if (setting && textOrNull(setting.value)) found.set(name, { value: setting.value, at: setting.at })
+  for (const [name, setting] of Object.entries(settings)) {
+    if (isSingle(name) && textOrNull(setting.value)) found.set(name, { value: setting.value, at: setting.at })
   }
   return found
 }

@@ -58,22 +58,34 @@
   }
 
   function onscroll() {
-    if (!ready || waiting) return
+    if (!ready || waiting || keepWhenTurned() || holding) return
     waiting = true
     requestAnimationFrame(() => {
       waiting = false
-      if (ready) remember()
+      if (ready && !holding && !keepWhenTurned()) remember()
     })
   }
 
-  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted before. */
-  let width = window.innerWidth
-  function onresize() {
-    if (!ready || window.innerWidth === width) return
-    width = window.innerWidth
-    const verse = window.scrollY > 0 && savedPlace()
+  /** How many times a verse is being held in place. The page moves meanwhile, so its place is noted only afterwards. */
+  let holding = 0
+  async function hold(verse: string | null) {
     const article = verse && document.getElementById(verse)
-    if (article) void holdInView(article)
+    if (!article) return
+    holding++
+    await holdInView(article)
+    holding--
+    if (ready && !holding && !keepWhenTurned()) remember()
+  }
+
+  /** The same when a tablet is turned or its window is resized. The page has moved by now, so this uses the place noted
+      before. The browser may report the movement before the new size, so both ask here. */
+  let width = document.documentElement.clientWidth
+  function keepWhenTurned(): boolean {
+    const now = document.documentElement.clientWidth
+    if (!ready || now === width) return false
+    width = now
+    if (window.scrollY > 0) void hold(savedPlace())
+    return true
   }
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
@@ -81,10 +93,7 @@
     void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
-    tick().then(() => {
-      const article = verse && document.getElementById(verse)
-      if (article) void holdInView(article)
-    })
+    tick().then(() => hold(verse))
   })
 
   $effect(() => saveView(view))
@@ -125,7 +134,7 @@
   })
 </script>
 
-<svelte:window {onscroll} {onresize} onkeydown={stepVerse} />
+<svelte:window {onscroll} onresize={keepWhenTurned} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">

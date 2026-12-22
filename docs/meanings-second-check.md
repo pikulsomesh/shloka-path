@@ -1,5 +1,9 @@
 # Meanings in eight languages: the second check
 
+## Not read a second time
+
+In all eight languages: the six short hymns (Acyutāṣṭakam, Jagannāthāṣṭakam, Madhurāṣṭakam and the three that follow the Suprabhatam), the opening and closing of the Lalitā Sahasranāma, and the entries that were translated again on 2026-12-22 after the English was corrected. The checks below came before them.
+
 ## Odia and Hindi
 
 On 2026-12-22 a second Claude read every Odia and Hindi verse meaning, explanation, note, "Simple" meaning and word meaning against the English, and corrected what was clearly wrong. The names were not read again, apart from a few words that are now spelled or chosen the same way everywhere. This is not a review by a reader of either language, so everything stays marked "Unreviewed".
@@ -20,25 +24,29 @@ On 2026-12-22 a second Claude read every Odia and Hindi verse meaning, explanati
 
 ## Where the English needs a look
 
-These are left as they are, and the translations follow the English.
+Each place was then checked against the Sanskrit and the commentary in the app. The last column says what was done. The Sanskrit of Śaṅkara's and Bhāskararāya's commentaries was not at hand. A translation of a changed text is out of date until it is done again, and the app shows the English in the meantime.
 
-| Place | Question |
-|---|---|
-| Vishnu Sahasranama, names 10 | "The universe is his seed" (viśvaretāḥ). The Hindi says he is the seed of the universe |
-| Names 16 | "The universe is his womb" (viśvayoniḥ) is unclear, and names 13 has "source of all" for the same name |
-| Names 26 | Nara is the eternal guide in the meaning, and the human being who is guided in the explanation |
-| Names 84 | "Cloth that he spins": one spins thread and weaves cloth |
-| Dialogue 7 | brahmaṇya is "devoted to Brahman" in the meaning, and "good to those who keep the Veda" in the explanation |
-| Closing 3 | The meaning leaves out "your" (te), and the explanation gives "vās" for "to dwell", where the root is vas |
-| Dvādaśanāma Pañjara, word macchidram | Possibly a wrong division of m + acchidram |
-| Padma Purana 6.40, word manodāḥ | The form looks odd beside "wife". Check it against the source |
-| Lalita Sahasranama, names-183 | The Sanskrit has a second line, "thus they proclaimed the thousand names of the goddess Lalitā", which the meaning and the explanation leave out |
-| Vishnu Sahasranama, name varārohaḥ | The short meaning says "Of excellent symbol", the explanation "the best of ascents". "Symbol" looks like a misreading of aṅka, lap |
-| Vishnu Sahasranama, name virocanaḥ | The short meaning says "Of various tastes", the explanation "shines in many ways" |
-| Vishnu Sahasranama, name caturdaṃṣṭraḥ | "Four teeth (horns)" in the short meaning, "four tusks" in the explanation |
-| Vishnu Sahasranama, name śrīnivāsaḥ | "Abiding always with the wealthy" reads, alone, as "lives with rich people". The explanation says the good are meant |
-| Vishnu Sahasranama, names-104, simple | "Our father's father", but prapitāmaha is a great-grandfather, as the explanation says |
-| Lalita Sahasranama, name pañcabrahmasvarūpiṇī | "Five Brahmans" here, "five Brahmas" for the same five gods in another name |
+| Place | Question | Answer |
+|---|---|---|
+| Vishnu Sahasranama, names 10 | "The universe is his seed" (viśvaretāḥ). The Hindi says he is the seed of the universe | Changed to "He is the seed of the universe" |
+| Names 16 | "The universe is his womb" (viśvayoniḥ) is unclear, and names 13 has "source of all" for the same name | Kept, because the commentary gives this sense here and "source of all" as the second. The explanation now says both |
+| Names 26 | Nara is the eternal guide in the meaning, and the human being who is guided in the explanation | Explanation corrected: Nara is the Self who leads |
+| Names 84 | "Cloth that he spins": one spins thread and weaves cloth | Explanation corrected: he spins and lengthens a thread |
+| Dialogue 7 | brahmaṇya is "devoted to Brahman" in the meaning, and "good to those who keep the Veda" in the explanation | Meaning changed to "kind to the Veda and those who keep it", as in the commentary on name 661 |
+| Closing 3 | The meaning leaves out "your" (te), and the explanation gives "vās" for "to dwell", where the root is vas | Both corrected |
+| Dvādaśanāma Pañjara, word macchidram | Possibly a wrong division of m + acchidram | Kept. It is already divided m + acchidram, with low confidence and the other readings beside it |
+| Padma Purana 6.40, word manodāḥ | The form looks odd beside "wife". Check it against the source | Kept. The source has this word, and the note beside it says that it may be a copying slip |
+| Lalita Sahasranama, names-183 | The Sanskrit has a second line, "thus they proclaimed the thousand names of the goddess Lalitā", which the meaning and the explanation leave out | The second line is added |
+| Vishnu Sahasranama, name varārohaḥ | The short meaning says "Of excellent symbol", the explanation "the best of ascents". "Symbol" looks like a misreading of aṅka, lap | Changed to "The best of ascents" |
+| Vishnu Sahasranama, name virocanaḥ | The short meaning says "Of various tastes", the explanation "shines in many ways" | Changed to "Shining in many ways" |
+| Vishnu Sahasranama, name caturdaṃṣṭraḥ | "Four teeth (horns)" in the short meaning, "four tusks" in the explanation | Changed to "Having four tusks (or horns)" |
+| Vishnu Sahasranama, name śrīnivāsaḥ | "Abiding always with the wealthy" reads, alone, as "lives with rich people". The explanation says the good are meant | Changed to "Living always with those who have Śrī". "Explained as the good" is taken out, because the commentary here does not say it |
+| Vishnu Sahasranama, names-104, simple | "Our father's father", but prapitāmaha is a great-grandfather, as the explanation says | Changed to "great-grandfather" |
+| Lalita Sahasranama, name pañcabrahmasvarūpiṇī | "Five Brahmans" here, "five Brahmas" for the same five gods in another name | Changed to "five Brahmas", also in verse 61 |
+| Lalita Sahasranama, names-13 and name 31 | aṅgada and keyūra are both ornaments of the upper arm, so "bracelets" is wrong | Changed to "golden armlets of two kinds" |
+| Lalita Sahasranama, names-57 and name 232 | mahākalpa is far longer than an age | Changed to "the great age" |
+| Lalita Sahasranama, names-96 | The meaning joined two names: "her face is lovely, like a lotus plant" | The two are separate now |
+| Lalita Sahasranama, names-134 | "She loves her own" does not say what | Changed to "she loves her kingdom", as in the name itself |
 
 
 ## Doubtful places in the Odia
