@@ -16,7 +16,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star']
 
   function clearDevice() {
     thisDevice.choose('auto')
@@ -115,8 +115,8 @@
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my data">
       <p>
-        This deletes your practice history, streak, settings, reading places, playlists, favourites, notes, unfinished japa rounds, the verses you pasted and the voices you recorded.
-        Export a file first if you might want your history, settings, playlists, favourites and notes back. The file does not hold your pasted verses, unfinished rounds or recorded voices. Saved audio and any answers from review mode stay on this device.
+        This deletes your practice history, streak, settings, reading places, playlists, favourites, notes, unfinished japa rounds, birth star, the verses you pasted and the voices you recorded.
+        Export a file first if you might want your history, settings, playlists, favourites and notes back. The file does not hold your birth star, pasted verses, unfinished rounds or recorded voices. Saved audio and any answers from review mode stay on this device.
         If you use sync, everything that syncs is deleted from your other devices too. Notes on them stay.
       </p>
       <div class="actions">
