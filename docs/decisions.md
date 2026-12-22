@@ -81,3 +81,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Today offers Read, Listen and Practise as three equal cards, and the main panel offers a lesson only to someone who has started one | Somesh asked for three modes that each work by themselves |
 | 2026-12-22 | One script button stands wherever a verse is shown, besides the full choice in "Aa" and Settings | Changing the script should take one step |
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
+| 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
+| 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |

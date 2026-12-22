@@ -1,7 +1,7 @@
 import type { PlayerItem } from './catalog'
 import { cueAt, makeSilence, makeTrack, type Cue, type PauseMode, type Track } from './sound'
 
-export type PlayerState = 'idle' | 'playing' | 'paused' | 'finished' | 'failed'
+export type PlayerState = 'idle' | 'playing' | 'paused' | 'finished' | 'failed' | 'asleep'
 
 export interface PlayerOptions {
   speed: number
@@ -34,6 +34,8 @@ export class Player {
   loading = $state(false)
   /** Labels of verses that could not be loaded and were passed over. */
   skipped = $state.raw<string[]>([])
+  /** When the sleep timer ends, as a time in milliseconds. */
+  sleepAt = $state<number | undefined>()
   options = $state.raw<PlayerOptions>({ speed: 1, repeats: 1, pause: 'none', loop: false })
 
   private audio: HTMLAudioElement
@@ -42,6 +44,7 @@ export class Player {
   /** The track in the audio element. Its address must stay valid until another takes its place. */
   private current: Track | undefined
   private failures = 0
+  private onplace: ((item: PlayerItem | undefined) => void) | undefined
   /** Changes whenever something else should play, so that a late download is ignored. */
   private request = 0
 
@@ -72,10 +75,14 @@ export class Player {
     return this.state === 'playing' || this.state === 'paused'
   }
 
-  /** Must be called directly from a tap, because phones only let a tap start sound. */
-  start(items: PlayerItem[], index = 0): void {
+  /**
+   * Must be called directly from a tap, because phones only let a tap start sound.
+   * onplace hears of every verse as it begins, and of undefined when the last one has ended.
+   */
+  start(items: PlayerItem[], index = 0, onplace?: (item: PlayerItem | undefined) => void): void {
     this.clearTracks()
     this.items = items.filter((item) => item.lines.length > 0)
+    this.onplace = onplace
     this.skipped = []
     this.failures = 0
     if (this.items.length) this.open(Math.min(index, this.items.length - 1))
@@ -92,7 +99,7 @@ export class Player {
       this.setState('playing')
       this.playElement()
     } else if (this.state !== 'playing' && this.items.length) {
-      this.start(this.items)
+      this.start(this.items, 0, this.onplace)
     }
   }
 
@@ -113,8 +120,14 @@ export class Player {
     this.open(justBegun ? Math.max(0, this.index - 1) : this.index)
   }
 
+  /** Stops after the verse that is playing when the time is up. Zero turns the timer off. */
+  sleepAfter(minutes: number): void {
+    this.sleepAt = minutes ? Date.now() + minutes * 60_000 : undefined
+  }
+
   stop(): void {
     this.request++
+    this.sleepAt = undefined
     this.audio.pause()
     this.setState('idle')
     this.loading = false
@@ -141,6 +154,7 @@ export class Player {
     this.cue = undefined
     this.setState('playing')
     this.describe()
+    this.onplace?.(this.items[index])
     const upcoming = this.upcoming(index)
     if (upcoming.track) return this.begin(upcoming.track)
     this.loading = true
@@ -168,7 +182,10 @@ export class Player {
 
   private ended(): void {
     if (!this.current || this.state !== 'playing') return
-    if (this.round < this.options.repeats) {
+    if (this.sleepAt !== undefined && Date.now() >= this.sleepAt) {
+      this.onplace?.(this.items[this.index + 1])
+      this.finish('asleep')
+    } else if (this.round < this.options.repeats) {
       this.round++
       this.audio.currentTime = 0
       this.playElement()
@@ -178,7 +195,10 @@ export class Player {
   private advance(): void {
     if (this.index + 1 < this.items.length) this.open(this.index + 1)
     else if (this.options.loop) this.open(0)
-    else this.finish('finished')
+    else {
+      this.onplace?.(undefined)
+      this.finish('finished')
+    }
   }
 
   private passOver(): void {
@@ -190,8 +210,9 @@ export class Player {
     else this.advance()
   }
 
-  private finish(state: 'finished' | 'failed'): void {
+  private finish(state: 'finished' | 'failed' | 'asleep'): void {
     this.request++
+    this.sleepAt = undefined
     this.audio.pause()
     this.loading = false
     this.cue = undefined
