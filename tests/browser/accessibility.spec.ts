@@ -14,6 +14,8 @@ const pages = [
   'festivals',
   'by-heart',
   'by-heart/vsn-names-43',
+  'what-next',
+  'what-next/vsn-names-43',
   'my-verses',
   'japa',
   'japa/count',
