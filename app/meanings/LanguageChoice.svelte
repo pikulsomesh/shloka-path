@@ -1,7 +1,7 @@
 <script lang="ts">
   import { t } from '../lib/labels'
   import { hasLabels } from '../lib/language.svelte'
-  import { settings } from '../lib/settings.svelte'
+  import { chooseLanguage, settings } from '../lib/settings.svelte'
   import { languages, type Language } from './languages'
   import { loadFailed } from './translations.svelte'
 
@@ -14,7 +14,7 @@
 
 <div>
   <label for={id}>Language</label>
-  <select {id} bind:value={settings.meanings} aria-describedby={settings.meanings === 'en' ? undefined : `${id}-note`}>
+  <select {id} bind:value={() => settings.meanings, chooseLanguage} aria-describedby={settings.meanings === 'en' ? undefined : `${id}-note`}>
     {#each all as [code, { name, own }] (code)}
       <option value={code}>{own && own !== t(name) ? `${own} · ${t(name)}` : t(name)}</option>
     {/each}

@@ -17,16 +17,13 @@
 </script>
 
 <script lang="ts">
-  import { settings } from '../lib/settings.svelte'
+  import { chooseLanguage, settings } from '../lib/settings.svelte'
 
   let open = $state(!asked())
   const language = $derived(navigator.languages.map((tag) => tag.split('-')[0]!).find(isOffered))
 
   function answer(yes: boolean) {
-    if (yes && language) {
-      settings.meanings = language
-      settings.menus = 'on'
-    }
+    if (yes && language) chooseLanguage(language)
     open = false
     localStorage.setItem(ASKED, 'yes')
   }
