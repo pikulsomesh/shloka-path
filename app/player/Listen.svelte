@@ -3,6 +3,7 @@
   import Choice from '../lib/Choice.svelte'
   import { dandaAfter } from '../lib/metre'
   import { findVerse } from '../lib/text'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
   import Controls from './Controls.svelte'
@@ -70,6 +71,7 @@
           {:else if minutes}
             <span>About {minutes} {minutes === 1 ? 'minute' : 'minutes'}{session.place > 0 ? ' left' : ''}</span>
           {/if}
+          <span class="script"><ScriptButton /></span>
         </p>
         <div class="verse">
           {#each verseShown.lines as line, index (index)}
@@ -202,10 +204,11 @@
 {/if}
 
 <style>
-  .page { display: grid; gap: 2rem; margin-top: 1.25rem; }
+  .page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; margin-top: 1.25rem; }
   .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: var(--edge); }
-  .where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0; }
-  .where span { color: var(--muted); }
+  .where { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
+  .where > span { color: var(--muted); }
+  .where .script { margin-left: auto; }
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
   .verse div { margin: 0 -0.75rem; padding: 0.25rem 0.5rem 0.25rem 0.75rem; }
   /* A bar, because the shaded background already marks joined sounds. */
@@ -251,7 +254,7 @@
   .tick { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
   .tick input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
   @media (min-width: 52rem) {
-    .page { grid-template-columns: 1.1fr 1fr; }
+    .page { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
     .stage { align-self: start; position: sticky; top: 1rem; }
   }
 </style>

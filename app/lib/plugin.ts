@@ -1,5 +1,6 @@
 import type { Component } from 'svelte'
 import type { Name, Verse } from '../../content/types'
+import type { Text } from './text'
 
 /**
  * How a feature joins the app. Put this in app/<feature>/plugin.ts:
@@ -21,6 +22,8 @@ export interface Plugin {
   display?: Panel[]
   /** Something in every verse on Read. The page holds more than a hundred verses, so draw little until it is tapped. */
   verse?: VersePanel[]
+  /** One line under the title of a text on Read. Draw nothing for a text you have nothing on. */
+  text?: TextPanel[]
   /** Something for one of the thousand names, where a tapped word is explained and on the name's own page. */
   name?: NamePanel[]
   /** Lines under "More to read", "More to practise" and "More for Ekadashi". */
@@ -31,6 +34,11 @@ export interface VersePanel {
   component: Component<{ verse: Verse }>
   /** At the right of the title row, or under the text. */
   place: 'title' | 'below'
+  order: number
+}
+
+export interface TextPanel {
+  component: Component<{ text: Text }>
   order: number
 }
 

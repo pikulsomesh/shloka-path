@@ -4,6 +4,7 @@
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
   import { holdInView } from '../lib/scroll'
+  import { textPanels } from '../lib/plugins'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
@@ -88,6 +89,7 @@
 <h1>{text.title}</h1>
 <p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
 {#if text.id === 'vsn'}<p><a href="#/ekadashi/read">Start the full reading</a></p>{/if}
+{#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 
 <Search />
 <Contents {text} />
