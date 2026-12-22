@@ -13,6 +13,9 @@
   import type { Step } from '../progress/format'
   import { nextLesson } from '../progress/path'
   import { progress } from '../progress/progress.svelte'
+  import { account } from '../sync/account-window.svelte'
+  import { syncEnabled } from '../sync/config'
+  import { syncing } from '../sync/sync.svelte'
   import { path, titleOf } from '../progress/verses'
   import { KEY as PLACE, lastPlace } from '../reader/place'
 
@@ -50,6 +53,13 @@
       {#if !install.installed}<a href="#/help/install">Install the app</a>{/if}
       <button type="button" onclick={() => welcome.close()}>Not now</button>
     </span>
+    {#if syncEnabled && !syncing.signedIn}
+      <!-- Like the other things to press here, it comes once the app has loaded. index.html shows only the paragraphs. -->
+      <div class="account">
+        More than one device? <button type="button" onclick={() => account.show()}>Sign in or sign up</button> to use the same
+        progress on each. The app works without it too.
+      </div>
+    {/if}
   {:else if progress.state === 'loading'}
     <h2>{reading.text.title}</h2>
   {:else if !started}
@@ -83,6 +93,8 @@
   h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
   p { max-width: 30rem; margin: 0 0 1.1rem; }
   section :global(.filled) { margin-right: 1.25rem; }
+  .account { max-width: 30rem; margin: 0.5rem 0 0; }
+  .account button { padding: 0; border: 0; background: none; color: var(--ink); line-height: inherit; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   .more { display: inline-flex; flex-wrap: wrap; gap: 0 1.25rem; }
   .more a, .more button { padding: 0; border: 0; background: none; color: var(--ink); line-height: 3rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>
