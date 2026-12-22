@@ -1,5 +1,8 @@
 import { countSyllables } from '../lib/sanskrit'
 
+/** Length of one test tone, in seconds. */
+export const TONE = 0.28
+
 /** What the player needs to know about a verse. The content files hold more than this. */
 export interface PlayerVerse {
   id: string
@@ -9,6 +12,7 @@ export interface PlayerVerse {
   number?: number
   /** The text it belongs to. */
   text: { id: string; title: string }
+  sectionId: string
   /** Title of the section it belongs to. */
   section: string
   lines: { printed: string; easy: string }[]
@@ -27,12 +31,17 @@ export interface Clip {
   screen?: { result: string }
 }
 
+/** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
+export type Timings = Record<string, { sha256: string; words: number[] }>
+
 export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number }
 
 export interface PlayerLine {
   /** Index in the verse's lines. */
   line: number
   source: SoundSource
+  /** When each printed word starts, in seconds from the start of the line. Missing when that is not known. */
+  words?: number[]
 }
 
 export interface PlayerItem {
@@ -52,14 +61,30 @@ export function isPlayable(clip: Clip, printed: string): boolean {
   return clip.screen?.result !== 'mismatch' && (clip.text === undefined || clip.text === printed)
 }
 
-export function buildCatalog(verses: PlayerVerse[], clips: Clip[]): Catalog {
+/** Times that belong to this very clip. A clip that was made again has other times, and its line lights up whole. */
+function wordTimes(clip: Clip, printed: string, timings: Timings): number[] | undefined {
+  const known = timings[clip.id]
+  if (!known || !clip.sha256?.startsWith(known.sha256) || known.words.length !== printed.split(' ').length) return undefined
+  return known.words
+}
+
+function toneTimes(printed: string): number[] {
+  let syllables = 0
+  return printed.split(' ').map((word) => {
+    const start = syllables * TONE
+    syllables += countSyllables(word)
+    return start
+  })
+}
+
+export function buildCatalog(verses: PlayerVerse[], clips: Clip[], timings: Timings = {}): Catalog {
   const byLine = new Map(clips.map((clip) => [`${clip.verse}/${clip.line}`, clip]))
   let found = 0
   const items = verses.map((verse) => {
     const lines: PlayerLine[] = []
     verse.lines.forEach(({ printed }, line) => {
       const clip = byLine.get(`${verse.id}/${line}`)
-      if (clip && isPlayable(clip, printed)) lines.push({ line, source: { kind: 'clip', clip } })
+      if (clip && isPlayable(clip, printed)) lines.push({ line, source: { kind: 'clip', clip }, words: wordTimes(clip, printed, timings) })
     })
     found += lines.length
     return { verse, lines }
@@ -72,6 +97,7 @@ export function buildCatalog(verses: PlayerVerse[], clips: Clip[]): Catalog {
       lines: verse.lines.map(({ printed }, line) => ({
         line,
         source: { kind: 'tones', syllables: Math.max(1, countSyllables(printed)) },
+        words: toneTimes(printed),
       })),
     })),
   }

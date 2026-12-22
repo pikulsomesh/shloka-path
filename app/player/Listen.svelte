@@ -7,9 +7,11 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
   import Controls from './Controls.svelte'
+  import EarTick from './EarTick.svelte'
+  import ListEditor from './ListEditor.svelte'
   import Meanings from './Meanings.svelte'
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
-  import { playerSession, sets, texts } from './session.svelte'
+  import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
@@ -30,6 +32,7 @@
   })
 
   const choices = $derived(session.preferences)
+  const how = $derived(session.how)
   const shown = $derived(player.active ? player.item : (session.playable[session.place] ?? session.chosen[0]))
   const verseShown = $derived(shown && findVerse(shown.verse.id)?.verse)
 
@@ -41,6 +44,7 @@
     { value: 'one', label: 'One verse' },
     { value: 'ten', label: 'A set of ten' },
     { value: 'range', label: 'Any range' },
+    { value: 'list', label: 'A list' },
   ]
 </script>
 
@@ -66,7 +70,7 @@
           <strong>{describeRange(shown.verse, shown.verse)}</strong>
           {#if player.active}
             <span data-testid="place">
-              {player.index + 1} of {player.items.length}{choices.repeats > 1 ? `, time ${player.round} of ${choices.repeats}` : ''}
+              {player.index + 1} of {player.items.length}{player.options.repeats > 1 ? `, time ${player.round} of ${player.options.repeats}` : ''}
             </span>
           {:else if minutes}
             <span>About {minutes} {minutes === 1 ? 'minute' : 'minutes'}{session.place > 0 ? ' left' : ''}</span>
@@ -91,7 +95,7 @@
         {:else if player.state === 'playing' && player.loading}
           Loading the sound…
         {:else if player.active && player.cue?.kind === 'turn'}
-          Your turn. Say it aloud.
+          Your turn. {player.cue.times === 2 ? 'Say it twice.' : 'Say it aloud.'}
         {/if}
       </p>
       <Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} />
@@ -127,11 +131,12 @@
       <details>
         <summary>Choose what and how it plays</summary>
         <div class="more">
-          <Choice
-            label="What to hear"
-            options={kinds}
-            bind:value={() => choices.kind, (kind) => session.choose(choices.from, choices.to, kind)}
-          />
+          <label class="field">
+            <span>What to hear</span>
+            <select value={choices.kind} onchange={(event) => session.choose(choices.from, choices.to, event.currentTarget.value as ChoiceKind)}>
+              {#each kinds as kind (kind.value)}<option value={kind.value}>{kind.label}</option>{/each}
+            </select>
+          </label>
           {#if choices.kind === 'whole'}
             <label class="field">
               <span>Text</span>
@@ -153,6 +158,26 @@
                 {#each sets as set (set.from)}<option value={set.from}>{set.label}</option>{/each}
               </select>
             </label>
+          {:else if choices.kind === 'list'}
+            {#if session.list}
+              <label class="field">
+                <span>List</span>
+                <select value={choices.list} onchange={(event) => session.chooseList(event.currentTarget.value)}>
+                  {#if choices.lists.length}
+                    <optgroup label="Your lists">
+                      {#each choices.lists as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                    </optgroup>
+                  {/if}
+                  {#if ready.length}
+                    <optgroup label="Ready-made">
+                      {#each ready as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                    </optgroup>
+                  {/if}
+                </select>
+              </label>
+            {/if}
+            {#if session.list?.how}{#key session.list.id}<ListEditor list={session.list} />{/key}{/if}
+            <button type="button" class="outline" onclick={() => session.newList()}>Make a new list</button>
           {:else}
             <div class="pair">
               <label class="field">
@@ -173,20 +198,23 @@
           <Choice
             label="Speed"
             options={speeds.map((value) => ({ value: String(value), label: `${value}×` }))}
-            bind:value={() => String(choices.speed), (value) => session.adjust({ speed: Number(value) })}
+            bind:value={() => String(how.speed), (value) => session.adjust({ speed: Number(value) })}
           />
           <Choice
             label="Times to hear each verse"
             options={repeatCounts.map((value) => ({ value: String(value), label: String(value) }))}
-            bind:value={() => String(choices.repeats), (value) => session.adjust({ repeats: Number(value) })}
+            bind:value={() => String(how.repeats), (value) => session.adjust({ repeats: Number(value) })}
           />
-          <Choice
-            label="Pause to repeat aloud"
-            options={pauses}
-            bind:value={() => choices.pause, (pause) => session.adjust({ pause })}
-          />
+          <EarTick pause={how.pause} onchange={(pause) => session.adjust({ pause })} />
+          {#if how.pause !== 'ear'}
+            <Choice
+              label="Pause to repeat aloud"
+              options={pauses}
+              bind:value={() => how.pause, (pause) => session.adjust({ pause })}
+            />
+          {/if}
           <label class="tick">
-            <input type="checkbox" checked={choices.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
+            <input type="checkbox" checked={how.loop} onchange={(event) => session.adjust({ loop: event.currentTarget.checked })} />
             Start again after the last verse
           </label>
           <label class="field">
@@ -224,6 +252,7 @@
     font-weight: 600;
     text-decoration: none;
   }
+  .outline { min-height: 2.75rem; border: 1px solid var(--accent); border-radius: 1.4rem; background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
   .quiet {
     display: block;
     width: 100%;

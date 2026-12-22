@@ -11,6 +11,8 @@
   --line: light-dark(#f0dccb, #463127);
   --accent: light-dark(#b0430c, #ff9f5c);
   --accent-wash: light-dark(#ffe6d3, #472816);
+  /* The word being chanted. */
+  --heard: light-dark(#ffcb9f, #6b3a1a);
   --action: light-dark(#bd480b, #ff9f5c);
   --on-action: light-dark(#ffffff, #2a1206);
   --panel: light-dark(#ffe1c4, #3a2013);
