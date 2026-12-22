@@ -151,3 +151,17 @@ test('the Library says which books this device can chant, and leaves out the Ved
   await expect(page.locator('.block').first()).toBeVisible()
   await expect(page.getByRole('button', { name: /^Play/ })).toHaveCount(0)
 })
+
+test('the question goes away with the page it was asked on', async ({ page }) => {
+  await open(page, './#/today')
+  await page.goto(`./#/verse/${VERSE}`)
+  await page.getByRole('button', { name: 'Chant this verse' }).click()
+  await expect(dialog(page)).toBeVisible()
+  await page.goBack()
+  await expect(page).toHaveURL(/#\/today$/)
+  await expect(dialog(page)).toHaveCount(0)
+  // Leaving is no answer, so it asks again.
+  await page.goForward()
+  await page.getByRole('button', { name: 'Chant this verse' }).click()
+  await expect(dialog(page).getByRole('button', { name: 'Download the voice' })).toBeVisible()
+})

@@ -21,6 +21,9 @@
   }
 </script>
 
+<!-- Another page has come up underneath, such as with the phone's Back button, and the question was about the one before. -->
+<svelte:window onhashchange={() => dialog.close()} />
+
 <dialog
   {@attach open}
   {onclose}
