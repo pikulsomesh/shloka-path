@@ -120,11 +120,23 @@
           ]
         },
         {
-          "text": "Recitations often go on with three more parts: a hymn, a prayer of surrender and a blessing. They are not in this app yet.",
+          "text": "Recitations often go on with three more parts: a hymn, a prayer of surrender and a blessing. All three are in this app.",
           "from": [
             {
               "label": "Wikipedia on the Suprabhātam",
               "href": "https://en.wikipedia.org/wiki/Suprabhatam"
+            },
+            {
+              "label": "the hymn",
+              "href": "#/read/venkatesha-stotram-1"
+            },
+            {
+              "label": "the surrender",
+              "href": "#/read/venkatesha-prapatti-1"
+            },
+            {
+              "label": "the blessing",
+              "href": "#/read/venkatesha-mangalashasanam-1"
             }
           ]
         }

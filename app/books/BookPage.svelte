@@ -1,5 +1,6 @@
 <script lang="ts">
   import '../progress/buttons.css'
+  import { hasAbout } from '../about/about'
   import { onMount } from 'svelte'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { textLanguages } from '../lib/text-language'
@@ -50,6 +51,7 @@
 <h1>{book.title}</h1>
 <LanguageTag language={book.language} />
 <p>{book.about}.</p>
+{#if hasAbout(book.id)}<p><a class="go" href="#/about/{book.id}">The story behind this text</a></p>{/if}
 
 {#if failed}
   <p role="alert">The book could not be loaded. Check your connection. <button type="button" onclick={open}>Try again</button></p>

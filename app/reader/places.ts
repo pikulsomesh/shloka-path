@@ -1,5 +1,6 @@
 import { about as festivals } from '../festivals/about'
 import { hasAbout, loadAbout } from '../about/about'
+import { books } from '../books/list'
 import { t } from '../lib/labels'
 import { names, texts, type Text } from '../lib/text'
 import { loadThemes, type Theme } from '../names/themes'
@@ -13,14 +14,14 @@ export interface Library {
   stories: Story[]
   themes: Theme[]
   /** The pages on the story behind a text. */
-  backgrounds: { text: Text; claims: string[] }[]
+  backgrounds: { text: Pick<Text, 'id' | 'title' | 'name'>; claims: string[] }[]
 }
 
 export async function loadLibrary(): Promise<Library> {
   const [{ stories }, { themes }, ...backgrounds] = await Promise.all([
     loadStories(),
     loadThemes(),
-    ...texts.filter(({ id }) => hasAbout(id)).map(async (text) => {
+    ...[...texts, ...books.filter(({ division }) => !division).map((book) => ({ ...book, name: book.title }))].filter(({ id }) => hasAbout(id)).map(async (text) => {
       const about = await loadAbout(text.id)!
       return { text, claims: [...about.text, ...about.later].flatMap(({ claims }) => claims.map((claim) => claim.text)) }
     }),
