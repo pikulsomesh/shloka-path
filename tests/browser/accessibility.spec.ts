@@ -17,6 +17,7 @@ const pages = [
   'status',
   'credits',
   'ekadashi-day',
+  'about/vsn',
   'names',
   'names/avatars',
   'names/repeats',
