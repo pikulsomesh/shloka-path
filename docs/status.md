@@ -6,6 +6,7 @@ Updated 2026-12-22 (UTC), from the live site at version 5d9cfb4, which is pull r
 
 - **Reading (M2):** the whole Viṣṇu Sahasranāma with its opening and closing verses. Three views, reading marks, search, names by theme, favourites and notes, and a page on the story behind each text.
 - **Scripts:** Roman, Devanagari, Bengali, Gujarati, Kannada, Malayalam, Odia, Tamil and Telugu. No reader of the seven newer scripts has checked them.
+- **Meanings:** English, and translations into 8 Indian languages.
 - **More texts (M7):** three closing stotrams, Lalitā Sahasranāma, Bhagavad Gītā chapters 12 and 15, Veṅkaṭeśa Suprabhātam, a Padma Purāṇa chapter on Saphalā Ekādaśī, and daily prayers.
 - **Ekadashi (M2):** dates and fast-breaking times for any city, a guide for the day, and the full reading on one page.
 - **Practise (M4):** four steps for each verse, reviews, learning by heart, sounds and rhythm, and a japa counter.
