@@ -64,6 +64,14 @@
   word breaks and meanings.
 </p>
 <p>
+  The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
+  Rāmcharitmānas and most of its English meanings are from the package
+  <a href="https://www.npmjs.com/package/hindu-devotional-texts">hindu-devotional-texts</a> (MIT). The rest of the
+  Rāmcharitmānas is from <a href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. Our copy of it is shared under the
+  same licence, the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Claude wrote the
+  meanings of the Chālīsā and the missing ones of the Rāmcharitmānas. No person has checked them yet.
+</p>
+<p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page
   says where each one comes from, or that we could not find out. The English meanings were written for this app.
 </p>
@@ -75,7 +83,7 @@
 
 <h2>This app</h2>
 <p>
-  The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0.
+  The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0, except where this page names another licence.
   <a href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
 <p>
