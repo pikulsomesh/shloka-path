@@ -57,7 +57,7 @@
     {#if part.words}
       <ul class="words">
         {#each part.words.map(wordExample) as { form, meaning, where, href } (href)}
-          <li><a {href}><span class="sanskrit" {lang}>{show(form)}</span> <span class="quiet">{#if meaning}<span lang="en">{meaning}</span> · {/if}{where}</span></a></li>
+          <li><a {href}><span class="sanskrit" {lang}>{show(form)}</span> <span class="quiet">{#if meaning}<span lang="en">{meaning}</span> ·{' '}{/if}{where}</span></a></li>
         {/each}
       </ul>
     {/if}

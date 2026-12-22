@@ -115,7 +115,7 @@
       <span>Settings</span>
     </a>
     {#if syncEnabled}<AccountButton />{/if}
-    <nav aria-label="Main">
+    <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={link.icon} /></svg>
@@ -195,7 +195,7 @@
   /* On the smallest phones the name needs the room of the flower. */
   @media (max-width: 23.99rem) {
     .settings { width: 2.25rem; margin: 0 -0.5rem; }
-    header :global(button[aria-label$='colours']) { min-width: 2.25rem; margin: 0 -0.5rem; }
+    header :global(button.theme) { min-width: 2.25rem; margin: 0 -0.5rem; }
     .name :global(svg) { display: none; }
   }
   @media (max-width: 21.99rem) {
@@ -270,6 +270,6 @@
     nav a[aria-current] svg { background: var(--accent-wash); }
     :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
     /* The full reading and Drive have no menu, so they keep the whole width. */
-    :global(body:has(nav[aria-label='Main'])) { padding-left: var(--menu-side); }
+    :global(body:has(nav.menu)) { padding-left: var(--menu-side); }
   }
 </style>

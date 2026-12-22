@@ -9,7 +9,7 @@
   const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
   const clips = Object.values(lists)[0]?.clips ?? []
 
-  const NOT_SAVED = 'The app and its text are not saved yet. Stay connected for a moment, or reload the page.'
+  const notSaved = $derived(t('The app and its text are not saved yet. Stay connected for a moment, or reload the page.'))
   let app = $state<'checking' | 'saved' | 'not-saved' | 'unsupported'>('checking')
   let kept = $state<Kept>()
   let refused = $state(false)
@@ -24,7 +24,7 @@
   const missing = $derived(clips.filter((clip) => !saved?.has(clip.id)))
   const size = $derived(
     missing.every((clip) => clip.bytes !== undefined)
-      ? t`(${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`
+      ? ` ${t`(${megabytes(missing.reduce((sum, clip) => sum + clip.bytes!, 0))} MB)`}`
       : '',
   )
 
@@ -112,12 +112,12 @@
 
 <section aria-labelledby="offline-title">
   <h2 id="offline-title">Offline use</h2>
-  <p class="app" data-longest={NOT_SAVED}>
+  <p class="app" data-longest={notSaved}>
     <span>
       {#if app === 'saved'}
         The app and its text are saved on this device. They open without a connection.
       {:else if app === 'not-saved'}
-        {NOT_SAVED}
+        {notSaved}
       {:else if app === 'unsupported'}
         This browser cannot save the app. You need a connection to use it here.
       {:else}

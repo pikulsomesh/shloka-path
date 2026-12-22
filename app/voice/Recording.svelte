@@ -45,7 +45,7 @@
   $effect(() => () => recorder.cancel())
 
   const explain = (error: unknown) =>
-    error instanceof RecorderError || error instanceof VoiceError ? error.message : t('The recording did not work. Reload the page and try again.')
+    error instanceof RecorderError ? t(error.message) : error instanceof VoiceError ? error.message : t('The recording did not work. Reload the page and try again.')
 
   async function start() {
     player.stop()
