@@ -13,6 +13,10 @@ export const choices = {
   second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
+  /** How a text is read: one verse on each page, as many as the screen holds, or all of it on one long page. */
+  pages: ['one', 'fit', 'scroll'],
+  /** Whether the meaning stands below each verse on those pages. */
+  withMeaning: ['on', 'off'],
   size: ['small', 'medium', 'large', 'huge'],
   theme: ['auto', 'light', 'dark'],
 } as const
@@ -20,7 +24,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', menus: 'on', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', menus: 'on', depth: 'full', longMarks: 'plain', marks: 'on', pages: 'one', withMeaning: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {

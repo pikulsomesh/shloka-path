@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test as pages, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 /** The files of chapters that the page has asked for. */
 function chaptersAsked(page: Page): string[] {
@@ -90,4 +91,14 @@ test('a chapter that cannot be fetched says so, and can be tried again', async (
   await page.unroute('**/05-chapter-*')
   await page.getByRole('button', { name: 'Try again' }).click()
   await expect(page.locator('#gita-5-1')).toContainText('saṃnyāsaṃ')
+})
+
+pages('with several verses to a page, the next chapter still fits when its words arrive', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'fit' })))
+  await page.goto('./#/read/gita-1-46')
+  const next = page.getByRole('button', { name: 'Next', exact: true })
+  while (!(await page.locator('#gita-2-2').count())) await next.click()
+  await expect(page.locator('#gita-2-2')).toContainText('From where has this faintness')
+  const over = () => page.evaluate(() => (document.querySelectorAll('article').length > 1 ? document.documentElement.scrollHeight - innerHeight : 0))
+  await expect.poll(over).toBeLessThanOrEqual(1)
 })

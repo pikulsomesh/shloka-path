@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 test.beforeEach(({ browserName }) => test.skip(browserName !== 'chromium', 'Only Chromium can imitate the camera, the clock and the gesture bar'))
 

@@ -10,7 +10,7 @@
 </script>
 
 <div data-script={settings.script}>
-  <p>Every verse can be shown in three ways. Choose one at the top of the Read page.</p>
+  <p>Every verse can be shown in three ways. While you read, “Aa” switches between the first two, and “Word by word” below the verse is the third.</p>
   <dl class="views">
     {#each views as { title, text, about } (title)}
       <div>

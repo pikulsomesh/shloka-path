@@ -54,7 +54,8 @@
   const date = $derived(fastToGuide(day.value, keeps))
   const days = $derived(date ? fastDays(date, keeps) : [])
   const story = $derived(date && (stories as Record<string, Story>)[date.name])
-  const chapter = $derived(story?.text && findVerse(story.text) ? story.text : undefined)
+  /** The chapter that tells of this day: with word breaks where it is a text of its own, or else in the whole Padma Purāṇa. */
+  const chapter = $derived(story && (story.text && findVerse(story.text) ? `#/read/${story.text}` : `#/book/padma-purana/6/${story.chapter}`))
 
   /** "is in 12 days", or that it was yesterday, on the day the fast is broken. */
   const heading = $derived.by(() => {
@@ -140,7 +141,7 @@
         {:else}
           <p>{t(story.custom ?? '')}</p>
         {/if}
-        {#if chapter}<p><a href="#/read/{chapter}">Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
+        {#if chapter}<p><a href={chapter}>Read the whole chapter in Sanskrit, with meanings</a></p>{/if}
       </details>
     {/if}
   </div>

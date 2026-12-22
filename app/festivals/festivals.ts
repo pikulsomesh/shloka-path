@@ -5,6 +5,7 @@ import { t } from '../lib/labels'
 export type FestivalId =
   | 'bhishma-ashtami' | 'bhishma-ekadashi' | 'rama-navami' | 'narasimha-jayanti'
   | 'janmashtami' | 'vamana-jayanti' | 'gita-jayanti' | 'vaikuntha-ekadashi'
+  | 'ramanuja-jayanti' | 'nammalvar' | 'andal-jayanti'
 
 /** The day kept by one tradition, or by both. */
 export interface Observed {

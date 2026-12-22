@@ -38,7 +38,7 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 
 | Where | Why |
 |---|---|
-| The lessons on sounds, the story behind each text, the stories behind names, notes on words, and the notes on the offering forms and prayers | Long texts, which need a careful round of their own. Their buttons and headings are translated |
+| The lessons on sounds, the story behind each text, notes on words, and the notes on the offering forms and prayers | Long texts, which need a careful round of their own. Their buttons and headings are translated |
 | The 1927 commentary | It is a published English book |
 | The pages for checking breaks and audio, and the hidden speech trial | Only for the people who check the app |
 | Names of cities, sources and people | They are names |

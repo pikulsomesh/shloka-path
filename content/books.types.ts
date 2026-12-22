@@ -15,6 +15,8 @@ export interface BookInfo {
   edition: string
   /** Set when every verse has its meaning in English. */
   meanings?: true
+  /** What the reader gets now and what has been checked, where the usual sentence on the book's page does not fit. */
+  state?: string
   /** What is missing or damaged, in sentences for the reader. */
   gaps: string[]
   /** What a division is called, such as "Book" or "Part". */
@@ -43,4 +45,6 @@ export interface Chapter {
   detailed?: string
   /** Which part of the chapter that text holds, where it is not the whole chapter, such as "the Daśāvatāra hymn". */
   detailedPart?: string
+  /** Set when every verse of this chapter has its meaning in English, in a book where most chapters have none. */
+  meanings?: true
 }

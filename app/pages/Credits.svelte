@@ -65,12 +65,26 @@
   word breaks and meanings.
 </p>
 <p>
+  The complete Padma Purāṇa was typed by Naresh Prasad Singh, and proofread by Maya Nand Sastri and Rashmi Sharma, for the
+  <a href="https://vedicreserve.miu.edu/puran.htm">Vedic Literature Collection</a> of Maharishi University of Management. We took it from
+  <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a>, where it is shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings of 25 chapters.
+  <a href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
+</p>
+<p>
   The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
   the volunteers of <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the
   <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
   <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and added the word breaks and meanings.
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/variants-gita-govinda.md">Differing readings are listed</a>.
+</p>
+<p>
+  The Lakṣmī Purāṇa and the Odia Bhāgabata, both in Odia, were typed by the volunteers of
+  <a href="https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ">Odia Wikisource</a>
+  (<a href="https://or.wikisource.org/w/index.php?oldid=57790">the Lakṣmī Purāṇa</a>) and are shared under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made the bars and numbers regular, divided
+  the Lakṣmī Purāṇa into six parts and wrote its English meanings.
 </p>
 <p>
   The <a href="#/prayers">prayers for the day</a> are traditional. Their wording was compared across public copies, and the page

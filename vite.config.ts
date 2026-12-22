@@ -16,6 +16,7 @@ export default defineConfig({
   define: {
     __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
   },
+  optimizeDeps: { exclude: ['harfbuzzjs'] }, // It finds its .wasm file beside itself.
   build: {
     target: 'es2022',
     assetsInlineLimit: 0,

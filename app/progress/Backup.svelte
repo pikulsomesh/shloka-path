@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { forgetArrivals } from '../lib/local'
   import { thisDevice } from '../lib/this-device.svelte'
   import './buttons.css'
   import { carryNow } from '../carry/carry'
@@ -19,10 +20,11 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial', 'shloka-path-texts']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sitting', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-texts', 'shloka-path-text-places', 'shloka-path-speech-trial']
 
   function clearDevice() {
     thisDevice.choose('auto')
+    forgetArrivals()
     try {
       for (const key of placesAndChoices) {
         localStorage.removeItem(key)
@@ -112,6 +114,7 @@
 
 <section aria-labelledby="backup-heading">
   <h2 id="backup-heading">Your progress</h2>
+  <p><a class="reached" href="#/progress">How far you have come</a></p>
   <p>
     Your progress is saved in this browser, which may clear it if space runs low. Export a file to keep a copy, or to
     import on another device. Importing adds to what is there and never removes anything. The file holds your favourites,
@@ -145,6 +148,7 @@
 </section>
 
 <style>
+  .reached { line-height: 2.75rem; }
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
   .confirm { margin: 1rem 0; padding: 0.4rem 1rem; border-left: 3px solid var(--accent); background: var(--accent-wash); }
   .delete { border-color: var(--accent); font-weight: 600; }

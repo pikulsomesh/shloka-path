@@ -40,7 +40,7 @@
       </li>
     {/each}
   </ul>
-  <p><a href="#/print/{text.id}">Print or save as PDF</a></p>
+  <p><a href="#/download/{text.id}">Download or print</a></p>
 {/snippet}
 
 {#if beside}

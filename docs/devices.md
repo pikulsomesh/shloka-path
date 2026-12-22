@@ -83,5 +83,5 @@ Everything so far was tried with browsers that imitate a device. Nothing has bee
 
 1. Open Settings and read "This device". Is it right? On a Galaxy Tab, try with and without the keyboard cover.
 2. Follow the install steps shown under Help. Does each menu have the name given there?
-3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen. On an iPhone or iPad do this in the installed app: if verse 2 does not start, tell "Build the audio player and driving mode", which has a remedy ready.
+3. Play a few verses in Listen, lock the screen, and wait for the next verse. Then use skip on the lock screen. On an iPhone or iPad do this in the installed app, wait until you hear the chanting before you lock it, and let it go on for more than five minutes, when the second long track begins. If it stops, note after how long.
 4. Turn on flight mode and open the installed app.

@@ -1,12 +1,13 @@
-import { expect, test } from '@playwright/test'
+import { expect, test as pages } from '@playwright/test'
+import { test } from './scroll'
 
 test('a long book opens from its list, turns pages and remembers the place', async ({ page }) => {
   await page.goto('#/book/padma-purana')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Padma Purāṇa')
   await page.getByRole('link', { name: 'Start reading' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Khaṇḍa 1')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sṛṣṭi Khaṇḍa 1')
   await page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Chapter 2' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Khaṇḍa 2')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sṛṣṭi Khaṇḍa 2')
   await page.goto('#/book/padma-purana')
   await expect(page.getByRole('link', { name: /^Continue: .* 2$/ })).toBeVisible()
 })
@@ -21,4 +22,38 @@ test('an address opens a verse of a chapter', async ({ page }) => {
 test('a chapter that is not there says so', async ({ page }) => {
   await page.goto('#/book/padma-purana/6/9999')
   await expect(page.getByText('This chapter is not in the book.')).toBeVisible()
+})
+
+test('the long books stand on the shelf, and a part can be kept for reading without a connection', async ({ page }) => {
+  await page.goto('#/read')
+  await page.getByRole('list', { name: 'Long books' }).getByRole('link', { name: 'Padma Purāṇa' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Padma Purāṇa')
+  await page.waitForFunction(() => navigator.serviceWorker.controller)
+  await page.locator('summary', { hasText: 'Brahma Khaṇḍa' }).click()
+  await page.getByRole('button', { name: 'Save this part' }).first().click()
+  await expect(page.getByText('This part is saved on this device.')).toBeVisible()
+  await page.context().setOffline(true)
+  await page.goto('#/book/padma-purana/4/20')
+  await expect(page.locator('.block').first()).toBeVisible()
+  await page.context().setOffline(false)
+})
+
+pages('a chapter can be read page by page, and goes on to the next one', async ({ page }) => {
+  await page.goto('#/book/padma-purana/6/40/48')
+  const place = page.locator('.where [role=status]')
+  await expect(place).toHaveText('Uttara Khaṇḍa 40 · Verse 48 of 49')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await expect(place).toHaveText('Uttara Khaṇḍa 40 · Verse 49 of 49')
+  await expect(page).toHaveURL(/padma-purana\/6\/40\/49$/)
+  await page.getByRole('button', { name: 'Next' }).click() // the closing line
+  await page.getByRole('link', { name: 'Next chapter' }).click()
+  await expect(place).toHaveText(/^Uttara Khaṇḍa 41 · Verse 1 of /)
+  await page.getByRole('link', { name: 'Close' }).click()
+  await expect(page.getByRole('link', { name: /^Continue: Uttara Khaṇḍa 41/ })).toBeVisible()
+})
+
+test('a chapter with English meanings shows them under its verses, marked as unreviewed', async ({ page }) => {
+  await page.goto('#/book/padma-purana/6/41')
+  await expect(page.locator('#block-0 .meaning')).toContainText('you have told me of the holy Saphalā Ekādaśī')
+  await expect(page.locator('#block-0').getByRole('link', { name: 'Unreviewed' })).toBeVisible()
 })
