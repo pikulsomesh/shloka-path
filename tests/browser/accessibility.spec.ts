@@ -42,6 +42,7 @@ const pages = [
   'stories',
   'stories/fish',
   'vow',
+  'progress',
   'voice',
   'voice/vsn-names-43',
   'voice/vsn-names-43/file',
