@@ -147,3 +147,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | Ten short prayers for five moments of the day, at `#/prayers`, kept as one text with a section for each moment | Claude chose them. One text keeps the list of texts short, and Read, Listen and scripts still work |
 | 2026-12-22 | A prayer whose old source was not found says so, and other wordings are shown beside it | Families say these differently, and websites credit them to books without a reference |
 | 2026-12-22 | The page behind each text (`content/about`) keeps what the text says apart from what came later, and each statement names its source. A test fails when one has none | Tradition and scholars differ, for example on who wrote the commentary credited to Śaṅkara |
+| 2026-12-22 | Festival days follow the chosen city and can be saved as a calendar file, always with both traditions | Someone in Mumbai must not see Dallas days, and many families keep days from both |
