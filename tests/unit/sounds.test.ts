@@ -87,7 +87,7 @@ test('taps that keep the beat pass at any pace, in every verse offered, with bre
 
 test('one rushed heavy syllable and one drawn-out light one are found where they are', () => {
   const syllables = verseSyllables(1)
-  const lengths = syllables.map(({ heavy }) => (heavy ? 600 : 300))
+  const lengths: number[] = syllables.map(({ heavy }) => (heavy ? 600 : 300))
   const heavy = syllables.findIndex((one, i) => one.heavy && i > 8 && i % 8 < 7)
   const light = syllables.findIndex((one, i) => !one.heavy && i > 16 && i % 8 < 7)
   lengths[heavy] = 330
