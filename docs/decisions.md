@@ -295,3 +295,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The lists of clips are split by text when the app is built, and those of the long books are fetched when a chapter is opened | The first visit stays small however many books are chanted |
 | 2026-12-22 | Chanting can be saved for offline use one book at a time | All of it may soon be 160 MB |
 | 2026-12-22 | A chapter of a long book plays from its own page, not from Listen | Listen's lists hold every verse of a text, and a long book has too many for that |
+| 2026-12-22 | Only the Viṣṇu Sahasranāma comes with the app. Of every other text it starts with an outline, and fetches the words when they are first needed. All of them are still saved on the device after the first visit | A first visit had grown from 3.1 to 4.5 seconds on a slow phone, and would have grown with every new text. It is now 2.5 |
+| 2026-12-22 | The page of a plugin is given as `load: () => import('./Page.svelte')`, and `needs` names the texts it cannot be drawn without. The app draws a page only once both are here | Pages can go on using a text as if it had always been there |
+| 2026-12-22 | Everything the first page needs is built into one file, and each short text into one file | Dozens of small files held up the first page by a second |
