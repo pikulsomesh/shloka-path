@@ -1,6 +1,6 @@
 # Vedic hymns and Upanishads: sources, corrections and doubts
 
-The text of all six books in `content/books` comes from Sanskrit Wikisource (CC BY-SA 4.0). It was compared by machine with a second copy where one could be found. No person has checked it. The English meanings are written by a machine and are unreviewed.
+The text of all the Vedic books in `content/books` comes from Sanskrit Wikisource (CC BY-SA 4.0). It was compared by machine with a second copy where one could be found. No person has checked it. The English meanings are written by a machine and are unreviewed.
 
 | Text | Version and school | Tone marks | Compared with |
 |---|---|---|---|
@@ -14,6 +14,8 @@ The text of all six books in `content/books` comes from Sanskrit Wikisource (CC 
 | Īśa Upaniṣad | Vājasaneyi Saṃhitā 40, Mādhyandina | Yes | DharmicData: letters and tones agree |
 | Kena Upaniṣad | Talavakāra (Jaiminīya), Sāmaveda | Not in this copy | Digital Corpus of Sanskrit (Jaiminīya Upaniṣad Brāhmaṇa 4.18 to 21), by eye |
 | Kaṭha Upaniṣad | Kaṭha, Kṛṣṇa Yajurveda | Not in this copy | Digital Corpus of Sanskrit |
+| Gaṇapati Atharvaśīrṣa | Counted with the Atharvaveda | Not in this copy | Nothing |
+| Śānti Mantras | Several | Not in this copy | Nothing |
 
 The [Digital Corpus of Sanskrit](https://github.com/OliverHellwig/sanskrit) (Oliver Hellwig, CC BY 4.0) and [DharmicData](https://github.com/bhavykhatri/DharmicData) (ODbL) were used for comparison only.
 
@@ -26,6 +28,8 @@ The [Digital Corpus of Sanskrit](https://github.com/OliverHellwig/sanskrit) (Oli
 - **Vājasaneyi Saṃhitā 16**: letters in verses 34 (kakṣṇyāya to kakṣyāya), 38 (a misplaced ca), 46 (dhanuṣkṛdbhyasca), 60 (pathirakṣasa to pathirakṣaya), 63 (ye to ya) and 20 (a missing namo). Tone marks in verses 5, 7, 13, 19, 46, 51 and 56. Missing avagrahas in 6, 52, 54, 62 and 64.
 - **Kena**: tasai to tasyai (4.8), yaddetad to yadetad (4.5), śaśākādatum to śaśākādātum (3.10), nirākārod to nirākarod in the closing peace chant. In 1.2 cakṣuṣaścakṣuḥ is joined to the next word, atimucya.
 - **Kaṭha**: vṛṇīṣvā to vṛṇīṣva (1.23), kṣasadhotā to kṣasaddhotā (5.2), prākṣarīrasya to prākśarīrasya (6.4), yathā to yadā (6.15), and īśānaṃ to īśāno (4.12), where the source repeats the ending of 4.5.
+- **Gaṇapati Atharvaśīrṣa**: yajovān to yaśovān (18), and words split or joined wrongly.
+- **Śānti Mantras**: romitraḥ to no mitraḥ and svāmeva to tvāmeva in the third.
 
 ## Differences between copies that were kept
 

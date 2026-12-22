@@ -64,7 +64,7 @@
   word breaks and meanings.
 </p>
 <p>
-  The Vedic hymns and the Īśa, Kena and Kaṭha Upaniṣads are from <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a>,
+  The Vedic hymns, the peace chants and the Īśa, Kena, Kaṭha and Gaṇapati Upaniṣads are from <a href="https://sa.wikisource.org/">Sanskrit Wikisource</a>,
   shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected slips and wrote the
   meanings. To check them we compared them with the
   <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
