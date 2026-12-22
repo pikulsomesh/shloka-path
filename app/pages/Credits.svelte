@@ -64,8 +64,9 @@
   word breaks and meanings.
 </p>
 <p>
-  The complete Padma Purāṇa was typed by the volunteers of
-  <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  The complete Padma Purāṇa was typed by Naresh Prasad Singh, and proofread by Maya Nand Sastri and Rashmi Sharma, for the
+  <a href="https://vedicreserve.miu.edu/puran.htm">Vedic Literature Collection</a> of Maharishi University of Management. We took it from
+  <a href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a>, where it is shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings of 25 chapters.
   <a href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
 </p>
