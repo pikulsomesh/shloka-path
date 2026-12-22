@@ -218,12 +218,20 @@
   main.quiet { padding-top: max(0.75rem, var(--above)); }
   .bar { --under: env(safe-area-inset-bottom, 0px); position: sticky; bottom: 0; z-index: 5; }
 
+  /* On a phone the row keeps room to spare, or it would take a second row, and push the page down, until our own
+     letters arrive: the device's letters can be a quarter wider. */
+  @media (max-width: 26.99rem) {
+    header { column-gap: 1rem; padding-inline: 1rem; }
+  }
   /* On the smallest phones the name needs the room of the flower. */
   @media (max-width: 23.99rem) {
-    header { column-gap: 1rem; padding-inline: 1rem; }
     .settings { width: 2.25rem; margin: 0 -0.5rem; }
     header :global(button[aria-label$='colours']) { min-width: 2.25rem; margin: 0 -0.5rem; }
     .name :global(svg) { display: none; }
+  }
+  @media (max-width: 21.99rem) {
+    header { column-gap: 0.5rem; }
+    header .name { font-size: 1.1rem; }
   }
   @media print {
     header, .bar { display: none; }

@@ -57,6 +57,12 @@ function explain(error: unknown): string {
   return t('Syncing did not work this time. Your progress is saved on this device, and the app will try again.')
 }
 
+/** Before anyone is signed in, nothing is synced or tried again later. */
+function explainSignIn(error: unknown): string {
+  if (codeOf(error) === 'auth/popup-blocked') return explain(error)
+  return 'Signing in did not work. Your progress is saved on this device. Check the connection, and any blocker of ads or trackers, then try again.'
+}
+
 /** Signing in worked, but the first sync did not. */
 class JoinFailed extends Error {}
 /** Another tab signed out or changed account while this one was syncing. */
@@ -160,7 +166,7 @@ class Sync {
       user = await this.#firebase!.signIn()
     } catch (error) {
       if (blocked && codeOf(error) === 'auth/popup-blocked') this.message = blocked
-      else if (!cancelled(error)) this.message = explain(error)
+      else if (!cancelled(error)) this.message = explainSignIn(error)
       return
     }
     await this.#attempt(async () => {

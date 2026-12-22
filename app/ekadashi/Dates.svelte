@@ -1,16 +1,16 @@
 <script lang="ts">
-  import { isElsewhere } from '../almanac/clock'
+  import { isElsewhere, localTimeAt } from '../almanac/clock'
   import { chosen } from '../almanac/place.svelte'
   import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import { findVerse } from '../lib/text'
   import BreakFast from './BreakFast.svelte'
-  import { breaksOn, endingsOf, iskconReason, reasons, upcoming, whenIs, writeDate } from './calendar'
+  import { breaksOn, endingsOf, iskconReason, isOver, reasons, upcoming, whenIs, writeDate } from './calendar'
   import Days from './Days.svelte'
   import { ekadashiDays } from './city-days.svelte'
   import { PLACE, savedPlace, savePlace } from './saved'
   import StartReading from './StartReading.svelte'
-  import { currentDay } from './today.svelte'
+  import { currentDay, currentTime } from './today.svelte'
   import { t } from '../lib/labels'
 
   const day = currentDay()
@@ -18,6 +18,8 @@
   const dates = $derived(upcoming(day.value))
   const next = $derived(dates[0])
   const endings = $derived(breaksOn(day.value))
+  const time = currentTime()
+  const now = $derived(localTimeAt(time.value, chosen.place.timeZone))
   const city = $derived(chosen.place)
   let placeId = $state(savedPlace())
   $effect(() => onArrival([PLACE], () => (placeId = savedPlace())))
@@ -38,8 +40,8 @@
 </p>
 
 {#if endings.length > 0}
-  <h2>Break the fast today</h2>
-  <BreakFast {endings} />
+  <h2>{endings.every((ending) => isOver(ending, now)) ? 'Today’s time to break the fast has passed' : 'Break the fast today'}</h2>
+  <BreakFast {endings} {now} />
 {/if}
 
 {#if next}

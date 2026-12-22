@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { instantAt, minutesAhead } from '../../../app/almanac/clock'
+import { instantAt, localTimeAt, minutesAhead } from '../../../app/almanac/clock'
 import { calendarFile } from '../../../app/almanac/ics'
 import { ekadashiEvents, numberOf } from '../../../app/ekadashi/events'
 import type { Ekadashi } from '../../../app/ekadashi/calendar'
@@ -15,6 +15,7 @@ test('local times become instants, also across a clock change', () => {
   expect(new Date(instantAt('2027-01-03T07:31', 'Asia/Kolkata')).toISOString()).toBe('2027-01-03T02:01:00.000Z')
   expect(new Date(instantAt('2027-03-13T18:00', 'America/Chicago')).toISOString()).toBe('2027-03-14T00:00:00.000Z')
   expect(new Date(instantAt('2027-03-14T18:00', 'America/Chicago')).toISOString()).toBe('2027-03-14T23:00:00.000Z')
+  expect(localTimeAt(Date.UTC(2027, 0, 1, 20, 5, 40), 'Asia/Kolkata')).toBe('2027-01-02T01:35')
   expect(minutesAhead('Asia/Kathmandu', Date.UTC(2027, 0, 1))).toBe(345)
   expect(minutesAhead('Asia/Kolkata', Date.UTC(2027, 0, 1, 5, 0, 45))).toBe(330)
 })
