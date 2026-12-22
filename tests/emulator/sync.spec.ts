@@ -83,6 +83,15 @@ test('one tap at the top of any page signs in, and sign out is one tap away', as
   await page.reload()
   await page.getByRole('banner').getByRole('button', { name: 'Signed in' }).click()
   await expect(panel).toContainText('Last synced')
+  // A sync that fails is said in words, and goes away once it works again.
+  await page.context().setOffline(true)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).toContainText('No connection.')
+  await panel.getByRole('button', { name: 'Close' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'Not synced' }).click()
+  await page.context().setOffline(false)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).not.toContainText('No connection.')
   await panel.getByRole('button', { name: 'Sign out' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
   await expect(page.getByRole('banner').getByRole('button', { name: 'Sign in' })).toBeVisible()
@@ -129,7 +138,7 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   await expect(laptop.getByText('private words')).toHaveCount(0)
 
   // A change made after signing in is sent without being asked.
-  await phone.goto('./#/listen')
+  await phone.goto('./#/listen/now')
   const written = phone.waitForRequest((request) => request.url().includes(':commit') && !!request.postData()?.includes('My list 1'))
   await phone.evaluate(() => {
     const key = 'shloka-path.player'
@@ -158,7 +167,7 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   await expect(laptop.locator('#vsn-names-43')).toBeInViewport()
   await expect(offer).toBeHidden()
 
-  await openAt(laptop, 'listen')
+  await openAt(laptop, 'listen/now')
   expect(await laptop.evaluate(() => JSON.parse(localStorage.getItem('shloka-path.player')!).lists[0].name)).toBe('My list 1')
   expect(await laptop.evaluate(() => localStorage.getItem('shloka-path-ekadashi-keeps'))).toBe('vaishnava')
   // Taking off a favourite reaches the other device too.

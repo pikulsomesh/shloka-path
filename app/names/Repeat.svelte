@@ -33,10 +33,10 @@
               {#if commentary.length > LONG}
                 <details class="long">
                   <summary>Śaṅkara’s commentary</summary>
-                  <blockquote>{commentary}</blockquote>
+                  <blockquote lang="en">{commentary}</blockquote>
                 </details>
               {:else}
-                <blockquote>{commentary}</blockquote>
+                <blockquote lang="en">{commentary}</blockquote>
               {/if}
             {:else}
               <p class="quiet">The source gives no commentary for this one.</p>

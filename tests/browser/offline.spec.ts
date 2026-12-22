@@ -23,7 +23,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 /** The fonts that are saved only when their script is chosen. */
 const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
-const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
+const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
 
 /**
  * Opens the site again until it shows the title, as someone would over a few visits. Chrome looks for a new release only
@@ -66,7 +66,7 @@ test('the whole text can be read without a connection', async ({ page, context }
   await saved(page)
   await context.setOffline(true)
   await page.reload()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const unread = await page.evaluate(async (verses) => {
     const letters = (text: string) => text.replace(/[^\p{L}\p{M}]/gu, '')
     const unread: string[] = []
@@ -98,7 +98,7 @@ test('every file of the build is saved, apart from those left out on purpose', a
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx|woff)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !file.startsWith('assets/book-'))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
@@ -347,4 +347,19 @@ test('the font of a chosen script is kept for offline use and through updates, a
   await expect.poll(kept).toEqual([after])
   await context.setOffline(true)
   await shown()
+})
+
+test('a text can be downloaded again without a connection', async ({ page, context, site }) => {
+  await page.goto(site.url)
+  await saved(page)
+  await page.goto(`${site.url}#/download/madhurashtakam`)
+  await page.reload()
+  const make = async () => {
+    const waiting = page.waitForEvent('download')
+    await page.getByRole('button', { name: 'Download PDF' }).click()
+    return (await waiting).suggestedFilename()
+  }
+  expect(await make()).toContain('.pdf')
+  await context.setOffline(true)
+  expect(await make()).toContain('.pdf')
 })

@@ -2,6 +2,9 @@
   "id": "bhaja-govindam",
   "title": "Bhaja Govindam",
   "order": 14,
+  "kind": "hymns",
+  "language": "sa",
   "source": "Traditional, ascribed to Śaṅkara, also called Mohamudgara. The common text of 33 verses, typed from Sanskrit Wikisource, revision 368051, and compared with other copies there, listed in docs/variants-daily-hymns.md",
-  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0"
+  "licence": "The Sanskrit is traditional, and its Wikisource copy is CC BY-SA 4.0. Breaks and meanings: CC BY-SA 4.0",
+  "wordsLate": true
 }

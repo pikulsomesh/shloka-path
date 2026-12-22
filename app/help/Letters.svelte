@@ -2,6 +2,7 @@
   import { isVowel, toDevanagari, withLongMarks } from '../lib/sanskrit'
   import { settings, show } from '../lib/settings.svelte'
   import { letterGroups, plainLetters } from './letters'
+  import { t } from '../lib/labels'
 
   const roman = (text: string) => (settings.longMarks === 'marked' ? withLongMarks(text) : text)
   /** A letter alone in Devanagari. A consonant needs an a after it, and ṃ and ḥ need one before. */
@@ -31,7 +32,7 @@
         {#each letters as { letter, say, example } (letter)}
           <tr>
             <th scope="row"><span class="roman" lang="sa-Latn">{roman(letter)}</span> <span class="deva" lang="sa">{alone(letter)}</span></th>
-            <td>{say}{#if example}<span class="example" lang="sa">{show(example)}</span>{/if}</td>
+            <td>{t(say)}{#if example}<span class="example" lang="sa">{show(example)}</span>{/if}</td>
           </tr>
         {/each}
       </tbody>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import { onArrival } from '../lib/local'
   import { findVerse } from '../lib/text'
   import { PLACE, savedPlace } from './saved'
@@ -9,4 +10,4 @@
   const place = $derived(findVerse(placeId ?? '')?.verse)
 </script>
 
-<a class="filled" href="#/ekadashi/read">{place ? 'Continue' : 'Start'} the full reading{place?.section === 'names' ? ` from verse ${place.number}` : ''}</a>
+<a class="filled" href="#/ekadashi/read">{#if place}{t('Continue the full reading{1}', place.section === 'names' ? t(' from verse {1}', place.number) : '')}{:else}Start the full reading{/if}</a>

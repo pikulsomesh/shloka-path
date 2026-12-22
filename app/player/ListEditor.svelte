@@ -2,6 +2,7 @@
   import { describePart, movePart, type PlayList } from './lists'
   import { heardTexts, playerSession } from './session.svelte'
   import { catalog } from './source'
+  import { t } from '../lib/labels'
 
   /** Changes are saved as they are made, so there is nothing to confirm. */
   let { list }: { list: PlayList } = $props()

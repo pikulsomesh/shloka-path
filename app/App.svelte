@@ -76,7 +76,11 @@
   async function follow() {
     const before = route.page
     route = parseRoute(location.hash, pages)
-    if (route.page === before) return tick().then(nameWindow)
+    if (route.page === before) {
+      // The shelf and a chosen text open at the top. A verse, or a place kept for Back, is found by the page itself.
+      if ((!route.rest.length || route.rest[0] === 'text') && !history.state?.place) window.scrollTo(0, 0)
+      return tick().then(nameWindow)
+    }
     window.scrollTo(0, 0) // First, so that a page can then move to its own place.
     await tick()
     nameWindow()

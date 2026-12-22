@@ -7,7 +7,7 @@ the Firebase emulator by itself.
 
 | Syncs | Stays on the device |
 |---|---|
-| Lessons, reviews, full readings, reciting by heart, lessons on a script, finished japa rounds | Unfinished japa rounds and the chosen name |
+| Lessons, reviews, full readings, reciting by heart, going on into the next verse, lessons on a script, finished japa rounds | Unfinished japa rounds and the chosen name, and the verse and minutes chosen for quiet sitting |
 | Favourites, and finished lessons on sounds and letters | Private notes on verses |
 | Playlists, and where listening stopped in each text | Speed, repeats, pauses and what was last chosen in Listen |
 | Reading place, Ekadashi reading place and view, Smarta or Vaishnava | Verses the learner pasted |
@@ -23,6 +23,11 @@ Each text has a listening place of its own (`listening/<text id>`), so two devic
 
 Places are sent every 10 seconds while they move, and when the page is hidden. Other changes are sent after about 3 seconds. A device
 looks for changes when it is opened, when someone comes back to it, and every 5 minutes.
+
+Reading one part of a reading that was shared out is saved as an event too, so it syncs like a lesson.
+
+When a reading place comes from another device, Read offers to go there and never moves by itself. The offer lasts until it is
+answered or the tab is closed, also through a reload.
 
 Deleting all data on one device deletes what syncs from the others. Notes on the others stay.
 

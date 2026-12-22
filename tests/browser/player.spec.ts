@@ -22,7 +22,7 @@ async function openDrive(page: Page) {
 
 /** Chooses verses 1 to 10, as a learner would. */
 async function chooseTen(page: Page) {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('A set of ten')
 }
@@ -71,7 +71,7 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
 
 test('choices are remembered, and a pause gives the learner a turn', async ({ page }) => {
   await hurry(page)
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('One verse')
   await page.getByRole('radio', { name: '0.75×' }).check()
@@ -88,7 +88,7 @@ test('choices are remembered, and a pause gives the learner a turn', async ({ pa
 })
 
 test('sound continues on other pages', async ({ page }) => {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await page.getByRole('link', { name: 'Read', exact: true }).click()
   const bar = page.getByRole('region', { name: 'Playing', exact: true })
@@ -100,10 +100,10 @@ test('sound continues on other pages', async ({ page }) => {
 })
 
 test('player screens fit the width', async ({ page }) => {
-  for (const name of ['listen', 'drive']) {
+  for (const name of ['listen/now', 'drive']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    if (name === 'listen') {
+    if (name === 'listen/now') {
       await openChoices(page)
       await page.getByLabel('What to hear').selectOption('Any range')
       await page.getByRole('checkbox', { name: 'Show meanings' }).check()
@@ -135,12 +135,12 @@ test('Listen works when the browser refuses to store anything', async ({ page })
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Refused', 'SecurityError') } })
   })
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await expect(page.getByRole('button', { name: 'Play', exact: true })).toBeVisible()
 })
 
 test('someone who only listens presses Play, and continues another day', async ({ page }) => {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   const stage = page.getByRole('region', { name: 'Now playing' })
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   const next = page.getByRole('button', { name: 'Next verse' })
@@ -170,7 +170,7 @@ test('meanings follow the verse being heard', async ({ page }) => {
 
 test('a list of my own mixes texts, keeps its order and plays to the end', async ({ page }) => {
   await hurry(page)
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await page.getByLabel('What to hear').selectOption('A list')
   await page.getByRole('button', { name: 'Make a new list' }).click()
@@ -211,12 +211,12 @@ test('learning by ear asks for each half line twice, then the lines together, al
   await openChoices(page)
   await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
   await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
-  // Notes when the chanting itself is heard, not the silence that plays while it is made ready.
+  // Notes when the chanting itself is heard, not the ten seconds of silence that play while it is made ready.
   await page.evaluate(() => {
     const play = HTMLMediaElement.prototype.play
     HTMLMediaElement.prototype.play = function () {
       Object.assign(window, { sound: this })
-      if (!this.loop) this.addEventListener('timeupdate', () => { if (this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
+      this.addEventListener('timeupdate', () => { if (this.duration !== 10 && this.currentTime > 0) document.documentElement.dataset.heard ??= `${Math.round(performance.now())}` })
       return play.call(this)
     }
   })
@@ -240,4 +240,118 @@ test('learning by ear asks for each half line twice, then the lines together, al
   await page.goto('./#/drive')
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText(/learning by ear/i)).toBeVisible()
+})
+
+test('on an iPhone ten verses share one sound that never ends, and the words still light up', async ({ page }) => {
+  test.setTimeout(90_000)
+  await page.addInitScript(() => {
+    localStorage.setItem('shloka-path-device', 'iphone')
+    const seen = { sources: [] as string[], ends: 0 }
+    Object.assign(window, { seen })
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      if (!seen.sources.length) this.addEventListener('ended', () => seen.ends++)
+      if (seen.sources.at(-1) !== this.src) seen.sources.push(this.src)
+      return play.call(this)
+    }
+  })
+  await hurry(page)
+  await chooseTen(page)
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('1 of 10')
+  await expect(page.locator('.heard')).toBeVisible()
+  await expect(place(page)).toHaveText('3 of 10', { timeout: 30_000 })
+  // The word on the page belongs to the verse on the page.
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await page.getByTitle('Play from here').nth(2).click()
+  await expect(place(page)).toHaveText('3 of 10')
+  await expect(page.getByRole('region', { name: 'Now playing' }).locator('.heard')).toBeVisible()
+  await expect(place(page)).toHaveText('10 of 10', { timeout: 60_000 })
+  await expect(page.getByText('Finished.')).toBeVisible({ timeout: 20_000 })
+  const seen = await page.evaluate(() => (window as unknown as { seen: { sources: string[]; ends: number } }).seen)
+  // Silence while it loads, then the one long sound.
+  expect(seen.sources).toHaveLength(2)
+  expect(seen.ends).toBe(0)
+})
+
+test('a drone sounds under the chanting only when it is asked for, and stops with it', async ({ page }) => {
+  await page.addInitScript(() => {
+    const sounds = new Set<HTMLMediaElement>()
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      sounds.add(this)
+      return play.call(this)
+    }
+    Object.assign(window, { sounding: () => [...sounds].filter((sound) => !sound.paused && sound.currentTime > 0).length })
+  })
+  const sounding = () => page.evaluate(() => (window as unknown as { sounding: () => number }).sounding())
+  await page.goto('./#/listen/vsn-names-1')
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(1)
+  await openChoices(page)
+  const drone = page.getByRole('checkbox', { name: 'Soft drone under the chanting' })
+  await expect(drone).not.toBeChecked()
+  await drone.check()
+  await expect.poll(sounding).toBe(2)
+  await page.getByRole('button', { name: 'Pause' }).click()
+  await expect.poll(sounding).toBe(0)
+  await page.getByRole('button', { name: 'Resume' }).click()
+  await expect.poll(sounding).toBe(2)
+  await page.reload()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect.poll(sounding).toBe(2)
+  await openDrive(page)
+  await page.getByRole('button', { name: 'End' }).click()
+  await expect(page.getByText(/with a soft drone/)).toBeVisible()
+  expect(await sounding()).toBe(0)
+})
+
+test('the meaning is read after each verse only when it is asked for, and then the next verse follows', async ({ page }) => {
+  await page.addInitScript(() => {
+    const said: string[] = []
+    class Utterance {
+      volume = 1
+      lang = ''
+      onstart?: () => void
+      onend?: () => void
+      constructor(public text: string) {}
+    }
+    const speech = {
+      getVoices: () => [{ lang: 'en-IN', default: true, localService: true }],
+      cancel: () => {},
+      speak: (words: Utterance) => {
+        if (words.volume) said.push(words.text)
+        setTimeout(() => words.onstart?.(), 20)
+        setTimeout(() => words.onend?.(), 200)
+      },
+    }
+    Object.defineProperty(window, 'speechSynthesis', { value: speech })
+    Object.assign(window, { SpeechSynthesisUtterance: Utterance, said })
+  })
+  const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said)
+  await hurry(page)
+  await chooseTen(page)
+  const tick = page.getByRole('checkbox', { name: 'Read the meaning aloud after each verse' })
+  await expect(tick).not.toBeChecked()
+  await tick.check()
+  await expect(page.getByText('On a phone or tablet this voice stops when the screen is off.')).toBeVisible()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(place(page)).toHaveText('3 of 10', { timeout: 30_000 })
+  const heard = await said()
+  expect(heard.length).toBeGreaterThanOrEqual(2)
+  expect(heard.join(' ')).toMatch(/[a-z]{3}.*\./)
+  await tick.uncheck()
+  const before = (await said()).length
+  await expect(place(page)).toHaveText('5 of 10', { timeout: 30_000 })
+  expect(await said()).toHaveLength(before)
+})
+
+test('says so when the device has no voice for the chosen language', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or' }))
+    Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [{ lang: 'en-US', default: true, localService: true }], cancel: () => {}, speak: () => {} } })
+  })
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await expect(page.getByText('This device has no voice for ଓଡ଼ିଆ')).toBeVisible()
 })

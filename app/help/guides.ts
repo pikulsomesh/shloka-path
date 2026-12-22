@@ -1,4 +1,5 @@
 import type { Browser, Device, System } from '../lib/device'
+import { t } from '../lib/labels'
 
 export interface Guide {
   /** "Chrome on Android" */
@@ -31,8 +32,10 @@ const finds: Record<System, string> = {
   chromeos: 'Shloka Path is then in the Launcher.',
 }
 
-const apart = (place: string) =>
-  `The installed app keeps its own progress and settings, apart from ${place}. If you have already practised here, copy your progress in Settings first.`
+const apart = (inSafari: boolean) =>
+  inSafari
+    ? t('The installed app keeps its own progress and settings, apart from Safari. If you have already practised here, copy your progress in Settings first.')
+    : t('The installed app keeps its own progress and settings, apart from the browser. If you have already practised here, copy your progress in Settings first.')
 
 const homeScreen = ['Scroll down and tap Add to Home Screen.', 'If you see Open as Web App, leave it on. Then tap Add.']
 
@@ -79,7 +82,9 @@ function computer(system: System, browser: Browser): string[] {
     return ['Click the web apps button in the address bar. This needs a recent Firefox.', 'If Firefox asks to pin the app to the taskbar, click Yes.']
   }
   if (browser === 'firefox') {
-    return [`Firefox cannot install apps on ${systemNames[system]}. Open this page in ${system === 'mac' ? 'Safari or Chrome' : 'Chrome'} instead.`]
+    return [system === 'mac'
+      ? t`Firefox cannot install apps on ${t(systemNames[system])}. Open this page in Safari or Chrome instead.`
+      : t`Firefox cannot install apps on ${t(systemNames[system])}. Open this page in Chrome instead.`]
   }
   return ['Look for an install button in the address bar, or for Install in the browser’s menu.', 'If neither is there, open this page in Chrome.']
 }
@@ -90,8 +95,8 @@ export function guideFor({ system, browser, insideApp }: Omit<Device, 'kind'>): 
   if (insideApp) {
     const better = system === 'iphone' || system === 'ipad' ? 'Safari' : 'Chrome'
     return {
-      title: `Open this page in ${better} first`,
-      steps: ['You are inside another app, which cannot install anything.', `Open its menu and choose to open the page in your browser, or type this address into ${better}: pikulsomesh.github.io/shloka-path`, 'Then come back to this page for the steps.'],
+      title: t`Open this page in ${better} first`,
+      steps: ['You are inside another app, which cannot install anything.', t`Open its menu and choose to open the page in your browser, or type this address into ${better}: pikulsomesh.github.io/shloka-path`, 'Then come back to this page for the steps.'],
       find,
     }
   }
@@ -102,8 +107,12 @@ export function guideFor({ system, browser, insideApp }: Omit<Device, 'kind'>): 
       find,
     }
   }
-  const title = `${browserNames[browser]} on ${system === 'android' ? 'Android' : system === 'iphone' || system === 'ipad' ? `an ${systemNames[system]}` : system === 'mac' || system === 'chromeos' ? `a ${systemNames[system]}` : systemNames[system]}`
+  const [name, where] = [t(browserNames[browser]), t(systemNames[system])]
+  const title = system === 'android' ? t`${name} on Android`
+    : system === 'iphone' || system === 'ipad' ? t`${name} on an ${where}`
+    : system === 'mac' || system === 'chromeos' ? t`${name} on a ${where}`
+    : t`${name} on ${where}`
   if (system === 'android') return { title, steps: android(browser), find }
-  if (system === 'iphone' || system === 'ipad') return { title, steps: apple(system, browser), find, note: apart('the browser') }
-  return { title, steps: computer(system, browser), find, ...(system === 'mac' && browser === 'safari' && { note: apart('Safari') }) }
+  if (system === 'iphone' || system === 'ipad') return { title, steps: apple(system, browser), find, note: apart(false) }
+  return { title, steps: computer(system, browser), find, ...(system === 'mac' && browser === 'safari' && { note: apart(true) }) }
 }

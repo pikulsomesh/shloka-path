@@ -42,7 +42,7 @@ for (const viewport of windows) {
     })
 
     test('no page is wider than the window', async ({ page }) => {
-      for (const address of ['today', 'read', 'listen', 'practise', 'practise/vsn-names-1', 'ekadashi', 'ekadashi/read', 'settings', 'help']) {
+      for (const address of ['today', 'read', 'read/text/vsn', 'listen', 'listen/now', 'practise', 'practise/vsn-names-1', 'ekadashi', 'ekadashi/read', 'settings', 'help']) {
         await page.goto(`./#/${address}`)
         await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), address).toBeLessThanOrEqual(0)
@@ -88,7 +88,7 @@ test('the arrow keys still choose the view when the choice has the focus', async
 })
 
 test('Space plays and pauses, and the arrows change the verse, in Listen', async ({ page }) => {
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await expect(page.getByRole('button', { name: 'Play', exact: true })).toBeVisible()
   await page.keyboard.press('Space')
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
@@ -119,7 +119,7 @@ test('Control and K goes to the search field from any page', async ({ page }) =>
 test('a printed page is dark on white and holds only the text', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByRole('radio', { name: 'Dark' }).check()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   await page.emulateMedia({ media: 'print' })
   await expect(page.locator('#vsn-names-1')).toBeVisible()
   await expect(page.getByRole('searchbox')).toBeHidden()
@@ -129,7 +129,7 @@ test('a printed page is dark on white and holds only the text', async ({ page })
 
 test('one tap on any page switches between light and dark, and the choice is kept', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light' })
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const paper = page.locator('body')
   await expect(paper).toHaveCSS('background-color', 'rgb(255, 248, 241)')
   // Until something is chosen, the app and the button follow the device.
