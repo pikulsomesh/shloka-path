@@ -4,7 +4,7 @@
 //
 // The second folder holds the critical edition from the Digital Corpus of Sanskrit. It is used only for the chapters
 // that Wikisource prints with their words taken apart (see `joinWords`), to spell a joined line where both have it.
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { gunzipSync } from 'node:zlib'
 import { countSyllables, isVowel, toDevanagari, toRoman, toSounds } from '../../app/lib/sanskrit.ts'
@@ -189,6 +189,14 @@ function rejoin(verses: BookVerse[], known: Map<string, string>): string {
   return `${count.edition}/${count.joined}/${count.left}`
 }
 
+/** Word breaks and meanings are added to the chapters later. They stay with every verse whose text is still the same. */
+export function keepAdded(old: string, fresh: string): string {
+  const bare = (block: string) => block.split('\n').filter((row) => !/^[+=] /.test(row)).join('\n')
+  const blocks = (text: string) => text.trim().split(/\n\s*\n/)
+  const known = new Map(blocks(old).map((block) => [bare(block), block]))
+  return `${blocks(fresh).map((block) => known.get(block) ?? block).join('\n\n')}\n`
+}
+
 if (process.argv[1]?.endsWith('ramayana.ts')) {
   const pages: { title: string; text: string }[] = gunzipSync(readFileSync(process.argv[2]!)).toString().trim().split('\n').map((row) => JSON.parse(row))
   for (const [b, name] of BOOKS.entries()) {
@@ -217,7 +225,8 @@ if (process.argv[1]?.endsWith('ramayana.ts')) {
       }
       const folder = new URL(`${b + 1}/`, OUT)
       mkdirSync(folder, { recursive: true })
-      writeFileSync(new URL(`${chapter}.txt`, folder), chapterText(verses))
+      const file = new URL(`${chapter}.txt`, folder)
+      writeFileSync(file, existsSync(file) ? keepAdded(readFileSync(file, 'utf8'), chapterText(verses)) : chapterText(verses))
     }
     console.log(`\n${b + 1}: ${count} verses`, JSON.stringify(lengths), `\njumps ${jumps.length}:`, jumps.slice(0, 50).join(' '), '\nloose', loose.join(', '))
   }

@@ -4,7 +4,7 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
-  import { settings } from '../lib/settings.svelte'
+  import { settings, show } from '../lib/settings.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
@@ -25,6 +25,9 @@
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
+  /** How many lines have word breaks, and how many could. */
+  const divided = $derived(blocks?.reduce((sum, { breaks }) => sum + Object.keys(breaks ?? {}).length, 0) ?? 0)
+  const verseLines = $derived(blocks?.reduce((sum, { prose, lines }) => sum + (prose ? 0 : lines.length), 0) ?? 0)
   const metreOf = (line: string) => BY_LENGTH[countSyllables(line)] ?? 'prose'
 
   async function open() {
@@ -82,6 +85,13 @@
   {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
+  {#if divided}
+    <p class="note">
+      {divided === verseLines ? 'Every line here has' : `${divided} of the ${verseLines} lines here have`} word breaks, taken from the Digital Corpus of Sanskrit.
+      {#if divided < verseLines}The other lines are worded differently there, so they are shown without breaks.{/if}
+      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
+    </p>
+  {/if}
   <div class="tools"><ScriptButton /><DisplayButton /></div>
 
   <div class="text">
@@ -93,7 +103,9 @@
         {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}
-            <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+            {const breaks = $derived(block.breaks?.[l])}
+            <SanskritLine line={{ printed: line, easy: breaks?.easy ?? line, words: [] }} view={settings.view === 'easy' ? 'easy' : 'printed'} metre={block.prose ? 'prose' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+            {#if breaks && settings.view === 'meaning'}<p class="words" lang="sa">{breaks.words.split(' ').map((word) => word.split('+').map((part) => show(part)).join(' + ')).join(' · ')}</p>{/if}
           {:else}
             <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
           {/if}
@@ -117,6 +129,7 @@
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
   .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  .words { max-width: none; margin: 0 0 0.75em; color: var(--muted); font: calc(1.1rem * var(--scale))/1.6 var(--script); }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
     .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
