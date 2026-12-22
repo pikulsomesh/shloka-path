@@ -5,6 +5,8 @@ import type { Plugin } from 'vite'
 import { halfWord, type ClipFiles, type ClipList, type ClipTimes } from '../app/player/clips.ts'
 import { METRES } from '../app/lib/metre.ts'
 import type { Verse } from '../content/types'
+import { clipVerse, namesOf } from '../app/books/clips.ts'
+import { readChapter } from './books/format.ts'
 
 /** One entry of content/audio/clips.json, made by tools/audio/lines.py. */
 export interface MadeClip {
@@ -22,7 +24,7 @@ export interface MadeClip {
 /** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
 export type Timings = Record<string, { sha256: string; words: number[] }>
 
-/** What the clips are of: the printed lines of each verse, by the id of its text. */
+/** What the clips are of: the printed lines of each verse, by the id of its text or long book. */
 export type Spoken = Map<string, { work: string; metre?: string; lines: string[] }>
 
 /** A clip that failed its check, or was made from a line that has since been corrected, would teach a mistake. */
@@ -54,7 +56,7 @@ const content = fileURLToPath(new URL('../content/', import.meta.url))
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T
 const folders = (path: string) => (existsSync(path) ? readdirSync(path, { withFileTypes: true }).filter((each) => each.isDirectory()).map(({ name }) => name) : [])
 
-function readSpoken(): Spoken {
+function readSpoken(works: Set<string>): { spoken: Spoken; books: string[] } {
   const spoken: Spoken = new Map()
   for (const text of folders(join(content, 'texts'))) {
     for (const file of readdirSync(join(content, 'texts', text)).filter((name) => /^\d.*\.json$/.test(name))) {
@@ -63,12 +65,25 @@ function readSpoken(): Spoken {
       }
     }
   }
-  return spoken
+  // Only the books that have clips, because the others are very long.
+  const books = folders(join(content, 'books')).filter((book) => [...works].some((verse) => verse.startsWith(`${book}-`)))
+  for (const book of books) {
+    const { divisions } = read<{ divisions: { id: string; chapters: { id: string }[] }[] }>(join(content, 'books', book, 'book.json'))
+    for (const division of divisions) {
+      for (const chapter of division.chapters) {
+        const blocks = readChapter(readFileSync(join(content, 'books', book, division.id, `${chapter.id}.txt`), 'utf8'))
+        namesOf(blocks).forEach((name, i) => {
+          if (name) spoken.set(clipVerse(book, divisions.length, division.id, chapter.id, name), { work: book, lines: blocks[i]!.lines })
+        })
+      }
+    }
+  }
+  return { spoken, books }
 }
 
 /**
  * Lets the app load parts of content/audio/clips.json, whose whole would be far too large for the first download:
- * ?texts, the clips that can be played, for each text;
+ * ?texts, the clips that can be played, for each text; ?books, the same for the long books;
  * ?times, when their words start; and ?files, what is needed to save them on the device.
  */
 export function clipLists(): Plugin {
@@ -79,12 +94,14 @@ export function clipLists(): Plugin {
     buildStart() { made = undefined },
     load(id) {
       const [file, part] = id.split('?')
-      if (!file!.endsWith('/audio/clips.json') || !part || !['texts', 'times', 'files'].includes(part)) return
+      if (!file!.endsWith('/audio/clips.json') || !part || !['texts', 'books', 'times', 'files'].includes(part)) return
       if (!made) {
         const { clips } = read<{ clips: MadeClip[] }>(file!)
         const times = join(content, 'audio/timings.json')
-        const sorted = sortClips(clips, existsSync(times) ? read<{ lines: Timings }>(times).lines : {}, readSpoken())
-        made = { texts: sorted.list, times: sorted.times, files: sorted.files }
+        const { spoken, books } = readSpoken(new Set(clips.map(({ verse }) => verse)))
+        const sorted = sortClips(clips, existsSync(times) ? read<{ lines: Timings }>(times).lines : {}, spoken)
+        const only = (wanted: boolean) => Object.fromEntries(Object.entries(sorted.list).filter(([work]) => books.includes(work) === wanted))
+        made = { texts: only(false), books: only(true), times: sorted.times, files: sorted.files }
       }
       this.addWatchFile(file!)
       return { code: `export default JSON.parse(${JSON.stringify(JSON.stringify(made[part]))})`, moduleType: 'js', map: null }

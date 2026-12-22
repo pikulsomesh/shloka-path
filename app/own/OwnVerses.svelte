@@ -45,6 +45,8 @@
     audioReview: 'unreviewed',
     page: `#/my-verses/${open}`,
   })))
+  /** None of them is recorded. */
+  const items = $derived(verses.map((verse) => ({ verse, lines: [] })))
 
   const spellings: { value: Scheme; label: string }[] = [
     { value: 'itrans', label: 'ITRANS' },
@@ -121,7 +123,7 @@
       </div>
       {#if view === 'easy'}<MarksKey />{/if}
       {#each reading.verses as own, i (own.verse.id)}
-        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {verses} at={i} /></OwnVerse>
+        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {items} at={i} /></OwnVerse>
       {/each}
     {/if}
   </section>

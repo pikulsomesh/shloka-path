@@ -10,11 +10,12 @@
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings, show } from '../lib/settings.svelte'
-  import type { PlayerVerse } from '../player/catalog'
+  import type { PlayerLine, PlayerVerse } from '../player/catalog'
   import { sharedPlayer } from '../player/player.svelte'
   import Translated from '../meanings/Translated.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import { linesOf, recordedIn } from './chant'
   import { detailedAt } from './detailed'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
@@ -22,7 +23,6 @@
   import { odia, odiaLetters } from './odia-letters.svelte'
   import { bookMeaning, loadBookMeanings, meaningsOf, nameOfBlock } from './meanings.svelte'
   import { keepPlaceIn } from './place'
-  import type { Line } from '../../content/types'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
   import Choice from '../lib/Choice.svelte'
@@ -36,6 +36,8 @@
 
   let index = $state.raw<BookIndex>()
   let blocks = $state.raw<PackedChapter>()
+  /** The recorded chanting, by block. It comes a little after the chapter. */
+  let recorded = $state.raw(new Map<number, PlayerLine[]>())
   let problem = $state<'' | 'missing' | 'offline'>('')
 
   const every = $derived(index?.divisions.flatMap((part) => part.chapters.map((entry) => ({ part, entry }))) ?? [])
@@ -71,7 +73,7 @@
   /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
   const isSong = (kind?: string) => !!kind?.startsWith('Song ')
 
-  /** The Sanskrit of the chapter for the computer voice, and the block each verse of it is. */
+  /** The Sanskrit of the chapter for the player, and the block each verse of it is. */
   const spoken = $derived.by(() => {
     // The voice does not sing the tones of the Veda, and without them the chanting would be wrong.
     if (!blocks || !here || toned || !canChant(`book/${book.id}`, 'sa')) return []
@@ -93,20 +95,12 @@
       return { verse, block: i }
     })
   })
-  const verses = $derived(spoken.map(({ verse }) => verse))
+  const chanted = $derived(spoken.map(({ verse, block }) => ({ verse, lines: recorded.get(block) ?? [] })))
   const placeOf = $derived(new Map(spoken.map(({ block }, at) => [block, at])))
-
-  /** The same objects for the page and the player, so that the line being chanted lights up. */
-  const shownLines = new WeakMap<BookVerse, Line[]>()
-  function linesOf(block: BookVerse): Line[] {
-    let lines = shownLines.get(block)
-    if (!lines) shownLines.set(block, (lines = block.lines.map((line, l) => ({ printed: line, easy: block.breaks?.[l]?.easy ?? line, words: [] }))))
-    return lines
-  }
 
   // The page turns with the chanting.
   const player = sharedPlayer()
-  const heard = $derived(player.active ? spoken.find(({ verse }) => verse === player.item?.verse)?.block : undefined)
+  const heard = $derived(player.active ? spoken.find(({ verse }) => verse.id === player.item?.verse.id)?.block : undefined)
   $effect(() => {
     const block = heard
     if (block !== undefined && settings.pages !== 'scroll' && !document.getElementById(`block-${block}`)) untrack(() => (start = block))
@@ -122,6 +116,8 @@
       const found = index.divisions.find(({ id }) => id === division)?.chapters.find(({ id }) => id === chapter)
       if (!found) return (problem = 'missing')
       blocks = await loadChapter(book.id, division, found)
+      // Without a connection the chapter can still be read.
+      recordedIn(book.id, index.divisions.length, division, chapter, blocks).then((lines) => (recorded = lines), () => {})
       await tick()
       if (settings.pages !== 'scroll') return
       const target = verse ? blocks.findIndex(({ number }, i) => number === verse || `x${i}` === verse) : -1
@@ -223,7 +219,7 @@
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
-      {#if placeOf.has(i)}<ChantFrom {verses} at={placeOf.get(i)!} />{/if}
+      {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
         {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
         <p class="meaning"><Translated {...meaning} /> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>

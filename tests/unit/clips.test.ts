@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'vitest'
+import { clipVerse, namesOf } from '../../app/books/clips'
 import { clipsOf } from '../../app/player/catalog'
 import { sortClips, type MadeClip, type Spoken } from '../../tools/clips'
 
@@ -37,4 +38,12 @@ describe('the lists of clips that the app loads', () => {
   test('refuse a clip whose name does not follow from its verse', () => {
     expect(() => sortClips([clip('a', 0, 'viśvaṃ viṣṇur', { src: 'audio/other.mp3' })], {}, spoken)).toThrow('a-1')
   })
+})
+
+test('every block of a long book that is chanted has a lasting name', () => {
+  const lines = ['x']
+  expect(namesOf([{ number: '27', lines }, { lines }, { lines: [] }, { prose: true, lines }, { number: '28', lines }, { prose: true, lines }]))
+    .toEqual(['27', '27-after', undefined, undefined, '28', 'end'])
+  expect(clipVerse('devi-mahatmyam', 1, '1', '10', '27-after')).toBe('devi-mahatmyam-10-27-after')
+  expect(clipVerse('ramayana', 7, '5', '1', '3')).toBe('ramayana-5-1-3')
 })

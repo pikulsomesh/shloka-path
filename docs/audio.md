@@ -1,14 +1,13 @@
 # Chanting clips
 
-There are 1,289 clips of printed lines (100 minutes): the Vishnu Sahasranama, the Lalita Sahasranama, chapters 12 and 15 of the Bhagavad Gita, the Venkatesha hymns, the daily prayers and Pancayudha. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
+There are 1,576 clips of printed lines (125 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama, chapters 12 and 15 of the Bhagavad Gita, the Venkatesha hymns, the daily prayers, chapter 40 of the Padma Purana's last book, and eight short hymns such as the Lingashtakam. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
 
 ## Where they are
 
 - The zips in the [`audio-v1` release](https://github.com/pikulsomesh/shloka-path/releases/tag/audio-v1) hold the MP3s, and an `index.json` with every seed and transcript.
 - `content/audio/clips.json` and `content/audio/words.json` list the clips with their checksums. `content/audio/release.json` names the zips.
-- `clips.json` would be too large for the first visit once whole books are chanted. `tools/clips.ts` makes smaller lists from it when the app is built. Only the list of clips comes with the app. The times of the words and the sizes of the files are fetched when they are needed.
 - `clips.json` would be too large for the first visit once whole books are chanted. `tools/clips.ts` makes smaller lists from it when the app is built. Only the list for the texts comes with the app. The lists for the long books, the times of the words and the sizes of the files are fetched when they are needed.
-- The clips of a long book are named after the printed number of the verse, such as `devi-mahatmyam-11-9-1`. A verse without a number is named after the one before it (`-10-27-after`), and the closing line of a chapter is `-end`. `BOOKS` in `tools/audio/lines.py` says which books are chanted.
+- The clips of a long book are named after the printed number of the verse, such as `devi-mahatmyam-11-9-1`. A verse without a number is named after the one before it (`-10-27-after`), and the closing line of a chapter is `-end`. `BOOKS` in `tools/audio/lines.py` says which books are recorded.
 - The publish job unpacks the zips into the site and stops if any checksum differs. **Add the zip to the release before merging a change to `release.json`.**
 
 ## Screening
@@ -23,7 +22,7 @@ A pass only filters out bad clips. The listening model gets about 4% of letters 
 
 ## Lines that did not pass
 
-The app leaves out these 36 lines until someone listens to them.
+The app leaves out these 39 lines until someone listens to them.
 
 | Clip | Printed | Heard |
 |---|---|---|
@@ -63,6 +62,9 @@ The app leaves out these 36 lines until someone listens to them.
 | `prayers-6-4` | oṃ śāntiḥ śāntiḥ śāntiḥ | o śiḥ śāntiḥ śāntiḥ |
 | `venkatesha-prapatti-1-2` | tadvakṣaḥsthalanityavāsarasikāṃ tatkṣāntisaṃvardhinīm | tadvakṣa sathalanityavā sarasikān tatkṣāntisaṃvardhinīm |
 | `venkatesha-prapatti-3-1` | ānūpurārpitasujātasugandhipuṣpasaurabhyasaurabhakarau samasanniveśau | ānūpa purārpita sujātasugandhipuṣpa saurabhya saurabhakarau samasanniveśau |
+| `achyutashtakam-7-1` | vidyududdyotavatprasphuradvāsasaṃ prāvṛḍambhodavatprollasadvigraham | vidyududyotavat prasphuradsasaṃ prāvṛḍaṃ bhodhavat prollasad vigraham |
+| `padma-purana-6-40-2-1` | kathayiṣyāmi rājendra bhavataḥ snehabandhanāt | kathayiṣyāmi rājendrabhataḥ snehabandhanāt |
+| `padma-purana-6-40-31-2` | lumpako nāma pāpiṣṭho vastrahīno gatekṣaṇaḥ | lumpako nāma pāpiṣṭho vastrīno gatekṣaṇaḥ |
 
 These 6 single words are left out too.
 
@@ -74,6 +76,10 @@ These 6 single words are left out too.
 | `word-vsn-names-69-1-1` | kālaneminihā | kālane miniha |
 | `word-vsn-names-72-2-1` | mahākraturmahāyajvā | mahākraturmāyajvā |
 | `word-vsn-names-105-1-1` | yajñabhṛdyajñakṛdyajñī | yajñabhṛdyajñakṛdyagni |
+
+## Texts with tones
+
+The suktams and other Vedic texts are not recorded. In a test on 22 December 2026 with three lines of the Purusha Suktam, the tone marks changed the words in two of them: *sahasraśīrṣā* was heard as *sauhasrau śīrṣā*. Without the marks the words were right, but the tones would be missing.
 
 ## Making more
 

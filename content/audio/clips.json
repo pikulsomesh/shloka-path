@@ -1,6 +1,332 @@
 {
  "clips": [
   {
+   "id": "achyutashtakam-1-1",
+   "verse": "achyutashtakam-1",
+   "line": 0,
+   "src": "audio/achyutashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.98,
+   "bytes": 48621,
+   "sha256": "5e6b142faad268a381219a11601675b2510cf4be397e4cce66c73cb1e3384cae",
+   "text": "acyutaṃ keśavaṃ rāmanārāyaṇaṃ kṛṣṇadāmodaraṃ vāsudevaṃ harim",
+   "screen": {
+    "result": "pass",
+    "score": 0.982,
+    "heard": "अचुतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-1-2",
+   "verse": "achyutashtakam-1",
+   "line": 1,
+   "src": "audio/achyutashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.91,
+   "bytes": 48045,
+   "sha256": "6393d1db093f858ab83feb3e6c8ae169ffdca4a33ccb2e41a2f3d4f2f578d3ad",
+   "text": "śrīdharaṃ mādhavaṃ gopikāvallabhaṃ jānakīnāyakaṃ rāmacandraṃ bhaje",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीधरं माधवं गोपिकावल्लभं जानकी नायकं रामचन्द्रं भजे",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-2-1",
+   "verse": "achyutashtakam-2",
+   "line": 0,
+   "src": "audio/achyutashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.0,
+   "bytes": 48621,
+   "sha256": "24e180271cfbe13ba03571d80ee01054ca17e705ae30d075477e8b4002361a44",
+   "text": "acyutaṃ keśavaṃ satyabhāmādhavaṃ mādhavaṃ śrīdharaṃ rādhikārādhitam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अच्युतं केशवं सत्यभामाधवं माधवं श्रीधरं राधिकाराधितम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-2-2",
+   "verse": "achyutashtakam-2",
+   "line": 1,
+   "src": "audio/achyutashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.93,
+   "bytes": 48237,
+   "sha256": "f3a93e2bc74b5d68a794e328c0331464a283979cf83ea18b07514ad5e6e7c3a9",
+   "text": "indirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandanaṃ sandadhe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दनं सन्दधे",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-3-1",
+   "verse": "achyutashtakam-3",
+   "line": 0,
+   "src": "audio/achyutashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.02,
+   "bytes": 48813,
+   "sha256": "ec7a6b714822215efabd30fa8ce66a1f7a5edd255d6ad5361e4d204af3d344a6",
+   "text": "viṣṇave jiṣṇave śaṅkhine cakriṇe rukmiṇīrāgiṇe jānakījānaye",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "विष्णवे जिष्णवे शङ्खिने चक्रिणे रुक्मिणी रागिणे जानकी जानये",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-3-2",
+   "verse": "achyutashtakam-3",
+   "line": 1,
+   "src": "audio/achyutashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.28,
+   "bytes": 50925,
+   "sha256": "22240e61b4a6b5d1a7a7dc34b15f904190341a6ed931a11a97d95756aa271e24",
+   "text": "vallavīvallabhāyārcitāyātmane kaṃsavidhvaṃsine vaṃśine te namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.982,
+    "heard": "वल्लवी वल्लभायार्चितायात्मने कंसविध्वंशिने वंशिने ते नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-4-1",
+   "verse": "achyutashtakam-4",
+   "line": 0,
+   "src": "audio/achyutashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.02,
+   "bytes": 48813,
+   "sha256": "a6ab6ade1db71ae5dbed558f9fdac95777f312f253aa3e15abd8b6e9ba81f710",
+   "text": "kṛṣṇa govinda he rāma nārāyaṇa śrīpate vāsudevājita śrīnidhe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कृष्णगोविन्द हे रामनारायण श्रीपते वासुदेवाजित श्रीनिधे",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-4-2",
+   "verse": "achyutashtakam-4",
+   "line": 1,
+   "src": "audio/achyutashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.0,
+   "bytes": 48621,
+   "sha256": "1d6fd7d0f3144cf8ac584918871468d882a04ba134d6181cf5022afaeb8b78e6",
+   "text": "acyutānanta he mādhavādhokṣaja dvārakānāyaka draupadīrakṣaka",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अच्युतानन्त हे माधवाधोक्षज द्वारकानायक द्रौपदी रक्षक",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-5-1",
+   "verse": "achyutashtakam-5",
+   "line": 0,
+   "src": "audio/achyutashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.3,
+   "bytes": 51117,
+   "sha256": "d2c297773ee3e9a900501513204d1df47edddebcdda0063b789e6dbcbc65270c",
+   "text": "rākṣasakṣobhitaḥ sītayā śobhito daṇḍakāraṇyabhūpuṇyatākāraṇaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "राक्षसक्षो भितः सीतयाशो भितो दण्डकारण्य भूपुण्यताकारणः",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-5-2",
+   "verse": "achyutashtakam-5",
+   "line": 1,
+   "src": "audio/achyutashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.02,
+   "bytes": 48813,
+   "sha256": "f3b95b8f832488998a49785fa43a39987947c97f6129a0ce6b0cdad7c6b962c2",
+   "text": "lakṣmaṇenānvito vānaraiḥ sevito’gastyasampūjito rāghavaḥ pātu mām",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लक्ष्मणेनान्वितो वानरैः सेवितो गस्त्य सम्पूजितो राघवः पातु माम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-6-1",
+   "verse": "achyutashtakam-6",
+   "line": 0,
+   "src": "audio/achyutashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.87,
+   "bytes": 55725,
+   "sha256": "97c99150fd256079c406bb8f91f0e77fca8ca77c296855688f0b215e13cd0382",
+   "text": "dhenukāriṣṭako’niṣṭakṛddveṣiṇāṃ keśihā kaṃsahṛdvaṃśikāvādakaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.982,
+    "heard": "धेनुकारिष्टको निष्टकृद्वेषिणां केशिहा कंसहृद्वंशिकावादकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-6-2",
+   "verse": "achyutashtakam-6",
+   "line": 1,
+   "src": "audio/achyutashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.65,
+   "bytes": 53997,
+   "sha256": "079494ae6de8b26a4dfa65e58ccd327d9067e42cb24c58545442a0fd9ad6a929",
+   "text": "pūtanākopakaḥ sūrajākhelano bālagopālakaḥ pātu māṃ sarvadā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पूतनाकोपकः सूरजाखेलनो बालगोपालकः पातु मां सर्वदा",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-7-1",
+   "verse": "achyutashtakam-7",
+   "line": 0,
+   "src": "audio/achyutashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.16,
+   "bytes": 49965,
+   "sha256": "e50cacc9097382febc767f3d606e1a677b31f5056e74a5515f95b6b609cc2aeb",
+   "text": "vidyududdyotavatprasphuradvāsasaṃ prāvṛḍambhodavatprollasadvigraham",
+   "screen": {
+    "result": "mismatch",
+    "score": 0.938,
+    "heard": "विद्युदुद्योतवत् प्रस्फुरद्ससं प्रावृडं भोधवत् प्रोल्लसद् विग्रहम्",
+    "problems": [
+     "letters",
+     "syllables"
+    ]
+   }
+  },
+  {
+   "id": "achyutashtakam-7-2",
+   "verse": "achyutashtakam-7",
+   "line": 1,
+   "src": "audio/achyutashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.02,
+   "bytes": 48813,
+   "sha256": "f33ad6efb964e96f29db1ca62e571dbdaef7d2821c75595a5209d3d0e97285ef",
+   "text": "vanyayā mālayā śobhitoraḥsthalaṃ lohitāṅghridvayaṃ vārijākṣaṃ bhaje",
+   "screen": {
+    "result": "pass",
+    "score": 0.983,
+    "heard": "वन्यया मालया शोभितोरस्थलं लोहिताङ्घ्रिद्वयं वारिजाक्षं भजे",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-8-1",
+   "verse": "achyutashtakam-8",
+   "line": 0,
+   "src": "audio/achyutashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.99,
+   "bytes": 48621,
+   "sha256": "dccb0acb22424aa4dc958ed5c0e2a20bc44ea519c0df5b9ae3a3cd73ffe5861c",
+   "text": "kuñcitaiḥ kuntalairbhrājamānānanaṃ ratnamauliṃ lasatkuṇḍalaṃ gaṇḍayoḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कुञ्चितैः कुन्तलैर्भ्राजमानाननं रत्नमौलिं लसत् कुण्डलं गण्डयोः",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-8-2",
+   "verse": "achyutashtakam-8",
+   "line": 1,
+   "src": "audio/achyutashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.89,
+   "bytes": 47853,
+   "sha256": "19c2620a10caaac67bf362b91468446247408360d342d5d37fdb5ddc8f8b5ed3",
+   "text": "hārakeyūrakaṃ kaṅkaṇaprojjvalaṃ kiṅkiṇīmañjulaṃ śyāmalaṃ taṃ bhaje",
+   "screen": {
+    "result": "pass",
+    "score": 0.983,
+    "heard": "हारकेयूरकं कङ्कणप्रोज्ज्वलं किङ्किणीमञ्जुलं श्यामलंन्तं भजे",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-9-1",
+   "verse": "achyutashtakam-9",
+   "line": 0,
+   "src": "audio/achyutashtakam-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.0,
+   "bytes": 48621,
+   "sha256": "dbca825cf6866d0f9cb32749a3f5ba24f339a9b358018389679993074aba127b",
+   "text": "acyutasyāṣṭakaṃ yaḥ paṭhediṣṭadaṃ premataḥ pratyahaṃ pūruṣaḥ saspṛham",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अच्युतस्याष्टकं यः पठेदिष्टदं प्रेमतः प्रत्यहं पूरुषः सस्पृहम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-9-2",
+   "verse": "achyutashtakam-9",
+   "line": 1,
+   "src": "audio/achyutashtakam-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.04,
+   "bytes": 49005,
+   "sha256": "ba1ca0c5f3acfe075e73b91b5aa10efe7acf6aa5b763ab07a067156dd2a7f4bf",
+   "text": "vṛttataḥ sundaraṃ kartṛviśvambharaṃ tasya vaśyo harirjāyate satvaram",
+   "screen": {
+    "result": "pass",
+    "score": 0.984,
+    "heard": "वृत्ततः सुन्दरं कर्तृ विश्वं भरं तस्य वश्यो हरिर्जायते सत्व्वरम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "achyutashtakam-colophon-1",
+   "verse": "achyutashtakam-colophon",
+   "line": 0,
+   "src": "audio/achyutashtakam-colophon-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.15,
+   "bytes": 41901,
+   "sha256": "cef90130f5685eed363755185756993d28fc9a244a023d126994861557698813",
+   "text": "iti śrīśaṅkarācāryaviracitamacyutāṣṭakaṃ sampūrṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इति श्रीशङ्कराचार्यविरचितमच्युताष्टकं सम्पूर्णं",
+    "problems": []
+   }
+  },
+  {
    "id": "apaduddharaka-rama-1-1",
    "verse": "apaduddharaka-rama-1",
    "line": 0,
@@ -460,6 +786,380 @@
     "result": "pass",
     "score": 0.973,
     "heard": "इत्यापदुद्धारकः श्रीरामस्तोत्रं समाप्तं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-1-1",
+   "verse": "bilvashtakam-1",
+   "line": 0,
+   "src": "audio/bilvashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "07dc7a7670b0c8883671bd4870479a68043404011d928716ca277c0f0d0b4965",
+   "text": "tridalaṃ triguṇākāraṃ trinetraṃ ca triyāyudham",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-1-2",
+   "verse": "bilvashtakam-1",
+   "line": 1,
+   "src": "audio/bilvashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "663dddac88e08abdcdccdb589216900e9fbe81c139371a0670d0ccd3d69c07b0",
+   "text": "trijanmapāpasaṃhāram ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "त्रिजन्म पापसंहारंेकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-2-1",
+   "verse": "bilvashtakam-2",
+   "line": 0,
+   "src": "audio/bilvashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.91,
+   "bytes": 39981,
+   "sha256": "8129ba2a8405ccefd1b87448f6c955dcdec6455ee5ca6c31b472a7f8e0d1a527",
+   "text": "triśākhairbilvapatraiśca acchidraiḥ komalaiḥ śubhaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.951,
+    "heard": "त्रिशाखैर्बिल्वपत्रैश्च चछिद्रैः कोमलैः शुभैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-2-2",
+   "verse": "bilvashtakam-2",
+   "line": 1,
+   "src": "audio/bilvashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.33,
+   "bytes": 35373,
+   "sha256": "3c208b94ab185d94a840d5802f011197c01a9ca86d6dcafa057b7d50a49231df",
+   "text": "tava pūjāṃ kariṣyāmi ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तव पूजां करिष्यामिेकबिल्वं शिवार्पणम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-3-1",
+   "verse": "bilvashtakam-3",
+   "line": 0,
+   "src": "audio/bilvashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "dcf1ca10c91c98c30c374ba1c213fe77e47c15f86a83f0a571f6d9f33c6fcf74",
+   "text": "darśanaṃ bilvavṛkṣasya sparśanaṃ pāpanāśanam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दर्शनं बिल्ववृक्षस्य स्पर्शनं पापनाशनं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-3-2",
+   "verse": "bilvashtakam-3",
+   "line": 1,
+   "src": "audio/bilvashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.45,
+   "bytes": 36333,
+   "sha256": "b0e31cf7cd9e0e4357c2dfbc6b726129b523a08d7d6dc08034d1c90ef480735d",
+   "text": "aghorapāpasaṃhāram ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अघोरपापसंहारंेकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-4-1",
+   "verse": "bilvashtakam-4",
+   "line": 0,
+   "src": "audio/bilvashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "2c340b0ac79f38979586645e2c216e311270550edf90f55edae0ee3499ff6a34",
+   "text": "kāśīkṣetranivāsaṃ ca kālabhairavadarśanam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "काशीक्षेत्रनिवासं च कालभैरवदर्शनं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-4-2",
+   "verse": "bilvashtakam-4",
+   "line": 1,
+   "src": "audio/bilvashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.91,
+   "bytes": 39981,
+   "sha256": "e367f8ff58d32792d8323e07f9ff4a7b0b0285a9aca84515b191f8f479118aee",
+   "text": "prayāge mādhavaṃ dṛṣṭvā ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रयागे माधवं दृष्ट्वा एकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-5-1",
+   "verse": "bilvashtakam-5",
+   "line": 0,
+   "src": "audio/bilvashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "c0b258ddbe4e3fc0def34cc011cbdeb71d49755cecd48897f5f292157d273421",
+   "text": "tulasī bilvanirguṇḍī jambīrāmalakaṃ tathā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तुलसीबिल्वनिर्गुण्डी जम्बीरा मलकं तथा",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-5-2",
+   "verse": "bilvashtakam-5",
+   "line": 1,
+   "src": "audio/bilvashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "76f460081a9caca5f732f20353e72f771ec15542ab00c992dba36f2a64e6c745",
+   "text": "pañcabilvamiti khyātā ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पञ्चबिल्वमिति ख्याता एकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-6-1",
+   "verse": "bilvashtakam-6",
+   "line": 0,
+   "src": "audio/bilvashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.79,
+   "bytes": 39021,
+   "sha256": "734f3ca9df7a1df0c49227ab44bff0f3633b2c71a6e4d8c4407c7e26d93525ea",
+   "text": "taṭākaṃ dhananikṣepaṃ brahmasthāpyaṃ śivālayam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तटाकं धननिक्षेपं ब्रह्म स्थाप्यं शिवालयं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-6-2",
+   "verse": "bilvashtakam-6",
+   "line": 1,
+   "src": "audio/bilvashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "48117a26f780355ac2da154a75e25ee1cd621a5cc181f62668c4ec50aa6b44c0",
+   "text": "koṭikanyāmahādānam ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "कोटिकन्या महादानम्ेकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-7-1",
+   "verse": "bilvashtakam-7",
+   "line": 0,
+   "src": "audio/bilvashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "b9e46118d74481bbfcebba8404d14cfea243a613dcff656be97e020249e9e20d",
+   "text": "dantyaśvakoṭidānāni aśvamedhaśatāni ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दन्त्यश्वकोटिदानानि अश्वमेधशतानि च",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-7-2",
+   "verse": "bilvashtakam-7",
+   "line": 1,
+   "src": "audio/bilvashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "48117a26f780355ac2da154a75e25ee1cd621a5cc181f62668c4ec50aa6b44c0",
+   "text": "koṭikanyāmahādānam ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "कोटिकन्या महादानम्ेकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-8-1",
+   "verse": "bilvashtakam-8",
+   "line": 0,
+   "src": "audio/bilvashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.45,
+   "bytes": 36333,
+   "sha256": "81ee5dc1f4f3f65062619c02f3a1fe1fef50f28cf9d35c3efc239560dade4ded",
+   "text": "sālagrāmasahasrāṇi viprānnaṃ śatakoṭikam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सालग्रामसहस्राणि विप्रान्नं शतकोटिकम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-8-2",
+   "verse": "bilvashtakam-8",
+   "line": 1,
+   "src": "audio/bilvashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "6d88a870bd4853ba52a6ca672933207eac15b7613d9ed08d14069738d69c37a0",
+   "text": "yajñakoṭisahasrāṇi ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यज्ञकोटिसहस्राणिेकबिल्वं शिवार्पणम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-9-1",
+   "verse": "bilvashtakam-9",
+   "line": 0,
+   "src": "audio/bilvashtakam-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "895abeff85aefd68877eed6239467507c2802034fa5a60b2536cd9d95584c834",
+   "text": "ajñānena kṛtaṃ pāpaṃ jñānenāpi kṛtaṃ ca yat",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "अज्ञानेन कृतं पापं ज्ञानेनापि कृतं ज यत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-9-2",
+   "verse": "bilvashtakam-9",
+   "line": 1,
+   "src": "audio/bilvashtakam-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "cc24db9cbe9c09298d1eb4bc0251084dc7556a015c2b0db5ba1913eff9043f51",
+   "text": "tatsarvaṃ nāśamāyātu ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत् सर्वंनाश माया तु एकबिल्वं शिवार्पणम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-10-1",
+   "verse": "bilvashtakam-10",
+   "line": 0,
+   "src": "audio/bilvashtakam-10-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.29,
+   "bytes": 34989,
+   "sha256": "78c5b6c3e428bbb84d05acda01cb090428a52b9e1e0e3eb59de18850909017e5",
+   "text": "ekaikabilvapatreṇa koṭiyajñaphalaṃ labhet",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "एकैकबिल्वपत्रेण कोटियज्ञफलं लभेत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-10-2",
+   "verse": "bilvashtakam-10",
+   "line": 1,
+   "src": "audio/bilvashtakam-10-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.87,
+   "bytes": 39597,
+   "sha256": "a05e8d5eb6903394d9af78f10f7648d4603e3c98e2191fa12b0f3ccc9324799b",
+   "text": "mahādevasya pūjārtham ekabilvaṃ śivārpaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "महादेवस्य पूजार्थम्ेकबिल्वं शिवार्पणं",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-11-1",
+   "verse": "bilvashtakam-11",
+   "line": 0,
+   "src": "audio/bilvashtakam-11-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "23d0c01890fc91733d3eda2ea442e46d3ed9c131daeed0470b53ea83ad84f043",
+   "text": "amṛtodbhavavṛkṣasya mahādevapriyasya ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अमृतोद्भववृक्षस्य महादेवप्रियस्य च",
+    "problems": []
+   }
+  },
+  {
+   "id": "bilvashtakam-11-2",
+   "verse": "bilvashtakam-11",
+   "line": 1,
+   "src": "audio/bilvashtakam-11-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.91,
+   "bytes": 39981,
+   "sha256": "d0b07dbb1926b090b0acf381aeef29557fde4f5ee048b0b5325aa95caa49f1b2",
+   "text": "mucyante kaṇṭakāghātāḥ kaṇṭakebhyo hi mānavāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मुच्यन्ते कण्टकाघाताः कण्टकेभ्यो हि मानवाः",
     "problems": []
    }
   },
@@ -2147,6 +2847,635 @@
     "result": "pass",
     "score": 1.0,
     "heard": "एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यश्च भारत",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-1-1",
+   "verse": "jagannathashtakam-1",
+   "line": 0,
+   "src": "audio/jagannathashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.37,
+   "bytes": 67629,
+   "sha256": "3c1002ff3f3c6969e49f07d6cdfe78051d669c1450c5bff381c00816ba28dfc0",
+   "text": "kadācitkālindītaṭavipinasaṅgītakaravo mudābhīrīnārīvadanakamalāsvādamadhupaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कदाचित् कालिन्दी तट विपिनसङ्गीतकरवो मुदाभीरी नारी वदनकमलास्वादमधुपः",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-1-2",
+   "verse": "jagannathashtakam-1",
+   "line": 1,
+   "src": "audio/jagannathashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.17,
+   "bytes": 66093,
+   "sha256": "e1358ae9a33ff4cf29e92dbf9c93fa1211ff35649b8cca39d8cdcc8197c69eca",
+   "text": "ramāśambhubrahmāmarapatigaṇeśārcitapado jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "रमाशम्भु ब्रह्मा मरपतिगणेशार्चितपदो जगन्नाथस्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-2-1",
+   "verse": "jagannathashtakam-2",
+   "line": 0,
+   "src": "audio/jagannathashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.45,
+   "bytes": 68397,
+   "sha256": "6339647369a0ce9555854cd7a8f53e11b194661d98f95abe31879585d4015355",
+   "text": "bhuje savye veṇuṃ śirasi śikhipicchaṃ kaṭitaṭe dukūlaṃ netrānte sahacarakaṭākṣaṃ vidadhate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भुजे सव्ये वेणुम् शिरसि शिखिपिच्छं कटिितटे दुकूलंनेत्रान्ते सहचरकटाक्षं विदधते",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-2-2",
+   "verse": "jagannathashtakam-2",
+   "line": 1,
+   "src": "audio/jagannathashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.39,
+   "bytes": 67821,
+   "sha256": "394e0515d600065e76a0aba3741e5dfb4ac32aae18ab30d054c5b2b212880f1f",
+   "text": "sadā śrīmadvṛndāvanavasatilīlāparicayo jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सदा श्रीमद्वृन्दावनवसतिलीलापरिचयो जगन्नाथः स्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-3-1",
+   "verse": "jagannathashtakam-3",
+   "line": 0,
+   "src": "audio/jagannathashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.47,
+   "bytes": 68397,
+   "sha256": "0035cc84083035229f170ce76c16709bd785e85b72000c545bd746bd48c42ba6",
+   "text": "mahāmbhodhestīre kanakarucire nīlaśikhare vasanprāsādāntaḥ sahajabalabhadreṇa balinā",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "महाम्बोधे स्तीरे कनकरुचिरे नीलशिखरे वसन् प्रासादान्तः सहजबलभद्रेण बलिना",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-3-2",
+   "verse": "jagannathashtakam-3",
+   "line": 1,
+   "src": "audio/jagannathashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.05,
+   "bytes": 65133,
+   "sha256": "311633ab6b3297916cabad09999f8d179f0c2c7a203a4234658574b8382f62e6",
+   "text": "subhadrāmadhyasthaḥ sakalasurasevāvasarado jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुभद्रा मध्यस्थः सकलसुरसेवावसरदो जगन्नाथः स्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-4-1",
+   "verse": "jagannathashtakam-4",
+   "line": 0,
+   "src": "audio/jagannathashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.49,
+   "bytes": 68589,
+   "sha256": "78f935b8d57ddd663753dee6fd87b8ddbed4c5e311abe7f59a56536a0fcdcf79",
+   "text": "kṛpāpārāvāraḥ sajalajaladaśreṇiruciro ramāvāṇīrāmaḥ sphuradamalapaṅkeruhamukhaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कृपापारावारः सजलजलदश्रेणिरुचिरो रमा वाणी रामः स्फुरदमलपङ्केरुहमुखः",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-4-2",
+   "verse": "jagannathashtakam-4",
+   "line": 1,
+   "src": "audio/jagannathashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.47,
+   "bytes": 68397,
+   "sha256": "cad1e0c7731e6bce1e8f0890446a5760cd8e9ef2f49b054a3eab152a72d7bfa2",
+   "text": "surendrairārādhyaḥ śrutigaṇaśikhāgītacarito jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "सुरेन्द्रैराराध्य श्रुतिगणशिखा गीतचरितो जगन्नाथस्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-5-1",
+   "verse": "jagannathashtakam-5",
+   "line": 0,
+   "src": "audio/jagannathashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.57,
+   "bytes": 69357,
+   "sha256": "6c78f6801295d838be4cf810ae487a60e993d8ad2fa3fa27a57196befbb2a671",
+   "text": "rathārūḍho gacchanpathi militabhūdevapaṭalaiḥ stutiprādurbhāvaṃ pratipadamupākarṇya sadayaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "रथारूढो गच्छन् पथिमिलितभूदेवपटलैः्तुतिप्रादुर्भावं प्रतिपदमुपाकर्ण्य सदयः",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-5-2",
+   "verse": "jagannathashtakam-5",
+   "line": 1,
+   "src": "audio/jagannathashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.53,
+   "bytes": 68973,
+   "sha256": "4c0c5dd8486d7e2bb1509b077328117ccf978dd219c67dad53938d8c20853821",
+   "text": "dayāsindhurbandhuḥ sakalajagatāṃ sindhusutayā jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "दयासििन्धुर्बन्धुः सकलजगतां सिन्धुसुतया जगन्नाथस्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-6-1",
+   "verse": "jagannathashtakam-6",
+   "line": 0,
+   "src": "audio/jagannathashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.41,
+   "bytes": 68013,
+   "sha256": "14b112cf054451e58d4efd69cd3a18b1247f1cc6bae5104c8d442cd1a2dbe5f3",
+   "text": "parabrahmāpīḍaḥ kuvalayadalotphullanayano nivāsī nīlādrau nihitacaraṇo’nantaśirasi",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "परब्रह्मापीडः कुवलयदलोत्फुल्लनयनो निवासी नीलाद्रौ निहितचरणो नन्तशिरसी",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-6-2",
+   "verse": "jagannathashtakam-6",
+   "line": 1,
+   "src": "audio/jagannathashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.13,
+   "bytes": 65709,
+   "sha256": "ec06da47dbb0b9dd9e654c760788e748399687c17ceb6421be7d7d7969ed22c7",
+   "text": "rasānando rādhāsarasavapurāliṅganasukho jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "रसानन्दो राधा सरसवपुरालिञ्जनसुखो जगन्नाथ स्व्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-7-1",
+   "verse": "jagannathashtakam-7",
+   "line": 0,
+   "src": "audio/jagannathashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.57,
+   "bytes": 69357,
+   "sha256": "e66f569bfa080a49b2d20e8cef7e62a0da31c15c062e2cde39d1abb910e8abc8",
+   "text": "na vai yāce rājyaṃ na ca kanakamāṇikyavibhavaṃ na yāce’haṃ ramyāṃ sakalajanakāmyāṃ varavadhūm",
+   "screen": {
+    "result": "pass",
+    "score": 0.987,
+    "heard": "न वै याचे राज्यं नच कनकमाणिक्यविभवंन्न याचे हं रम्यां सकलजनकाम्यां वरवधूम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-7-2",
+   "verse": "jagannathashtakam-7",
+   "line": 1,
+   "src": "audio/jagannathashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.17,
+   "bytes": 66093,
+   "sha256": "58d5634b2756911208e7aab9c756936e646c6737843a3495b6dc01bb9cc32c55",
+   "text": "sadā kāle kāle pramathapatinā gītacarito jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.986,
+    "heard": "सदा काले काले प्रमथपतिना गीतचरितो जगन्नाथ स्वामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-8-1",
+   "verse": "jagannathashtakam-8",
+   "line": 0,
+   "src": "audio/jagannathashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.37,
+   "bytes": 67629,
+   "sha256": "60629a962636b66949caa963a04fde7a41fcce863e4bc305472b078f10475150",
+   "text": "hara tvaṃ saṃsāraṃ drutataramasāraṃ surapate hara tvaṃ pāpānāṃ vitatimaparāṃ yādavapate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हरत्वं संसारं द्रुततरमसारं सुरपते हरत्वं पापानां विततिमपरां यादवपते",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-8-2",
+   "verse": "jagannathashtakam-8",
+   "line": 1,
+   "src": "audio/jagannathashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 8.51,
+   "bytes": 68781,
+   "sha256": "a86307cd0c4f3a5e0b673d040c563b7c95348637221a3e12701f6e2f91f4744e",
+   "text": "aho dīne’nāthe nihitacaraṇo niścitamidaṃ jagannāthaḥ svāmī nayanapathagāmī bhavatu me",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "अहो दीने नाथे निहितचरणो निश्चितमिदं जगन्नाथसामी नयनपथगामी भवतु मे",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-9-1",
+   "verse": "jagannathashtakam-9",
+   "line": 0,
+   "src": "audio/jagannathashtakam-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "e7efe300b6ca3cabcc0b789e4ed74abb5aaa2a6dd0c636572ab5e207ad7ce219",
+   "text": "jagannāthāṣṭakaṃ puṇyaṃ yaḥ paṭhetprayataḥ śuciḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जगन्नाथाष्टकं पुण्यं यः पठेत् प्रयतः शुचिः",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-9-2",
+   "verse": "jagannathashtakam-9",
+   "line": 1,
+   "src": "audio/jagannathashtakam-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "550a4fdeac9f08efa816e4ccb4075a7110547412f3856e581c962ddd78ea82c5",
+   "text": "sarvapāpaviśuddhātmā viṣṇulokaṃ sa gacchati",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वपापविशुद्धात्मा विष्णुलोकं स गच्छति",
+    "problems": []
+   }
+  },
+  {
+   "id": "jagannathashtakam-colophon-1",
+   "verse": "jagannathashtakam-colophon",
+   "line": 0,
+   "src": "audio/jagannathashtakam-colophon-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.79,
+   "bytes": 47085,
+   "sha256": "d87f44a8502868982f24859a89b330288eb72d14f6dd4d70249abcf4bf9a0ad2",
+   "text": "iti śrīśaṅkarācāryaviracitaṃ jagannāthāṣṭakaṃ sampūrṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इति श्रीशङ्कराचार्यविरचितं जगन्नाथाष्टकं सम्पूर्णं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-1-1",
+   "verse": "lingashtakam-1",
+   "line": 0,
+   "src": "audio/lingashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.19,
+   "bytes": 50157,
+   "sha256": "02ae884515a4d5d63f7dc58f4b13320d158af255acd864e52b66e12675b8eed5",
+   "text": "brahmamurārisurārcitaliṅgaṃ nirmalabhāsitaśobhitaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ब्रह्ममुुरारिसुरार्चितलिङ्गं निर्मलभासितशोभितलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-1-2",
+   "verse": "lingashtakam-1",
+   "line": 1,
+   "src": "audio/lingashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.07,
+   "bytes": 49197,
+   "sha256": "2fe8d44a0a746af9238a732dacff24f639ff28318224453b95f0dbfff1508292",
+   "text": "janmajaduḥkhavināśakaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जन्मजदुःखविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-2-1",
+   "verse": "lingashtakam-2",
+   "line": 0,
+   "src": "audio/lingashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.55,
+   "bytes": 53037,
+   "sha256": "2c119b8b970cd8f3bf4de4ee157d9a3bb11a7cd32ee3b2dc8a35ef7af5284dec",
+   "text": "devamunipravarārcitaliṅgaṃ kāmadahanakaruṇākaraliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "देवमुनिप्रवरार्चितलिङ्गं कामदहन करुणाकरलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-2-2",
+   "verse": "lingashtakam-2",
+   "line": 1,
+   "src": "audio/lingashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.09,
+   "bytes": 49389,
+   "sha256": "23afc2a694ec4beb786722a12f0ccfc7942bbe8b643d1da4ab0a164e8a6a0d93",
+   "text": "rāvaṇadarpavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रावणदर्पविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-3-1",
+   "verse": "lingashtakam-3",
+   "line": 0,
+   "src": "audio/lingashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.15,
+   "bytes": 49965,
+   "sha256": "c3aabd622042215b6d25f824d4e19de200e275fe6c26f3fac2d8791fc8af2157",
+   "text": "sarvasugandhasulepitaliṅgaṃ buddhivivardhanakāraṇaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वसुगन्धसुलेपितलिङ्गं बुद्धिविवर्धनकारणलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-3-2",
+   "verse": "lingashtakam-3",
+   "line": 1,
+   "src": "audio/lingashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.11,
+   "bytes": 49581,
+   "sha256": "bf9d639e1047ad09215ded6823cbe3d3560b9b4831fc89e39447eabb355a28c1",
+   "text": "siddhasurāsuravanditaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सिद्धसुरासुरवन्दितलिङ्गं तत्प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-4-1",
+   "verse": "lingashtakam-4",
+   "line": 0,
+   "src": "audio/lingashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.61,
+   "bytes": 53613,
+   "sha256": "34cd907fee0afc286f9b013e89ace1d8798b7ed49df6855ba1146e1d2cd52078",
+   "text": "kanakamahāmaṇibhūṣitaliṅgaṃ phaṇipativeṣṭitaśobhitaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कनकमहामणिभूषितलिङ्गं फणिपतिवेष्टितशोभितलिङ्गम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-4-2",
+   "verse": "lingashtakam-4",
+   "line": 1,
+   "src": "audio/lingashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.11,
+   "bytes": 49581,
+   "sha256": "505a73ff1c81c2e48cbe956f32ce108608d6e07a5936186560b3b07e2018b347",
+   "text": "dakṣasuyajñavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दक्षसुयज्ञविनाशनलिङ्गं तत् प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-5-1",
+   "verse": "lingashtakam-5",
+   "line": 0,
+   "src": "audio/lingashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.13,
+   "bytes": 49773,
+   "sha256": "39e6c6e013002ec39c7b2efc134563343a6d174f61f8cdbd0ebecc56b24c4e4e",
+   "text": "kuṅkumacandanalepitaliṅgaṃ paṅkajahārasuśobhitaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कुङ्कुमचन्दनलेपितलिङ्गं पङ्कजहारसुशोभितलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-5-2",
+   "verse": "lingashtakam-5",
+   "line": 1,
+   "src": "audio/lingashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.13,
+   "bytes": 49773,
+   "sha256": "8792d058ced1a6932292f56878ece0e569d47375bc72219e4876ea3fafc5e670",
+   "text": "sañcitapāpavināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सञ्चितपापविनाशनलिङ्गं तत् प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-6-1",
+   "verse": "lingashtakam-6",
+   "line": 0,
+   "src": "audio/lingashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.53,
+   "bytes": 53037,
+   "sha256": "0094823ecc2cb85bfa5fa4051743c495e95d9e6a0b18e4df795d9f7cb26a70e6",
+   "text": "devagaṇārcitasevitaliṅgaṃ bhāvairbhaktibhireva ca liṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "देवगणार्चितसेवितलिङ्गं भावैर्भक्तिभिरेव च लिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-6-2",
+   "verse": "lingashtakam-6",
+   "line": 1,
+   "src": "audio/lingashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.03,
+   "bytes": 49005,
+   "sha256": "5779903666db1e3644cc3399621974db4626f686089588decde84ce445170f79",
+   "text": "dinakarakoṭiprabhākaraliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दिनकरकोटिप्रभाकरलिङ्गं तत् प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-7-1",
+   "verse": "lingashtakam-7",
+   "line": 0,
+   "src": "audio/lingashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.13,
+   "bytes": 49773,
+   "sha256": "0ce983a80b96a222e8b66a9fe4f6f51bb1067d16b69984af581382c7917253a1",
+   "text": "aṣṭadalopariveṣṭitaliṅgaṃ sarvasamudbhavakāraṇaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अष्टदलोपरिवेष्टितलिङ्गं सर्वसमुद्भवकारणलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-7-2",
+   "verse": "lingashtakam-7",
+   "line": 1,
+   "src": "audio/lingashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.05,
+   "bytes": 49197,
+   "sha256": "669bddf9e93c799f3cb72903812dd6c13392235449b20bfa29bb6be4c17c8dab",
+   "text": "aṣṭadaridravināśanaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अष्टदरिद्रविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-8-1",
+   "verse": "lingashtakam-8",
+   "line": 0,
+   "src": "audio/lingashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.73,
+   "bytes": 54573,
+   "sha256": "95a436b3be8b101f850b7a76f7d1d4d78d36cc5c15e12846f7d95b3537f2e86a",
+   "text": "suragurusuravarapūjitaliṅgaṃ suravanapuṣpasadārcitaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सुरगुरुसुरवरपूजितलिङ्गं सुरवन पुुष्प सदार्चितलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-8-2",
+   "verse": "lingashtakam-8",
+   "line": 1,
+   "src": "audio/lingashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.03,
+   "bytes": 49005,
+   "sha256": "fe052a502f9c3c01d9f107a9d15b03001718421e4dff6832046bd5fff970f0fa",
+   "text": "parātparaṃ paramātmakaliṅgaṃ tatpraṇamāmi sadāśivaliṅgam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परात् परं परमात्मकलिङ्गं तत्प्रणमामि सदाशिवलिङ्गं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-9-1",
+   "verse": "lingashtakam-9",
+   "line": 0,
+   "src": "audio/lingashtakam-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "40dc493448c2399d88142bd9de7e59ae7a85966c3e45448f15a8589eb9e3dcc6",
+   "text": "liṅgāṣṭakamidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लिङ्गाष्टकमिदं पुण्यं यः पठेच्छिवसन्निधौ",
+    "problems": []
+   }
+  },
+  {
+   "id": "lingashtakam-9-2",
+   "verse": "lingashtakam-9",
+   "line": 1,
+   "src": "audio/lingashtakam-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.87,
+   "bytes": 31725,
+   "sha256": "6f8f2ae2756c917ae59fa9064e577969228588348df45af062af7f36a3429316",
+   "text": "śivalokamavāpnoti śivena saha modate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवलोकमवाप्नोति शिवेन सह मोदते",
     "problems": []
    }
   },
@@ -10475,6 +11804,23 @@
    }
   },
   {
+   "id": "lsn-closing-11-1",
+   "verse": "lsn-closing-11",
+   "line": 0,
+   "src": "audio/lsn-closing-11-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "bc0cfffbc4f9a18ee65280b615f91d1565ee4df82d7b1b7200ce06932d70f20b",
+   "text": "yaḥ koṭiṃ hayamedhānāmāharedgāṅgarodhasi",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यः कोटिं हय मेधानामा हरेद् गाङ्ग रोधसि",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-11-2",
    "verse": "lsn-closing-11",
    "line": 1,
@@ -10577,6 +11923,23 @@
    }
   },
   {
+   "id": "lsn-closing-14-2",
+   "verse": "lsn-closing-14",
+   "line": 1,
+   "src": "audio/lsn-closing-14-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "83b5c5c32c3d7b44fb6095e8d0dcf375c408bdfd043ef13070e7f514f46c9135",
+   "text": "tasya pāpāni naśyanti mahāntyapi na saṃśayaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्य पापानि नश्यन्ति महान्त्यपि न संशयः",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-15-1",
    "verse": "lsn-closing-15",
    "line": 0,
@@ -10590,6 +11953,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "नित्यकर्माननुष्ठानान् निषिद्धकरणादपि",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-15-2",
+   "verse": "lsn-closing-15",
+   "line": 1,
+   "src": "audio/lsn-closing-15-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "93b436e35a74aafb6baaf54363636eb6995d53228ccb51f90463b4b603845c16",
+   "text": "yatpāpaṃ jāyate puṃsāṃ tatsarvaṃ naśyati drutam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यत् पापं जायते पुंसान् तत् सर्वं नश्यति द्रुतम्",
     "problems": []
    }
   },
@@ -11121,6 +12501,23 @@
    }
   },
   {
+   "id": "lsn-closing-31-2",
+   "verse": "lsn-closing-31",
+   "line": 1,
+   "src": "audio/lsn-closing-31-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "bbb7f1d8e48cf6f153cae5cf3eb743465b298e84e2807f856fbca367ea87593f",
+   "text": "sa rājā pāravaśyena turaṅgaṃ vā mataṅgajam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स राजा पारवश्येन तुरङ्गं वा मतङ्गजं",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-33-1",
    "verse": "lsn-closing-33",
    "line": 0,
@@ -11308,6 +12705,23 @@
    }
   },
   {
+   "id": "lsn-closing-38-2",
+   "verse": "lsn-closing-38",
+   "line": 1,
+   "src": "audio/lsn-closing-38-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "17123b8402cdf36cf729031eaa6c7307b4175b6b828296253e572f7051ea3605",
+   "text": "tasya vākstambhanaṃ sadyaḥ karoti nakulīśvarī",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्य वाक्स्तम्भनं सद्यः करोति न कुलीश्वरी",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-39-1",
    "verse": "lsn-closing-39",
    "line": 0,
@@ -11406,6 +12820,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "भारती तस्य जिह्वाग्रे रङ्गे नृत्यति नित्यशः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-42-1",
+   "verse": "lsn-closing-42",
+   "line": 0,
+   "src": "audio/lsn-closing-42-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "552238c3b06928eaea96ff222ea0888a85778a0d34d4c8475426daeeb75c04cb",
+   "text": "yastvekavāraṃ paṭhati pakṣamekamatandritaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यस्त्वेकवारं पठति पक्षमेकमतन्द्रितः",
     "problems": []
    }
   },
@@ -11631,6 +13062,23 @@
    }
   },
   {
+   "id": "lsn-closing-49-1",
+   "verse": "lsn-closing-49",
+   "line": 0,
+   "src": "audio/lsn-closing-49-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.47,
+   "bytes": 36525,
+   "sha256": "e7a920e5b9311182ad8f0f347f6857f0ef7712f8a9ae5951638d3df56d4608fe",
+   "text": "rahasyanāmasāhasratulyā nāsti tathā stutiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "रहस्यनाम साहस्रतुल्या नास्ति तथा्तुति हि",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-49-2",
    "verse": "lsn-closing-49",
    "line": 1,
@@ -11644,6 +13092,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "लिखित्वा पुस्तके यस्तु नाम साहस्रमुत्तमं",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-50-1",
+   "verse": "lsn-closing-50",
+   "line": 0,
+   "src": "audio/lsn-closing-50-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.35,
+   "bytes": 35565,
+   "sha256": "bbe7278fe9808ec02c123f6f7953407fb41bd6f6823b23196344479ed680988d",
+   "text": "samarcayetsadā bhaktyā tasya tuṣyati sundarī",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "समर्चयेत् सदा भक्त्या तस्य तुष्यति सुन्दरी",
     "problems": []
    }
   },
@@ -11716,6 +13181,57 @@
    }
   },
   {
+   "id": "lsn-closing-52-2",
+   "verse": "lsn-closing-52",
+   "line": 1,
+   "src": "audio/lsn-closing-52-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.01,
+   "bytes": 40749,
+   "sha256": "3812296d3ff720f9c1fced24eace8f559a4dd91745e8dd440a5051a8230122e7",
+   "text": "padmairvā tulasīpuṣpaiḥ kahlārairvā kadambakaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पद्मैर्वा तुलसीपुष्पैः कह्लारैर्वा कदम्बकैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-53-1",
+   "verse": "lsn-closing-53",
+   "line": 0,
+   "src": "audio/lsn-closing-53-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.29,
+   "bytes": 34989,
+   "sha256": "c3bb5ba17e80e30620e45ef10db86318b10db876ec061591b3cde420cd73d212",
+   "text": "campakairjātikusumairmallikākaravīrakaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चम्पकैर्जातिकुसुमैर्मल्लिकाकरवीरकैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-53-2",
+   "verse": "lsn-closing-53",
+   "line": 1,
+   "src": "audio/lsn-closing-53-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.69,
+   "bytes": 38253,
+   "sha256": "bf00965d0b6a2b5b132b4dabff9670a10acc15cd7372b0127d8ebfd82138a8af",
+   "text": "utpalairbilvapatrairvā kundakesarapāṭalaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "उत्पलैर्बिल्वपत्रैर्वा कुन्दके सरपाटलैः",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-54-1",
    "verse": "lsn-closing-54",
    "line": 0,
@@ -11750,6 +13266,23 @@
    }
   },
   {
+   "id": "lsn-closing-55-1",
+   "verse": "lsn-closing-55",
+   "line": 0,
+   "src": "audio/lsn-closing-55-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.47,
+   "bytes": 36525,
+   "sha256": "0f647fedc66e927d1756eeae48e725510cbc127a06be044fe80059981d14290a",
+   "text": "sā vetti lalitādevī svacakrārcanajaṃ phalam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सावेत्ति ललितादेवी स्वचक्रार्चनजं फलम्",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-55-2",
    "verse": "lsn-closing-55",
    "line": 1,
@@ -11763,6 +13296,57 @@
     "result": "pass",
     "score": 1.0,
     "heard": "अन्ये कथं विजानीयुर्ब्रह्माद्याः स्वल्पमेधसः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-56-1",
+   "verse": "lsn-closing-56",
+   "line": 0,
+   "src": "audio/lsn-closing-56-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.77,
+   "bytes": 38829,
+   "sha256": "f26c6c884093e30d2ddbc4b64db9310fabd818cfcf46ab3e71ff626f0920ffbd",
+   "text": "pratimāsaṃ paurṇamāsyāmebhirnāmasahasrakaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रतिमासं पौर्णमा स्यामेभिर्नाम सहस्रकैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-56-2",
+   "verse": "lsn-closing-56",
+   "line": 1,
+   "src": "audio/lsn-closing-56-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "43d2c080c0f42b130118f243f0c163c310fb0da848863f414e2bcc8aa3971ec2",
+   "text": "rātrau yaścakrarājasthāmarcayetparadevatām",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रात्रौ यश्चक्रराजस्थामर्चयेत् परदेवताम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-57-1",
+   "verse": "lsn-closing-57",
+   "line": 0,
+   "src": "audio/lsn-closing-57-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "1ce11b0bc6ff12765dffa0dd68327f48adc9e3df1b121d1b8bb95f74311c16de",
+   "text": "sa eva lalitārūpastadrūpā lalitā svayam",
+   "screen": {
+    "result": "pass",
+    "score": 0.971,
+    "heard": "स एव ललितारूपस्तद्रूपा ललिताः स्वयं",
     "problems": []
    }
   },
@@ -11835,6 +13419,40 @@
    }
   },
   {
+   "id": "lsn-closing-59-2",
+   "verse": "lsn-closing-59",
+   "line": 1,
+   "src": "audio/lsn-closing-59-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "1a79d7c8585f1e0d1f2c847cd7cfd45d81b991e2847275de1867b660bd1cba1c",
+   "text": "cakrarāje mahādevīṃ tasya puṇyaphalaṃ śṛṇu",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चक्रराजे महादेवीं तस्य पुण्यफलं शृणु",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-60-1",
+   "verse": "lsn-closing-60",
+   "line": 0,
+   "src": "audio/lsn-closing-60-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.89,
+   "bytes": 39789,
+   "sha256": "8e9a21942249845c7e0d2d8b3a579355421ac65a9d1d9ce28adee95f6cece094",
+   "text": "sarvānkāmānavāpyeha sarvasaubhāgyasaṃyutaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वान् कामानवाप्येह सर्वसौभाग्यसंयुतः",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-60-2",
    "verse": "lsn-closing-60",
    "line": 1,
@@ -11899,6 +13517,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "यः सहस्रं ब्राह्मणानामेभिर्नाम सहस्रकैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-62-2",
+   "verse": "lsn-closing-62",
+   "line": 1,
+   "src": "audio/lsn-closing-62-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.75,
+   "bytes": 38637,
+   "sha256": "4095e8711d11ba42e84de7213bbf9dbcf61fc4a9c3135f144a03cc6eb2173de8",
+   "text": "samarcya bhojayedbhaktyā pāyasāpūpaṣaḍrasaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "समर्च्य भोजयेद् भक्त्या पायसा पूपषड्रसैः",
     "problems": []
    }
   },
@@ -12109,6 +13744,23 @@
    }
   },
   {
+   "id": "lsn-closing-69-1",
+   "verse": "lsn-closing-69",
+   "line": 0,
+   "src": "audio/lsn-closing-69-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "7d99aa3342234983dee9ff0f9570eb8140b0224d1813b2450a06d77c9595f6e5",
+   "text": "laukikādvacanānmukhyaṃ viṣṇunāmānukīrtanam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लौकिकाद् वचनान्मुख्यं विष्णुनामानुकीर्तनं",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-69-2",
    "verse": "lsn-closing-69",
    "line": 1,
@@ -12156,6 +13808,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "देवीनाम सहस्राणि कोटिशः सन्ति कुम्भज",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-71-1",
+   "verse": "lsn-closing-71",
+   "line": 0,
+   "src": "audio/lsn-closing-71-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "3240d2eed7eaa24ed46ff19f37ab0a367a108f7d403926c84b681413320a683d",
+   "text": "teṣu mukhyaṃ daśavidhaṃ nāmasāhasramucyate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तेषु मुख्यं दशविधं नाम साहस्रमुच्यते",
     "problems": []
    }
   },
@@ -12347,6 +14016,23 @@
    }
   },
   {
+   "id": "lsn-closing-78-1",
+   "verse": "lsn-closing-78",
+   "line": 0,
+   "src": "audio/lsn-closing-78-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "237e31f8f3dc80a1f9ee11cab5a7449439d355698c767b66130b284c037bded8",
+   "text": "apaṭhannāmasāhasraṃ prīṇayedyo maheśvarīm",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "अपठन्नाम साहस्रं प्रीणयेद् य्यो महेश्वरीम्",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-78-2",
    "verse": "lsn-closing-78",
    "line": 1,
@@ -12360,6 +14046,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "सचक्षुषा विना रूपं पश्येदेवविमूढधीः",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-79-1",
+   "verse": "lsn-closing-79",
+   "line": 0,
+   "src": "audio/lsn-closing-79-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.83,
+   "bytes": 39405,
+   "sha256": "73af3ef592c873285533019c76bfe658faed0593084a4a5ede474ca264f95853",
+   "text": "rahasyanāmasāhasraṃ tyaktvā yaḥ siddhikāmukaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.976,
+    "heard": "प्रहस्य नाम साहस्रं त्यक्त्वा यः सिद्धिकामुकः",
     "problems": []
    }
   },
@@ -12500,6 +14203,23 @@
    }
   },
   {
+   "id": "lsn-closing-83-2",
+   "verse": "lsn-closing-83",
+   "line": 1,
+   "src": "audio/lsn-closing-83-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "55a9e28affa96a08e90b38368e42b15f550d5223b9d889091540d1a5924286d4",
+   "text": "yo dadāti vimūḍhātmā śrīvidyārahitāya tu",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यो ददाति विमूढात्मा श्रीविद्यारहितााय तु",
+    "problems": []
+   }
+  },
+  {
    "id": "lsn-closing-84-1",
    "verse": "lsn-closing-84",
    "line": 0,
@@ -12620,6 +14340,2050 @@
     "result": "pass",
     "score": 1.0,
     "heard": "इत्युक्त्वा श्रीहयग्रीवो ध्यात्वा श्रीललिताम्बिकाम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "lsn-closing-87-2",
+   "verse": "lsn-closing-87",
+   "line": 1,
+   "src": "audio/lsn-closing-87-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.99,
+   "bytes": 32685,
+   "sha256": "f40c31c1f4f0fbd4f36d79f8660ad628103c46e587abe7128c445cd356e19445",
+   "text": "ānandamagnahṛdayaḥ sadyaḥ pulakito’bhavat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "आनन्दमग्नहृदयः सद्यः पुलकितो भवत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-1-1",
+   "verse": "madhurashtakam-1",
+   "line": 0,
+   "src": "audio/madhurashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.69,
+   "bytes": 46317,
+   "sha256": "6e07a61a2d5724310b3fa06ee9791d9108d8d87cff3c9bd0ce06785c9b0b5766",
+   "text": "adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraṃ hasitaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 0.982,
+    "heard": "अधरं वधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-1-2",
+   "verse": "madhurashtakam-1",
+   "line": 1,
+   "src": "audio/madhurashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.71,
+   "bytes": 46317,
+   "sha256": "a21482ee0848e14977b5a9a9dae12db8c83c7410a0354b7129d3c558255a6378",
+   "text": "hṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-2-1",
+   "verse": "madhurashtakam-2",
+   "line": 0,
+   "src": "audio/madhurashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.69,
+   "bytes": 46317,
+   "sha256": "e25a5a81193c4b0f06d05f36497399ff0458881e8fa37b39de815be9ae0d685c",
+   "text": "vacanaṃ madhuraṃ caritaṃ madhuraṃ vasanaṃ madhuraṃ valitaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-2-2",
+   "verse": "madhurashtakam-2",
+   "line": 1,
+   "src": "audio/madhurashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.71,
+   "bytes": 46317,
+   "sha256": "17f470c0f9b4f05506ea5424985f7a645973682c18ec8b324e219e5aa9ee69d6",
+   "text": "calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-3-1",
+   "verse": "madhurashtakam-3",
+   "line": 0,
+   "src": "audio/madhurashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.92,
+   "bytes": 40173,
+   "sha256": "a6784f9f83eed1c9da1383d67f91569ae2423bab0dee5c9620b7449d39f9fc04",
+   "text": "veṇurmadhuro reṇurmadhuraḥ pāṇirmadhuraḥ pādau madhurau",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-3-2",
+   "verse": "madhurashtakam-3",
+   "line": 1,
+   "src": "audio/madhurashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.51,
+   "bytes": 44781,
+   "sha256": "32b1975293e31d05bd500be5edf80d7039e51dc55d962e83dba5c73e39469ceb",
+   "text": "nṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-4-1",
+   "verse": "madhurashtakam-4",
+   "line": 0,
+   "src": "audio/madhurashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.96,
+   "bytes": 40365,
+   "sha256": "faf5a1d3a6b1d0cd756ad61caf75a45172dae099bbcc5219e68cd5a5d736b271",
+   "text": "gītaṃ madhuraṃ pītaṃ madhuraṃ bhuktaṃ madhuraṃ suptaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-4-2",
+   "verse": "madhurashtakam-4",
+   "line": 1,
+   "src": "audio/madhurashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.61,
+   "bytes": 45549,
+   "sha256": "95db650f652056d741ba0c6ffd440d0d3a16afd09f38a59fec28a45dd9191a39",
+   "text": "rūpaṃ madhuraṃ tilakaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-5-1",
+   "verse": "madhurashtakam-5",
+   "line": 0,
+   "src": "audio/madhurashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.39,
+   "bytes": 43821,
+   "sha256": "8e5bcc145e32493adfdf8be4ca46ab8211c6d0d5bf3bcdce1ca1b1dec8e955e4",
+   "text": "karaṇaṃ madhuraṃ taraṇaṃ madhuraṃ haraṇaṃ madhuraṃ ramaṇaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-5-2",
+   "verse": "madhurashtakam-5",
+   "line": 1,
+   "src": "audio/madhurashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.71,
+   "bytes": 46317,
+   "sha256": "33499e76815e147fe2c051b961a2ba6de31c6ad841b671f611b3336cf10a1411",
+   "text": "vamitaṃ madhuraṃ śamitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-6-1",
+   "verse": "madhurashtakam-6",
+   "line": 0,
+   "src": "audio/madhurashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.25,
+   "bytes": 42669,
+   "sha256": "30d51b29d15ba0e94fabe3077680aa537bbd390039b43f405b9dca6aee1468ed",
+   "text": "guñjā madhurā mālā madhurā yamunā madhurā vīcī madhurā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-6-2",
+   "verse": "madhurashtakam-6",
+   "line": 1,
+   "src": "audio/madhurashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.65,
+   "bytes": 45933,
+   "sha256": "63064977643e4bcef6eda6b24df446722718960504511ff5322866a713051c1e",
+   "text": "salilaṃ madhuraṃ kamalaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-7-1",
+   "verse": "madhurashtakam-7",
+   "line": 0,
+   "src": "audio/madhurashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.0,
+   "bytes": 40749,
+   "sha256": "4d83fde0f7001aab3a5394e5b1636fe8f9f55a559ce037dcc0a1d790c38d81ac",
+   "text": "gopī madhurā līlā madhurā yuktaṃ madhuraṃ muktaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 0.978,
+    "heard": "गोपी मधुरा लीला मधराायुक्तं मधुरं मुक्तं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-7-2",
+   "verse": "madhurashtakam-7",
+   "line": 1,
+   "src": "audio/madhurashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.53,
+   "bytes": 44973,
+   "sha256": "1e257d910eb8b1c41793a4e2740d4ffa2d0241349b15de83b343586627710a9c",
+   "text": "dṛṣṭaṃ madhuraṃ śiṣṭaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-8-1",
+   "verse": "madhurashtakam-8",
+   "line": 0,
+   "src": "audio/madhurashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.0,
+   "bytes": 40749,
+   "sha256": "69d0c94498546828a1d5c4761552095ac574f184a34ea7f91416ce1d888e1a6c",
+   "text": "gopā madhurā gāvo madhurā yaṣṭirmadhurā sṛṣṭirmadhurā",
+   "screen": {
+    "result": "pass",
+    "score": 0.977,
+    "heard": "गोप मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-8-2",
+   "verse": "madhurashtakam-8",
+   "line": 1,
+   "src": "audio/madhurashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.71,
+   "bytes": 46317,
+   "sha256": "7ca8bccafcfd31ee12128907abd61c6e35649d002dcfdaec4df72cb988bf7433",
+   "text": "dalitaṃ madhuraṃ phalitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "madhurashtakam-colophon-1",
+   "verse": "madhurashtakam-colophon",
+   "line": 0,
+   "src": "audio/madhurashtakam-colophon-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.69,
+   "bytes": 46317,
+   "sha256": "0fdc1f4501a7a2f9f0771f8f70e69df06b59ee7fb383f47770c0d70a1903c240",
+   "text": "iti śrīmadvallabhācāryaviracitaṃ madhurāṣṭakaṃ sampūrṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इति श्रीमद्वल्लभाचार्यविरचितं मधुराष्टकं सम्पूर्णं",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-1-1",
+   "verse": "padma-purana-6-40-1",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "514a784f790ef1fb1e52ac3a82722af8f5e5d1c2e8d9fd8df6cfd651405e9e07",
+   "text": "pauṣasya kṛṣṇapakṣe tu kiṃ nāmaikādaśī bhavet",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "पौषस्य कृष्णपक्षे तु किंन्नामैकादशी भवेत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-1-2",
+   "verse": "padma-purana-6-40-1",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "83403fe178b1b68b60dd4d4ced3e3a769e8760125835c42a0e187ba5b6c49c2e",
+   "text": "kiṃ nāma ko vidhistasyā etadvistarato vada",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "किं नाम को विधिस्तस्या एतद् विस्तरतो वद",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-1-3",
+   "verse": "padma-purana-6-40-1",
+   "line": 2,
+   "src": "audio/padma-purana-6-40-1-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "4612fd4c3fc55b206b63e13dbbb93e33476efda96662bc3a23ab89b47cdf7b63",
+   "text": "etadākhyāhi bho svāmin ko devastatra pūjyate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "एतदाख्याहि भो स्वामिन् को देवस्तत्र पूज्यते",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-2-1",
+   "verse": "padma-purana-6-40-2",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.35,
+   "bytes": 35565,
+   "sha256": "11cbe4a1181d2df5da8a0337c58e1db58dc9a7d43d6ab62f9ad2cfbc824f22b0",
+   "text": "kathayiṣyāmi rājendra bhavataḥ snehabandhanāt",
+   "screen": {
+    "result": "mismatch",
+    "score": 0.949,
+    "heard": "कथयिष्यामि राजेन्द्रभतः स्नेहबन्धनात्",
+    "problems": [
+     "syllables"
+    ]
+   }
+  },
+  {
+   "id": "padma-purana-6-40-2-2",
+   "verse": "padma-purana-6-40-2",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "9409eec079d7789f0d41e57bef18eb3deb85297805db0fb4a92348dad1c96707",
+   "text": "tuṣṭirme na tathā rājanyajñairbahuladakṣiṇaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "तुष्टिर्मे न तथा राजन्यज्ञैर्बहुलदक्षिणै",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-3-1",
+   "verse": "padma-purana-6-40-3",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.77,
+   "bytes": 38829,
+   "sha256": "4de04a06b0c5a6fdd34635b16761ebbed52316a90c52043d5821b7767a429bf9",
+   "text": "yathā me tuṣṭirāyāti hyekādaśīvratena vai",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यथा मे तुष्टिराायाति ह्येकादशी व्रतेन वै",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-3-2",
+   "verse": "padma-purana-6-40-3",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.69,
+   "bytes": 38253,
+   "sha256": "4567fa9f99ad8ec8f5c5294518ea06a0d3ac64cd13de5d5d2844a2f9b21e96d7",
+   "text": "tasmātsarvaprayatnena kartavyo harivāsaraḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्मात् सर्वप्रयत्नेन कर्तव्यो हरिवासरः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-4-1",
+   "verse": "padma-purana-6-40-4",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "78dade4f9b05c52aa703a6684b027c43ad043fa6fb67187b055ea634d44da9cb",
+   "text": "satyametanna vai mithyā dharmiṣṭhānāṃ viśārada",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सत्यमेतन्न वै मिथ्याधर्मिष्ठानां विशारद",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-4-2",
+   "verse": "padma-purana-6-40-4",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "fa0973efa6cfb3361ebdd7f67a80acdfb85c54a2800bc39bc7e1af6afc7fcbea",
+   "text": "pauṣasya kṛṣṇapakṣe yā saphalā nāma nāmataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "पौषस्य कृष्णपक्षे य सफला नाम नामतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-5-1",
+   "verse": "padma-purana-6-40-5",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "a87cee88a56a508aeb0c379a13e0dccf3db038afd4e9031768d64d26168a58c8",
+   "text": "tasyāṃ nārāyaṇaṃ devaṃ pūjayecca yathāvidhi",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "तस्यान्नारायणं देवं पूजयेच्च यथाविधि",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-5-2",
+   "verse": "padma-purana-6-40-5",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "8014da64e3c9a0ae081658f725419b1e64629d340e51b8a475d74f2d0d759a79",
+   "text": "pūrveṇaiva vidhānena kartavyaikādaśī śubhā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पूर्वेणैव विधानेन कर्तव्यैकादशी शुभा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-6-1",
+   "verse": "padma-purana-6-40-6",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.93,
+   "bytes": 40173,
+   "sha256": "7001543f24717764b2cdd33e8ed0e05fc3c71fd66f7dd7724437402bb57cdc2b",
+   "text": "nāgānāṃ ca yathā śeṣaḥ pakṣiṇāṃ pannagāśanaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नागानां च यथाशेषः पक्षिणां पन्नगाशनः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-6-2",
+   "verse": "padma-purana-6-40-6",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "bb77211c4e83dea2bd0ba0269352eb212f4cec26b0b7aa62c636cfc96ac09871",
+   "text": "devānāṃ ca yathā viṣṇurdvipadānāṃ yathā dvijaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "देवानां च यथा विष्णुर्द्विपदानां यथा द्विजः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-7-1",
+   "verse": "padma-purana-6-40-7",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.87,
+   "bytes": 39597,
+   "sha256": "67016e4bb0a885d9488cd7111833644647496c69e996eec810074c4d6a217521",
+   "text": "vratānāṃ ca yathā rājanśreṣṭhā caikādaśī tithiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "व्रतानां च यथा राजन् श्रेष्ठा चैकादशी तिथिः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-7-2",
+   "verse": "padma-purana-6-40-7",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.85,
+   "bytes": 39597,
+   "sha256": "af24766a7156b3804b6984a330d9c47896a74af992c3ae0ff27cfc533b94d670",
+   "text": "te janāścaiva bho rājanpūjyā vai sarvadā mama",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ते जनाश्चैव भो राजन्पूज्या वै सर्वदा मम",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-8-1",
+   "verse": "padma-purana-6-40-8",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "1bc79174e814c36cb0ad797040224e733cdfba9e586e54ce423ac58bde5bd645",
+   "text": "harivāsarasaṃlīnāḥ kurvantyekādaśīvratam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "हरिवा सरसं लीनाः कुर्वन्त्येकादशीव्रतम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-8-2",
+   "verse": "padma-purana-6-40-8",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.35,
+   "bytes": 35565,
+   "sha256": "57de3b3dd7afe5074cd3f76a3b33682d1f0977d3bdbea69f7734e4fe62b76293",
+   "text": "ihaiva dhanasaṃyuktā mṛtā mokṣaṃ labhanti te",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "इहैव धनसम्युक्ता मृता मोक्षं लभन्ति ते",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-9-1",
+   "verse": "padma-purana-6-40-9",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.85,
+   "bytes": 39597,
+   "sha256": "2c27bab8ddf6515b27c62b227f706ac32084a4cd4aaf5cd53ad422da4c150fc5",
+   "text": "saphalāyāṃ phalai rājanpūjayennāmato harim",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सफलायां फलैराजन् पूजयेन्नामतो हरिम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-9-2",
+   "verse": "padma-purana-6-40-9",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "9f8c1fb17e1f2fec4dc842d87f57ce539cb3d6ef3fcd5c7b94924d061a309198",
+   "text": "nārikelaphalaiścaiva kramukairbījapūrakaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नारिकेलफलैश्चैव क्रमुकैर्बीजपूरकैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-10-1",
+   "verse": "padma-purana-6-40-10",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-10-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "df1f1189fb9391f06a2fc126116599718f4ac9c6a61693fb10399c1a0eb42242",
+   "text": "jambīrairdāḍimaiścaiva tathā dhātrīphalaiḥ śubhaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "जम्बीरैर्दाडिमैश्चैव तथा धात्रीफलैः शुभैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-10-2",
+   "verse": "padma-purana-6-40-10",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-10-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "88354c04f7596b03b4b943bae464035d7aebdcef0e599db1b4f7166d34e763ea",
+   "text": "lavaṅgairbadarībhiśca tathāmraiśca viśeṣataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लवङ्गैर्बदरीभिश्च तथााम्रैश्च विशेषतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-11-1",
+   "verse": "padma-purana-6-40-11",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-11-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.79,
+   "bytes": 39021,
+   "sha256": "93a69b3e342ce8021b08bc7be810586505c525d41919acb90c4c39e6df4f164d",
+   "text": "pūjayeddevadeveśaṃ dhūpadīpaistathaiva ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पूजयेद् देवदेवेशं धूपदीपैस्तथैव च",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-11-2",
+   "verse": "padma-purana-6-40-11",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-11-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "03ee6f570ea27f7257f6006c5bcba8d6495dbad5db89d94e84a7305dc8db34c6",
+   "text": "saphalāyāṃ viśeṣeṇa dīpadānaṃ tu kārayet",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सफलायां विशेषेण दीपदानं तु कारयेत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-12-1",
+   "verse": "padma-purana-6-40-12",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-12-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "c8525e44c40d2513e3ba427f6194e2fd84ece59089c07773ad349df6083e6552",
+   "text": "rātrau jāgaraṇaṃ caiva kartavyaṃ saha vaiṣṇavaiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रात्रौ जागरणं चैव कर्तव्यं सह वैष्णवैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-12-2",
+   "verse": "padma-purana-6-40-12",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-12-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.63,
+   "bytes": 37677,
+   "sha256": "dede3f1aa926e9909732e02f8435f28449c9c2f9418c40649801d18fe36f7e0b",
+   "text": "yāvannimeṣo netrasya tāvajjāgarti yo niśi",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यावन्निमेषो नेत्रस्य तावज्जागर्ति यो निशि",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-13-1",
+   "verse": "padma-purana-6-40-13",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-13-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.25,
+   "bytes": 34797,
+   "sha256": "9821eb9db4b4136856e6f5325556b905881758dc0b9c7af3e9f2262288c8ac8d",
+   "text": "ekāgramanaso rājantasya puṇyaṃ śṛṇuṣva hi",
+   "screen": {
+    "result": "pass",
+    "score": 0.973,
+    "heard": "एकाग्रमनसो राजंन्तस्य पुण्यं शृणुष्वहि",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-13-2",
+   "verse": "padma-purana-6-40-13",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-13-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "2088b49b1ade3389fa84120d80c614b80e9c333a36d3ec26d412284e7212ca77",
+   "text": "tatsamo nāsti yajño vai tīrthaṃ vā tatsamaṃ nahi",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत्समो नास्ति यज्ञो वै तीर्थं वा तत्समं नहि",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-14-1",
+   "verse": "padma-purana-6-40-14",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-14-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.83,
+   "bytes": 39405,
+   "sha256": "623960a97e4bdd17178a0939ad400e98e7cdf92ee47869ec43f297024ca02dc7",
+   "text": "sarvavratāni rājendra kalāṃ nārhanti ṣoḍaśīm",
+   "screen": {
+    "result": "pass",
+    "score": 0.975,
+    "heard": "सर्वव्रतानि राजेन्द्रकलान्नार्हन्ति षोडशीम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-14-2",
+   "verse": "padma-purana-6-40-14",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-14-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "600bb5dde0cadc03e4603a832753d603eec4fd65852e05da88485a30d11bd40b",
+   "text": "evaṃ varṣasahasrāṇi tapasā naiva yatphalam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "एवं वर्षसहस्राणि तपसा नैव यत्फलम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-15-1",
+   "verse": "padma-purana-6-40-15",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-15-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.19,
+   "bytes": 34221,
+   "sha256": "d728dd9a01edd2652b805dcfeed293e1f3eeb140ce8290521a70aa07b598378d",
+   "text": "tatphalaṃ samavāpnoti yaḥ karoti hi jāgaram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत्फलं समवाप्नोति यः करोति हि जागरं",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-15-2",
+   "verse": "padma-purana-6-40-15",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-15-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.89,
+   "bytes": 39789,
+   "sha256": "81d4961d33d27ad49b1976089d9e5ca669abc52b00f849b5b0333afbd795ca48",
+   "text": "śrūyatāṃ rājaśārdūla saphalāyāḥ kathā śubhā",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "श्रूयतां राजषार्दूलसफलायाः कथाशुभा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-16-1",
+   "verse": "padma-purana-6-40-16",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-16-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "e892250f90c350f2bc6e08980ce1b6a42464d027c618bd643938b70761cf804f",
+   "text": "campāvatīti vikhyātā purī māhiṣmatasya ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चम्पावतीति विख्याता पुरी माहिष्मतस्य च",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-16-2",
+   "verse": "padma-purana-6-40-16",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-16-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "46eee33e1f406176e49e0d872c2ab931d93e2773e32e97ebe5918bb454f1f3a3",
+   "text": "babhūvustasya rājarṣeḥ putrāḥ pañca kumārakāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "बभूवुस्तस्य राजर्षेः पुत्राः पञ्चकुमारकाः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-17-1",
+   "verse": "padma-purana-6-40-17",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-17-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.93,
+   "bytes": 40173,
+   "sha256": "6b799c983e0fa285b4811b1212ce75abb50274564e29358ad77cb66b662a74fa",
+   "text": "teṣāṃ madhye tu jyeṣṭho vai mahāpāparataḥ sadā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तेषां मध्ये तु ज्येष्ठो वै महापापरतः सदा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-17-2",
+   "verse": "padma-purana-6-40-17",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-17-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "318e812fd46cdbb6df5d32bffd50dc0d6e26f23677b002a05f74e41a001ca4d4",
+   "text": "paradārābhicārī ca veśyāsaktaśca madyapaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "परदाराभिचारी च वेश्यासक्तश्च मद्यपः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-18-1",
+   "verse": "padma-purana-6-40-18",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-18-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.19,
+   "bytes": 34221,
+   "sha256": "bfcf08e14454d775203de193eec85b3c8ce0314f81866df079b6274cf6ebaf36",
+   "text": "piturdravyaṃ tu tenaiva gamitaṃ pāpakarmaṇā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पितुर्द्रव्यं तु तेनैव गमितं पापकर्मणा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-18-2",
+   "verse": "padma-purana-6-40-18",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-18-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "1987cc052d823746fa1f73cd6f2255f8393e1f43ef2b35d8bd8d57a88334d428",
+   "text": "asadvṛttirato nityaṃ bhūsurāṇāṃ tu nindakaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "असद्वृत्तिरतो नित्यं भूसुराणां तु निन्दकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-19-1",
+   "verse": "padma-purana-6-40-19",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-19-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.95,
+   "bytes": 40365,
+   "sha256": "efb79dec0540f5228be2ba26f605127a0243453f0da62a528e32fc82d35e6416",
+   "text": "vaiṣṇavānāṃ ca devānāṃ nityaṃ nindāṃ karoti saḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वैष्णवानां च देवानां नित्यं निन्दां करोति सः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-19-2",
+   "verse": "padma-purana-6-40-19",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-19-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "b13d82d67b581a21e0495e5bf20823909c685c1ffc372401de3c318ed6a7bed8",
+   "text": "īdṛśaṃ tu tato dṛṣṭvā putraṃ māhiṣmato nṛpaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ईदृशं तु ततो दृष्ट्वा पुत्रं माहिष्मतो नृपः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-20-1",
+   "verse": "padma-purana-6-40-20",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-20-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.13,
+   "bytes": 33837,
+   "sha256": "27b4500724d45663e0a008b85273429e7688f1a7bd4a15f5804245f9eb146a81",
+   "text": "nāmnā tu lumpaka iti rājaputreṣu cāpaṭhat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नाम्ना तु लुम्पक इति राजपुत्रेषु चापठत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-20-2",
+   "verse": "padma-purana-6-40-20",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-20-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "6db33a2ad67c1ed69ec1e34d990b65665710f29eb8b42cf86eec252da4f5973a",
+   "text": "rājyānniṣkāsitastena pitrā caiva tu bandhubhiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "राज्यान्निष्कासितस्तेन पित्रा चैव तु बन्धुभिः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-21-1",
+   "verse": "padma-purana-6-40-21",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-21-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.97,
+   "bytes": 32493,
+   "sha256": "de3c0127a6d8a0227031a33e432b0713838ba44bfbc65f59c5c636b46c3f5fbe",
+   "text": "sa caivaṃ parivāraistu tyaktaśca paripanthivat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स चैवं परिवारैस्तु त्यक्तश्च परिपन्थिवत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-21-2",
+   "verse": "padma-purana-6-40-21",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-21-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "4e8ae34ee1e270682eb767c144a6de47ed20caeb555096d6fe194b9b2e451c03",
+   "text": "lumpako’pi tathā tyaktaścintayāmāsa vai tadā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लुम्पको पि तथा त्यक्तश्चिन्तयामास वै तदा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-22-1",
+   "verse": "padma-purana-6-40-22",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-22-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.83,
+   "bytes": 39405,
+   "sha256": "0f6a597a6f40f214884ddef8b54ec6774ea702953b4357ab799d0257afff9c7a",
+   "text": "tyakto’haṃ bāndhavaiḥ pitrā rājyānniṣkāsitaḥ kila",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "त्यक्तो हं बान्धवैः पित्रा राज्यान्निष्कासितः किल",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-22-2",
+   "verse": "padma-purana-6-40-22",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-22-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "bfea5d135b2abed79656d4b44b1e86153fa5c162f2a57940692ba31d23f37b00",
+   "text": "iti saṃcintyamāno’sau matiṃ pāpe tadākarot",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इति सञ्चिन्त्यमानो सौमतिं पापे तदाकरोत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-23-1",
+   "verse": "padma-purana-6-40-23",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-23-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "541398f9797177ad8c9ca1f2762794ea80b6567592ae848e8c5a6575a308059a",
+   "text": "mayā gantavyamevāstu dāruṇe gahane vane",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मया गन्तव्यमेवास्तु दारुणे गहनेेव ने",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-23-2",
+   "verse": "padma-purana-6-40-23",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-23-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "63f43a1b23e7343347e6ab121ea4f11687ef8352fb5f358ae057bf25e3ec1031",
+   "text": "tasmāccaiva puraṃ sarvaṃ lumpayiṣyāmi vai pituḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्माच्चैव पुरं सर्वं लुम्पयिष्यामि वै पितुः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-24-1",
+   "verse": "padma-purana-6-40-24",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-24-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "660a76ff84229811492127ab390a65e102e1375ca75caff1d4e56d3641e46ca4",
+   "text": "ityevaṃ sa matiṃ kṛtvā lumpako daivayogataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इत्येवं समतिं कृत्वा लुम्पको दैवयोगतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-24-2",
+   "verse": "padma-purana-6-40-24",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-24-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.21,
+   "bytes": 34413,
+   "sha256": "cdea5af187885b95781a00773fe42e5f23ec22cfd870fa9166a35d648e55e243",
+   "text": "nirjagāma purāttasmādgato’sau gahane vane",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "निर्जगामपुरात् तस्माद् गतो सौ गहनेव ने",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-25-1",
+   "verse": "padma-purana-6-40-25",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-25-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "3bd1a413e954d4d6c3cb3040f6793746d5f1a08770754167583dabcfae6d686a",
+   "text": "jīvaghātarato nityaṃ steyadyūtakalānidhiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.946,
+    "heard": "जीवघातरतो नित्यं्ते यद्ूतकलानिधिः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-25-2",
+   "verse": "padma-purana-6-40-25",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-25-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.01,
+   "bytes": 32877,
+   "sha256": "56e896c7da7b7dc2e58730fc9ba98ddb457160568cd913e801133abb63ef0a30",
+   "text": "sarvaṃ ca nagaraṃ tena muṣitaṃ pāpakarmaṇā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सर्वं च नगरं तेन मुषितं पापकर्मणा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-26-1",
+   "verse": "padma-purana-6-40-26",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-26-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.63,
+   "bytes": 37677,
+   "sha256": "41f683af8f17206804d75f07f1712261e15f8201af85644b260a139473784ab4",
+   "text": "steyābhigāmī nagare gṛhītaḥ sa niśācaraiḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.943,
+    "heard": "स्तेयाा भगामी नगरे गृहीतः सनिषाचरैः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-26-2",
+   "verse": "padma-purana-6-40-26",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-26-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.63,
+   "bytes": 37677,
+   "sha256": "45cfeb6f049f7635d4140c63ea90f217fa2b51561755ebd2e268cc8d90356b19",
+   "text": "uvāca tānsuto’haṃ vai rājño māhiṣmatasya ca",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "उवाचतांसुतो हं वै राज्ञो माहिष्म तस्य च",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-27-1",
+   "verse": "padma-purana-6-40-27",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-27-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "52e2664568dfdc330f6f4f73d0aed2c753610c55461cd12361912183e07ae7bf",
+   "text": "sa tairmuktaḥ pāpakarmā cāgato vipinaṃ punaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स तैर्मुक्तः पापकर्मा चागतो विपिनं पुनः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-27-2",
+   "verse": "padma-purana-6-40-27",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-27-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "379d4aad8001a9627c14c5508b058b4a30926385f73ca1ac2c984597ddddbab4",
+   "text": "āmiṣābhirato nityaṃ tarorvai phalabhakṣaṇe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "आमिषाभिरतो नित्यन्तरोर्वै फलभक्षणे",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-28-1",
+   "verse": "padma-purana-6-40-28",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-28-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "6b822ff1074f031a60b7113aa33cd72f4d2d29dc25f0b62a448ef1dde0cebd48",
+   "text": "āśramastasya duṣṭasya vāsudevasya saṃnidhau",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "आश्रमस्तस्य दुष्टस्य वासुदेवस्य सन्निधौ",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-28-2",
+   "verse": "padma-purana-6-40-28",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-28-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "68396d29aef45f42ed516863b5c2be9d45e5e5be7fc545f380ef40f3905078f1",
+   "text": "aśvattho vartate tatra jīrṇaśca bahuvārṣikaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "अश्वत्थो वर्तते तत्र जीर्णश्च बहुवार्षिकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-29-1",
+   "verse": "padma-purana-6-40-29",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-29-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.27,
+   "bytes": 34797,
+   "sha256": "57df3096ba1fff4798479c784dc03e41ec01af59e0b94000e442ce8b29276508",
+   "text": "devatvaṃ tasya vṛkṣasya vipine vartate mahat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "देवत्वं तस्य वृक्षस्य विपिने वर्तते महत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-29-2",
+   "verse": "padma-purana-6-40-29",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-29-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.61,
+   "bytes": 37677,
+   "sha256": "f7f85fafe768af211f51ebb449e46471c5d5d1b5fd4ba02ed51c528e4fe9218d",
+   "text": "tatraiva nivasaṃścaiva lumpakaḥ pāpabuddhimān",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तत्रैव निवसंश्चैव लुम्पकः पापबुद्धिमान्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-30-1",
+   "verse": "padma-purana-6-40-30",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-30-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "daeb62f771c68a6c08f6a9e7182cb6cdee55d0ea6e2c50b8fc46ef466df0f101",
+   "text": "gate bahutithe kāle kasyacitpuṇyasaṃcayāt",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "गते बहुतिथे काले कस्यचित् पुण्यसञ्चयात्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-30-2",
+   "verse": "padma-purana-6-40-30",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-30-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.27,
+   "bytes": 34797,
+   "sha256": "b0cf62c7b8a273c863df7e412a186bdda777e54c2bb5328ceba66c2d74c67f17",
+   "text": "pauṣasya kṛṣṇapakṣe tu daśamyāṃ divase tathā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पौषस्य कृष्णपक्षे तु दशम्यान् दिवसे तथा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-31-1",
+   "verse": "padma-purana-6-40-31",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-31-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.97,
+   "bytes": 40557,
+   "sha256": "01afbb8d02d4bcc0b7cbc0462a14487114d9908207b304f091939c780e6f6e65",
+   "text": "phalāni bhuktvā vṛkṣāṇāṃ rātrau śītena pīḍitaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "फलानि भुक्त्वा वृक्षाणां रात्रौ शीतेन पीडितः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-31-2",
+   "verse": "padma-purana-6-40-31",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-31-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "512d488c2ebfe917619eb437d7d069901e593159a7777204fc69823a07162d51",
+   "text": "lumpako nāma pāpiṣṭho vastrahīno gatekṣaṇaḥ",
+   "screen": {
+    "result": "mismatch",
+    "score": 0.947,
+    "heard": "लुम्पको नाम पापिष्ठो वस्त्रीनो गतेक्षणः",
+    "problems": [
+     "syllables"
+    ]
+   }
+  },
+  {
+   "id": "padma-purana-6-40-32-1",
+   "verse": "padma-purana-6-40-32",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-32-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "de4622fc0904e16e74e7aa5bbd4412e2ac8ebe87c91972aeb9a754c87dc29862",
+   "text": "pīḍyamāno’tiśītena harivṛkṣasamīpataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पीड्यमानोतिशीतेन हरिवृक्षसमीपतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-32-2",
+   "verse": "padma-purana-6-40-32",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-32-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.07,
+   "bytes": 33261,
+   "sha256": "410e4d59bbe5368b99224a44501b7b2c7746c0ba456dd4b90f71ab594125e739",
+   "text": "na nidrā na sukhaṃ tasya gataprāṇa ivābhavat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "न निद्रा न सुखं तस्य गतप्राण इवाभवत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-33-1",
+   "verse": "padma-purana-6-40-33",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-33-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "64fe98a0bc4d365d79d9125195bfb456922212ffd01c9bfecce39ff85e48c2f5",
+   "text": "ācchādya daśanairāsyamevaṃ nītā niśākhilā",
+   "screen": {
+    "result": "pass",
+    "score": 0.971,
+    "heard": "आच्छाद्यदशनैरास्यमेवन्नीता निशाखिला",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-33-2",
+   "verse": "padma-purana-6-40-33",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-33-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.69,
+   "bytes": 38253,
+   "sha256": "fce1b62922e8c6ad20c41fcede2be1887b9d5159c2dcb75ac291a7843aeb8161",
+   "text": "bhānūdaye’pi pāpiṣṭho na lebhe cetanāṃ tadā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भानूदये पि पापिष्ठो न लेभे चेतनां तदा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-34-1",
+   "verse": "padma-purana-6-40-34",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-34-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.17,
+   "bytes": 34029,
+   "sha256": "7cb43a2527669cddec6e0f2125e8254250e8190b4770ca6ac95205430d02daa8",
+   "text": "lumpako gatasaṃjñastu saphalāyā dine tathā",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "लुम्पको गतसञ्जस्तु सफलायादिने तथा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-34-2",
+   "verse": "padma-purana-6-40-34",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-34-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.83,
+   "bytes": 39405,
+   "sha256": "d9f2cb5f747ea932f143055357a9aa840ad66f787b4ec8bb50adb479a2220859",
+   "text": "ravau madhyaṃgate caiva saṃjñāṃ lebhe sa lumpakaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.949,
+    "heard": "रवौ मध गते चैव सञ्ज्ञां लेभे स लुम्पकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-35-1",
+   "verse": "padma-purana-6-40-35",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-35-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.35,
+   "bytes": 35565,
+   "sha256": "db5c732686a7be4737632ef556d872066ac909db7d8b2f8760597132437a9221",
+   "text": "itastato vilokyātha vyathitaśca tadāsanāt",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इतस्ततो विलोक्याथ व्यथितश्च तदासनात्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-35-2",
+   "verse": "padma-purana-6-40-35",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-35-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.45,
+   "bytes": 36333,
+   "sha256": "5a00438ce28348f02d7d4470c254dba77d4a4675fb280b9f06791763697fed7c",
+   "text": "skhalatpadbhyāṃ pracalitaḥ khañjanniva muhurmuhuḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "स्खलत्पद्भ्यां प्रचलितः खञ्जन्निव मुहुर्मुहुः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-36-1",
+   "verse": "padma-purana-6-40-36",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-36-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.25,
+   "bytes": 34797,
+   "sha256": "3d06a45ed658fc7e51e0b64eff536854932591af65d6cdd48dc04db3567b021f",
+   "text": "vanamadhye gatastatra kṣutkṣāmaḥ pīḍito’bhavat",
+   "screen": {
+    "result": "pass",
+    "score": 0.975,
+    "heard": "वनमध्ये गतस्तत्र क्षुक्षामः पीडितो भवत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-36-2",
+   "verse": "padma-purana-6-40-36",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-36-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.41,
+   "bytes": 35949,
+   "sha256": "c1131b0105714ac36137e2406d5ae79faec10a1f55e066452db6a841dcd720e5",
+   "text": "na śaktirjīvaghāte tu lumpakasya durātmanaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "न शक्तिर्जीवघाते तु लुम्पकस्य दुरात्मनः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-37-1",
+   "verse": "padma-purana-6-40-37",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-37-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.29,
+   "bytes": 34989,
+   "sha256": "871a3fab5facc140aad8fec59f1dc4c0ef3b98557bb7c49b0ea61dd25b437055",
+   "text": "phalāni ca tadā rājannājahāra sa lumpakaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "फलानि च तदा राजन्नाजहारसलुम्पकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-37-2",
+   "verse": "padma-purana-6-40-37",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-37-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "f86fdab304d29718de79c8b7a92d6c45406db7ff067d088b15e133071333ddac",
+   "text": "yāvatsamāgatastatra tāvadastaṃ gato raviḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यावत् समागतस्तत्र तावदस्तं गतो रविः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-38-1",
+   "verse": "padma-purana-6-40-38",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-38-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.03,
+   "bytes": 32877,
+   "sha256": "fcf834eff75c19fc63f10e30af27392699723edc86761db37440427fc3538bde",
+   "text": "kiṃ bhaviṣyati tāteti sa vilāpaṃ cakāra ha",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "किं भविष्यति तातेति स विलापं चकारः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-38-2",
+   "verse": "padma-purana-6-40-38",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-38-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.15,
+   "bytes": 33837,
+   "sha256": "df7c091dad498288715d2a18b07999a4a8d09700c29482466eb29401d890f56f",
+   "text": "phalāni tatra bhūrīṇi vṛkṣamūle nyaveśayat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "फलानि तत्र भूरीणि वृक्षमूलेन्यवेशयत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-39-1",
+   "verse": "padma-purana-6-40-39",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-39-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "f4d8069df2ddaf59d209c819985849de33a42f84ab4244565ce24d96ca5b23e1",
+   "text": "ityuvāca phalairebhiḥ śrīpatistuṣyatāṃ hariḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इत्युवाचफलैरेभिः श्रीपतिस्तुष्यतां हरिः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-39-2",
+   "verse": "padma-purana-6-40-39",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-39-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "d2b136a4bced5238c9032caff1e9aebd3aa872f0632eed9605e6f7ebec1463bc",
+   "text": "ityuktvā lumpakaścaiva nidrāṃ lebhe na vai niśi",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इत्युक्त्वा लुम्पकश्चैव निद्रां लेभेन वै निशि",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-40-1",
+   "verse": "padma-purana-6-40-40",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-40-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.71,
+   "bytes": 38445,
+   "sha256": "4391c684e8e29d3d38d50f66dd29d58c8f0877609d7548d38a8431d77aaf698c",
+   "text": "rātrau jāgaraṇaṃ mene viṣṇustasya durātmanaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रात्रौ जागरणं मेेने विष्णुस्तस्य दुरात्मनः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-40-2",
+   "verse": "padma-purana-6-40-40",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-40-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "cb33dba01e165e2ffe3d0ecd4d8cfb80893d14cc1c1d7fff18e2e070e09b2595",
+   "text": "phalaistu pūjanaṃ mene saphalāyāstathānagha",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "फलैस्तु पूजनं मेने सफलायास्तथा नघ",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-41-1",
+   "verse": "padma-purana-6-40-41",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-41-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.55,
+   "bytes": 37101,
+   "sha256": "1c68eb76a28325d8664b4a7ddf5c46bf482d1ffaa48fa74f6ddfdef7f044250f",
+   "text": "akasmādvratamevaitatkṛtavānvai sa lumpakaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.974,
+    "heard": "अकस्माद् व्रतम वैतत्कृतवान् वै स लुम्पकः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-41-2",
+   "verse": "padma-purana-6-40-41",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-41-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.65,
+   "bytes": 37869,
+   "sha256": "7219bdfece6b39942c1a1a9042b035900dd72787694f483fa0fb034ea6f8f392",
+   "text": "tena puṇyaprabhāvena prāptaṃ rājyamakaṇṭakam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तेन पुण्यप्रभावेन प्राप्तं राज्यमकण्टकं",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-42-1",
+   "verse": "padma-purana-6-40-42",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-42-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.63,
+   "bytes": 37677,
+   "sha256": "13bfdd81378fa51df9ac1cbdb685283b8635b8e0e4a689354d3b43d3644e41ac",
+   "text": "sūryasyodayanaṃ yāvattāvadviṣṇurjagāma ha",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सूर्यस्योदयनं यावत् तावद् विष्णुर्जगामः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-42-2",
+   "verse": "padma-purana-6-40-42",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-42-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "94f2afa4d83a7f6ec7fa3dc1730c8f74c56daeb129d79180cf570af069457b77",
+   "text": "divi tatkālamutpannā vāguvācāśarīriṇī",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दिवितत्कालमुत्पन्ना वागुवाचाशरीरिणी",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-43-1",
+   "verse": "padma-purana-6-40-43",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-43-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.97,
+   "bytes": 40557,
+   "sha256": "60c8c9d7053b557ab187ab6c1a6956e2288d172330c99ac3f62ceb102f5150cc",
+   "text": "rājyaṃ prāpsyasi putratvaṃ saphalāyāḥ prasādataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "राज्यं प्राप्स्यसि पुत्रत्वं सफलायाः प्रसादतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-43-2",
+   "verse": "padma-purana-6-40-43",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-43-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.95,
+   "bytes": 32301,
+   "sha256": "e7c5341683e80f96d4a554860f37327a8006ed7a8d0740b4428735c44752d87a",
+   "text": "tathetyukte tu vacasi divyarūpadharo’bhavat",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तथेत्युक्ते तु वचसि दिव्यरूपधरो भवत्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-44-1",
+   "verse": "padma-purana-6-40-44",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-44-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.25,
+   "bytes": 34797,
+   "sha256": "1187aead8097bee28cee36766b5824201dbb6b0fe92d2cc19ee93bb67b53d4a6",
+   "text": "matirāsīttatastasya paramā vaiṣṇavī nṛpa",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मतिरासीत् ततस्तस्य परमा वैष्णवी नृप",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-44-2",
+   "verse": "padma-purana-6-40-44",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-44-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "6f5fb5a22078bad0696dc0c7b32325bd6ca8e690bc701f589d53f105b176b0a1",
+   "text": "divyābharaṇaśobhāḍhyo lebhe rājyamakaṇṭakam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दिव्याभरणशोभाढ्यो लेभे राज्यमकण्टकम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-45-1",
+   "verse": "padma-purana-6-40-45",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-45-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.57,
+   "bytes": 37293,
+   "sha256": "3aa1ec7121b23358fb8d352e0de15d07f3c2ae36f6294079c15d0aa1d0286316",
+   "text": "kṛtaṃ rājyaṃ tu tenaivaṃ varṣāṇi daśapañca ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कृतं राज्यं तु तेनैवं वर्षाणि दश पञ्च च",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-45-2",
+   "verse": "padma-purana-6-40-45",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-45-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.07,
+   "bytes": 41325,
+   "sha256": "67f7703a2cf1ad22a44ceff73abd8f72c54bb2109e4cad352c5ef445cb9198bb",
+   "text": "manodāstasya putrāstu dārāḥ kṛṣṇaprasādataḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मनोदास्तस्य पुत्रास्तुदाराः कृष्णप्रसादतः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-46-1",
+   "verse": "padma-purana-6-40-46",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-46-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.51,
+   "bytes": 36717,
+   "sha256": "c033e1e480505b0b1070c7364654dfab8e8440dc111465d8cea0ac2387c9978d",
+   "text": "āśu rājyaṃ parityajya putre caiva samarpya ca",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "आशुराज्यं परित्यज्य पुत्रे चैव समर्प्य च",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-46-2",
+   "verse": "padma-purana-6-40-46",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-46-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.53,
+   "bytes": 36909,
+   "sha256": "957c20dff2fd5fc11d73d00062f1912a259d2c85e7f2ffdd291f6f170d289f6e",
+   "text": "gataḥ kṛṣṇasya sāṃnidhyaṃ yatra gatvā na śocati",
+   "screen": {
+    "result": "pass",
+    "score": 0.975,
+    "heard": "गतः कृष्णस्य सान्निध्यं यत्र गत्वा न शोचति",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-47-1",
+   "verse": "padma-purana-6-40-47",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-47-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "80456dc2d2964bfd371058baa62ee259ad3f3e8a007a511cebc5565dfd60a770",
+   "text": "evaṃ yaḥ kurute rājansaphalāvratamuttamam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "एवं यः कुरुते राजन् सफलाव्रतमुत्तमम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-47-2",
+   "verse": "padma-purana-6-40-47",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-47-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.45,
+   "bytes": 36333,
+   "sha256": "193e68f4d28a97525e522e8195b910ba6aaf4094bf1d7c85077c84aeaffb8774",
+   "text": "ihaloke sukhaṃ prāpya mṛto mokṣamavāpnuyāt",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इह लोके सुखं प्राप्य मृतो मोक्षमवाप्नुयात्",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-48-1",
+   "verse": "padma-purana-6-40-48",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-48-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.81,
+   "bytes": 39213,
+   "sha256": "966044110e79b250061e7662875a726229b1e235b0ccb6db61b2a56e934cb532",
+   "text": "dhanyāste mānavā loke saphalāyāṃ ca ye ratāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "धन्यास्ते मानवा लोके सफलायां च ये रताः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-48-2",
+   "verse": "padma-purana-6-40-48",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-48-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "eb04f0ffceb8be63c959d6db11b6d31a731fc30471e66a94fd7ce2373a7610c4",
+   "text": "teṣāṃ ca saphalaṃ janma nātra kāryā vicāraṇā",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तेषां च सफलं जन्मनात्र कार्याविचारणा",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-49-1",
+   "verse": "padma-purana-6-40-49",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-49-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.13,
+   "bytes": 33837,
+   "sha256": "cc354670c62a74a72e92543010be0da26daa5ea46b814455240f7604b202efb7",
+   "text": "paṭhanācchravaṇāccaiva karaṇācca viśāṃpate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पठनाच्छ्रवणाच्चैव करणाच्च विशांपते",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-49-2",
+   "verse": "padma-purana-6-40-49",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-49-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.47,
+   "bytes": 36525,
+   "sha256": "f0d90f7a3bbc4b2ccc2c3f9ff2e0a929235ae2f424f89689eea5480a188c33ae",
+   "text": "rājasūyasya yajñasya phalamāpnoti mānavaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "राजसूयस्य यज्ञस्य फलमाप्नोति मानवः",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-p1-1",
+   "verse": "padma-purana-6-40-p1",
+   "line": 0,
+   "src": "audio/padma-purana-6-40-p1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.55,
+   "bytes": 61101,
+   "sha256": "3045323b3acf6b89c382696ffef160a45eed9490c9b06258a6118338d3d69f8f",
+   "text": "iti śrīpādme mahāpurāṇe pañcapañcāśatsāhasryāṃ saṃhitāyāmuttarakhaṇḍe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इति श्रीपाद्मे महापुराणे पञ्चपञ्चाशत्साहस्र्यां संहितायामुत्तरखण्डे",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-p1-2",
+   "verse": "padma-purana-6-40-p1",
+   "line": 1,
+   "src": "audio/padma-purana-6-40-p1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.85,
+   "bytes": 47469,
+   "sha256": "1ccf5e07650914cce5e34d2d6324abb4a2fa6804d55d598ee5f670ddea27608f",
+   "text": "umāpatināradasaṃvāde pauṣakṛṣṇāsaphalaikādaśīnāma",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "उमापति नारदसंवादे पौषकृष्णासफलैकादशी नाम",
+    "problems": []
+   }
+  },
+  {
+   "id": "padma-purana-6-40-p1-3",
+   "verse": "padma-purana-6-40-p1",
+   "line": 2,
+   "src": "audio/padma-purana-6-40-p1-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.09,
+   "bytes": 17517,
+   "sha256": "f9bd4ef54ce9c00af1f06fa9fa91b7fd2ebf71cd20833dc46e5611cc83d01dab",
+   "text": "catvāriṃśo’dhyāyaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चत्वारिंशो ध्यायः",
     "problems": []
    }
   },
@@ -13293,6 +17057,805 @@
    }
   },
   {
+   "id": "rudrashtakam-1-1",
+   "verse": "rudrashtakam-1",
+   "line": 0,
+   "src": "audio/rudrashtakam-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.55,
+   "bytes": 53037,
+   "sha256": "0fe8079e44854286c98b589e1dddf942e607269181ea2db1ae48665892e9296d",
+   "text": "namāmīśamīśāna nirvāṇarūpaṃ vibhuṃ vyāpakaṃ brahma vedasvarūpam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नमामीशमीशाननिर्वाणरूपं विभुं व्यापकं ब्रह्मवेदस्वरूपम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-1-2",
+   "verse": "rudrashtakam-1",
+   "line": 1,
+   "src": "audio/rudrashtakam-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.49,
+   "bytes": 52653,
+   "sha256": "212d71b886db1800c5c25a2e7f54ea723f0714128c9c2a5401966bf7e70da1ab",
+   "text": "nijaṃ nirguṇaṃ nirvikalpaṃ nirīhaṃ cidākāśamākāśavāsaṃ bhaje’ham",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "निजं निर्गुणं निर्विकल्पं निरीहं चिदाकाशमाकाशवासं भजेहं",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-2-1",
+   "verse": "rudrashtakam-2",
+   "line": 0,
+   "src": "audio/rudrashtakam-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.47,
+   "bytes": 52461,
+   "sha256": "b58c39cccbbf707d518dadaeb2195e7656e605bd8b28e85706510935cce4acac",
+   "text": "nirākāramoṅkāramūlaṃ turīyaṃ girājñānago’tītamīśaṃ girīśam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "निराकारमोङ्कारमूलं तुरीयं गिराज्ञानगोतीतमीशं गिरीशम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-2-2",
+   "verse": "rudrashtakam-2",
+   "line": 1,
+   "src": "audio/rudrashtakam-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.57,
+   "bytes": 53229,
+   "sha256": "077a12dcadf7242cff1a05f9cba8ce939837c000f16f3cc9f5248619c56aa1c9",
+   "text": "karālaṃ mahākālakālaṃ kṛpālaṃ guṇāgārasaṃsārapāraṃ nato’ham",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "करालं महाकालकालं कृपालं गुणागार संसार पारं नतो हम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-3-1",
+   "verse": "rudrashtakam-3",
+   "line": 0,
+   "src": "audio/rudrashtakam-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.41,
+   "bytes": 52077,
+   "sha256": "280f2f043d296f2bfff078aad4f108947b0f7feb21dc3424cb3fad1fb301593b",
+   "text": "tuṣārādrisaṅkāśagauraṃ gabhīraṃ manobhūtakoṭiprabhāśrīśarīram",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तुषाराद्रिसङ्काशगौरङ्गभीरं मनोभूतकोटिप्रभाश्रीशरीरम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-3-2",
+   "verse": "rudrashtakam-3",
+   "line": 1,
+   "src": "audio/rudrashtakam-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.63,
+   "bytes": 53805,
+   "sha256": "31bd526e6ac01a4fed9538b2421e1c247ef8e18b2523f472bad48a655de2d75a",
+   "text": "sphuranmaulikallolinīcārugaṅgā lasadbhālabālendu kaṇṭhe bhujaṅgā",
+   "screen": {
+    "result": "pass",
+    "score": 0.964,
+    "heard": "स्फुरन्मौलिकल् लोलिनीचारुगङ्गालसद्बालबालेन्दुकण्ठे भुजङ्ग",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-4-1",
+   "verse": "rudrashtakam-4",
+   "line": 0,
+   "src": "audio/rudrashtakam-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.51,
+   "bytes": 52845,
+   "sha256": "7004d80f44845ce824ca2d07ac97d8600a4a8a462b57b22f45116ea25b825e76",
+   "text": "calatkuṇḍalaṃ bhrūsunetraṃ viśālaṃ prasannānanaṃ nīlakaṇṭhaṃ dayālam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चलत्कुण्डलं भ्रूसुनेत्रं विशालं प्रसन्नाननं नीलकण्ठं दयालं",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-4-2",
+   "verse": "rudrashtakam-4",
+   "line": 1,
+   "src": "audio/rudrashtakam-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.47,
+   "bytes": 52461,
+   "sha256": "c75e280374024459d6220b80ccd79b4d335ed339b0db75260270db1ff6c7d845",
+   "text": "mṛgādhīśacarmāmbaraṃ muṇḍamālaṃ priyaṃ śaṅkaraṃ sarvanāthaṃ bhajāmi",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मृगाधीशचर्माम्बरं मुण्डमालं प्रियं शङ्करं सर्वनाथं भजामि",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-5-1",
+   "verse": "rudrashtakam-5",
+   "line": 0,
+   "src": "audio/rudrashtakam-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.33,
+   "bytes": 27309,
+   "sha256": "a508e0476cd910ca9d3460c68aa5fda33fd349b5ba6f46793996c8bf33989d4d",
+   "text": "pracaṇḍaṃ prakṛṣṭaṃ pragalbhaṃ pareśam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "प्रचण्डं प्रकृष्टं प्रगल्भं परेशं",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-5-2",
+   "verse": "rudrashtakam-5",
+   "line": 1,
+   "src": "audio/rudrashtakam-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.31,
+   "bytes": 27117,
+   "sha256": "21b36fbdd274c4128de9c09ae70bc8c725397c1f151713d16cbbe3232650c0a1",
+   "text": "akhaṇḍaṃ ajaṃ bhānukoṭiprakāśam",
+   "screen": {
+    "result": "pass",
+    "score": 0.963,
+    "heard": "अखण्डंमजं भानुकोटिप्रकाशं",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-5-3",
+   "verse": "rudrashtakam-5",
+   "line": 2,
+   "src": "audio/rudrashtakam-5-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.61,
+   "bytes": 53613,
+   "sha256": "b35c68ed8164f91f27cf7323932788f3b6aaa6fb12faa2ade63f59d8f8a2e7ec",
+   "text": "trayaḥśūlanirmūlanaṃ śūlapāṇiṃ bhaje’haṃ bhavānīpatiṃ bhāvagamyam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "त्रयः शूलनिर्मूलनं शूलपाणिं भजेहं भवानीपतिं भावगम्यम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-6-1",
+   "verse": "rudrashtakam-6",
+   "line": 0,
+   "src": "audio/rudrashtakam-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.37,
+   "bytes": 51693,
+   "sha256": "bd6fa2f034ec73cabde901f87ff0809b1569a92376ccd2b0350bf66062c10655",
+   "text": "kalātītakalyāṇakalpāntakārī sadā sajjanānandadātā purārī",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कलातीत कल्याणकल्पान्तकारी सदा सज्जनानन्ददाताापुरारी",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-6-2",
+   "verse": "rudrashtakam-6",
+   "line": 1,
+   "src": "audio/rudrashtakam-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.41,
+   "bytes": 52077,
+   "sha256": "d28e277d700a0eeffccc570b5a0ddfcf399b6cf060b53ad27c6dd2a02821d325",
+   "text": "cidānandasandohamohāpahārī prasīda prasīda prabho manmathārī",
+   "screen": {
+    "result": "pass",
+    "score": 0.963,
+    "heard": "चिदानन्द सन्दोह मोहापहारि प्रसीद प्रसीद प्रभो मन्मथारि",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-7-1",
+   "verse": "rudrashtakam-7",
+   "line": 0,
+   "src": "audio/rudrashtakam-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.59,
+   "bytes": 53421,
+   "sha256": "bfb74cf37b9f5a082f1ca31413f6d71750e56600372311ab924abc50c5adf194",
+   "text": "na yāvad umānāthapādāravindaṃ bhajantīha loke pare vā narāṇām",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "न यावद्ुमानाथ पादारविन्दं भजन्तीह लोके परेेवानराणाम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-7-2",
+   "verse": "rudrashtakam-7",
+   "line": 1,
+   "src": "audio/rudrashtakam-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.71,
+   "bytes": 54381,
+   "sha256": "4149716f7266f69050a934843ec9d810d95a1311b885d021e3e31976d1355583",
+   "text": "na tāvatsukhaṃ śāntisantāpanāśaṃ prasīda prabho sarvabhūtādhivāsam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "न तावत् सुखं शान्तिसन्तापनाशं प्रसीद प्रभो सर्वभूताधिवासम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-8-1",
+   "verse": "rudrashtakam-8",
+   "line": 0,
+   "src": "audio/rudrashtakam-8-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.45,
+   "bytes": 52269,
+   "sha256": "d85e9f37c32833c2254b80bcc06f84e32c2e339f4a81034c453bcaff2cd25ab5",
+   "text": "na jānāmi yogaṃ japaṃ naiva pūjāṃ nato’haṃ sadā sarvadā śambhu tubhyam",
+   "screen": {
+    "result": "pass",
+    "score": 0.964,
+    "heard": "न जानामि योगं जपन्नैव पूजान्नतो हं सदा सर्वदा शम्भुतुभ्यम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-8-2",
+   "verse": "rudrashtakam-8",
+   "line": 1,
+   "src": "audio/rudrashtakam-8-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.41,
+   "bytes": 52077,
+   "sha256": "0de0765cb67b71318620b983eab5f40db665c718676493a55038ee728a37950e",
+   "text": "jarājanmaduḥkhaughatātapyamānaṃ prabho pāhi āpannamāmīśa śambho",
+   "screen": {
+    "result": "pass",
+    "score": 0.981,
+    "heard": "जराजन्मधुः खौघतातप्यमानं प्रभो पाहि आपन्नमामीश शम्भो",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-9-1",
+   "verse": "rudrashtakam-9",
+   "line": 0,
+   "src": "audio/rudrashtakam-9-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.37,
+   "bytes": 35757,
+   "sha256": "6e4324a4d6b2571c6c7a861495f64ba30b59abb4d68cacd2a01c2dd5a13269bf",
+   "text": "rudrāṣṭakamidaṃ proktaṃ vipreṇa haratoṣaye",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "रुद्राष्टकमिदं प्रोक्तं विप्रेण हरतोषये",
+    "problems": []
+   }
+  },
+  {
+   "id": "rudrashtakam-9-2",
+   "verse": "rudrashtakam-9",
+   "line": 1,
+   "src": "audio/rudrashtakam-9-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.69,
+   "bytes": 38253,
+   "sha256": "e8c35cb5fcf7c7fff4cf70f41157bf67c5938f3ce4e6a1b62e3e0b87b0057f85",
+   "text": "ye paṭhanti narā bhaktyā teṣāṃ śambhuḥ prasīdati",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ये पठन्ति नरा भक्त्या तेषां शम्भुः प्रसीदति",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-1-1",
+   "verse": "shiva-panchakshara-1",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.47,
+   "bytes": 44397,
+   "sha256": "c534ab01f83ffd5dc35d4936bea0359a72d4b7193f4af13a41a928d8a354c3e9",
+   "text": "nāgendrahārāya trilocanāya bhasmāṅgarāgāya maheśvarāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-1-2",
+   "verse": "shiva-panchakshara-1",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.43,
+   "bytes": 44205,
+   "sha256": "100153ed83f04bd42ce6ba2df0be245247f4dfe2ad00939d05486855c6e8d5ff",
+   "text": "nityāya śuddhāya digambarāya tasmai nakārāya namaḥ śivāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-2-1",
+   "verse": "shiva-panchakshara-2",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.41,
+   "bytes": 27885,
+   "sha256": "9a80b4ab250eaf0cdd2af5a5e4b9f556fbcde65ef3d0a80cfc123d2f1e79bdb8",
+   "text": "mandākinīsalilacandanacarcitāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मन्दाकिनी सलिलचन्दनचर्चिताय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-2-2",
+   "verse": "shiva-panchakshara-2",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.41,
+   "bytes": 27885,
+   "sha256": "6e1e63784f0177772fbcb10bd869a664dbb2f7d181aa66b8dcba1cbe7aa40b6f",
+   "text": "nandīśvarapramathanāthamaheśvarāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नन्दीश्वरप्रमथनाथ महेश्वराय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-2-3",
+   "verse": "shiva-panchakshara-2",
+   "line": 2,
+   "src": "audio/shiva-panchakshara-2-3.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.41,
+   "bytes": 27885,
+   "sha256": "2ddc6120b709bba1a324474e723df0921a1ffbf5287247014910edf3254aaf11",
+   "text": "mandārapuṣpabahupuṣpasupūjitāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मन्दारपुष्पबहुपुष्पसुपूजिताय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-2-4",
+   "verse": "shiva-panchakshara-2",
+   "line": 3,
+   "src": "audio/shiva-panchakshara-2-4.mp3",
+   "voice": "vagdhenu",
+   "seconds": 2.66,
+   "bytes": 21933,
+   "sha256": "ca12c38830019c7b005479d10de32e2ac8456359e2c72a73bf8192a0daa1c350",
+   "text": "tasmai makārāya namaḥ śivāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तस्मै मकाराय नमः शिवाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-3-1",
+   "verse": "shiva-panchakshara-3",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.86,
+   "bytes": 47469,
+   "sha256": "b0ef483a5e1ae07cbd4029431f460e65f1c3c5f05117b8f4a08fee40a09d8559",
+   "text": "śivāya gaurīvadanābjavṛndasūryāya dakṣādhvaranāśakāya",
+   "screen": {
+    "result": "pass",
+    "score": 0.98,
+    "heard": "शिवाय गौरीवदनाब्जवृन्दसूर्याय दक्षाद्ध्वरनाशकाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-3-2",
+   "verse": "shiva-panchakshara-3",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.9,
+   "bytes": 47853,
+   "sha256": "70f1d46bde12240bac4d0f88535dfa327bc1774f3619bba901b40f95bdd77615",
+   "text": "śrīnīlakaṇṭhāya vṛṣadhvajāya tasmai śikārāya namaḥ śivāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीनीलकण्ठाय वृषध्वजाय तस्मै शिकाराय नमः शिवाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-4-1",
+   "verse": "shiva-panchakshara-4",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.78,
+   "bytes": 46893,
+   "sha256": "c4f0ce4e93dab44339c8cdb0ccd004e1e4f1f92c63700e7ea35eb85fef314a79",
+   "text": "vasiṣṭhakumbhodbhavagautamāryamunīndradevārcitaśekharāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वसिष्ठकुम्भोद्भवगौतमार्यमुुनीन्द्रदेवार्चितशेखराय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-4-2",
+   "verse": "shiva-panchakshara-4",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.78,
+   "bytes": 46893,
+   "sha256": "6bc0b7d91c2ca60156805cf125056ccc2be81bffed5be282070d65c700f01928",
+   "text": "candrārkavaiśvānaralocanāya tasmai vakārāya namaḥ śivāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "चन्द्रार्कवैश्वानरलोचनाय तस्मैवकाराय नमः शिवाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-5-1",
+   "verse": "shiva-panchakshara-5",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.75,
+   "bytes": 46701,
+   "sha256": "01eb45c0141dcdfeed202e7d9d72fa9822cb4f5131a251201d0fb10b517cd51e",
+   "text": "yakṣasvarūpāya jaṭādharāya pinākahastāya sanātanāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यक्षस्वरूपाय जटाधराय पिनाकहस्ताय सनातनाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-5-2",
+   "verse": "shiva-panchakshara-5",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 5.86,
+   "bytes": 47469,
+   "sha256": "5a8af7f7395c743448cb5a8f6c54303824094eedbe437415588fd20eb6364dcf",
+   "text": "divyāya devāya digambarāya tasmai yakārāya namaḥ śivāya",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "दिव्याय देवाय दिगम्बराय तस्मै यकाराय नमः शिवाय",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-6-1",
+   "verse": "shiva-panchakshara-6",
+   "line": 0,
+   "src": "audio/shiva-panchakshara-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "c1fcf90cf43f322942d9d5cf999135f92be70f9d3078b4435a74bd0e678de8f5",
+   "text": "pañcākṣaramidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "पञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसन्निधौ",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-panchakshara-6-2",
+   "verse": "shiva-panchakshara-6",
+   "line": 1,
+   "src": "audio/shiva-panchakshara-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.87,
+   "bytes": 31725,
+   "sha256": "6f8f2ae2756c917ae59fa9064e577969228588348df45af062af7f36a3429316",
+   "text": "śivalokamavāpnoti śivena saha modate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवलोकमवाप्नोति शिवेन सह मोदते",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-1-1",
+   "verse": "shiva-shadakshara-1",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-1-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.99,
+   "bytes": 40557,
+   "sha256": "cc228b0ec6f894b42d5b2225c182447c834688872bf9ae64396f6e277fb2b9bd",
+   "text": "oṅkāraṃ bindusaṃyuktaṃ nityaṃ dhyāyanti yoginaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.976,
+    "heard": "ओङ्कारं बिन्दुसम्युक्तं नित्यं ध्यायन्ति योगिनः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-1-2",
+   "verse": "shiva-shadakshara-1",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-1-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.59,
+   "bytes": 37485,
+   "sha256": "28d8fc65d340110246b7c99f22b026b8b1f44a69f6898acbe9d246c566123624",
+   "text": "kāmadaṃ mokṣadaṃ caiva oṅkārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कामदं मोक्षदं चैवओङ्काराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-2-1",
+   "verse": "shiva-shadakshara-2",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-2-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.21,
+   "bytes": 34413,
+   "sha256": "8d8461d78c2893491dcd38d4b0cdb57822e196d89ae1de26174410e69935d2e2",
+   "text": "namanti ṛṣayo devā namantyapsarasāṃ gaṇāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "नमन्ति ऋषयो देवा नमन्त्यप् सरसाङ्गणाः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-2-2",
+   "verse": "shiva-shadakshara-2",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-2-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.33,
+   "bytes": 35373,
+   "sha256": "9855b784bf30c36f01967108cd9e94b7422b1fd894eba1c4bbc263e8a315730f",
+   "text": "narā namanti deveśaṃ nakārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.971,
+    "heard": "नरा नमन्ति देवेशंन्नकाराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-3-1",
+   "verse": "shiva-shadakshara-3",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-3-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.87,
+   "bytes": 39597,
+   "sha256": "92ee5caa3b846555207f693a783d714ee0979bcdcc839cbe1d82b8aaf6b65d5b",
+   "text": "mahādevaṃ mahātmānaṃ mahādhyānaparāyaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "महादेवं महात्मानं महाध्यानपरायणम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-3-2",
+   "verse": "shiva-shadakshara-3",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-3-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.39,
+   "bytes": 35757,
+   "sha256": "3ebe1ec8716426ac9498dbc2a52d351dc38a272fb23367f54e2d2bca05bc91b4",
+   "text": "mahāpāpaharaṃ devaṃ makārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "महापापहरं देवं मकाराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-4-1",
+   "verse": "shiva-shadakshara-4",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-4-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.91,
+   "bytes": 39981,
+   "sha256": "4bbd39e0e935532fb5e5c3464875b7891d5d63213df47678bef9e53fdf892940",
+   "text": "śivaṃ śāntaṃ jagannāthaṃ lokānugrahakārakam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवं शान्तं जगन्नाथं लोकानुग्रहकारकम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-4-2",
+   "verse": "shiva-shadakshara-4",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.27,
+   "bytes": 34797,
+   "sha256": "0f744a08eca21443e7ac1c5c804fd2f75dc238bc1da5d812c6dbce15de6b0270",
+   "text": "śivamekapadaṃ nityaṃ śikārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवमेकपदं नित्यं शिकाराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-5-1",
+   "verse": "shiva-shadakshara-5",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-5-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.43,
+   "bytes": 36141,
+   "sha256": "fcbe538786399a03732d7cf863cb562b96c35407845fe1d90d06589bcd3b4a22",
+   "text": "vāhanaṃ vṛṣabho yasya vāsukiḥ kaṇṭhabhūṣaṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वाहनं वृषभो यस्य वासुकिः कण्ठभूषणम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-5-2",
+   "verse": "shiva-shadakshara-5",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-5-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.49,
+   "bytes": 36717,
+   "sha256": "00a0401c41862dfdab1a0c85783c6652a7502b2f11f97562c6b8ed9f7366c7a8",
+   "text": "vāme śaktidharaṃ devaṃ vakārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वामे शक्तिधरं देवं वकाराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-6-1",
+   "verse": "shiva-shadakshara-6",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-6-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.67,
+   "bytes": 38061,
+   "sha256": "c7c339ebc653af871997063d0af0f6633ef1c4d688ae03f77be05a737686a575",
+   "text": "yatra yatra sthito devaḥ sarvavyāpī maheśvaraḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "यत्र यत्र स्थितो देवः सर्वव्यापी महेश्वरः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-6-2",
+   "verse": "shiva-shadakshara-6",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-6-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.73,
+   "bytes": 38637,
+   "sha256": "18fd2b3e1397d2ad7b3218f8a204954cdf6f5b822381bf348c31b9203f4e6fed",
+   "text": "yo guruḥ sarvadevānāṃ yakārāya namo namaḥ",
+   "screen": {
+    "result": "pass",
+    "score": 0.972,
+    "heard": "यो गुरुः सर्वदेवानां व्यकाराय नमो नमः",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-7-1",
+   "verse": "shiva-shadakshara-7",
+   "line": 0,
+   "src": "audio/shiva-shadakshara-7-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 4.31,
+   "bytes": 35181,
+   "sha256": "c5c55ccfb78b25e7d78d9ee5ee111065c71096dee0ce0a97dddfd614b004584b",
+   "text": "ṣaḍakṣaramidaṃ stotraṃ yaḥ paṭhecchivasannidhau",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "षडक्षरमिदं स्तोत्रं यः पठेच्छिवसन्निधौ",
+    "problems": []
+   }
+  },
+  {
+   "id": "shiva-shadakshara-7-2",
+   "verse": "shiva-shadakshara-7",
+   "line": 1,
+   "src": "audio/shiva-shadakshara-7-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 3.87,
+   "bytes": 31725,
+   "sha256": "6f8f2ae2756c917ae59fa9064e577969228588348df45af062af7f36a3429316",
+   "text": "śivalokamavāpnoti śivena saha modate",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शिवलोकमवाप्नोति शिवेन सह मोदते",
+    "problems": []
+   }
+  },
+  {
    "id": "venkatesha-mangalashasanam-1-1",
    "verse": "venkatesha-mangalashasanam-1",
    "line": 0,
@@ -13939,6 +18502,23 @@
     "result": "pass",
     "score": 1.0,
     "heard": "सद्यो विकासि समुदित्वरसान्द्रराग सौरभ्यनिर्भर सरोरुह साम्यवार्ताम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-prapatti-4-2",
+   "verse": "venkatesha-prapatti-4",
+   "line": 1,
+   "src": "audio/venkatesha-prapatti-4-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.71,
+   "bytes": 54381,
+   "sha256": "c9ab60e92e4f3ca2b87635065844e8f1df7f7f35b6ba65b69fc3479ed8f7aae6",
+   "text": "samyakṣu sāhasapadeṣu vilekhayantau śrīveṅkaṭeśa caraṇau śaraṇaṃ prapadye",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "सम्यक्षु साहसपदेषु विलेखयन्तौ श्रीवेङ्कटेशचरणौ शरणं प्रपद्ये",
     "problems": []
    }
   },
@@ -15435,6 +20015,312 @@
     "result": "pass",
     "score": 1.0,
     "heard": "मर्त्या मनुष्यभुवने मतिमाश्रयन्ते श्रीवेङ्कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-21-1",
+   "verse": "venkatesha-suprabhatam-21",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-21-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.93,
+   "bytes": 56109,
+   "sha256": "703ec7678d44888e3ec99d21292cd2da44de3622b314589d080f96f217635214",
+   "text": "śrībhūmināyaka dayādiguṇāmṛtābdhe devādhideva jagadekaśaraṇyamūrte",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीभूमिनायकदयादिगुणामृताब्धे देवाधिदेव जगदेक शरण्यमूर्ते",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-21-2",
+   "verse": "venkatesha-suprabhatam-21",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-21-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.09,
+   "bytes": 57453,
+   "sha256": "e407521de3b5dc669f8c876b0f9b8e8cb677e35d416b4f2fd6e6c1e44af79e77",
+   "text": "śrīmannanantagaruḍādibhirarcitāṅghre śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीमन्ननन्तगरुडादिभिरर्चिताङ्घ्रे श्रीवेङ्कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-22-1",
+   "verse": "venkatesha-suprabhatam-22",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-22-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.61,
+   "bytes": 53613,
+   "sha256": "ab4d7775d68bb1ab79a82f3cb924a08872af60b45d92bbe0d476dc798d8a0ec5",
+   "text": "śrīpadmanābha puruṣottama vāsudeva vaikuṇṭha mādhava janārdana cakrapāṇe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीपद्मनाभ पुरुषोत्तम वासुदेव वैकुण्ठमाधव जनार्दनचक्रपाणे",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-22-2",
+   "verse": "venkatesha-suprabhatam-22",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-22-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.97,
+   "bytes": 56493,
+   "sha256": "b15b737478c6264241c836994d55c8f3629bd8e379b3d0810a825b03e166ac69",
+   "text": "śrīvatsacihna śaraṇāgatapārijāta śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 0.984,
+    "heard": "श्रीवत्सचिह्नशरणागतपारि जातः श्रीवेङ्कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-23-1",
+   "verse": "venkatesha-suprabhatam-23",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-23-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.93,
+   "bytes": 56109,
+   "sha256": "52a8a94e77a0e031d010ccb4ea195fb30a143b02df4c7bbf5216ff0cd45ac47a",
+   "text": "kandarpadarpaharasundaradivyamūrte kāntākucāmburuhakuḍmalaloladṛṣṭe",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कन्दर्पदर्पहरसुन्दरदििव्यमूर्ते कान्ताकुचांबुरुहकुड्मललोलदृष्टे",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-23-2",
+   "verse": "venkatesha-suprabhatam-23",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-23-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.01,
+   "bytes": 56877,
+   "sha256": "8ffaa369c9f4432e161a8b3b0d55908810adebf80abc98f7511bd26443799e62",
+   "text": "kalyāṇanirmalaguṇākara divyakīrte śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "कल्याणनिर्मलगुणाकरदिव्यकीर्ते श्रीवेङ्कटाचलपते तव सुुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-24-1",
+   "verse": "venkatesha-suprabhatam-24",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-24-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.87,
+   "bytes": 55725,
+   "sha256": "14bf53052572a2609f9c064ad6acc4e18c4c6be384bd60e11726f9b643c6f6c0",
+   "text": "mīnākṛte kamaṭha kola nṛsiṃha varṇin svāmin paraśvathatapodhana rāmacandra",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "मीनाकृते कमठकोलनृसिंहवर्णिन् स्वामिन् परश्वथतपो धनरामचन्द्र",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-24-2",
+   "verse": "venkatesha-suprabhatam-24",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-24-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.97,
+   "bytes": 56493,
+   "sha256": "af7e2678a94ab6623ce4908b5ff2e87bf5c9303f91e37d21b776ba4309f8fecf",
+   "text": "śeṣāṃśarāma yadunandana kalkirūpa śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "शेषांश राम यदुनन्दनकल्किरूप श्रीवेङ्कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-25-1",
+   "verse": "venkatesha-suprabhatam-25",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-25-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.87,
+   "bytes": 55725,
+   "sha256": "343a4a7514dcdb57b1ff018a712ff8082c58715ed0c5b61db038f03b84d758a0",
+   "text": "elālavaṅgaghanasārasugandhitīrthaṃ divyaṃ viyatsariti hemaghaṭeṣu pūrṇam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "एलालवङ्गघनसारसुगन्धिितीर्थं दिव्यं वियत्सरिति हेमघटेषु पूर्णम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-25-2",
+   "verse": "venkatesha-suprabhatam-25",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-25-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.07,
+   "bytes": 57261,
+   "sha256": "4f592c6e2c38e6712cde6f656ee516e0d4055f5f7e742609ffdd341874d6e3a8",
+   "text": "dhṛtvā’dya vaidikaśikhāmaṇayaḥ prahṛṣṭāḥ tiṣṭhanti veṅkaṭapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 0.985,
+    "heard": "धृत्वाद्यवैदिकशिखामण यः प्रहृष्टाःस्तिष्ठन्ति वेङ्कटपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-26-1",
+   "verse": "venkatesha-suprabhatam-26",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-26-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.73,
+   "bytes": 54573,
+   "sha256": "6c4e0034cabf6d3c66f46f0e5f23ba10bccb627dd155a6079420f6810d508aae",
+   "text": "bhāsvānudeti vikacāni saroruhāṇi saṃpūrayanti ninadaiḥ kakubho vihaṅgāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "भास्वानुदेति विकचानि सरोरुहाणि सम्पूरयन्ति निनदैः ककुभो विहङ्गाः",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-26-2",
+   "verse": "venkatesha-suprabhatam-26",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-26-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.99,
+   "bytes": 56685,
+   "sha256": "4bcf664a6ccd4016e0b22b293190e7002112f53030eec23339c1d6525c4bfc7d",
+   "text": "śrīvaiṣṇavāḥ satatamarthitamaṅgalāste dhāmāśrayanti tava veṅkaṭa suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "श्रीवैष्णवाः सततमर्थितमङ्गलास्ते धामा श्रयन्ति तव वेङ्कटसुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-27-1",
+   "verse": "venkatesha-suprabhatam-27",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-27-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.99,
+   "bytes": 56685,
+   "sha256": "e7528631b46b7601c05cbc5e8ea4a947378f75a0f82ad87f026c3880bd1e6a1c",
+   "text": "brahmādayaḥ suravarāḥ samaharṣayaste santaḥ sanandanamukhāstvatha yogivaryāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "ब्रह्मादयः सुरवराः समहर्षयस्ते सन्तः सनन्दनमुखास्त्वथ योगिवर्याः",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-27-2",
+   "verse": "venkatesha-suprabhatam-27",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-27-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.95,
+   "bytes": 56301,
+   "sha256": "164cf2c64312a24c48dc1faa76a55d1dd3f874e58b494bec3eaa53a78c256197",
+   "text": "dhāmāntike tava hi maṅgalavastuhastāḥ śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "धामान्तिके तव हि मङ्गलवस्तुहस्ताः श्रीवेङ्कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-28-1",
+   "verse": "venkatesha-suprabhatam-28",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-28-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.61,
+   "bytes": 53613,
+   "sha256": "74dcf626c9b2f89e1881a6ada96bd27a8f36327cd770e144047d5e4796cbb1d4",
+   "text": "lakṣmīnivāsa niravadyaguṇaikasindho saṃsārasāgarasamuttaraṇaikaseto",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "लक्ष्मीनिवासनिरवद्य गुणैकसिन्धो संसारसागरसमुत्तरणैकसेतो",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-28-2",
+   "verse": "venkatesha-suprabhatam-28",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-28-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.03,
+   "bytes": 57069,
+   "sha256": "3c669459903cf5029055b1e8935e90e461a85efd452f59b80ca31a08bf557575",
+   "text": "vedāntavedyanijavaibhava bhaktabhogya śrīveṅkaṭācalapate tava suprabhātam",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "वेदान्तवेद्यनिजवैभवभक्तभोग्य श्रीवेङ् कटाचलपते तव सुप्रभातम्",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-29-1",
+   "verse": "venkatesha-suprabhatam-29",
+   "line": 0,
+   "src": "audio/venkatesha-suprabhatam-29-1.mp3",
+   "voice": "vagdhenu",
+   "seconds": 6.95,
+   "bytes": 56301,
+   "sha256": "749d16489a6b9b8bcc6883eecde07bbb5f37442c7d2d7ec5f0a4a90ce4b69846",
+   "text": "itthaṃ vṛṣācalapateriha suprabhātaṃ ye mānavāḥ pratidinaṃ paṭhituṃ pravṛttāḥ",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "इत्थं वृषा चलपतेरिह सुप्रभातं ये मानवाः प्रतिदिनं पठितुं प्रवृत्ताः",
+    "problems": []
+   }
+  },
+  {
+   "id": "venkatesha-suprabhatam-29-2",
+   "verse": "venkatesha-suprabhatam-29",
+   "line": 1,
+   "src": "audio/venkatesha-suprabhatam-29-2.mp3",
+   "voice": "vagdhenu",
+   "seconds": 7.01,
+   "bytes": 56877,
+   "sha256": "ca463f685d955203e89140cb81f56594f676410f79f9230bc109c52ecd730b3a",
+   "text": "teṣāṃ prabhātasamaye smṛtiraṅgabhājāṃ prajñāṃ parārthasulabhāṃ paramāṃ prasūte",
+   "screen": {
+    "result": "pass",
+    "score": 1.0,
+    "heard": "तेषां प्रभातसमये स्मृतिरङ्गभाजां प्रज्ञां परार्थसुलभां परमां प्रसूते",
     "problems": []
    }
   },
