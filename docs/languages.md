@@ -31,7 +31,7 @@ node tools/labels.ts add hi done.tsv     # the English, a tab, the translation
 ## Adding a language
 
 1. Translate the list from `node tools/labels.ts todo bn`, and put it in with `add bn`. The app finds the new file by itself.
-2. Look at every screen at 320 pixels wide. The five menu entries must stay on one row.
+2. Look at every screen at 320 pixels wide. The menu entries must stay on one row.
 3. Add the language to the offer in `app/meanings/LanguageOffer.svelte`, to the test of letters in `tests/unit/labels.test.ts`, and to `docs/credits.md`.
 
 ## What stays in English
