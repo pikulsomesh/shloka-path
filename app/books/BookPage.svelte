@@ -8,7 +8,6 @@
   import { loadIndex } from './load'
   import { chapterName } from './names'
   import { placeIn } from './place'
-  import { headingOf } from './names'
   import type { BookIndex } from './types'
 
   let { book, opened }: { book: BookEntry; opened?: string } = $props()

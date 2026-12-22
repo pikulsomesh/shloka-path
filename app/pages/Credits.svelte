@@ -129,7 +129,6 @@
 
 <h2>This app</h2>
 <p>
-  The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0.
   The code is under the MIT licence. The text and word breaks are under CC BY-SA 4.0, except where this page names another licence.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path">Everything is on GitHub</a>.
 </p>
