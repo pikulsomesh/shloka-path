@@ -26,7 +26,7 @@ test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit
 })
 
 test('the pages of the Odia books have no accessibility faults and fit the screen', async ({ page }) => {
-  for (const path of ['lakshmi-purana', 'lakshmi-purana/1/1', 'odia-bhagabata', 'odia-bhagabata/1/1']) {
+  for (const path of ['lakshmi-purana', 'lakshmi-purana/1/1', 'odia-bhagabata', 'odia-bhagabata/1/1', 'salabega', 'salabega/1/9']) {
     await page.goto(`#/book/${path}`)
     await expect(page.getByText('Odia', { exact: true })).toBeVisible()
     await expect(page.getByText(/^Loading/)).toHaveCount(0)
