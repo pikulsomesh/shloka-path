@@ -56,6 +56,12 @@ A hyphen inside a word is kept as an "easy to say" break. The job adds breaks on
 - It works out how each word looked before it met the next one, such as `namaḥ` from `namo`.
 - **It does not divide compounds by meaning.** Those words are marked uncertain until someone divides them. A division copied from another text is marked "likely", never "sure".
 
+## Dividing the words by meaning
+
+This step needs someone who knows Sanskrit, or Claude, and can wait until after the text is live. For a few words, edit `parts`, `confidence` and `note` in `content/texts/<name>/`.
+
+For a whole chapter, write a short draft instead and let [draft-passage.ts](../tools/draft-passage.ts) build the file. The draft lists each line, then its words with their parts and a short meaning. The format is explained at the top of that tool, and [padma-purana-6-40.txt](../content/drafts/padma-purana-6-40.txt) is a full example. It refuses a division that does not join back into the printed line. The file it makes replaces the drafted one, so keep the same verse ids.
+
 ## Correcting a text
 
 Before the text is merged, edit your file in `texts/`. If you have already corrected the drafted files by hand, the job leaves them alone.
