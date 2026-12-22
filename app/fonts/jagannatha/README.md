@@ -10,6 +10,7 @@ The font says it is under the SIL Open Font License 1.1 ([OFL.txt](OFL.txt)). It
 - r and y after another consonant join: ତ୍ର୍ଯ, ସ୍ତ୍ର୍ଯ.
 - Where a visible ୍ remains, େ stands before the second letter, not the first.
 - A vowel sign on ଡ଼ or ଢ଼ stays there: ପଢ଼ିବେ. It used to jump to the letter before.
+- The signs ା ି ୀ ୁ are drawn plainly: ତି, ରା, କରନ୍ତୁ. The original joins them to some letters, as older print does.
 - ୱ is drawn as ଓ with the small mark below, instead of an old form.
 - Only Odia letters are kept, without hinting. The mark that limits embedding is taken off, because the licence has no such limit.
 

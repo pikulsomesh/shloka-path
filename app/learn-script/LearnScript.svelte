@@ -92,8 +92,6 @@
   li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }
   .title { font-weight: 600; }
   .shapes { font: 1.5rem/1.6 var(--script); word-spacing: 0.35em; }
-  /* The typeface joins some vowel signs to their letter in an older way (ତି, ରା). Whoever is learning sees the plain signs. */
-  :global([data-script='odia']:is(.shape, .shapes, summary)) { font-feature-settings: 'psts' 0; }
   .quiet { color: var(--muted); }
   .done { color: var(--accent); }
   .unreviewed { margin-right: 0.35rem; }

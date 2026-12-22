@@ -91,6 +91,19 @@ vowels = {name: add(f'low.{name}', [(name, 1, 0, -DROP)], 31) for name in map(u,
 wide = hmtx[u('ଓ')][0]
 add(u('ୱ'), [(u('ଓ'),), (d(128), 1, wide, 0)], wide)
 
+# Older print joins these signs to the letter, so that ତି is hard to tell from ତ. Somesh asked for plain signs. The hook of
+# ଖି, ଥି and ଧି stays, because it is how they are written today.
+for lookup in lookups:
+    for table in lookup.SubTable:
+        table = getattr(table, 'ExtSubTable', table)
+        if table.LookupType == 4:
+            for first, found in list(table.ligatures.items()):
+                kept = [one for one in found if one.Component not in [[u(sign)] for sign in 'ାିୀୁ'] or first == u('ଂ') or first in map(u, 'ଖଥଧ')]
+                if kept:
+                    table.ligatures[first] = kept
+                else:
+                    del table.ligatures[first]
+
 ligatures = {}
 for lookup in lookups:
     for table in lookup.SubTable:
