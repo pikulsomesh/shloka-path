@@ -44,13 +44,10 @@ def pages(names):
                 yield {'title': p['title'], 'rev': r['revid'], 'time': r['timestamp'], 'user': r.get('user'), 'text': r['slots']['main']['content']}
         time.sleep(1)
 log = {'rights': rights}
-exact = ['तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः १', 'तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः १०', 'तैत्तिरीयब्राह्मणम् (विस्वरपाठः)/काण्डः २/प्रपाठकः ०८', 'ऋग्वेदः सूक्तं ७.४१', 'ऋग्वेदः सूक्तं १०.१२५', 'ऋग्वेदः सूक्तं १०.१२७', 'शुक्लयजुर्वेदः/अध्यायः ३६']
-names = set(exact)
-for s in ['नारायणसूक्त', 'नारायण सूक्त', 'दुर्गासूक्त', 'दुर्गा सूक्त', 'मेधासूक्त', 'मेधा सूक्त', 'भाग्यसूक्त', 'भाग्य सूक्त', 'गणपत्यथर्वशीर्ष', 'गणपति अथर्वशीर्ष', 'गणेशाथर्वशीर्ष', 'मन्त्रपुष्प', 'शान्तिमन्त्र', 'महानारायणोपनिषद्']:
-    t = titles(s)
-    found = [p['title'] for p in ask(list='search', srsearch='intitle:"' + s + '"', srnamespace=0, srlimit=30)['query']['search']]
-    print(s, len(t), len(found)); names |= set(t[:40]) | {x for x in found if s in x}
+names = {'महानारायणोपनिषत्'}
+for s in ['महानारायणोपनिषत्', 'याज्ञिक्युपनिषत्', 'नारायणोपनिषत्']:
+    t = titles(s); print(s, len(t)); names |= set(t[:40])
 names = sorted(names); log['names'] = names
-with gzip.open('content/sources/books/vedic-2.jsonl.gz', 'wt', encoding='utf8') as f:
+with gzip.open('content/sources/books/vedic-3.jsonl.gz', 'wt', encoding='utf8') as f:
     for page in pages(names): f.write(json.dumps(page, ensure_ascii=False) + '\n')
-json.dump(log, open('content/sources/books/vedic-2-titles.json', 'w'), ensure_ascii=False, indent=0)
+json.dump(log, open('content/sources/books/vedic-3-titles.json', 'w'), ensure_ascii=False, indent=0)

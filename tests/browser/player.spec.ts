@@ -351,7 +351,7 @@ test('says so when the device has no voice for the chosen language', async ({ pa
     localStorage.setItem('shloka-path-settings', JSON.stringify({ meanings: 'or' }))
     Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [{ lang: 'en-US', default: true, localService: true }], cancel: () => {}, speak: () => {} } })
   })
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await openChoices(page)
   await expect(page.getByText('This device has no voice for ଓଡ଼ିଆ')).toBeVisible()
 })

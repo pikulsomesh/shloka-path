@@ -95,7 +95,7 @@ test('chanting that plays is paused, and its lock-screen buttons come back after
       own(action, handler)
     }
   })
-  await page.goto('./#/listen')
+  await page.goto('./#/listen/now')
   await page.getByRole('button', { name: 'Play', exact: true }).first().click()
   await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe('playing')
   const title = await page.evaluate(() => navigator.mediaSession.metadata?.title)

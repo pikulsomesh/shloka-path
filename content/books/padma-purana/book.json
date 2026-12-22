@@ -6,6 +6,7 @@
  "source": "Sanskrit Wikisource, where volunteers typed it, above all the user Puranastudy",
  "licence": "CC BY-SA 4.0",
  "edition": "The text as it stands on Sanskrit Wikisource, in seven parts with 693 chapters. Its pages were last changed between 2015 and 2025, and were read on 22 December 2026. They do not name the printed book they were typed from. Other versions of the Purāṇa have five or six parts, in another order, so a chapter number from another book may not match.",
+ "state": "The whole text is here in Sanskrit. The chapters on the 26 Ekādaśīs of the year, 38 to 63 of the Uttara Khaṇḍa, also have English meanings, written by Claude. The other chapters have none yet, and word breaks are only in chapter 40. No person has checked the text or the meanings yet.",
  "gaps": [
   "The end of 3 chapters is missing in the source: Pātāla Khaṇḍa 104, Uttara Khaṇḍa 135 and Kriyā Khaṇḍa 6.",
   "The text was compared with the number of verses in the source’s own table of contents. 503 of the 536 chapters that could be compared agree, and most of the others differ by a few verses or by a slip in the table.",
@@ -1630,11 +1631,13 @@
      "title": "Dvādaśīekādaśījāgaraṇamahimā"
     },
     {
-     "id": "38"
+     "id": "38",
+     "meanings": true
     },
     {
      "id": "39",
-     "title": "Mārgaśīrṣaśukla mokṣadā ekādaśī"
+     "title": "Mārgaśīrṣaśukla mokṣadā ekādaśī",
+     "meanings": true
     },
     {
      "id": "40",
@@ -1643,95 +1646,118 @@
     },
     {
      "id": "41",
-     "title": "Pauṣaśuklaputradaikādaśī"
+     "title": "Pauṣaśuklaputradaikādaśī",
+     "meanings": true
     },
     {
      "id": "42",
-     "title": "Māghakṛṣṇāṣaṭtilaikādaśī"
+     "title": "Māghakṛṣṇāṣaṭtilaikādaśī",
+     "meanings": true
     },
     {
      "id": "43",
-     "title": "Māghaśuklajayaikādaśīmāhātmyam"
+     "title": "Māghaśuklajayaikādaśīmāhātmyam",
+     "meanings": true
     },
     {
      "id": "44",
-     "title": "Phālgunakṛṣṇāvijayāmāhātmyam"
+     "title": "Phālgunakṛṣṇāvijayāmāhātmyam",
+     "meanings": true
     },
     {
      "id": "45",
-     "title": "Phālgunaśuklāmalakyekādaśī"
+     "title": "Phālgunaśuklāmalakyekādaśī",
+     "meanings": true
     },
     {
      "id": "46",
-     "title": "Caitrakṛṣṇaikādaśī pāpamocanī"
+     "title": "Caitrakṛṣṇaikādaśī pāpamocanī",
+     "meanings": true
     },
     {
      "id": "47",
-     "title": "Caitraśuklā kāmadā"
+     "title": "Caitraśuklā kāmadā",
+     "meanings": true
     },
     {
      "id": "48",
      "title": "Vaiśākhakṛṣṇavarūthinī ekādaśī",
-     "note": "The table of contents of the source counts 27 verses here, and the text has 25."
+     "note": "The table of contents of the source counts 27 verses here, and the text has 25.",
+     "meanings": true
     },
     {
      "id": "49",
-     "title": "Vaiśākhaśukle mohanyekādaśī"
+     "title": "Vaiśākhaśukle mohanyekādaśī",
+     "meanings": true
     },
     {
      "id": "50",
-     "title": "Jyeṣṭhakṛṣṇāparaikādaśī"
+     "title": "Jyeṣṭhakṛṣṇāparaikādaśī",
+     "meanings": true
     },
     {
      "id": "51",
-     "title": "Jyeṣṭhaśuklā nirjalaikādaśī"
+     "title": "Jyeṣṭhaśuklā nirjalaikādaśī",
+     "meanings": true
     },
     {
      "id": "52",
-     "title": "Āṣāḍhakṛṣṇayoginyekādaśīmāhātmyam"
+     "title": "Āṣāḍhakṛṣṇayoginyekādaśīmāhātmyam",
+     "meanings": true
     },
     {
      "id": "53",
-     "title": "Devaśayanyekādaśī"
+     "title": "Devaśayanyekādaśī",
+     "meanings": true
     },
     {
      "id": "54",
-     "title": "Śrāvaṇakṛṣṇaikādaśī"
+     "title": "Śrāvaṇakṛṣṇaikādaśī",
+     "meanings": true
     },
     {
      "id": "55",
-     "title": "Śrāvaṇaśuklāpavitrāropaṇī putradaikādaśī"
+     "title": "Śrāvaṇaśuklāpavitrāropaṇī putradaikādaśī",
+     "meanings": true
     },
     {
      "id": "56",
-     "title": "Bhādrapadakṛṣṇājaikādaśī"
+     "title": "Bhādrapadakṛṣṇājaikādaśī",
+     "meanings": true
     },
     {
      "id": "57",
-     "title": "Bhādrapadaśuklā padmaikādaśī"
+     "title": "Bhādrapadaśuklā padmaikādaśī",
+     "meanings": true
     },
     {
-     "id": "58"
+     "id": "58",
+     "meanings": true
     },
     {
      "id": "59",
-     "title": "Āśvinaśuklapāpāṅkuśaikādaśīmāhātmyam"
+     "title": "Āśvinaśuklapāpāṅkuśaikādaśīmāhātmyam",
+     "meanings": true
     },
     {
      "id": "60",
-     "title": "Kārtika kṛṣṇā ramaikādaśī"
+     "title": "Kārtika kṛṣṇā ramaikādaśī",
+     "meanings": true
     },
     {
      "id": "61",
-     "title": "Kārttike śuklaikādaśīmāhātmyam"
+     "title": "Kārttike śuklaikādaśīmāhātmyam",
+     "meanings": true
     },
     {
      "id": "62",
-     "title": "Puruṣottamamāsasya kṛṣṇā kamalā"
+     "title": "Puruṣottamamāsasya kṛṣṇā kamalā",
+     "meanings": true
     },
     {
      "id": "63",
-     "title": "Puruṣottamamāsasya śuklā kāmadā"
+     "title": "Puruṣottamamāsasya śuklā kāmadā",
+     "meanings": true
     },
     {
      "id": "64",
