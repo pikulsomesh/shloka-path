@@ -199,13 +199,13 @@ test('a list of my own mixes texts, keeps its order and plays to the end', async
   await expect(page.getByRole('combobox', { name: 'List', exact: true })).toHaveValue('ready-names')
 })
 
-test('learning by ear asks for each line twice, then the lines together, also in Drive mode', async ({ page }) => {
+test('learning by ear asks for each half line twice, then the lines together, also in Drive mode', async ({ page }) => {
   await page.goto('./#/listen/vsn-names-1')
   await openChoices(page)
   await page.getByRole('checkbox', { name: 'Learn by ear' }).check()
   await expect(page.getByText('Pause to repeat aloud')).toBeHidden()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
-  await expect(page.getByText('Your turn. Say it twice.')).toBeVisible({ timeout: 10_000 })
+  await expect(page.getByText('Your turn. Say the first half twice.')).toBeVisible({ timeout: 10_000 })
   await page.goto('./#/drive')
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText(/learning by ear/i)).toBeVisible()

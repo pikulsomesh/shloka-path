@@ -1,10 +1,10 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
-import { between, buildCatalog, describeRange, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { between, buildCatalog, describeRange, halfWord, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
 import { chanting } from '../../app/lib/chanting.svelte'
 import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, turnSeconds, wordAt, type Track } from '../../app/player/sound'
+import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, quietBefore, turnSeconds, turnText, wordAt, type Track } from '../../app/player/sound'
 
 const verse = (id: string, section = 'Names'): PlayerVerse => ({
   id,
@@ -93,6 +93,35 @@ describe('track layout', () => {
     ])
     expect(cues[1]!.end - cues[1]!.start).toBeCloseTo(2 * turnSeconds(5))
     expect(cues[6]!.end - cues[6]!.start).toBeGreaterThan(turnSeconds(9))
+  })
+
+  test('learning by ear takes a line in halves where it can', () => {
+    const cues = layOut([{ line: 0, seconds: 5, words: [0, 1, 2.6, 4], cut: { word: 2, at: 2.5 } }], 'ear')
+    const spoken = cues.filter((cue) => cue.kind !== 'gap')
+    expect(spoken.map((cue) => (cue.kind === 'line' ? cue.end - cue.start : turnText(cue)))).toEqual([
+      2.5, 'Your turn. Say the first half twice.', 2.5, 'Your turn. Say the second half twice.', 5, 'Your turn. Say it aloud.',
+    ])
+    const second = spoken[2]!
+    expect(second.from).toBe(2.5)
+    expect([0, 1.4, 1.6].map((time) => wordAt(second, second.start + time))).toEqual([2, 2, 3])
+    // Every other way of pausing sings the whole line.
+    expect(layOut([{ line: 0, seconds: 5, cut: { word: 2, at: 2.5 } }], 'half')[0]!.end).toBe(5)
+  })
+
+  test('halves a line only where a word begins', () => {
+    expect(halfWord('śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam', 8)).toBe(2)
+    expect(halfWord('anādinidhanaṃ viṣṇuṃ sarvalokamaheśvaram', 8)).toBe(2)
+    expect(halfWord('bhūtakṛdbhūtabhṛdbhāvo bhūtātmā bhūtabhāvanaḥ', 8)).toBe(1)
+    expect(halfWord('viśvaṃ viṣṇur', 8)).toBeUndefined() // too short to be two quarters
+    expect(halfWord('śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam', 16)).toBeUndefined() // one quarter of a longer metre
+    expect(halfWord('yasya smaraṇamātreṇajanma saṃsārabandhanāt', 8)).toBeUndefined() // the quarter ends inside a word
+  })
+
+  test('cuts at the quietest moment before a word', () => {
+    const samples = new Float32Array(24000).fill(0.5)
+    samples.fill(0, 10800, 11400) // silent from 0.45 to 0.475
+    expect(quietBefore(samples, 0.55)).toBeCloseTo(0.46, 2)
+    expect(quietBefore(samples, 0.9)).toBeCloseTo(0.9)
   })
 
   test('is never too short for lock-screen controls', () => {

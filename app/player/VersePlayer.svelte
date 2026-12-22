@@ -4,6 +4,7 @@
   import EarTick from './EarTick.svelte'
   import { repeatCounts, speeds } from './preferences'
   import { playerSession } from './session.svelte'
+  import { turnText } from './sound'
   import { recordedVerse } from './source'
 
   /** Plays one verse by id, for lessons and other pages. It never uses test tones. */
@@ -40,7 +41,7 @@
       bind:value={() => String(session.preferences.lesson.repeats), (value) => session.adjustLesson({ repeats: Number(value) })}
     />
     <EarTick pause={session.preferences.lesson.pause} onchange={(pause) => session.adjustLesson({ pause })} />
-    {#if mine && player.cue?.kind === 'turn'}<p role="status">Your turn. {player.cue.times === 2 ? 'Say it twice.' : 'Say it aloud.'}</p>{/if}
+    {#if mine && player.cue?.kind === 'turn'}<p role="status">{turnText(player.cue)}</p>{/if}
     {#if item.verse.audioReview !== 'approved'}
       <p>Unreviewed. A computer voice made this chanting, and no person has checked it yet.</p>
     {/if}
