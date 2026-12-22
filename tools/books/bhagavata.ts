@@ -4,7 +4,7 @@
 //
 // It prints what it left out or read differently, and how the text compares with the second copy on the same site,
 // which has seven of the twelve books.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { countSyllables, toDevanagari, toRoman } from '../../app/lib/sanskrit.ts'
 import type { BookInfo } from '../../content/books.types.ts'
@@ -46,6 +46,28 @@ const joinBroken = (line: string): string =>
     .replace(/(dr[aāiūe]) (?=(?:sya|syārthe|s|ka[mṃ]|kān|meṇa|jā|mataḥ|miti|mā|puṃ|haṇaṃ|vatkruddho)(?: |$)|stri|hādeva|jorāga|jaḥpra|mabhipra|pamani|ranādh|thavāji)/g, '$1')
     .replace(/(nidra) (?=yā(?: |$))/g, '$1')
     .replace(/(bhadra) (?=kāly|kālī)/g, '$1')
+
+/**
+ * Puts the meanings and word breaks of the old file into the new one, so that they outlive a new run of this program.
+ * Breaks stay only with a line that has not changed. Both are written by tools/books/study.ts and dcs-breaks.ts.
+ */
+export function keepStudy(chapter: string, old: string): string {
+  const breaks = new Map<string, string>()
+  const meanings = new Map<string, string>()
+  for (const block of old.split(/\n\s*\n/)) {
+    const rows = block.trim().split('\n')
+    for (const [r, row] of rows.entries()) {
+      if (row.startsWith('+ ')) breaks.set(rows[r - 1]!, row)
+      if (row.startsWith('= ')) meanings.set(rows[0]!, row)
+    }
+  }
+  const blocks = chapter.trim().split(/\n\s*\n/).map((block) => {
+    const rows = block.split('\n')
+    const meaning = /^\d/.test(rows[0]!) && meanings.get(rows[0]!)
+    return [...rows.flatMap((row) => [row, ...(breaks.has(row) ? [breaks.get(row)!] : [])]), ...(meaning ? [meaning] : [])].join('\n')
+  })
+  return `${blocks.join('\n\n')}\n`
+}
 
 const SPEAKER = /(uvāca|ovāca|ūcuḥ|ocuḥ|ūcatuḥ|ocatuḥ)$/
 const CLOSING = /^(iti|ityaṃ?) śr[īi] ?m ?ad ?bhāga/
@@ -189,6 +211,8 @@ const SMALL_GAPS: Record<string, string> = {
   '11/11': 'The source skips the number 13. We could not tell whether a verse is missing.',
 }
 
+const STATE = 'The whole Sanskrit text. Chapters marked “With meanings” have a meaning in English for every verse and word breaks for most lines. The others are still to come. No person has checked the text, the meanings or the breaks yet.'
+
 function bookInfo(): BookInfo {
   return {
     id: 'bhagavata',
@@ -199,10 +223,13 @@ function bookInfo(): BookInfo {
     source: 'Sanskrit Wikisource, where volunteers typed it. Saved in December 2026',
     licence: 'CC BY-SA 4.0',
     edition: 'All twelve books, with 335 chapters. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.',
+    breaks: 'Many of the breaks in Books 1 to 4 and 11 are from the Digital Corpus of Sanskrit. The others were made by an AI, and a program checked that the words join into the printed line. A line with a typing mistake has no breaks.',
+    state: STATE,
     gaps: [
       'Every chapter is here. The source has typing mistakes, and most of them have not been corrected.',
       'In many verses the source writes words apart that are recited joined, such as “yato’nvayāditarataḥ cārtheṣu”. A line can then have a syllable too many.',
       'Where two verses stood under one number, or a number was misprinted, a program put the numbers in order again.',
+      'The English meanings were made from the Sanskrit by an AI. No person has checked them.',
       'The short summaries that the website puts above some chapters are left out.',
     ],
     divisionName: 'Book',
@@ -256,7 +283,8 @@ if (process.argv[1]?.endsWith('bhagavata.ts')) {
       if (other && other.verses.at(-1)?.number !== verses.at(-1)?.number) console.log(`${key}: ends at ${verses.at(-1)?.number}, the second copy at ${other.verses.at(-1)?.number}`)
       if (closing) verses.push({ prose: true, lines: [closing] })
       mkdirSync(new URL(`${b + 1}/`, OUT), { recursive: true })
-      writeFileSync(new URL(`${key}.txt`, OUT), chapterText(verses))
+      const at = new URL(`${key}.txt`, OUT)
+      writeFileSync(at, keepStudy(chapterText(verses), existsSync(at) ? readFileSync(at, 'utf8') : ''))
     }
     console.log(`\n${b + 1}: ${count} verses, jumps ${jumps.length}: ${jumps.join(' ')}`)
   }

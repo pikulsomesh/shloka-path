@@ -74,7 +74,7 @@ function alsoTry(form: string): string[] {
 /** The rules in tools/sandhi.ts do not know every change, such as n before j, so a changed last sound can still be left. */
 const pausa = (word: string) => (/[dgḍcjñśl]$/.test(word) ? alone(word) : word)
 
-function readCorpus(folder: string): void {
+export function readCorpus(folder: string): void {
   for (const file of readdirSync(folder).filter((name) => name.endsWith('.conllu'))) {
     for (const block of readFileSync(path(folder, file), 'utf8').normalize('NFC').split(/\n(?=# text = )/)) {
       const rows = block.split('\n')
@@ -112,7 +112,7 @@ function mayStandIn(goal: string, parts: string[]): boolean {
 }
 
 /** The spellings of each word that join into the printed line, or nothing. */
-function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
+export function divide(printed: string, words: CorpusWord[]): string[][] | undefined {
   const goal = comparable(printed)
   // Each state is a stretch of the line that the words so far give. Its last sounds can still change.
   let states: { line: string; parts: string[][] }[] = [{ line: '', parts: [] }]
