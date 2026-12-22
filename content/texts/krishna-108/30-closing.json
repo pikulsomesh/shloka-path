@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 108 names of Kṛṣṇa",
   "verses": [
     {
       "id": "krishna-108-closing-1",
@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "kṛṣṇāya yādavendrāya jñānamudrāya yogine",
-          "easy": "kṛṣṇāya yāda-vendrāya jñāna-mudrāya yogine",
+          "easy": "kṛṣṇāya yādaven-drāya jñāna-mudrāya yogine",
           "words": [
             {
               "form": "kṛṣṇāya",
@@ -20,30 +20,35 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to Kṛṣṇa",
+              "confidence": "high"
             },
             {
               "form": "yādavendrāya",
               "parts": [
-                "yādavendrāya"
+                "yādava",
+                "indrāya"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "to the chief of the Yādavas",
+              "confidence": "high"
             },
             {
               "form": "jñānamudrāya",
               "parts": [
-                "jñānamudrāya"
+                "jñāna",
+                "mudrāya"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to him who shows the sign of knowledge",
+              "confidence": "high"
             },
             {
               "form": "yogine",
@@ -53,14 +58,14 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to the yogi",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "nāthāya rukmiṇīśāya namo vedāntavedine",
-          "easy": "nāthāya rukmi-ṇīśāya namo vedānta-vedine",
+          "easy": "nāthāya rukmiṇī-śāya namo vedānta-vedine",
           "words": [
             {
               "form": "nāthāya",
@@ -70,19 +75,23 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to the lord",
+              "confidence": "high"
             },
             {
               "form": "rukmiṇīśāya",
               "parts": [
-                "rukmiṇīśāya"
+                "rukmiṇī",
+                "īśāya"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ī + ī becomes ī"
+              ],
+              "meaning": "to the husband of Rukmiṇī",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -92,20 +101,21 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             },
             {
               "form": "vedāntavedine",
               "parts": [
-                "vedāntavedine"
+                "vedānta",
+                "vedine"
               ],
               "at": [
                 3
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to the knower of Vedānta",
+              "confidence": "high"
             }
           ]
         }
@@ -113,7 +123,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to Kṛṣṇa, chief of the Yādavas, who shows the sign of knowledge; to the yogi, the lord, the husband of Rukmiṇī, the knower of Vedānta.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

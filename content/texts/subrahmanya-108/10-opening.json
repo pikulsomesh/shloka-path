@@ -1,6 +1,6 @@
 {
   "section": "opening",
-  "title": "Opening",
+  "title": "Before the 108 names of Subrahmaṇya",
   "verses": [
     {
       "id": "subrahmanya-108-opening-1",
@@ -15,55 +15,65 @@
             {
               "form": "śaktihastam",
               "parts": [
-                "śaktihastam"
+                "śakti",
+                "hastam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "him who has a spear in his hand",
+              "confidence": "high"
             },
             {
               "form": "virūpākṣam",
               "parts": [
-                "virūpākṣam"
+                "virūpa",
+                "akṣam"
               ],
               "at": [
                 1
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of unusual eyes",
+              "confidence": "high"
             },
             {
               "form": "śikhivāham",
               "parts": [
-                "śikhivāham"
+                "śikhi",
+                "vāham"
               ],
               "at": [
                 2
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "riding a peacock",
+              "confidence": "high"
             },
             {
               "form": "ṣaḍānanam",
               "parts": [
-                "ṣaḍānanam"
+                "ṣaṭ",
+                "ānanam"
               ],
               "at": [
                 3
               ],
+              "inside": [
+                "ṭ before ā becomes ḍ"
+              ],
               "join": "m before ṣ becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "six-faced",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "dāruṇaṃ ripurogaghnaṃ bhāvaye kukkuṭadhvajam",
-          "easy": "dāruṇaṃ ripu-rogaghnaṃ bhāvaye kukku-ṭadhvajam",
+          "easy": "dāruṇaṃ ripu-rogaghnaṃ bhāvaye kukkuṭa-dhvajam",
           "words": [
             {
               "form": "dāruṇam",
@@ -73,20 +83,22 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fierce",
+              "confidence": "high"
             },
             {
               "form": "ripurogaghnam",
               "parts": [
-                "ripurogaghnam"
+                "ripu",
+                "roga",
+                "ghnam"
               ],
               "at": [
                 1
               ],
               "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "who ends enemies and illness",
+              "confidence": "high"
             },
             {
               "form": "bhāvaye",
@@ -97,19 +109,20 @@
                 2
               ],
               "join": "m before bh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I meditate on",
+              "confidence": "high"
             },
             {
               "form": "kukkuṭadhvajam",
               "parts": [
-                "kukkuṭadhvajam"
+                "kukkuṭa",
+                "dhvajam"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "whose banner shows a cock",
+              "confidence": "high"
             }
           ]
         }
@@ -117,7 +130,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I meditate on him who holds the spear, whose eyes are unusual, who rides a peacock and has six faces; fierce, ending enemies and illness, with a cock on his banner.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

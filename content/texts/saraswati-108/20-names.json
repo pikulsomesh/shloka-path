@@ -1,27 +1,27 @@
 {
   "section": "names",
-  "title": "The names",
+  "title": "The names of Sarasvatī",
   "verses": [
     {
       "id": "saraswati-108-names-1",
       "section": "names",
       "number": 1,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ sarasvatyai namaḥ",
           "easy": "oṃ sarasvatyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sarasvatyai",
@@ -31,9 +31,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess Sarasvatī, she who flows",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -43,8 +42,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -53,27 +52,27 @@
           "easy": "oṃ mahā-bhadrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābhadrāyai",
               "parts": [
-                "mahābhadrāyai"
+                "mahā",
+                "bhadrāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "greatly blessed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -83,8 +82,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -93,27 +92,27 @@
           "easy": "oṃ mahā-māyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāmāyāyai",
               "parts": [
-                "mahāmāyāyai"
+                "mahā",
+                "māyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "great power of illusion",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -123,8 +122,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -133,27 +132,27 @@
           "easy": "oṃ vara-pradāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "varapradāyai",
               "parts": [
-                "varapradāyai"
+                "vara",
+                "pradāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of boons",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -163,8 +162,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -173,27 +172,27 @@
           "easy": "oṃ śrīpradāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śrīpradāyai",
               "parts": [
-                "śrīpradāyai"
+                "śrī",
+                "pradāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of fortune",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -203,8 +202,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -213,27 +212,27 @@
           "easy": "oṃ padma-nilayāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "padmanilayāyai",
               "parts": [
-                "padmanilayāyai"
+                "padma",
+                "nilayāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who lives in the lotus",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -243,8 +242,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -252,40 +251,45 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: the goddess Sarasvatī, she who flows; greatly blessed one; great power of illusion; giver of boons; giver of fortune; she who lives in the lotus.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-2",
       "section": "names",
       "number": 2,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ padmākṣyai namaḥ",
           "easy": "oṃ padmākṣyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "padmākṣyai",
               "parts": [
-                "padmākṣyai"
+                "padma",
+                "akṣyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "lotus-eyed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -295,8 +299,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -305,27 +309,27 @@
           "easy": "oṃ padma-vaktrikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "padmavaktrikāyai",
               "parts": [
-                "padmavaktrikāyai"
+                "padma",
+                "vaktrikāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus-faced one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -335,8 +339,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -345,27 +349,30 @@
           "easy": "oṃ śivā-nujāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śivānujāyai",
               "parts": [
-                "śivānujāyai"
+                "śiva",
+                "anujāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "younger sister of Śiva",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -375,8 +382,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -385,27 +392,27 @@
           "easy": "oṃ pustaka-hastāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "pustakahastāyai",
               "parts": [
-                "pustakahastāyai"
+                "pustaka",
+                "hastāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who holds a book in her hand",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -415,8 +422,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -425,27 +432,27 @@
           "easy": "oṃ jñāna-mudrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "jñānamudrāyai",
               "parts": [
-                "jñānamudrāyai"
+                "jñāna",
+                "mudrāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before j becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who shows the sign of knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -455,8 +462,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -465,15 +472,15 @@
           "easy": "oṃ ramāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "ramāyai",
@@ -483,9 +490,8 @@
               "at": [
                 1
               ],
-              "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who gives delight",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -495,8 +501,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -504,40 +510,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: lotus-eyed one; lotus-faced one; younger sister of Śiva; she who holds a book in her hand; she who shows the sign of knowledge; she who gives delight.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-3",
       "section": "names",
       "number": 3,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ kāmarūpāyai namaḥ",
           "easy": "oṃ kāma-rūpāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "kāmarūpāyai",
               "parts": [
-                "kāmarūpāyai"
+                "kāma",
+                "rūpāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who takes any form she wishes",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -547,8 +555,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -557,27 +565,27 @@
           "easy": "oṃ mahā-vidyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāvidyāyai",
               "parts": [
-                "mahāvidyāyai"
+                "mahā",
+                "vidyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "great knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -587,37 +595,38 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ mahāpātakanāśinyai namaḥ",
-          "easy": "oṃ mahāpāta-kanāśinyai namaḥ",
+          "easy": "oṃ mahā-pātaka-nāśinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāpātakanāśinyai",
               "parts": [
-                "mahāpātakanāśinyai"
+                "mahā",
+                "pātaka",
+                "nāśinyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "destroyer of great sins",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -627,37 +636,40 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ mahāśrayāyai namaḥ",
-          "easy": "oṃ mahāśra-yāyai namaḥ",
+          "easy": "oṃ mahā-śrayāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāśrayāyai",
               "parts": [
-                "mahāśrayāyai"
+                "mahā",
+                "āśrayāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "great refuge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -667,8 +679,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -677,15 +689,15 @@
           "easy": "oṃ mālinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mālinyai",
@@ -695,9 +707,8 @@
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wears a garland",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -707,8 +718,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -717,27 +728,27 @@
           "easy": "oṃ mahā-bhogāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābhogāyai",
               "parts": [
-                "mahābhogāyai"
+                "mahā",
+                "bhogāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose joys are great",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -747,8 +758,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -756,40 +767,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who takes any form she wishes; great knowledge; destroyer of great sins; great refuge; she who wears a garland; she whose joys are great.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-4",
       "section": "names",
       "number": 4,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ mahābhujāyai namaḥ",
           "easy": "oṃ mahā-bhujāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābhujāyai",
               "parts": [
-                "mahābhujāyai"
+                "mahā",
+                "bhujāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "great-armed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -799,8 +812,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -809,27 +822,27 @@
           "easy": "oṃ mahā-bhāgāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābhāgāyai",
               "parts": [
-                "mahābhāgāyai"
+                "mahā",
+                "bhāgāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "most fortunate one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -839,8 +852,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -849,27 +862,30 @@
           "easy": "oṃ mahot-sāhāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahotsāhāyai",
               "parts": [
-                "mahotsāhāyai"
+                "mahā",
+                "utsāhāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + u becomes o"
+              ],
+              "meaning": "she of great energy",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -879,8 +895,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -889,27 +905,30 @@
           "easy": "oṃ divyāṅgāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "divyāṅgāyai",
               "parts": [
-                "divyāṅgāyai"
+                "divya",
+                "aṅgāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she whose limbs are divine",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -919,37 +938,37 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ suravanditāyai namaḥ",
-          "easy": "oṃ suravan-ditāyai namaḥ",
+          "easy": "oṃ sura-vanditāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "suravanditāyai",
               "parts": [
-                "suravanditāyai"
+                "sura",
+                "vanditāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whom the gods salute",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -959,8 +978,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -969,27 +988,27 @@
           "easy": "oṃ mahākālyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahākālyai",
               "parts": [
-                "mahākālyai"
+                "mahā",
+                "kālyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the great Kālī",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -999,8 +1018,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -1008,40 +1027,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: great-armed one; most fortunate one; she of great energy; she whose limbs are divine; she whom the gods salute; the great Kālī.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-5",
       "section": "names",
       "number": 5,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ mahāpāśāyai namaḥ",
           "easy": "oṃ mahā-pāśāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāpāśāyai",
               "parts": [
-                "mahāpāśāyai"
+                "mahā",
+                "pāśāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who holds the great noose",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1051,8 +1072,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1061,27 +1082,30 @@
           "easy": "oṃ mahā-kārāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahākārāyai",
               "parts": [
-                "mahākārāyai"
+                "mahā",
+                "ākārāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "she of great form",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1091,8 +1115,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1101,27 +1125,30 @@
           "easy": "oṃ mahāṅ-kuśāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāṅkuśāyai",
               "parts": [
-                "mahāṅkuśāyai"
+                "mahā",
+                "aṅkuśāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "she who holds the great goad",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1131,8 +1158,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1141,15 +1168,15 @@
           "easy": "oṃ sītāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sītāyai",
@@ -1159,9 +1186,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Sītā, the furrow",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1171,8 +1197,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1181,15 +1207,15 @@
           "easy": "oṃ vimalāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vimalāyai",
@@ -1199,9 +1225,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "stainless one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1211,8 +1236,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1221,15 +1246,15 @@
           "easy": "oṃ viśvāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "viśvāyai",
@@ -1239,9 +1264,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is the universe",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1251,8 +1275,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -1260,40 +1284,45 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who holds the great noose; she of great form; she who holds the great goad; Sītā, the furrow; stainless one; she who is the universe.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-6",
       "section": "names",
       "number": 6,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ vidyunmālāyai namaḥ",
           "easy": "oṃ vidyun-mālāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vidyunmālāyai",
               "parts": [
-                "vidyunmālāyai"
+                "vidyut",
+                "mālāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "t before m becomes n"
+              ],
+              "meaning": "she who wears a garland of lightning",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1303,8 +1332,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1313,15 +1342,15 @@
           "easy": "oṃ vaiṣṇavyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vaiṣṇavyai",
@@ -1331,9 +1360,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1343,8 +1371,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1353,15 +1381,15 @@
           "easy": "oṃ candrikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "candrikāyai",
@@ -1371,9 +1399,8 @@
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "moonlight",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1383,37 +1410,38 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ candralekhāvibhūṣitāyai namaḥ",
-          "easy": "oṃ candra-lekhāvi-bhūṣitāyai namaḥ",
+          "easy": "oṃ candra-lekhā-vibhū-ṣitāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "candralekhāvibhūṣitāyai",
               "parts": [
-                "candralekhāvibhūṣitāyai"
+                "candra",
+                "lekhā",
+                "vibhūṣitāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is adorned with the crescent moon",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1423,8 +1451,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1433,27 +1461,27 @@
           "easy": "oṃ mahā-phalāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāphalāyai",
               "parts": [
-                "mahāphalāyai"
+                "mahā",
+                "phalāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who gives great fruit",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1463,8 +1491,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1473,15 +1501,15 @@
           "easy": "oṃ sāvitryai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sāvitryai",
@@ -1491,9 +1519,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Sāvitrī, daughter of the sun",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1503,8 +1530,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -1512,28 +1539,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who wears a garland of lightning; the power of Viṣṇu; moonlight; she who is adorned with the crescent moon; she who gives great fruit; Sāvitrī, daughter of the sun.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-7",
       "section": "names",
       "number": 7,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ surasāyai namaḥ",
           "easy": "oṃ surasāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "surasāyai",
@@ -1543,9 +1572,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "sweet one, full of good flavour",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1555,8 +1583,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1565,15 +1593,15 @@
           "easy": "oṃ devyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "devyai",
@@ -1583,9 +1611,8 @@
               "at": [
                 1
               ],
-              "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1595,37 +1622,41 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ divyālaṅkārabhūṣitāyai namaḥ",
-          "easy": "oṃ divyālaṅ-kārabhū-ṣitāyai namaḥ",
+          "easy": "oṃ divyā-laṅkāra-bhūṣitāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "divyālaṅkārabhūṣitāyai",
               "parts": [
-                "divyālaṅkārabhūṣitāyai"
+                "divya",
+                "alaṅkāra",
+                "bhūṣitāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she who wears divine ornaments",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1635,8 +1666,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1645,27 +1676,30 @@
           "easy": "oṃ vāgdevyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vāgdevyai",
               "parts": [
-                "vāgdevyai"
+                "vāk",
+                "devyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "k before d becomes g"
+              ],
+              "meaning": "goddess of speech",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1675,8 +1709,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1685,15 +1719,15 @@
           "easy": "oṃ vasudhāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vasudhāyai",
@@ -1703,9 +1737,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the earth, giver of wealth",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1715,8 +1748,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1725,15 +1758,15 @@
           "easy": "oṃ tīvrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "tīvrāyai",
@@ -1743,9 +1776,8 @@
               "at": [
                 1
               ],
-              "join": "m before t becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "intense one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1755,8 +1787,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -1764,40 +1796,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: sweet one, full of good flavour; the goddess; she who wears divine ornaments; goddess of speech; the earth, giver of wealth; intense one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-8",
       "section": "names",
       "number": 8,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ mahābhadrāyai namaḥ",
           "easy": "oṃ mahā-bhadrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābhadrāyai",
               "parts": [
-                "mahābhadrāyai"
+                "mahā",
+                "bhadrāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "greatly blessed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1807,8 +1841,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1817,27 +1851,27 @@
           "easy": "oṃ mahā-balāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahābalāyai",
               "parts": [
-                "mahābalāyai"
+                "mahā",
+                "balāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of great strength",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1847,8 +1881,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1857,27 +1891,27 @@
           "easy": "oṃ bhogadāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "bhogadāyai",
               "parts": [
-                "bhogadāyai"
+                "bhoga",
+                "dāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before bh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of enjoyment",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1887,8 +1921,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1897,15 +1931,15 @@
           "easy": "oṃ bhāratyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "bhāratyai",
@@ -1915,9 +1949,8 @@
               "at": [
                 1
               ],
-              "join": "m before bh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Bhāratī, goddess of speech",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1927,8 +1960,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1937,15 +1970,15 @@
           "easy": "oṃ bhāmāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "bhāmāyai",
@@ -1955,9 +1988,8 @@
               "at": [
                 1
               ],
-              "join": "m before bh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "radiant one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -1967,8 +1999,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -1977,15 +2009,15 @@
           "easy": "oṃ gomatyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "gomatyai",
@@ -1995,9 +2027,8 @@
               "at": [
                 1
               ],
-              "join": "m before g becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Gomatī, rich in cows or in rays",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2007,8 +2038,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -2016,28 +2047,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: greatly blessed one; she of great strength; giver of enjoyment; Bhāratī, goddess of speech; radiant one; Gomatī, rich in cows or in rays.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-9",
       "section": "names",
       "number": 9,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ jaṭilāyai namaḥ",
           "easy": "oṃ jaṭilāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "jaṭilāyai",
@@ -2047,9 +2080,8 @@
               "at": [
                 1
               ],
-              "join": "m before j becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who has matted hair",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2059,8 +2091,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2069,27 +2101,28 @@
           "easy": "oṃ vindhyā-vāsāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vindhyāvāsāyai",
               "parts": [
-                "vindhyāvāsāyai"
+                "vindhyā",
+                "vāsāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who lives in the Vindhya hills",
+              "confidence": "high",
+              "note": "The page has a long ā. The usual name of the hills is Vindhya."
             },
             {
               "form": "namaḥ",
@@ -2099,8 +2132,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2109,15 +2142,15 @@
           "easy": "oṃ caṇḍikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "caṇḍikāyai",
@@ -2127,9 +2160,8 @@
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fierce one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2139,8 +2171,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2149,15 +2181,15 @@
           "easy": "oṃ subhadrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "subhadrāyai",
@@ -2167,9 +2199,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "most auspicious one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2179,37 +2210,37 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ surapūjitāyai namaḥ",
-          "easy": "oṃ surapū-jitāyai namaḥ",
+          "easy": "oṃ sura-pūjitāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "surapūjitāyai",
               "parts": [
-                "surapūjitāyai"
+                "sura",
+                "pūjitāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whom the gods worship",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2219,8 +2250,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2229,15 +2260,15 @@
           "easy": "oṃ vinidrāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vinidrāyai",
@@ -2247,9 +2278,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "ever awake one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2259,8 +2289,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -2268,28 +2298,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who has matted hair; she who lives in the Vindhya hills; fierce one; most auspicious one; she whom the gods worship; ever awake one.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-10",
       "section": "names",
       "number": 10,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ vaiṣṇavyai namaḥ",
           "easy": "oṃ vaiṣṇavyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vaiṣṇavyai",
@@ -2299,9 +2331,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2311,8 +2342,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2321,15 +2352,15 @@
           "easy": "oṃ brāhmyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "brāhmyai",
@@ -2339,9 +2370,8 @@
               "at": [
                 1
               ],
-              "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Brahmā",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2351,37 +2381,42 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ brahmajñānaikasādhanāyai namaḥ",
-          "easy": "oṃ brahmajñā-naikasā-dhanāyai namaḥ",
+          "easy": "oṃ brahma-jñānaika-sādhanāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "brahmajñānaikasādhanāyai",
               "parts": [
-                "brahmajñānaikasādhanāyai"
+                "brahma",
+                "jñāna",
+                "eka",
+                "sādhanāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "the one means to the knowledge of Brahman",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2391,8 +2426,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2401,15 +2436,15 @@
           "easy": "oṃ saudāminyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "saudāminyai",
@@ -2419,9 +2454,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is like lightning",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2431,8 +2465,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2441,27 +2475,27 @@
           "easy": "oṃ sudhā-mūrtaye namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sudhāmūrtaye",
               "parts": [
-                "sudhāmūrtaye"
+                "sudhā",
+                "mūrtaye"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose form is nectar",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2471,8 +2505,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2481,27 +2515,27 @@
           "easy": "oṃ suvīṇāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "suvīṇāyai",
               "parts": [
-                "suvīṇāyai"
+                "su",
+                "vīṇāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who has a beautiful vīṇā",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2511,8 +2545,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -2520,40 +2554,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: the power of Viṣṇu; the power of Brahmā; the one means to the knowledge of Brahman; she who is like lightning; she whose form is nectar; she who has a beautiful vīṇā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-11",
       "section": "names",
       "number": 11,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ suvāsinyai namaḥ",
           "easy": "oṃ suvāsinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "suvāsinyai",
               "parts": [
-                "suvāsinyai"
+                "su",
+                "vāsinyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is well dressed",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2563,8 +2599,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2573,27 +2609,27 @@
           "easy": "oṃ vidyā-rūpāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vidyārūpāyai",
               "parts": [
-                "vidyārūpāyai"
+                "vidyā",
+                "rūpāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose form is knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2603,8 +2639,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2613,27 +2649,27 @@
           "easy": "oṃ brahma-jāyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "brahmajāyāyai",
               "parts": [
-                "brahmajāyāyai"
+                "brahma",
+                "jāyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "wife of Brahmā",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2643,8 +2679,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2653,15 +2689,15 @@
           "easy": "oṃ viśālāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "viśālāyai",
@@ -2671,9 +2707,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "vast one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2683,8 +2718,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2693,27 +2728,27 @@
           "easy": "oṃ padma-locanāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "padmalocanāyai",
               "parts": [
-                "padmalocanāyai"
+                "padma",
+                "locanāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus-eyed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2723,8 +2758,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2733,27 +2768,31 @@
           "easy": "oṃ śumbhāsura-pramathinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śumbhāsurapramathinyai",
               "parts": [
-                "śumbhāsurapramathinyai"
+                "śumbha",
+                "asura",
+                "pramathinyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "crusher of the demon Śumbha",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2763,8 +2802,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -2772,40 +2811,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who is well dressed; she whose form is knowledge; wife of Brahmā; vast one; lotus-eyed one; crusher of the demon Śumbha.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-12",
       "section": "names",
       "number": 12,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ dhūmralocanamardinyai namaḥ",
           "easy": "oṃ dhūmra-locana-mardinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "dhūmralocanamardinyai",
               "parts": [
-                "dhūmralocanamardinyai"
+                "dhūmralocana",
+                "mardinyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before dh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "slayer of Dhūmralocana",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2815,8 +2856,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2825,27 +2866,30 @@
           "easy": "oṃ sarvāt-mikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sarvātmikāyai",
               "parts": [
-                "sarvātmikāyai"
+                "sarva",
+                "ātmikāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the self of all",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2855,8 +2899,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2865,27 +2909,27 @@
           "easy": "oṃ trayīmūrtyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "trayīmūrtyai",
               "parts": [
-                "trayīmūrtyai"
+                "trayī",
+                "mūrtyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before t becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose form is the three Vedas",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2895,8 +2939,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2905,27 +2949,27 @@
           "easy": "oṃ śubhadāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śubhadāyai",
               "parts": [
-                "śubhadāyai"
+                "śubha",
+                "dāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of good",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2935,8 +2979,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2945,27 +2989,27 @@
           "easy": "oṃ śāstra-rūpiṇyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śāstrarūpiṇyai",
               "parts": [
-                "śāstrarūpiṇyai"
+                "śāstra",
+                "rūpiṇyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose form is the scriptures",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -2975,8 +3019,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -2985,27 +3029,28 @@
           "easy": "oṃ sarva-deva-stutāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sarvadevastutāyai",
               "parts": [
-                "sarvadevastutāyai"
+                "sarva",
+                "deva",
+                "stutāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whom all the gods praise",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3015,8 +3060,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -3024,28 +3069,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: slayer of Dhūmralocana; the self of all; she whose form is the three Vedas; giver of good; she whose form is the scriptures; she whom all the gods praise.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-13",
       "section": "names",
       "number": 13,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ saumyāyai namaḥ",
           "easy": "oṃ saumyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "saumyāyai",
@@ -3055,9 +3102,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "gentle one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3067,37 +3113,41 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ surāsuranamaskṛtāyai namaḥ",
-          "easy": "oṃ surāsu-ranamas-kṛtāyai namaḥ",
+          "easy": "oṃ surāsura-nama-skṛtāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "surāsuranamaskṛtāyai",
               "parts": [
-                "surāsuranamaskṛtāyai"
+                "sura",
+                "asura",
+                "namaskṛtāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she to whom gods and demons bow",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3107,37 +3157,37 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ raktabījanihantryai namaḥ",
-          "easy": "oṃ raktabī-janihantryai namaḥ",
+          "easy": "oṃ raktabīja-nihantryai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "raktabījanihantryai",
               "parts": [
-                "raktabījanihantryai"
+                "raktabīja",
+                "nihantryai"
               ],
               "at": [
                 1
               ],
-              "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "slayer of Raktabīja",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3147,8 +3197,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3157,15 +3207,15 @@
           "easy": "oṃ cāmuṇḍāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "cāmuṇḍāyai",
@@ -3175,9 +3225,8 @@
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Cāmuṇḍā, slayer of Caṇḍa and Muṇḍa",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3187,8 +3236,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3197,27 +3246,31 @@
           "easy": "oṃ muṇḍakām-bikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "muṇḍakāmbikāyai",
               "parts": [
-                "muṇḍakāmbikāyai"
+                "muṇḍaka",
+                "ambikāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "Muṇḍakāmbikā, the Mother",
+              "confidence": "medium",
+              "note": "The sense is uncertain. Ambikā is the Mother. Muṇḍaka is the name of an Upaniṣad, and also means shaven."
             },
             {
               "form": "namaḥ",
@@ -3227,8 +3280,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3237,15 +3290,15 @@
           "easy": "oṃ kālarātryai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "kālarātryai",
@@ -3255,9 +3308,8 @@
               "at": [
                 1
               ],
-              "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the night of time",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3267,8 +3319,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -3276,28 +3328,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: gentle one; she to whom gods and demons bow; slayer of Raktabīja; Cāmuṇḍā, slayer of Caṇḍa and Muṇḍa; Muṇḍakāmbikā, the Mother; the night of time.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-14",
       "section": "names",
       "number": 14,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ praharaṇāyai namaḥ",
           "easy": "oṃ prahara-ṇāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "praharaṇāyai",
@@ -3307,9 +3361,9 @@
               "at": [
                 1
               ],
-              "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is the weapon",
+              "confidence": "medium",
+              "note": "Praharaṇa is a weapon or a blow. How it became a name here is uncertain."
             },
             {
               "form": "namaḥ",
@@ -3319,8 +3373,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3329,27 +3383,30 @@
           "easy": "oṃ kalā-dhārāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "kalādhārāyai",
               "parts": [
-                "kalādhārāyai"
+                "kalā",
+                "ādhārāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "support of the arts",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3359,8 +3416,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3369,15 +3426,15 @@
           "easy": "oṃ nirañ-janāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "nirañjanāyai",
@@ -3387,9 +3444,8 @@
               "at": [
                 1
               ],
-              "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "spotless one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3399,8 +3455,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3409,15 +3465,15 @@
           "easy": "oṃ varā-rohāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "varārohāyai",
@@ -3427,9 +3483,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of beautiful form",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3439,8 +3494,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3449,27 +3504,30 @@
           "easy": "oṃ vāgdevyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vāgdevyai",
               "parts": [
-                "vāgdevyai"
+                "vāk",
+                "devyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "k before d becomes g"
+              ],
+              "meaning": "goddess of speech",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3479,8 +3537,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3489,15 +3547,15 @@
           "easy": "oṃ vārāhyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vārāhyai",
@@ -3507,9 +3565,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Varāha",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3519,8 +3576,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -3528,40 +3585,45 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who is the weapon; support of the arts; spotless one; she of beautiful form; goddess of speech; the power of Varāha.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-15",
       "section": "names",
       "number": 15,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ vārijāsanāyai namaḥ",
           "easy": "oṃ vārijā-sanāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vārijāsanāyai",
               "parts": [
-                "vārijāsanāyai"
+                "vārija",
+                "āsanāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "she who sits on a lotus",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3571,8 +3633,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3581,27 +3643,30 @@
           "easy": "oṃ citrām-barāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "citrāmbarāyai",
               "parts": [
-                "citrāmbarāyai"
+                "citra",
+                "ambarāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she whose robes are many-coloured",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3611,8 +3676,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3621,27 +3686,27 @@
           "easy": "oṃ citra-gandhāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "citragandhāyai",
               "parts": [
-                "citragandhāyai"
+                "citra",
+                "gandhāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose perfumes are wonderful",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3651,37 +3716,38 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ citramālyavibhūṣitāyai namaḥ",
-          "easy": "oṃ citramāl-yavibhū-ṣitāyai namaḥ",
+          "easy": "oṃ citra-mālya-vibhū-ṣitāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "citramālyavibhūṣitāyai",
               "parts": [
-                "citramālyavibhūṣitāyai"
+                "citra",
+                "mālya",
+                "vibhūṣitāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is adorned with many-coloured garlands",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3691,8 +3757,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3701,15 +3767,15 @@
           "easy": "oṃ kāntāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "kāntāyai",
@@ -3719,9 +3785,8 @@
               "at": [
                 1
               ],
-              "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lovely one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3731,8 +3796,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3741,27 +3806,27 @@
           "easy": "oṃ kāma-pradāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "kāmapradāyai",
               "parts": [
-                "kāmapradāyai"
+                "kāma",
+                "pradāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who grants wishes",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3771,8 +3836,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -3780,28 +3845,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who sits on a lotus; she whose robes are many-coloured; she whose perfumes are wonderful; she who is adorned with many-coloured garlands; lovely one; she who grants wishes.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-16",
       "section": "names",
       "number": 16,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ vandyāyai namaḥ",
           "easy": "oṃ vandyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vandyāyai",
@@ -3811,9 +3878,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is worthy of salutation",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3823,8 +3889,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3833,27 +3899,28 @@
           "easy": "oṃ rūpa-saubhāgya-dāyinyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "rūpasaubhāgyadāyinyai",
               "parts": [
-                "rūpasaubhāgyadāyinyai"
+                "rūpa",
+                "saubhāgya",
+                "dāyinyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of beauty and good fortune",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3863,8 +3930,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3873,27 +3940,30 @@
           "easy": "oṃ śvetā-nanāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "śvetānanāyai",
               "parts": [
-                "śvetānanāyai"
+                "śveta",
+                "ānanāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "white-faced one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3903,8 +3973,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3913,27 +3983,28 @@
           "easy": "oṃ rakta-madhyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "raktamadhyāyai",
               "parts": [
-                "raktamadhyāyai"
+                "rakta",
+                "madhyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose waist is red",
+              "confidence": "medium",
+              "note": "It can also mean that her waist is lovely."
             },
             {
               "form": "namaḥ",
@@ -3943,8 +4014,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -3953,27 +4024,27 @@
           "easy": "oṃ dvibhujāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "dvibhujāyai",
               "parts": [
-                "dvibhujāyai"
+                "dvi",
+                "bhujāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "two-armed one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -3983,37 +4054,37 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ surapūjitāyai namaḥ",
-          "easy": "oṃ surapū-jitāyai namaḥ",
+          "easy": "oṃ sura-pūjitāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "surapūjitāyai",
               "parts": [
-                "surapūjitāyai"
+                "sura",
+                "pūjitāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whom the gods worship",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4023,8 +4094,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -4032,28 +4103,30 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: she who is worthy of salutation; giver of beauty and good fortune; white-faced one; she whose waist is red; two-armed one; she whom the gods worship.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-17",
       "section": "names",
       "number": 17,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ nirañjanāyai namaḥ",
           "easy": "oṃ nirañ-janāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "nirañjanāyai",
@@ -4063,9 +4136,8 @@
               "at": [
                 1
               ],
-              "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "spotless one",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4075,8 +4147,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4085,27 +4157,28 @@
           "easy": "oṃ nīla-jaṅghāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "nīlajaṅghāyai",
               "parts": [
-                "nīlajaṅghāyai"
+                "nīla",
+                "jaṅghāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose legs are blue",
+              "confidence": "medium",
+              "note": "The sense is uncertain. Names of the great Kālī seem to be mixed in here."
             },
             {
               "form": "namaḥ",
@@ -4115,37 +4188,39 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ caturvargaphalapradāyai namaḥ",
-          "easy": "oṃ caturvarga-phala-pradāyai namaḥ",
+          "easy": "oṃ catur-varga-phala-pradāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "caturvargaphalapradāyai",
               "parts": [
-                "caturvargaphalapradāyai"
+                "catur",
+                "varga",
+                "phala",
+                "pradāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of the four aims of life",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4155,37 +4230,38 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ caturānanasāmrājyai namaḥ",
-          "easy": "oṃ caturāna-nasāmrājyai namaḥ",
+          "easy": "oṃ caturā-nana-sāmrājyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "caturānanasāmrājyai",
               "parts": [
-                "caturānanasāmrājyai"
+                "caturānana",
+                "sāmrājyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is the sovereign power of four-faced Brahmā",
+              "confidence": "medium",
+              "note": "The form is uncertain. The page prints sāmrājyai, from sāmrājī. Another reading would be sāmrājyāyai."
             },
             {
               "form": "namaḥ",
@@ -4195,37 +4271,42 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ brahmaviṣṇuśivātmikāyai namaḥ",
-          "easy": "oṃ brahma-viṣṇuśi-vātmikāyai namaḥ",
+          "easy": "oṃ brahma-viṣṇu-śivāt-mikāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "brahmaviṣṇuśivātmikāyai",
               "parts": [
-                "brahmaviṣṇuśivātmikāyai"
+                "brahma",
+                "viṣṇu",
+                "śiva",
+                "ātmikāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the self of Brahmā, Viṣṇu and Śiva",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4235,8 +4316,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4245,27 +4326,30 @@
           "easy": "oṃ haṃsā-sanāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "haṃsāsanāyai",
               "parts": [
-                "haṃsāsanāyai"
+                "haṃsa",
+                "āsanāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "she who sits on a swan",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4275,8 +4359,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -4284,40 +4368,42 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: spotless one; she whose legs are blue; giver of the four aims of life; she who is the sovereign power of four-faced Brahmā; the self of Brahmā, Viṣṇu and Śiva; she who sits on a swan.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "saraswati-108-names-18",
       "section": "names",
       "number": 18,
-      "metre": "prose",
+      "metre": "names",
       "lines": [
         {
           "printed": "oṃ mahāvidyāyai namaḥ",
           "easy": "oṃ mahā-vidyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāvidyāyai",
               "parts": [
-                "mahāvidyāyai"
+                "mahā",
+                "vidyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "great knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4327,8 +4413,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4337,27 +4423,27 @@
           "easy": "oṃ mantra-vidyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mantravidyāyai",
               "parts": [
-                "mantravidyāyai"
+                "mantra",
+                "vidyāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "knowledge of the mantras",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4367,8 +4453,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4377,15 +4463,15 @@
           "easy": "oṃ sarasvatyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "sarasvatyai",
@@ -4395,9 +4481,8 @@
               "at": [
                 1
               ],
-              "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess Sarasvatī, she who flows",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4407,37 +4492,37 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "oṃ mahāsarasvatyai namaḥ",
-          "easy": "oṃ mahāsa-rasvatyai namaḥ",
+          "easy": "oṃ mahā-sarasvatyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "mahāsarasvatyai",
               "parts": [
-                "mahāsarasvatyai"
+                "mahā",
+                "sarasvatyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the great Sarasvatī",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4447,8 +4532,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4457,15 +4542,15 @@
           "easy": "oṃ vidyāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "vidyāyai",
@@ -4475,9 +4560,8 @@
               "at": [
                 1
               ],
-              "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4487,8 +4571,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         },
@@ -4497,27 +4581,31 @@
           "easy": "oṃ jñānaika-tatparāyai namaḥ",
           "words": [
             {
-              "form": "om",
+              "form": "oṃ",
               "parts": [
-                "om"
+                "oṃ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sacred syllable",
+              "confidence": "high"
             },
             {
               "form": "jñānaikatatparāyai",
               "parts": [
-                "jñānaikatatparāyai"
+                "jñāna",
+                "eka",
+                "tatparāyai"
               ],
               "at": [
                 1
               ],
-              "join": "m before j becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + e becomes ai"
+              ],
+              "meaning": "she who is wholly given to knowledge",
+              "confidence": "high"
             },
             {
               "form": "namaḥ",
@@ -4527,8 +4615,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a bow",
+              "confidence": "high"
             }
           ]
         }
@@ -4536,7 +4624,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "A bow to: great knowledge; knowledge of the mantras; the goddess Sarasvatī, she who flows; the great Sarasvatī; knowledge; she who is wholly given to knowledge.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

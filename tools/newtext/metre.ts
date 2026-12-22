@@ -341,11 +341,17 @@ function fitMatrasamaka(lines: Line[]): Metre | null {
   return { id: 'matrasamaka', name: 'mātrāsamaka (16 mātrās a quarter)', perLine: lines[0]!.syllables.length, issues: [], confidence: 'medium' }
 }
 
-/** Puṣpitāgrā: each half verse has a quarter of 12 syllables and then one of 13. Only an exact fit counts. */
-function fitPushpitagra(lines: Line[]): Metre | null {
-  const half = variant('', '', 'n n r y').pattern + variant('', '', 'n j j r g').pattern
-  const fits = lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!)))
-  return fits ? { id: 'pushpitagra', name: 'puṣpitāgrā', perLine: half.length, issues: [], confidence: 'high' } : null
+/** Metres whose two quarters in a half verse differ by a syllable: 12 and 13 for puṣpitāgrā, 11 and 12 for aparavaktra. */
+const UNEVEN = [
+  { id: 'pushpitagra', name: 'puṣpitāgrā', half: variant('', '', 'n n r y').pattern + variant('', '', 'n j j r g').pattern },
+  { id: 'aparavaktra', name: 'aparavaktra', half: variant('', '', 'n n r l g').pattern + variant('', '', 'n j j r').pattern },
+]
+
+/** Only an exact fit counts. */
+function fitUneven(lines: Line[]): Metre | null {
+  const found = UNEVEN.find(({ half }) =>
+    lines.every(({ syllables }) => syllables.length === half.length && ![...weigh(syllables)].some((weight, i) => differs(weight, half[i]!))))
+  return found ? { id: found.id, name: found.name, perLine: found.half.length, issues: [], confidence: 'high' } : null
 }
 
 /** Halves a line that holds twice as many syllables as the shortest one, because some verses print two quarters together where a word runs on. */
@@ -360,7 +366,7 @@ export function identifyMetre(padasOrLines: string[]): Metre | null {
   const printed = padasOrLines.map((text, index) => ({ index, syllables: parse(text) })).filter((l) => l.syllables.length)
   const lines = evenLines(printed)
   if (!lines.length) return null
-  const exact = fitPushpitagra(lines)
+  const exact = fitUneven(lines)
   if (exact) return exact
   const arya = printed.length === padasOrLines.length ? fitArya(padasOrLines) : null
   const fits = [1, 2, 4].flatMap((padas) => [fitShloka(lines, padas), ...FAMILIES.map((f) => fitFamily(lines, f, padas))])

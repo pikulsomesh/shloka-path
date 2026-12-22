@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 108 names of Sūrya",
   "verses": [
     {
       "id": "surya-108-closing-1",
@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "etad vai kīrtanīyasya sūryasyāmitatejasaḥ",
-          "easy": "etad vai kīrta-nīyasya sūryasyāmi-tatejasaḥ",
+          "easy": "etad vai kīrta-nīyasya sūryasyā-mita-tejasaḥ",
           "words": [
             {
               "form": "etat",
@@ -20,8 +20,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "this",
+              "confidence": "high"
             },
             {
               "form": "vai",
@@ -32,8 +32,8 @@
                 1
               ],
               "join": "t before v becomes d",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "indeed",
+              "confidence": "high"
             },
             {
               "form": "kīrtanīyasya",
@@ -43,19 +43,32 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of him who should be sung",
+              "confidence": "high"
             },
             {
-              "form": "sūryasyāmitatejasaḥ",
+              "form": "sūryasya",
               "parts": [
-                "sūryasyāmitatejasaḥ"
+                "sūryasya"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of the sun",
+              "confidence": "high"
+            },
+            {
+              "form": "amitatejasaḥ",
+              "parts": [
+                "amita",
+                "tejasaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "of boundless brilliance",
+              "confidence": "high"
             }
           ]
         },
@@ -71,19 +84,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of names",
+              "confidence": "high"
             },
             {
               "form": "aṣṭaśatam",
               "parts": [
-                "aṣṭaśatam"
+                "aṣṭa",
+                "śatam"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "hundred and eight",
+              "confidence": "high"
             },
             {
               "form": "puṇyam",
@@ -94,32 +108,48 @@
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "holy",
+              "confidence": "high"
             },
             {
-              "form": "śakreṇoktam",
+              "form": "śakreṇa",
               "parts": [
-                "śakreṇoktam"
+                "śakreṇa"
               ],
               "at": [
                 3
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "by Indra",
+              "confidence": "high"
+            },
+            {
+              "form": "uktam",
+              "parts": [
+                "uktam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + u becomes o",
+              "meaning": "was told",
+              "confidence": "high"
             },
             {
               "form": "mahātmanā",
               "parts": [
-                "mahātmanā"
+                "mahā",
+                "ātmanā"
               ],
               "at": [
                 4
               ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
               "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "by the great soul",
+              "confidence": "high"
             }
           ]
         }
@@ -127,7 +157,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "These are the holy hundred and eight names of the sun, who should be sung and whose brilliance has no bounds. Indra, the great soul, told them.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "surya-108-closing-2",
@@ -136,19 +168,23 @@
       "metre": "aparavaktra",
       "lines": [
         {
-          "printed": "suragaṇapitṛyakṣasevitaṃ hy asuraniśācarasiddhavanditam",
-          "easy": "suragaṇa-pitṛyak-ṣasevitaṃ hy asura-niśāca-rasiddha-vanditam",
+          "printed": "suragaṇapitṛyakṣasevitaṃ hyasuraniśācarasiddhavanditam",
+          "easy": "sura-gaṇa-pitṛ-yakṣa-sevitaṃ hyasura-niśācara-siddha-vanditam",
           "words": [
             {
               "form": "suragaṇapitṛyakṣasevitam",
               "parts": [
-                "suragaṇapitṛyakṣasevitam"
+                "sura",
+                "gaṇa",
+                "pitṛ",
+                "yakṣa",
+                "sevitam"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "served by gods, ancestors and Yakṣas",
+              "confidence": "high"
             },
             {
               "form": "hi",
@@ -159,37 +195,43 @@
                 1
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "indeed",
+              "confidence": "high"
             },
             {
               "form": "asuraniśācarasiddhavanditam",
               "parts": [
-                "asuraniśācarasiddhavanditam"
+                "asura",
+                "niśācara",
+                "siddha",
+                "vanditam"
               ],
               "at": [
-                2
+                1
               ],
               "join": "i + a becomes ya",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "saluted by demons, night-wanderers and Siddhas",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "varakanakahutāśanaprabhaṃ tvam api manasy abhidhehi bhāskaram",
-          "easy": "vara-kanaka-hutāśa-naprabhaṃ tvam api manasy abhidhehi bhāskaram",
+          "easy": "vara-kanaka-hutāśana-prabhaṃ tvam api manasy abhidhehi bhāskaram",
           "words": [
             {
               "form": "varakanakahutāśanaprabham",
               "parts": [
-                "varakanakahutāśanaprabham"
+                "vara",
+                "kanaka",
+                "hutāśana",
+                "prabham"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "bright as fine gold and fire",
+              "confidence": "high"
             },
             {
               "form": "tvam",
@@ -200,8 +242,8 @@
                 1
               ],
               "join": "m before t becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "you",
+              "confidence": "high"
             },
             {
               "form": "api",
@@ -211,8 +253,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "too",
+              "confidence": "high"
             },
             {
               "form": "manasi",
@@ -222,8 +264,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "in the mind",
+              "confidence": "high"
             },
             {
               "form": "abhidhehi",
@@ -234,8 +276,8 @@
                 4
               ],
               "join": "i + a becomes ya",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "place",
+              "confidence": "high"
             },
             {
               "form": "bhāskaram",
@@ -245,8 +287,8 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the maker of light",
+              "confidence": "high"
             }
           ]
         }
@@ -254,7 +296,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Gods, ancestors and Yakṣas serve him; demons, night-wanderers and Siddhas salute him. He is bright as fine gold and fire. Place this sun, the maker of light, in your mind too.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

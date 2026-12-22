@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 100 names of Viṣṇu",
   "verses": [
     {
       "id": "vishnu-100-closing-1",
@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "vyāsena kathitaṃ pūrvaṃ sarvapāpapraṇāśanam",
-          "easy": "vyāsena kathitaṃ pūrvaṃ sarva-pāpapra-ṇāśanam",
+          "easy": "vyāsena kathitaṃ pūrvaṃ sarva-pāpa-praṇāśanam",
           "words": [
             {
               "form": "vyāsena",
@@ -20,8 +20,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "by Vyāsa",
+              "confidence": "high"
             },
             {
               "form": "kathitam",
@@ -31,8 +31,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "told",
+              "confidence": "high"
             },
             {
               "form": "pūrvam",
@@ -43,20 +43,22 @@
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "long ago",
+              "confidence": "high"
             },
             {
               "form": "sarvapāpapraṇāśanam",
               "parts": [
-                "sarvapāpapraṇāśanam"
+                "sarva",
+                "pāpa",
+                "praṇāśanam"
               ],
               "at": [
                 3
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "ending all wrongs",
+              "confidence": "high"
             }
           ]
         },
@@ -72,8 +74,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "paṭhet",
@@ -83,19 +85,19 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "recites",
+              "confidence": "high"
             },
             {
-              "form": "prātar",
+              "form": "prātaḥ",
               "parts": [
-                "prātar"
+                "prātaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "in the morning",
+              "confidence": "high"
             },
             {
               "form": "utthāya",
@@ -105,19 +107,20 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "join": "ḥ before u becomes r",
+              "meaning": "having risen",
+              "confidence": "high"
             },
             {
-              "form": "sa",
+              "form": "saḥ",
               "parts": [
-                "sa"
+                "saḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he",
+              "confidence": "high"
             },
             {
               "form": "bhavet",
@@ -127,8 +130,9 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "becomes",
+              "confidence": "high"
             },
             {
               "form": "vaiṣṇavaḥ",
@@ -139,8 +143,8 @@
                 6
               ],
               "join": "t before v becomes d",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "devoted to Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "naraḥ",
@@ -151,8 +155,8 @@
                 7
               ],
               "join": "aḥ before n becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "person",
+              "confidence": "high"
             }
           ]
         }
@@ -160,7 +164,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Vyāsa told it long ago, and it ends all wrongs. Whoever recites it after rising in the morning becomes a devotee of Viṣṇu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

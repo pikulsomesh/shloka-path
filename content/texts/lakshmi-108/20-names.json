@@ -1,6 +1,6 @@
 {
   "section": "names",
-  "title": "The names",
+  "title": "The names of Lakṣmī",
   "verses": [
     {
       "id": "lakshmi-108-names-1",
@@ -10,7 +10,7 @@
       "lines": [
         {
           "printed": "prakṛtiṃ vikṛtiṃ vidyāṃ sarvabhūtahitapradām",
-          "easy": "prakṛtiṃ vikṛtiṃ vidyāṃ sarva-bhūta-hitapradām",
+          "easy": "prakṛtiṃ vikṛtiṃ vidyāṃ sarva-bhūta-hita-pradām",
           "words": [
             {
               "form": "prakṛtim",
@@ -20,8 +20,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "nature",
+              "confidence": "high"
             },
             {
               "form": "vikṛtim",
@@ -32,8 +32,8 @@
                 1
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "nature in its many changes",
+              "confidence": "high"
             },
             {
               "form": "vidyām",
@@ -44,20 +44,23 @@
                 2
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "knowledge",
+              "confidence": "high"
             },
             {
               "form": "sarvabhūtahitapradām",
               "parts": [
-                "sarvabhūtahitapradām"
+                "sarva",
+                "bhūta",
+                "hita",
+                "pradām"
               ],
               "at": [
                 3
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who gives what is good for all beings",
+              "confidence": "high"
             }
           ]
         },
@@ -73,8 +76,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "faith",
+              "confidence": "high"
             },
             {
               "form": "vibhūtim",
@@ -85,8 +88,8 @@
                 1
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "splendour",
+              "confidence": "high"
             },
             {
               "form": "surabhim",
@@ -97,8 +100,8 @@
                 2
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the fragrant, the cow of plenty",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -109,19 +112,23 @@
                 3
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "paramātmikām",
               "parts": [
-                "paramātmikām"
+                "parama",
+                "ātmikām"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the highest self",
+              "confidence": "high"
             }
           ]
         }
@@ -129,7 +136,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Nature; nature in its many changes; knowledge; she who gives what is good for all beings; faith; splendour; the fragrant, the cow of plenty; the highest self.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-2",
@@ -149,20 +158,24 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "speech",
+              "confidence": "high"
             },
             {
               "form": "padmālayām",
               "parts": [
-                "padmālayām"
+                "padma",
+                "ālayām"
               ],
               "at": [
                 1
               ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose home is the lotus",
+              "confidence": "high"
             },
             {
               "form": "padmām",
@@ -173,8 +186,8 @@
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the lotus",
+              "confidence": "high"
             },
             {
               "form": "śucim",
@@ -185,8 +198,8 @@
                 3
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the pure",
+              "confidence": "high"
             },
             {
               "form": "svāhām",
@@ -197,8 +210,8 @@
                 4
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Svāhā, the call when offering to gods",
+              "confidence": "high"
             },
             {
               "form": "svadhām",
@@ -209,8 +222,8 @@
                 5
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Svadhā, the call when offering to ancestors",
+              "confidence": "high"
             },
             {
               "form": "sudhām",
@@ -221,8 +234,8 @@
                 6
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "nectar",
+              "confidence": "high"
             }
           ]
         },
@@ -238,8 +251,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the blessed",
+              "confidence": "high"
             },
             {
               "form": "hiraṇmayīm",
@@ -250,8 +263,8 @@
                 1
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the golden",
+              "confidence": "high"
             },
             {
               "form": "lakṣmīm",
@@ -262,20 +275,21 @@
                 2
               ],
               "join": "m before l becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Lakṣmī",
+              "confidence": "high"
             },
             {
               "form": "nityapuṣṭām",
               "parts": [
-                "nityapuṣṭām"
+                "nitya",
+                "puṣṭām"
               ],
               "at": [
                 3
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "ever full",
+              "confidence": "high"
             },
             {
               "form": "vibhāvarīm",
@@ -286,8 +300,8 @@
                 4
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the radiant",
+              "confidence": "high"
             }
           ]
         }
@@ -295,7 +309,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Speech; she whose home is the lotus; the lotus; the pure; Svāhā, the call when offering to gods; Svadhā, the call when offering to ancestors; nectar; the blessed; the golden; Lakṣmī; ever full; the radiant.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-3",
@@ -315,8 +331,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Aditi, mother of gods",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -327,8 +343,8 @@
                 1
               ],
               "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "ditim",
@@ -338,8 +354,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Diti",
+              "confidence": "high"
             },
             {
               "form": "dīptām",
@@ -350,8 +366,8 @@
                 3
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the blazing",
+              "confidence": "high"
             },
             {
               "form": "vasudhām",
@@ -362,20 +378,21 @@
                 4
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the earth",
+              "confidence": "high"
             },
             {
               "form": "vasudhāriṇīm",
               "parts": [
-                "vasudhāriṇīm"
+                "vasu",
+                "dhāriṇīm"
               ],
               "at": [
                 5
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who holds wealth",
+              "confidence": "high"
             }
           ]
         },
@@ -391,8 +408,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "kamalām",
@@ -402,8 +419,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of the lotus",
+              "confidence": "high"
             },
             {
               "form": "kāntām",
@@ -414,8 +431,8 @@
                 2
               ],
               "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the lovely",
+              "confidence": "high"
             },
             {
               "form": "kṣāmām",
@@ -426,20 +443,22 @@
                 3
               ],
               "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the slender",
+              "confidence": "medium",
+              "note": "It can also mean “the earth”. The page’s own list of names has another word here."
             },
             {
               "form": "kṣīrodasambhavām",
               "parts": [
-                "kṣīrodasambhavām"
+                "kṣīroda",
+                "sambhavām"
               ],
               "at": [
                 4
               ],
               "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who was born from the ocean of milk",
+              "confidence": "high"
             }
           ]
         }
@@ -447,7 +466,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Aditi, mother of gods; Diti; the blazing; the earth; she who holds wealth; she of the lotus; the lovely; the slender; she who was born from the ocean of milk.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-4",
@@ -457,18 +478,19 @@
       "lines": [
         {
           "printed": "anugrahapradāṃ buddhim anaghāṃ harivallabhām",
-          "easy": "anugra-hapradāṃ buddhim anaghāṃ hari-vallabhām",
+          "easy": "anugraha-pradāṃ buddhim anaghāṃ hari-vallabhām",
           "words": [
             {
               "form": "anugrahapradām",
               "parts": [
-                "anugrahapradām"
+                "anugraha",
+                "pradām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of grace",
+              "confidence": "high"
             },
             {
               "form": "buddhim",
@@ -479,8 +501,8 @@
                 1
               ],
               "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "understanding",
+              "confidence": "high"
             },
             {
               "form": "anaghām",
@@ -490,20 +512,21 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the faultless",
+              "confidence": "high"
             },
             {
               "form": "harivallabhām",
               "parts": [
-                "harivallabhām"
+                "hari",
+                "vallabhām"
               ],
               "at": [
                 3
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beloved of Viṣṇu",
+              "confidence": "high"
             }
           ]
         },
@@ -519,8 +542,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "free from sorrow",
+              "confidence": "high"
             },
             {
               "form": "amṛtām",
@@ -530,8 +553,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the immortal",
+              "confidence": "high"
             },
             {
               "form": "dīptām",
@@ -542,20 +565,22 @@
                 2
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the blazing",
+              "confidence": "high"
             },
             {
               "form": "lokaśokavināśinīm",
               "parts": [
-                "lokaśokavināśinīm"
+                "loka",
+                "śoka",
+                "vināśinīm"
               ],
               "at": [
                 3
               ],
               "join": "m before l becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who ends the sorrow of the world",
+              "confidence": "high"
             }
           ]
         }
@@ -563,7 +588,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Giver of grace; understanding; the faultless; beloved of Viṣṇu; free from sorrow; the immortal; the blazing; she who ends the sorrow of the world.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-5",
@@ -583,19 +610,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "dharmanilayām",
               "parts": [
-                "dharmanilayām"
+                "dharma",
+                "nilayām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the home of dharma",
+              "confidence": "high"
             },
             {
               "form": "karuṇām",
@@ -606,20 +634,21 @@
                 2
               ],
               "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "compassion",
+              "confidence": "high"
             },
             {
               "form": "lokamātaram",
               "parts": [
-                "lokamātaram"
+                "loka",
+                "mātaram"
               ],
               "at": [
                 3
               ],
               "join": "m before l becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of the world",
+              "confidence": "high"
             }
           ]
         },
@@ -630,49 +659,56 @@
             {
               "form": "padmapriyām",
               "parts": [
-                "padmapriyām"
+                "padma",
+                "priyām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fond of lotuses",
+              "confidence": "high"
             },
             {
               "form": "padmahastām",
               "parts": [
-                "padmahastām"
+                "padma",
+                "hastām"
               ],
               "at": [
                 1
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who has a lotus in her hand",
+              "confidence": "high"
             },
             {
               "form": "padmākṣīm",
               "parts": [
-                "padmākṣīm"
+                "padma",
+                "akṣīm"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus-eyed",
+              "confidence": "high"
             },
             {
               "form": "padmasundarīm",
               "parts": [
-                "padmasundarīm"
+                "padma",
+                "sundarīm"
               ],
               "at": [
                 3
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beautiful as a lotus",
+              "confidence": "high"
             }
           ]
         }
@@ -680,7 +716,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The home of dharma; compassion; mother of the world; fond of lotuses; she who has a lotus in her hand; lotus-eyed; beautiful as a lotus.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-6",
@@ -690,42 +728,48 @@
       "lines": [
         {
           "printed": "padmodbhavāṃ padmamukhīṃ padmanābhapriyāṃ ramām",
-          "easy": "padmodbhavāṃ padmamukhīṃ padma-nābhapriyāṃ ramām",
+          "easy": "padmodbhavāṃ padmamukhīṃ padmanābha-priyāṃ ramām",
           "words": [
             {
               "form": "padmodbhavām",
               "parts": [
-                "padmodbhavām"
+                "padma",
+                "udbhavām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "born from the lotus",
+              "confidence": "high"
             },
             {
               "form": "padmamukhīm",
               "parts": [
-                "padmamukhīm"
+                "padma",
+                "mukhīm"
               ],
               "at": [
                 1
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus-faced",
+              "confidence": "high"
             },
             {
               "form": "padmanābhapriyām",
               "parts": [
-                "padmanābhapriyām"
+                "padmanābha",
+                "priyām"
               ],
               "at": [
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "dear to Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "ramām",
@@ -736,25 +780,27 @@
                 3
               ],
               "join": "m before r becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who gives delight",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "padmamālādharāṃ devīṃ padminīṃ padmagandhinīm",
-          "easy": "padma-mālādharāṃ devīṃ padminīṃ padma-gandhinīm",
+          "easy": "padma-mālā-dharāṃ devīṃ padminīṃ padma-gandhinīm",
           "words": [
             {
               "form": "padmamālādharām",
               "parts": [
-                "padmamālādharām"
+                "padma",
+                "mālā",
+                "dharām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wears a garland of lotuses",
+              "confidence": "high"
             },
             {
               "form": "devīm",
@@ -765,8 +811,8 @@
                 1
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess",
+              "confidence": "high"
             },
             {
               "form": "padminīm",
@@ -777,20 +823,21 @@
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who has lotuses",
+              "confidence": "high"
             },
             {
               "form": "padmagandhinīm",
               "parts": [
-                "padmagandhinīm"
+                "padma",
+                "gandhinīm"
               ],
               "at": [
                 3
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus-scented",
+              "confidence": "high"
             }
           ]
         }
@@ -798,7 +845,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Born from the lotus; lotus-faced; dear to Viṣṇu; she who gives delight; she who wears a garland of lotuses; the goddess; she who has lotuses; lotus-scented.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-7",
@@ -813,37 +862,43 @@
             {
               "form": "puṇyagandhām",
               "parts": [
-                "puṇyagandhām"
+                "puṇya",
+                "gandhām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of holy fragrance",
+              "confidence": "high"
             },
             {
               "form": "suprasannām",
               "parts": [
-                "suprasannām"
+                "su",
+                "prasannām"
               ],
               "at": [
                 1
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the very serene",
+              "confidence": "high"
             },
             {
               "form": "prasādābhimukhīm",
               "parts": [
-                "prasādābhimukhīm"
+                "prasāda",
+                "abhimukhīm"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "ever ready to be gracious",
+              "confidence": "high"
             },
             {
               "form": "prabhām",
@@ -854,8 +909,8 @@
                 3
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "light",
+              "confidence": "high"
             }
           ]
         },
@@ -871,19 +926,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "candravadanām",
               "parts": [
-                "candravadanām"
+                "candra",
+                "vadanām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "moon-faced",
+              "confidence": "high"
             },
             {
               "form": "candrām",
@@ -894,20 +950,21 @@
                 2
               ],
               "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the moon-like",
+              "confidence": "high"
             },
             {
               "form": "candrasahodarīm",
               "parts": [
-                "candrasahodarīm"
+                "candra",
+                "sahodarīm"
               ],
               "at": [
                 3
               ],
               "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "sister of the moon",
+              "confidence": "high"
             }
           ]
         }
@@ -915,7 +972,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Of holy fragrance; the very serene; ever ready to be gracious; light; moon-faced; the moon-like; sister of the moon.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-8",
@@ -930,25 +989,27 @@
             {
               "form": "caturbhujām",
               "parts": [
-                "caturbhujām"
+                "catur",
+                "bhujām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "four-armed",
+              "confidence": "high"
             },
             {
               "form": "candrarūpām",
               "parts": [
-                "candrarūpām"
+                "candra",
+                "rūpām"
               ],
               "at": [
                 1
               ],
               "join": "m before c becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of the moon’s beauty",
+              "confidence": "high"
             },
             {
               "form": "indirām",
@@ -958,19 +1019,20 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Indirā",
+              "confidence": "high"
             },
             {
               "form": "induśītalām",
               "parts": [
-                "induśītalām"
+                "indu",
+                "śītalām"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "cool as the moon",
+              "confidence": "high"
             }
           ]
         },
@@ -981,13 +1043,14 @@
             {
               "form": "āhlādajananīm",
               "parts": [
-                "āhlādajananīm"
+                "āhlāda",
+                "jananīm"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of joy",
+              "confidence": "high"
             },
             {
               "form": "puṣṭim",
@@ -998,8 +1061,8 @@
                 1
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "nourishment",
+              "confidence": "high"
             },
             {
               "form": "śivām",
@@ -1010,20 +1073,21 @@
                 2
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the auspicious",
+              "confidence": "high"
             },
             {
               "form": "śivakarīm",
               "parts": [
-                "śivakarīm"
+                "śiva",
+                "karīm"
               ],
               "at": [
                 3
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who brings good",
+              "confidence": "high"
             },
             {
               "form": "satīm",
@@ -1034,8 +1098,8 @@
                 4
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the true",
+              "confidence": "high"
             }
           ]
         }
@@ -1043,7 +1107,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Four-armed; of the moon’s beauty; Indirā; cool as the moon; mother of joy; nourishment; the auspicious; she who brings good; the true.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-9",
@@ -1063,20 +1129,21 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the stainless",
+              "confidence": "high"
             },
             {
               "form": "viśvajananīm",
               "parts": [
-                "viśvajananīm"
+                "viśva",
+                "jananīm"
               ],
               "at": [
                 1
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of all",
+              "confidence": "high"
             },
             {
               "form": "puṣṭim",
@@ -1087,37 +1154,39 @@
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "nourishment",
+              "confidence": "high"
             },
             {
               "form": "dāridryanāśinīm",
               "parts": [
-                "dāridryanāśinīm"
+                "dāridrya",
+                "nāśinīm"
               ],
               "at": [
                 3
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who ends poverty",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "prītipuṣkariṇīṃ śāntāṃ śuklamālyāmbarāṃ śriyam",
-          "easy": "prītipuṣ-kariṇīṃ śāntāṃ śuklamāl-yāmbarāṃ śriyam",
+          "easy": "prīti-puṣkariṇīṃ śāntāṃ śukla-mālyāmbarāṃ śriyam",
           "words": [
             {
               "form": "prītipuṣkariṇīm",
               "parts": [
-                "prītipuṣkariṇīm"
+                "prīti",
+                "puṣkariṇīm"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lotus pond of love",
+              "confidence": "high"
             },
             {
               "form": "śāntām",
@@ -1128,20 +1197,25 @@
                 1
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the peaceful",
+              "confidence": "high"
             },
             {
               "form": "śuklamālyāmbarām",
               "parts": [
-                "śuklamālyāmbarām"
+                "śukla",
+                "mālya",
+                "ambarām"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wears white garlands and robes",
+              "confidence": "high"
             },
             {
               "form": "śriyam",
@@ -1152,8 +1226,8 @@
                 3
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Śrī, fortune",
+              "confidence": "high"
             }
           ]
         }
@@ -1161,7 +1235,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The stainless; mother of all; nourishment; she who ends poverty; lotus pond of love; the peaceful; she who wears white garlands and robes; Śrī, fortune.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-10",
@@ -1181,20 +1257,21 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the light of the sun",
+              "confidence": "high"
             },
             {
               "form": "bilvanilayām",
               "parts": [
-                "bilvanilayām"
+                "bilva",
+                "nilayām"
               ],
               "at": [
                 1
               ],
               "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who lives in the bilva tree",
+              "confidence": "high"
             },
             {
               "form": "varārohām",
@@ -1205,8 +1282,8 @@
                 2
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of beautiful form",
+              "confidence": "high"
             },
             {
               "form": "yaśasvinīm",
@@ -1217,8 +1294,8 @@
                 3
               ],
               "join": "m before y becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the famous",
+              "confidence": "high"
             }
           ]
         },
@@ -1234,19 +1311,23 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the earth",
+              "confidence": "high"
             },
             {
               "form": "udārāṅgām",
               "parts": [
-                "udārāṅgām"
+                "udāra",
+                "aṅgām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "of noble limbs",
+              "confidence": "high"
             },
             {
               "form": "hariṇīm",
@@ -1257,20 +1338,21 @@
                 2
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the golden doe",
+              "confidence": "high"
             },
             {
               "form": "hemamālinīm",
               "parts": [
-                "hemamālinīm"
+                "hema",
+                "mālinīm"
               ],
               "at": [
                 3
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wears a garland of gold",
+              "confidence": "high"
             }
           ]
         }
@@ -1278,7 +1360,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The light of the sun; she who lives in the bilva tree; of beautiful form; the famous; the earth; of noble limbs; the golden doe; she who wears a garland of gold.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-11",
@@ -1288,18 +1372,20 @@
       "lines": [
         {
           "printed": "dhanadhānyakarīṃ siddhiṃ straiṇasaumyāṃ śubhapradām",
-          "easy": "dhanadhā-nyakarīṃ siddhiṃ straiṇasaumyāṃ śubhapradām",
+          "easy": "dhana-dhānya-karīṃ siddhiṃ straiṇasaumyāṃ śubhapradām",
           "words": [
             {
               "form": "dhanadhānyakarīm",
               "parts": [
-                "dhanadhānyakarīm"
+                "dhana",
+                "dhānya",
+                "karīm"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of wealth and grain",
+              "confidence": "high"
             },
             {
               "form": "siddhim",
@@ -1310,73 +1396,84 @@
                 1
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "success",
+              "confidence": "high"
             },
             {
               "form": "straiṇasaumyām",
               "parts": [
-                "straiṇasaumyām"
+                "straiṇa",
+                "saumyām"
               ],
               "at": [
                 2
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "gentle to women",
+              "confidence": "medium",
+              "note": "The sense is uncertain. Straiṇa is what belongs to women."
             },
             {
               "form": "śubhapradām",
               "parts": [
-                "śubhapradām"
+                "śubha",
+                "pradām"
               ],
               "at": [
                 3
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of good",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "nṛpaveśmagatānandāṃ varalakṣmīṃ vasupradām",
-          "easy": "nṛpaveśma-gatānandāṃ varalakṣmīṃ vasupradām",
+          "easy": "nṛpa-veśma-gatānandāṃ varalakṣmīṃ vasupradām",
           "words": [
             {
               "form": "nṛpaveśmagatānandām",
               "parts": [
-                "nṛpaveśmagatānandām"
+                "nṛpa",
+                "veśma",
+                "gata",
+                "ānandām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the joy in the homes of kings",
+              "confidence": "high"
             },
             {
               "form": "varalakṣmīm",
               "parts": [
-                "varalakṣmīm"
+                "vara",
+                "lakṣmīm"
               ],
               "at": [
                 1
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Lakṣmī of boons",
+              "confidence": "high"
             },
             {
               "form": "vasupradām",
               "parts": [
-                "vasupradām"
+                "vasu",
+                "pradām"
               ],
               "at": [
                 2
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of wealth",
+              "confidence": "high"
             }
           ]
         }
@@ -1384,7 +1481,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Giver of wealth and grain; success; gentle to women; giver of good; the joy in the homes of kings; Lakṣmī of boons; giver of wealth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-12",
@@ -1404,32 +1503,34 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the good",
+              "confidence": "high"
             },
             {
               "form": "hiraṇyaprākārām",
               "parts": [
-                "hiraṇyaprākārām"
+                "hiraṇya",
+                "prākārām"
               ],
               "at": [
                 1
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is surrounded by gold",
+              "confidence": "high"
             },
             {
               "form": "samudratanayām",
               "parts": [
-                "samudratanayām"
+                "samudra",
+                "tanayām"
               ],
               "at": [
                 2
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "daughter of the ocean",
+              "confidence": "high"
             },
             {
               "form": "jayām",
@@ -1440,14 +1541,14 @@
                 3
               ],
               "join": "m before j becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "victory",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "namāmi maṅgalāṃ devīṃ viṣṇuvakṣaḥsthalasthitām",
-          "easy": "namāmi maṅgalāṃ devīṃ viṣṇu-vakṣaḥstha-lasthitām",
+          "easy": "namāmi maṅgalāṃ devīṃ viṣṇu-vakṣaḥsthala-sthitām",
           "words": [
             {
               "form": "namāmi",
@@ -1457,8 +1558,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "maṅgalām",
@@ -1468,8 +1569,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "blessing itself",
+              "confidence": "high"
             },
             {
               "form": "devīm",
@@ -1480,20 +1581,23 @@
                 2
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess",
+              "confidence": "high"
             },
             {
               "form": "viṣṇuvakṣaḥsthalasthitām",
               "parts": [
-                "viṣṇuvakṣaḥsthalasthitām"
+                "viṣṇu",
+                "vakṣaḥ",
+                "sthala",
+                "sthitām"
               ],
               "at": [
                 3
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who stays on Viṣṇu’s chest",
+              "confidence": "high"
             }
           ]
         }
@@ -1501,7 +1605,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The good; she who is surrounded by gold; daughter of the ocean; victory; blessing itself; the goddess; she who stays on Viṣṇu’s chest.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-13",
@@ -1516,54 +1622,61 @@
             {
               "form": "viṣṇupatnīm",
               "parts": [
-                "viṣṇupatnīm"
+                "viṣṇu",
+                "patnīm"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "wife of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "prasannākṣīm",
               "parts": [
-                "prasannākṣīm"
+                "prasanna",
+                "akṣīm"
               ],
               "at": [
                 1
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of kind eyes",
+              "confidence": "high"
             },
             {
               "form": "nārāyaṇasamāśritām",
               "parts": [
-                "nārāyaṇasamāśritām"
+                "nārāyaṇa",
+                "samāśritām"
               ],
               "at": [
                 2
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who rests on Nārāyaṇa",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "dāridryadhvaṃsinīṃ devīṃ sarvopadravavāriṇīm",
-          "easy": "dāridrya-dhvaṃsinīṃ devīṃ sarvopadra-vavāriṇīm",
+          "easy": "dāridrya-dhvaṃsinīṃ devīṃ sarvo-padrava-vāriṇīm",
           "words": [
             {
               "form": "dāridryadhvaṃsinīm",
               "parts": [
-                "dāridryadhvaṃsinīm"
+                "dāridrya",
+                "dhvaṃsinīm"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "destroyer of poverty",
+              "confidence": "high"
             },
             {
               "form": "devīm",
@@ -1574,20 +1687,25 @@
                 1
               ],
               "join": "m before d becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the goddess",
+              "confidence": "high"
             },
             {
               "form": "sarvopadravavāriṇīm",
               "parts": [
-                "sarvopadravavāriṇīm"
+                "sarva",
+                "upadrava",
+                "vāriṇīm"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + u becomes o"
+              ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wards off every trouble",
+              "confidence": "high"
             }
           ]
         }
@@ -1595,7 +1713,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Wife of Viṣṇu; she of kind eyes; she who rests on Nārāyaṇa; destroyer of poverty; the goddess; she who wards off every trouble.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-names-14",
@@ -1610,54 +1730,64 @@
             {
               "form": "navadurgām",
               "parts": [
-                "navadurgām"
+                "nava",
+                "durgām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the nine Durgās",
+              "confidence": "high"
             },
             {
               "form": "mahākālīm",
               "parts": [
-                "mahākālīm"
+                "mahā",
+                "kālīm"
               ],
               "at": [
                 1
               ],
               "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the great Kālī",
+              "confidence": "high"
             },
             {
               "form": "brahmaviṣṇuśivātmikām",
               "parts": [
-                "brahmaviṣṇuśivātmikām"
+                "brahma",
+                "viṣṇu",
+                "śiva",
+                "ātmikām"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
               "join": "m before b becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the self of Brahmā, Viṣṇu and Śiva",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "trikālajñānasampannāṃ namāmi bhuvaneśvarīm",
-          "easy": "trikāla-jñāna-sampannāṃ namāmi bhuva-neśvarīm",
+          "easy": "trikāla-jñāna-sampannāṃ namāmi bhuvane-śvarīm",
           "words": [
             {
               "form": "trikālajñānasampannām",
               "parts": [
-                "trikālajñānasampannām"
+                "trikāla",
+                "jñāna",
+                "sampannām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who knows past, present and future",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -1668,19 +1798,23 @@
                 1
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I bow to",
+              "confidence": "high"
             },
             {
               "form": "bhuvaneśvarīm",
               "parts": [
-                "bhuvaneśvarīm"
+                "bhuvana",
+                "īśvarīm"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "lady of the worlds",
+              "confidence": "high"
             }
           ]
         }
@@ -1688,7 +1822,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The nine Durgās; the great Kālī; the self of Brahmā, Viṣṇu and Śiva; she who knows past, present and future; lady of the worlds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 108 names of Śiva",
   "verses": [
     {
       "id": "shiva-108-closing-1",
@@ -20,20 +20,22 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "thus",
+              "confidence": "high"
             },
             {
               "form": "śrīśambhudevasya",
               "parts": [
-                "śrīśambhudevasya"
+                "śrī",
+                "śambhu",
+                "devasya"
               ],
               "at": [
                 1
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of the glorious god Śambhu",
+              "confidence": "high"
             },
             {
               "form": "nāmnām",
@@ -43,19 +45,23 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of names",
+              "confidence": "high"
             },
             {
               "form": "aṣṭottaram",
               "parts": [
-                "aṣṭottaram"
+                "aṣṭa",
+                "uttaram"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "with eight more",
+              "confidence": "high"
             },
             {
               "form": "śatam",
@@ -66,8 +72,8 @@
                 4
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "a hundred",
+              "confidence": "high"
             }
           ]
         }
@@ -75,7 +81,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "These are the hundred and eight names of the glorious god Śambhu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

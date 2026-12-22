@@ -1,6 +1,6 @@
 {
   "section": "names",
-  "title": "The names",
+  "title": "The names of Gaṇeśa",
   "verses": [
     {
       "id": "ganesha-108-names-1",
@@ -20,61 +20,83 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the leader, remover of obstacles",
+              "confidence": "high"
             },
             {
               "form": "vighnarājaḥ",
               "parts": [
-                "vighnarājaḥ"
+                "vighna",
+                "rājaḥ"
               ],
               "at": [
                 1
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "king of obstacles",
+              "confidence": "high"
             },
             {
               "form": "gaurīputraḥ",
               "parts": [
-                "gaurīputraḥ"
+                "gaurī",
+                "putraḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ before g becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "son of Gaurī",
+              "confidence": "high"
             },
             {
               "form": "gaṇeśvaraḥ",
               "parts": [
-                "gaṇeśvaraḥ"
+                "gaṇa",
+                "īśvaraḥ"
               ],
               "at": [
                 3
               ],
+              "inside": [
+                "a + ī becomes e"
+              ],
               "join": "aḥ before g becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lord of Śiva’s attendants",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "skandāgrajo’vyayaḥ pūto dakṣo’dhyakṣo dvijapriyaḥ",
-          "easy": "skandāgra-jo’vyayaḥ pūto dakṣo’dhyakṣo dvijapriyaḥ",
+          "easy": "skandāgrajo-’vyayaḥ pūto dakṣo’dhyakṣo dvijapriyaḥ",
           "words": [
             {
-              "form": "skandāgrajo’vyayaḥ",
+              "form": "skandāgrajaḥ",
               "parts": [
-                "skandāgrajo’vyayaḥ"
+                "skanda",
+                "agrajaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "elder brother of Skanda",
+              "confidence": "high"
+            },
+            {
+              "form": "avyayaḥ",
+              "parts": [
+                "avyayaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "unchanging",
+              "confidence": "high"
             },
             {
               "form": "pūtaḥ",
@@ -84,32 +106,45 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "pure",
+              "confidence": "high"
             },
             {
-              "form": "dakṣo’dhyakṣaḥ",
+              "form": "dakṣaḥ",
               "parts": [
-                "dakṣo’dhyakṣaḥ"
+                "dakṣaḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ before d becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "skilful",
+              "confidence": "high"
+            },
+            {
+              "form": "adhyakṣaḥ",
+              "parts": [
+                "adhyakṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the overseer",
+              "confidence": "high"
             },
             {
               "form": "dvijapriyaḥ",
               "parts": [
-                "dvijapriyaḥ"
+                "dvija",
+                "priyaḥ"
               ],
               "at": [
                 3
               ],
               "join": "aḥ before d becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "dear to the twice-born",
+              "confidence": "high"
             }
           ]
         }
@@ -117,7 +152,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The leader, remover of obstacles; king of obstacles; son of Gaurī; lord of Śiva’s attendants; elder brother of Skanda; unchanging; pure; skilful; the overseer; dear to the twice-born.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-2",
@@ -127,81 +164,106 @@
       "lines": [
         {
           "printed": "agnigarbhacchid indraśrīprado vāṇīprado’vyayaḥ",
-          "easy": "agni-garbhacchid indra-śrīprado vāṇīpra-do’vyayaḥ",
+          "easy": "agni-garbhacchid indraśrī-prado vāṇīprado-’vyayaḥ",
           "words": [
             {
               "form": "agnigarbhacchit",
               "parts": [
-                "agnigarbhacchit"
+                "agni",
+                "garbha",
+                "chit"
               ],
               "at": [
                 0
               ],
+              "inside": [
+                "ch after a short vowel becomes cch"
+              ],
+              "meaning": "he who cuts through the one who holds fire within",
               "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "note": "The meaning is uncertain. Agnigarbha, “holding fire within”, can also be a name of Skanda or of a sun crystal."
             },
             {
               "form": "indraśrīpradaḥ",
               "parts": [
-                "indraśrīpradaḥ"
+                "indra",
+                "śrī",
+                "pradaḥ"
               ],
               "at": [
                 1
               ],
               "join": "t before i becomes d",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who gave Indra his fortune",
+              "confidence": "high"
             },
             {
-              "form": "vāṇīprado’vyayaḥ",
+              "form": "vāṇīpradaḥ",
               "parts": [
-                "vāṇīprado’vyayaḥ"
+                "vāṇī",
+                "pradaḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "avyayaḥ",
+              "parts": [
+                "avyayaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "unchanging",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "sarvasiddhipradaḥ śarvatanayaḥ śarvarīpriyaḥ",
-          "easy": "sarva-siddhipradaḥ śarva-tanayaḥ śarvarī-priyaḥ",
+          "easy": "sarva-siddhi-pradaḥ śarva-tanayaḥ śarvarī-priyaḥ",
           "words": [
             {
               "form": "sarvasiddhipradaḥ",
               "parts": [
-                "sarvasiddhipradaḥ"
+                "sarva",
+                "siddhi",
+                "pradaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of every success",
+              "confidence": "high"
             },
             {
               "form": "śarvatanayaḥ",
               "parts": [
-                "śarvatanayaḥ"
+                "śarva",
+                "tanayaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "son of Śiva",
+              "confidence": "high"
             },
             {
               "form": "śarvarīpriyaḥ",
               "parts": [
-                "śarvarīpriyaḥ"
+                "śarvarī",
+                "priyaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fond of the night",
+              "confidence": "high"
             }
           ]
         }
@@ -209,7 +271,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He who cuts through the one who holds fire within; he who gave Indra his fortune; giver of speech; unchanging; giver of every success; son of Śiva; fond of the night.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-3",
@@ -219,40 +283,61 @@
       "lines": [
         {
           "printed": "sarvātmakaḥ sṛṣṭikartā devo’nekārcitaḥ śivaḥ",
-          "easy": "sarvātmakaḥ sṛṣṭikartā devo’ne-kārcitaḥ śivaḥ",
+          "easy": "sarvātmakaḥ sṛṣṭikartā devo-’nekārcitaḥ śivaḥ",
           "words": [
             {
               "form": "sarvātmakaḥ",
               "parts": [
-                "sarvātmakaḥ"
+                "sarva",
+                "ātmakaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the self of all",
+              "confidence": "high"
             },
             {
               "form": "sṛṣṭikartā",
               "parts": [
-                "sṛṣṭikartā"
+                "sṛṣṭi",
+                "kartā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "maker of creation",
+              "confidence": "high"
             },
             {
-              "form": "devo’nekārcitaḥ",
+              "form": "devaḥ",
               "parts": [
-                "devo’nekārcitaḥ"
+                "devaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the god",
+              "confidence": "high"
+            },
+            {
+              "form": "anekārcitaḥ",
+              "parts": [
+                "aneka",
+                "arcitaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "worshipped by many",
+              "confidence": "high"
             },
             {
               "form": "śivaḥ",
@@ -262,8 +347,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the auspicious",
+              "confidence": "high"
             }
           ]
         },
@@ -279,20 +364,21 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "pure",
+              "confidence": "high"
             },
             {
               "form": "buddhipriyaḥ",
               "parts": [
-                "buddhipriyaḥ"
+                "buddhi",
+                "priyaḥ"
               ],
               "at": [
                 1
               ],
               "join": "aḥ before b becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "dear to Buddhi, wisdom",
+              "confidence": "high"
             },
             {
               "form": "śāntaḥ",
@@ -302,8 +388,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "peaceful",
+              "confidence": "high"
             },
             {
               "form": "brahmacārī",
@@ -314,19 +400,23 @@
                 3
               ],
               "join": "aḥ before b becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "celibate student of the sacred",
+              "confidence": "high"
             },
             {
               "form": "gajānanaḥ",
               "parts": [
-                "gajānanaḥ"
+                "gaja",
+                "ānanaḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "elephant-faced",
+              "confidence": "high"
             }
           ]
         }
@@ -334,7 +424,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The self of all; maker of creation; the god; worshipped by many; the auspicious; pure; dear to Buddhi, wisdom; peaceful; celibate student of the sacred; elephant-faced.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-4",
@@ -354,32 +446,35 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who has two mothers",
+              "confidence": "high"
             },
             {
               "form": "munistutyaḥ",
               "parts": [
-                "munistutyaḥ"
+                "muni",
+                "stutyaḥ"
               ],
               "at": [
                 1
               ],
               "join": "aḥ before m becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "praised by sages",
+              "confidence": "high"
             },
             {
               "form": "bhaktavighnavināśanaḥ",
               "parts": [
-                "bhaktavighnavināśanaḥ"
+                "bhakta",
+                "vighna",
+                "vināśanaḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ before bh becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who ends the obstacles of his devotees",
+              "confidence": "high"
             }
           ]
         },
@@ -390,25 +485,27 @@
             {
               "form": "ekadantaḥ",
               "parts": [
-                "ekadantaḥ"
+                "eka",
+                "dantaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "one-tusked",
+              "confidence": "high"
             },
             {
               "form": "caturbāhuḥ",
               "parts": [
-                "caturbāhuḥ"
+                "catur",
+                "bāhuḥ"
               ],
               "at": [
                 1
               ],
               "join": "ḥ before c becomes ś",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "four-armed",
+              "confidence": "high"
             },
             {
               "form": "caturaḥ",
@@ -419,19 +516,21 @@
                 2
               ],
               "join": "ḥ before c becomes ś",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "clever",
+              "confidence": "high",
+              "note": "The metre and the scan fit “clever”. It could not mean “four” here."
             },
             {
               "form": "śaktisaṃyutaḥ",
               "parts": [
-                "śaktisaṃyutaḥ"
+                "śakti",
+                "saṃyutaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "joined with power",
+              "confidence": "high"
             }
           ]
         }
@@ -439,7 +538,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He who has two mothers; praised by sages; he who ends the obstacles of his devotees; one-tusked; four-armed; clever; joined with power.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-5",
@@ -454,24 +555,29 @@
             {
               "form": "lambodaraḥ",
               "parts": [
-                "lambodaraḥ"
+                "lamba",
+                "udaraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "large-bellied",
+              "confidence": "high"
             },
             {
               "form": "śūrpakarṇaḥ",
               "parts": [
-                "śūrpakarṇaḥ"
+                "śūrpa",
+                "karṇaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he whose ears are like winnowing baskets",
+              "confidence": "high"
             },
             {
               "form": "hariḥ",
@@ -482,20 +588,22 @@
                 2
               ],
               "join": "aḥ before h becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who takes away",
+              "confidence": "high"
             },
             {
               "form": "brahmaviduttamaḥ",
               "parts": [
-                "brahmaviduttamaḥ"
+                "brahma",
+                "vid",
+                "uttamaḥ"
               ],
               "at": [
                 3
               ],
               "join": "ḥ before b becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "best of those who know Brahman",
+              "confidence": "high"
             }
           ]
         },
@@ -511,20 +619,21 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "time",
+              "confidence": "high"
             },
             {
               "form": "grahapatiḥ",
               "parts": [
-                "grahapatiḥ"
+                "graha",
+                "patiḥ"
               ],
               "at": [
                 1
               ],
               "join": "aḥ before g becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lord of the planets",
+              "confidence": "high"
             },
             {
               "form": "kāmī",
@@ -534,19 +643,25 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who loves",
+              "confidence": "high"
             },
             {
               "form": "somasūryāgnilocanaḥ",
               "parts": [
-                "somasūryāgnilocanaḥ"
+                "soma",
+                "sūrya",
+                "agni",
+                "locanaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "he whose eyes are moon, sun and fire",
+              "confidence": "high"
             }
           ]
         }
@@ -554,7 +669,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Large-bellied; he whose ears are like winnowing baskets; he who takes away; best of those who know Brahman; time; lord of the planets; he who loves; he whose eyes are moon, sun and fire.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-6",
@@ -569,13 +686,18 @@
             {
               "form": "pāśāṅkuśadharaḥ",
               "parts": [
-                "pāśāṅkuśadharaḥ"
+                "pāśa",
+                "aṅkuśa",
+                "dharaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "holder of noose and goad",
+              "confidence": "high"
             },
             {
               "form": "caṇḍaḥ",
@@ -586,20 +708,24 @@
                 1
               ],
               "join": "ḥ before c becomes ś",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fierce",
+              "confidence": "high"
             },
             {
               "form": "guṇātītaḥ",
               "parts": [
-                "guṇātītaḥ"
+                "guṇa",
+                "atītaḥ"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + a becomes ā"
+              ],
               "join": "aḥ before g becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beyond the qualities of nature",
+              "confidence": "high"
             },
             {
               "form": "nirañjanaḥ",
@@ -610,8 +736,8 @@
                 3
               ],
               "join": "aḥ before n becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "spotless",
+              "confidence": "high"
             }
           ]
         },
@@ -627,30 +753,41 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "without a stain",
+              "confidence": "high"
             },
             {
               "form": "svayaṃsiddhaḥ",
               "parts": [
-                "svayaṃsiddhaḥ"
+                "svayam",
+                "siddhaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "m before s becomes ṃ"
+              ],
+              "meaning": "perfect by himself",
+              "confidence": "high"
             },
             {
               "form": "siddhārcitapadāmbujaḥ",
               "parts": [
-                "siddhārcitapadāmbujaḥ"
+                "siddha",
+                "arcita",
+                "pada",
+                "ambujaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "he whose lotus feet the perfected ones worship",
+              "confidence": "high"
             }
           ]
         }
@@ -658,7 +795,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Holder of noose and goad; fierce; beyond the qualities of nature; spotless; without a stain; perfect by himself; he whose lotus feet the perfected ones worship.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-7",
@@ -673,13 +812,18 @@
             {
               "form": "bījapūraphalāsaktaḥ",
               "parts": [
-                "bījapūraphalāsaktaḥ"
+                "bījapūra",
+                "phala",
+                "āsaktaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "fond of the citron fruit",
+              "confidence": "high"
             },
             {
               "form": "varadaḥ",
@@ -690,8 +834,8 @@
                 1
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of boons",
+              "confidence": "high"
             },
             {
               "form": "śāśvataḥ",
@@ -701,8 +845,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "everlasting",
+              "confidence": "high"
             },
             {
               "form": "kṛtī",
@@ -712,8 +856,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who has done his work",
+              "confidence": "high"
             }
           ]
         },
@@ -724,25 +868,27 @@
             {
               "form": "dvijapriyaḥ",
               "parts": [
-                "dvijapriyaḥ"
+                "dvija",
+                "priyaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "dear to the twice-born",
+              "confidence": "high"
             },
             {
               "form": "vītabhayaḥ",
               "parts": [
-                "vītabhayaḥ"
+                "vīta",
+                "bhayaḥ"
               ],
               "at": [
                 1
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "free from fear",
+              "confidence": "high"
             },
             {
               "form": "gadī",
@@ -753,19 +899,33 @@
                 2
               ],
               "join": "aḥ before g becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who holds the mace",
+              "confidence": "high"
             },
             {
-              "form": "cakrīkṣucāpadhṛt",
+              "form": "cakrī",
               "parts": [
-                "cakrīkṣucāpadhṛt"
+                "cakrī"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who holds the discus",
+              "confidence": "high"
+            },
+            {
+              "form": "ikṣucāpadhṛt",
+              "parts": [
+                "ikṣu",
+                "cāpa",
+                "dhṛt"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ī + i becomes ī",
+              "meaning": "he who holds the sugarcane bow",
+              "confidence": "high"
             }
           ]
         }
@@ -773,7 +933,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Fond of the citron fruit; giver of boons; everlasting; he who has done his work; dear to the twice-born; free from fear; he who holds the mace; he who holds the discus; he who holds the sugarcane bow.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-8",
@@ -786,49 +948,64 @@
           "easy": "śrīdo’ja utpala-karaḥ śrīpatiḥ stuti-harṣitaḥ",
           "words": [
             {
-              "form": "śrīdo’jaḥ",
+              "form": "śrīdaḥ",
               "parts": [
-                "śrīdo’jaḥ"
+                "śrīdaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "ajaḥ",
+              "parts": [
+                "ajaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "unborn",
+              "confidence": "high"
             },
             {
               "form": "utpalakaraḥ",
               "parts": [
-                "utpalakaraḥ"
+                "utpala",
+                "karaḥ"
               ],
               "at": [
                 1
               ],
               "join": "ḥ drops before u",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who holds a water lily",
+              "confidence": "high"
             },
             {
               "form": "śrīpatiḥ",
               "parts": [
-                "śrīpatiḥ"
+                "śrī",
+                "patiḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lord of fortune",
+              "confidence": "high"
             },
             {
               "form": "stutiharṣitaḥ",
               "parts": [
-                "stutiharṣitaḥ"
+                "stuti",
+                "harṣitaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "gladdened by praise",
+              "confidence": "high"
             }
           ]
         },
@@ -839,13 +1016,18 @@
             {
               "form": "kulādribhettā",
               "parts": [
-                "kulādribhettā"
+                "kula",
+                "adri",
+                "bhettā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "he who splits the great mountains",
+              "confidence": "high"
             },
             {
               "form": "jaṭilaḥ",
@@ -855,19 +1037,21 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who has matted hair",
+              "confidence": "high"
             },
             {
               "form": "kalikalmaṣanāśanaḥ",
               "parts": [
-                "kalikalmaṣanāśanaḥ"
+                "kali",
+                "kalmaṣa",
+                "nāśanaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who ends the faults of the Kali age",
+              "confidence": "high"
             }
           ]
         }
@@ -875,7 +1059,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Giver of fortune; unborn; he who holds a water lily; lord of fortune; gladdened by praise; he who splits the great mountains; he who has matted hair; he who ends the faults of the Kali age.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-9",
@@ -890,13 +1076,14 @@
             {
               "form": "candracūḍāmaṇiḥ",
               "parts": [
-                "candracūḍāmaṇiḥ"
+                "candra",
+                "cūḍāmaṇiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he whose crest jewel is the moon",
+              "confidence": "high"
             },
             {
               "form": "kāntaḥ",
@@ -906,19 +1093,20 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lovely",
+              "confidence": "high"
             },
             {
               "form": "pāpahārī",
               "parts": [
-                "pāpahārī"
+                "pāpa",
+                "hārī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who takes away wrongs",
+              "confidence": "high"
             },
             {
               "form": "samāhitaḥ",
@@ -928,25 +1116,27 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "collected in mind",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "āśritaśrīkaraḥ saumyo bhaktavāñchitadāyakaḥ",
-          "easy": "āśritaśrī-karaḥ saumyo bhakta-vāñchita-dāyakaḥ",
+          "easy": "āśrita-śrīkaraḥ saumyo bhakta-vāñchita-dāyakaḥ",
           "words": [
             {
               "form": "āśritaśrīkaraḥ",
               "parts": [
-                "āśritaśrīkaraḥ"
+                "āśrita",
+                "śrī",
+                "karaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who gives fortune to those who take refuge",
+              "confidence": "high"
             },
             {
               "form": "saumyaḥ",
@@ -956,20 +1146,22 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "gentle",
+              "confidence": "high"
             },
             {
               "form": "bhaktavāñchitadāyakaḥ",
               "parts": [
-                "bhaktavāñchitadāyakaḥ"
+                "bhakta",
+                "vāñchita",
+                "dāyakaḥ"
               ],
               "at": [
                 2
               ],
               "join": "aḥ before bh becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who gives devotees what they wish",
+              "confidence": "high"
             }
           ]
         }
@@ -977,7 +1169,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He whose crest jewel is the moon; lovely; he who takes away wrongs; collected in mind; he who gives fortune to those who take refuge; gentle; he who gives devotees what they wish.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-10",
@@ -987,7 +1181,7 @@
       "lines": [
         {
           "printed": "śāntaḥ kaivalyasukhadaḥ saccidānandavigrahaḥ",
-          "easy": "śāntaḥ kaivalya-sukhadaḥ saccidānan-davigrahaḥ",
+          "easy": "śāntaḥ kaivalya-sukhadaḥ sacci-dānanda-vigrahaḥ",
           "words": [
             {
               "form": "śāntaḥ",
@@ -997,36 +1191,38 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "peaceful",
+              "confidence": "high"
             },
             {
               "form": "kaivalyasukhadaḥ",
               "parts": [
-                "kaivalyasukhadaḥ"
+                "kaivalya",
+                "sukhadaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of the joy of freedom",
+              "confidence": "high"
             },
             {
               "form": "saccidānandavigrahaḥ",
               "parts": [
-                "saccidānandavigrahaḥ"
+                "saccidānanda",
+                "vigrahaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he whose form is being, awareness and bliss",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "jñānī dayāyuto dānto brahmadveṣavivarjitaḥ",
-          "easy": "jñānī dayāyuto dānto brahmadveṣa-vivarjitaḥ",
+          "easy": "jñānī dayāyuto dānto brahma-dveṣa-vivarjitaḥ",
           "words": [
             {
               "form": "jñānī",
@@ -1036,19 +1232,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the knower",
+              "confidence": "high"
             },
             {
               "form": "dayāyutaḥ",
               "parts": [
-                "dayāyutaḥ"
+                "dayā",
+                "yutaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "full of compassion",
+              "confidence": "high"
             },
             {
               "form": "dāntaḥ",
@@ -1059,20 +1256,22 @@
                 2
               ],
               "join": "aḥ before d becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "self-controlled",
+              "confidence": "high"
             },
             {
               "form": "brahmadveṣavivarjitaḥ",
               "parts": [
-                "brahmadveṣavivarjitaḥ"
+                "brahma",
+                "dveṣa",
+                "vivarjitaḥ"
               ],
               "at": [
                 3
               ],
               "join": "aḥ before b becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "free from hatred of the sacred",
+              "confidence": "high"
             }
           ]
         }
@@ -1080,7 +1279,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Peaceful; giver of the joy of freedom; he whose form is being, awareness and bliss; the knower; full of compassion; self-controlled; free from hatred of the sacred.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-11",
@@ -1090,58 +1291,69 @@
       "lines": [
         {
           "printed": "pramattadaityabhayadaḥ śrīkaṇṭho vibudheśvaraḥ",
-          "easy": "pramatta-daitya-bhayadaḥ śrīkaṇṭho vibudheś-varaḥ",
+          "easy": "pramatta-daitya-bhayadaḥ śrīkaṇṭho vibudhe-śvaraḥ",
           "words": [
             {
               "form": "pramattadaityabhayadaḥ",
               "parts": [
-                "pramattadaityabhayadaḥ"
+                "pramatta",
+                "daitya",
+                "bhayadaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who frightens reckless demons",
+              "confidence": "high"
             },
             {
               "form": "śrīkaṇṭhaḥ",
               "parts": [
-                "śrīkaṇṭhaḥ"
+                "śrī",
+                "kaṇṭhaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he whose throat is beautiful",
+              "confidence": "high"
             },
             {
               "form": "vibudheśvaraḥ",
               "parts": [
-                "vibudheśvaraḥ"
+                "vibudha",
+                "īśvaraḥ"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + ī becomes e"
+              ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lord of the gods",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "ramārcito vidhir nāgarājayajñopavītavān",
-          "easy": "ramārcito vidhir nāgarāja-yajñopa-vītavān",
+          "easy": "ramārcito vidhir nāga-rāja-yajñopa-vītavān",
           "words": [
             {
               "form": "ramārcitaḥ",
               "parts": [
-                "ramārcitaḥ"
+                "ramā",
+                "arcitaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "worshipped by Lakṣmī",
+              "confidence": "high"
             },
             {
               "form": "vidhiḥ",
@@ -1152,20 +1364,22 @@
                 1
               ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the one who ordains",
+              "confidence": "high"
             },
             {
               "form": "nāgarājayajñopavītavān",
               "parts": [
-                "nāgarājayajñopavītavān"
+                "nāga",
+                "rāja",
+                "yajñopavītavān"
               ],
               "at": [
                 2
               ],
               "join": "ḥ before n becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who wears the king of snakes as his sacred thread",
+              "confidence": "high"
             }
           ]
         }
@@ -1173,7 +1387,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He who frightens reckless demons; he whose throat is beautiful; lord of the gods; worshipped by Lakṣmī; the one who ordains; he who wears the king of snakes as his sacred thread.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-12",
@@ -1183,40 +1399,47 @@
       "lines": [
         {
           "printed": "sthūlakaṇṭhaḥ svayaṃkartā sāmaghoṣapriyaḥ paraḥ",
-          "easy": "sthūlakaṇṭhaḥ svayaṃkartā sāmaghoṣa-priyaḥ paraḥ",
+          "easy": "sthūlakaṇṭhaḥ svayaṃkartā sāma-ghoṣa-priyaḥ paraḥ",
           "words": [
             {
               "form": "sthūlakaṇṭhaḥ",
               "parts": [
-                "sthūlakaṇṭhaḥ"
+                "sthūla",
+                "kaṇṭhaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "thick-necked",
+              "confidence": "high"
             },
             {
               "form": "svayaṃkartā",
               "parts": [
-                "svayaṃkartā"
+                "svayam",
+                "kartā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "m before k becomes ṃ"
+              ],
+              "meaning": "he who acts by himself",
+              "confidence": "high"
             },
             {
               "form": "sāmaghoṣapriyaḥ",
               "parts": [
-                "sāmaghoṣapriyaḥ"
+                "sāma",
+                "ghoṣa",
+                "priyaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fond of the sound of the Sāman chants",
+              "confidence": "high"
             },
             {
               "form": "paraḥ",
@@ -1226,25 +1449,38 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the highest",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "sthūlatuṇḍo’graṇīr dhīro vāgīśaḥ siddhidāyakaḥ",
-          "easy": "sthūlatuṇ-ḍo’graṇīr dhīro vāgīśaḥ siddhi-dāyakaḥ",
+          "easy": "sthūlatuṇḍo-’graṇīr dhīro vāgīśaḥ siddhi-dāyakaḥ",
           "words": [
             {
-              "form": "sthūlatuṇḍo’graṇīḥ",
+              "form": "sthūlatuṇḍaḥ",
               "parts": [
-                "sthūlatuṇḍo’graṇīḥ"
+                "sthūla",
+                "tuṇḍaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who has a great trunk",
+              "confidence": "high"
+            },
+            {
+              "form": "agraṇīḥ",
+              "parts": [
+                "agraṇīḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "the one who goes first",
+              "confidence": "high"
             },
             {
               "form": "dhīraḥ",
@@ -1255,31 +1491,36 @@
                 1
               ],
               "join": "ḥ before dh becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "steadfast",
+              "confidence": "high"
             },
             {
               "form": "vāgīśaḥ",
               "parts": [
-                "vāgīśaḥ"
+                "vāk",
+                "īśaḥ"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "k before ī becomes g"
+              ],
               "join": "aḥ before v becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lord of speech",
+              "confidence": "high"
             },
             {
               "form": "siddhidāyakaḥ",
               "parts": [
-                "siddhidāyakaḥ"
+                "siddhi",
+                "dāyakaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of success",
+              "confidence": "high"
             }
           ]
         }
@@ -1287,7 +1528,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Thick-necked; he who acts by himself; fond of the sound of the Sāman chants; the highest; he who has a great trunk; the one who goes first; steadfast; lord of speech; giver of success.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-13",
@@ -1297,47 +1540,72 @@
       "lines": [
         {
           "printed": "dūrvābilvapriyo’vyaktamūrtir adbhutamūrtimān",
-          "easy": "dūrvābilva-priyo’vyak-tamūrtir adbhuta-mūrtimān",
+          "easy": "dūrvā-bilva-priyo-’vyaktamūrtir adbhuta-mūrtimān",
           "words": [
             {
-              "form": "dūrvābilvapriyo’vyaktamūrtiḥ",
+              "form": "dūrvābilvapriyaḥ",
               "parts": [
-                "dūrvābilvapriyo’vyaktamūrtiḥ"
+                "dūrvā",
+                "bilva",
+                "priyaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fond of dūrvā grass and bilva leaves",
+              "confidence": "high"
+            },
+            {
+              "form": "avyaktamūrtiḥ",
+              "parts": [
+                "avyakta",
+                "mūrtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "he whose form is unseen",
+              "confidence": "high"
             },
             {
               "form": "adbhutamūrtimān",
               "parts": [
-                "adbhutamūrtimān"
+                "adbhuta",
+                "mūrtimān"
               ],
               "at": [
                 1
               ],
               "join": "ḥ before a becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who has a wonderful form",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "śailendratanujotsaṅgakhelanotsukamānasaḥ",
-          "easy": "śailendrata-nujotsaṅga-khelanotsu-kamānasaḥ",
+          "easy": "śailendra-tanujot-saṅga-khelanot-suka-mānasaḥ",
           "words": [
             {
               "form": "śailendratanujotsaṅgakhelanotsukamānasaḥ",
               "parts": [
-                "śailendratanujotsaṅgakhelanotsukamānasaḥ"
+                "śailendra",
+                "tanujā",
+                "utsaṅga",
+                "khelana",
+                "utsuka",
+                "mānasaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "ā + u becomes o",
+                "a + u becomes o"
+              ],
+              "meaning": "he whose heart longs to play on the lap of Pārvatī, the mountain’s daughter",
+              "confidence": "high"
             }
           ]
         }
@@ -1345,7 +1613,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Fond of dūrvā grass and bilva leaves; he whose form is unseen; he who has a wonderful form; he whose heart longs to play on the lap of Pārvatī, the mountain’s daughter.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-14",
@@ -1355,35 +1625,46 @@
       "lines": [
         {
           "printed": "svalāvaṇyasudhāsārajitamanmathavigrahaḥ",
-          "easy": "svalāvaṇya-sudhāsāra-jitamanma-thavigrahaḥ",
+          "easy": "svalāvaṇya-sudhā-sāra-jita-manmatha-vigrahaḥ",
           "words": [
             {
               "form": "svalāvaṇyasudhāsārajitamanmathavigrahaḥ",
               "parts": [
-                "svalāvaṇyasudhāsārajitamanmathavigrahaḥ"
+                "sva",
+                "lāvaṇya",
+                "sudhā",
+                "sāra",
+                "jita",
+                "manmatha",
+                "vigrahaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he whose own nectar-like beauty surpasses the form of the god of love",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "samastajagadādhāro māyī mūṣakavāhanaḥ",
-          "easy": "samastaja-gadādhāro māyī mūṣaka-vāhanaḥ",
+          "easy": "samasta-jagadā-dhāro māyī mūṣaka-vāhanaḥ",
           "words": [
             {
               "form": "samastajagadādhāraḥ",
               "parts": [
-                "samastajagadādhāraḥ"
+                "samasta",
+                "jagat",
+                "ādhāraḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "t before ā becomes d"
+              ],
+              "meaning": "support of the whole world",
+              "confidence": "high"
             },
             {
               "form": "māyī",
@@ -1394,19 +1675,20 @@
                 1
               ],
               "join": "aḥ before m becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "master of illusion",
+              "confidence": "high"
             },
             {
               "form": "mūṣakavāhanaḥ",
               "parts": [
-                "mūṣakavāhanaḥ"
+                "mūṣaka",
+                "vāhanaḥ"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he who rides a mouse",
+              "confidence": "high"
             }
           ]
         }
@@ -1414,7 +1696,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "He whose own nectar-like beauty surpasses the form of the god of love; support of the whole world; master of illusion; he who rides a mouse.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-names-15",
@@ -1424,7 +1708,7 @@
       "lines": [
         {
           "printed": "hṛṣṭas tuṣṭaḥ prasannātmā sarvasiddhipradāyakaḥ",
-          "easy": "hṛṣṭas tuṣṭaḥ prasannātmā sarva-siddhipra-dāyakaḥ",
+          "easy": "hṛṣṭas tuṣṭaḥ prasannātmā sarva-siddhi-pradāyakaḥ",
           "words": [
             {
               "form": "hṛṣṭaḥ",
@@ -1434,8 +1718,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "joyful",
+              "confidence": "high"
             },
             {
               "form": "tuṣṭaḥ",
@@ -1446,30 +1730,36 @@
                 1
               ],
               "join": "ḥ before t becomes s",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "content",
+              "confidence": "high"
             },
             {
               "form": "prasannātmā",
               "parts": [
-                "prasannātmā"
+                "prasanna",
+                "ātmā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "serene in himself",
+              "confidence": "high"
             },
             {
               "form": "sarvasiddhipradāyakaḥ",
               "parts": [
-                "sarvasiddhipradāyakaḥ"
+                "sarva",
+                "siddhi",
+                "pradāyakaḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of every success",
+              "confidence": "high"
             }
           ]
         },
@@ -1478,15 +1768,28 @@
           "easy": "aṣṭottara-śatenaivaṃ nāmnāṃ vighneśvaraṃ vibhum",
           "words": [
             {
-              "form": "aṣṭottaraśatenaivam",
+              "form": "aṣṭottaraśatena",
               "parts": [
-                "aṣṭottaraśatenaivam"
+                "aṣṭottara",
+                "śatena"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with one hundred and eight",
+              "confidence": "high"
+            },
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "in this way",
+              "confidence": "high"
             },
             {
               "form": "nāmnām",
@@ -1497,20 +1800,24 @@
                 1
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of names",
+              "confidence": "high"
             },
             {
               "form": "vighneśvaram",
               "parts": [
-                "vighneśvaram"
+                "vighna",
+                "īśvaram"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + ī becomes e"
+              ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the lord of obstacles",
+              "confidence": "high"
             },
             {
               "form": "vibhum",
@@ -1521,8 +1828,8 @@
                 3
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the all-pervading",
+              "confidence": "high"
             }
           ]
         }
@@ -1530,7 +1837,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Joyful; content; serene in himself; giver of every success. With these hundred and eight names of the lord of obstacles, the all-pervading,",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

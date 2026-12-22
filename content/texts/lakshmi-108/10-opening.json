@@ -1,6 +1,6 @@
 {
   "section": "opening",
-  "title": "Opening",
+  "title": "Before the 108 names of Lakṣmī",
   "verses": [
     {
       "id": "lakshmi-108-opening-1",
@@ -20,55 +20,59 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I salute",
+              "confidence": "high"
             },
             {
               "form": "padmakarām",
               "parts": [
-                "padmakarām"
+                "padma",
+                "karām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "her who holds lotuses in her hands",
+              "confidence": "high"
             },
             {
               "form": "prasannavadanām",
               "parts": [
-                "prasannavadanām"
+                "prasanna",
+                "vadanām"
               ],
               "at": [
                 2
               ],
               "join": "m before p becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of serene face",
+              "confidence": "high"
             },
             {
               "form": "saubhāgyadām",
               "parts": [
-                "saubhāgyadām"
+                "saubhāgya",
+                "dām"
               ],
               "at": [
                 3
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of good fortune",
+              "confidence": "high"
             },
             {
-              "form": "bhāgyadāṃ",
+              "form": "bhāgyadām",
               "parts": [
-                "bhāgyadāṃ"
+                "bhāgya",
+                "dām"
               ],
               "at": [
                 4
               ],
               "join": "m before bh becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of prosperity",
+              "confidence": "high"
             }
           ]
         },
@@ -84,43 +88,46 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with two hands",
+              "confidence": "high"
             },
             {
               "form": "abhayapradām",
               "parts": [
-                "abhayapradām"
+                "abhaya",
+                "pradām"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giving freedom from fear",
+              "confidence": "high"
             },
             {
               "form": "maṇigaṇaiḥ",
               "parts": [
-                "maṇigaṇaiḥ"
+                "maṇi",
+                "gaṇaiḥ"
               ],
               "at": [
                 2
               ],
               "join": "m before m becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with heaps of jewels",
+              "confidence": "high"
             },
             {
               "form": "nānāvidhaiḥ",
               "parts": [
-                "nānāvidhaiḥ"
+                "nānā",
+                "vidhaiḥ"
               ],
               "at": [
                 3
               ],
               "join": "ḥ before n becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of many kinds",
+              "confidence": "high"
             },
             {
               "form": "bhūṣitām",
@@ -131,48 +138,60 @@
                 4
               ],
               "join": "ḥ before bh becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "adorned",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "bhaktābhīṣṭavarapradāṃ hariharabrahmādibhiḥ sevitāṃ",
-          "easy": "bhaktābhīṣṭa-varapradāṃ hari-harabrah-mādibhiḥ sevitāṃ",
+          "easy": "bhaktābhīṣṭa-vara-pradāṃ harihara-brahmā-dibhiḥ sevitāṃ",
           "words": [
             {
               "form": "bhaktābhīṣṭavarapradām",
               "parts": [
-                "bhaktābhīṣṭavarapradām"
+                "bhakta",
+                "abhīṣṭa",
+                "vara",
+                "pradām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "giving devotees the boons they wish",
+              "confidence": "high"
             },
             {
               "form": "hariharabrahmādibhiḥ",
               "parts": [
-                "hariharabrahmādibhiḥ"
+                "hari",
+                "hara",
+                "brahma",
+                "ādibhiḥ"
               ],
               "at": [
                 1
               ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "by Viṣṇu, Śiva, Brahmā and others",
+              "confidence": "high"
             },
             {
-              "form": "sevitāṃ",
+              "form": "sevitām",
               "parts": [
-                "sevitāṃ"
+                "sevitām"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "served",
+              "confidence": "high"
             }
           ]
         },
@@ -188,19 +207,23 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "at her side",
+              "confidence": "high"
             },
             {
               "form": "paṅkajaśaṅkhapadmanidhibhiḥ",
               "parts": [
-                "paṅkajaśaṅkhapadmanidhibhiḥ"
+                "paṅkaja",
+                "śaṅkha",
+                "padma",
+                "nidhibhiḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with the treasures Lotus, Conch and Padma",
+              "confidence": "medium",
+              "note": "Two of the nine treasures are Śaṅkha and Padma. How paṅkaja, “lotus”, belongs with them is not clear."
             },
             {
               "form": "yuktām",
@@ -211,8 +234,8 @@
                 2
               ],
               "join": "ḥ before y becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "joined",
+              "confidence": "high"
             },
             {
               "form": "sadā",
@@ -223,8 +246,8 @@
                 3
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "always",
+              "confidence": "high"
             },
             {
               "form": "śaktibhiḥ",
@@ -234,8 +257,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with powers",
+              "confidence": "high"
             }
           ]
         }
@@ -243,7 +266,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I salute her who holds lotuses, whose face is serene, who gives good fortune and prosperity; whose two hands give freedom from fear; who is adorned with many kinds of jewels; who gives devotees the boons they wish; whom Viṣṇu, Śiva, Brahmā and others serve; at whose side are the treasures, and always her powers.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-opening-2",
@@ -253,46 +278,55 @@
       "lines": [
         {
           "printed": "sarasijanilaye sarojahaste dhavalatarāṃśukagandhamālyaśobhe",
-          "easy": "sarasi-janilaye saro-jahaste dhavala-tarāṃśu-kagandha-mālyaśobhe",
+          "easy": "sarasija-nilaye saroja-haste dhavala-tarāṃśuka-gandha-mālya-śobhe",
           "words": [
             {
               "form": "sarasijanilaye",
               "parts": [
-                "sarasijanilaye"
+                "sarasija",
+                "nilaye"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "O you who live in the lotus",
+              "confidence": "high"
             },
             {
               "form": "sarojahaste",
               "parts": [
-                "sarojahaste"
+                "saroja",
+                "haste"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with a lotus in your hand",
+              "confidence": "high"
             },
             {
               "form": "dhavalatarāṃśukagandhamālyaśobhe",
               "parts": [
-                "dhavalatarāṃśukagandhamālyaśobhe"
+                "dhavalatara",
+                "aṃśuka",
+                "gandha",
+                "mālya",
+                "śobhe"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "shining with the whitest cloth, perfume and garlands",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "bhagavati harivallabhe manojñe tribhuvanabhūtikari prasīda mahyam",
-          "easy": "bhagavati hari-vallabhe manojñe tribhuvana-bhūtikari prasīda mahyam",
+          "easy": "bhagavati hari-vallabhe manojñe tribhuvana-bhūti-kari prasīda mahyam",
           "words": [
             {
               "form": "bhagavati",
@@ -302,19 +336,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "O blessed lady",
+              "confidence": "high"
             },
             {
               "form": "harivallabhe",
               "parts": [
-                "harivallabhe"
+                "hari",
+                "vallabhe"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beloved of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "manojñe",
@@ -324,19 +359,21 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lovely",
+              "confidence": "high"
             },
             {
               "form": "tribhuvanabhūtikari",
               "parts": [
-                "tribhuvanabhūtikari"
+                "tribhuvana",
+                "bhūti",
+                "kari"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of prosperity to the three worlds",
+              "confidence": "high"
             },
             {
               "form": "prasīda",
@@ -346,8 +383,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "be gracious",
+              "confidence": "high"
             },
             {
               "form": "mahyam",
@@ -357,8 +394,8 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to me",
+              "confidence": "high"
             }
           ]
         }
@@ -366,7 +403,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "You live in the lotus and hold a lotus in your hand. You shine in the whitest cloth, with perfume and garlands. Blessed lady, beloved of Viṣṇu, lovely one, you make the three worlds prosper. Be gracious to me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

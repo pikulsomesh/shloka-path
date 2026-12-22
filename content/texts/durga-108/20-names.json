@@ -1,6 +1,6 @@
 {
   "section": "names",
-  "title": "The names",
+  "title": "The names of Durgā",
   "verses": [
     {
       "id": "durga-108-names-1",
@@ -20,8 +20,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the true one",
+              "confidence": "high"
             },
             {
               "form": "sādhvī",
@@ -31,19 +31,20 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the good",
+              "confidence": "high"
             },
             {
               "form": "bhavaprītā",
               "parts": [
-                "bhavaprītā"
+                "bhava",
+                "prītā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "dear to Śiva",
+              "confidence": "high"
             },
             {
               "form": "bhavānī",
@@ -53,19 +54,20 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "wife of Śiva",
+              "confidence": "high"
             },
             {
               "form": "bhavamocinī",
               "parts": [
-                "bhavamocinī"
+                "bhava",
+                "mocinī"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who frees from rebirth",
+              "confidence": "high"
             }
           ]
         },
@@ -81,8 +83,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the noble",
+              "confidence": "high"
             },
             {
               "form": "durgā",
@@ -92,19 +94,19 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is hard to reach and carries across hardship",
+              "confidence": "high"
             },
             {
-              "form": "jayāḥ",
+              "form": "jayā",
               "parts": [
-                "jayāḥ"
+                "jayā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "victory",
+              "confidence": "high"
             },
             {
               "form": "ādyā",
@@ -114,31 +116,33 @@
               "at": [
                 3
               ],
-              "join": "ḥ drops before ā",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "the first",
+              "confidence": "high"
             },
             {
               "form": "trinetrā",
               "parts": [
-                "trinetrā"
+                "tri",
+                "netrā"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "three-eyed",
+              "confidence": "high"
             },
             {
               "form": "śūladhāriṇī",
               "parts": [
-                "śūladhāriṇī"
+                "śūla",
+                "dhāriṇī"
               ],
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who holds the trident",
+              "confidence": "high"
             }
           ]
         }
@@ -146,7 +150,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The true one; the good; dear to Śiva; wife of Śiva; she who frees from rebirth; the noble; she who is hard to reach and carries across hardship; victory; the first; three-eyed; she who holds the trident.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-2",
@@ -161,13 +167,14 @@
             {
               "form": "pinākadhāriṇī",
               "parts": [
-                "pinākadhāriṇī"
+                "pināka",
+                "dhāriṇī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who holds Śiva’s bow",
+              "confidence": "high"
             },
             {
               "form": "citrā",
@@ -177,30 +184,32 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the wonderful",
+              "confidence": "high"
             },
             {
               "form": "candraghaṇṭā",
               "parts": [
-                "candraghaṇṭā"
+                "candra",
+                "ghaṇṭā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose bell is the moon",
+              "confidence": "high"
             },
             {
               "form": "mahātapāḥ",
               "parts": [
-                "mahātapāḥ"
+                "mahā",
+                "tapāḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of great austerity",
+              "confidence": "high"
             }
           ]
         },
@@ -216,8 +225,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the mind",
+              "confidence": "high"
             },
             {
               "form": "buddhiḥ",
@@ -228,8 +237,8 @@
                 1
               ],
               "join": "aḥ before b becomes o",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the understanding",
+              "confidence": "high"
             },
             {
               "form": "ahaṅkārā",
@@ -240,19 +249,20 @@
                 2
               ],
               "join": "ḥ before a becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the sense of I",
+              "confidence": "high"
             },
             {
               "form": "cittarūpā",
               "parts": [
-                "cittarūpā"
+                "citta",
+                "rūpā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose form is thought",
+              "confidence": "high"
             },
             {
               "form": "citā",
@@ -262,8 +272,9 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the funeral pyre",
+              "confidence": "medium",
+              "note": "It can also mean “gathered” or “covered”."
             },
             {
               "form": "citiḥ",
@@ -273,8 +284,8 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "awareness",
+              "confidence": "high"
             }
           ]
         }
@@ -282,7 +293,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She who holds Śiva’s bow; the wonderful; she whose bell is the moon; she of great austerity; the mind; the understanding; the sense of I; she whose form is thought; the funeral pyre; awareness.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-3",
@@ -292,18 +305,19 @@
       "lines": [
         {
           "printed": "sarvamantramayī satyā satyānandasvarūpiṇī",
-          "easy": "sarva-mantramayī satyā satyānanda-svarūpiṇī",
+          "easy": "sarva-mantramayī satyā satyā-nanda-svarūpiṇī",
           "words": [
             {
               "form": "sarvamantramayī",
               "parts": [
-                "sarvamantramayī"
+                "sarva",
+                "mantramayī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is made of all mantras",
+              "confidence": "high"
             },
             {
               "form": "satyā",
@@ -313,19 +327,25 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "truth",
+              "confidence": "high",
+              "note": "In the third verse, the version usually recited has sattā, “existence”."
             },
             {
               "form": "satyānandasvarūpiṇī",
               "parts": [
-                "satyānandasvarūpiṇī"
+                "satya",
+                "ānanda",
+                "svarūpiṇī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "she whose nature is truth and bliss",
+              "confidence": "high"
             }
           ]
         },
@@ -341,8 +361,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the endless",
+              "confidence": "high"
             },
             {
               "form": "bhāvinī",
@@ -352,8 +372,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who brings into being",
+              "confidence": "high"
             },
             {
               "form": "bhāvyā",
@@ -363,19 +383,24 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who should be meditated on",
+              "confidence": "high"
             },
             {
               "form": "bhavyābhavyā",
               "parts": [
-                "bhavyābhavyā"
+                "bhavya",
+                "abhavyā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the auspicious and the terrible",
+              "confidence": "medium",
+              "note": "It can also be read as two names, or as “the more than auspicious”."
             },
             {
               "form": "sadāgatiḥ",
@@ -385,8 +410,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the refuge at all times",
+              "confidence": "high"
             }
           ]
         }
@@ -394,7 +419,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She who is made of all mantras; truth; she whose nature is truth and bliss; the endless; she who brings into being; she who should be meditated on; the auspicious and the terrible; the refuge at all times.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-4",
@@ -409,24 +436,26 @@
             {
               "form": "śambhupatnī",
               "parts": [
-                "śambhupatnī"
+                "śambhu",
+                "patnī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "wife of Śambhu",
+              "confidence": "high"
             },
             {
               "form": "devamātā",
               "parts": [
-                "devamātā"
+                "deva",
+                "mātā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of the gods",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -436,8 +465,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "cintā",
@@ -447,19 +476,20 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "thought",
+              "confidence": "high"
             },
             {
               "form": "ratnapriyā",
               "parts": [
-                "ratnapriyā"
+                "ratna",
+                "priyā"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fond of jewels",
+              "confidence": "high"
             },
             {
               "form": "sadā",
@@ -469,47 +499,51 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "always",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "sarvavidyā dakṣakanyā dakṣayajñavināśinī",
-          "easy": "sarvavidyā dakṣakanyā dakṣayajña-vināśinī",
+          "easy": "sarvavidyā dakṣakanyā dakṣa-yajña-vināśinī",
           "words": [
             {
               "form": "sarvavidyā",
               "parts": [
-                "sarvavidyā"
+                "sarva",
+                "vidyā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "all knowledge",
+              "confidence": "high"
             },
             {
               "form": "dakṣakanyā",
               "parts": [
-                "dakṣakanyā"
+                "dakṣa",
+                "kanyā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "daughter of Dakṣa",
+              "confidence": "high"
             },
             {
               "form": "dakṣayajñavināśinī",
               "parts": [
-                "dakṣayajñavināśinī"
+                "dakṣa",
+                "yajña",
+                "vināśinī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who ended Dakṣa’s sacrifice",
+              "confidence": "high"
             }
           ]
         }
@@ -517,7 +551,10 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "metreNote": "The first line has one syllable too many. The wording usually recited begins with śāmbhavī, which fits",
+      "meaning": "Wife of Śambhu; mother of the gods; thought; fond of jewels; all knowledge; daughter of Dakṣa; she who ended Dakṣa’s sacrifice.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-5",
@@ -527,7 +564,7 @@
       "lines": [
         {
           "printed": "aparṇā caikavarṇā ca pāṭalā pāṭalāvatī",
-          "easy": "aparṇā caikavarṇā ca pāṭalā pāṭa-lāvatī",
+          "easy": "aparṇā caikavarṇā ca pāṭalā pāṭalā-vatī",
           "words": [
             {
               "form": "aparṇā",
@@ -537,19 +574,32 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who did not eat even leaves",
+              "confidence": "high"
             },
             {
-              "form": "caikavarṇā",
+              "form": "ca",
               "parts": [
-                "caikavarṇā"
+                "ca"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ekavarṇā",
+              "parts": [
+                "eka",
+                "varṇā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "she of one colour",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -559,8 +609,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "pāṭalā",
@@ -570,8 +620,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the rose-red",
+              "confidence": "high"
             },
             {
               "form": "pāṭalāvatī",
@@ -581,36 +631,43 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who wears trumpet flowers",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "paṭṭāmbaraparīdhānā kalamañjīrarañjinī",
-          "easy": "paṭṭāmbara-parīdhānā kalamañjī-rarañjinī",
+          "easy": "paṭṭāmbara-parīdhānā kala-mañjīra-rañjinī",
           "words": [
             {
               "form": "paṭṭāmbaraparīdhānā",
               "parts": [
-                "paṭṭāmbaraparīdhānā"
+                "paṭṭa",
+                "ambara",
+                "parīdhānā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she who is dressed in silk",
+              "confidence": "high"
             },
             {
               "form": "kalamañjīrarañjinī",
               "parts": [
-                "kalamañjīrarañjinī"
+                "kala",
+                "mañjīra",
+                "rañjinī"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who delights with softly ringing anklets",
+              "confidence": "high"
             }
           ]
         }
@@ -618,7 +675,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She who did not eat even leaves; she of one colour; the rose-red; she who wears trumpet flowers; she who is dressed in silk; she who delights with softly ringing anklets.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-6",
@@ -633,13 +692,14 @@
             {
               "form": "ameyavikramā",
               "parts": [
-                "ameyavikramā"
+                "ameya",
+                "vikramā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of measureless courage",
+              "confidence": "high"
             },
             {
               "form": "krūrā",
@@ -649,8 +709,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the cruel",
+              "confidence": "high"
             },
             {
               "form": "sundarī",
@@ -660,19 +720,20 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the beautiful",
+              "confidence": "high"
             },
             {
               "form": "kulasundarī",
               "parts": [
-                "kulasundarī"
+                "kula",
+                "sundarī"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beauty of the family",
+              "confidence": "high"
             }
           ]
         },
@@ -683,13 +744,14 @@
             {
               "form": "vanadurgā",
               "parts": [
-                "vanadurgā"
+                "vana",
+                "durgā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Durgā of the forest",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -699,8 +761,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "mātaṅgī",
@@ -710,19 +772,21 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Mātaṅgī",
+              "confidence": "high"
             },
             {
               "form": "mataṅgamunipūjitā",
               "parts": [
-                "mataṅgamunipūjitā"
+                "mataṅga",
+                "muni",
+                "pūjitā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "worshipped by the sage Mataṅga",
+              "confidence": "high"
             }
           ]
         }
@@ -730,7 +794,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She of measureless courage; the cruel; the beautiful; beauty of the family; Durgā of the forest; Mātaṅgī; worshipped by the sage Mataṅga.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-7",
@@ -750,8 +816,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Brahmā",
+              "confidence": "high"
             },
             {
               "form": "māheśvarī",
@@ -761,19 +827,31 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Śiva",
+              "confidence": "high"
             },
             {
-              "form": "caindrī",
+              "form": "ca",
               "parts": [
-                "caindrī"
+                "ca"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "aindrī",
+              "parts": [
+                "aindrī"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + ai becomes ai",
+              "meaning": "the power of Indra",
+              "confidence": "high"
             },
             {
               "form": "kaumārī",
@@ -783,8 +861,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Kumāra",
+              "confidence": "high"
             },
             {
               "form": "vaiṣṇavī",
@@ -794,8 +872,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "tathā",
@@ -805,14 +883,14 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and also",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "cāmuṇḍā caiva vārāhī lakṣmīś ca puruṣākṛtiḥ",
-          "easy": "cāmuṇḍā caiva vārāhī lakṣmīś ca puru-ṣākṛtiḥ",
+          "easy": "cāmuṇḍā caiva vārāhī lakṣmīś ca puruṣā-kṛtiḥ",
           "words": [
             {
               "form": "cāmuṇḍā",
@@ -822,19 +900,31 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Cāmuṇḍā",
+              "confidence": "high"
             },
             {
-              "form": "caiva",
+              "form": "ca",
               "parts": [
-                "caiva"
+                "ca"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
             },
             {
               "form": "vārāhī",
@@ -844,8 +934,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Varāha",
+              "confidence": "high"
             },
             {
               "form": "lakṣmīḥ",
@@ -855,8 +945,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Lakṣmī",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -867,19 +957,23 @@
                 4
               ],
               "join": "ḥ before c becomes ś",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "puruṣākṛtiḥ",
               "parts": [
-                "puruṣākṛtiḥ"
+                "puruṣa",
+                "ākṛtiḥ"
               ],
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "she who has the form of the Person",
+              "confidence": "high"
             }
           ]
         }
@@ -887,7 +981,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The power of Brahmā; the power of Śiva; the power of Indra; the power of Kumāra; the power of Viṣṇu; Cāmuṇḍā; the power of Varāha; Lakṣmī; she who has the form of the Person.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-8",
@@ -900,15 +996,27 @@
           "easy": "vimalot-karṣiṇī jñānā kriyā satyā ca vākpradā",
           "words": [
             {
-              "form": "vimalotkarṣiṇī",
+              "form": "vimalā",
               "parts": [
-                "vimalotkarṣiṇī"
+                "vimalā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the stainless",
+              "confidence": "high"
+            },
+            {
+              "form": "utkarṣiṇī",
+              "parts": [
+                "utkarṣiṇī"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ā + u becomes o",
+              "meaning": "she who lifts up",
+              "confidence": "high"
             },
             {
               "form": "jñānā",
@@ -918,8 +1026,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "knowledge",
+              "confidence": "high"
             },
             {
               "form": "kriyā",
@@ -929,8 +1037,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "action",
+              "confidence": "high"
             },
             {
               "form": "satyā",
@@ -940,8 +1048,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "truth",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -951,25 +1059,26 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "vākpradā",
               "parts": [
-                "vākpradā"
+                "vāk",
+                "pradā"
               ],
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of speech",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "bahulā bahulapremā sarvavāhanavāhanā",
-          "easy": "bahulā bahu-lapremā sarva-vāhana-vāhanā",
+          "easy": "bahulā bahula-premā sarva-vāhana-vāhanā",
           "words": [
             {
               "form": "bahulā",
@@ -979,30 +1088,33 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the abundant",
+              "confidence": "high"
             },
             {
               "form": "bahulapremā",
               "parts": [
-                "bahulapremā"
+                "bahula",
+                "premā"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose love is abundant",
+              "confidence": "high"
             },
             {
               "form": "sarvavāhanavāhanā",
               "parts": [
-                "sarvavāhanavāhanā"
+                "sarva",
+                "vāhana",
+                "vāhanā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who rides every mount",
+              "confidence": "high"
             }
           ]
         }
@@ -1010,7 +1122,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The stainless; she who lifts up; knowledge; action; truth; giver of speech; the abundant; she whose love is abundant; she who rides every mount.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-9",
@@ -1020,46 +1134,55 @@
       "lines": [
         {
           "printed": "niśumbhaśumbhahananī mahiṣāsuramardinī",
-          "easy": "niśumbhaśum-bhahananī mahiṣāsu-ramardinī",
+          "easy": "niśumbha-śumbha-hananī mahiṣā-sura-mardinī",
           "words": [
             {
               "form": "niśumbhaśumbhahananī",
               "parts": [
-                "niśumbhaśumbhahananī"
+                "niśumbha",
+                "śumbha",
+                "hananī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "slayer of Niśumbha and Śumbha",
+              "confidence": "high"
             },
             {
               "form": "mahiṣāsuramardinī",
               "parts": [
-                "mahiṣāsuramardinī"
+                "mahiṣa",
+                "asura",
+                "mardinī"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she who crushed the buffalo demon",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "madhukaiṭabhahantrī ca caṇḍamuṇḍavināśinī",
-          "easy": "madhukai-ṭabhahantrī ca caṇḍamuṇḍa-vināśinī",
+          "easy": "madhu-kaiṭabha-hantrī ca caṇḍa-muṇḍa-vināśinī",
           "words": [
             {
               "form": "madhukaiṭabhahantrī",
               "parts": [
-                "madhukaiṭabhahantrī"
+                "madhu",
+                "kaiṭabha",
+                "hantrī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "slayer of Madhu and Kaiṭabha",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1069,19 +1192,21 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "caṇḍamuṇḍavināśinī",
               "parts": [
-                "caṇḍamuṇḍavināśinī"
+                "caṇḍa",
+                "muṇḍa",
+                "vināśinī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "destroyer of Caṇḍa and Muṇḍa",
+              "confidence": "high"
             }
           ]
         }
@@ -1089,7 +1214,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Slayer of Niśumbha and Śumbha; she who crushed the buffalo demon; slayer of Madhu and Kaiṭabha; destroyer of Caṇḍa and Muṇḍa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-10",
@@ -1099,18 +1226,23 @@
       "lines": [
         {
           "printed": "sarvāsuravināśā ca sarvadānavaghātinī",
-          "easy": "sarvāsu-ravināśā ca sarva-dānava-ghātinī",
+          "easy": "sarvāsura-vināśā ca sarva-dānava-ghātinī",
           "words": [
             {
               "form": "sarvāsuravināśā",
               "parts": [
-                "sarvāsuravināśā"
+                "sarva",
+                "asura",
+                "vināśā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "end of all demons",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1120,19 +1252,21 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "sarvadānavaghātinī",
               "parts": [
-                "sarvadānavaghātinī"
+                "sarva",
+                "dānava",
+                "ghātinī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "slayer of all Dānavas",
+              "confidence": "high"
             }
           ]
         },
@@ -1143,13 +1277,14 @@
             {
               "form": "sarvaśāstramayī",
               "parts": [
-                "sarvaśāstramayī"
+                "sarva",
+                "śāstramayī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who is made of all scriptures",
+              "confidence": "high"
             },
             {
               "form": "vidyā",
@@ -1159,19 +1294,24 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "knowledge",
+              "confidence": "high"
             },
             {
               "form": "sarvāstradhāriṇī",
               "parts": [
-                "sarvāstradhāriṇī"
+                "sarva",
+                "astra",
+                "dhāriṇī"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "she who holds every weapon",
+              "confidence": "high"
             },
             {
               "form": "tathā",
@@ -1181,8 +1321,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and also",
+              "confidence": "high"
             }
           ]
         }
@@ -1190,7 +1330,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "End of all demons; slayer of all Dānavas; she who is made of all scriptures; knowledge; she who holds every weapon.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-11",
@@ -1200,30 +1342,47 @@
       "lines": [
         {
           "printed": "anekaśastrahastā ca anekāstrasya dhāriṇī",
-          "easy": "aneka-śastrahastā ca ane-kāstrasya dhāriṇī",
+          "easy": "aneka-śastra-hastā ca anekā-strasya dhāriṇī",
           "words": [
             {
               "form": "anekaśastrahastā",
               "parts": [
-                "anekaśastrahastā"
+                "aneka",
+                "śastra",
+                "hastā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who has many weapons in her hands",
+              "confidence": "high"
             },
             {
-              "form": "ca anekāstrasya",
+              "form": "ca",
               "parts": [
-                "ca anekāstrasya"
+                "ca"
               ],
               "at": [
-                1,
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "anekāstrasya",
+              "parts": [
+                "aneka",
+                "astrasya"
+              ],
+              "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet. It also does not know how these words join."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "of many missiles",
+              "confidence": "high"
             },
             {
               "form": "dhāriṇī",
@@ -1233,8 +1392,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the holder",
+              "confidence": "high"
             }
           ]
         },
@@ -1250,19 +1409,32 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the young girl",
+              "confidence": "high"
             },
             {
-              "form": "caikakanyā",
+              "form": "ca",
               "parts": [
-                "caikakanyā"
+                "ca"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ekakanyā",
+              "parts": [
+                "eka",
+                "kanyā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "the one maiden",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1272,8 +1444,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "kaiśorī",
@@ -1283,8 +1455,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the girl growing up",
+              "confidence": "high"
             },
             {
               "form": "yuvatī",
@@ -1294,8 +1466,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the young woman",
+              "confidence": "high"
             },
             {
               "form": "yatiḥ",
@@ -1305,8 +1477,8 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the ascetic",
+              "confidence": "high"
             }
           ]
         }
@@ -1314,7 +1486,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She who has many weapons in her hands; of many missiles; the holder; the young girl; the one maiden; the girl growing up; the young woman; the ascetic.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-12",
@@ -1334,19 +1508,31 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "not yet grown",
+              "confidence": "high"
             },
             {
-              "form": "caiva",
+              "form": "ca",
               "parts": [
-                "caiva"
+                "ca"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
             },
             {
               "form": "prauḍhā",
@@ -1356,8 +1542,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fully grown",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1367,30 +1553,32 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "vṛddhamātā",
               "parts": [
-                "vṛddhamātā"
+                "vṛddha",
+                "mātā"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the aged mother",
+              "confidence": "high"
             },
             {
               "form": "balapradā",
               "parts": [
-                "balapradā"
+                "bala",
+                "pradā"
               ],
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "giver of strength",
+              "confidence": "high"
             }
           ]
         },
@@ -1401,46 +1589,50 @@
             {
               "form": "mahādevī",
               "parts": [
-                "mahādevī"
+                "mahā",
+                "devī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the great goddess",
+              "confidence": "high"
             },
             {
               "form": "muktakeśī",
               "parts": [
-                "muktakeśī"
+                "mukta",
+                "keśī"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she whose hair is loose",
+              "confidence": "high"
             },
             {
               "form": "ghorarūpā",
               "parts": [
-                "ghorarūpā"
+                "ghora",
+                "rūpā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she of terrible form",
+              "confidence": "high"
             },
             {
               "form": "mahāphalā",
               "parts": [
-                "mahāphalā"
+                "mahā",
+                "phalā"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who gives great fruit",
+              "confidence": "high"
             }
           ]
         }
@@ -1448,7 +1640,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Not yet grown; fully grown; the aged mother; giver of strength; the great goddess; she whose hair is loose; she of terrible form; she who gives great fruit.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-13",
@@ -1463,24 +1657,26 @@
             {
               "form": "agnijvālā",
               "parts": [
-                "agnijvālā"
+                "agni",
+                "jvālā"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the flame of fire",
+              "confidence": "high"
             },
             {
               "form": "raudramukhī",
               "parts": [
-                "raudramukhī"
+                "raudra",
+                "mukhī"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fierce-faced",
+              "confidence": "high"
             },
             {
               "form": "kālarātriḥ",
@@ -1490,8 +1686,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the night of time",
+              "confidence": "high"
             },
             {
               "form": "tapasvinī",
@@ -1502,8 +1698,8 @@
                 3
               ],
               "join": "ḥ before t becomes s",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who practises austerity",
+              "confidence": "high"
             }
           ]
         },
@@ -1519,8 +1715,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of Nārāyaṇa",
+              "confidence": "high"
             },
             {
               "form": "bhadrakālī",
@@ -1530,30 +1726,36 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the auspicious Kālī",
+              "confidence": "high"
             },
             {
               "form": "viṣṇumāyā",
               "parts": [
-                "viṣṇumāyā"
+                "viṣṇu",
+                "māyā"
               ],
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the power of illusion of Viṣṇu",
+              "confidence": "high"
             },
             {
               "form": "jalodarī",
               "parts": [
-                "jalodarī"
+                "jala",
+                "udarī"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "she whose belly holds the waters",
+              "confidence": "medium",
+              "note": "The word usually means someone with a swollen belly."
             }
           ]
         }
@@ -1561,7 +1763,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "The flame of fire; fierce-faced; the night of time; she who practises austerity; the power of Nārāyaṇa; the auspicious Kālī; the power of illusion of Viṣṇu; she whose belly holds the waters.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "durga-108-names-14",
@@ -1576,13 +1780,14 @@
             {
               "form": "śivadūtī",
               "parts": [
-                "śivadūtī"
+                "śiva",
+                "dūtī"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who sent Śiva as her messenger",
+              "confidence": "high"
             },
             {
               "form": "karālī",
@@ -1592,31 +1797,46 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the dreadful",
+              "confidence": "high"
             },
             {
-              "form": "ca anantā",
+              "form": "ca",
               "parts": [
-                "ca anantā"
+                "ca"
               ],
               "at": [
-                2,
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "anantā",
+              "parts": [
+                "anantā"
+              ],
+              "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet. It also does not know how these words join."
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "the endless",
+              "confidence": "high"
             },
             {
               "form": "parameśvarī",
               "parts": [
-                "parameśvarī"
+                "parama",
+                "īśvarī"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the highest lady",
+              "confidence": "high"
             }
           ]
         },
@@ -1632,8 +1852,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Kātyāyanī",
+              "confidence": "high"
             },
             {
               "form": "ca",
@@ -1643,8 +1863,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "and",
+              "confidence": "high"
             },
             {
               "form": "sāvitrī",
@@ -1654,8 +1874,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Sāvitrī",
+              "confidence": "high"
             },
             {
               "form": "pratyakṣā",
@@ -1665,19 +1885,20 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who can be seen",
+              "confidence": "high"
             },
             {
               "form": "brahmavādinī",
               "parts": [
-                "brahmavādinī"
+                "brahma",
+                "vādinī"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "she who speaks of Brahman",
+              "confidence": "high"
             }
           ]
         }
@@ -1685,7 +1906,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "She who sent Śiva as her messenger; the dreadful; the endless; the highest lady; Kātyāyanī; Sāvitrī; she who can be seen; she who speaks of Brahman.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

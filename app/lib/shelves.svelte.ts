@@ -4,7 +4,7 @@ import { findText, findVerse, texts, type Text } from './text'
 /** The shelves, in the order they are shown. */
 // labels
 const kinds: Record<Kind, string> = {
-  names: 'Thousand names',
+  names: 'Lists of names',
   scripture: 'Gītā and Purāṇas',
   venkatesha: 'Veṅkaṭeśa, for the morning',
   hymns: 'Hymns',

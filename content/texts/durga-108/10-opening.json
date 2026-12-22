@@ -1,6 +1,6 @@
 {
   "section": "opening",
-  "title": "Opening",
+  "title": "Before the 108 names of Durgā",
   "verses": [
     {
       "id": "durga-108-opening-1",
@@ -10,18 +10,19 @@
       "lines": [
         {
           "printed": "śatanāma pravakṣyāmi śṛṇuṣva kamalānane",
-          "easy": "śatanāma pravakṣyāmi śṛṇuṣva kama-lānane",
+          "easy": "śatanāma pravakṣyāmi śṛṇuṣva kamalā-nane",
           "words": [
             {
               "form": "śatanāma",
               "parts": [
-                "śatanāma"
+                "śata",
+                "nāma"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the hundred names",
+              "confidence": "high"
             },
             {
               "form": "pravakṣyāmi",
@@ -31,8 +32,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I will tell",
+              "confidence": "high"
             },
             {
               "form": "śṛṇuṣva",
@@ -42,19 +43,23 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "listen",
+              "confidence": "high"
             },
             {
               "form": "kamalānane",
               "parts": [
-                "kamalānane"
+                "kamala",
+                "ānane"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "O lotus-faced one",
+              "confidence": "high"
             }
           ]
         },
@@ -70,19 +75,20 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of this",
+              "confidence": "high"
             },
             {
               "form": "prasādamātreṇa",
               "parts": [
-                "prasādamātreṇa"
+                "prasāda",
+                "mātreṇa"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "by the mere grace",
+              "confidence": "high"
             },
             {
               "form": "durgā",
@@ -92,8 +98,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Durgā",
+              "confidence": "high"
             },
             {
               "form": "prītā",
@@ -103,8 +109,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "pleased",
+              "confidence": "high"
             },
             {
               "form": "bhavet",
@@ -114,8 +120,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "becomes",
+              "confidence": "high"
             },
             {
               "form": "satī",
@@ -125,8 +131,8 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the true one",
+              "confidence": "high"
             }
           ]
         }
@@ -134,7 +140,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I will tell the hundred names. Listen, O lotus-faced one. By the mere grace of this hymn Durgā, the true one, is pleased.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

@@ -38,7 +38,7 @@ export const METRES: Record<string, number> = {
 export const TIMED_METRES = new Set(['arya', 'giti', 'upagiti', 'udgiti', 'matrasamaka'])
 
 export function fitsMetre(syllables: number, metre: string): boolean {
-  if (metre === 'prose' || TIMED_METRES.has(metre)) return true
+  if (metre === 'prose' || metre === 'names' || TIMED_METRES.has(metre)) return true
   const quarter = METRES[metre]
   if (!quarter) throw new Error(`Unknown metre "${metre}". Add it to app/lib/metre.ts`)
   return syllables === quarter || syllables === quarter * 2
@@ -48,6 +48,8 @@ export function fitsMetre(syllables: number, metre: string): boolean {
 export function dandaAfter(verse: Pick<Verse, 'metre' | 'lines'>, line: number): '' | '।' | '॥' {
   if (verse.metre === 'prose') return line === verse.lines.length - 1 ? '।' : ''
   if (line === verse.lines.length - 1) return '॥'
+  // A list with one name on each line.
+  if (verse.metre === 'names') return '।'
   const quarters = verse.lines
     .slice(0, line + 1)
     .reduce((sum, { printed }) => sum + (countSyllables(printed) <= METRES[verse.metre]! + 2 ? 1 : 2), 0)

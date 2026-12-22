@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 108 names of Lakṣmī",
   "verses": [
     {
       "id": "lakshmi-108-closing-1",
@@ -20,32 +20,40 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Lakṣmī",
+              "confidence": "high"
             },
             {
               "form": "kṣīrasamudrarājatanayām",
               "parts": [
-                "kṣīrasamudrarājatanayām"
+                "kṣīra",
+                "samudra",
+                "rāja",
+                "tanayām"
               ],
               "at": [
                 1
               ],
               "join": "m before k becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "daughter of the king of the milk ocean",
+              "confidence": "high"
             },
             {
-              "form": "śrīraṅgadhāmeśvarīṃ",
+              "form": "śrīraṅgadhāmeśvarīm",
               "parts": [
-                "śrīraṅgadhāmeśvarīṃ"
+                "śrīraṅga",
+                "dhāma",
+                "īśvarīm"
               ],
               "at": [
                 2
               ],
+              "inside": [
+                "a + ī becomes e"
+              ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "lady of the home at Śrīraṅgam",
+              "confidence": "high"
             }
           ]
         },
@@ -56,48 +64,69 @@
             {
               "form": "dāsībhūtasamastadevavanitām",
               "parts": [
-                "dāsībhūtasamastadevavanitām"
+                "dāsībhūta",
+                "samasta",
+                "deva",
+                "vanitām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "whom all the wives of the gods serve",
+              "confidence": "high"
             },
             {
               "form": "lokaikadīpāṅkurām",
               "parts": [
-                "lokaikadīpāṅkurām"
+                "loka",
+                "eka",
+                "dīpa",
+                "aṅkurām"
               ],
               "at": [
                 1
               ],
+              "inside": [
+                "a + e becomes ai",
+                "a + a becomes ā"
+              ],
               "join": "m before l becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the one small flame that lights the world",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "śrīmanmandakaṭākṣalabdhavibhavabrahmendragaṅgādharāṃ",
-          "easy": "śrīmanman-dakaṭāk-ṣalabdhavi-bhavabrah-mendragaṅ-gādharāṃ",
+          "easy": "śrīmanmanda-kaṭākṣa-labdha-vibhava-brahmendra-gaṅgā-dharāṃ",
           "words": [
             {
-              "form": "śrīmanmandakaṭākṣalabdhavibhavabrahmendragaṅgādharāṃ",
+              "form": "śrīmanmandakaṭākṣalabdhavibhavabrahmendragaṅgādharām",
               "parts": [
-                "śrīmanmandakaṭākṣalabdhavibhavabrahmendragaṅgādharāṃ"
+                "śrīmat",
+                "manda",
+                "kaṭākṣa",
+                "labdha",
+                "vibhava",
+                "brahma",
+                "indra",
+                "gaṅgādharām"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "t before m becomes n",
+                "a + i becomes e"
+              ],
+              "meaning": "from whose gentle side glance Brahmā, Indra and Śiva gained their greatness",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "tvāṃ trailokyakuṭumbinīṃ sarasijāṃ vande mukundapriyām",
-          "easy": "tvāṃ trailokya-kuṭumbinīṃ sarasijāṃ vande mukun-dapriyām",
+          "easy": "tvāṃ trailokya-kuṭumbinīṃ sarasijāṃ vande mukunda-priyām",
           "words": [
             {
               "form": "tvām",
@@ -107,32 +136,34 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "you",
+              "confidence": "high"
             },
             {
               "form": "trailokyakuṭumbinīm",
               "parts": [
-                "trailokyakuṭumbinīm"
+                "trailokya",
+                "kuṭumbinīm"
               ],
               "at": [
                 1
               ],
               "join": "m before t becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of the family of three worlds",
+              "confidence": "high"
             },
             {
               "form": "sarasijām",
               "parts": [
-                "sarasijām"
+                "sarasi",
+                "jām"
               ],
               "at": [
                 2
               ],
               "join": "m before s becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "born in a lotus pond",
+              "confidence": "high"
             },
             {
               "form": "vande",
@@ -143,19 +174,20 @@
                 3
               ],
               "join": "m before v becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "I salute",
+              "confidence": "high"
             },
             {
               "form": "mukundapriyām",
               "parts": [
-                "mukundapriyām"
+                "mukunda",
+                "priyām"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "beloved of Viṣṇu",
+              "confidence": "high"
             }
           ]
         }
@@ -163,7 +195,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "I salute Lakṣmī, daughter of the king of the milk ocean, lady of the home at Śrīraṅgam, whom all wives of the gods serve, the one small flame that lights the world, from whose gentle side glance Brahmā, Indra and Śiva gained their greatness, mother of the family of three worlds, born in a lotus pond, beloved of Viṣṇu.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "lakshmi-108-closing-2",
@@ -176,15 +210,15 @@
           "easy": "mātar namāmi kamale kamalā-yatākṣi",
           "words": [
             {
-              "form": "mātar",
+              "form": "mātaḥ",
               "parts": [
-                "mātar"
+                "mātaḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother",
+              "confidence": "high"
             },
             {
               "form": "namāmi",
@@ -194,8 +228,9 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "join": "ḥ before n becomes r",
+              "meaning": "I bow",
+              "confidence": "high"
             },
             {
               "form": "kamale",
@@ -205,19 +240,25 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "O lotus lady",
+              "confidence": "high"
             },
             {
               "form": "kamalāyatākṣi",
               "parts": [
-                "kamalāyatākṣi"
+                "kamala",
+                "āyata",
+                "akṣi"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "with eyes long as lotus petals",
+              "confidence": "high"
             }
           ]
         },
@@ -228,52 +269,61 @@
             {
               "form": "śrīviṣṇuhṛtkamalavāsini",
               "parts": [
-                "śrīviṣṇuhṛtkamalavāsini"
+                "śrī",
+                "viṣṇu",
+                "hṛt",
+                "kamala",
+                "vāsini"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "you who live in the lotus of Viṣṇu’s heart",
+              "confidence": "high"
             },
             {
               "form": "viśvamātaḥ",
               "parts": [
-                "viśvamātaḥ"
+                "viśva",
+                "mātaḥ"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "mother of all",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "kṣīrodaje kamalakomalagarbhagauri",
-          "easy": "kṣīrodaje kamala-komala-garbhagauri",
+          "easy": "kṣīrodaje kamala-komala-garbha-gauri",
           "words": [
             {
               "form": "kṣīrodaje",
               "parts": [
-                "kṣīrodaje"
+                "kṣīroda",
+                "je"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "born from the ocean of milk",
+              "confidence": "high"
             },
             {
               "form": "kamalakomalagarbhagauri",
               "parts": [
-                "kamalakomalagarbhagauri"
+                "kamala",
+                "komala",
+                "garbha",
+                "gauri"
               ],
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "fair as the soft heart of a lotus",
+              "confidence": "high"
             }
           ]
         },
@@ -289,8 +339,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "O Lakṣmī",
+              "confidence": "high"
             },
             {
               "form": "prasīda",
@@ -300,8 +350,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "be gracious",
+              "confidence": "high"
             },
             {
               "form": "satatam",
@@ -311,8 +361,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "always",
+              "confidence": "high"
             },
             {
               "form": "namatām",
@@ -323,8 +373,8 @@
                 3
               ],
               "join": "m before n becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "of those who bow",
+              "confidence": "high"
             },
             {
               "form": "śaraṇye",
@@ -335,8 +385,8 @@
                 4
               ],
               "join": "m before ś becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "O refuge",
+              "confidence": "high"
             }
           ]
         }
@@ -344,7 +394,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Mother, I bow to you, lotus lady with eyes long as lotus petals, who live in the lotus of Viṣṇu’s heart, mother of all, born from the ocean of milk, fair as the soft heart of a lotus. O Lakṣmī, refuge of those who bow, be gracious always.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }

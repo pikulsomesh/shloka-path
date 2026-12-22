@@ -1,6 +1,6 @@
 {
   "section": "closing",
-  "title": "Closing",
+  "title": "After the 108 names of Gaṇeśa",
   "verses": [
     {
       "id": "ganesha-108-closing-1",
@@ -20,8 +20,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he praised",
+              "confidence": "high"
             },
             {
               "form": "śaṅkaraḥ",
@@ -31,8 +31,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Śiva",
+              "confidence": "high"
             },
             {
               "form": "putram",
@@ -42,8 +42,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "his son",
+              "confidence": "high"
             },
             {
               "form": "tripuram",
@@ -54,8 +54,8 @@
                 3
               ],
               "join": "m before t becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "the three cities",
+              "confidence": "high"
             },
             {
               "form": "hantum",
@@ -66,8 +66,8 @@
                 4
               ],
               "join": "m before h becomes ṃ",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "to destroy",
+              "confidence": "high"
             },
             {
               "form": "udyataḥ",
@@ -77,14 +77,14 @@
               "at": [
                 5
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "about to",
+              "confidence": "high"
             }
           ]
         },
         {
           "printed": "yaḥ pūjayed anenaiva bhaktyā siddhivināyakam",
-          "easy": "yaḥ pūjayed anenaiva bhaktyā siddhivi-nāyakam",
+          "easy": "yaḥ pūjayed anenaiva bhaktyā siddhi-vināyakam",
           "words": [
             {
               "form": "yaḥ",
@@ -94,8 +94,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "who",
+              "confidence": "high"
             },
             {
               "form": "pūjayet",
@@ -105,20 +105,32 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "worships",
+              "confidence": "high"
             },
             {
-              "form": "anenaiva",
+              "form": "anena",
               "parts": [
-                "anenaiva"
+                "anena"
               ],
               "at": [
                 2
               ],
               "join": "t before a becomes d",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with this",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "very",
+              "confidence": "high"
             },
             {
               "form": "bhaktyā",
@@ -128,8 +140,8 @@
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with devotion",
+              "confidence": "high"
             },
             {
               "form": "siddhivināyakam",
@@ -139,8 +151,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "Gaṇeśa who gives success",
+              "confidence": "high"
             }
           ]
         }
@@ -148,7 +160,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "Śiva praised his son when he was about to destroy the three cities. Whoever worships Gaṇeśa, giver of success, with this hymn and with devotion,",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
       "id": "ganesha-108-closing-2",
@@ -158,30 +172,32 @@
       "lines": [
         {
           "printed": "dūrvādalair bilvapatraiḥ puṣpair vā candanākṣataiḥ",
-          "easy": "dūrvādalair bilvapatraiḥ puṣpair vā canda-nākṣataiḥ",
+          "easy": "dūrvādalair bilvapatraiḥ puṣpair vā candanā-kṣataiḥ",
           "words": [
             {
               "form": "dūrvādalaiḥ",
               "parts": [
-                "dūrvādalaiḥ"
+                "dūrvā",
+                "dalaiḥ"
               ],
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with blades of dūrvā grass",
+              "confidence": "high"
             },
             {
               "form": "bilvapatraiḥ",
               "parts": [
-                "bilvapatraiḥ"
+                "bilva",
+                "patraiḥ"
               ],
               "at": [
                 1
               ],
               "join": "ḥ before b becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with bilva leaves",
+              "confidence": "high"
             },
             {
               "form": "puṣpaiḥ",
@@ -191,8 +207,8 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "with flowers",
+              "confidence": "high"
             },
             {
               "form": "vā",
@@ -203,19 +219,23 @@
                 3
               ],
               "join": "ḥ before v becomes r",
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "or",
+              "confidence": "high"
             },
             {
               "form": "candanākṣataiḥ",
               "parts": [
-                "candanākṣataiḥ"
+                "candana",
+                "akṣataiḥ"
               ],
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "with sandal paste and unbroken rice",
+              "confidence": "high"
             }
           ]
         },
@@ -231,8 +251,8 @@
               "at": [
                 0
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "all",
+              "confidence": "high"
             },
             {
               "form": "kāmān",
@@ -242,8 +262,8 @@
               "at": [
                 1
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "wishes",
+              "confidence": "high"
             },
             {
               "form": "avāpnoti",
@@ -253,19 +273,20 @@
               "at": [
                 2
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he gains",
+              "confidence": "high"
             },
             {
               "form": "sarvavighnaiḥ",
               "parts": [
-                "sarvavighnaiḥ"
+                "sarva",
+                "vighnaiḥ"
               ],
               "at": [
                 3
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "from all obstacles",
+              "confidence": "high"
             },
             {
               "form": "pramucyate",
@@ -275,8 +296,8 @@
               "at": [
                 4
               ],
-              "confidence": "low",
-              "note": "Drafted by a program. Nobody has divided this word into its parts yet."
+              "meaning": "he is freed",
+              "confidence": "high"
             }
           ]
         }
@@ -284,7 +305,9 @@
       "review": {
         "breaks": "unreviewed",
         "audio": "unreviewed"
-      }
+      },
+      "meaning": "With blades of dūrvā grass, bilva leaves, flowers, sandal paste and unbroken rice, gains all wishes and is freed from all obstacles.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     }
   ]
 }
