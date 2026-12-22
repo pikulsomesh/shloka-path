@@ -39,6 +39,27 @@ const IRREGULAR = [
   ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
   ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
 ] as const
+/**
+ * Pairs around the pause in the middle of a line of the Śiva Sahasranāma, where the metre needs both vowels. The value
+ * is what a final aḥ turns into there.
+ */
+const APART: Record<string, '' | 'a' | 'o'> = {
+  'jñātvā antakāle': '',
+  'ca udagraḥ': '',
+  'ca ārdracarmāmbarāvṛtaḥ': '',
+  'vibhāgajñaḥ atulyaḥ': 'o',
+  'śriyāvāsī upadeśakaraḥ': '',
+  'ca atidīptaḥ': '',
+  'bījakartā adhyātmānugataḥ': '',
+  'mahājvālaḥ atidhūmraḥ': 'o',
+  'ca indriyam': '',
+  'eva ajitaḥ': '',
+  'ca abhigamyaḥ': '',
+  'devaḥ anukārī': 'a',
+  'vṛddhaḥ ativṛddhaḥ': 'o',
+  'karasthālī ūrdhvasaṃhananaḥ': '',
+  'sūkṣmātmā amṛtaḥ': '',
+}
 /** Words whose ḥ stands for an older r, which returns before a soft sound. */
 const HIDDEN_R = /punaḥ$/
 
@@ -70,6 +91,10 @@ export function join(first: string, second: string, word = first): Join {
 
   for (const [one, two, joined, change] of IRREGULAR)
     if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
+
+  const apart = APART[`${word} ${second}`]
+  if (apart !== undefined)
+    return { text: (apart ? a.slice(0, -2).join('') + apart : first) + second, change: 'the two vowels stay apart, because of the pause' }
 
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
@@ -141,6 +166,9 @@ const SPECIAL: Record<string, Join> = {
   'parame sthī': { text: 'parameṣṭhī', change: 's after e becomes ṣ, and the th after it becomes ṭh' },
   'su senaḥ': { text: 'suṣeṇaḥ', change: 's after u becomes ṣ, and the n after it becomes ṇ' },
   'para ayanam': { text: 'parāyaṇam', change: 'a + a becomes ā, and the r turns n into ṇ' },
+  'mahā oṣṭhaḥ': { text: 'mahoṣṭhaḥ', change: 'ā + o becomes o before oṣṭha, lip, which is allowed' },
+  'lambita oṣṭhaḥ': { text: 'lambitoṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'tāmra oṣṭhaḥ': { text: 'tāmroṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
   'vācaḥ patiḥ': { text: 'vācaspatiḥ', change: 'ḥ before p becomes s in this title' },
 }
 
