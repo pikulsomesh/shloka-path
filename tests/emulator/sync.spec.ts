@@ -123,6 +123,8 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
     dispatchEvent(new Event('shloka-path-changed'))
   })
   await written
+  // The laptop is closed meanwhile, or it could receive the place before the text is open there.
+  await laptop.goto('about:blank')
   await openAt(phone, 'ekadashi-day')
   await phone.getByRole('radio', { name: 'Vaishnava' }).check({ force: true })
   await openAt(phone, 'read/vsn-names-42')
@@ -132,8 +134,8 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   await expect.poll(() => phone.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-reading-place') ?? 'null')?.id)).toMatch(/vsn-names-4[23]/)
   await syncNow(phone)
 
-  // The laptop has the text open. It offers the place, and does not move the page by itself.
-  await openAt(laptop, 'read/vsn-names-2')
+  // The laptop is opened on the text. It offers the place, and does not move the page by itself.
+  await laptop.goto('./#/read/vsn-names-2')
   const offer = laptop.getByText(/On another device: Verse 4[23]/)
   await expect(offer).toBeVisible({ timeout: 15_000 })
   await expect(laptop.locator('#vsn-names-2')).toBeInViewport()
