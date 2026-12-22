@@ -1,0 +1,5519 @@
+{
+  "section": "chapter-1",
+  "title": "Chapter 1: Arjuna Viṣāda Yoga",
+  "verses": [
+    {
+      "id": "gita-1-1",
+      "section": "chapter-1",
+      "number": 1,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "dhṛtarāṣṭra uvāca",
+        "easy": "dhṛta-rāṣṭra uvāca",
+        "words": [
+          {
+            "form": "dhṛtarāṣṭraḥ",
+            "parts": ["dhṛtarāṣṭraḥ"],
+            "at": [0],
+            "meaning": "Dhṛtarāṣṭra",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "Sañjaya, when my people and the sons of Pāṇḍu had gathered on the field of dharma, on Kurukṣetra, eager to fight, what did they do?",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ",
+          "easy": "dharma-kṣetre kuru-kṣetre samavetā yuyutsavaḥ",
+          "words": [
+            {
+              "form": "dharmakṣetre",
+              "parts": ["dharma", "kṣetre"],
+              "at": [0],
+              "meaning": "on the field of dharma",
+              "confidence": "high"
+            },
+            {
+              "form": "kurukṣetre",
+              "parts": ["kuru", "kṣetre"],
+              "at": [1],
+              "meaning": "on the field of the Kurus, Kurukṣetra",
+              "confidence": "high"
+            },
+            {
+              "form": "samavetāḥ",
+              "parts": ["samavetāḥ"],
+              "at": [2],
+              "meaning": "gathered together",
+              "confidence": "high"
+            },
+            {
+              "form": "yuyutsavaḥ",
+              "parts": ["yuyutsavaḥ"],
+              "at": [3],
+              "join": "ḥ drops before y",
+              "meaning": "eager to fight",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "māmakāḥ pāṇḍavāścaiva kimakurvata sañjaya",
+          "easy": "māmakāḥ pāṇḍavāś-caiva kima-kurvata sañjaya",
+          "words": [
+            {
+              "form": "māmakāḥ",
+              "parts": ["māmakāḥ"],
+              "at": [0],
+              "meaning": "my people, my sons",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍavāḥ",
+              "parts": ["pāṇḍavāḥ"],
+              "at": [1],
+              "meaning": "the sons of Pāṇḍu",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [1],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": ["kim"],
+              "at": [2],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "akurvata",
+              "parts": ["akurvata"],
+              "at": [2],
+              "meaning": "did they do",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃjaya",
+              "parts": ["saṃjaya"],
+              "at": [3],
+              "meaning": "O Sañjaya",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-2",
+      "section": "chapter-1",
+      "number": 2,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "sañjaya uvāca",
+        "easy": "sañjaya uvāca",
+        "words": [
+          {
+            "form": "sañjayaḥ",
+            "parts": ["sañjayaḥ"],
+            "at": [0],
+            "meaning": "Sañjaya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "Now when King Duryodhana saw the army of the Pāṇḍavas drawn up for battle, he went up to his teacher and spoke these words.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "dṛṣṭvā tu pāṇḍavānīkaṃ vyūḍhaṃ duryodhanastadā",
+          "easy": "dṛṣṭvā tu pāṇḍavā-nīkaṃ vyūḍhaṃ duryodhanas-tadā",
+          "words": [
+            {
+              "form": "dṛṣṭvā",
+              "parts": ["dṛṣṭvā"],
+              "at": [0],
+              "meaning": "having seen",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": ["tu"],
+              "at": [1],
+              "meaning": "but, now",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍavānīkam",
+              "parts": ["pāṇḍava", "anīkam"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "meaning": "the army of the Pāṇḍavas",
+              "confidence": "high"
+            },
+            {
+              "form": "vyūḍham",
+              "parts": ["vyūḍham"],
+              "at": [3],
+              "join": "m before v becomes ṃ",
+              "meaning": "drawn up in battle order",
+              "confidence": "high"
+            },
+            {
+              "form": "duryodhanaḥ",
+              "parts": ["duryodhanaḥ"],
+              "at": [4],
+              "join": "m before d becomes ṃ",
+              "meaning": "Duryodhana",
+              "confidence": "high"
+            },
+            {
+              "form": "tadā",
+              "parts": ["tadā"],
+              "at": [4],
+              "join": "ḥ before t becomes s",
+              "meaning": "then",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ācāryamupasaṅgamya rājā vacanamabravīt",
+          "easy": "ācārya-mupa-saṅgamya rājā vacana-mabravīt",
+          "words": [
+            {
+              "form": "ācāryam",
+              "parts": ["ācāryam"],
+              "at": [0],
+              "meaning": "the teacher (Droṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "upasaṃgamya",
+              "parts": ["upasaṃgamya"],
+              "at": [0],
+              "meaning": "having gone up to",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": ["rājā"],
+              "at": [1],
+              "meaning": "the king",
+              "confidence": "high"
+            },
+            {
+              "form": "vacanam",
+              "parts": ["vacanam"],
+              "at": [2],
+              "meaning": "a speech, words",
+              "confidence": "high"
+            },
+            {
+              "form": "abravīt",
+              "parts": ["abravīt"],
+              "at": [2],
+              "meaning": "spoke",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-3",
+      "section": "chapter-1",
+      "number": 3,
+      "metre": "anushtubh",
+      "meaning": "Teacher, look at this great army of the sons of Pāṇḍu, drawn up by Drupada’s son, your own clever pupil.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "paśyaitāṃ pāṇḍuputrāṇāmācārya mahatīṃ camūm",
+          "easy": "paśyaitāṃ pāṇḍu-putrāṇā-mācārya mahatīṃ camūm",
+          "words": [
+            {
+              "form": "paśya",
+              "parts": ["paśya"],
+              "at": [0],
+              "meaning": "see",
+              "confidence": "high"
+            },
+            {
+              "form": "etām",
+              "parts": ["etām"],
+              "at": [0],
+              "join": "a + e becomes ai",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍuputrāṇām",
+              "parts": ["pāṇḍu", "putrāṇām"],
+              "at": [1],
+              "join": "m before p becomes ṃ",
+              "meaning": "of the sons of Pāṇḍu",
+              "confidence": "high"
+            },
+            {
+              "form": "ācārya",
+              "parts": ["ācārya"],
+              "at": [1],
+              "meaning": "O teacher",
+              "confidence": "high"
+            },
+            {
+              "form": "mahatīm",
+              "parts": ["mahatīm"],
+              "at": [2],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "camūm",
+              "parts": ["camūm"],
+              "at": [3],
+              "join": "m before c becomes ṃ",
+              "meaning": "army",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vyūḍhāṃ drupadaputreṇa tava śiṣyeṇa dhīmatā",
+          "easy": "vyūḍhāṃ drupada-putreṇa tava śiṣyeṇa dhīmatā",
+          "words": [
+            {
+              "form": "vyūḍhām",
+              "parts": ["vyūḍhām"],
+              "at": [0],
+              "meaning": "drawn up in battle order",
+              "confidence": "high"
+            },
+            {
+              "form": "drupadaputreṇa",
+              "parts": ["drupada", "putreṇa"],
+              "at": [1],
+              "join": "m before d becomes ṃ",
+              "meaning": "by the son of Drupada (Dhṛṣṭadyumna)",
+              "confidence": "high"
+            },
+            {
+              "form": "tava",
+              "parts": ["tava"],
+              "at": [2],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "śiṣyeṇa",
+              "parts": ["śiṣyeṇa"],
+              "at": [3],
+              "meaning": "by the pupil",
+              "confidence": "high"
+            },
+            {
+              "form": "dhīmatā",
+              "parts": ["dhīmatā"],
+              "at": [4],
+              "meaning": "clever, skilled",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-4",
+      "section": "chapter-1",
+      "number": 4,
+      "metre": "anushtubh",
+      "meaning": "Here are heroes, great archers, the equals of Bhīma and Arjuna in battle: Yuyudhāna, Virāṭa, and Drupada, the great chariot warrior;",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi",
+          "easy": "atra śūrā maheṣvāsā bhīmārjuna-samā yudhi",
+          "words": [
+            {
+              "form": "atra",
+              "parts": ["atra"],
+              "at": [0],
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "śūrāḥ",
+              "parts": ["śūrāḥ"],
+              "at": [1],
+              "meaning": "heroes",
+              "confidence": "high"
+            },
+            {
+              "form": "maheṣvāsāḥ",
+              "parts": ["mahā", "iṣvāsāḥ"],
+              "at": [2],
+              "inside": ["ā + i becomes e"],
+              "join": "ḥ drops before m",
+              "meaning": "great archers",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīmārjunasamāḥ",
+              "parts": ["bhīma", "arjuna", "samāḥ"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "join": "ḥ drops before bh",
+              "meaning": "equal to Bhīma and Arjuna",
+              "confidence": "high"
+            },
+            {
+              "form": "yudhi",
+              "parts": ["yudhi"],
+              "at": [4],
+              "join": "ḥ drops before y",
+              "meaning": "in battle",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yuyudhāno virāṭaśca drupadaśca mahārathaḥ",
+          "easy": "yuyudhāno virāṭaśca drupadaśca mahā-rathaḥ",
+          "words": [
+            {
+              "form": "yuyudhānaḥ",
+              "parts": ["yuyudhānaḥ"],
+              "at": [0],
+              "meaning": "Yuyudhāna (Sātyaki)",
+              "confidence": "high"
+            },
+            {
+              "form": "virāṭaḥ",
+              "parts": ["virāṭaḥ"],
+              "at": [1],
+              "join": "aḥ before v becomes o",
+              "meaning": "Virāṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "drupadaḥ",
+              "parts": ["drupadaḥ"],
+              "at": [2],
+              "meaning": "Drupada",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mahārathaḥ",
+              "parts": ["mahā", "rathaḥ"],
+              "at": [3],
+              "meaning": "the great chariot warrior",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-5",
+      "section": "chapter-1",
+      "number": 5,
+      "metre": "anushtubh",
+      "meaning": "Dhṛṣṭaketu, Cekitāna and the valiant king of Kāśi; Purujit, Kuntibhoja and Śaibya, that bull among men;",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "dhṛṣṭaketuścekitānaḥ kāśirājaśca vīryavān",
+          "easy": "dhṛṣṭaketuś-cekitānaḥ kāśi-rājaśca vīryavān",
+          "words": [
+            {
+              "form": "dhṛṣṭaketuḥ",
+              "parts": ["dhṛṣṭaketuḥ"],
+              "at": [0],
+              "meaning": "Dhṛṣṭaketu",
+              "confidence": "high"
+            },
+            {
+              "form": "cekitānaḥ",
+              "parts": ["cekitānaḥ"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "Cekitāna",
+              "confidence": "high"
+            },
+            {
+              "form": "kāśirājaḥ",
+              "parts": ["kāśi", "rājaḥ"],
+              "at": [1],
+              "meaning": "the king of Kāśi",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vīryavān",
+              "parts": ["vīryavān"],
+              "at": [2],
+              "meaning": "valiant, full of strength",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "purujitkuntibhojaśca śaibyaśca narapuṅgavaḥ",
+          "easy": "purujit-kuntibhojaś-ca śaibyaśca nara-puṅgavaḥ",
+          "words": [
+            {
+              "form": "purujit",
+              "parts": ["purujit"],
+              "at": [0],
+              "meaning": "Purujit",
+              "confidence": "medium",
+              "note": "The verse can be read as naming two men, Purujit and Kuntibhoja, or only one."
+            },
+            {
+              "form": "kuntibhojaḥ",
+              "parts": ["kuntibhojaḥ"],
+              "at": [0],
+              "meaning": "Kuntibhoja",
+              "confidence": "medium",
+              "alternatives": [
+                "a family name belonging to Purujit: \"Purujit of the Kuntibhojas\""
+              ]
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śaibyaḥ",
+              "parts": ["śaibyaḥ"],
+              "at": [1],
+              "meaning": "Śaibya, king of the Śibis",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "narapuṃgavaḥ",
+              "parts": ["nara", "puṃgavaḥ"],
+              "at": [2],
+              "meaning": "a bull among men",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-6",
+      "section": "chapter-1",
+      "number": 6,
+      "metre": "anushtubh",
+      "meaning": "bold Yudhāmanyu and valiant Uttamaujas; the son of Subhadrā and the sons of Draupadī. Every one of them is a great chariot warrior.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yudhāmanyuśca vikrānta uttamaujāśca vīryavān",
+          "easy": "yudhāmanyuś-ca vikrānta uttamaujāś-ca vīryavān",
+          "words": [
+            {
+              "form": "yudhāmanyuḥ",
+              "parts": ["yudhāmanyuḥ"],
+              "at": [0],
+              "meaning": "Yudhāmanyu",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vikrāntaḥ",
+              "parts": ["vikrāntaḥ"],
+              "at": [1],
+              "meaning": "bold, striding forward",
+              "confidence": "high"
+            },
+            {
+              "form": "uttamaujāḥ",
+              "parts": ["uttamaujāḥ"],
+              "at": [2],
+              "join": "ḥ drops before u",
+              "meaning": "Uttamaujas",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "vīryavān",
+              "parts": ["vīryavān"],
+              "at": [3],
+              "meaning": "valiant, full of strength",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saubhadro draupadeyāśca sarva eva mahārathāḥ",
+          "easy": "saubhadro draupadeyāś-ca sarva eva mahā-rathāḥ",
+          "words": [
+            {
+              "form": "saubhadraḥ",
+              "parts": ["saubhadraḥ"],
+              "at": [0],
+              "meaning": "the son of Subhadrā (Abhimanyu)",
+              "confidence": "high"
+            },
+            {
+              "form": "draupadeyāḥ",
+              "parts": ["draupadeyāḥ"],
+              "at": [1],
+              "join": "aḥ before d becomes o",
+              "meaning": "the sons of Draupadī",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sarve",
+              "parts": ["sarve"],
+              "at": [2],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [3],
+              "join": "e before e becomes a",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "mahārathāḥ",
+              "parts": ["mahā", "rathāḥ"],
+              "at": [4],
+              "meaning": "great chariot warriors",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-7",
+      "section": "chapter-1",
+      "number": 7,
+      "metre": "anushtubh",
+      "meaning": "But take note, best of the twice-born, of the outstanding men on our side, the leaders of my army. I name them so that you know them.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "asmākaṃ tu viśiṣṭā ye tānnibodha dvijottama",
+          "easy": "asmākaṃ tu viśiṣṭā ye tān-nibodha dvijottama",
+          "words": [
+            {
+              "form": "asmākam",
+              "parts": ["asmākam"],
+              "at": [0],
+              "meaning": "of us, ours",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": ["tu"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "viśiṣṭāḥ",
+              "parts": ["viśiṣṭāḥ"],
+              "at": [2],
+              "meaning": "outstanding",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": ["ye"],
+              "at": [3],
+              "join": "ḥ drops before y",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "tān",
+              "parts": ["tān"],
+              "at": [4],
+              "meaning": "them",
+              "confidence": "high"
+            },
+            {
+              "form": "nibodha",
+              "parts": ["nibodha"],
+              "at": [4],
+              "meaning": "learn of, take note of",
+              "confidence": "high"
+            },
+            {
+              "form": "dvijottama",
+              "parts": ["dvija", "uttama"],
+              "at": [5],
+              "inside": ["a + u becomes o"],
+              "meaning": "O best of the twice-born (Droṇa)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāyakā mama sainyasya saṃjñārthaṃ tānbravīmi te",
+          "easy": "nāyakā mama sainyasya saṃjñārthaṃ tān-bravīmi te",
+          "words": [
+            {
+              "form": "nāyakāḥ",
+              "parts": ["nāyakāḥ"],
+              "at": [0],
+              "meaning": "the leaders",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": ["mama"],
+              "at": [1],
+              "join": "ḥ drops before m",
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "sainyasya",
+              "parts": ["sainyasya"],
+              "at": [2],
+              "meaning": "of the army",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃjñārtham",
+              "parts": ["saṃjñā", "artham"],
+              "at": [3],
+              "inside": ["ā + a becomes ā"],
+              "meaning": "for your information, to name them",
+              "confidence": "high"
+            },
+            {
+              "form": "tān",
+              "parts": ["tān"],
+              "at": [4],
+              "join": "m before t becomes ṃ",
+              "meaning": "them",
+              "confidence": "high"
+            },
+            {
+              "form": "bravīmi",
+              "parts": ["bravīmi"],
+              "at": [4],
+              "meaning": "I tell",
+              "confidence": "high"
+            },
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [5],
+              "meaning": "to you",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-8",
+      "section": "chapter-1",
+      "number": 8,
+      "metre": "anushtubh",
+      "meaning": "There are you yourself, Bhīṣma, Karṇa, and Kṛpa, the victor in battle; Aśvatthāman, Vikarṇa, and the son of Somadatta as well;",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ",
+          "easy": "bhavān-bhīṣmaśca karṇaśca kṛpaśca samitiñ-jayaḥ",
+          "words": [
+            {
+              "form": "bhavān",
+              "parts": ["bhavān"],
+              "at": [0],
+              "meaning": "you, sir",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīṣmaḥ",
+              "parts": ["bhīṣmaḥ"],
+              "at": [0],
+              "meaning": "Bhīṣma",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "karṇaḥ",
+              "parts": ["karṇaḥ"],
+              "at": [1],
+              "meaning": "Karṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpaḥ",
+              "parts": ["kṛpaḥ"],
+              "at": [2],
+              "meaning": "Kṛpa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "samitiṃjayaḥ",
+              "parts": ["samitim", "jayaḥ"],
+              "at": [3],
+              "inside": ["m before j becomes ṃ"],
+              "meaning": "victorious in battle",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "aśvatthāmā vikarṇaśca saumadattistathaiva ca",
+          "easy": "aśvatthāmā vikarṇaśca saumadattis-tathaiva ca",
+          "words": [
+            {
+              "form": "aśvatthāmā",
+              "parts": ["aśvatthāmā"],
+              "at": [0],
+              "meaning": "Aśvatthāman",
+              "confidence": "high"
+            },
+            {
+              "form": "vikarṇaḥ",
+              "parts": ["vikarṇaḥ"],
+              "at": [1],
+              "meaning": "Vikarṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "saumadattiḥ",
+              "parts": ["saumadattiḥ"],
+              "at": [2],
+              "meaning": "the son of Somadatta",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": ["tathā"],
+              "at": [2],
+              "join": "ḥ before t becomes s",
+              "meaning": "likewise",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [2],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-9",
+      "section": "chapter-1",
+      "number": 9,
+      "metre": "anushtubh",
+      "meaning": "and many other heroes who have staked their lives for my sake. They carry weapons of many kinds, and all are skilled in war.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ",
+          "easy": "anye ca bahavaḥ śūrā madarthe tyakta-jīvitāḥ",
+          "words": [
+            {
+              "form": "anye",
+              "parts": ["anye"],
+              "at": [0],
+              "meaning": "other",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bahavaḥ",
+              "parts": ["bahavaḥ"],
+              "at": [2],
+              "meaning": "many",
+              "confidence": "high"
+            },
+            {
+              "form": "śūrāḥ",
+              "parts": ["śūrāḥ"],
+              "at": [3],
+              "meaning": "heroes",
+              "confidence": "high"
+            },
+            {
+              "form": "madarthe",
+              "parts": ["mat", "arthe"],
+              "at": [4],
+              "inside": ["t before a becomes d"],
+              "join": "ḥ drops before m",
+              "meaning": "for my sake",
+              "confidence": "high"
+            },
+            {
+              "form": "tyaktajīvitāḥ",
+              "parts": ["tyakta", "jīvitāḥ"],
+              "at": [5],
+              "meaning": "who have given up their lives, who are ready to die",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ",
+          "easy": "nānā-śastra-praharaṇāḥ sarve yuddha-viśāradāḥ",
+          "words": [
+            {
+              "form": "nānāśastrapraharaṇāḥ",
+              "parts": ["nānā", "śastra", "praharaṇāḥ"],
+              "at": [0],
+              "meaning": "armed with weapons of many kinds",
+              "confidence": "high"
+            },
+            {
+              "form": "sarve",
+              "parts": ["sarve"],
+              "at": [1],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhaviśāradāḥ",
+              "parts": ["yuddha", "viśāradāḥ"],
+              "at": [2],
+              "meaning": "skilled in war",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-10",
+      "section": "chapter-1",
+      "number": 10,
+      "metre": "anushtubh",
+      "meaning": "That force of ours, guarded by Bhīṣma, is without limit, but this force of theirs, guarded by Bhīma, is limited.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "aparyāptaṃ tadasmākaṃ balaṃ bhīṣmābhirakṣitam",
+          "easy": "aparyāptaṃ tadasmākaṃ balaṃ bhīṣmā-bhirakṣitam",
+          "words": [
+            {
+              "form": "aparyāptam",
+              "parts": ["a", "paryāptam"],
+              "at": [0],
+              "meaning": "unlimited",
+              "confidence": "low",
+              "note": "The split is clear, but the sense is much debated, and it decides whether Duryodhana is boasting or worried.",
+              "alternatives": [
+                "not enough: \"our force is insufficient\""
+              ]
+            },
+            {
+              "form": "tat",
+              "parts": ["tat"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "asmākam",
+              "parts": ["asmākam"],
+              "at": [1],
+              "join": "t before a becomes d",
+              "meaning": "our",
+              "confidence": "high"
+            },
+            {
+              "form": "balam",
+              "parts": ["balam"],
+              "at": [2],
+              "join": "m before b becomes ṃ",
+              "meaning": "force",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīṣmābhirakṣitam",
+              "parts": ["bhīṣma", "abhirakṣitam"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "join": "m before bh becomes ṃ",
+              "meaning": "guarded by Bhīṣma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paryāptaṃ tvidameteṣāṃ balaṃ bhīmābhirakṣitam",
+          "easy": "paryāptaṃ tvida-meteṣāṃ balaṃ bhīmā-bhirakṣitam",
+          "words": [
+            {
+              "form": "paryāptam",
+              "parts": ["paryāptam"],
+              "at": [0],
+              "meaning": "limited",
+              "confidence": "low",
+              "note": "This word is the opposite of aparyāptam, so the two must be read together.",
+              "alternatives": [
+                "enough: \"their force is sufficient\""
+              ]
+            },
+            {
+              "form": "tu",
+              "parts": ["tu"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [1],
+              "join": "u + i becomes vi",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "eteṣām",
+              "parts": ["eteṣām"],
+              "at": [1],
+              "meaning": "of these men",
+              "confidence": "high"
+            },
+            {
+              "form": "balam",
+              "parts": ["balam"],
+              "at": [2],
+              "join": "m before b becomes ṃ",
+              "meaning": "force",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīmābhirakṣitam",
+              "parts": ["bhīma", "abhirakṣitam"],
+              "at": [3],
+              "inside": ["a + a becomes ā"],
+              "join": "m before bh becomes ṃ",
+              "meaning": "guarded by Bhīma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-11",
+      "section": "chapter-1",
+      "number": 11,
+      "metre": "anushtubh",
+      "meaning": "So all of you, stationed in your assigned places at every point of entry, must guard Bhīṣma above all.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "ayaneṣu ca sarveṣu yathābhāgamavasthitāḥ",
+          "easy": "ayaneṣu ca sarveṣu yathā-bhāga-mavasthitāḥ",
+          "words": [
+            {
+              "form": "ayaneṣu",
+              "parts": ["ayaneṣu"],
+              "at": [0],
+              "meaning": "at the points of entry, in the positions",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sarveṣu",
+              "parts": ["sarveṣu"],
+              "at": [2],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "yathābhāgam",
+              "parts": ["yathā", "bhāgam"],
+              "at": [3],
+              "meaning": "each in the assigned place",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthitāḥ",
+              "parts": ["avasthitāḥ"],
+              "at": [3],
+              "meaning": "stationed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhīṣmamevābhirakṣantu bhavantaḥ sarva eva hi",
+          "easy": "bhīṣma-mevā-bhirakṣantu bhavantaḥ sarva eva hi",
+          "words": [
+            {
+              "form": "bhīṣmam",
+              "parts": ["bhīṣmam"],
+              "at": [0],
+              "meaning": "Bhīṣma",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [0],
+              "meaning": "above all, alone",
+              "confidence": "high"
+            },
+            {
+              "form": "abhirakṣantu",
+              "parts": ["abhirakṣantu"],
+              "at": [0],
+              "join": "a + a becomes ā",
+              "meaning": "guard",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavantaḥ",
+              "parts": ["bhavantaḥ"],
+              "at": [1],
+              "meaning": "you, sirs",
+              "confidence": "high"
+            },
+            {
+              "form": "sarve",
+              "parts": ["sarve"],
+              "at": [2],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [3],
+              "join": "e before e becomes a",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": ["hi"],
+              "at": [4],
+              "meaning": "surely",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-12",
+      "section": "chapter-1",
+      "number": 12,
+      "metre": "anushtubh",
+      "meaning": "To gladden him, the mighty grandfather, eldest of the Kurus, gave a loud roar like a lion’s and blew his conch.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "tasya saṃjanayanharṣaṃ kuruvṛddhaḥ pitāmahaḥ",
+          "easy": "tasya saṃjanayan-harṣaṃ kuru-vṛddhaḥ pitāmahaḥ",
+          "words": [
+            {
+              "form": "tasya",
+              "parts": ["tasya"],
+              "at": [0],
+              "meaning": "his, in him (Duryodhana)",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃjanayan",
+              "parts": ["saṃjanayan"],
+              "at": [1],
+              "meaning": "producing",
+              "confidence": "high"
+            },
+            {
+              "form": "harṣam",
+              "parts": ["harṣam"],
+              "at": [1],
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "kuruvṛddhaḥ",
+              "parts": ["kuru", "vṛddhaḥ"],
+              "at": [2],
+              "join": "m before k becomes ṃ",
+              "meaning": "the eldest of the Kurus",
+              "confidence": "high"
+            },
+            {
+              "form": "pitāmahaḥ",
+              "parts": ["pitāmahaḥ"],
+              "at": [3],
+              "meaning": "the grandfather (Bhīṣma)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "siṃhanādaṃ vinadyoccaiḥ śaṅkhaṃ dadhmau pratāpavān",
+          "easy": "siṃha-nādaṃ vinadyoccaiḥ śaṅkhaṃ dadhmau pratāpavān",
+          "words": [
+            {
+              "form": "siṃhanādam",
+              "parts": ["siṃha", "nādam"],
+              "at": [0],
+              "meaning": "a lion's roar",
+              "confidence": "high"
+            },
+            {
+              "form": "vinadya",
+              "parts": ["vinadya"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "having sounded",
+              "confidence": "high"
+            },
+            {
+              "form": "uccaiḥ",
+              "parts": ["uccaiḥ"],
+              "at": [1],
+              "join": "a + u becomes o",
+              "meaning": "loudly",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkham",
+              "parts": ["śaṅkham"],
+              "at": [2],
+              "meaning": "a conch",
+              "confidence": "high"
+            },
+            {
+              "form": "dadhmau",
+              "parts": ["dadhmau"],
+              "at": [3],
+              "join": "m before d becomes ṃ",
+              "meaning": "blew",
+              "confidence": "high"
+            },
+            {
+              "form": "pratāpavān",
+              "parts": ["pratāpavān"],
+              "at": [4],
+              "meaning": "the mighty one",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-13",
+      "section": "chapter-1",
+      "number": 13,
+      "metre": "anushtubh",
+      "meaning": "Then all at once conches, kettledrums, small and large drums and horns sounded, and the noise was tumultuous.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ",
+          "easy": "tataḥ śaṅkhāśca bheryaśca paṇavā-naka-gomukhāḥ",
+          "words": [
+            {
+              "form": "tataḥ",
+              "parts": ["tataḥ"],
+              "at": [0],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhāḥ",
+              "parts": ["śaṅkhāḥ"],
+              "at": [1],
+              "meaning": "conches",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bheryaḥ",
+              "parts": ["bheryaḥ"],
+              "at": [2],
+              "meaning": "kettledrums",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "paṇavānakagomukhāḥ",
+              "parts": ["paṇava", "ānaka", "gomukhāḥ"],
+              "at": [3],
+              "inside": ["a + ā becomes ā"],
+              "meaning": "small drums, large drums and horns",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sahasaivābhyahanyanta sa śabdastumulo’bhavat",
+          "easy": "sahasaivā-bhyahanyanta sa śabdas-tumulo-’bhavat",
+          "words": [
+            {
+              "form": "sahasā",
+              "parts": ["sahasā"],
+              "at": [0],
+              "meaning": "all at once",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [0],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "abhyahanyanta",
+              "parts": ["abhyahanyanta"],
+              "at": [0],
+              "join": "a + a becomes ā",
+              "meaning": "were struck, were sounded",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": ["saḥ"],
+              "at": [1],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "śabdaḥ",
+              "parts": ["śabdaḥ"],
+              "at": [2],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "sound",
+              "confidence": "high"
+            },
+            {
+              "form": "tumulaḥ",
+              "parts": ["tumulaḥ"],
+              "at": [2],
+              "join": "ḥ before t becomes s",
+              "meaning": "tumultuous",
+              "confidence": "high"
+            },
+            {
+              "form": "abhavat",
+              "parts": ["abhavat"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "was, became",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-14",
+      "section": "chapter-1",
+      "number": 14,
+      "metre": "anushtubh",
+      "meaning": "Then Mādhava and the son of Pāṇḍu, standing in a great chariot yoked to white horses, blew their divine conches.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "tataḥ śvetairhayairyukte mahati syandane sthitau",
+          "easy": "tataḥ śvetair-hayair-yukte mahati syandane sthitau",
+          "words": [
+            {
+              "form": "tataḥ",
+              "parts": ["tataḥ"],
+              "at": [0],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "śvetaiḥ",
+              "parts": ["śvetaiḥ"],
+              "at": [1],
+              "meaning": "with white",
+              "confidence": "high"
+            },
+            {
+              "form": "hayaiḥ",
+              "parts": ["hayaiḥ"],
+              "at": [1],
+              "join": "ḥ before h becomes r",
+              "meaning": "with horses",
+              "confidence": "high"
+            },
+            {
+              "form": "yukte",
+              "parts": ["yukte"],
+              "at": [1],
+              "join": "ḥ before y becomes r",
+              "meaning": "yoked",
+              "confidence": "high"
+            },
+            {
+              "form": "mahati",
+              "parts": ["mahati"],
+              "at": [2],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "syandane",
+              "parts": ["syandane"],
+              "at": [3],
+              "meaning": "in a chariot",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitau",
+              "parts": ["sthitau"],
+              "at": [4],
+              "meaning": "the two standing",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mādhavaḥ pāṇḍavaścaiva divyau śaṅkhau pradadhmatuḥ",
+          "easy": "mādhavaḥ pāṇḍavaś-caiva divyau śaṅkhau pradadhmatuḥ",
+          "words": [
+            {
+              "form": "mādhavaḥ",
+              "parts": ["mādhavaḥ"],
+              "at": [0],
+              "meaning": "Mādhava (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍavaḥ",
+              "parts": ["pāṇḍavaḥ"],
+              "at": [1],
+              "meaning": "the son of Pāṇḍu (Arjuna)",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [1],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "divyau",
+              "parts": ["divyau"],
+              "at": [2],
+              "meaning": "the two divine",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhau",
+              "parts": ["śaṅkhau"],
+              "at": [3],
+              "meaning": "two conches",
+              "confidence": "high"
+            },
+            {
+              "form": "pradadhmatuḥ",
+              "parts": ["pradadhmatuḥ"],
+              "at": [4],
+              "meaning": "both blew",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-15",
+      "section": "chapter-1",
+      "number": 15,
+      "metre": "anushtubh",
+      "meaning": "Hṛṣīkeśa blew Pāñcajanya, and Dhanañjaya blew Devadatta. Wolf-bellied Bhīma, whose deeds are terrible, blew the great conch Pauṇḍra.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "pāñcajanyaṃ hṛṣīkeśo devadattaṃ dhanaṃjayaḥ",
+          "easy": "pāñcajanyaṃ hṛṣīkeśo devadattaṃ dhanaṃjayaḥ",
+          "words": [
+            {
+              "form": "pāñcajanyam",
+              "parts": ["pāñcajanyam"],
+              "at": [0],
+              "meaning": "the conch Pāñcajanya",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛṣīkeśaḥ",
+              "parts": ["hṛṣīkeśaḥ"],
+              "at": [1],
+              "join": "m before h becomes ṃ",
+              "meaning": "the lord of the senses (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "devadattam",
+              "parts": ["devadattam"],
+              "at": [2],
+              "join": "aḥ before d becomes o",
+              "meaning": "the conch Devadatta, \"god-given\"",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanaṃjayaḥ",
+              "parts": ["dhanam", "jayaḥ"],
+              "at": [3],
+              "inside": ["m before j becomes ṃ"],
+              "join": "m before dh becomes ṃ",
+              "meaning": "the winner of wealth (Arjuna)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pauṇḍraṃ dadhmau mahāśaṅkhaṃ bhīmakarmā vṛkodaraḥ",
+          "easy": "pauṇḍraṃ dadhmau mahā-śaṅkhaṃ bhīma-karmā vṛkodaraḥ",
+          "words": [
+            {
+              "form": "pauṇḍram",
+              "parts": ["pauṇḍram"],
+              "at": [0],
+              "meaning": "Pauṇḍra",
+              "confidence": "high"
+            },
+            {
+              "form": "dadhmau",
+              "parts": ["dadhmau"],
+              "at": [1],
+              "join": "m before d becomes ṃ",
+              "meaning": "blew",
+              "confidence": "high"
+            },
+            {
+              "form": "mahāśaṅkham",
+              "parts": ["mahā", "śaṅkham"],
+              "at": [2],
+              "meaning": "the great conch",
+              "confidence": "high"
+            },
+            {
+              "form": "bhīmakarmā",
+              "parts": ["bhīma", "karmā"],
+              "at": [3],
+              "join": "m before bh becomes ṃ",
+              "meaning": "whose deeds are terrible",
+              "confidence": "high"
+            },
+            {
+              "form": "vṛkodaraḥ",
+              "parts": ["vṛka", "udaraḥ"],
+              "at": [4],
+              "inside": ["a + u becomes o"],
+              "meaning": "the wolf-bellied one (Bhīma)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-16",
+      "section": "chapter-1",
+      "number": 16,
+      "metre": "anushtubh",
+      "meaning": "King Yudhiṣṭhira, the son of Kuntī, blew Anantavijaya, and Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "anantavijayaṃ rājā kuntīputro yudhiṣṭhiraḥ",
+          "easy": "ananta-vijayaṃ rājā kuntī-putro yudhiṣṭhiraḥ",
+          "words": [
+            {
+              "form": "anantavijayam",
+              "parts": ["ananta", "vijayam"],
+              "at": [0],
+              "meaning": "the conch Anantavijaya, \"endless victory\"",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": ["rājā"],
+              "at": [1],
+              "join": "m before r becomes ṃ",
+              "meaning": "the king",
+              "confidence": "high"
+            },
+            {
+              "form": "kuntīputraḥ",
+              "parts": ["kuntī", "putraḥ"],
+              "at": [2],
+              "meaning": "the son of Kuntī",
+              "confidence": "high"
+            },
+            {
+              "form": "yudhiṣṭhiraḥ",
+              "parts": ["yudhiṣṭhiraḥ"],
+              "at": [3],
+              "join": "aḥ before y becomes o",
+              "meaning": "Yudhiṣṭhira",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nakulaḥ sahadevaśca sughoṣamaṇipuṣpakau",
+          "easy": "nakulaḥ sahadevaś-ca sughoṣa-maṇi-puṣpakau",
+          "words": [
+            {
+              "form": "nakulaḥ",
+              "parts": ["nakulaḥ"],
+              "at": [0],
+              "meaning": "Nakula",
+              "confidence": "high"
+            },
+            {
+              "form": "sahadevaḥ",
+              "parts": ["sahadevaḥ"],
+              "at": [1],
+              "meaning": "Sahadeva",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sughoṣamaṇipuṣpakau",
+              "parts": ["sughoṣa", "maṇipuṣpakau"],
+              "at": [2],
+              "meaning": "the conches Sughoṣa and Maṇipuṣpaka",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-17",
+      "section": "chapter-1",
+      "number": 17,
+      "metre": "anushtubh",
+      "meaning": "The king of Kāśi, that supreme archer, and Śikhaṇḍin, the great chariot warrior, Dhṛṣṭadyumna, Virāṭa and unconquered Sātyaki,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "kāśyaśca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ",
+          "easy": "kāśyaśca parameṣ-vāsaḥ śikhaṇḍī ca mahā-rathaḥ",
+          "words": [
+            {
+              "form": "kāśyaḥ",
+              "parts": ["kāśyaḥ"],
+              "at": [0],
+              "meaning": "the king of Kāśi",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "parameṣvāsaḥ",
+              "parts": ["parama", "iṣvāsaḥ"],
+              "at": [1],
+              "inside": ["a + i becomes e"],
+              "meaning": "the supreme archer",
+              "confidence": "high"
+            },
+            {
+              "form": "śikhaṇḍī",
+              "parts": ["śikhaṇḍī"],
+              "at": [2],
+              "meaning": "Śikhaṇḍin",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mahārathaḥ",
+              "parts": ["mahā", "rathaḥ"],
+              "at": [4],
+              "meaning": "the great chariot warrior",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhṛṣṭadyumno virāṭaśca sātyakiścāparājitaḥ",
+          "easy": "dhṛṣṭadyumno virāṭaśca sātyakiścā-parājitaḥ",
+          "words": [
+            {
+              "form": "dhṛṣṭadyumnaḥ",
+              "parts": ["dhṛṣṭadyumnaḥ"],
+              "at": [0],
+              "meaning": "Dhṛṣṭadyumna",
+              "confidence": "high"
+            },
+            {
+              "form": "virāṭaḥ",
+              "parts": ["virāṭaḥ"],
+              "at": [1],
+              "join": "aḥ before v becomes o",
+              "meaning": "Virāṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sātyakiḥ",
+              "parts": ["sātyakiḥ"],
+              "at": [2],
+              "meaning": "Sātyaki",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "aparājitaḥ",
+              "parts": ["a", "parājitaḥ"],
+              "at": [2],
+              "join": "a + a becomes ā",
+              "meaning": "unconquered",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-18",
+      "section": "chapter-1",
+      "number": 18,
+      "metre": "anushtubh",
+      "meaning": "Drupada and the sons of Draupadī, and the mighty-armed son of Subhadrā, all of them, lord of the earth, blew their conches, each his own.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "drupado draupadeyāśca sarvaśaḥ pṛthivīpate",
+          "easy": "drupado draupadeyāś-ca sarvaśaḥ pṛthivī-pate",
+          "words": [
+            {
+              "form": "drupadaḥ",
+              "parts": ["drupadaḥ"],
+              "at": [0],
+              "meaning": "Drupada",
+              "confidence": "high"
+            },
+            {
+              "form": "draupadeyāḥ",
+              "parts": ["draupadeyāḥ"],
+              "at": [1],
+              "join": "aḥ before d becomes o",
+              "meaning": "the sons of Draupadī",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvaśaḥ",
+              "parts": ["sarvaśaḥ"],
+              "at": [2],
+              "meaning": "all together, on every side",
+              "confidence": "high"
+            },
+            {
+              "form": "pṛthivīpate",
+              "parts": ["pṛthivī", "pate"],
+              "at": [3],
+              "meaning": "O lord of the earth (Dhṛtarāṣṭra)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "saubhadraśca mahābāhuḥ śaṅkhāndadhmuḥ pṛthakpṛthak",
+          "easy": "saubhadraśca mahā-bāhuḥ śaṅkhān-dadhmuḥ pṛthak-pṛthak",
+          "words": [
+            {
+              "form": "saubhadraḥ",
+              "parts": ["saubhadraḥ"],
+              "at": [0],
+              "meaning": "the son of Subhadrā (Abhimanyu)",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābāhuḥ",
+              "parts": ["mahā", "bāhuḥ"],
+              "at": [1],
+              "meaning": "mighty-armed",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkhān",
+              "parts": ["śaṅkhān"],
+              "at": [2],
+              "meaning": "conches",
+              "confidence": "high"
+            },
+            {
+              "form": "dadhmuḥ",
+              "parts": ["dadhmuḥ"],
+              "at": [2],
+              "meaning": "they blew",
+              "confidence": "high"
+            },
+            {
+              "form": "pṛthak",
+              "parts": ["pṛthak"],
+              "at": [3],
+              "meaning": "separately",
+              "confidence": "high"
+            },
+            {
+              "form": "pṛthak",
+              "parts": ["pṛthak"],
+              "at": [3],
+              "meaning": "each one",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-19",
+      "section": "chapter-1",
+      "number": 19,
+      "metre": "anushtubh",
+      "meaning": "That tumultuous sound, echoing through sky and earth, tore the hearts of Dhṛtarāṣṭra’s sons.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "sa ghoṣo dhārtarāṣṭrāṇāṃ hṛdayāni vyadārayat",
+          "easy": "sa ghoṣo dhārta-rāṣṭrāṇāṃ hṛdayāni vyadārayat",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": ["saḥ"],
+              "at": [0],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "ghoṣaḥ",
+              "parts": ["ghoṣaḥ"],
+              "at": [1],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "sound",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārtarāṣṭrāṇām",
+              "parts": ["dhārtarāṣṭrāṇām"],
+              "at": [2],
+              "join": "aḥ before dh becomes o",
+              "meaning": "of the sons of Dhṛtarāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛdayāni",
+              "parts": ["hṛdayāni"],
+              "at": [3],
+              "join": "m before h becomes ṃ",
+              "meaning": "the hearts",
+              "confidence": "high"
+            },
+            {
+              "form": "vyadārayat",
+              "parts": ["vyadārayat"],
+              "at": [4],
+              "meaning": "tore apart",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nabhaśca pṛthivīṃ caiva tumulo vyanunādayan",
+          "easy": "nabhaśca pṛthivīṃ caiva tumulo vyanu-nādayan",
+          "words": [
+            {
+              "form": "nabhaḥ",
+              "parts": ["nabhaḥ"],
+              "at": [0],
+              "meaning": "the sky",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pṛthivīm",
+              "parts": ["pṛthivīm"],
+              "at": [1],
+              "meaning": "the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [2],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "tumulaḥ",
+              "parts": ["tumulaḥ"],
+              "at": [3],
+              "meaning": "tumultuous",
+              "confidence": "high"
+            },
+            {
+              "form": "vyanunādayan",
+              "parts": ["vyanunādayan"],
+              "at": [4],
+              "join": "aḥ before v becomes o",
+              "meaning": "making resound",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-20",
+      "section": "chapter-1",
+      "number": 20,
+      "metre": "anushtubh",
+      "meaning": "Then the son of Pāṇḍu, whose banner bears a monkey, saw the sons of Dhṛtarāṣṭra standing in formation. As the clash of weapons was beginning, he raised his bow,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "atha vyavasthitān dṛṣṭvā dhārtarāṣṭrānkapidhvajaḥ",
+          "easy": "atha vyavasthitān dṛṣṭvā dhārtarāṣṭrān-kapi-dhvajaḥ",
+          "words": [
+            {
+              "form": "atha",
+              "parts": ["atha"],
+              "at": [0],
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "vyavasthitān",
+              "parts": ["vyavasthitān"],
+              "at": [1],
+              "meaning": "standing in formation",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛṣṭvā",
+              "parts": ["dṛṣṭvā"],
+              "at": [2],
+              "meaning": "having seen",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārtarāṣṭrān",
+              "parts": ["dhārtarāṣṭrān"],
+              "at": [3],
+              "meaning": "the sons of Dhṛtarāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "kapidhvajaḥ",
+              "parts": ["kapi", "dhvajaḥ"],
+              "at": [3],
+              "meaning": "whose banner bears a monkey (Arjuna)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pravṛtte śastrasaṃpāte dhanurudyamya pāṇḍavaḥ",
+          "easy": "pravṛtte śastra-saṃpāte dhanu-rudyamya pāṇḍavaḥ",
+          "words": [
+            {
+              "form": "pravṛtte",
+              "parts": ["pravṛtte"],
+              "at": [0],
+              "meaning": "when it had begun, was about to begin",
+              "confidence": "high"
+            },
+            {
+              "form": "śastrasampāte",
+              "parts": ["śastra", "sampāte"],
+              "at": [1],
+              "meaning": "the clash of weapons",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanuḥ",
+              "parts": ["dhanuḥ"],
+              "at": [2],
+              "meaning": "the bow",
+              "confidence": "high"
+            },
+            {
+              "form": "udyamya",
+              "parts": ["udyamya"],
+              "at": [2],
+              "join": "ḥ before u becomes r",
+              "meaning": "having raised",
+              "confidence": "high"
+            },
+            {
+              "form": "pāṇḍavaḥ",
+              "parts": ["pāṇḍavaḥ"],
+              "at": [3],
+              "meaning": "the son of Pāṇḍu (Arjuna)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-21",
+      "section": "chapter-1",
+      "number": 21,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "arjuna uvāca",
+        "easy": "arjuna uvāca",
+        "words": [
+          {
+            "form": "arjunaḥ",
+            "parts": ["arjunaḥ"],
+            "at": [0],
+            "meaning": "Arjuna",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "and then, lord of the earth, he said this to Hṛṣīkeśa: \"Acyuta, place my chariot between the two armies,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "hṛṣīkeśaṃ tadā vākyamidamāha mahīpate",
+          "easy": "hṛṣīkeśaṃ tadā vākya-mida-māha mahīpate",
+          "words": [
+            {
+              "form": "hṛṣīkeśam",
+              "parts": ["hṛṣīkeśam"],
+              "at": [0],
+              "meaning": "to the lord of the senses (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "tadā",
+              "parts": ["tadā"],
+              "at": [1],
+              "join": "m before t becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "vākyam",
+              "parts": ["vākyam"],
+              "at": [2],
+              "meaning": "speech, words",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [2],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "āha",
+              "parts": ["āha"],
+              "at": [2],
+              "meaning": "said",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīpate",
+              "parts": ["mahī", "pate"],
+              "at": [3],
+              "meaning": "O lord of the earth (Dhṛtarāṣṭra)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "senayorubhayormadhye rathaṃ sthāpaya me’cyuta",
+          "easy": "senayo-rubhayor-madhye rathaṃ sthāpaya me’cyuta",
+          "words": [
+            {
+              "form": "senayoḥ",
+              "parts": ["senayoḥ"],
+              "at": [0],
+              "meaning": "of the armies",
+              "confidence": "high"
+            },
+            {
+              "form": "ubhayoḥ",
+              "parts": ["ubhayoḥ"],
+              "at": [0],
+              "join": "ḥ before u becomes r",
+              "meaning": "both",
+              "confidence": "high"
+            },
+            {
+              "form": "madhye",
+              "parts": ["madhye"],
+              "at": [0],
+              "join": "ḥ before m becomes r",
+              "meaning": "in the middle",
+              "confidence": "high"
+            },
+            {
+              "form": "ratham",
+              "parts": ["ratham"],
+              "at": [1],
+              "meaning": "the chariot",
+              "confidence": "high"
+            },
+            {
+              "form": "sthāpaya",
+              "parts": ["sthāpaya"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "place, halt",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": ["me"],
+              "at": [3],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "acyuta",
+              "parts": ["a", "cyuta"],
+              "at": [3],
+              "join": "after e, the a falls silent",
+              "meaning": "O unfallen one (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-22",
+      "section": "chapter-1",
+      "number": 22,
+      "metre": "anushtubh",
+      "meaning": "so that I can look at these men who stand here wishing to fight, and see whom I must fight in this work of war.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yāvadetānnirīkṣe’haṃ yoddhukāmānavasthitān",
+          "easy": "yāva-detān-nirīkṣe’haṃ yoddhu-kāmā-navasthitān",
+          "words": [
+            {
+              "form": "yāvat",
+              "parts": ["yāvat"],
+              "at": [0],
+              "meaning": "so that, while",
+              "confidence": "medium",
+              "note": "The word is plain, but its link with the verse before can be taken in several ways.",
+              "alternatives": ["until I have looked at them", "for just as long as I look at them"]
+            },
+            {
+              "form": "etān",
+              "parts": ["etān"],
+              "at": [0],
+              "join": "t before e becomes d",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "nirīkṣe",
+              "parts": ["nirīkṣe"],
+              "at": [0],
+              "meaning": "look at",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [0],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "yoddhukāmān",
+              "parts": ["yoddhu", "kāmān"],
+              "at": [1],
+              "join": "m before y becomes ṃ",
+              "meaning": "wishing to fight",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthitān",
+              "parts": ["avasthitān"],
+              "at": [1],
+              "meaning": "standing in place",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kairmayā saha yoddhavyamasminraṇasamudyame",
+          "easy": "kair-mayā saha yoddhavya-masmin-raṇa-samudyame",
+          "words": [
+            {
+              "form": "kaiḥ",
+              "parts": ["kaiḥ"],
+              "at": [0],
+              "meaning": "with whom",
+              "confidence": "high"
+            },
+            {
+              "form": "mayā",
+              "parts": ["mayā"],
+              "at": [0],
+              "join": "ḥ before m becomes r",
+              "meaning": "by me",
+              "confidence": "high"
+            },
+            {
+              "form": "saha",
+              "parts": ["saha"],
+              "at": [1],
+              "meaning": "together with",
+              "confidence": "high"
+            },
+            {
+              "form": "yoddhavyam",
+              "parts": ["yoddhavyam"],
+              "at": [2],
+              "meaning": "it is to be fought",
+              "confidence": "high"
+            },
+            {
+              "form": "asmin",
+              "parts": ["asmin"],
+              "at": [2],
+              "meaning": "in this",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇasamudyame",
+              "parts": ["raṇa", "samudyame"],
+              "at": [2],
+              "meaning": "in the undertaking of battle",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-23",
+      "section": "chapter-1",
+      "number": 23,
+      "metre": "anushtubh",
+      "meaning": "Let me look over those who have gathered here ready to fight, wanting to please the evil-minded son of Dhṛtarāṣṭra in battle.\"",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yotsyamānānavekṣe’haṃ ya ete’tra samāgatāḥ",
+          "easy": "yotsyamānā-navekṣe’haṃ ya ete’tra samāgatāḥ",
+          "words": [
+            {
+              "form": "yotsyamānān",
+              "parts": ["yotsyamānān"],
+              "at": [0],
+              "meaning": "those about to fight",
+              "confidence": "high"
+            },
+            {
+              "form": "avekṣe",
+              "parts": ["avekṣe"],
+              "at": [0],
+              "meaning": "look over",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": ["aham"],
+              "at": [0],
+              "join": "after e, the a falls silent",
+              "meaning": "I",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": ["ye"],
+              "at": [1],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "ete",
+              "parts": ["ete"],
+              "at": [2],
+              "join": "e before e becomes a",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "atra",
+              "parts": ["atra"],
+              "at": [2],
+              "join": "after e, the a falls silent",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "samāgatāḥ",
+              "parts": ["samāgatāḥ"],
+              "at": [3],
+              "meaning": "have come together",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhārtarāṣṭrasya durbuddheryuddhe priyacikīrṣavaḥ",
+          "easy": "dhārta-rāṣṭrasya durbuddher-yuddhe priya-cikīrṣavaḥ",
+          "words": [
+            {
+              "form": "dhārtarāṣṭrasya",
+              "parts": ["dhārtarāṣṭrasya"],
+              "at": [0],
+              "meaning": "of the son of Dhṛtarāṣṭra (Duryodhana)",
+              "confidence": "high"
+            },
+            {
+              "form": "durbuddheḥ",
+              "parts": ["dur", "buddheḥ"],
+              "at": [1],
+              "meaning": "evil-minded",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhe",
+              "parts": ["yuddhe"],
+              "at": [1],
+              "join": "ḥ before y becomes r",
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "priyacikīrṣavaḥ",
+              "parts": ["priya", "cikīrṣavaḥ"],
+              "at": [2],
+              "meaning": "wishing to do what pleases",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-24",
+      "section": "chapter-1",
+      "number": 24,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "sañjaya uvāca",
+        "easy": "sañjaya uvāca",
+        "words": [
+          {
+            "form": "sañjayaḥ",
+            "parts": ["sañjayaḥ"],
+            "at": [0],
+            "meaning": "Sañjaya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "Bhārata, when Guḍākeśa had spoken to him in this way, Hṛṣīkeśa placed that finest of chariots between the two armies,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "evamukto hṛṣīkeśo guḍākeśena bhārata",
+          "easy": "evamukto hṛṣīkeśo guḍā-keśena bhārata",
+          "words": [
+            {
+              "form": "evam",
+              "parts": ["evam"],
+              "at": [0],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "uktaḥ",
+              "parts": ["uktaḥ"],
+              "at": [0],
+              "meaning": "addressed",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛṣīkeśaḥ",
+              "parts": ["hṛṣīkeśaḥ"],
+              "at": [1],
+              "join": "aḥ before h becomes o",
+              "meaning": "the lord of the senses (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "guḍākeśena",
+              "parts": ["guḍākeśena"],
+              "at": [2],
+              "join": "aḥ before g becomes o",
+              "meaning": "by Guḍākeśa (Arjuna)",
+              "confidence": "high"
+            },
+            {
+              "form": "bhārata",
+              "parts": ["bhārata"],
+              "at": [3],
+              "meaning": "O descendant of Bharata (Dhṛtarāṣṭra)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "senayorubhayormadhye sthāpayitvā rathottamam",
+          "easy": "senayo-rubhayor-madhye sthāpayitvā rathottamam",
+          "words": [
+            {
+              "form": "senayoḥ",
+              "parts": ["senayoḥ"],
+              "at": [0],
+              "meaning": "of the armies",
+              "confidence": "high"
+            },
+            {
+              "form": "ubhayoḥ",
+              "parts": ["ubhayoḥ"],
+              "at": [0],
+              "join": "ḥ before u becomes r",
+              "meaning": "both",
+              "confidence": "high"
+            },
+            {
+              "form": "madhye",
+              "parts": ["madhye"],
+              "at": [0],
+              "join": "ḥ before m becomes r",
+              "meaning": "in the middle",
+              "confidence": "high"
+            },
+            {
+              "form": "sthāpayitvā",
+              "parts": ["sthāpayitvā"],
+              "at": [1],
+              "meaning": "having placed",
+              "confidence": "high"
+            },
+            {
+              "form": "rathottamam",
+              "parts": ["ratha", "uttamam"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "the finest of chariots",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-25",
+      "section": "chapter-1",
+      "number": 25,
+      "metre": "anushtubh",
+      "meaning": "in front of Bhīṣma, Droṇa and all the rulers of the earth, and said: \"Pārtha, see these Kurus gathered here.\"",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "bhīṣmadroṇapramukhataḥ sarveṣāṃ ca mahīkṣitām",
+          "easy": "bhīṣma-droṇa-pramukhataḥ sarveṣāṃ ca mahī-kṣitām",
+          "words": [
+            {
+              "form": "bhīṣmadroṇapramukhataḥ",
+              "parts": ["bhīṣma", "droṇa", "pramukhataḥ"],
+              "at": [0],
+              "meaning": "in front of Bhīṣma and Droṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "sarveṣām",
+              "parts": ["sarveṣām"],
+              "at": [1],
+              "meaning": "of all",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīkṣitām",
+              "parts": ["mahī", "kṣitām"],
+              "at": [3],
+              "meaning": "of the rulers of the earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "uvāca pārtha paśyaitānsamavetānkurūniti",
+          "easy": "uvāca pārtha paśyaitān-samavetān-kurūniti",
+          "words": [
+            {
+              "form": "uvāca",
+              "parts": ["uvāca"],
+              "at": [0],
+              "meaning": "he said",
+              "confidence": "high"
+            },
+            {
+              "form": "pārtha",
+              "parts": ["pārtha"],
+              "at": [1],
+              "meaning": "O son of Pṛthā (Arjuna)",
+              "confidence": "high"
+            },
+            {
+              "form": "paśya",
+              "parts": ["paśya"],
+              "at": [2],
+              "meaning": "see",
+              "confidence": "high"
+            },
+            {
+              "form": "etān",
+              "parts": ["etān"],
+              "at": [2],
+              "join": "a + e becomes ai",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "samavetān",
+              "parts": ["samavetān"],
+              "at": [2],
+              "meaning": "gathered together",
+              "confidence": "high"
+            },
+            {
+              "form": "kurūn",
+              "parts": ["kurūn"],
+              "at": [2],
+              "meaning": "Kurus",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "meaning": "thus (marks the end of speech)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-26",
+      "section": "chapter-1",
+      "number": 26,
+      "metre": "anushtubh",
+      "meaning": "There Pārtha saw fathers and grandfathers standing, teachers, uncles, brothers, sons, grandsons and friends,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "tatrāpaśyatsthitānpārthaḥ pitṝnatha pitāmahān",
+          "easy": "tatrā-paśyat-sthitān-pārthaḥ pitṝnatha pitāmahān",
+          "words": [
+            {
+              "form": "tatra",
+              "parts": ["tatra"],
+              "at": [0],
+              "meaning": "there",
+              "confidence": "high"
+            },
+            {
+              "form": "apaśyat",
+              "parts": ["apaśyat"],
+              "at": [0],
+              "join": "a + a becomes ā",
+              "meaning": "saw",
+              "confidence": "high"
+            },
+            {
+              "form": "sthitān",
+              "parts": ["sthitān"],
+              "at": [0],
+              "meaning": "standing",
+              "confidence": "high"
+            },
+            {
+              "form": "pārthaḥ",
+              "parts": ["pārthaḥ"],
+              "at": [0],
+              "meaning": "the son of Pṛthā (Arjuna)",
+              "confidence": "high"
+            },
+            {
+              "form": "pitṝn",
+              "parts": ["pitṝn"],
+              "at": [1],
+              "meaning": "fathers",
+              "confidence": "high"
+            },
+            {
+              "form": "atha",
+              "parts": ["atha"],
+              "at": [1],
+              "meaning": "and also",
+              "confidence": "high"
+            },
+            {
+              "form": "pitāmahān",
+              "parts": ["pitāmahān"],
+              "at": [2],
+              "meaning": "grandfathers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ācāryānmātulānbhrātṝnputrānpautrānsakhīṃstathā",
+          "easy": "ācāryān-mātulān-bhrātṝn-putrān-pautrān-sakhīṃs-tathā",
+          "words": [
+            {
+              "form": "ācāryān",
+              "parts": ["ācāryān"],
+              "at": [0],
+              "meaning": "teachers",
+              "confidence": "high"
+            },
+            {
+              "form": "mātulān",
+              "parts": ["mātulān"],
+              "at": [0],
+              "meaning": "mother's brothers, uncles",
+              "confidence": "high"
+            },
+            {
+              "form": "bhrātṝn",
+              "parts": ["bhrātṝn"],
+              "at": [0],
+              "meaning": "brothers",
+              "confidence": "high"
+            },
+            {
+              "form": "putrān",
+              "parts": ["putrān"],
+              "at": [0],
+              "meaning": "sons",
+              "confidence": "high"
+            },
+            {
+              "form": "pautrān",
+              "parts": ["pautrān"],
+              "at": [0],
+              "meaning": "grandsons",
+              "confidence": "high"
+            },
+            {
+              "form": "sakhīn",
+              "parts": ["sakhīn"],
+              "at": [0],
+              "meaning": "friends",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": ["tathā"],
+              "at": [0],
+              "join": "n before t becomes ṃs",
+              "meaning": "likewise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-27",
+      "section": "chapter-1",
+      "number": 27,
+      "metre": "anushtubh",
+      "meaning": "and fathers-in-law and companions too, in both the armies. When the son of Kuntī looked at all these relatives standing there,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "śvaśurānsuhṛdaścaiva senayorubhayorapi",
+          "easy": "śvaśurān-suhṛdaś-caiva senayo-rubhayo-rapi",
+          "words": [
+            {
+              "form": "śvaśurān",
+              "parts": ["śvaśurān"],
+              "at": [0],
+              "meaning": "fathers-in-law",
+              "confidence": "high"
+            },
+            {
+              "form": "suhṛdaḥ",
+              "parts": ["suhṛdaḥ"],
+              "at": [0],
+              "meaning": "good-hearted companions",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [0],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "senayoḥ",
+              "parts": ["senayoḥ"],
+              "at": [1],
+              "meaning": "in the armies",
+              "confidence": "high"
+            },
+            {
+              "form": "ubhayoḥ",
+              "parts": ["ubhayoḥ"],
+              "at": [1],
+              "join": "ḥ before u becomes r",
+              "meaning": "in both",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [1],
+              "join": "ḥ before a becomes r",
+              "meaning": "even, too",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tānsamīkṣya sa kaunteyaḥ sarvānbandhūnavasthitān",
+          "easy": "tān-samīkṣya sa kaunteyaḥ sarvān-bandhū-navasthitān",
+          "words": [
+            {
+              "form": "tān",
+              "parts": ["tān"],
+              "at": [0],
+              "meaning": "them",
+              "confidence": "high"
+            },
+            {
+              "form": "samīkṣya",
+              "parts": ["samīkṣya"],
+              "at": [0],
+              "meaning": "having looked at",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": ["saḥ"],
+              "at": [1],
+              "meaning": "he, that",
+              "confidence": "high"
+            },
+            {
+              "form": "kaunteyaḥ",
+              "parts": ["kaunteyaḥ"],
+              "at": [2],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "the son of Kuntī (Arjuna)",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvān",
+              "parts": ["sarvān"],
+              "at": [3],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "bandhūn",
+              "parts": ["bandhūn"],
+              "at": [3],
+              "meaning": "relatives",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthitān",
+              "parts": ["avasthitān"],
+              "at": [3],
+              "meaning": "standing in place",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-28",
+      "section": "chapter-1",
+      "number": 28,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "arjuna uvāca",
+        "easy": "arjuna uvāca",
+        "words": [
+          {
+            "form": "arjunaḥ",
+            "parts": ["arjunaḥ"],
+            "at": [0],
+            "meaning": "Arjuna",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "he was overcome by the utmost pity and said in despair: \"Kṛṣṇa, now that I see my own people drawn up here, eager to fight,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "kṛpayā parayāviṣṭo viṣīdannidamabravīt",
+          "easy": "kṛpayā parayā-viṣṭo viṣīdan-nida-mabravīt",
+          "words": [
+            {
+              "form": "kṛpayā",
+              "parts": ["kṛpayā"],
+              "at": [0],
+              "meaning": "by pity",
+              "confidence": "high"
+            },
+            {
+              "form": "parayā",
+              "parts": ["parayā"],
+              "at": [1],
+              "meaning": "by the utmost",
+              "confidence": "high"
+            },
+            {
+              "form": "āviṣṭaḥ",
+              "parts": ["āviṣṭaḥ"],
+              "at": [1],
+              "join": "ā + ā becomes ā",
+              "meaning": "overcome, filled",
+              "confidence": "high"
+            },
+            {
+              "form": "viṣīdan",
+              "parts": ["viṣīdan"],
+              "at": [2],
+              "join": "aḥ before v becomes o",
+              "meaning": "despairing, sinking down",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": ["idam"],
+              "at": [2],
+              "join": "n doubles between a short vowel and i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "abravīt",
+              "parts": ["abravīt"],
+              "at": [2],
+              "meaning": "said",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dṛṣṭvemaṃ svajanaṃ kṛṣṇa yuyutsuṃ samupasthitam",
+          "easy": "dṛṣṭvemaṃ svajanaṃ kṛṣṇa yuyutsuṃ samupa-sthitam",
+          "words": [
+            {
+              "form": "dṛṣṭvā",
+              "parts": ["dṛṣṭvā"],
+              "at": [0],
+              "meaning": "having seen",
+              "confidence": "high"
+            },
+            {
+              "form": "imam",
+              "parts": ["imam"],
+              "at": [0],
+              "join": "ā + i becomes e",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "svajanam",
+              "parts": ["sva", "janam"],
+              "at": [1],
+              "join": "m before s becomes ṃ",
+              "meaning": "my own people",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇa",
+              "parts": ["kṛṣṇa"],
+              "at": [2],
+              "join": "m before k becomes ṃ",
+              "meaning": "O Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "yuyutsum",
+              "parts": ["yuyutsum"],
+              "at": [3],
+              "meaning": "eager to fight",
+              "confidence": "high"
+            },
+            {
+              "form": "samupasthitam",
+              "parts": ["samupasthitam"],
+              "at": [4],
+              "join": "m before s becomes ṃ",
+              "meaning": "standing near, drawn up",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "dṛṣṭvemān svajanān kṛṣṇa yuyutsūn samavasthitān"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-29",
+      "section": "chapter-1",
+      "number": 29,
+      "metre": "anushtubh",
+      "meaning": "my limbs give way and my mouth dries up. My body trembles and my hair stands on end.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "sīdanti mama gātrāṇi mukhaṃ ca pariśuṣyati",
+          "easy": "sīdanti mama gātrāṇi mukhaṃ ca pari-śuṣyati",
+          "words": [
+            {
+              "form": "sīdanti",
+              "parts": ["sīdanti"],
+              "at": [0],
+              "meaning": "sink, give way",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": ["mama"],
+              "at": [1],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "gātrāṇi",
+              "parts": ["gātrāṇi"],
+              "at": [2],
+              "meaning": "limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "mukham",
+              "parts": ["mukham"],
+              "at": [3],
+              "meaning": "mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [4],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pariśuṣyati",
+              "parts": ["pariśuṣyati"],
+              "at": [5],
+              "meaning": "dries up",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vepathuśca śarīre me romaharṣaśca jāyate",
+          "easy": "vepathuśca śarīre me romaharṣaś-ca jāyate",
+          "words": [
+            {
+              "form": "vepathuḥ",
+              "parts": ["vepathuḥ"],
+              "at": [0],
+              "meaning": "trembling",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [0],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śarīre",
+              "parts": ["śarīre"],
+              "at": [1],
+              "meaning": "in the body",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": ["me"],
+              "at": [2],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "romaharṣaḥ",
+              "parts": ["roma", "harṣaḥ"],
+              "at": [3],
+              "meaning": "bristling of the hair",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyate",
+              "parts": ["jāyate"],
+              "at": [4],
+              "meaning": "arises",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-30",
+      "section": "chapter-1",
+      "number": 30,
+      "metre": "anushtubh",
+      "meaning": "Gāṇḍīva slips from my hand and my skin burns all over. I cannot stand steady, and my mind seems to whirl.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate",
+          "easy": "gāṇḍīvaṃ sraṃsate hastāt-tvak-caiva pari-dahyate",
+          "words": [
+            {
+              "form": "gāṇḍīvam",
+              "parts": ["gāṇḍīvam"],
+              "at": [0],
+              "meaning": "Gāṇḍīva, Arjuna's bow",
+              "confidence": "high"
+            },
+            {
+              "form": "sraṃsate",
+              "parts": ["sraṃsate"],
+              "at": [1],
+              "join": "m before s becomes ṃ",
+              "meaning": "slips",
+              "confidence": "high"
+            },
+            {
+              "form": "hastāt",
+              "parts": ["hastāt"],
+              "at": [2],
+              "meaning": "from the hand",
+              "confidence": "high"
+            },
+            {
+              "form": "tvak",
+              "parts": ["tvak"],
+              "at": [2],
+              "meaning": "the skin",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [2],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "paridahyate",
+              "parts": ["paridahyate"],
+              "at": [3],
+              "meaning": "burns all over",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na ca śaknomyavasthātuṃ bhramatīva ca me manaḥ",
+          "easy": "na ca śakno-myavasthātuṃ bhramatīva ca me manaḥ",
+          "words": [
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śaknomi",
+              "parts": ["śaknomi"],
+              "at": [2],
+              "meaning": "I am able",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthātum",
+              "parts": ["avasthātum"],
+              "at": [2],
+              "join": "i + a becomes ya",
+              "meaning": "to stand steady",
+              "confidence": "high"
+            },
+            {
+              "form": "bhramati",
+              "parts": ["bhramati"],
+              "at": [3],
+              "join": "m before bh becomes ṃ",
+              "meaning": "whirls, wanders",
+              "confidence": "high"
+            },
+            {
+              "form": "iva",
+              "parts": ["iva"],
+              "at": [3],
+              "join": "i + i becomes ī",
+              "meaning": "as if",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [4],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": ["me"],
+              "at": [5],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "manaḥ",
+              "parts": ["manaḥ"],
+              "at": [6],
+              "meaning": "mind",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-31",
+      "section": "chapter-1",
+      "number": 31,
+      "metre": "anushtubh",
+      "meaning": "I see adverse omens, Keśava, and I foresee no good in killing my own people in battle.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "nimittāni ca paśyāmi viparītāni keśava",
+          "easy": "nimittāni ca paśyāmi vipa-rītāni keśava",
+          "words": [
+            {
+              "form": "nimittāni",
+              "parts": ["nimittāni"],
+              "at": [0],
+              "meaning": "signs, omens",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyāmi",
+              "parts": ["paśyāmi"],
+              "at": [2],
+              "meaning": "I see",
+              "confidence": "high"
+            },
+            {
+              "form": "viparītāni",
+              "parts": ["viparītāni"],
+              "at": [3],
+              "meaning": "contrary, adverse",
+              "confidence": "high"
+            },
+            {
+              "form": "keśava",
+              "parts": ["keśava"],
+              "at": [4],
+              "meaning": "O Keśava (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na ca śreyo’nupaśyāmi hatvā svajanamāhave",
+          "easy": "na ca śreyo-’nupaśyāmi hatvā svajana-māhave",
+          "words": [
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [1],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śreyaḥ",
+              "parts": ["śreyaḥ"],
+              "at": [2],
+              "meaning": "good, benefit",
+              "confidence": "high"
+            },
+            {
+              "form": "anupaśyāmi",
+              "parts": ["anupaśyāmi"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "I foresee",
+              "confidence": "high"
+            },
+            {
+              "form": "hatvā",
+              "parts": ["hatvā"],
+              "at": [3],
+              "meaning": "having killed",
+              "confidence": "high"
+            },
+            {
+              "form": "svajanam",
+              "parts": ["sva", "janam"],
+              "at": [4],
+              "meaning": "my own people",
+              "confidence": "high"
+            },
+            {
+              "form": "āhave",
+              "parts": ["āhave"],
+              "at": [4],
+              "meaning": "in battle",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-32",
+      "section": "chapter-1",
+      "number": 32,
+      "metre": "anushtubh",
+      "meaning": "I do not long for victory, Kṛṣṇa, nor for a kingdom, nor for pleasures. What use is a kingdom to us, Govinda? What use are enjoyments, or life itself?",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca",
+          "easy": "na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca",
+          "words": [
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kāṅkṣe",
+              "parts": ["kāṅkṣe"],
+              "at": [1],
+              "meaning": "I long for",
+              "confidence": "high"
+            },
+            {
+              "form": "vijayam",
+              "parts": ["vijayam"],
+              "at": [2],
+              "meaning": "victory",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇa",
+              "parts": ["kṛṣṇa"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "O Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [4],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [5],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "rājyam",
+              "parts": ["rājyam"],
+              "at": [6],
+              "meaning": "kingship, a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāni",
+              "parts": ["sukhāni"],
+              "at": [7],
+              "join": "m before s becomes ṃ",
+              "meaning": "pleasures",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [8],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kiṃ no rājyena govinda kiṃ bhogairjīvitena vā",
+          "easy": "kiṃ no rājyena govinda kiṃ bhogair-jīvitena vā",
+          "words": [
+            {
+              "form": "kim",
+              "parts": ["kim"],
+              "at": [0],
+              "meaning": "what use",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": ["naḥ"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "to us",
+              "confidence": "high"
+            },
+            {
+              "form": "rājyena",
+              "parts": ["rājyena"],
+              "at": [2],
+              "join": "aḥ before r becomes o",
+              "meaning": "with a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "govinda",
+              "parts": ["govinda"],
+              "at": [3],
+              "meaning": "O Govinda (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": ["kim"],
+              "at": [4],
+              "meaning": "what use",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogaiḥ",
+              "parts": ["bhogaiḥ"],
+              "at": [5],
+              "join": "m before bh becomes ṃ",
+              "meaning": "with enjoyments",
+              "confidence": "high"
+            },
+            {
+              "form": "jīvitena",
+              "parts": ["jīvitena"],
+              "at": [5],
+              "join": "ḥ before j becomes r",
+              "meaning": "with life",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": ["vā"],
+              "at": [6],
+              "meaning": "or",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-33",
+      "section": "chapter-1",
+      "number": 33,
+      "metre": "anushtubh",
+      "meaning": "The very people for whose sake we have longed for a kingdom, enjoyments and pleasures stand here in battle, giving up their lives and their riches:",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yeṣāmarthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca",
+          "easy": "yeṣāmarthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca",
+          "words": [
+            {
+              "form": "yeṣām",
+              "parts": ["yeṣām"],
+              "at": [0],
+              "meaning": "of whom",
+              "confidence": "high"
+            },
+            {
+              "form": "arthe",
+              "parts": ["arthe"],
+              "at": [0],
+              "meaning": "for the sake",
+              "confidence": "high"
+            },
+            {
+              "form": "kāṅkṣitam",
+              "parts": ["kāṅkṣitam"],
+              "at": [1],
+              "meaning": "longed for",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": ["naḥ"],
+              "at": [2],
+              "join": "m before n becomes ṃ",
+              "meaning": "by us",
+              "confidence": "high"
+            },
+            {
+              "form": "rājyam",
+              "parts": ["rājyam"],
+              "at": [3],
+              "join": "aḥ before r becomes o",
+              "meaning": "a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogāḥ",
+              "parts": ["bhogāḥ"],
+              "at": [4],
+              "join": "m before bh becomes ṃ",
+              "meaning": "enjoyments",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhāni",
+              "parts": ["sukhāni"],
+              "at": [5],
+              "meaning": "pleasures",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [6],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ta ime’vasthitā yuddhe prāṇāṃstyaktvā dhanāni ca",
+          "easy": "ta ime-’vasthitā yuddhe prāṇāṃs-tyaktvā dhanāni ca",
+          "words": [
+            {
+              "form": "te",
+              "parts": ["te"],
+              "at": [0],
+              "meaning": "they",
+              "confidence": "high"
+            },
+            {
+              "form": "ime",
+              "parts": ["ime"],
+              "at": [1],
+              "join": "e before i becomes a",
+              "meaning": "these very",
+              "confidence": "high"
+            },
+            {
+              "form": "avasthitāḥ",
+              "parts": ["avasthitāḥ"],
+              "at": [1],
+              "join": "after e, the a falls silent",
+              "meaning": "stand in place",
+              "confidence": "high"
+            },
+            {
+              "form": "yuddhe",
+              "parts": ["yuddhe"],
+              "at": [2],
+              "join": "ḥ drops before y",
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "prāṇān",
+              "parts": ["prāṇān"],
+              "at": [3],
+              "meaning": "their lives",
+              "confidence": "high"
+            },
+            {
+              "form": "tyaktvā",
+              "parts": ["tyaktvā"],
+              "at": [3],
+              "join": "n before t becomes ṃs",
+              "meaning": "having given up",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanāni",
+              "parts": ["dhanāni"],
+              "at": [4],
+              "meaning": "riches",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [5],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-34",
+      "section": "chapter-1",
+      "number": 34,
+      "metre": "anushtubh",
+      "meaning": "teachers, fathers, sons and grandfathers too, uncles, fathers-in-law, grandsons, brothers-in-law and other kinsmen.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "ācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ",
+          "easy": "ācāryāḥ pitaraḥ putrās-tathaiva ca pitāmahāḥ",
+          "words": [
+            {
+              "form": "ācāryāḥ",
+              "parts": ["ācāryāḥ"],
+              "at": [0],
+              "meaning": "teachers",
+              "confidence": "high"
+            },
+            {
+              "form": "pitaraḥ",
+              "parts": ["pitaraḥ"],
+              "at": [1],
+              "meaning": "fathers",
+              "confidence": "high"
+            },
+            {
+              "form": "putrāḥ",
+              "parts": ["putrāḥ"],
+              "at": [2],
+              "meaning": "sons",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": ["tathā"],
+              "at": [2],
+              "join": "ḥ before t becomes s",
+              "meaning": "likewise",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [2],
+              "join": "ā + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pitāmahāḥ",
+              "parts": ["pitāmahāḥ"],
+              "at": [4],
+              "meaning": "grandfathers",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinastathā",
+          "easy": "mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinas-tathā",
+          "words": [
+            {
+              "form": "mātulāḥ",
+              "parts": ["mātulāḥ"],
+              "at": [0],
+              "meaning": "mother's brothers, uncles",
+              "confidence": "high"
+            },
+            {
+              "form": "śvaśurāḥ",
+              "parts": ["śvaśurāḥ"],
+              "at": [1],
+              "meaning": "fathers-in-law",
+              "confidence": "high"
+            },
+            {
+              "form": "pautrāḥ",
+              "parts": ["pautrāḥ"],
+              "at": [2],
+              "meaning": "grandsons",
+              "confidence": "high"
+            },
+            {
+              "form": "śyālāḥ",
+              "parts": ["śyālāḥ"],
+              "at": [3],
+              "meaning": "wives' brothers",
+              "confidence": "high"
+            },
+            {
+              "form": "sambandhinaḥ",
+              "parts": ["sambandhinaḥ"],
+              "at": [4],
+              "meaning": "relatives by marriage, kinsmen",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": ["tathā"],
+              "at": [4],
+              "join": "ḥ before t becomes s",
+              "meaning": "likewise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-35",
+      "section": "chapter-1",
+      "number": 35,
+      "metre": "anushtubh",
+      "meaning": "I do not wish to kill them, Madhusūdana, even if they kill, not even for kingship over the three worlds, much less for the sake of the earth.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "etānna hantumicchāmi ghnato’pi madhusūdana",
+          "easy": "etān-na hantu-micchāmi ghnato’pi madhu-sūdana",
+          "words": [
+            {
+              "form": "etān",
+              "parts": ["etān"],
+              "at": [0],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "hantum",
+              "parts": ["hantum"],
+              "at": [1],
+              "meaning": "to kill",
+              "confidence": "high"
+            },
+            {
+              "form": "icchāmi",
+              "parts": ["icchāmi"],
+              "at": [1],
+              "meaning": "I wish",
+              "confidence": "high"
+            },
+            {
+              "form": "ghnataḥ",
+              "parts": ["ghnataḥ"],
+              "at": [2],
+              "meaning": "killing, though they kill",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [2],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "madhusūdana",
+              "parts": ["madhu", "sūdana"],
+              "at": [3],
+              "meaning": "O slayer of Madhu (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "api trailokyarājyasya hetoḥ kiṃ nu mahīkṛte",
+          "easy": "api trailokya-rājyasya hetoḥ kiṃ nu mahī-kṛte",
+          "words": [
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [0],
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "trailokyarājyasya",
+              "parts": ["trailokya", "rājyasya"],
+              "at": [1],
+              "meaning": "of kingship over the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "hetoḥ",
+              "parts": ["hetoḥ"],
+              "at": [2],
+              "meaning": "for the sake",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": ["kim"],
+              "at": [3],
+              "meaning": "how much less",
+              "confidence": "high"
+            },
+            {
+              "form": "nu",
+              "parts": ["nu"],
+              "at": [4],
+              "join": "m before n becomes ṃ",
+              "meaning": "then",
+              "confidence": "high"
+            },
+            {
+              "form": "mahīkṛte",
+              "parts": ["mahī", "kṛte"],
+              "at": [5],
+              "meaning": "for the sake of the earth",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-36",
+      "section": "chapter-1",
+      "number": 36,
+      "metre": "anushtubh",
+      "meaning": "What joy would be ours, Janārdana, if we struck down the sons of Dhṛtarāṣṭra? Only evil would cling to us for killing these attackers.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "nihatya dhārtarāṣṭrānnaḥ kā prītiḥ syājjanārdana",
+          "easy": "nihatya dhārtarāṣṭrān-naḥ kā prītiḥ syāj-janārdana",
+          "words": [
+            {
+              "form": "nihatya",
+              "parts": ["nihatya"],
+              "at": [0],
+              "meaning": "having struck down",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārtarāṣṭrān",
+              "parts": ["dhārtarāṣṭrān"],
+              "at": [1],
+              "meaning": "the sons of Dhṛtarāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "naḥ",
+              "parts": ["naḥ"],
+              "at": [1],
+              "meaning": "for us",
+              "confidence": "high"
+            },
+            {
+              "form": "kā",
+              "parts": ["kā"],
+              "at": [2],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "prītiḥ",
+              "parts": ["prītiḥ"],
+              "at": [3],
+              "meaning": "joy",
+              "confidence": "high"
+            },
+            {
+              "form": "syāt",
+              "parts": ["syāt"],
+              "at": [4],
+              "meaning": "would there be",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdana",
+              "parts": ["jana", "ardana"],
+              "at": [4],
+              "inside": ["a + a becomes ā"],
+              "join": "t before j becomes j",
+              "meaning": "O Janārdana (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pāpamevāśrayedasmānhatvaitānātatāyinaḥ",
+          "easy": "pāpa-mevā-śraye-dasmān-hatvaitā-nāta-tāyinaḥ",
+          "words": [
+            {
+              "form": "pāpam",
+              "parts": ["pāpam"],
+              "at": [0],
+              "meaning": "evil, sin",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [0],
+              "meaning": "only",
+              "confidence": "high"
+            },
+            {
+              "form": "āśrayet",
+              "parts": ["āśrayet"],
+              "at": [0],
+              "join": "a + ā becomes ā",
+              "meaning": "would settle on, cling to",
+              "confidence": "high"
+            },
+            {
+              "form": "asmān",
+              "parts": ["asmān"],
+              "at": [0],
+              "join": "t before a becomes d",
+              "meaning": "us",
+              "confidence": "high"
+            },
+            {
+              "form": "hatvā",
+              "parts": ["hatvā"],
+              "at": [0],
+              "meaning": "having killed",
+              "confidence": "high"
+            },
+            {
+              "form": "etān",
+              "parts": ["etān"],
+              "at": [0],
+              "join": "ā + e becomes ai",
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "ātatāyinaḥ",
+              "parts": ["ātatāyinaḥ"],
+              "at": [0],
+              "meaning": "aggressors with drawn bows, murderous attackers",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-37",
+      "section": "chapter-1",
+      "number": 37,
+      "metre": "anushtubh",
+      "meaning": "So it is not right for us to kill the sons of Dhṛtarāṣṭra, our own relatives. For how could we be happy, Mādhava, after killing our own people?",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "tasmānnārhā vayaṃ hantuṃ dhārtarāṣṭrānsvabāndhavān",
+          "easy": "tasmān-nārhā vayaṃ hantuṃ dhārtarāṣṭrān-svabāndhavān",
+          "words": [
+            {
+              "form": "tasmāt",
+              "parts": ["tasmāt"],
+              "at": [0],
+              "meaning": "therefore",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [0],
+              "join": "t before n becomes n",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "arhāḥ",
+              "parts": ["arhāḥ"],
+              "at": [0],
+              "join": "a + a becomes ā",
+              "meaning": "entitled, right",
+              "confidence": "high"
+            },
+            {
+              "form": "vayam",
+              "parts": ["vayam"],
+              "at": [1],
+              "join": "ḥ drops before v",
+              "meaning": "we",
+              "confidence": "high"
+            },
+            {
+              "form": "hantum",
+              "parts": ["hantum"],
+              "at": [2],
+              "join": "m before h becomes ṃ",
+              "meaning": "to kill",
+              "confidence": "high"
+            },
+            {
+              "form": "dhārtarāṣṭrān",
+              "parts": ["dhārtarāṣṭrān"],
+              "at": [3],
+              "join": "m before dh becomes ṃ",
+              "meaning": "the sons of Dhṛtarāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "svabāndhavān",
+              "parts": ["sva", "bāndhavān"],
+              "at": [3],
+              "meaning": "our own relatives",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "source": "Digital Corpus of Sanskrit",
+              "reading": "tasmānnārhā vayaṃ hantuṃ dhārtarāṣṭrānsabāndhavān"
+            }
+          ]
+        },
+        {
+          "printed": "svajanaṃ hi kathaṃ hatvā sukhinaḥ syāma mādhava",
+          "easy": "svajanaṃ hi kathaṃ hatvā sukhinaḥ syāma mādhava",
+          "words": [
+            {
+              "form": "svajanam",
+              "parts": ["sva", "janam"],
+              "at": [0],
+              "meaning": "our own people",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": ["hi"],
+              "at": [1],
+              "join": "m before h becomes ṃ",
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "katham",
+              "parts": ["katham"],
+              "at": [2],
+              "meaning": "how",
+              "confidence": "high"
+            },
+            {
+              "form": "hatvā",
+              "parts": ["hatvā"],
+              "at": [3],
+              "join": "m before h becomes ṃ",
+              "meaning": "having killed",
+              "confidence": "high"
+            },
+            {
+              "form": "sukhinaḥ",
+              "parts": ["sukhinaḥ"],
+              "at": [4],
+              "meaning": "happy",
+              "confidence": "high"
+            },
+            {
+              "form": "syāma",
+              "parts": ["syāma"],
+              "at": [5],
+              "meaning": "could we be",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhava",
+              "parts": ["mādhava"],
+              "at": [6],
+              "meaning": "O Mādhava (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-38",
+      "section": "chapter-1",
+      "number": 38,
+      "metre": "anushtubh",
+      "meaning": "Even if these men, their minds damaged by greed, do not see the wrong that comes from destroying a family or the crime in betraying a friend,",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yadyapyete na paśyanti lobhopahatacetasaḥ",
+          "easy": "yadyapyete na paśyanti lobho-pahata-cetasaḥ",
+          "words": [
+            {
+              "form": "yadi",
+              "parts": ["yadi"],
+              "at": [0],
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": ["api"],
+              "at": [0],
+              "join": "i + a becomes ya",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "ete",
+              "parts": ["ete"],
+              "at": [0],
+              "join": "i + e becomes ye",
+              "meaning": "these men",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [1],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "paśyanti",
+              "parts": ["paśyanti"],
+              "at": [2],
+              "meaning": "see",
+              "confidence": "high"
+            },
+            {
+              "form": "lobhopahatacetasaḥ",
+              "parts": ["lobha", "upahata", "cetasaḥ"],
+              "at": [3],
+              "inside": ["a + u becomes o"],
+              "meaning": "whose minds are damaged by greed",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kulakṣayakṛtaṃ doṣaṃ mitradrohe ca pātakam",
+          "easy": "kula-kṣaya-kṛtaṃ doṣaṃ mitra-drohe ca pātakam",
+          "words": [
+            {
+              "form": "kulakṣayakṛtam",
+              "parts": ["kula", "kṣaya", "kṛtam"],
+              "at": [0],
+              "meaning": "caused by the destruction of a family",
+              "confidence": "high"
+            },
+            {
+              "form": "doṣam",
+              "parts": ["doṣam"],
+              "at": [1],
+              "join": "m before d becomes ṃ",
+              "meaning": "the wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "mitradrohe",
+              "parts": ["mitra", "drohe"],
+              "at": [2],
+              "join": "m before m becomes ṃ",
+              "meaning": "in treachery to a friend",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [3],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "pātakam",
+              "parts": ["pātakam"],
+              "at": [4],
+              "meaning": "the crime, sin",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-39",
+      "section": "chapter-1",
+      "number": 39,
+      "metre": "anushtubh",
+      "meaning": "how can we, who clearly see the wrong that comes from destroying a family, Janārdana, not know that we should turn back from this evil?",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "kathaṃ na jñeyamasmābhiḥ pāpādasmānnivartitum",
+          "easy": "kathaṃ na jñeya-masmābhiḥ pāpā-dasmān-nivartitum",
+          "words": [
+            {
+              "form": "katham",
+              "parts": ["katham"],
+              "at": [0],
+              "meaning": "how",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": ["na"],
+              "at": [1],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "jñeyam",
+              "parts": ["jñeyam"],
+              "at": [2],
+              "meaning": "is it to be known",
+              "confidence": "high"
+            },
+            {
+              "form": "asmābhiḥ",
+              "parts": ["asmābhiḥ"],
+              "at": [2],
+              "meaning": "by us",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpāt",
+              "parts": ["pāpāt"],
+              "at": [3],
+              "meaning": "from evil",
+              "confidence": "high"
+            },
+            {
+              "form": "asmāt",
+              "parts": ["asmāt"],
+              "at": [3],
+              "join": "t before a becomes d",
+              "meaning": "from this",
+              "confidence": "high"
+            },
+            {
+              "form": "nivartitum",
+              "parts": ["nivartitum"],
+              "at": [3],
+              "join": "t before n becomes n",
+              "meaning": "to turn back",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kulakṣayakṛtaṃ doṣaṃ prapaśyadbhirjanārdana",
+          "easy": "kula-kṣaya-kṛtaṃ doṣaṃ prapaśyadbhir-janārdana",
+          "words": [
+            {
+              "form": "kulakṣayakṛtam",
+              "parts": ["kula", "kṣaya", "kṛtam"],
+              "at": [0],
+              "meaning": "caused by the destruction of a family",
+              "confidence": "high"
+            },
+            {
+              "form": "doṣam",
+              "parts": ["doṣam"],
+              "at": [1],
+              "join": "m before d becomes ṃ",
+              "meaning": "the wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "prapaśyadbhiḥ",
+              "parts": ["prapaśyadbhiḥ"],
+              "at": [2],
+              "join": "m before p becomes ṃ",
+              "meaning": "by those who see clearly",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdana",
+              "parts": ["jana", "ardana"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "join": "ḥ before j becomes r",
+              "meaning": "O Janārdana (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-40",
+      "section": "chapter-1",
+      "number": 40,
+      "metre": "anushtubh",
+      "meaning": "When a family is destroyed, its age-old dharmas perish. When dharma is lost, adharma overpowers the whole family.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ",
+          "easy": "kula-kṣaye praṇaśyanti kula-dharmāḥ sanātanāḥ",
+          "words": [
+            {
+              "form": "kulakṣaye",
+              "parts": ["kula", "kṣaye"],
+              "at": [0],
+              "meaning": "when a family is destroyed",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇaśyanti",
+              "parts": ["praṇaśyanti"],
+              "at": [1],
+              "meaning": "perish",
+              "confidence": "high"
+            },
+            {
+              "form": "kuladharmāḥ",
+              "parts": ["kula", "dharmāḥ"],
+              "at": [2],
+              "meaning": "the dharmas of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "sanātanāḥ",
+              "parts": ["sanātanāḥ"],
+              "at": [3],
+              "meaning": "age-old, eternal",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dharme naṣṭe kulaṃ kṛtsnamadharmo’bhibhavatyuta",
+          "easy": "dharme naṣṭe kulaṃ kṛtsna-madharmo-’bhibhava-tyuta",
+          "words": [
+            {
+              "form": "dharme",
+              "parts": ["dharme"],
+              "at": [0],
+              "meaning": "when dharma",
+              "confidence": "high"
+            },
+            {
+              "form": "naṣṭe",
+              "parts": ["naṣṭe"],
+              "at": [1],
+              "meaning": "is lost",
+              "confidence": "high"
+            },
+            {
+              "form": "kulam",
+              "parts": ["kulam"],
+              "at": [2],
+              "meaning": "the family",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtsnam",
+              "parts": ["kṛtsnam"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "adharmaḥ",
+              "parts": ["a", "dharmaḥ"],
+              "at": [3],
+              "meaning": "what goes against dharma",
+              "confidence": "high"
+            },
+            {
+              "form": "abhibhavati",
+              "parts": ["abhibhavati"],
+              "at": [3],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "overpowers",
+              "confidence": "high"
+            },
+            {
+              "form": "uta",
+              "parts": ["uta"],
+              "at": [3],
+              "join": "i + u becomes yu",
+              "meaning": "also, indeed",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-41",
+      "section": "chapter-1",
+      "number": 41,
+      "metre": "anushtubh",
+      "meaning": "When adharma takes over, Kṛṣṇa, the women of the family become corrupt. When the women are corrupted, Vārṣṇeya, the mixing of classes arises.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "adharmābhibhavātkṛṣṇa praduṣyanti kulastriyaḥ",
+          "easy": "adharmā-bhibhavāt-kṛṣṇa praduṣyanti kula-striyaḥ",
+          "words": [
+            {
+              "form": "adharmābhibhavāt",
+              "parts": ["a", "dharma", "abhibhavāt"],
+              "at": [0],
+              "inside": ["a + a becomes ā"],
+              "meaning": "from being overpowered by adharma",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛṣṇa",
+              "parts": ["kṛṣṇa"],
+              "at": [0],
+              "meaning": "O Kṛṣṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "praduṣyanti",
+              "parts": ["praduṣyanti"],
+              "at": [1],
+              "meaning": "become corrupt",
+              "confidence": "high"
+            },
+            {
+              "form": "kulastriyaḥ",
+              "parts": ["kula", "striyaḥ"],
+              "at": [2],
+              "meaning": "the women of the family",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "strīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ",
+          "easy": "strīṣu duṣṭāsu vārṣṇeya jāyate varṇa-saṅkaraḥ",
+          "words": [
+            {
+              "form": "strīṣu",
+              "parts": ["strīṣu"],
+              "at": [0],
+              "meaning": "when the women",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣṭāsu",
+              "parts": ["duṣṭāsu"],
+              "at": [1],
+              "meaning": "are corrupted",
+              "confidence": "high"
+            },
+            {
+              "form": "vārṣṇeya",
+              "parts": ["vārṣṇeya"],
+              "at": [2],
+              "meaning": "O descendant of Vṛṣṇi (Kṛṣṇa)",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyate",
+              "parts": ["jāyate"],
+              "at": [3],
+              "meaning": "arises",
+              "confidence": "high"
+            },
+            {
+              "form": "varṇasaṃkaraḥ",
+              "parts": ["varṇa", "saṃkaraḥ"],
+              "at": [4],
+              "meaning": "the mixing of classes (varṇas, the social orders)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-42",
+      "section": "chapter-1",
+      "number": 42,
+      "metre": "anushtubh",
+      "meaning": "This mixing leads only to hell, for the family and for those who destroyed it. For their ancestors fall, deprived of the offerings of rice balls and water.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "saṅkaro narakāyaiva kulaghnānāṃ kulasya ca",
+          "easy": "saṅkaro narakā-yaiva kulaghnānāṃ kulasya ca",
+          "words": [
+            {
+              "form": "saṃkaraḥ",
+              "parts": ["saṃkaraḥ"],
+              "at": [0],
+              "meaning": "mixing",
+              "confidence": "high"
+            },
+            {
+              "form": "narakāya",
+              "parts": ["narakāya"],
+              "at": [1],
+              "join": "aḥ before n becomes o",
+              "meaning": "to hell",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": ["eva"],
+              "at": [1],
+              "join": "a + e becomes ai",
+              "meaning": "only",
+              "confidence": "high"
+            },
+            {
+              "form": "kulaghnānām",
+              "parts": ["kula", "ghnānām"],
+              "at": [2],
+              "meaning": "of the destroyers of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "kulasya",
+              "parts": ["kulasya"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [4],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "patanti pitaro hyeṣāṃ luptapiṇḍodakakriyāḥ",
+          "easy": "patanti pitaro hyeṣāṃ lupta-piṇḍo-daka-kriyāḥ",
+          "words": [
+            {
+              "form": "patanti",
+              "parts": ["patanti"],
+              "at": [0],
+              "meaning": "fall",
+              "confidence": "high"
+            },
+            {
+              "form": "pitaraḥ",
+              "parts": ["pitaraḥ"],
+              "at": [1],
+              "meaning": "the fathers, ancestors",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": ["hi"],
+              "at": [2],
+              "join": "aḥ before h becomes o",
+              "meaning": "for",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣām",
+              "parts": ["eṣām"],
+              "at": [2],
+              "join": "i + e becomes ye",
+              "meaning": "of these",
+              "confidence": "high"
+            },
+            {
+              "form": "luptapiṇḍodakakriyāḥ",
+              "parts": ["lupta", "piṇḍa", "udaka", "kriyāḥ"],
+              "at": [3],
+              "inside": ["a + u becomes o"],
+              "join": "m before l becomes ṃ",
+              "meaning": "deprived of the rites of rice balls and water",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-43",
+      "section": "chapter-1",
+      "number": 43,
+      "metre": "anushtubh",
+      "meaning": "These wrongs of those who destroy the family, which cause the mixing of classes, uproot the everlasting dharmas of birth and family.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "doṣairetaiḥ kulaghnānāṃ varṇasaṅkarakārakaiḥ",
+          "easy": "doṣairetaiḥ kulaghnānāṃ varṇa-saṅkara-kārakaiḥ",
+          "words": [
+            {
+              "form": "doṣaiḥ",
+              "parts": ["doṣaiḥ"],
+              "at": [0],
+              "meaning": "by the wrongs",
+              "confidence": "high"
+            },
+            {
+              "form": "etaiḥ",
+              "parts": ["etaiḥ"],
+              "at": [0],
+              "join": "ḥ before e becomes r",
+              "meaning": "by these",
+              "confidence": "high"
+            },
+            {
+              "form": "kulaghnānām",
+              "parts": ["kula", "ghnānām"],
+              "at": [1],
+              "meaning": "of the destroyers of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "varṇasaṃkarakārakaiḥ",
+              "parts": ["varṇa", "saṃkara", "kārakaiḥ"],
+              "at": [2],
+              "join": "m before v becomes ṃ",
+              "meaning": "which cause the mixing of classes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "utsādyante jātidharmāḥ kuladharmāśca śāśvatāḥ",
+          "easy": "utsādyante jāti-dharmāḥ kula-dharmāśca śāśvatāḥ",
+          "words": [
+            {
+              "form": "utsādyante",
+              "parts": ["utsādyante"],
+              "at": [0],
+              "meaning": "are uprooted, ruined",
+              "confidence": "high"
+            },
+            {
+              "form": "jātidharmāḥ",
+              "parts": ["jāti", "dharmāḥ"],
+              "at": [1],
+              "meaning": "the dharmas of birth",
+              "confidence": "high"
+            },
+            {
+              "form": "kuladharmāḥ",
+              "parts": ["kula", "dharmāḥ"],
+              "at": [2],
+              "meaning": "the dharmas of the family",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": ["ca"],
+              "at": [2],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "śāśvatāḥ",
+              "parts": ["śāśvatāḥ"],
+              "at": [3],
+              "meaning": "everlasting",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-44",
+      "section": "chapter-1",
+      "number": 44,
+      "metre": "anushtubh",
+      "meaning": "Janārdana, we have heard that people whose family dharmas are uprooted dwell in hell for a time that has no fixed limit.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "utsannakuladharmāṇāṃ manuṣyāṇāṃ janārdana",
+          "easy": "utsanna-kula-dharmāṇāṃ manuṣyāṇāṃ janārdana",
+          "words": [
+            {
+              "form": "utsannakuladharmāṇām",
+              "parts": ["utsanna", "kula", "dharmāṇām"],
+              "at": [0],
+              "meaning": "whose family dharmas are uprooted",
+              "confidence": "high"
+            },
+            {
+              "form": "manuṣyāṇām",
+              "parts": ["manuṣyāṇām"],
+              "at": [1],
+              "join": "m before m becomes ṃ",
+              "meaning": "of people",
+              "confidence": "high"
+            },
+            {
+              "form": "janārdana",
+              "parts": ["jana", "ardana"],
+              "at": [2],
+              "inside": ["a + a becomes ā"],
+              "join": "m before j becomes ṃ",
+              "meaning": "O Janārdana (Kṛṣṇa)",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "narake’niyataṃ vāso bhavatītyanuśuśruma",
+          "easy": "narake-’niyataṃ vāso bhavatītya-nuśuśruma",
+          "words": [
+            {
+              "form": "narake",
+              "parts": ["narake"],
+              "at": [0],
+              "meaning": "in hell",
+              "confidence": "high"
+            },
+            {
+              "form": "aniyatam",
+              "parts": ["a", "niyatam"],
+              "at": [0],
+              "join": "after e, the a falls silent",
+              "meaning": "for a time without fixed limit",
+              "confidence": "medium",
+              "note": "The mark ’ in the printed line shows a dropped a, which gives aniyatam. Without it the word would be niyatam, a reading also found.",
+              "alternatives": [
+                "niyatam: \"certainly\", or \"for a fixed time\""
+              ]
+            },
+            {
+              "form": "vāsaḥ",
+              "parts": ["vāsaḥ"],
+              "at": [1],
+              "join": "m before v becomes ṃ",
+              "meaning": "dwelling",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavati",
+              "parts": ["bhavati"],
+              "at": [2],
+              "join": "aḥ before bh becomes o",
+              "meaning": "there is",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": ["iti"],
+              "at": [2],
+              "join": "i + i becomes ī",
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "anuśuśruma",
+              "parts": ["anuśuśruma"],
+              "at": [2],
+              "join": "i + a becomes ya",
+              "meaning": "we have heard",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-45",
+      "section": "chapter-1",
+      "number": 45,
+      "metre": "anushtubh",
+      "meaning": "Ah, what a great evil we have resolved to do, ready to kill our own people out of greed for the pleasures of kingship!",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "aho bata mahatpāpaṃ kartuṃ vyavasitā vayam",
+          "easy": "aho bata mahat-pāpaṃ kartuṃ vyavasitā vayam",
+          "words": [
+            {
+              "form": "aho",
+              "parts": ["aho"],
+              "at": [0],
+              "meaning": "ah",
+              "confidence": "high"
+            },
+            {
+              "form": "bata",
+              "parts": ["bata"],
+              "at": [1],
+              "meaning": "alas",
+              "confidence": "high"
+            },
+            {
+              "form": "mahat",
+              "parts": ["mahat"],
+              "at": [2],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": ["pāpam"],
+              "at": [2],
+              "meaning": "evil, sin",
+              "confidence": "high"
+            },
+            {
+              "form": "kartum",
+              "parts": ["kartum"],
+              "at": [3],
+              "join": "m before k becomes ṃ",
+              "meaning": "to do",
+              "confidence": "high"
+            },
+            {
+              "form": "vyavasitāḥ",
+              "parts": ["vyavasitāḥ"],
+              "at": [4],
+              "join": "m before v becomes ṃ",
+              "meaning": "resolved",
+              "confidence": "high"
+            },
+            {
+              "form": "vayam",
+              "parts": ["vayam"],
+              "at": [5],
+              "join": "ḥ drops before v",
+              "meaning": "we",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yadrājyasukhalobhena hantuṃ svajanamudyatāḥ",
+          "easy": "yadrājya-sukha-lobhena hantuṃ svajana-mudyatāḥ",
+          "words": [
+            {
+              "form": "yat",
+              "parts": ["yat"],
+              "at": [0],
+              "meaning": "in that",
+              "confidence": "high"
+            },
+            {
+              "form": "rājyasukhalobhena",
+              "parts": ["rājya", "sukha", "lobhena"],
+              "at": [0],
+              "join": "t before r becomes d",
+              "meaning": "out of greed for the pleasures of kingship",
+              "confidence": "high"
+            },
+            {
+              "form": "hantum",
+              "parts": ["hantum"],
+              "at": [1],
+              "meaning": "to kill",
+              "confidence": "high"
+            },
+            {
+              "form": "svajanam",
+              "parts": ["sva", "janam"],
+              "at": [2],
+              "join": "m before s becomes ṃ",
+              "meaning": "our own people",
+              "confidence": "high"
+            },
+            {
+              "form": "udyatāḥ",
+              "parts": ["udyatāḥ"],
+              "at": [2],
+              "meaning": "ready, risen up",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-46",
+      "section": "chapter-1",
+      "number": 46,
+      "metre": "anushtubh",
+      "meaning": "If the sons of Dhṛtarāṣṭra, weapons in hand, were to kill me in battle while I was unarmed and not fighting back, that would be better for me.\"",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "yadi māmapratīkāramaśastraṃ śastrapāṇayaḥ",
+          "easy": "yadi māma-pratīkāra-maśastraṃ śastra-pāṇayaḥ",
+          "words": [
+            {
+              "form": "yadi",
+              "parts": ["yadi"],
+              "at": [0],
+              "meaning": "if",
+              "confidence": "high"
+            },
+            {
+              "form": "mām",
+              "parts": ["mām"],
+              "at": [1],
+              "meaning": "me",
+              "confidence": "high"
+            },
+            {
+              "form": "apratīkāram",
+              "parts": ["a", "pratīkāram"],
+              "at": [1],
+              "meaning": "not fighting back",
+              "confidence": "high"
+            },
+            {
+              "form": "aśastram",
+              "parts": ["a", "śastram"],
+              "at": [1],
+              "meaning": "unarmed",
+              "confidence": "high"
+            },
+            {
+              "form": "śastrapāṇayaḥ",
+              "parts": ["śastra", "pāṇayaḥ"],
+              "at": [2],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with weapons in their hands",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dhārtarāṣṭrā raṇe hanyustanme kṣemataraṃ bhavet",
+          "easy": "dhārtarāṣṭrā raṇe hanyus-tanme kṣemataraṃ bhavet",
+          "words": [
+            {
+              "form": "dhārtarāṣṭrāḥ",
+              "parts": ["dhārtarāṣṭrāḥ"],
+              "at": [0],
+              "meaning": "the sons of Dhṛtarāṣṭra",
+              "confidence": "high"
+            },
+            {
+              "form": "raṇe",
+              "parts": ["raṇe"],
+              "at": [1],
+              "join": "ḥ drops before r",
+              "meaning": "in battle",
+              "confidence": "high"
+            },
+            {
+              "form": "hanyuḥ",
+              "parts": ["hanyuḥ"],
+              "at": [2],
+              "meaning": "should kill",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": ["tat"],
+              "at": [2],
+              "join": "ḥ before t becomes s",
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": ["me"],
+              "at": [2],
+              "join": "t before m becomes n",
+              "meaning": "for me",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣemataram",
+              "parts": ["kṣemataram"],
+              "at": [3],
+              "meaning": "better, safer",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavet",
+              "parts": ["bhavet"],
+              "at": [4],
+              "join": "m before bh becomes ṃ",
+              "meaning": "would be",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    },
+    {
+      "id": "gita-1-47",
+      "section": "chapter-1",
+      "number": 47,
+      "metre": "anushtubh",
+      "speaker": {
+        "printed": "sañjaya uvāca",
+        "easy": "sañjaya uvāca",
+        "words": [
+          {
+            "form": "sañjayaḥ",
+            "parts": ["sañjayaḥ"],
+            "at": [0],
+            "meaning": "Sañjaya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": ["uvāca"],
+            "at": [1],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      },
+      "meaning": "After saying this on the battlefield, Arjuna let go of his bow and arrows and sat down on the seat of the chariot, his mind shaken by grief.",
+      "meaningSource": "Written for this app by Claude, not checked by a person yet",
+      "lines": [
+        {
+          "printed": "evamuktvārjunaḥ saṃkhye rathopastha upāviśat",
+          "easy": "eva-muktvārjunaḥ saṃkhye rathopastha upāviśat",
+          "words": [
+            {
+              "form": "evam",
+              "parts": ["evam"],
+              "at": [0],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "uktvā",
+              "parts": ["uktvā"],
+              "at": [0],
+              "meaning": "having spoken",
+              "confidence": "high"
+            },
+            {
+              "form": "arjunaḥ",
+              "parts": ["arjunaḥ"],
+              "at": [0],
+              "join": "ā + a becomes ā",
+              "meaning": "Arjuna",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃkhye",
+              "parts": ["saṃkhye"],
+              "at": [1],
+              "meaning": "in battle, on the battlefield",
+              "confidence": "high"
+            },
+            {
+              "form": "rathopasthe",
+              "parts": ["ratha", "upasthe"],
+              "at": [2],
+              "inside": ["a + u becomes o"],
+              "meaning": "on the seat of the chariot",
+              "confidence": "high"
+            },
+            {
+              "form": "upāviśat",
+              "parts": ["upāviśat"],
+              "at": [3],
+              "join": "e before u becomes a",
+              "meaning": "sat down",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "visṛjya saśaraṃ cāpaṃ śokasaṃvignamānasaḥ",
+          "easy": "visṛjya saśaraṃ cāpaṃ śoka-saṃvigna-mānasaḥ",
+          "words": [
+            {
+              "form": "visṛjya",
+              "parts": ["visṛjya"],
+              "at": [0],
+              "meaning": "having let go",
+              "confidence": "high"
+            },
+            {
+              "form": "saśaram",
+              "parts": ["sa", "śaram"],
+              "at": [1],
+              "meaning": "together with the arrows",
+              "confidence": "high"
+            },
+            {
+              "form": "cāpam",
+              "parts": ["cāpam"],
+              "at": [2],
+              "join": "m before c becomes ṃ",
+              "meaning": "the bow",
+              "confidence": "high"
+            },
+            {
+              "form": "śokasaṃvignamānasaḥ",
+              "parts": ["śoka", "saṃvigna", "mānasaḥ"],
+              "at": [3],
+              "join": "m before ś becomes ṃ",
+              "meaning": "whose mind was shaken by grief",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

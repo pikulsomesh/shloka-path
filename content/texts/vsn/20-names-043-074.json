@@ -3488,7 +3488,9 @@
               "inside": [
                 "a + ā becomes ā"
               ],
-              "confidence": "high"
+              "apart": true,
+              "confidence": "high",
+              "note": "The n is printed as it is. The regular join is śrīmāṃl lokatrayāśrayaḥ."
             }
           ],
           "variants": [
