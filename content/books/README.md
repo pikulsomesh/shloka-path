@@ -33,4 +33,8 @@ A book in another language names it in `book.json` with `language` and `script`.
 
 A part that many people read by itself, such as the Sundara Kāṇḍa, gets `alone` in `book.json`, with a title, a line about it and an order. It then has its own place on the shelf, its own page and its own saving, and its text is stored once.
 
+`section` on a chapter names the smaller book that begins there, such as the Āstīka in the Ādi Parva. The list of chapters gets a heading at that place.
+
+`tools/books/mahabharata.ts` makes the Mahābhārata from SARIT's file, which is too large to keep here. The top of the script says where it is.
+
 Say in `gaps` and in a chapter's `note` what is missing or damaged. Never fill a gap by guessing.

@@ -10,6 +10,7 @@
   import { settings, show } from '../lib/settings.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import { detailedAt } from './detailed'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
   import OdiaLettersButton from './OdiaLettersButton.svelte'
@@ -130,7 +131,7 @@
     </p>
   {/if}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
-  {#if entry.detailed}<p><a class="go" href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
+  {#if detailedAt(entry)}<p><a class="go" href={detailedAt(entry)}>Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if here?.part.note}<p class="part">{here.part.note}</p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
   {#if divided}

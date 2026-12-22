@@ -90,3 +90,18 @@ test('the Sundara Kāṇḍa shows word breaks and meanings, marked as unreviewe
   await expect(verse.locator('.meaning').getByRole('link', { name: 'Unreviewed' })).toHaveAttribute('href', '#/help/unreviewed')
   await expect(page.locator('.words').first()).toContainText(' · ')
 })
+
+test('the Mahābhārata lists its chapters under the smaller books, and leads to the Gītā and the thousand names', async ({ page }) => {
+  await page.goto('#/book/mahabharata')
+  await expect(page.locator('summary')).toHaveCount(18)
+  await page.locator('summary', { hasText: 'Bhīṣma Parva' }).click()
+  await expect(page.getByRole('heading', { name: 'Bhagavadgītā', exact: true })).toBeVisible()
+  await page.getByRole('link', { name: /Bhagavad Gītā 12/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bhīṣma Parva 36')
+  await page.getByRole('link', { name: 'Read this chapter with word breaks and meanings' }).click()
+  await expect(page).toHaveURL(/#\/read\/gita-12-1$/)
+  await page.goto('#/book/mahabharata/13/254')
+  await page.getByRole('link', { name: 'Read the thousand names with word breaks and meanings' }).click()
+  await expect(page).toHaveURL(/#\/read\/vsn-names-1$/)
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Viṣṇu')
+})

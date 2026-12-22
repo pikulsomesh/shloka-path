@@ -86,6 +86,13 @@
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
 </p>
 <p>
+  The Mahābhārata is the Kumbakonam edition of T. R. Krishnacharya and T. R. Vyasacharya (Bombay, 1906 to 1910). Shrinivasa
+  Varakhedi and his team made the e-text, and Dominik Wujastyk and Patrick Mc Allister prepared it for
+  <a href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
+  <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
+  signs and verse numbers regular, and left out the footnotes. Our version is shared under the same licence.
+</p>
+<p>
   The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
   the volunteers of <a class="within" href="https://sa.wikisource.org/">Sanskrit Wikisource</a> and shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We corrected typing mistakes with the help of the

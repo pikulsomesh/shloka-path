@@ -3,12 +3,13 @@
   import { onMount } from 'svelte'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { textLanguages } from '../lib/text-language'
+  import { detailedAt } from './detailed'
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
   import { chapterName } from './names'
   import { placeIn } from './place'
-  import type { BookIndex } from './types'
+  import type { BookIndex, IndexedChapter } from './types'
 
   let { book, opened }: { book: BookEntry; opened?: string } = $props()
 
@@ -43,6 +44,16 @@
   }
   onMount(open)
 
+  /** The chapters of a division under the smaller books they belong to, or all in one list where the book names none. */
+  function sections(chapters: IndexedChapter[]) {
+    const out: { name?: string; chapters: IndexedChapter[] }[] = []
+    for (const chapter of chapters) {
+      if (!out.length || chapter.section) out.push({ name: chapter.section, chapters: [] })
+      out.at(-1)!.chapters.push(chapter)
+    }
+    return out
+  }
+
   /** Verses added up for a division, such as "82 chapters". */
   const count = (n: number) => (n === 1 ? '1 chapter' : `${n} chapters`)
 </script>
@@ -72,17 +83,20 @@
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
-      <ol class={{ numbers: division.chapters.every(({ name, title, detailed }) => !name && !title && !detailed) }}>
-        {#each division.chapters as chapter (chapter.id)}
+      {#each sections(division.chapters) as { name, chapters } (chapters[0]!.id)}
+      {#if name}<h3>{name}</h3>{/if}
+      <ol class={{ numbers: chapters.every((chapter) => !chapter.name && !chapter.title && !detailedAt(chapter)) }}>
+        {#each chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
               {#if chapter.name}<span>{chapter.name}</span>{:else}<span class="n">{chapter.id}</span>{/if}{#if chapter.title}<span lang={book.language === 'sa' ? 'sa' : 'en'}>{chapter.title}</span>{/if}
-              {#if chapter.detailed}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
+              {#if detailedAt(chapter)}<span class="tag">{chapter.detailedPart ? `Word breaks: ${chapter.detailedPart}` : 'With meanings'}</span>{/if}
               {#if chapter.note}<span class="tag">Note</span>{/if}
             </a>
           </li>
         {/each}
       </ol>
+      {/each}
       {#if !book.division && divisions.length > 1}<Keep book={book.id} division={division.id} bytes={division.bytes} bind:changes />{/if}
       {/if}
     </details>
@@ -109,6 +123,7 @@
   summary { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; min-height: 2.75rem; padding: 0.5rem 0; cursor: pointer; }
   summary h2 { margin: 0; font-size: 1.15rem; }
   summary span { color: var(--muted); white-space: nowrap; }
+  h3 { margin: 1rem 0 0.25rem; font-size: 1rem; }
   ol { list-style: none; margin: 0 0 1rem; padding: 0; columns: 20rem 2; column-gap: 2rem; }
   li { break-inside: avoid; }
   ol.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); columns: auto; }
