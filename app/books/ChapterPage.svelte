@@ -20,7 +20,8 @@
   import Choice from '../lib/Choice.svelte'
   import { hasTones } from '../lib/tones'
   import { writeLine } from './write'
-  import { chapterName, kindName, languageNames } from './names'
+  import { chapterName, kindName } from './names'
+  import { languageName } from '../lib/text-language'
 
   let { book, division, chapter, verse }: { book: BookEntry; division: string; chapter: string; verse?: string } = $props()
 
@@ -125,7 +126,7 @@
 {#snippet intro(entry: IndexedChapter)}
   {#if bookLanguage !== 'sa'}
     <p class="note">
-      {#if blocks?.some(({ language }) => language === 'sa')}This is in {languageNames[bookLanguage]}, except the verses marked “in Sanskrit”.{:else}This is in {languageNames[bookLanguage]}.{/if}
+      {#if blocks?.some(({ language }) => language === 'sa')}This is in {languageName(bookLanguage)}, except the verses marked “in Sanskrit”.{:else}This is in {languageName(bookLanguage)}.{/if}
     </p>
   {/if}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}

@@ -7,8 +7,6 @@ export const chapterName = (chapter: Chapter, division?: Division): string => {
   return division ? `${division.title} ${chapter.id}` : `Chapter ${chapter.id}`
 }
 
-export const languageNames: Record<string, string> = { sa: 'Sanskrit', or: 'Odia', awa: 'Awadhi' }
-
 const KINDS: Record<string, string> = { chaupai: 'Chaupāī', doha: 'Dohā', soratha: 'Soraṭhā', chhand: 'Chhand', shloka: 'Shloka' }
 /** The kind of verse as the reader sees it. */
 export const kindName = (kind: string): string => KINDS[kind] ?? kind
