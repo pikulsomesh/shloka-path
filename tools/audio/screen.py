@@ -57,7 +57,26 @@ def syllables(slp):
     return sum(c in VOWELS for c in slp)
 
 
+def without_om(expected):
+    """The line as the listening model may write it when it does not catch the word oṃ: with nothing there, or only an o."""
+    line = expected.lower()
+    return [re.sub(r"(?<!\S)oṃ(?!\S)", other, line) for other in ("", "o", "vo")] if re.search(r"(?<!\S)oṃ(?!\S)", line) else []
+
+
 def compare(expected, heard, pause=0.0):
+    """The listening model often drops the word oṃ. When everything else is right, the only problem is then "om",
+    and tools/audio/om.py decides from the sound itself whether the oṃ is there."""
+    result = judge(expected, heard, pause)
+    if result["result"] == "mismatch":
+        for line in without_om(expected):
+            rest = judge(line, heard, pause)
+            # An o that is not in the rest of the line may stand for the oṃ, but then another sound is missing.
+            if rest["result"] == "pass" and normalise(heard).count("o") <= normalise(line).count("o"):
+                return rest | {"result": "mismatch", "problems": ["om"]}
+    return result
+
+
+def judge(expected, heard, pause=0.0):
     want, got = normalise(expected), normalise(heard)
     error = distance(want, got) / max(len(want), 1)
     problems = []
