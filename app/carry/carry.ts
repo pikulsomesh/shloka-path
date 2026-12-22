@@ -70,5 +70,8 @@ export function startCarrying(store: ProgressStore): void {
     if (document.visibilityState === 'hidden') void run(true)
   })
   store.subscribe(() => void run(false))
-  void run(true)
+  // Read may already have saved the verse it opened on. Sent at once, it would replace a place reached on another
+  // device before the learner was offered it. Where the last visit ended was sent when that page was hidden.
+  void run(false)
+  later = setTimeout(() => void run(true), NOW_AND_THEN)
 }
