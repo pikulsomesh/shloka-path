@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "id": "library",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "The Library", "about": "Every book in one place, with filters for kind, deity, language and chanting. Go straight to Read, Listen or Practise.", "href": "#/library" },
+        { "title": "Your favourite books on top", "about": "Tap the heart beside a book, and it comes first in Read, Listen and Practise.", "href": "#/library/mine=favourites" }
+      ]
+    },
+    {
       "id": "app-in-hindi-and-odia",
       "date": "2026-12-22",
       "notes": [

@@ -31,6 +31,8 @@ The top has four lines that must be there, then an empty line.
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
 | `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
 
+In the Library, a book also has a deity, a finer kind such as Suktams, and one line on what it is. Add them for `text/<id>` (or `book/<id>` for a long book) in `content/library.json`. The names to use are in `app/library/filing.ts`. Until then the book stands under its kind alone.
+
 After that:
 
 | What you type | What it is |
