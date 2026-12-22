@@ -20,6 +20,9 @@ interface Upcoming {
 
 /** Stop when this many verses in a row cannot be loaded. */
 const GIVE_UP_AFTER = 3
+/** How often the browser is asked to play a sound that is already on the device. Safari at times refuses the first time. */
+const TRIES = 3
+const TRY_AGAIN_MS = 300
 
 /**
  * Plays a list of verses through one ordinary audio element, which phones allow to continue with the screen locked.
@@ -47,6 +50,8 @@ export class Player {
   /** The track in the audio element. Its address must stay valid until another takes its place. */
   private current: Track | undefined
   private failures = 0
+  /** How often the browser has refused the current track. */
+  private refusals = 0
   private onplace: ((item: PlayerItem | undefined) => void) | undefined
   /** Changes whenever something else should play, so that a late download is ignored. */
   private request = 0
@@ -62,7 +67,7 @@ export class Player {
     audio.preload = 'auto'
     audio.addEventListener('ended', () => this.ended())
     audio.addEventListener('timeupdate', () => this.follow())
-    audio.addEventListener('error', () => this.current && audio.src === this.current.url && this.passOver())
+    audio.addEventListener('error', () => this.refused())
     // A phone call, unplugged headphones or a car's own buttons can start and stop the element directly.
     audio.addEventListener('pause', () => {
       if (audio.paused && !audio.ended && this.state === 'playing') this.setState('paused')
@@ -192,6 +197,7 @@ export class Player {
 
   private begin(track: Track): void {
     this.failures = 0
+    this.refusals = 0
     this.loading = false
     this.audio.loop = false
     this.audio.src = track.url
@@ -222,6 +228,21 @@ export class Player {
       this.onplace?.(undefined)
       this.finish('finished')
     }
+  }
+
+  /** The browser could not play the element's sound. */
+  private refused(): void {
+    const { current: track, request } = this
+    if (!track || this.audio.src !== track.url) return
+    if (++this.refusals >= TRIES) return this.passOver()
+    const time = this.audio.currentTime
+    setTimeout(() => {
+      if (request !== this.request || track !== this.current) return
+      this.audio.src = track.url
+      if (time > 0) this.audio.currentTime = time
+      this.setSpeed()
+      if (this.state === 'playing') this.playElement()
+    }, TRY_AGAIN_MS)
   }
 
   private passOver(): void {
