@@ -1,6 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import Choice from '../lib/Choice.svelte'
+  import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
   import { findVerse } from '../lib/text'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -43,6 +44,8 @@
     { value: 'range', label: 'Any range' },
   ]
 </script>
+
+<svelte:window onkeydown={(event) => playerKeys(event, player, () => session.start())} />
 
 {#snippet verses()}
   {#each sections as section (section)}
@@ -265,5 +268,13 @@
     .play { position: fixed; inset: auto 0 var(--menu-foot, 0px) var(--menu-side, 0px); z-index: 4; display: flex; justify-content: center; padding: 0.6rem 1rem; background: var(--raised); border-top: 1px solid var(--line); }
     .play :global(button) { min-width: 4.5rem; height: 3.75rem; border-radius: 1.9rem; }
     .play :global(.main) { min-width: 14rem; }
+  }
+  /* Nobody drives with a mouse. The page still opens by its address. */
+  @media (min-width: 68rem) and (hover: hover) and (pointer: fine) {
+    .drive { display: none; }
+  }
+  /* Half a verse on each row, which keeps Play in view in a low window. */
+  @media (min-width: 68rem) {
+    .page { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
   }
 </style>

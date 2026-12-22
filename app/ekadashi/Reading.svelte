@@ -2,6 +2,7 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
@@ -120,7 +121,7 @@
   })
 </script>
 
-<svelte:window {onscroll} {onresize} />
+<svelte:window {onscroll} {onresize} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
@@ -187,7 +188,8 @@
 </div>
 
 <style>
-  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  /* Wider with larger letters, so that half a verse still fits on one row where there is room. */
+  .page { max-width: calc(44rem * max(1, var(--scale))); margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
@@ -207,5 +209,9 @@
     .page { max-width: 58rem; --line-size: clamp(1.5rem, 3.3vw, 1.8rem); }
     .note { font-size: 1rem; }
     .row button, .row a { min-width: 3.25rem; }
+  }
+  @media print {
+    .bar, .quiet { display: none; }
+    .page { max-width: none; }
   }
 </style>

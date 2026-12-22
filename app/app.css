@@ -18,8 +18,9 @@
   --mark: light-dark(#0b655e, #78d9cc);
   --mark-wash: light-dark(#d0ece8, #15403c);
   --edge: 1rem;
+  --page: 60rem; /* the widest a page gets */
   --verse: 'Gentium Plus', 'Gentium', 'Charis SIL', Georgia, serif;
-  --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif;
+  --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Serif Devanagari', serif;
   --script: var(--verse); /* the typeface of the chosen script */
   --scale: 1;
   --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -29,14 +30,18 @@
 
 [data-script='roman'] { --script: var(--verse); }
 [data-script='devanagari'] { --script: var(--deva); }
-[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Noto Serif Bengali', serif; }
-[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', serif; }
-[data-script='kannada'] { --script: 'Tiro Kannada', 'Noto Serif Kannada', serif; }
-[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Noto Serif Malayalam', serif; }
-[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', serif; }
+[data-script='bengali'] { --script: 'Tiro Bangla', 'Kohinoor Bangla', 'Nirmala UI', 'Noto Serif Bengali', serif; }
+[data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
+[data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
+[data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
+[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
-[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva); }
-[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Noto Serif Telugu', serif; }
+[data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
+[data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }
+
+@media (min-width: 68rem) {
+  :root { --page: 72rem; }
+}
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -97,3 +102,12 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
 }
 .card > :first-child { margin-top: 0; }
 .card > :last-child { margin-bottom: 0; }
+
+/* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */
+@media print {
+  :root, :root[data-theme='dark'] { color-scheme: light; }
+  body { background: none; }
+  article { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  button, select, details:not([open]), .filled { display: none; }
+}

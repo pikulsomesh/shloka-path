@@ -13,6 +13,13 @@ const hurry = (page: Page) =>
 const place = (page: Page) => page.getByTestId('place')
 const openChoices = (page: Page) => page.getByText('Choose what and how it plays').click()
 
+/** By its button, or by its address where Listen leaves the button out: a wide window with a mouse. */
+async function openDrive(page: Page) {
+  const link = page.locator('a[href="#/drive"]')
+  if (await link.isVisible()) await link.click()
+  else await page.goto('./#/drive')
+}
+
 /** Chooses verses 1 to 10, as a learner would. */
 async function chooseTen(page: Page) {
   await page.goto('./#/listen')
@@ -24,7 +31,7 @@ test('driving mode plays ten shlokas to the end after one tap', async ({ page })
   test.setTimeout(90_000)
   await hurry(page)
   await chooseTen(page)
-  await page.getByRole('link', { name: 'Drive mode' }).click()
+  await openDrive(page)
   await page.getByRole('button', { name: 'Start' }).click()
   await expect(place(page)).toHaveText('1 of 10')
   await expect(place(page)).toHaveText('10 of 10', { timeout: 60_000 })
@@ -118,7 +125,7 @@ test('a new choice counts after leaving the screen and coming back', async ({ pa
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(place(page)).toHaveText('1 of 10')
   await page.getByRole('button', { name: 'Pause' }).click()
-  await page.getByRole('link', { name: 'Drive mode' }).click()
+  await openDrive(page)
   await expect(place(page)).toHaveText('1 of 10')
   await page.getByRole('button', { name: 'End' }).click()
   await expect(page.getByText('verses 1 to 10')).toBeVisible()

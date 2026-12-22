@@ -8,6 +8,7 @@
 
   function onkeydown(event: KeyboardEvent) {
     if (event.key !== 'Escape' || !open) return
+    event.preventDefault() // So that it closes nothing else.
     open = false
     button.focus()
   }

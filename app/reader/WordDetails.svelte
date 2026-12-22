@@ -9,20 +9,35 @@
     line?: number
     words: Word[]
     onclose: () => void
+    /** In its place on the page, next to the text, instead of over it. */
+    beside?: boolean
   }
-  let { verse, line = 0, words, onclose }: Props = $props()
+  let { verse, line = 0, words, onclose, beside = false }: Props = $props()
 
   function open(dialog: HTMLDialogElement) {
-    dialog.showModal()
-    dialog.focus() // Otherwise the first link or button inside is highlighted.
+    if (beside) dialog.show()
+    else dialog.showModal()
+    dialog.focus({ preventScroll: true }) // Otherwise the first link or button inside is highlighted.
+  }
+
+  let dialog: HTMLDialogElement
+
+  /** The browser only does this itself for a dialog over the page. */
+  function closeOnEscape(event: KeyboardEvent) {
+    if (!beside || event.key !== 'Escape' || event.defaultPrevented || event.target instanceof HTMLInputElement) return
+    dialog.close()
   }
 </script>
 
+<svelte:window onkeydown={closeOnEscape} />
+
 <dialog
+  bind:this={dialog}
+  class={{ beside }}
   {@attach open}
   {onclose}
   tabindex="-1"
-  onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}
+  onclick={(event) => !beside && event.target === event.currentTarget && event.currentTarget.close()}
   aria-label="About {words.map((word) => word.form).join(', ')}"
 >
   <div class="body">
@@ -56,6 +71,8 @@
   @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
     dialog { max-width: 44rem; margin: auto auto 0; border-radius: 1rem 1rem 0 0; }
   }
+  .beside { position: static; max-height: none; margin: 0; border: 1px solid var(--line); overflow: visible; }
+  .beside footer { border-radius: 0 0 1rem 1rem; }
   .body { padding: 1.25rem 1.25rem 0; }
   footer {
     position: sticky;
