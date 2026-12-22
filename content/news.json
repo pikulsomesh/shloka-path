@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "voice-on-the-device",
+      "date": "2026-12-22",
+      "notes": [
+        { "title": "Chanting for every Sanskrit verse", "about": "Where there is no recording, a computer voice on this device can chant it, in the long books and in your own verses too. You choose whether to download it.", "href": "#/settings" }
+      ]
+    },
+    {
       "id": "library",
       "date": "2026-12-22",
       "notes": [

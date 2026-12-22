@@ -10,7 +10,7 @@
   import Meaning from '../meanings/Meaning.svelte'
   import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
-  import { recordedVerse } from '../player/source'
+  import { couldBeMade, recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
@@ -85,7 +85,7 @@
       {#if after}<a class="next go" href="#/verse/{after.id}" rel="next">Next</a>{/if}
     </nav>
 
-    {#if recordedVerse(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+    {#if recordedVerse(verse.id) || couldBeMade(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
   </div>
   <div>
     {#if verse.meaning}

@@ -12,14 +12,17 @@ export interface PlayerVerse {
   /** The printed verse number, if it has one. */
   number?: number
   /** The text it belongs to. */
-  text: { id: string; title: string }
+  text: { id: string; title: string; /** Sanskrit that the computer voice on this device can chant. */ sanskrit?: boolean }
   sectionId: string
   /** Title of the section it belongs to. */
   section: string
   /** Syllables in a quarter of the verse, where its metre fixes them. */
   quarter?: number
+  metre?: string
   lines: { printed: string; easy: string }[]
   audioReview: string
+  /** Where it can be read, for a verse that Listen does not have. */
+  page?: string
 }
 
 /** One entry of content/audio/clips.json. There is one clip for each line of a verse. */
@@ -37,13 +40,23 @@ export interface Clip {
 /** content/audio/timings.json, made by tools/timings/align.py: when each printed word starts, in seconds. */
 export type Timings = Record<string, { sha256: string; words: number[] }>
 
-export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number } | OwnSound
+export type SoundSource = { kind: 'clip'; clip: Clip } | { kind: 'tones'; syllables: number } | OwnSound | MadeSound
 
 /** A line in a voice that was recorded on this device. */
 export interface OwnSound {
   kind: 'own'
   seconds: number
   load: () => Promise<Float32Array>
+}
+
+/** A line that the computer voice makes on this device when it is first needed. */
+export interface MadeSound {
+  kind: 'made'
+  /** About how long it will be. */
+  seconds: number
+  load: () => Promise<Float32Array>
+  /** Nobody waits for it any more. */
+  cancel: () => void
 }
 
 export interface PlayerLine {

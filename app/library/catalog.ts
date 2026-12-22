@@ -7,6 +7,8 @@ import { texts, type Text } from '../lib/text'
 import { soundOf } from '../player/catalog'
 import { catalog } from '../player/source'
 import { bookWords, textWords } from '../reader/pages'
+import { canChant } from '../device-voice/can-chant'
+import { deviceVoice } from '../device-voice/device-voice.svelte'
 import { kindOf, type Filing } from './filing'
 
 /** The ways to use a book. The key is also the page it opens. */
@@ -53,12 +55,12 @@ function fromText(text: Text): Book {
     language: text.language,
     size: text.verses.length,
     verses: text.verses.length,
-    opens: {
+    get opens() { return {
       read: `#/read/text/${text.id}`,
-      ...(sound.heard > 0 && { listen: `#/listen/text/${text.id}` }),
+      ...((sound.heard > 0 || (deviceVoice.on && canChant(id, text.language))) && { listen: `#/listen/text/${text.id}` }),
       practise: `#/practise/text/${text.id}`,
       'by-heart': `#/by-heart/text/${text.id}`,
-    },
+    } },
     sound,
     meanings: 'all',
     text,
@@ -93,8 +95,13 @@ export const findBook = (id: string): Book | undefined => byId.get(id)
 /** Where a tap on the title leads: the way that was asked for, or else reading. */
 export const addressOf = (book: Book, mode: Mode = 'read'): string => book.opens[mode] ?? book.opens.read!
 
+/** The computer voice on this device can chant what has no recording. */
+export const canBeMade = ({ id, language, sound: { heard, all } }: Book): boolean => deviceVoice.possible && canChant(id.split('/').slice(0, 2).join('/'), language) && (heard < all || all === 0)
+
 /** Whether a book can be heard, in a few words. */
-export function soundNote({ sound: { heard, all } }: Book): string {
+export function soundNote(book: Book): string {
+  const { heard, all } = book.sound
+  if (canBeMade(book) && heard === 0) return deviceVoice.on ? t('Made on this device') : t('Can be made on this device')
   if (catalog.placeholder || heard === 0) return t('No chanting yet')
   if (heard === all) return t('Chanting ready')
   return all - heard === 1 ? t('Chanting ready, 1 line missing') : t`Chanting ready, ${all - heard} lines missing`

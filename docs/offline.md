@@ -8,6 +8,8 @@
 | Audio | Cache `shloka-path-audio`, saved from Settings | The learner removes it, or saves audio again after a clip was remade or dropped |
 | The typeface of a chosen script, and the meanings and menus in a chosen language | Cache `shloka-path-fonts`, saved when the script or language is chosen | A release brings a newer file of the same font or translation |
 | The long books, such as the Padma Purāṇa | Cache `shloka-path-fonts`. A file is saved when one of its chapters is opened, and a whole book or one part when the reader asks | A release brings a newer file of the same chapters, or the reader removes it |
+| The computer voice for verses without a recording | Cache `shloka-path-voice-<version>`, about 315 MB on a computer, downloaded only when the reader asks | "Remove the voice" in Settings, or "Delete my data" |
+| Chanting that this voice has made | Cache `shloka-path-made`, up to 150 MB | The oldest go first when it is full. All of it goes with the voice |
 | Progress and settings | IndexedDB and `localStorage` | Never by an update |
 
 ## Rules the service worker keeps

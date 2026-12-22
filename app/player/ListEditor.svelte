@@ -8,7 +8,7 @@
   let { list }: { list: PlayList } = $props()
 
   const session = playerSession()
-  let text = $state(heardTexts[0]?.id ?? '')
+  let text = $state(heardTexts()[0]?.id ?? '')
   const verses = $derived(catalog.items.filter((item) => item.verse.text.id === text && item.lines.length > 0).map((item) => item.verse))
   const sections = $derived([...new Map(verses.map((verse) => [verse.sectionId, verse.section]))])
   // Undefined means the first and last verse of the text.
@@ -69,7 +69,7 @@
   <label class="field">
     <span>Add from</span>
     <select value={text} onchange={(event) => chooseText(event.currentTarget.value)}>
-      {#each heardTexts as { id, title } (id)}<option value={id}>{title}</option>{/each}
+      {#each heardTexts() as { id, title } (id)}<option value={id}>{title}</option>{/each}
     </select>
   </label>
   <div class="pair">

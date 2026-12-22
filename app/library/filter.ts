@@ -3,7 +3,7 @@ import { textLanguages } from '../lib/text-language'
 import { looseKey, TAMIL, tamilKey, typedKeys } from '../reader/search'
 import { filesOf } from '../meanings/files'
 import { languages, type Language } from '../meanings/languages'
-import { modes, type Book, type Mode } from './catalog'
+import { canBeMade, modes, type Book, type Mode } from './catalog'
 import { deities, kinds, type Deity, type LibraryKind } from './filing'
 
 /** The groups of choices. Within a group any choice will do, and every group must fit. */
@@ -12,7 +12,7 @@ export interface Choices {
   kind: LibraryKind[]
   deity: Deity[]
   language: TextLanguage[]
-  sound: ('ready' | 'none')[]
+  sound: ('ready' | 'made' | 'none')[]
   meanings: Language[]
 }
 export type Group = keyof Choices
@@ -20,13 +20,13 @@ export const groups = ['mine', 'kind', 'deity', 'language', 'sound', 'meanings']
 
 /** The choices of each group, in the order they are shown. */
 // labels
-const own = { favourites: 'Favourites', opened: 'My books', ready: 'Chanting ready', none: 'No chanting yet' }
+const own = { favourites: 'Favourites', opened: 'My books', ready: 'Chanting ready', made: 'Can be made on this device', none: 'No chanting yet' }
 export const options: Record<Group, Record<string, string>> = {
   mine: { favourites: own.favourites, opened: own.opened },
   kind: kinds,
   deity: deities,
   language: textLanguages,
-  sound: { ready: own.ready, none: own.none },
+  sound: { ready: own.ready, made: own.made, none: own.none },
   meanings: Object.fromEntries(Object.entries(languages).map(([id, { name }]) => [id, name])),
 }
 
@@ -87,7 +87,10 @@ const values: Record<Group, (book: Book, mine: Mine) => readonly string[]> = {
   kind: ({ kind }) => [kind],
   deity: ({ deity }) => (deity ? [deity] : []),
   language: ({ language }) => [language],
-  sound: ({ sound }) => [sound.heard > 0 ? 'ready' : 'none'],
+  sound: (book) => {
+    const ways = [...(book.sound.heard > 0 ? ['ready'] : []), ...(canBeMade(book) ? ['made'] : [])]
+    return ways.length ? ways : ['none']
+  },
   meanings: meaningsIn,
 }
 

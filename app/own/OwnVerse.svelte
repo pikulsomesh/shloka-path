@@ -1,4 +1,5 @@
 <script lang="ts">
+  import type { Snippet } from 'svelte'
   import type { Verse, Word } from '../../content/types'
   import { dandaAfter } from '../lib/metre'
   import SanskritLine from '../reader/SanskritLine.svelte'
@@ -10,8 +11,10 @@
     view: 'easy' | 'printed'
     title: string
     onpick: (words: Word[]) => void
+    /** Below the Sanskrit. */
+    children: Snippet
   }
-  let { verse, metre, view, title, onpick }: Props = $props()
+  let { verse, metre, view, title, onpick, children }: Props = $props()
 </script>
 
 <article>
@@ -20,6 +23,7 @@
   {#each verse.lines as line, i (i)}
     <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i) || undefined} {onpick} />
   {/each}
+  {@render children()}
   {#if !metre.name}
     <p class="metre">Metre: not recognised. It may be prose, a rare metre, or a verse with a letter missing.</p>
   {:else if metre.issues.length}

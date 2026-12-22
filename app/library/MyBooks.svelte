@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
+  import { deviceVoice } from '../device-voice/device-voice.svelte'
   import { addressOf, books, soundNote, type Book, type Mode } from './catalog'
   import { favouriteBooks } from './mine.svelte'
   import { openedBooks } from './opened.svelte'
@@ -15,7 +16,7 @@
   const favourites = $derived(favouriteBooks().filter((book) => book.opens[mode]))
   const last = $derived(openedBooks().filter((book) => book.opens[mode] && !favourites.includes(book)).slice(0, LAST))
   const start = $derived(favourites.length || last.length ? [] : usable.slice(0, LAST))
-  const all = $derived(`#/library/for=${mode}${mode === 'listen' ? '/sound=ready' : ''}`)
+  const all = $derived(`#/library/for=${mode}${mode === 'listen' ? `/sound=ready${deviceVoice.on ? ',made' : ''}` : ''}`)
 </script>
 
 {#snippet list(name: string, heading: string, some: Book[])}

@@ -24,7 +24,7 @@ test('the Library holds every book, and leads straight to each way of using one'
   const all = await shelf(page, 'Books').getByRole('listitem').count()
   await expect(page.getByRole('status').filter({ hasText: 'books' })).toHaveText(`${all} books`)
   await expect(row(page, 'Viṣṇu Sahasranāma')).toContainText('A good first one')
-  await expect(row(page, 'Lalitā Sahasranāma')).toContainText('No chanting yet')
+  await expect(row(page, 'Lalitā Sahasranāma')).toContainText(/No chanting yet|Can be made on this device/)
   await expect(row(page, 'Lalitā Sahasranāma').getByRole('link', { name: /^Listen/ })).toHaveCount(0)
   await expect(row(page, 'Padma Purāṇa')).toContainText('The text only')
   await row(page, 'Śrī Pañcāyudha Stotram').getByRole('link', { name: /^Listen/ }).click()
