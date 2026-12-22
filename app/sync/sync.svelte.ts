@@ -1,3 +1,4 @@
+import { carryNow } from '../carry/carry'
 import { FormatError } from '../progress/format'
 import { progress } from '../progress/progress.svelte'
 import { syncEnabled } from './config'
@@ -21,6 +22,8 @@ const KEY = 'shloka-path-sync'
 const SOON = 2_000
 const RETRY = 60_000
 const REGULARLY = 5 * 60_000
+/** Someone who comes back to a page after this long may have used another device in between. */
+const AWAY = 30_000
 
 function remembered(): Remembered | undefined {
   try {
@@ -71,6 +74,12 @@ class Sync {
   syncedAt = $state(0)
   message = $state('')
 
+  /** Signed in, or signed in last time and still finding out. */
+  get signedIn(): boolean {
+    return this.state === 'on' || this.state === 'deleting' || (this.#expected && (this.state === 'off' || this.state === 'loading'))
+  }
+
+  readonly #expected = remembered()?.signedIn ?? false
   #firebase: typeof Firebase | undefined
   #user: Firebase.User | undefined
   #running: Promise<void> | undefined
@@ -83,7 +92,19 @@ class Sync {
     if (syncEnabled && remembered()?.signedIn) void this.prepare()
   }
 
-  /** Loads the sign-in code first, because a phone only opens Google's window straight after a tap. */
+  /**
+   * One tap to Google's window. The sign-in code is loaded first, and a browser that no longer counts the window as
+   * coming from the tap refuses it. The learner then taps once more, with everything ready.
+   */
+  async connect(): Promise<void> {
+    if (this.#canSignIn()) return this.signIn()
+    await this.prepare()
+    if (this.#canSignIn()) await this.signIn('Tap “Sign in with Google” once more to open Google’s window.')
+  }
+
+  #canSignIn = () => this.state === 'ready'
+
+  /** Loads the sign-in code, and finds out who signed in earlier. */
   async prepare(): Promise<void> {
     if (this.state !== 'off') return
     this.state = 'loading'
@@ -96,8 +117,12 @@ class Sync {
       progress.store.subscribe(() => void this.#localChange())
       addEventListener('online', () => this.#soon(0))
       document.addEventListener('visibilitychange', () => this.#soon(0))
+      this.#watchReturn()
       setInterval(() => { if (document.visibilityState === 'visible') this.#soon(0) }, REGULARLY)
-      firebase.watchUser((user) => this.#restore(user))
+      await new Promise<void>((known) => firebase.watchUser((user) => {
+        this.#restore(user)
+        known()
+      }))
     } catch {
       this.state = 'off'
       this.message = progress.store
@@ -127,13 +152,14 @@ class Sync {
   }
 
   /** Google's window can be opened again at any time, because some phones never report that it was closed. */
-  async signIn(): Promise<void> {
+  async signIn(blocked?: string): Promise<void> {
     this.message = ''
     let user: Firebase.User
     try {
       user = await this.#firebase!.signIn()
     } catch (error) {
-      if (!cancelled(error)) this.message = explain(error)
+      if (blocked && codeOf(error) === 'auth/popup-blocked') this.message = blocked
+      else if (!cancelled(error)) this.message = explain(error)
       return
     }
     await this.#attempt(async () => {
@@ -173,10 +199,17 @@ class Sync {
     await this.#attempt(async () => {
       clearTimeout(this.#timer)
       // Sends the last changes if that is quick. Otherwise they stay here for the next time.
-      if (this.state === 'on') await Promise.race([this.#run(), new Promise((done) => setTimeout(done, 5_000))])
+      if (this.state === 'on') await Promise.race([this.#sendLast(), new Promise((done) => setTimeout(done, 5_000))])
       this.#stop('')
       await this.#firebase!.leave()
     })
+  }
+
+  /** A place that has only just moved is not in the saved progress yet, and a sync that is already running may have missed it. */
+  async #sendLast() {
+    await carryNow()
+    await this.#running
+    await this.#run()
   }
 
   async deleteAccount(): Promise<void> {
@@ -200,7 +233,21 @@ class Sync {
     }, 'Your account is not fully deleted yet. Check the connection, then try again.')
   }
 
-  syncNow = () => this.#soon(0)
+  syncNow = async () => {
+    await carryNow()
+    this.#soon(0)
+  }
+
+  /** On a computer the page can stay in view while the learner is on their phone, so coming back shows only as a touch. */
+  #watchReturn() {
+    let last = Date.now()
+    const active = () => {
+      const now = Date.now()
+      if (now - last > AWAY) this.#soon(0)
+      last = now
+    }
+    for (const type of ['pointermove', 'pointerdown', 'keydown', 'wheel', 'focus']) addEventListener(type, active, { passive: true })
+  }
 
   #stop(message: string) {
     clearTimeout(this.#timer)
@@ -234,7 +281,12 @@ class Sync {
   async #localChange() {
     if (this.state !== 'on') return
     const saved = await progress.store!.read()
-    if (!this.#lastSaved || !sameProgress(saved, this.#lastSaved)) this.#soon(SOON)
+    if (!this.#lastSaved || !sameProgress(saved, this.#lastSaved)) this.#soon(this.#wait)
+  }
+
+  /** A page that is out of sight may be stopped at any moment. */
+  get #wait() {
+    return document.visibilityState === 'hidden' ? 0 : SOON
   }
 
   #soon(wait: number) {
@@ -251,7 +303,7 @@ class Sync {
     }
     return (this.#running = this.#syncOnce().finally(() => {
       this.#running = undefined
-      if (this.#again) this.#soon(SOON)
+      if (this.#again) this.#soon(this.#wait)
       this.#again = false
     }))
   }

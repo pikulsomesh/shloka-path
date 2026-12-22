@@ -67,6 +67,14 @@ export class Recorder {
    */
   onEnd?: (reason: EndReason) => void
 
+  /** Samples a second in what stop() returns, and the most seconds in one recording. Speech checking needs the defaults. */
+  constructor(private rate = SAMPLE_RATE, private maxSeconds = MAX_SECONDS) {}
+
+  /** Seconds of sound that have arrived so far. */
+  get seconds(): number {
+    return this.#run ? this.#run.length / this.#run.context.sampleRate : 0
+  }
+
   #run?: Run
   #stopping?: Promise<Float32Array<ArrayBuffer>>
 
@@ -94,7 +102,7 @@ export class Recorder {
     }
   }
 
-  /** Ends the recording and returns it at 16 kHz, one channel. */
+  /** Ends the recording and returns it with one channel, at 16 kHz unless another rate was asked for. */
   stop(): Promise<Float32Array<ArrayBuffer>> {
     this.#stopping ??= this.#finish().finally(() => (this.#stopping = undefined))
     return this.#stopping
@@ -130,7 +138,7 @@ export class Recorder {
       channelCount: 1,
       channelCountMode: 'explicit',
     }))
-    const limit = Math.round(MAX_SECONDS * context.sampleRate)
+    const limit = Math.round(this.maxSeconds * context.sampleRate)
     const firstBlock = new Promise<void>((resolve) => {
       node.port.onmessage = ({ data }: MessageEvent<Float32Array<ArrayBuffer> | null>) => {
         if (data === null) return run.flushed?.()
@@ -183,7 +191,7 @@ export class Recorder {
         if (elapsed - run.length / run.context.sampleRate > MISSING_SECONDS) throw new RecorderError('interrupted')
         release(run)
       }
-      return await Promise.race([resample(join(run), run.context.sampleRate), run.failure])
+      return await Promise.race([resample(join(run), run.context.sampleRate, this.rate), run.failure])
     } catch (error) {
       throw error instanceof RecorderError ? error : new RecorderError('failed', error)
     } finally {
@@ -288,20 +296,20 @@ function join(run: Run): Float32Array<ArrayBuffer> {
   return out
 }
 
-async function resample(pcm: Float32Array<ArrayBuffer>, rate: number): Promise<Float32Array<ArrayBuffer>> {
-  if (rate === SAMPLE_RATE || pcm.length === 0) return pcm
-  // Browsers do not filter when they change the rate, so sounds above 8 kHz (every "s" has them)
+async function resample(pcm: Float32Array<ArrayBuffer>, rate: number, wanted: number): Promise<Float32Array<ArrayBuffer>> {
+  if (rate === wanted || pcm.length === 0) return pcm
+  // Browsers do not filter when they change the rate, so sounds above half the new rate (at 16 kHz every "s" has them)
   // would fold down into the voice. Take them out first, at the original rate.
-  const clean = rate > SAMPLE_RATE ? await render(pcm, rate, rate, LOW_PASS) : pcm
-  return render(clean, rate, SAMPLE_RATE, [])
+  const clean = rate > wanted ? await render(pcm, rate, rate, LOW_PASS, wanted * LOW_PASS_SHARE) : pcm
+  return render(clean, rate, wanted, [])
 }
 
 // The four parts of a steep (8th order Butterworth) low-pass filter, as Q values.
 const LOW_PASS = [0.5098, 0.6013, 0.9, 2.5629]
-const LOW_PASS_HZ = 7000
+const LOW_PASS_SHARE = 7 / 16
 
 async function render(
-  pcm: Float32Array<ArrayBuffer>, from: number, to: number, lowPass: number[],
+  pcm: Float32Array<ArrayBuffer>, from: number, to: number, lowPass: number[], frequency = 0,
 ): Promise<Float32Array<ArrayBuffer>> {
   const offline = new OfflineAudioContext(1, Math.ceil((pcm.length * to) / from), to)
   const buffer = offline.createBuffer(1, pcm.length, from)
@@ -311,7 +319,7 @@ async function render(
   let last: AudioNode = source
   for (const q of lowPass) {
     // Web Audio wants Q in decibels here.
-    last = last.connect(new BiquadFilterNode(offline, { type: 'lowpass', frequency: LOW_PASS_HZ, Q: 20 * Math.log10(q) }))
+    last = last.connect(new BiquadFilterNode(offline, { type: 'lowpass', frequency, Q: 20 * Math.log10(q) }))
   }
   last.connect(offline.destination)
   source.start()

@@ -1,0 +1,421 @@
+# Meanings in eight languages: the second check
+
+## Not read a second time
+
+In all eight languages: the six short hymns (Acyutāṣṭakam, Jagannāthāṣṭakam, Madhurāṣṭakam and the three that follow the Suprabhatam), the opening and closing of the Lalitā Sahasranāma, and the entries that were translated again on 2026-12-22 after the English was corrected. The checks below came before them.
+
+## Odia and Hindi
+
+On 2026-12-22 a second Claude read every Odia and Hindi verse meaning, explanation, note, "Simple" meaning and word meaning against the English, and corrected what was clearly wrong. The names were not read again, apart from a few words that are now spelled or chosen the same way everywhere. This is not a review by a reader of either language, so everything stays marked "Unreviewed".
+
+### One wording everywhere in Odia and Hindi
+
+| Language | Choice | Why |
+|---|---|---|
+| Odia | "Worlds" is ଭୁବନ, not ଲୋକ | ଲୋକ is also the everyday word for people, so "Lord of the three worlds" could be heard as "of three people" |
+| Odia | "Says" is କହେ and କହନ୍ତି, not କୁହେ and କୁହନ୍ତି | The second pair is the spoken form |
+| Odia | "Form" is ରୂପ, not ମୂର୍ତ୍ତି | ମୂର୍ତ୍ତି is commonly a statue. It stays where it is part of a name |
+| Odia | "Gives life" names who receives it (ସମସ୍ତଙ୍କୁ) | Without that it is the idiom for giving up one's own life |
+| Odia | Paraśurāma is ପରଶୁରାମ | Two spellings were in use |
+| Hindi | "Glorious" is महिमामय, not श्रीमान | श्रीमान reads as "Mr." |
+| Hindi | "Tiger among kings" and "tiger among men" say बाघ, not सिंह | The Sanskrit word is tiger. सिंह, lion, is the more usual praise in Hindi, so a reader may want it back |
+| Hindi | The blue water lily is नील कुमुद, not नीलकमल, in Suprabhatam 12 | The verse sets it against the lotus, and it closes at dawn |
+| Both | Patience, forgiveness and steadiness are three different words | They had changed places in Phalaśruti 12. Many printed Hindi versions do say forgiveness and patience there |
+
+## Where the English needs a look
+
+Each place was then checked against the Sanskrit and the commentary in the app. The last column says what was done. The Sanskrit of Śaṅkara's and Bhāskararāya's commentaries was not at hand. A translation of a changed text is out of date until it is done again, and the app shows the English in the meantime.
+
+| Place | Question | Answer |
+|---|---|---|
+| Vishnu Sahasranama, names 10 | "The universe is his seed" (viśvaretāḥ). The Hindi says he is the seed of the universe | Changed to "He is the seed of the universe" |
+| Names 16 | "The universe is his womb" (viśvayoniḥ) is unclear, and names 13 has "source of all" for the same name | Kept, because the commentary gives this sense here and "source of all" as the second. The explanation now says both |
+| Names 26 | Nara is the eternal guide in the meaning, and the human being who is guided in the explanation | Explanation corrected: Nara is the Self who leads |
+| Names 84 | "Cloth that he spins": one spins thread and weaves cloth | Explanation corrected: he spins and lengthens a thread |
+| Dialogue 7 | brahmaṇya is "devoted to Brahman" in the meaning, and "good to those who keep the Veda" in the explanation | Meaning changed to "kind to the Veda and those who keep it", as in the commentary on name 661 |
+| Closing 3 | The meaning leaves out "your" (te), and the explanation gives "vās" for "to dwell", where the root is vas | Both corrected |
+| Dvādaśanāma Pañjara, word macchidram | Possibly a wrong division of m + acchidram | Kept. It is already divided m + acchidram, with low confidence and the other readings beside it |
+| Padma Purana 6.40, word manodāḥ | The form looks odd beside "wife". Check it against the source | Kept. The source has this word, and the note beside it says that it may be a copying slip |
+| Lalita Sahasranama, names-183 | The Sanskrit has a second line, "thus they proclaimed the thousand names of the goddess Lalitā", which the meaning and the explanation leave out | The second line is added |
+| Vishnu Sahasranama, name varārohaḥ | The short meaning says "Of excellent symbol", the explanation "the best of ascents". "Symbol" looks like a misreading of aṅka, lap | Changed to "The best of ascents" |
+| Vishnu Sahasranama, name virocanaḥ | The short meaning says "Of various tastes", the explanation "shines in many ways" | Changed to "Shining in many ways" |
+| Vishnu Sahasranama, name caturdaṃṣṭraḥ | "Four teeth (horns)" in the short meaning, "four tusks" in the explanation | Changed to "Having four tusks (or horns)" |
+| Vishnu Sahasranama, name śrīnivāsaḥ | "Abiding always with the wealthy" reads, alone, as "lives with rich people". The explanation says the good are meant | Changed to "Living always with those who have Śrī". "Explained as the good" is taken out, because the commentary here does not say it |
+| Vishnu Sahasranama, names-104, simple | "Our father's father", but prapitāmaha is a great-grandfather, as the explanation says | Changed to "great-grandfather" |
+| Lalita Sahasranama, name pañcabrahmasvarūpiṇī | "Five Brahmans" here, "five Brahmas" for the same five gods in another name | Changed to "five Brahmas", also in verse 61 |
+| Lalita Sahasranama, names-13 and name 31 | aṅgada and keyūra are both ornaments of the upper arm, so "bracelets" is wrong | Changed to "golden armlets of two kinds" |
+| Lalita Sahasranama, names-57 and name 232 | mahākalpa is far longer than an age | Changed to "the great age" |
+| Lalita Sahasranama, names-96 | The meaning joined two names: "her face is lovely, like a lotus plant" | The two are separate now |
+| Lalita Sahasranama, names-134 | "She loves her own" does not say what | Changed to "she loves her kingdom", as in the name itself |
+
+
+## Doubtful places in the Odia
+
+Not changed unless the last column says so. A reader of Odia should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Lalita Sahasranama, names-52, explanation | କୌଣସି ଗୋଟିଏ ବସ୍ତୁ ନୁହନ୍ତି | Says "she is not any one thing"; the English says "she is without any one thing". It suits the passage, but the English itself can be read both ways. |
+| Padma Purana 6.40, 6, explanation | ନିଜ ଜାତିର | The word for "of its kind" also means caste. Correct for species, but the next sentence is about social rank, so a reader could link the two. |
+| Vishnu Sahasranama, names-50, simple | ସେ ଜଣେ | "He is one" uses the everyday counting word for one person, which can also sound like "he is someone". The more scriptural ଏକ would avoid that, but is less plain. Same in names-78 simple. |
+| Vishnu Sahasranama, names-78, simple | ସେ ଜଣେ | Same question as names-50 simple: everyday "one person" or the more scriptural "one". |
+| Vishnu Sahasranama, names-102, simple | ଜୀବନ ଫେରାଇ ଦେଇପାରନ୍ତି | "He can give life back" names nobody who receives it, as in the English. A reader may want "to the dead" or "to beings" added; left alone because the English does not say. |
+| Dvādaśanāma Pañjara, 3, meaning | ମୂଷଳଧାରୀ | "Bearer of the pestle". Written with a long u; the Sanskrit here is musalī with a short u and s. The long-u, ṣ spelling is common in Odia, so left; check the house spelling. |
+| Dvādaśanāma Pañjara, 3, explanation | ମୂଷଳଧାରୀ | "Bearer of the pestle". Written with a long u; the Sanskrit here is musalī with a short u and s. The long-u, ṣ spelling is common in Odia, so left; check the house spelling. |
+| Gita, 12-15, meaning | ଅସହିଷ୍ଣୁତା | Used for "resentment"; the word means "intolerance". It is close to the Sanskrit amarṣa (not being able to bear), but a home reader may not hear resentment or anger in it. |
+| Gita, 12-15, explanation | ଅସହିଷ୍ଣୁତା | Used for "resentment"; the word means "intolerance". It is close to the Sanskrit amarṣa (not being able to bear), but a home reader may not hear resentment or anger in it. |
+| Dvādaśanāma Pañjara, 8, explanation | ବଡ଼ ପାଟିରେ | Used for "says so aloud"; it means "in a loud voice", slightly stronger than the English. |
+| Lalita Sahasranama, names-3, meaning | ପ୍ଳାବନରେ … ସ୍ନାତ | "Bathed in the flood": both words are literary. The first is also spelt with the other l (as in Sanskrit plāvana); both spellings are seen. Meaning is right. |
+| Lalita Sahasranama, names-9, explanation | ଛୋଟ ଉଜ୍ଜ୍ୱଳ ନାଲି ଫଳ | Says "small bright red fruit"; the English says "gourd". The everyday Odia name of the plant (kunduru) could be added, but the local name should be confirmed. |
+| Lalita Sahasranama, names-13, meaning | ବାଜୁବନ୍ଧ ଓ କଙ୍କଣ | The Odia follows the English "armlets and bracelets", but the Sanskrit words angada and keyura both mean upper-arm ornaments; the English "bracelets" may be off. |
+| Lalita Sahasranama, names-16, meaning | ଅଣ୍ଟାସୂତା | Used for "girdle". It can mean a jewelled waist ornament, but also a plain waist thread; a native reader should say whether "mekhala" is better. |
+| Lalita Sahasranama, names-37, explanation | ସମୟ | The name Samaya is spelled the same as the ordinary Odia word for "time". Readers may misread it; quotation marks might help. Not changed because the sentence itself is right. |
+| Lalita Sahasranama, names-46, meaning | କୌଣସି ଅବସ୍ଥା | My replacement for "condition" (Sanskrit upadhi, a limiting condition) means "state or condition". A philosophical reader may prefer the original technical term with a gloss. |
+| Lalita Sahasranama, names-83, meaning | ଓଡ୍ୟାଣ | Spelling of Oḍyāṇa: Odia may prefer the dotted ḍ (ଓଡ଼୍ୟାଣ). Printed usage should decide. |
+| Lalita Sahasranama, names-109, meaning | ଜୀବନର ବୀଜରେ | Literal "in the seed of life". The Sanskrit śukla here is semen, the last of the seven body tissues; the English is a soft phrase, and an Odia reader may not see the meaning. |
+| Lalita Sahasranama, names-133, meaning | ଭାବ ଓ ଅଭାବ | "Being and non-being" uses the Sanskrit pair bhava/abhava. In everyday Odia these words mean "feeling" and "lack, want", so a home reader may misunderstand. Correct as a technical term. |
+| Lalita Sahasranama, names-150, meaning | ମାର୍ତ୍ତଣ୍ଡ | The Sanskrit here is Martanda with a long second a. The translation has the short a, which is the normal Odia spelling of this name. Keep the Odia habit or follow the verse? |
+| Lalita Sahasranama, names-182, meaning | ଗୋପାଳ | Used for "cowherds" (also in names-182 explanation). It is correct, but in Odia it is also a name of Krishna, so "children and Gopala" could be misread. The everyday word for cowherd is also a caste name, so I left it. |
+| Padma Purana 6.40, 6, explanation | ଜାତି | Used for "kind" in "best of its kind" (also in 7 explanation). The same word means "caste", and the next sentence is about social ranking, so a reader may take it that way. |
+| Padma Purana 6.40, 13, explanation | ପାଠ | Used for "the text" (also in 6 explanation). In everyday Odia this word mostly means "lesson" or "reading"; the word for "book, scripture" (grantha) may be clearer. A choice of term for the whole app. |
+| Padma Purana 6.40, 43, meaning | ସେ ଦିବ୍ୟ ରୂପ ଧାରଣ କଲେ | Up to here Lumpaka is spoken of with the plain verb form, and from this entry on with the respectful one. This looks deliberate (he is now blessed and a king), but someone should confirm it is wanted. |
+| Prayers, 6, meaning | ଆମେ ଯାହା ପଢ଼ିଛୁ | Odia can mark "we" as including the person addressed. The other verbs here do; "have studied" uses the form that usually leaves the listener out, though many speakers use it for both. The including form would be ପଢ଼ିଛେ. |
+| Suprabhatam, 12, meaning | ପଦ୍ମର ପ୍ରଭୁଙ୍କ ବନ୍ଧୁ ଶତଦଳ ପଦ୍ମରେ ଥିବା ଭଅଁରଦଳ | In the English, "friends of the lotuses' lord" could describe the bees or the lotuses. The Odia makes it the lotuses, which the Sanskrit allows. The app itself says the word can be divided in several ways. |
+| Vishnu Sahasranama, dialogue-2, meaning | କାହାର | "Whom" (praising whom, worshipping whom) uses the plain form, not the respectful one, although the answer is God. Natural in an open question, but a respectful form is possible. |
+| Vishnu Sahasranama, dialogue-2, explanation | କାହାର; ଲୋକମାନେ … ଉଚିତ | Same plain "whom" as dialogue-2 meaning. Also "people should" uses the common spoken pattern; strict grammar would put "people" in the possessive. |
+| Vishnu Sahasranama, dialogue-8, explanation | ସେ | "He prefers it" can mean Bhishma or Shankara. The English is open in the same way. |
+| Vishnu Sahasranama, dialogue-14, uncertain | ସବୁ ପାଠରେ ନାହିଁ | Meant as "not in every version", but could be heard as "absent from all versions". "Missing in some versions" would be safer if the editor agrees. |
+| Vishnu Sahasranama, dhyana-2, uncertain | ତଳିପେଟ | The English itself says the reading of the rare word vasteyam needs a scholar; dhyana-2 meaning says simply "abdomen". |
+| Vishnu Sahasranama, names-5, meaning | ଅତି ଗମ୍ଭୀର | English says his voice is "mighty"; the Odia says "very deep". Close, and natural for a voice, but not the same word. Same in names-5 explanation. |
+| Vishnu Sahasranama, names-12, explanation | ସମାନ | English gives two glosses for "sama", "even or equal"; the Odia gives one word, which covers mainly "equal". |
+| Vishnu Sahasranama, names-40, explanation | ଉଦୂଖଳ | Formal Sanskrit word for the mortar Krishna was tied to. Usual in religious telling, but some home readers may not know it. |
+| Vishnu Sahasranama, names-45, meaning | କ୍ଳାନ୍ତ | Spelling of "weary" (also in names-47 meaning and names-62 explanation). Odia has two letters for L, and this word is printed with either one. Choose one spelling for the whole app. |
+| Vishnu Sahasranama, names-48, meaning | ତାଙ୍କ ମନ | The English says "his self is turned from worldly aims"; the translation says "his mind". The explanation in names-48 explanation says "his self" for the same name. names-64 meaning and names-83 meaning also say "mind". The Sanskrit word can mean either, but the entries should perhaps agree. |
+| Vishnu Sahasranama, names-55, explanation | ଯୁଗ | "World age" is translated with the word yuga, which can mean one of the four ages. The scene of the Lord lying on the waters belongs to the end of a much longer period, a kalpa. The English leaves this open. |
+| Vishnu Sahasranama, names-60, meaning | ଐଶ୍ୱର୍ଯ୍ୟ | "Every excellence" is translated with a word that is right in religious use (divine powers) but that many readers take to mean wealth. |
+| Vishnu Sahasranama, phalashruti-6, explanation | ଅନ୍ୟ ସବୁଠାରୁ ଆଗକୁ ଯାଏ | Literally 'goes ahead of all the others'. Understandable for 'goes beyond the others', but 'is greater than the others' may be more natural. |
+| Vishnu Sahasranama, phalashruti-3, explanation | ଯେଉଁ ଭଲ ଖୋଜନ୍ତି | 'The good it looks for' uses the everyday word for 'good' as a noun; the word for 'well-being' may read better. |
+| Vishnu Sahasranama, phalashruti-21, meaning | ସେ ... ପାଠ କରିବା ଉଚିତ | 'He should recite': the subject is in the plain form. This is common in speech, but strict written Odia may prefer the possessive form ('his reciting is proper'). The same pattern is in phalashruti-21 explanation. |
+| Vishnu Sahasranama, closing-10, meaning | ଉଚ୍ଚାରଣ କରି | Means 'by uttering'; the English says 'chanting' (Sanskrit saṅkīrtya). Close, but a word for chanting could be preferred. |
+| Āpaduddhāraka Rāma, word āpadām | ବିପଦମାନଙ୍କର | Uses the plural ending mostly kept for people or living beings on a thing (misfortunes). Accepted in formal prose, stiff at home. Same pattern with plants (oṣadhīḥ), vows (vratānām) and trees (vṛkṣāṇām); decide once for all. |
+| Āpaduddhāraka Rāma, word kāladaṇḍam | ଯମଦଣ୍ଡଙ୍କୁ | Puts the respectful 'to him' ending straight on 'the rod of Death'. It is meant as a title of Rama, but alone it reads as if the rod were a person. 'To the lord who is the rod of Death' may be clearer. |
+| Dvādaśanāma Pañjara, word musalī | ମୂଷଳ | The Sanskrit here is musala with short u; the Odia has long u. Both spellings are in use; choose one. |
+| Gita, word avyaktam | ଅପ୍ରକଟକୁ | Takes the ordinary object ending, while its partner 'the imperishable' (akṣaram) takes the respectful one. Both name the same Brahman; choose one treatment. |
+| Padma Purana 6.40, word tu | ଏବେ | The word means 'at this time'. Sanskrit 'tu' is only a light linking word, and the English 'now' may be meant that way, not as time. |
+| Padma Purana 6.40, word tasya | ତାର | 'His' is written without the apostrophe, while related forms in this file (tena, tataḥ) have it. Both spellings occur; without it the word can also be read as 'wire'. |
+| Suprabhatam, word sandhyām | ସନ୍ଧ୍ୟାଙ୍କୁ | The word normally means evening in Odia, but here it is the dawn twilight. Entry sandhyā explains this; this entry does not. The ending also treats twilight as a goddess, which fits the worship but is not in the English. |
+| Suprabhatam, word padmeśamitraśatapatragatālivargāḥ | ପଦ୍ମର ପ୍ରଭୁଙ୍କ ବନ୍ଧୁ ଶତଦଳ ପଦ୍ମରେ | The English leaves open whether the bees or the lotuses are the friends of the lotuses' lord. The Odia says the lotuses are. |
+| Suprabhatam, word tvaddāsadāsacaramāvadhidāsadāsāḥ | ଦାସର ଦାସର ଦାସ | The final 'servant' has no plural ending, while the English says 'servants'. Odia allows this when the word describes a group; a native reader could say whether a plural ending is better. |
+| Vishnu Sahasranama, word arogaḥ | ନିରୋଗ | Spelling of 'free of illness': this has a short i; the dictionary form from Sanskrit has a long i (ନୀରୋଗ). The short spelling is also widely seen. |
+| Vishnu Sahasranama, word prabhavāpyayam | ଲୟର କାରଣଙ୍କୁ | The Odia says 'the cause of origin and dissolution'; the English says only 'origin and dissolution'. The added word makes it refer to God, which fits the Sanskrit, but it is an addition. |
+
+## Doubtful places in the Hindi
+
+Not changed unless the last column says so. A reader of Hindi should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Lalita Sahasranama, names-52, explanation | किसी एक वस्तु तक सीमित नहीं | English says she is "without any one thing"; the Hindi says she is "not limited to any one thing". This is a sensible reading, but it interprets a line the English leaves open. |
+| Vishnu Sahasranama, names-54, simple | जो उनके पीछे चलते हैं | Literally "those who walk behind him" for "those who follow him". It is understood in the devotional sense, but "those who believe in him" might be plainer. |
+| Vishnu Sahasranama, names-61, simple | उन्हें वे देते हैं | "He gives to those who love him": neither language says what is given, and the Hindi feels a little unfinished. The Sanskrit says he gives wealth, so an object could be added if the English is changed too. |
+| Gita, 12-4, explanation | दूसरों की चिंता करते हुए | Used for "caring for others". The word means both concern and worry; it is normal Hindi, but a reader might hear "worrying about others". |
+| Gita, 12-16, meaning | हर आरंभ का त्याग | Used for "given up every undertaking". It keeps the Sanskrit word, which in everyday Hindi means "beginning". The note 12-16 explanation explains it and quotes the same phrase, so both would have to change together. |
+| Gita, 15-7, uncertain | घड़े के भीतर के आकाश | Used for "the space inside a jar". This is the standard Vedanta word, but in everyday Hindi it means "sky"; "empty space" would be plainer. |
+| Lalita Sahasranama, names-3, explanation | शब्द | Used for "sound" in the list of the five subtle elements. It is the traditional term, but in everyday Hindi it means "word"; the plain word for sound is ध्वनि. |
+| Lalita Sahasranama, names-5, meaning | दाग | The word for "spot" is spelled without the dot below here and in names-5 explanation, but with it in names-43 meaning and names-46 meaning (दाग़, बेदाग़). Both spellings are accepted; choose one. |
+| Lalita Sahasranama, names-9, explanation | छोटा चटक लाल फल | English says bimba is a small red gourd; the Hindi says small red fruit. True, but less exact. |
+| Lalita Sahasranama, names-15, meaning | तीन वलियाँ | Also in names-15 explanation. Literary word for the folds at the waist; many home readers will not know it, but the everyday words suggest creases in cloth. |
+| Lalita Sahasranama, names-16, meaning | नितंब | English "hips". The Hindi word usually means buttocks; the Sanskrit (kati) is the hip and waist area. कटि-प्रदेश would be more modest, but this word is also a normal dictionary choice for hips. |
+| Lalita Sahasranama, names-23, explanation | सिर के शिखर पर | Also in names-36 explanation and names-39 explanation. "Crown of the head" is given literally as "peak of the head". Yoga writing does use it, but सिर के सबसे ऊपरी भाग में may be plainer. |
+| Lalita Sahasranama, names-57, meaning | युग के अंत में | English "end of the age"; the Sanskrit is mahakalpa, a far longer span than a yuga. कल्प के अंत में would match the Sanskrit better. |
+| Lalita Sahasranama, names-69, explanation | (धर्म), (अर्थ), (काम), (मोक्ष) | The Hindi adds the four traditional terms in brackets, which are not in the English. Helpful to readers, but an addition; keep or drop as policy decides. |
+| Lalita Sahasranama, names-71, meaning | उनका रस लिया जाता है | "She is to be savoured" is given as "her flavour is taken". It is literal but may sound odd or slightly coarse; "she is full of rasa (flavour)" might be better. |
+| Lalita Sahasranama, names-76, explanation | जीव | Used for "soul". Correct in religious Hindi, but in everyday speech it can mean "living creature"; "jīvātmā" would be clearer. Same word in names-78 meaning and names-78 explanation. |
+| Lalita Sahasranama, names-96, meaning | कमल के पौधे जैसा | The translation, like the English, says her face is like a lotus plant. The Sanskrit nalinī is a separate name (lotus plant or lotus pond); the comparison to a whole plant reads oddly in both languages. |
+| Lalita Sahasranama, names-134, meaning | अपने राज्य से प्रेम करती हैं | English 'she loves her own' may mean her own people or her own kingdom. The Hindi chose 'her own kingdom'. The Sanskrit is literally 'dear to / fond of the kingdom'. |
+| Prayers, 10, meaning | विहित बातों में या अविहित बातों में | "Laid down or not laid down" is given with two formal Sanskrit words that many home readers may not know. Entry 10 uncertain quotes the same words, so both would have to change together. |
+| Vishnu Sahasranama, dhyana-2, meaning | उदर | The Hindi says 'belly' as the English 'abdomen' does, but the note to the same verse reads the Sanskrit word vāsteya as 'the lower belly' (it is linked to the bladder). The English itself leaves this open. |
+| Vishnu Sahasranama, dhyana-4, explanation | लंबे नेत्र | Literally 'long eyes', as in the English. Hindi praise of eyes usually says 'large eyes', which is what the meaning of this same verse (dhyana-4 meaning) uses. Either is understandable; one wording could be chosen. |
+| Suprabhatam, 17, explanation | उन्हें | 'Carry him': the Hindi pronoun has no name before it within this entry. It is clear if read right after the verse, less so alone; 'the Lord' could be used instead. |
+| Vishnu Sahasranama, names-12, meaning | उनका मन उदार है | English "His mind is noble". The Hindi word covers both noble and generous; most readers will hear generous. |
+| Vishnu Sahasranama, names-33, meaning | और सबको जीतते हैं, जिनका कोई अंत नहीं | English "over all without end" can mean he wins over countless beings or wins endlessly. The Hindi says all, who have no end, which could also be heard as everyone being endless. |
+| Vishnu Sahasranama, names-62, meaning | धीर | English "calm" (śama). The Hindi word leans towards "steady, patient". It was perhaps chosen because the next word already means "at peace". |
+| Vishnu Sahasranama, names-86, meaning | महान सत्ता | For "the great being". The Hindi word means "being, existence" in philosophy but "power, authority" in everyday speech, so a home reader may misread it. |
+| Vishnu Sahasranama, names-97, meaning | वेद उनका अर्थ वहन करते हैं | "The Vedas carry his meaning" uses a formal verb for "carry". It is correct but bookish; "tell his meaning" would be plainer. Entry names-97 explanation uses the same verb for "carried by words", so change both or neither. |
+| Vishnu Sahasranama, phalashruti-12, meaning | सहनशीलता ... स्थिरता | I changed these to match the English "patience ... steadiness". Many printed Hindi versions instead use the traditional pair "forgiveness ... patience" for the Sanskrit kshanti and dhriti. Entry phalashruti-12 explanation has the same pair. |
+| Vishnu Sahasranama, phalashruti-16, meaning | धैर्य | For "fortitude" (Sanskrit dhriti) the Hindi uses a word that everyday readers take as "patience". It is the traditional rendering and was left; the same Sanskrit word is now "steadiness" in phalashruti-12 meaning. |
+| Padma Purana 6.40, word gahane | घने में | 'in the deep' is an adjective with no noun, so the Hindi reads as unfinished on its own. 'in the deep forest' would be natural, but the English does not say forest here. |
+| Padma Purana 6.40, word astam | अस्त होने को | Meant as 'to its setting' (the sun went to its setting), but alone the Hindi can also read as 'about to set'. |
+| Suprabhatam, word pūrvā | पहली | 'Early' is given as 'first'. It fits the Sanskrit, but a reader may not hear 'early in the day'. |
+| Suprabhatam, word varṇin | विद्यार्थी | Ordinary word for a school student. The Sanskrit means a celibate Veda student (brahmachari), the usual description of Vamana; the English says only 'student'. |
+| Suprabhatam, word prajñām | प्रज्ञा | A learned word for 'wisdom'; correct, but a simpler word might suit home readers. |
+| Vishnu Sahasranama, word brahmaṇyam | वेद की रक्षा करने वालों | 'Those who keep it' is taken as those who protect the Veda; it could also mean those who follow it. |
+| Vishnu Sahasranama, word śrīvāsudevaḥ | श्री वासुदेव | 'Glorious' is given only as the respectful prefix Shri. Before a god's name this is reverent and natural, but the meaning 'glorious' is not spelled out. |
+| Vishnu Sahasranama, word śrīvāsudeva | हे श्री वासुदेव | Same as śrīvāsudevaḥ: 'glorious' is only the prefix Shri. |
+
+## Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu
+
+Later on 2026-12-22 a second Claude for each of these languages read every entry of all nine texts against the Sanskrit and the English: 1,230 verse entries, 2,029 word meanings and 3,059 short and long meanings of names in each. This time the names were read too. Everything stays marked "Unreviewed", because no reader of these languages has looked.
+
+| Language | Entries corrected |
+|---|---|
+| Bengali | 189 |
+| Gujarati | 127 |
+| Kannada | 131 |
+| Malayalam | 181 |
+| Tamil | 155 |
+| Telugu | 176 |
+
+Most faults were Sanskrit words whose everyday meaning has changed. New translations should use these choices.
+
+### Wording in Bengali
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Worlds: ত্রিভুবন, সকল জগৎ | not লোক | লোক is also "people": "three people" |
+| Gives life: প্রাণ সঞ্চার করেন | not প্রাণ দেন, জীবন দান করেন | Both also mean giving up one's own life |
+| The imperishable: অবিনাশী | not অক্ষর without a gloss | A letter of the alphabet |
+| The arts: শিল্পকলা | not কলা alone | Bananas |
+| Hand gesture: হস্তমুদ্রা | not মুদ্রা alone | A coin |
+| Sacred diagram: যন্ত্রচিত্র | not যন্ত্র alone | A machine. The new word is a compound made here, so a reader should look at it |
+| Form: রূপ | not মূর্তি | A statue. It stays in names |
+| Elements: মহাভূত, পঞ্চভূত, উপাদান | not ভূতগুলি | Ghosts |
+| Glorious: মহিমময় | not শ্রীমান | How one addresses a young man |
+| Without qualities: সকল গুণের অতীত | not নির্গুণ | Without merit |
+
+### Wording in Gujarati
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Worlds: ભુવનો, સર્વ લોક, ત્રણે લોક | not લોકો | People |
+| Breath of life: પ્રાણ | not પ્રાણવાયુ | Oxygen |
+| Gives life: જીવન આપે છે | not પ્રાણ આપે છે | Also means giving up one's own life |
+| Glorious: મહિમાવાન; with Nārāyaṇa શ્રીમન્નારાયણ | not શ્રીમાન | Mister |
+| Beings: જીવો | not પ્રાણીઓ | Animals |
+| The great Being: મહાન તત્ત્વ | not મહાન સત્તા | A great authority |
+| Passion: આસક્તિ | not રાગ alone | A musical raga |
+| Patience and steadiness: સહનશીલતા, સ્થિરતા | not ક્ષમા, ધીરજ | Forgiveness, patience |
+| Teacher, as a name: ગુરુ | not શિક્ષક | A school teacher |
+
+### Wording in Kannada
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Being, awareness, bliss: ಇರುವಿಕೆ, ಚೈತನ್ಯ, ಆನಂದ | not ಸತ್ತು, ಚಿತ್ತು | "Having died, a scribble" |
+| Giver of life: ಎಲ್ಲರಿಗೂ … ಕೊಡುವವನು | always names who receives it | Without that, giving up one's own life |
+| Living creatures: ಜೀವಿಗಳು; food: ಆಹಾರ | not ಪ್ರಾಣಿಗಳು, ಅನ್ನ | Animals, cooked rice |
+| Attachment: ಅಂಟಿಕೊಳ್ಳು; non-attachment: ನಿರ್ಲಿಪ್ತತೆ | not ಆಸಕ್ತಿ, ಅನಾಸಕ್ತಿ | Interest, lack of interest |
+| Undertakings: ಕೈಗೊಳ್ಳುವ ಕಾರ್ಯಗಳು | not ಉದ್ಯಮ | Business |
+| Passion: ವ್ಯಾಮೋಹ | not ರಾಗ alone | A musical raga |
+| Without qualities: ನಿರ್ಗುಣನು | not ಯಾವ ಗುಣವೂ ಇಲ್ಲದವನು | Has no good quality |
+| Diagram, tantra: ಪೂಜಾಯಂತ್ರ, ತಂತ್ರಶಾಸ್ತ್ರ | not the bare words | Machine, trick |
+
+### Wording in Malayalam
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Pure, of God or a man: പരിശുദ്ധൻ | not ശുദ്ധൻ | A simpleton |
+| Field: ‘ക്ഷേത്രം’ with "body" or "field" beside it | not ക്ഷേത്രം alone | A temple |
+| Diagram, tantra: പൂജായന്ത്രം, തന്ത്രശാസ്ത്രം | not the bare words | Machine, trick |
+| Dissolution: എല്ലാം ലയിച്ചടങ്ങുന്ന മഹാപ്രളയം | not പ്രളയം alone | A flood |
+| Elements: പഞ്ചഭൂതങ്ങൾ, മഹാഭൂതങ്ങൾ | not ഭൂതങ്ങൾ | Ghosts |
+| Rule of a vow: ആചരണവിധി | not വിധി | Fate |
+| Glorious: ഐശ്വര്യവാൻ; with Nārāyaṇa ശ്രീമന്നാരായണൻ | not ശ്രീമാൻ | Mr. |
+| Praised or served by a group: the passive (-ആൽ … -പ്പെടുന്നവൾ) | not the active | The active can be read as her praising or serving them |
+| Faith: വിശ്വാസം | not ശ്രദ്ധ | Attention |
+
+### Wording in Tamil
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Mace: கதாயுதம் | not கதை | A story |
+| Tantra: தந்திர நூல் | not தந்திரம் | A trick |
+| Puruṣottama: புருஷோத்தமர்; the first Person: ஆதி புருஷர் | not மிக உயர்ந்த புருஷர், முதல் புருஷர் | Best husband, first husband |
+| Elements: பஞ்சபூதங்கள் | not பூதங்கள் alone | Ghosts |
+| Kingdom: ராஜ்யம் | not அரசு | A government |
+| Limiting condition: வரம்பு | not நிபந்தனை | A term in a contract |
+| Success: வெற்றி | not சித்தி | An aunt |
+| Dissolves beings: ஒடுங்கச் செய் | not ஒடுக்கு | Oppresses |
+
+### Wording in Telugu
+
+| Choice | Instead of | How the old word can be heard |
+|---|---|---|
+| Attachment: మమకారం | not ఆసక్తి | Interest |
+| Faith: విశ్వాసం | not శ్రద్ధ | Attention. శ్రద్ధ is the traditional word in the Gita, so a reader may want it back |
+| Passion: వ్యామోహం; craving: కోరికలు | not రాగం, ఆశలు | A tune, hopes |
+| Limiting condition: పరిమితి | not ఉపాధి | Employment |
+| Lordship: ఆధిపత్యం | not ప్రభుత్వం | The government |
+| Breath of life: ప్రాణశక్తి, ఊపిరి | not ప్రాణవాయువు | Oxygen |
+| Divine husband or wife: వల్లభుడు, దేవేరి, ప్రియమైనది | not ప్రియుడు, ప్రియురాలు | Boyfriend, girlfriend |
+| Holds up, sustains: నిలిపి ఉంచు | not నిలుపు, భరించు | Stops, puts up with |
+| Being: ఉనికి | not సత్తు | Cheap metal |
+
+### Doubtful places in the Bengali
+
+Not changed unless the last column says so. A reader of Bengali should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Gita, 15-16, meaning | জগতে এই দুই পুরুষ আছেন | purush in everyday Bengali is "man, male", so a beginner may hear "there are two men in the world". It is also the established Gita term, and the explanation puts it in quotation marks. Should the meaning also have quotation marks or a gloss? |
+| Gita, 15-19, meaning | হে ভারত | Krishna's address to Arjuna, "Bharata". It is usual in Bengali Gitas, but today it is also exactly "O India". Would "descendant of Bharata" (হে ভরতবংশীয়) be better? Same in 15-20, meaning. |
+| Gita, 12-13, explanation | 19 নম্বর শ্লোক | Numbers inside Bengali sentences are in Western digits (19, 24, 21, 34, 110). Would readers expect Bengali digits, or words? This applies to the whole app. |
+| Lalita Sahasranama, names-73, meaning | তিনি কামনার যোগ্যা | "Worthy of desire" for the Goddess (kamya). kamona can sound carnal in Bengali. Would "longed for by all" be more fitting? |
+| Suprabhatam, 5, meaning | সন্ধ্যাবন্দনা শেষ করে | sandhya in everyday Bengali is evening, but here the sages have finished their dawn rite. The ritual word is correct; will home readers be puzzled? Similar in Lalita Sahasranama, names-90, meaning (সন্ধ্যার উপাসনা), for the twilight prayer. |
+| Lalita Sahasranama, names-122, meaning | হৃদয়ের ভিতরের ক্ষুদ্র আকাশ | "Small sky within the heart" for "small space within the heart". akash is the sky in everyday Bengali, though the image is known from the Upanishad and songs. The explanation says "small place". Which is better here? |
+| Prayers, 9, explanation | যাঁকে “নেকড়ের মতো পেট যাঁর” বলা হয় | "Called wolf-belly" is given as a whole clause and reads awkwardly. Would the well-known name Brikodar with a gloss be better? |
+| Prayers, 6, meaning | আমাদের দুজনকে একসঙ্গে রক্ষা করুন | "May it protect us both". With no subject the Bengali sounds like a request to the person addressed. The next note says that no protector is named, so it was left. Is that acceptable? |
+| Vishnu Sahasranama, names-3, meaning | তিনি পুরুষদের মধ্যে শ্রেষ্ঠ | "The highest of persons" for Purushottama. purush in everyday Bengali is "man, male", so this can be heard as "the best among men (males)". It is the traditional word, as in the doubt on Gita, 15-16, meaning. Keep it, or say "highest of all persons" another way? |
+| Vishnu Sahasranama, names-39, explanation | সময়জ্ঞ | The name samayajña is spelled here as "knower of time". The sentence then gives its other meaning, "whose worship is equal regard", which needs the spelling সমযজ্ঞ (sama + yajna, equal + worship). As written, a Bengali reader cannot see where that second meaning comes from. Should both spellings be shown? |
+| Vishnu Sahasranama, viniyoga-12, explanation | “যোনি” হল উৎস বা গর্ভ | yoni is the correct ritual term for the "source" and is explained at once, but in everyday Bengali it is first of all the word for the female genitals. Would a home reader be uneasy, and should "source" come first with the term in brackets? Same in viniyoga-12, meaning. |
+| Vishnu Sahasranama, closing-5, meaning | ঈশ্বর বললেন | "Īśvara said" where Īśvara is Shiva speaking to Parvati. In Bengali this is simply "God said", and only the explanation shows that it is Shiva. Would "Shiva said" or "Lord Shiva said" be better? |
+| Vishnu Sahasranama, names-90, simple | তিনি রোগা, আবার তিনি মোটা | "He is thin, and he is fat" in the child's version. These are plain everyday words used of people's bodies. Are they acceptable of God in a text for children, or slightly disrespectful? |
+| Lalita Sahasranama, name 90, meaning | কুলের অমৃতেই | "The nectar of the kula" with no gloss. kul alone in everyday Bengali is lineage, but also the jujube fruit, so the title could be heard as "jujube nectar". name 93, meaning and name 897, meaning gloss the word; should the unglossed titles (name 90, meaning, name 91, meaning, name 95, meaning, name 439, meaning) have quotation marks or a gloss? |
+| Lalita Sahasranama, name 855, meaning | আকাশের ভিতরে | "Who dwells within space" is given with akash, which in everyday Bengali is the sky. The same word stands in name 782, meaning (highest space), name 837, meaning (mother of space), name 609, meaning and name 550, meaning. It is the scriptural term, so it was left. Would another word for space be clearer in short titles? |
+| Suprabhatam, word sandhyām | সন্ধ্যা | "The twilight" that the sages worshipped. sandhya is the right ritual word but in everyday Bengali is the evening, while here it is dawn. Left because of the doubt on 5, meaning; decide the two together. |
+| Pañcāyudha, word sphuratsahasrāraśikhātitīvram | অরের | "Spokes" is given with the Sanskrit word ar, which few home readers know. Is there a plainer word for the spokes of a discus? Same in the verse for pancayudha-1. |
+| Āpaduddhāraka Rāma, word vācā | বাক্য দিয়ে | "With speech" in the list body, speech, mind. bakya alone is a sentence, but body-speech-mind is a fixed devotional set in Bengali, so it was left. Is it also clear when the word is shown alone? Same in Vishnu Sahasranama, word vācā. |
+| Lalita Sahasranama, name 284, meaning | যাঁর হাজার পা | "Thousand-footed" uses the plain word for feet or legs. Elsewhere God's feet are charan, the respectful word (Vishnu Sahasranama, word sahasrapādākṣiśirorubāhave). Is the plain word acceptable in a title of the Goddess? |
+| Vishnu Sahasranama, name 143, meaning | যিনি ভোগ করেন | "The enjoyer" as a bare title. In everyday Bengali bhog kara can suggest sensual indulgence, or having to suffer something. It is the standard word for this name and the explanations help, so it was left. Would the noun bhokta, or "who experiences all", be better? Same in name 500, meaning and name 888, meaning. |
+| Vishnu Sahasranama, name 303, meaning | মহাভোজী | "The great eater". The word is close to "glutton" or "one who loves a feast". The rest of the title (who swallows everything) shows the sense. Is it respectful enough? |
+| Vishnu Sahasranama, name 139, meaning | চারটি দাঁত বা শিং | "Four teeth or horns" follows the English of this title, but alone it sounds as if he had only four teeth. The explanation and the verse now say "four long teeth", for tusks. Should the title say so too? |
+| Vishnu Sahasranama, name 713, meaning | যিনি গর্ব দান করেন | "The giver of pride". Pride can be a fault or a proper pride; only the explanation says that the proper kind is meant. Is the title clear alone? |
+
+### Doubtful places in the Gujarati
+
+Not changed unless the last column says so. A reader of Gujarati should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Lalita Sahasranama, names-46, meaning | કોઈ ઉપાધિ તેમને મર્યાદિત કરતી નથી | 'No condition limits her' uses upadhi, the correct philosophical term, but in everyday Gujarati upadhi means trouble or worry (or a degree). Keep the term, or use a plainer word for condition? |
+| Lalita Sahasranama, names-149, meaning | સર્વોચ્ચ આકાશ | 'The highest space' is rendered with akash, which everyday readers hear as 'sky'. It is the traditional word (also names-122, meaning, 'the small space in the heart', and names-149, explanation). Is it clear enough, or should it be a plainer word for space? |
+| Lalita Sahasranama, names-91, meaning | આનંદની મસ્તીથી | 'Glows with rapture' uses masti, which can mean ecstasy but also fun or mischief (also names-92, meaning, names-92, explanation). Is it dignified enough for the Goddess? |
+| Lalita Sahasranama, names-177, meaning | સુહાગણ | 'Married woman whose husband lives' uses suhagan, understood in Gujarati but with a Hindi flavour (also names-178, meaning). Would saubhagyavati be the more natural devotional word? |
+| Padma Purana 6.40, 15, meaning | હે રાજાઓમાં વાઘ સમાન | 'Tiger among kings' is translated literally as an address, 'O one like a tiger among kings' (Suprabhatam, 1, meaning has the same for 'tiger among men'). Does this sound like praise, or would 'best of kings' be better? |
+| Lalita Sahasranama, names-35, explanation | શીખાય છે | The passive 'is learned' is spelled with a long i here and in names-39, explanation; some dictionaries prefer the short i. Please check the spelling. |
+| Vishnu Sahasranama, names-4, explanation | શંકરાચાર્યની ટીકા | 'Shankara's commentary' uses tika, the traditional word, but in everyday Gujarati tika means criticism (also dialogue-9, explanation, names-22, explanation, and Lalita Sahasranama, names-13, explanation, Lalita Sahasranama, names-91, uncertain, Lalita Sahasranama, names-148, explanation for the Lalita text). Would bhashya be better for Shankara, or for all of them? |
+| Vishnu Sahasranama, names-79, explanation | કોઈ વિશેષ ગુણ નથી | 'Without any particular quality' uses guna, which everyday readers may hear as 'no particular virtue' (also 'without gunas' in names-79, meaning and names-90, explanation, and the names 840, meaning, name 840, explanation). Is the philosophical sense clear enough? |
+| Vishnu Sahasranama, names-45, meaning | તે ભયંકર છે | 'He is fearsome' (also the name 421, meaning, standing alone) uses bhayankar, an everyday word for 'terrible, horrible'. Is it respectful enough for God, or would the traditional ugra be better? |
+| Vishnu Sahasranama, names-16, meaning | વિશ્વ તેમનું ઉદર છે | 'The universe is his womb' (also the names 149, meaning, name 149, explanation) uses udar, which most readers hear as 'belly, stomach', here just after a line about food. Would a clearer word for womb or source be better? |
+| Vishnu Sahasranama, dialogue-13, meaning | તે મહાત્માનાં | 'The great-souled One' is mahatma, today mostly a title for a saint (or Gandhi). It is the Sanskrit word itself (also phalashruti-1, meaning, phalashruti-14, meaning). Is it good for Vishnu, or should it be put another way? |
+| Lalita Sahasranama, name 205, meaning | જે દરેક યંત્રનો આત્મા છે તે | 'The self of every yantra' uses yantra, the correct term, but in everyday Gujarati it means a machine, so the title alone may sound like 'the soul of every machine' (also name 228, meaning, name 996, meaning, and names-53, meaning, names-56, meaning, names-182, meaning). Keep it, or show in some way that a sacred diagram is meant? |
+| Lalita Sahasranama, name 964, meaning | લાલ બંધૂક ફૂલ | The flower bandhuka is kept in Sanskrit, one letter away from the everyday word for a gun (also in the verse of lsn-names-177). Would the common garden name baporiyo, or a gloss, be better? |
+| Gita, word sarvārambhaparityāgī | સર્વ આરંભો | 'Every undertaking' uses arambh, the Gita's own word, but in everyday Gujarati it means a beginning (also 12-16, explanation, 12-17, meaning, where the explanation makes it clear). Is it clear enough for the single word? |
+| Lalita Sahasranama, name 576, meaning | મદમસ્ત | 'Intoxicated' uses madmast, which can be a rutting elephant or a lustful person as well as someone in ecstasy. Is it dignified enough for the Goddess standing alone? |
+| Vishnu Sahasranama, name 152, meaning | ઠીંગણા રૂપવાળા | 'The dwarf' uses thingna, a plain everyday word for a short or stunted person (also name 152, explanation and names-17, meaning). Is it respectful enough for God, or should the entries simply say Vaman, the traditional name of this form? |
+| Vishnu Sahasranama, name 399, meaning | આગેવાન | 'The leader' uses agevan, today mostly a community or political leader. Would a word such as 'the one who guides' (as in its explanation) be better for the name standing alone? |
+
+### Doubtful places in the Kannada
+
+Not changed unless the last column says so. A reader of Kannada should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Gita, 12-1, explanation | ವ್ಯಾವಹಾರಿಕ ಪ್ರಶ್ನೆ | For 'a practical question'. The word can also suggest business or worldly dealings. Is it natural here? (also Vishnu Sahasranama, closing-4, explanation) |
+| Lalita Sahasranama, names-24, meaning | ಭಂಡಾಸುರ, ಭಂಡ (also names-28, meaning, names-29, meaning, names-32, explanation, names-33, meaning, names-33, explanation) | The demon's own name Bhaṇḍa is also the everyday Kannada word for a shameless person. The full form 'Bhaṇḍāsura' is safe; is the bare 'Bhaṇḍa' acceptable? |
+| Lalita Sahasranama, names-65, meaning | ತಂಗಿ (also names-65, explanation) | The Sanskrit says only 'sister' of Viṣṇu; Kannada must choose, and 'younger sister' was chosen. Is that the tradition the reader expects? |
+| Lalita Sahasranama, names-71, meaning | ಸವಿಯಲು ಯೋಗ್ಯಳು | 'She is to be savoured', said of the Goddess, may sound improper in Kannada. Would a phrase built on rasa be more respectful? |
+| Lalita Sahasranama, names-73, meaning | ಬಯಸಲು ಯೋಗ್ಯಳು | 'Worthy of desire', said of the Goddess: does this verb sound devotional or merely physical? |
+| Lalita Sahasranama, names-74, meaning | ಮದ್ಯ (also names-74, explanation, names-116, meaning, names-116, explanation) | The plain word for alcoholic liquor is used for the Goddess's wine. Is a softer literary word better? |
+| Lalita Sahasranama, names-109, meaning | ಜೀವಬೀಜವಾದ ವೀರ್ಯದಲ್ಲಿ | The English says softly 'the seed of life'; the Kannada adds the plain word for semen. Accurate to the Sanskrit, but is it too blunt for a home app? |
+| Lalita Sahasranama, names-122, meaning | ಪುಟ್ಟ ಆಕಾಶ (also names-122, explanation, names-149, meaning, names-149, explanation) | The word for 'space' is also the everyday word for 'sky'. 'The small sky in the heart' is the traditional phrase; is it understood as space? |
+| Pañcāyudha, 1, meaning | ಸಾವಿರ ಅರೆಕಾಲುಗಳ | Meant 'a thousand spokes'. This spelling can also be read as the fraction one-eighth. Is it the right word for the spokes of a wheel? |
+| Vishnu Sahasranama, names-7, meaning | ಕಪ್ಪು ಬಣ್ಣದ ಕೃಷ್ಣ (also names-7, explanation, names-7, simple) | 'Dark Krishna' is said with the plain word 'black in colour'. Other verses (dhyana-4, meaning, dhyana-7, meaning) use the devotional word shyamala. Is the plain word acceptable here? |
+| Vishnu Sahasranama, names-11, simple | ದೊಡ್ಡ ಕಾಡುಹಂದಿ (also names-58, simple) | In the child's version Vishnu's boar form is 'a big wild pig'. Correct, but does it sound disrespectful next to the usual word Varaha? |
+| Vishnu Sahasranama, names-17, meaning | ಕುಳ್ಳನಾಗಿ (also names-17, simple, and names 1305, 1306, 1308) | Vamana 'as a dwarf' uses the everyday word for a short man, which can be a taunt. Would 'in a dwarf form' or simply Vamana be more respectful? |
+| Vishnu Sahasranama, names-17, explanation | ಪುಟ್ಟ ವಿದ್ಯಾರ್ಥಿಯಾಗಿ (also Suprabhatam, 24, meaning) | Vamana the 'student' uses the word for a modern school pupil. Would vatu or brahmachari (a young Vedic student) be better? |
+| Vishnu Sahasranama, names-47, meaning | ನಡುಗುಂಬ (also names-47, explanation, names 1894, 1895) | A rare compound for the hub of a wheel. Its first syllables look like the verb 'tremble'. Will readers understand it as 'hub'? |
+| Vishnu Sahasranama, names-65, explanation | ಅವಳನ್ನು ಕೊಡುತ್ತಾನೆ ... ಕೂಡಿಡುತ್ತಾನೆ, ಹಂಚುತ್ತಾನೆ | The English pun 'he gives her, stores her, shares her out' (Shri as goddess and as fortune) is kept with 'her'. In Kannada, does storing and handing out the goddess sound improper? |
+| Lalita Sahasranama, name 94, meaning | ಕುಲ (also name 90, meaning, name 91, meaning, name 93, meaning, name 95, meaning, name 96, meaning, name 439, meaning, name 897, meaning) | The Kula, her sacred lineage in Tantra, is given with the bare word kula, whose everyday sense is clan or caste. 'She who belongs to the Kula' may be heard as 'she who belongs to a caste'. Should it stand in quotation marks, or with a word such as 'path'? |
+| Lalita Sahasranama, name 382, meaning | ರಹಸ್ಯ ತರ್ಪಣಗಳಿಂದ (also the verse meaning with this name) | 'Secret offerings' keeps the Sanskrit word tarpana. Many Kannada readers know it mainly as the water offering to dead ancestors. Is it clear here, or would the general word for offerings be better? |
+| Lalita Sahasranama, name 898, meaning | ವೀರರ ಗೋಷ್ಠಿ (also the verse meaning with this name) | 'The company of heroes' uses goshthi, which today is mostly a seminar or a press meeting. Is the older sense, a gathering for talk, still heard? |
+| Lalita Sahasranama, name 943, meaning | ದಿವ್ಯ ವಿಮಾನದಲ್ಲಿ ಸಂಚರಿಸುವವಳು (also the verse meaning with this name) | 'She rides in a heavenly chariot' uses vimana, now the everyday word for an aeroplane. Does 'divine' in front of it make the old sense clear in a title shown alone? |
+| Gita, word puruṣam | ಪುರುಷನಲ್ಲಿ (also word puruṣaḥ, word puruṣau, word puruṣottamaḥ, word puruṣottamam, Vishnu Sahasranama, name 24, meaning) | 'Person', of God, is the word purusha, which in everyday Kannada is 'a man, a male'. It is the traditional term. Is it clear in word entries shown alone, or should it be 'supreme person' as in Vishnu Sahasranama, word puruṣam? |
+| Vishnu Sahasranama, name 327, meaning | ಹರಿಯುವವನು | 'He who flows' stands alone as a title. The same verb can also mean 'to tear', and a person who 'flows' is odd. Should 'like nectar' from the longer explanation be added to the short name? |
+| Vishnu Sahasranama, name 598, meaning | ಸಂಕ್ಷೇಪಿಸುವವನು | For 'draws everything into himself' at the dissolution. The verb is the Sanskrit one, but today it mostly means 'to summarise' a text. Is the old sense clear, or is 'draws in' (as in the longer explanation) better? |
+| Vishnu Sahasranama, name 783, meaning | ಲೋಕದ ಸಾರವನ್ನು ಹೀರಿಕೊಳ್ಳುವವನು | 'He who drains the essence of the world' may sound like someone who sucks the world dry. Would 'takes the essence', as in the longer explanation, be kinder in a title? |
+| Vishnu Sahasranama, name 838, meaning | ದಪ್ಪಗಿರುವವನು (also name 838, explanation, and the verse with this name) | 'The stout one' is the everyday word for a fat person. Is it acceptable for God, or is a word for 'massive' better? |
+| Vishnu Sahasranama, names-76, simple | ಸೊಕ್ಕು | In the child's version 'pride' is a blunt, homely word for arrogance, used of wrongdoers and, in the negative, of God ('there is no arrogance in him'). Is it too rough here? |
+
+### Doubtful places in the Malayalam
+
+Not changed unless the last column says so. A reader of Malayalam should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Gita, 15-5, meaning | മോഹം (also 15-10, meaning, 15-19, meaning, Lalita Sahasranama, names-47, meaning, Lalita Sahasranama, names-137, meaning; words word nirmānamohāḥ, word amūḍhāḥ, word vimūḍhāḥ, word asaṃmūḍhaḥ; names Lalita Sahasranama, name 162, meaning, Lalita Sahasranama, name 163, meaning, Lalita Sahasranama, name 703, meaning, Vishnu Sahasranama, name 170, explanation, Vishnu Sahasranama, name 312, meaning) | Moham is the scriptural word for delusion, but in daily speech it means a wish or longing. 15-19, meaning can be heard as 'whoever knows me without desire', Lalita Sahasranama, names-47, meaning as 'she has no desire'. Do devotional readers hear 'delusion' at once, or should it be something like മിഥ്യാബോധം everywhere? Left unchanged. |
+| Gita, 12-8, explanation | അവിടുന്നിൽ (52 entries) | The 'in him / in her' form of the respectful pronoun. It is used throughout, but some may find it bookish or odd beside അവിടുത്തെ. Is it natural, or should sentences be recast? |
+| Gita, 15-16, meaning | രണ്ടു പുരുഷന്മാർ | The Gita's 'two persons'. In plain Malayalam this is 'two men (males)'. The word is standard in Gita translations and 15-16, explanation puts it in quotation marks. Should 15-16, meaning also have quotation marks? |
+| Lalita Sahasranama, names-112, meaning | ആകാശം (also names-122, meaning, names-149, meaning, names-156, meaning) | Used for 'space', but the everyday sense is 'sky': 'the small sky within the heart', 'mother of the sky'. It is the traditional term. Is it understood, or is ഇടം better in names-122, meaning? |
+| Lalita Sahasranama, names-74, meaning | കാദംബരി എന്ന മദ്യം (also names-74, explanation, names-116, meaning, names-116, explanation) | Madyam is the ordinary word for liquor. Said of what the Goddess likes, does it sound disrespectful, so that മധു or a softer word is better? The next entry does explain it as an image of joy. |
+| Dvādaśanāma Pañjara, 7, meaning | കയർ | Damodara's noose is 'a rope' here, while the Goddess's noose is പാശം. Is rope good enough, or should both be പാശം? |
+| Lalita Sahasranama, names-152, explanation | അവൻ രസമാകുന്നു | The Upanishad's 'He is rasa', said of Brahman, uses the plain 'he' (avan). It is a quotation of scripture, but the app elsewhere uses the respectful pronoun for God. Keep it plain? |
+| Pañcāyudha, 2, meaning | വിഷ്ണുവിന്റെ മുഖത്തുനിന്നുള്ള ശ്വാസം | Mukham is literally 'face' in Malayalam, while the English has breath from the 'mouth'. Is it understood as mouth, or is തിരുവായിൽനിന്നുള്ള better? |
+| Lalita Sahasranama, names-51, explanation | കൊഴുത്ത കാരുണ്യം | Compassion 'thick like cream'. Kozhutha also means fat or plump. Is the image pleasing, or is സാന്ദ്രമായ better? |
+| Prayers, 10, meaning | വിധിക്കപ്പെട്ടതിലോ വിധിക്കപ്പെടാത്തതിലോ (also 10, uncertain; words word vihitam, word avihitam) | 'Laid down or not laid down' is a passive of vidhi, which can also be heard as 'fated' or 'sentenced'. Does the reader hear the rules of scripture at once, or should it say 'what one is told to do and not to do'? |
+| Vishnu Sahasranama, names-3, meaning | പുരുഷന്മാരിൽ ഏറ്റവും ശ്രേഷ്ഠൻ (also names-3, explanation; name 24, meaning) | Purushan is 'person' in the Gita but 'a male' in daily speech, so 'highest of persons' can be heard as 'best of men (males)'. Same question as Gita, 15-16, meaning; decide them together. |
+| Vishnu Sahasranama, dialogue-6, meaning | മേൽനോട്ടക്കാരൻ (also word word lokādhyakṣam; names 133, explanation, name 134, explanation, name 535, explanation, name 535, uncertain) | God as 'overseer' of the world uses the ordinary word for a works supervisor or foreman. Is it dignified enough, or is അധ്യക്ഷൻ or 'one who watches over' better throughout? Left unchanged because it is used app-wide. |
+| Vishnu Sahasranama, names-11, simple | പന്നി (also names-58, simple) | The boar form in the simple texts is 'a big pig' in everyday Malayalam. Clear for a child, but does it sound disrespectful, so that വരാഹം (used in the other texts) or കാട്ടുപന്നി is better? |
+| Vishnu Sahasranama, names-6, simple | വളരെ പഴക്കമുള്ളവൻ (also names-38, simple, names-96, simple; names 55, explanation, name 352, explanation, name 897, explanation) | 'Very old', said of God, uses a word mostly said of things that are old or worn. Is പുരാതനൻ (ancient) better even in the simple texts? |
+| Vishnu Sahasranama, names-70, meaning | ശാസ്ത്രങ്ങൾ (also names-22, meaning, names-84, meaning, phalashruti-17, meaning; name 655, explanation) | The traditional word for scriptures, but in daily speech it is 'sciences': 'he wrote the sciences', 'praised in the sciences'. Is the religious sense clear, or should it be ധർമശാസ്ത്രങ്ങൾ or വേദശാസ്ത്രങ്ങൾ? |
+| Suprabhatam, 13, meaning | ബന്ധുവേ (also 13, explanation, word word akhilalokabandho, name Vishnu Sahasranama, name 733, explanation) | The English is 'friend of the whole world'; bandhu in Malayalam is a relative, which the Sanskrit also allows. Keep 'kinsman', or change to സുഹൃത്ത്, as Vishnu Sahasranama, names-78, meaning has for the same idea? |
+| Lalita Sahasranama, name 90, meaning | കുലം (names 90, meaning, name 91, meaning, name 93, meaning to name 96, meaning, name 439, meaning, name 440, meaning, name 897, meaning; also names-36, meaning, names-37, meaning, names-93, meaning, names-166, meaning) | Kula as a form of worship is written without quotation marks in these titles, so 'belonging to the kula' can be heard as 'belonging to the clan or family'. Some entries explain it. Should all of them have quotation marks, as Samaya now has? |
+| Āpaduddhāraka Rāma, word tam | അവനെ, അവൻ, അവന്, അവന്റെ (word tam, Dvādaśanāma Pañjara, word saḥ, Gita, word tam, Vishnu Sahasranama, word tasmai, Vishnu Sahasranama, word tasya); ആർക്കാണോ അവൻ (Vishnu Sahasranama, name 3, meaning, Vishnu Sahasranama, name 48, explanation) | Single-word glosses give the plain pronoun 'he, him' for God, while running text always uses the respectful one. This is the usual grammatical gloss of Sanskrit, but should these say അവിടുന്ന്, അവിടുത്തെ too? |
+| Lalita Sahasranama, name 623, meaning | കേവലയും ഏകയുമായവൾ | 'Absolute and alone'. The everyday sense of kevalam is 'mere', and eka of a woman can be heard as 'lonely'. Is the scriptural sense clear in a title shown alone? |
+| Lalita Sahasranama, name 345, meaning | ക്ഷേത്രപാലൻ | The guardian of the 'field' is also a temple guardian deity in Kerala. Is that reading acceptable for this name, or does it need a gloss? |
+| Pañcāyudha, word mukhotthānilapūritasya | മുഖത്തുനിന്ന് | Same question as 2, meaning: mukham is 'face', the English is 'mouth' (Vishnu Sahasranama, word mukham uses വായ). Decide them together. |
+| Vishnu Sahasranama, word parikalpitaḥ | വിധിക്കപ്പെട്ടിരിക്കുന്നു | 'Has been ordained' can be heard as 'has been fated' or 'sentenced'. Same question as Prayers, 10, meaning (with Prayers, word vihitam, Prayers, word avihitam); decide them together. |
+| Vishnu Sahasranama, name 152, meaning | കുള്ളന്റെ രൂപമെടുത്തവൻ (also name 152, explanation, name 153, explanation) | Vamana the dwarf. Kullan is the blunt everyday word for a short man and can sound mocking. Is it acceptable for God in a title shown alone, or is 'the form of Vamana' better? |
+| Vishnu Sahasranama, name 838, meaning | തടിച്ചവൻ (also name 838, explanation, names-90, meaning, names-90, simple) | The name 'the stout'. The word is the everyday 'fat man'. Is it too blunt in a title shown alone, so that 'of massive form' (സ്ഥൂലരൂപമുള്ളവൻ) is better? |
+| Vishnu Sahasranama, name 421, meaning | ഉഗ്രനായവൻ (also name 421, explanation) | 'The fearsome one'. Ugran is also slang for 'superb, terrific'. Is the scriptural sense clear, or should it be ഉഗ്രരൂപമുള്ളവൻ? |
+
+### Doubtful places in the Tamil
+
+Not changed unless the last column says so. A reader of Tamil should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Gita, 15-16, meaning | புருஷர்கள், மிக உயர்ந்த புருஷர், எல்லாப் புருஷர்களுக்கும் மேலான புருஷரை | 'Person' is புருஷர், the usual scriptural word, but its everyday meaning is 'husband'. 'First Person' is now ஆதி புருஷர், and wherever the Sanskrit word is Purushottama the name itself is used. The descriptive wording 'highest Person' or 'Person above all persons' remains in 15-17, meaning, 15-17, explanation, 15-18, meaning, Vishnu Sahasranama, dialogue-16, explanation, Vishnu Sahasranama, names-3, explanation and Vishnu Sahasranama, name 24, explanation, and plain 'Person' in Vishnu Sahasranama, names-2, meaning, Vishnu Sahasranama, names-3, meaning, Vishnu Sahasranama, names-44, meaning. Should 'highest Person' there become பரம புருஷர், or is it clear enough? |
+| Lalita Sahasranama, names-37, meaning | உயர்குலப் பெண்மணி; சமயத்தினுள் | 'Lady of noble family' can be heard as 'upper-caste lady', and சமயம் (Samaya, the inner worship) is the everyday word for 'religion'. The text glosses Samaya, and names-37, explanation repeats it. Would a native reader prefer a softer 'noble' and a marked term such as சமயாசாரம்? |
+| Gita, 12-7, meaning | பார்த்தா | The usual vocative of Partha, but opening a sentence it is spelled like colloquial 'if you look'. Would பார்த்தனே be better? |
+| Lalita Sahasranama, names-71, meaning | இனிய சுவையாக உணரத் தக்கவள் | My replacement for 'to be savoured' ('fit to be felt as a sweet flavour'). It avoids a crude sense; a native reader should confirm that it sounds natural. |
+| Vishnu Sahasranama, prayers-3, meaning | சக்தியின் பேரரும் | 'Grandson of Shakti' names the male sage Shakti, but the word is also the Goddess's name and is likely to be heard that way here. The next entry makes it clear. Should it say 'the sage Shakti' (சக்தி முனிவரின்)? |
+| Suprabhatam, 3, explanation | வாழ்கிறார்; கொடுப்பதை விரும்புகிறார் | In the Suprabhatam (3, explanation, 4, explanation) Lakshmi takes the respectful plural, while everywhere in the Sahasranama entries she takes the plain 'she' (Vishnu Sahasranama, names-3, meaning, Vishnu Sahasranama, names-20, meaning, Vishnu Sahasranama, names-64, meaning). Each text is consistent in itself. Should they be made alike? |
+| Prayers, 8, meaning | நிறைந்திருப்பவளே ... பிச்சை அளியுங்கள் | Annapurna is called with plain feminine vocatives but asked with a respectful plural verb. The same mixture is in 5, meaning. In the Suprabhatam the vocatives are respectful too (உடையவரே). Is the mixture acceptable? |
+| Vishnu Sahasranama, names-87, meaning | குருக்கத்தி மலர்போல் | English says 'jasmine'. குருக்கத்தி is a traditional Tamil name given for the kunda flower, and is used throughout (names-87, explanation, name 808, meaning-name 809, explanation), but many know it as a different climber. Would மல்லிகை or முல்லை serve home readers better? |
+| Lalita Sahasranama, name 416, meaning | உணர்வின் சக்தி; தூய உணர்வு | உணர்வு is used throughout for 'awareness, consciousness' (name 4, meaning, name 251, meaning, name 253, meaning, name 362, meaning, name 364, meaning, name 367, meaning, name 416, meaning, name 417, meaning, name 728, meaning, name 782, meaning, name 918, meaning, name 919, meaning, name 925, meaning, Vishnu Sahasranama, name 11, explanation, Vishnu Sahasranama, name 46, explanation, Vishnu Sahasranama, name 93, explanation). It is right in Tamil religious prose, but the everyday sense is 'feeling, emotion', so the title name 416, meaning can be heard as 'the power of feeling'. name 326, meaning and name 376, meaning use the same word for a feeling. name 574, meaning and Vishnu Sahasranama, name 702, meaning already have அறிவுணர்வு ('knowing awareness'). Should all of them become அறிவுணர்வு? |
+| Lalita Sahasranama, name 205, meaning | எல்லா யந்திரங்களின் ஆன்மா | யந்திரம் is the proper word for a sacred diagram but is close to the everyday word for 'machine'; name 205, meaning and name 228, meaning ('whose yantras are great') stand alone as titles. Beside 'mantra' the sense is clear; alone it may not be. Would a word such as 'worship diagram' (வழிபாட்டு யந்திரம்) help? |
+| Suprabhatam, word kamalākānta | கமலாவின் அன்பரே; லட்சுமியின் அன்பரை | 'Beloved of Lakshmi' (word kamalākānta, Vishnu Sahasranama, word lakṣmīkāntam, and verses 2, meaning, Vishnu Sahasranama, dhyana-3, meaning). அன்பர் can mean beloved, but in temple language it usually means 'devotee', so God may be heard as Lakshmi's devotee. Should it be அன்புக்குரியவர், as already used for the beloved in Lalita Sahasranama, names-21, meaning? |
+| Dvādaśanāma Pañjara, word padmakiñjalkasannibhaḥ | தாமரைத் தாதுக்களைப் போன்றவர் | 'Like lotus filaments' (also 3, meaning, 3, explanation). தாது is the old word for pollen, but the plural is known today for 'minerals' and is used in Vishnu Sahasranama, word dhātavaḥ for the constituents of the body. Would கேசரங்கள் or மகரந்தம் be clearer? |
+| Lalita Sahasranama, name 126, meaning | சங்கரனின் துணைவி | Shiva's names end in the plain -அன் in some titles (name 126, meaning சங்கரன், name 208, meaning மகேஸ்வரன், name 269, meaning ருத்ரன், name 709, meaning சதாசிவன்) and in the respectful -அர் in others (காமேசர், பைரவர், வாமதேவர்); likewise Vishnu in name 267, meaning and name 280, meaning. The plain form is normal and not disrespectful in devotional Tamil. Should they be made alike? |
+| Lalita Sahasranama, name 255, meaning | அறத்தையும் மறத்தையும் கடந்தவள் | 'Beyond right and wrong'. மறம் is the classical opposite of அறம், but it is better known as 'valour'. Would a plain word for wrong (அதர்மம்) be better for home readers? Also in Vishnu Sahasranama, name 135, explanation and Vishnu Sahasranama, name 476, explanation. |
+
+### Doubtful places in the Telugu
+
+Not changed unless the last column says so. A reader of Telugu should decide.
+
+| Place | Words | Doubt |
+|---|---|---|
+| Gita, 15-16, meaning | ఇద్దరు పురుషులు | The Gita's two 'persons' are given by the plain word that today means 'two men'. It is the traditional word in Telugu Gitas and is explained in 15-16, explanation, but a beginner may hear 'there are two men in the world'. Same word in 15-16, explanation, 15-17, meaning, 15-18, meaning. Keep, or gloss? |
+| Lalita Sahasranama, names-36, meaning | “కుల” అమృతం, “కుల” సంప్రదాయపు | The tantric term Kula is, in everyday Telugu, the word for 'caste'. It stands in quotation marks and names-36, explanation explains it as 'family' and a line of worship, but names-36, meaning, names-37, meaning, names-37, explanation, names-93, meaning and names-166, meaning can still suggest caste. Should they use 'Kaula' (as names-93, meaning does for the path) or say outright that caste is not meant? |
+| Gita, 12-16, meaning | ప్రతి ప్రయత్నాన్నీ వదిలిపెట్టినవాడు | 'Given up every undertaking' is worded as 'given up every effort', which may sound like praise of doing nothing. 12-16, explanation explains it. Would 'every self-started project' (sarva karmarambhalu) be clearer? |
+| Lalita Sahasranama, names-46, meaning | ఏ పరిమితీ ఆమెను బంధించదు | The Vedanta word for a limiting condition (upadhi) means 'job' to most people, so it is replaced. The text now says 'no limitation binds her'; the same word 'parimiti' (limitation) stands in names-138, meaning, name 154, meaning and name 708, meaning. It is plain, but loses the technical sense. Is it good enough, or should the Vedanta word be kept with a gloss? |
+| Lalita Sahasranama, names-74, meaning | వారుణి ఆనందంలో ఆమె తూలుతుంది | 'Sways with joy' uses a verb often said of a drunk person staggering. Is it respectful enough for the Goddess, or should it be a verb for gentle swaying (uuguthundi)? |
+| Lalita Sahasranama, names-84, meaning | ఆమెను ఎవరూ చూడరు | 'No one sees her' can also be heard as 'no one looks after her'. Would 'no one can see her' (choodaleru) be better? |
+| Lalita Sahasranama, names-142, meaning | లయాన్ని కలిగిస్తుంది | 'She brings absorption' uses a word most often heard as dissolution or destruction (and close to the word for rhythm). A native reader should say if the meditative sense comes through. |
+| Suprabhatam, 23, meaning | దేవేరి | My replacement for 'girlfriend' in 23, meaning and 23, explanation. It means the consort of a deity or king and is well known at Tirumala, but is slightly formal. Is it natural here, or is 'Lakshmi Devi' plainer? |
+| Vishnu Sahasranama, dialogue-7, meaning | మహోన్నతమైన ఉనికి | 'The great Being' is now 'the most exalted existence' (also names-86, meaning, phalashruti-20, meaning, phalashruti-20, explanation), because the literal word is heard as 'ghost'. It is clear but abstract for a person. Is there a warmer word? |
+| Vishnu Sahasranama, names-44, explanation | భూతతత్త్వాలు | The word for 'elements' (also names-53, meaning, names-107, explanation, phalashruti-18, explanation and several name entries) contains the everyday word for 'ghost'. The compound is understandable, but the common phrase 'panchabhutalu' (the five elements) may be clearer to a home reader. Change it everywhere? |
+| Vishnu Sahasranama, names-45, meaning | ఆయన భయంకరుడు | 'He is fearsome' uses a word that in daily speech is close to 'horrible'. The title name 421, meaning (and name 421, explanation) has the same word standing alone. Would 'ugrudu' (fierce), the word of the Sanskrit itself, be more respectful? |
+| Vishnu Sahasranama, names-12, simple | న్యాయమైనవాడు | 'He is fair' uses an adjective normally said of a price or a decision, not a person. Should it be 'nyayavantudu' (just)? Same in names-92, simple. |
+| Vishnu Sahasranama, names-89, meaning | ఏ ఆలోచనా ఆయనను పట్టలేదు | 'No thought can hold him' may also be heard as the past 'no thought caught him'. Would 'he is beyond the reach of thought' be clearer? |
+| Vishnu Sahasranama, closing-6, meaning | యుగాలను ధరించేవాడు | 'Sustains ages' uses the verb that in daily speech means 'wear'. It is normal in hymns, but the note at closing-6-refrain, explanation quotes the same words with a different verb, 'carries'. Should closing-6, meaning and closing-6-refrain, meaning use that verb too? |
+| Vishnu Sahasranama, word asi | నీవు ఉన్నావు | 'You are' (Sanskrit asi) is given as a full verb that says 'you exist' or 'you are there', while in the verse it only links 'you' to 'unable' or 'the dwelling of all beings'. Same at Gita, word asi and, for 'I am', Gita, word asmi. Telugu normally leaves this verb out. Should the word card show a linking form such as 'avuthavu', or a note? |
+| Lalita Sahasranama, name 109, meaning | శివశక్తుల కలయికపై గొప్ప ఆసక్తి గలది | 'Greatly attached to the union of Shiva and Shakti' uses the everyday words 'interest' and 'union', which alone as a title may sound like curiosity about a couple's intimacy. Would 'anurakti' (devotion) and 'aikyam' (oneness) be more respectful? |
+| Lalita Sahasranama, name 665, meaning | ఒంటరిగా ఉన్నది | 'The solitary one' is worded as 'she who is alone', which can be heard as 'lonely'. names-131, explanation explains that no loneliness is meant, but a title stands alone. Would 'the one without a second' be better? |
+| Lalita Sahasranama, name 988, meaning | అద్భుతమైన చరిత్ర గలది | 'Whose deeds are wonderful' uses the word that today usually means 'history'. Devotional readers know it as 'deeds'. Would 'leelalu' (divine deeds) be clearer? |
+| Lalita Sahasranama, name 576, meaning | మత్తులో ఉన్నది | 'Intoxicated' is the plain phrase used of someone drunk or drugged. It matches the English, but is it respectful enough for the Goddess, or should it be the word for rapture (paravasham) used in name 431, meaning to name 433, meaning? |
+| Vishnu Sahasranama, name 825, meaning | చాణూరుడనే ఆంధ్రుణ్ణి సంహరించినవాడు | 'The slayer of the Andhra named Chanura' is exact, but Andhra is what many Telugu readers call themselves, so the title alone may jar. Keep it, or say 'Chanura of the Andhra country', as names-88, meaning does? |
+| Vishnu Sahasranama, name 838, meaning | లావుగా ఉన్నవాడు | 'The stout' is given by the daily word for 'fat' (also name 838, explanation, names-90, meaning, names-90, explanation, names-90, simple). It pairs well with 'thin', but as a title for God standing alone it may sound rude. Would 'sthuulamaina ruupam galavaadu' (of massive form) be better? |
+| Vishnu Sahasranama, name 569, meaning | కనికరం చూపనివాడు | 'Merciless' as a bare title says 'he who shows no pity'. Only the explanation says it is towards those who do evil. Should the title itself say so, as other titles do ('harsh to the wicked')? |
+| Vishnu Sahasranama, name 714-other, meaning | గర్వం గలవాడు | 'The proud', an alternative reading, is given by the word for ordinary pride, which is a fault. The note at name 714, uncertain explains it as exulting in his own joy. Should the title say that instead? |

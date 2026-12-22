@@ -12,12 +12,19 @@ Whenever it suits you. This only removes "unreviewed" labels and holds nothing u
 
 Answers stay on the device you used until you hand over the file.
 
+**To share the work with someone who reads Sanskrit:**
+
+1. On the same page, under **Ask someone to check**, choose word breaks or meanings and a text, then **Make a link**. Each link holds the next 25 items.
+2. They open it, answer without an account, press **Send my answers** and send you the small file.
+3. Choose **Add answers from a file** and pick it. Their answers appear under **From checkers**, with disagreements first.
+4. Decide on each one. Nothing changes until you do. Then save the review file as above.
+
 ## Try sync with your own Google account
 
 The tests use a stand-in for Google's window, so only you can check the real one. Do this once the site offers sync.
 
 1. On your phone, open <https://pikulsomesh.github.io/shloka-path/#/settings>.
-2. Under **Sync between your devices**, tap **Set up sync**, then **Sign in with Google**.
+2. Tap **Sign in** at the top of any page and choose your Google account. If Google’s window does not open, tap **Sign in with Google**.
 3. Do the same on your laptop with the same account.
 4. Finish one step of a verse on the phone. On the laptop, choose **Sync now** and open the same verse.
 5. If you use an iPhone with the app on its home screen, try step 2 there too. That is the least certain case.
@@ -49,6 +56,7 @@ Do this once the site has **Add to my calendar** on the Ekadashi page. Calendar 
 
 - Step B1, protecting `main`: 2026-12-21.
 - Step D2, the Firebase project and its access rules: 2026-12-21.
+- The chanting clips in the `audio-v1` release: 2026-12-22.
 
 ## Read the Ekadashi guide once, before January 2 if you can
 
@@ -57,3 +65,12 @@ Nothing waits for this. No person has checked the guide yet.
 1. Open <https://pikulsomesh.github.io/shloka-path/#/ekadashi-day> after it is live.
 2. Read the five parts and the story of Saphalā.
 3. In the project chat, say what your family does differently, and whether you follow the Smarta or the Vaishnava day.
+
+## Photograph a few pages of a printed Lalitā Sahasranāma, if you have one
+
+Nothing waits for this. The open copy lacks one closing verse and two half verses, and some words in it are damaged.
+
+1. Find a printed book with the closing verses (phalaśruti), the part after the thousand names.
+2. Photograph those pages and drop the photos in the project chat, with the name of the book and its publisher.
+
+The photos are only for comparison. They never go into the repository.

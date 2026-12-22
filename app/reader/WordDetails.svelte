@@ -2,6 +2,8 @@
   import type { Verse, Word } from '../../content/types'
   import WordEntry from './WordEntry.svelte'
   import { reportLink } from '../lib/text'
+  import WordSound from './WordSound.svelte'
+  import { wordClips } from './words'
 
   interface Props {
     /** Leave out for the learner's own text, which must not end up in a public report. */
@@ -13,6 +15,8 @@
     beside?: boolean
   }
   let { verse, line = 0, words, onclose, beside = false }: Props = $props()
+
+  const clips = $derived(verse?.lines[line] ? wordClips(verse.lines[line], words) : [])
 
   function open(dialog: HTMLDialogElement) {
     if (beside) dialog.show()
@@ -41,6 +45,7 @@
   aria-label="About {words.map((word) => word.form).join(', ')}"
 >
   <div class="body">
+    {#each clips as clip (clip.id)}<WordSound {clip} />{/each}
     {#each words as word, i (i)}<WordEntry {word} />{/each}
     <footer>
       {#if verse}<a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}

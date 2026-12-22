@@ -1,0 +1,63 @@
+{
+  "section": "colophon",
+  "title": "Closing line",
+  "verses": [
+    {
+      "id": "venkatesha-prapatti-colophon",
+      "section": "colophon",
+      "metre": "prose",
+      "meaning": "Here ends the holy surrender to the Lord of Veṅkaṭa.",
+      "lines": [
+        {
+          "printed": "iti śrīveṅkaṭeśaprapattiḥ sampūrṇā",
+          "easy": "iti śrī-veṅkaṭeśa-prapattiḥ sampūrṇā",
+          "words": [
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thus",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīveṅkaṭeśaprapattiḥ",
+              "parts": [
+                "śrī",
+                "veṅkaṭa",
+                "īśa",
+                "prapattiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "meaning": "the surrender to the holy Lord of Veṅkaṭa",
+              "confidence": "high"
+            },
+            {
+              "form": "sampūrṇā",
+              "parts": [
+                "sampūrṇā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "complete",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 <script lang="ts">
   import './buttons.css'
   import { welcome } from '../help/welcome.svelte'
+  import { isKnown } from './format'
   import { lastExport, needsBackup, progress } from './progress.svelte'
 
   const days = (count: number) => (count === 1 ? '1 day' : `${count} days`)
@@ -15,7 +16,7 @@
 
   // Someone who has practised, here or on a synced device, needs no welcome.
   $effect(() => {
-    if (progress.saved.events.length > 0 && welcome.open) welcome.close()
+    if (progress.saved.events.some(isKnown) && welcome.open) welcome.close()
   })
 </script>
 

@@ -1,5 +1,5 @@
 import { addDays } from './days'
-import { isKnown, type Day, type SavedEvent } from './format'
+import { isPractice, type Day, type SavedEvent } from './format'
 
 /** Rest days allowed in any seven days in a row. */
 export const REST_DAYS = 2
@@ -31,7 +31,7 @@ function countBack(practised: ReadonlySet<Day>, today: Day): number {
 
 export function streak(events: readonly SavedEvent[], today: Day): Streak {
   const tomorrow = addDays(today, 1)
-  const practised = new Set(events.filter((event) => isKnown(event) && event.day <= tomorrow).map((event) => event.day))
+  const practised = new Set(events.filter((event) => isPractice(event) && event.day <= tomorrow).map((event) => event.day))
   const days = countBack(practised, today)
   const practisedToday = practised.has(today)
 

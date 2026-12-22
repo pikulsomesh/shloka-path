@@ -6,6 +6,8 @@ export const choices = {
   view: ['printed', 'easy', 'meaning'],
   script: Object.keys(scripts) as Script[],
   meanings: Object.keys(languages) as Language[],
+  /** How much is said about a meaning. */
+  depth: ['short', 'full', 'simple'],
   second: ['none', ...(Object.keys(scripts) as Script[])],
   longMarks: ['plain', 'marked'],
   marks: ['on', 'off'],
@@ -16,7 +18,7 @@ export const choices = {
 export type Settings = { -readonly [K in keyof typeof choices]: (typeof choices)[K][number] }
 
 const KEY = 'shloka-path-settings'
-const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
+const defaults: Settings = { view: 'easy', script: 'roman', second: 'none', meanings: 'en', depth: 'full', longMarks: 'plain', marks: 'on', size: 'medium', theme: 'auto' }
 
 /** Keeps the saved values that this version still understands. */
 export function readSettings(saved: string | null): Settings {
@@ -33,11 +35,16 @@ export function readSettings(saved: string | null): Settings {
   return result as Settings
 }
 
+/** The choices this device had saved when the page opened. One that came with an update is not among them. */
+export let remembered: ReadonlySet<string> = new Set()
+
 function load(): Settings {
   try {
-    return readSettings(localStorage.getItem(KEY))
+    const saved = localStorage.getItem(KEY)
+    remembered = new Set(Object.keys((JSON.parse(saved ?? '{}') as object | null) ?? {}))
+    return readSettings(saved)
   } catch {
-    return { ...defaults } // Storage is blocked.
+    return { ...defaults } // Storage is blocked, or what it holds is damaged.
   }
 }
 

@@ -135,3 +135,20 @@ test('works before any verses exist', () => {
   rmSync(at('content/audio'), { recursive: true })
   expect(apply('--labels')).toBe(0)
 })
+
+test('a corrected meaning is written to its file, and a checker\'s file is refused', () => {
+  mkdirSync(at('content/meanings/en'), { recursive: true })
+  const meanings = { verses: { a: { explanation: 'Old' }, b: { explanation: 'Kept' } } }
+  writeFileSync(at('content/meanings/en/t.json'), `${JSON.stringify(meanings, null, 1)}\n`)
+  const fix = answer('sense/t/a', { verdict: 'correct', correction: { explanation: 'New' } })
+  const before = snapshot()
+  write('export.json', { format: 'shloka-path-check', version: 1, by: 'x', decisions: [fix] })
+  expect(apply(at('export.json'))).toBe(1)
+  expect(snapshot()).toEqual(before)
+
+  expect(send(fix)).toBe(0)
+  meanings.verses.a.explanation = 'New'
+  expect(read('content/meanings/en/t.json')).toBe(`${JSON.stringify(meanings, null, 1)}\n`)
+  expect(JSON.parse(read(files[0]!)).verses[0].review.breaks).toBe('unreviewed')
+  expect(output).toContain('Files changed: 2')
+})

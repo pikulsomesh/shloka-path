@@ -36,6 +36,9 @@ vi.mock('../../../app/sync/firebase', () =>
   Object.fromEntries(['watchUser', 'signIn', 'leave', 'confirmUser', 'deleteSignIn', 'openCloud'].map((name) =>
     [name, (...args: unknown[]) => now.firebase[name]!(...args)])))
 
+const carried = vi.hoisted(() => ({ now: async () => {} }))
+vi.mock('../../../app/carry/carry', () => ({ carryNow: () => carried.now() }))
+
 const KEY = 'shloka-path-sync'
 let saved: Map<string, string>
 let firebase: FakeFirebase
@@ -147,6 +150,15 @@ it('sends a deletion before signing out when there is a connection', async () =>
   expect([tab.state, firebase.cloud('A').ids()]).toEqual(['ready', []])
 })
 
+it('sends the last place before signing out', async () => {
+  start(event('a'))
+  const tab = await signedIn()
+  carried.now = async () => browser.change(() => browser.add(event('last place', START + DAY)))
+  await tab.signOut()
+  carried.now = async () => {}
+  expect(firebase.cloud('A').ids()).toEqual(['a', 'last place'])
+})
+
 it.each(['records', 'sign-in'])('finishes deleting an account after the %s could not be deleted', async (part) => {
   start(event('a'))
   const tab = await signedIn()
@@ -196,4 +208,33 @@ it('sends practice from while the first sync was running', async () => {
   cloud.interrupt = () => browser.change(() => browser.add(event('during', START + DAY)))
   await signedIn()
   expect(cloud.ids()).toEqual(['a', 'during'])
+})
+
+it('asks for a second tap when the browser blocks the window that follows loading', async () => {
+  start()
+  vi.resetModules()
+  const { syncing } = await import('../../../app/sync/sync.svelte')
+  const signIn = firebase.api.signIn
+  let blocked = true
+  firebase.api.signIn = async () => {
+    if (blocked) throw Object.assign(new Error(), { code: 'auth/popup-blocked' })
+    return signIn()
+  }
+  void syncing.connect()
+  await wait()
+  expect(syncing.state).toBe('ready')
+  expect(syncing.message).toContain('once more')
+  blocked = false
+  void syncing.connect()
+  await wait()
+  expect(syncing.state).toBe('on')
+  expect(syncing.signedIn).toBe(true)
+})
+
+it('shows someone as signed in while it is still finding out', async () => {
+  await signedIn()
+  vi.resetModules()
+  const { syncing } = await import('../../../app/sync/sync.svelte')
+  expect(syncing.state).toBe('off')
+  expect(syncing.signedIn).toBe(true)
 })

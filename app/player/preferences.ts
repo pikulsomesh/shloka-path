@@ -1,3 +1,4 @@
+import { noteChange } from '../lib/local'
 import type { PlayList } from './lists'
 import type { PlayerOptions } from './player.svelte'
 import type { PauseMode } from './sound'
@@ -31,7 +32,7 @@ export const pauses: { value: PauseMode; label: string }[] = [
   { value: 'shloka', label: 'After each verse' },
 ]
 
-const KEY = 'shloka-path.player'
+export const KEY = 'shloka-path.player'
 export const plain: PlayerOptions = { speed: 1, repeats: 1, pause: 'none', loop: false }
 const defaults: Omit<Preferences, 'meanings'> = { kind: 'whole', text: '', from: '', to: '', places: {}, list: '', lists: [], lesson: plain, ...plain }
 
@@ -44,7 +45,7 @@ export const sleepTimes = [0, 15, 30, 45, 60]
 const oneOf = <T>(allowed: readonly T[], value: unknown, fallback: T): T =>
   allowed.includes(value as T) ? (value as T) : fallback
 
-const placesIn = (value: unknown): Record<string, string> =>
+export const placesIn = (value: unknown): Record<string, string> =>
   value && typeof value === 'object'
     ? Object.fromEntries(Object.entries(value).filter((entry): entry is [string, string] => typeof entry[1] === 'string'))
     : {}
@@ -61,7 +62,7 @@ function optionsIn(value: unknown): PlayerOptions {
   }
 }
 
-const listsIn = (value: unknown): PlayList[] =>
+export const listsIn = (value: unknown): PlayList[] =>
   (Array.isArray(value) ? value : []).flatMap((list) => {
     if (!isObject(list) || typeof list.id !== 'string' || typeof list.name !== 'string' || !Array.isArray(list.parts)) return []
     const parts = list.parts.flatMap((part) =>
@@ -95,6 +96,7 @@ export function loadPreferences(storage?: Pick<Storage, 'getItem'>): Preferences
 export function savePreferences(preferences: Preferences): void {
   try {
     localStorage.setItem(KEY, JSON.stringify(preferences))
+    noteChange()
   } catch {
     // The choices still work until the page is closed.
   }

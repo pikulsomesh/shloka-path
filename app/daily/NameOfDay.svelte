@@ -15,7 +15,7 @@
   <h2 id="name-of-day">Name of the day</h2>
   <p class="sanskrit" lang={scripts[settings.script].lang}>{show(name.roman)}</p>
   <p class="meaning"><Meaning source={nameSource(name)} english={name.meaning} /></p>
-  <TranslationNote />
+  <TranslationNote of={[[nameSource(name), name.meaning]]} />
   <p class="source">
     {#if !name.meaningSource?.startsWith('editorial')}
       Meaning by R. A. Sastry, 1927

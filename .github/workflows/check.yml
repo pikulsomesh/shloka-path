@@ -45,6 +45,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # The chanting, as on the live site. The tests play it.
+      - run: node tools/audio/fetch.mjs
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:browser -- --project ${{ matrix.device }}
       - uses: actions/upload-artifact@v7

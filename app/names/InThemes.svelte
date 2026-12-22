@@ -5,10 +5,12 @@
 
   /** In the word panel and on a name's page: where else this name leads. */
   let { name }: { name: Name } = $props()
-  const elsewhere = $derived(names.filter(({ n, roman }) => n !== name.n && roman === name.roman))
+  /** Other texts have names too, but only the thousand names of Viṣṇu are grouped here. */
+  const ours = $derived(names[name.n - 1] === name)
+  const elsewhere = $derived(ours ? names.filter(({ n, roman }) => n !== name.n && roman === name.roman) : [])
 
   let themes = $state.raw<Theme[]>([])
-  const own = $derived(themes.filter((theme) => numbersIn(theme).includes(name.n)))
+  const own = $derived(themes.filter((theme) => ours && numbersIn(theme).includes(name.n)))
   loadThemes().then((file) => (themes = file.themes), () => {}) // An extra, so a name without it is still complete.
 </script>
 

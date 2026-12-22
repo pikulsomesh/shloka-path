@@ -33,7 +33,7 @@
   <p>Nothing here yet. Tap the heart beside a verse. To write a note, open a verse by its number, or tap a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
 {:else}
-  <p class="quiet">Kept only on this device. To move them, export your progress in <a href="#/settings">Settings</a> and import the file on the other device.</p>
+  <p class="quiet">Favourites follow you to your other devices if you turn on sync in <a href="#/settings">Settings</a>. Notes are private and stay only on this device. To move notes, export your progress and import the file on the other device.</p>
   <ul>
     {#each listed as id (id)}
       {const subject = $derived(findSubject(id))}
@@ -43,7 +43,7 @@
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
-          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p><TranslationNote />{/if}
+          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p><TranslationNote of={[[nameSource(subject.name.about), subject.name.about.meaning]]} />{/if}
           <KeepButtons {id} what={subject.name ? 'name' : 'verse'} />
         {:else}
           <p>This verse is no longer in the app.</p>

@@ -17,8 +17,22 @@ export async function prepareOffline(report: (state: OfflineState) => void): Pro
   report((await everythingSaved()) ? 'ready' : 'failed')
 }
 
-/** Asks the service worker whether all files are there. It first saves any that have gone missing. */
+/** A release's page is saved last, so where there is one, its other files are there too. */
+async function releaseSaved(): Promise<boolean> {
+  if (!navigator.serviceWorker?.controller) return false
+  const names = await caches.keys().catch(() => [])
+  for (const name of names.filter((name) => name.startsWith('shloka-path-app-'))) {
+    if (await (await caches.open(name)).match(`${import.meta.env.BASE_URL}index.html`)) return true
+  }
+  return false
+}
+
+/**
+ * Whether the app is saved, putting back what the browser has lost. The page looks for itself and only then wakes the
+ * service worker: in Chrome, a message to a worker that is about to be replaced can leave the next visit hanging.
+ */
 export async function everythingSaved(): Promise<boolean> {
+  if (await releaseSaved()) return true
   const registration = await navigator.serviceWorker?.getRegistration().catch(() => undefined)
   const worker = registration?.active
   if (!worker) return false

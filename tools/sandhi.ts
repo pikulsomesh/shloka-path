@@ -116,6 +116,7 @@ export function join(first: string, second: string, word = first): Join {
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
     if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
   }
+  if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
   // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
   if (first.endsWith('śrīman') && isVowel(next)) return make('nn', next, `n after a short vowel doubles before ${next}`)
@@ -126,7 +127,7 @@ export function join(first: string, second: string, word = first): Join {
   if (last === 'n' && (next === 'c' || next === 'ch')) return make('ṃś', next, `n before ${next} becomes ṃś`)
   // Not in compounds such as an + ādi, where the first part is no word of its own.
   if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
-  if (last === 'n' && next === 't') throw new Error(`No rule for ${first} + ${second}`)
+  if (last === 'n' && (next === 't' || next === 'th')) return make('ṃs', next, `n before ${next} becomes ṃs`)
   return same
 }
 
