@@ -1805,7 +1805,7 @@
               "at": [
                 4
               ],
-              "meaning": "in hundreds of millions of ages",
+              "meaning": "in hundreds of tens of millions of ages",
               "confidence": "high"
             },
             {
@@ -1903,7 +1903,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "get no success from it, not even in hundreds of millions of ages. By the four wheels of Śiva and the five wheels of Śakti,",
+      "meaning": "get no success from it, not even in hundreds of tens of millions of ages. By the four wheels of Śiva and the five wheels of Śakti,",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -3349,8 +3349,8 @@
           ]
         },
         {
-          "printed": "vidyānyopāsakāneva nindatyāraṇikī śrutiḥ",
-          "easy": "vidyānyo-pāsakā-neva nindatyā-raṇikī śrutiḥ",
+          "printed": "vidyānyopāsakāneva nindatyāruṇikī śrutiḥ",
+          "easy": "vidyānyo-pāsakā-neva nindatyā-ruṇikī śrutiḥ",
           "words": [
             {
               "form": "vidyānyopāsakān",
@@ -3393,16 +3393,17 @@
               "confidence": "high"
             },
             {
-              "form": "āraṇikī",
+              "form": "āruṇikī",
               "parts": [
-                "āraṇikī"
+                "āruṇikī"
               ],
               "at": [
                 1
               ],
               "join": "i + ā becomes yā",
-              "meaning": "of the forest book",
-              "confidence": "high"
+              "meaning": "of the Āruṇa section",
+              "confidence": "medium",
+              "note": "Our correction. The words quoted in the next verses belong to the Āruṇa section of the Taittirīya Āraṇyaka, a forest book of the Veda."
             },
             {
               "form": "śrutiḥ",
@@ -3415,6 +3416,13 @@
               "meaning": "scripture",
               "confidence": "high"
             }
+          ],
+          "variants": [
+            {
+              "reading": "vidyānyopāsakāneva nindatyāraṇikī śrutiḥ",
+              "source": "The saved copy",
+              "note": "Taken as a misprint. \"Of the forest book\" would be āraṇyakī."
+            }
           ]
         }
       ],
@@ -3422,7 +3430,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "so scripture speaks of those who worship ignorance. And the scripture of the forest book finds fault with those who worship some other knowledge.",
+      "meaning": "so scripture speaks of those who worship ignorance. And the scripture of the Āruṇa section finds fault with those who worship some other knowledge.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -4839,8 +4847,8 @@
       "metre": "anushtubh",
       "lines": [
         {
-          "printed": "tasya puṇyamahaṃ vakṣye śṛṇutvaṃ kumbhasambhava",
-          "easy": "tasya puṇya-mahaṃ vakṣye śṛṇutvaṃ kumbha-sambhava",
+          "printed": "tasya puṇyamahaṃ vakṣye śṛṇu tvaṃ kumbhasambhava",
+          "easy": "tasya puṇya-mahaṃ vakṣye śṛṇu tvaṃ kumbha-sambhava",
           "words": [
             {
               "form": "tasya",
@@ -4888,17 +4896,27 @@
               "confidence": "high"
             },
             {
-              "form": "śṛṇutvam",
+              "form": "śṛṇu",
               "parts": [
-                "śṛṇu",
-                "tvam"
+                "śṛṇu"
               ],
               "at": [
                 3
               ],
-              "meaning": "listen, you",
+              "meaning": "listen",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "you",
               "confidence": "medium",
-              "note": "The saved copy prints śṛṇu sva, which we take as a misprint for śṛṇu tvam."
+              "note": "The saved copy prints śṛṇu sva, which we take as a misprint for śṛṇu tvam. It could also stand for śṛṇuṣva, \"listen\"."
             },
             {
               "form": "kumbhasambhava",
@@ -4907,7 +4925,7 @@
                 "sambhava"
               ],
               "at": [
-                4
+                5
               ],
               "join": "m before k becomes ṃ",
               "meaning": "O jar-born one",
@@ -6867,24 +6885,35 @@
       "metre": "anushtubh",
       "lines": [
         {
-          "printed": "saśīkarāṇuratraikanāmno mahimavāridheḥ",
-          "easy": "saśīka-rāṇu-ratrai-kanāmno mahima-vāridheḥ",
+          "printed": "sa śīkarāṇuratraikanāmno mahimavāridheḥ",
+          "easy": "sa śīka-rāṇu-ratrai-kanāmno mahima-vāridheḥ",
           "words": [
             {
-              "form": "saśīkarāṇuḥ",
+              "form": "saḥ",
               "parts": [
-                "saśīkara",
-                "aṇuḥ"
+                "saḥ"
               ],
               "at": [
                 0
               ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "śīkarāṇuḥ",
+              "parts": [
+                "śīkara",
+                "aṇuḥ"
+              ],
+              "at": [
+                1
+              ],
               "inside": [
                 "a + a becomes ā"
               ],
-              "meaning": "a drop with its spray",
-              "confidence": "medium",
-              "note": "We take the word to mean a tiny drop of spray."
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "a tiny drop of spray",
+              "confidence": "high"
             },
             {
               "form": "atra",
@@ -6892,7 +6921,7 @@
                 "atra"
               ],
               "at": [
-                0
+                1
               ],
               "join": "ḥ before a becomes r",
               "meaning": "here",
@@ -6905,7 +6934,7 @@
                 "nāmnaḥ"
               ],
               "at": [
-                0
+                1
               ],
               "join": "a + e becomes ai",
               "meaning": "of a single name",
@@ -6918,7 +6947,7 @@
                 "vāridheḥ"
               ],
               "at": [
-                1
+                2
               ],
               "join": "aḥ before m becomes o",
               "meaning": "of the ocean of greatness",
@@ -7489,7 +7518,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "then what of this one, which Kāmeśa and Kāmeśī themselves have made? Think of that. By merely reciting once these hundred names, three times over,",
+      "meaning": "then what of this one, which Kāmeśa and Kāmeśī themselves have made? Think of that. By merely reciting these three hundred names once,",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -7547,7 +7576,7 @@
               "join": "ḥ before n becomes r",
               "meaning": "what is lacking",
               "confidence": "medium",
-              "note": "The saved copy is not clear here, and the word does not fit the sentence well."
+              "note": "The saved copy has this word, but it does not fit the sentence, and the meaning above leaves it out. It may be a mistake for nūnam, \"surely\"."
             },
             {
               "form": "anyānapekṣiṇī",
@@ -7680,7 +7709,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "the mind becomes complete, lacking nothing and looking for nothing else. Beyond this, jar-born one, there is nothing more to know and nothing more to repeat.",
+      "meaning": "the mind becomes complete and looks for nothing else. Beyond this, jar-born one, there is nothing more to know and nothing more to repeat.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {
@@ -7851,7 +7880,7 @@
         "breaks": "unreviewed",
         "audio": "unreviewed"
       },
-      "meaning": "Whatever is hardest to do, one should repeat this for its sake. Each time one gains its fruit, and afterwards one should look at what is to be done.",
+      "meaning": "Whatever task most needs to be done, one should repeat this for its sake. Each time one gains its fruit, and afterwards one should look at what is to be done.",
       "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
     },
     {

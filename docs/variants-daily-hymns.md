@@ -57,16 +57,22 @@ All six are typed from Sanskrit Wikisource, whose text is under CC BY-SA 4.0. Ea
 | Tāṇḍava 13 | vimuktalolalocano lalāmabhālalagnakaḥ | vimuktalolalocanālalāmabhālalagnakaṃ (418608) |
 | Tāṇḍava 17 | sadaiva sumukhīṃ; pūjanaparaṃ | prasādasamaye (418608); pūjanamidaṃ (Bṛhatstotraratnākara) |
 | Soundarya 11 | catuścatvāriṃśat, "forty-four" | trayaścatvāriṃśat, "forty-three", in other traditions |
+| Soundarya 84 | pādyaṃ (commentary, and Śaṅkara's collected hymns, page 160) | padyaṃ (verse text of 417794, a misprint) |
 | Triśatī 23 | hālāmadālasā (commentary) | hālāmadollasā (printed verse) |
 | Triśatī 38 | hrīṃkārādyā (commentary, badly printed) | hrīṃkārī (printed verse) |
 | Triśatī 46 | sakaleṣṭadā (commentary) | sakaleśvarī (printed verse) |
 | Triśatī 54 | labdhaharṣābhipūritā (commentary) | labdhaharṣābhipūjitā (printed verse) |
+| Triśatī, closing 21 | nindatyāruṇikī, "of the Āruṇa section", our correction | nindatyāraṇikī (saved copy, page 307) |
 | Triśatī, closing 22 | aśrutāsaḥ śrutāsaśca | aśrutā saśrutāsaśca (printed page, damaged) |
+| Triśatī, closing 30 | śṛṇu tvaṃ, our correction | śṛṇu sva (saved copy, page 308) |
+| Triśatī, closing 43 | sa śīkarāṇur, two words | saśīkarāṇur (saved copy, page 310, without a space) |
+| Triśatī, closing 47 | nyūnam, as in the saved copy, though it does not fit the sentence | nūnam, "surely", would fit. This is a guess, and we have not found it in a copy |
 
 The Śiva Sahasranāma of the *Bṛhatstotraratnākara* has other names in many places. These change the sense most:
 
 | Verse | In the app (Mahābhārata) | Bṛhatstotraratnākara |
 |---|---|---|
+| 7 | sarvasya, "of him who is all" | śarvasya, "of Śarva" |
 | 31 | bhānuḥ, "the shining" | bhīmaḥ, "the fearful" |
 | 36 | prasādo hayagardabhiḥ | prasādo nīlalohitaḥ |
 | 38 | atriratryā namaskartā | ādiranto layaḥ kartā |
@@ -76,6 +82,7 @@ The Śiva Sahasranāma of the *Bṛhatstotraratnākara* has other names in many 
 | 116 | praveśinām | praveśakaḥ |
 | 153 | bhaktānāṃ paramā gatiḥ | bhaktānugrahakārakaḥ |
 | 169 | evamanye vikurvanti | evamanye na kurvanti |
+| 178 | samādhiṣṭhāya, "who dwelt in stillness" | manuriṣṭāya, "Manu … whom he loved" |
 
 ## Misprints corrected in the Śiva Sahasranāma
 
