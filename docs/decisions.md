@@ -339,3 +339,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | The list of clips is split when the app is built. The times of the words and the file sizes are fetched when they are needed | The first visit stays small however much is chanted |
 | 2026-12-22 | Chanting can be saved for offline use one book at a time | All of it may soon be 160 MB |
 | 2026-12-22 | No chanting is recorded for texts recited with Vedic tones, and each of these books says so | In a trial of three lines of the Puruṣa Sūkta the voice passed the listening check without the marks, but with them it changed the words in two |
+| 2026-12-22 | 29 popular hymns to Viṣṇu, Kṛṣṇa and Rāma are taken from Sanskrit Wikisource only. Slips are corrected where a second print, the metre or the grammar settles them, and each is listed in docs/variants-vishnu-hymns.md. A hymn without a free copy is left out | A copy with unclear rights, or a text typed from memory, cannot be checked by a reader |
