@@ -10,6 +10,7 @@
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
   import Elsewhere from '../reader/Elsewhere.svelte'
+  import PageChoice from '../reader/PageChoice.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import SecondLine from '../reader/SecondLine.svelte'
@@ -162,6 +163,7 @@
     </div>
     <Elsewhere key={PLACE} there={savedPlace} here={verseOnScreen} />
     <div id="display" hidden={!displayOpen}>
+      <PageChoice />
       <Choice
         label="View"
         options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]}
