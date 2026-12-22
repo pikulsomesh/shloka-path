@@ -181,9 +181,9 @@ Whole verses that one copy has and the app leaves out: a verse on worship at the
 | Śivāparādha Kṣamāpaṇa Stotram 9 | niḥsaṅgaśuddhaḥ | high | The printed copy joins this word to the next, śuddhatriguṇavirahito. We add the ḥ that the grammar wants. |
 | Śivāparādha Kṣamāpaṇa Stotram 9 | unmanyāvasthayā | medium | It can also be two words, unmanyā avasthayā, with the same sense. |
 | Śivāparādha Kṣamāpaṇa Stotram 10 | praṇavamayamarutkumbhite | medium | Other copies have kumbhake, "in the holding of the breath". |
-| Nirvāṇa Ṣaṭkam 6 | asaṅgatam | medium | The wording of this line differs from copy to copy. With "not" before it, asaṅgatam is hard to explain, and our meaning gives the general sense. The printed copy has āsāṅgataṃ, a slip. |
+| Nirvāṇa Ṣaṭkam 6 | asaṅgatam | medium | The wording of this line differs from copy to copy. Word for word it says "and not unattached", which does not suit the verse, so our meaning gives the general sense. The printed copy has āsāṅgataṃ, a slip. |
 | Dāridrya Dahana Śiva Stotram 3 | guṇanāmasunṛtyakāya | medium | The compound can be read in more than one way. We take "who dances while his qualities and names are sung". |
-| Dāridrya Dahana Śiva Stotram 5 | bhuvanatrayamaṇḍitāya | medium | Word for word "adorned with the three worlds". |
+| Dāridrya Dahana Śiva Stotram 5 | bhuvanatrayamaṇḍitāya | medium | It can also be taken as "the adornment of the three worlds". |
 | Dāridrya Dahana Śiva Stotram 5 | ānandabhūmivaradāya | medium | It can also mean "who gives the gift of the ground of joy". |
 | Umā Maheśvara Stotram 5 | prapañcasṛṣṭisthitisaṃhṛtābhyām | medium | Strictly saṃhṛta means "drawn in". The sense wanted is "who draw in". |
 | Umā Maheśvara Stotram 8 | smṛtisambhṛtābhyām | medium | Smṛti is memory, and also the sacred tradition of law and story. |
