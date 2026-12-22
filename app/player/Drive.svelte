@@ -9,13 +9,15 @@
   const session = playerSession()
   const { player } = session
 
-  const choices = $derived(session.preferences)
+  const choices = $derived(session.how)
   const from = $derived(session.place > 0 ? session.playable[session.place]?.verse : undefined)
   const how = $derived(
     [
       `${choices.speed}× speed`,
       choices.repeats === 1 ? 'each once' : `each ${choices.repeats} times`,
-      pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
+      choices.pause === 'ear'
+        ? 'learning by ear'
+        : pauses.find((pause) => pause.value === choices.pause)!.label.toLowerCase().replace('after', 'a pause after'),
       choices.loop ? 'starting again at the end' : '',
     ].filter(Boolean).join(', '),
   )

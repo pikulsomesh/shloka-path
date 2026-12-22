@@ -83,3 +83,6 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-22 | New features join through slots in app/lib/plugin.ts and get no menu entry | Many features are being built at once, and the menu stays at five |
 | 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
 | 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |
+| 2026-12-22 | A list remembers its own speed, repeats and pauses, and lessons keep theirs apart too | Practising slowly should not slow down the next listening |
+| 2026-12-22 | Learning by ear works with whole lines: a line is heard once and said twice, then the lines so far are said together | It follows the traditional way. Halves of a line can come once the timing of each word is known |
+| 2026-12-22 | A new way of pausing starts the current verse again | A verse is one track, and the pauses are part of it |

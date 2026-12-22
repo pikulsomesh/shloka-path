@@ -9,6 +9,7 @@ export interface PlayerVerse {
   number?: number
   /** The text it belongs to. */
   text: { id: string; title: string }
+  sectionId: string
   /** Title of the section it belongs to. */
   section: string
   lines: { printed: string; easy: string }[]

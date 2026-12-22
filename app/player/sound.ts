@@ -3,12 +3,14 @@ import type { Clip, PlayerItem, PlayerLine } from './catalog'
 export const SAMPLE_RATE = 24000
 
 /** Where the learner gets time to repeat aloud. */
-export type PauseMode = 'none' | 'half' | 'shloka'
+export type PauseMode = 'none' | 'half' | 'shloka' | 'ear'
 
 export interface Cue {
   kind: 'line' | 'turn' | 'gap'
-  /** Index in the verse's lines. A turn after the whole shloka has none. */
+  /** Index in the verse's lines. A turn after several lines has none. One line can have several cues. */
   line?: number
+  /** How many times a turn has room for, when it is more than once. */
+  times?: number
   start: number
   end: number
 }
@@ -23,17 +25,31 @@ const SHORTEST_TRACK = 6
 /** Time to repeat something aloud: as long as it took to hear, plus a breath. */
 export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
 
-/** Lays out one verse as a single track, so that the phone never has a silent moment in which to stop the app. */
+/**
+ * Lays out one verse. "ear" is the traditional way of learning: each line is heard once and said twice, and then all the
+ * lines so far are heard and said together.
+ * The verse is a single track, so that the phone never has a silent moment in which to stop the app.
+ */
 export function layOut(lines: { line: number; seconds: number }[], pause: PauseMode): Cue[] {
   const cues: Cue[] = []
   let at = 0
-  const add = (kind: Cue['kind'], seconds: number, line?: number) => {
-    cues.push({ kind, line, start: at, end: at + seconds })
+  const add = (kind: Cue['kind'], seconds: number, line?: number, times?: number) => {
+    cues.push({ kind, line, start: at, end: at + seconds, ...(times && { times }) })
     at += seconds
   }
   lines.forEach(({ line, seconds }, index) => {
     if (index > 0) add('gap', LINE_GAP)
     add('line', seconds, line)
+    if (pause === 'ear') {
+      add('turn', 2 * turnSeconds(seconds), line, 2)
+      if (index === 0) return
+      const began = at
+      for (const earlier of lines.slice(0, index + 1)) {
+        add('gap', LINE_GAP)
+        add('line', earlier.seconds, earlier.line)
+      }
+      add('turn', turnSeconds(at - began))
+    }
     if (pause === 'half') add('turn', turnSeconds(seconds), line)
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
@@ -139,9 +155,11 @@ export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Tra
     pause,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
-  cues.filter((cue) => cue.kind === 'line').forEach((cue, index) => {
-    samples.set(sounds[index]!, Math.round(cue.start * SAMPLE_RATE))
-  })
+  // By line and not by position, because learning by ear plays a line more than once.
+  const soundOf = new Map(item.lines.map(({ line }, index) => [line, sounds[index]!]))
+  for (const cue of cues) {
+    if (cue.kind === 'line') samples.set(soundOf.get(cue.line!)!, Math.round(cue.start * SAMPLE_RATE))
+  }
   return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
 }
 
