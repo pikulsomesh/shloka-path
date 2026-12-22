@@ -1,6 +1,6 @@
 # Chanting clips
 
-There are 1,576 clips of printed lines (125 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama, chapters 12 and 15 of the Bhagavad Gita, the Venkatesha hymns, the daily prayers, chapter 40 of the Padma Purana's last book, and eight short hymns such as the Lingashtakam. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
+There are 3,126 clips of printed lines (242 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama and Trishati, the Shiva Sahasranama, the Soundarya Lahari, chapters 12 and 15 of the Bhagavad Gita, chapter 40 of the Padma Purana's last book, the Venkatesha hymns, the daily prayers and many short hymns. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
 
 ## Where they are
 
@@ -22,7 +22,7 @@ A pass only filters out bad clips. The listening model gets about 4% of letters 
 
 ## Lines that did not pass
 
-The app leaves out these 39 lines until someone listens to them.
+The app leaves out these 73 lines until someone listens to them.
 
 | Clip | Printed | Heard |
 |---|---|---|
@@ -65,6 +65,40 @@ The app leaves out these 39 lines until someone listens to them.
 | `achyutashtakam-7-1` | vidyududdyotavatprasphuradvāsasaṃ prāvṛḍambhodavatprollasadvigraham | vidyududyotavat prasphuradsasaṃ prāvṛḍaṃ bhodhavat prollasad vigraham |
 | `padma-purana-6-40-2-1` | kathayiṣyāmi rājendra bhavataḥ snehabandhanāt | kathayiṣyāmi rājendrabhataḥ snehabandhanāt |
 | `padma-purana-6-40-31-2` | lumpako nāma pāpiṣṭho vastrahīno gatekṣaṇaḥ | lumpako nāma pāpiṣṭho vastrīno gatekṣaṇaḥ |
+| `guru-stotram-14-1` | brahmānandaṃ paramasukhadaṃ kevalaṃ jñānamūrtiṃ | brahmandaṃ paramasukhadaṃ kevalaṃ jñānamūrtim |
+| `hanuman-twelve-names-2-2` | lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā | lakṣmaṇaprāṇadātā ca daśagrīvasya darpaḥ |
+| `karttikeya-stotram-1-1` | yogīśvaro mahāsenaḥ kārtikeyo’gninandanaḥ | yogīśvaro mahāsenaḥ kārtike yoganinandanaḥ |
+| `lalita-trishati-names-32-1` | harṣapradā havirbhoktrī hārdasantamasāpahā | harṣapradā havirbhoktrī hārdasantamasāpaḥ |
+| `lalita-trishati-closing-48-1` | yadyatsādhyatamaṃ kāryaṃ tattadarthamidaṃ japet | yadya yat sādhyatamaṃ kāryaṃ tat tadarthamidaṃ japet |
+| `lalita-trishati-closing-56-1` | yo brūyāttriśatīṃ nāmnāṃ tasyānartho mahānbhavet | yo brūyā triśatīnnāmna tasyānartho mahān bhavet |
+| `shiva-sahasranama-30-2` | aṣṭottarasahasraṃ tu nāmnāṃ śarvasya me śṛṇu | aṣṭottarasahasraṃ tu nāmnāṃ śasya me śṛṇu |
+| `shiva-sahasranama-44-2` | uṣṇīṣī ca suvaktraśca udagro vinatastathā | uṣṇīṣī ca suvaktraścodagro vinatastathā |
+| `shiva-sahasranama-48-2` | siṃhaśārdūlarūpaśca ārdracarmāmbarāvṛtaḥ | siṃhaśārdolarūpaścārdracarmāṃbarāvṛtaḥ |
+| `shiva-sahasranama-52-1` | adharṣaṇo dharṣaṇātmā yajñahā kāmanāśakaḥ | adharṣaṇo dharṣaṇātmā yajñaḥ kāmanāśakaḥ |
+| `shiva-sahasranama-70-1` | pakṣī ca pakṣarūpaśca atidīpto viśāṃpatiḥ | pakṣī ca pakṣarūpaścātidīpto viśāṃpatiḥ |
+| `shiva-sahasranama-82-2` | agnijvālo mahājvālo atidhūmro huto haviḥ | agnijvālo mahājvālotidhūmro huto haviḥ |
+| `shiva-sahasranama-85-1` | kṛṣṇavarṇaḥ suvarṇaśca indriyaṃ sarvadehinām | kṛṣṇavarṇaḥ suvarṇaścendriyaṃ sarvadehinām |
+| `shiva-sahasranama-87-1` | mahānāso mahākamburmahāgrīvaḥ śmaśānabhāk | mahānāso mahākamburmāgrīvaśmaśānabhāk |
+| `shiva-sahasranama-90-1` | snehano’snehanaścaiva ajitaśca mahāmuniḥ | snehano snehanaścaivajitaśca mahāmuniḥ |
+| `shiva-sahasranama-92-2` | amoghārthaḥ prasādaśca abhigamyaḥ sudarśanaḥ | amoghārthaḥ prasādaścābhigamyaḥ sudarśanaḥ |
+| `shiva-sahasranama-93-2` | nābhirnandikaro bhāvaḥ puṣkarasthapatiḥ sthiraḥ | nābhirnandikaro bhāvaḥ puṣkara sathapatiḥ sthiraḥ |
+| `shiva-sahasranama-118-1` | mahāketurmahādhāturnaikasānucaraścalaḥ | mahāketurmādhāturnaikasāānucaraścalaḥ |
+| `shiva-sahasranama-119-2` | saṃyogo vardhano vṛddho ativṛddho guṇādhikaḥ | saṃyogo vardhano vṛddhotivṛddho guṇādhikaḥ |
+| `shiva-sahasranama-136-1` | ūrdhvagātmā paśupatirvātaraṃhā manojavaḥ | ūrdhvagātmā paśupatirvātarmā manojavaḥ |
+| `shiva-sahasranama-137-1` | karṇikāramahāsragvī nīlamauliḥ pinākadhṛt | karṇikāra mahahāsragvī nīlamauliḥ pinā kadhṛt |
+| `shiva-sahasranama-154-3` | stotavyamarcyaṃ vandyaṃ ca kaḥ stoṣyati jagatpatim | stotavyamarcyaṃ vandyaṃ ca ktoṣyati jagatpatiṃ |
+| `shiva-sahasranama-163-2` | stuvantaḥ stūyamānāśca tuṣyanti ca ramanti ca | stuvanttūyamānāśca tuṣyanti ca ramanti ca |
+| `shiva-tandava-7-1` | karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake | karāla bālapaṭṭikā dhagad dhagad dhagajajvalad dhanañjayā hutīkṛtapracaṇḍa pañcasāyake |
+| `soundarya-lahari-12-3` | yadālokautsukyādamaralalanā yānti manasā | yadā lokautsukyādamaralanā yānti manasā |
+| `soundarya-lahari-13-4` | haṭhāttruṭyatkāñcyo vigalitadukūlā yuvatayaḥ | haṭhātṛṭyat kāñcyo vigalitadukūlāyuvatayaḥ |
+| `soundarya-lahari-28-3` | karālaṃ yatkṣvelaṃ kabalitavataḥ kālakalanā | karālaṃ yacchvelaṃ kabalitavataḥ kālakalanā |
+| `soundarya-lahari-31-2` | sthitastattatsiddhiprasavaparatantraiḥ paśupatiḥ | sthitastat tat siddhi prasavapatantraiḥ paśupatiḥ |
+| `soundarya-lahari-52-4` | tavākarṇākṛṣṭasmaraśaravilāsaṃ kalayataḥ | tavākarṇākṛṣṭa samaraśaravilāsaṃ kalayataḥ |
+| `soundarya-lahari-57-3` | anenāyaṃ dhanyo bhavati na ca te hāniriyatā | anenāyaṃ dhanyo bhavati naca tehāāniryatā |
+| `soundarya-lahari-60-2` | pibantyāḥ śarvāṇi śravaṇaculukābhyāmaviralam | pibantyāḥ śāṇi śravaṇaculukābhyāmaviralam |
+| `soundarya-lahari-82-1` | karīndrāṇāṃ śuṇḍānkanakakadalīkāṇḍapaṭalīm | karīndrāṇāṃ śuṇḍān kanakadalī kāṇḍapaṭalīṃ |
+| `soundarya-lahari-91-3` | atasteṣāṃ śikṣāṃ subhagamaṇimañjīraraṇitacchalādācakṣāṇaṃ caraṇakamalaṃ cārucarite | atasteṣāṃ śikṣāṃ subhagamaṇimañjīraṇitacchalādācakṣāṇaṃ caraṇakamalaṃ cārucarite |
+| `surya-ashtakam-11-1` | strītailamadhumāṃsāni yastyajettu raverdine | sa trītailamadhumāṃsāni yastyajetturaverdine |
 
 These 6 single words are left out too.
 
