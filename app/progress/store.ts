@@ -6,6 +6,7 @@ import {
   type JapaEvent,
   type KeepEvent,
   type LettersEvent,
+  type PartEvent,
   type ProgressEvent,
   type ReadingEvent,
   type ReviewEvent,
@@ -14,12 +15,22 @@ import {
   type Setting,
   type SettingValue,
   type StepEvent,
+  type VowEndEvent,
+  type VowEvent,
 } from './format'
 
 type Filled = 'id' | 'at' | 'day' | 'restored'
 
 /** What the rest of the app records. The store fills in the id, the time and the day. */
-export type NewEvent = Omit<StepEvent, Filled> | Omit<ReviewEvent, Filled> | Omit<ReadingEvent, Filled> | Omit<JapaEvent, Filled> | Omit<LettersEvent, Filled>
+export type NewEvent =
+  | Omit<StepEvent, Filled>
+  | Omit<ReviewEvent, Filled>
+  | Omit<ReadingEvent, Filled>
+  | Omit<JapaEvent, Filled>
+  | Omit<LettersEvent, Filled>
+  | Omit<VowEvent, Filled>
+  | Omit<PartEvent, Filled>
+  | Omit<VowEndEvent, Filled>
 
 export interface ProgressStore {
   read(): Promise<SavedProgress>

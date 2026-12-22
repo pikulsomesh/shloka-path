@@ -86,7 +86,32 @@ export interface LettersEvent extends EventBase {
   missed: string[]
 }
 
-export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent
+/** A promise to read a text. Only the newest one is being kept, whichever device it was made on. */
+export interface VowEvent extends EventBase {
+  kind: 'vow'
+  text: string
+  /** Once through in this many parts, one a day, or this many readings of the whole text. */
+  way: 'parts' | 'readings'
+  count: number
+  /** Why, in the learner's own words. */
+  intention?: string
+}
+
+/** One part of a vow that has been read. */
+export interface PartEvent extends EventBase {
+  kind: 'part'
+  vow: string
+  /** The last verse of the part. The verse is saved, not a number, so that the same part read on two devices counts once. */
+  to: string
+}
+
+/** The learner stopped a vow before its end. */
+export interface VowEndEvent extends EventBase {
+  kind: 'vow-end'
+  vow: string
+}
+
+export type ProgressEvent = StepEvent | ReviewEvent | ReadingEvent | JapaEvent | LettersEvent | VowEvent | PartEvent | VowEndEvent
 
 /** An event written by a newer version of the app. It is kept and passed on, but not used. */
 export interface UnknownEvent extends EventBase {
@@ -151,6 +176,17 @@ function isSavedEvent(event: unknown): event is SavedEvent {
       return isText(event.item) && typeof event.beads === 'number' && Number.isInteger(event.beads) && event.beads > 0
     case 'letters':
       return isText(event.script) && (event.lesson === undefined || isText(event.lesson)) && isTexts(event.right) && isTexts(event.missed)
+    case 'vow':
+      return (
+        isText(event.text) &&
+        (event.way === 'parts' || event.way === 'readings') &&
+        typeof event.count === 'number' && Number.isInteger(event.count) && event.count > 0 &&
+        (event.intention === undefined || isText(event.intention))
+      )
+    case 'part':
+      return isText(event.vow) && isText(event.to)
+    case 'vow-end':
+      return isText(event.vow)
     default:
       return true
   }
@@ -224,5 +260,8 @@ export function importProgress(current: SavedProgress, file: SavedProgress): Sav
 }
 
 export function isKnown(event: SavedEvent): event is ProgressEvent {
-  return ['step', 'review', 'reading', 'japa', 'letters'].includes(event.kind)
+  return ['step', 'review', 'reading', 'japa', 'letters', 'vow', 'part', 'vow-end'].includes(event.kind)
 }
+
+/** Whether an event is practice, and not only a plan. */
+export const isPractice = (event: SavedEvent): boolean => isKnown(event) && event.kind !== 'vow' && event.kind !== 'vow-end'

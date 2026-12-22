@@ -15,8 +15,12 @@ async function finishVerse(page: Page, hardWord?: string) {
   await expect(page.getByRole('button', { name: /Whole lines/ })).toHaveAttribute('aria-current', 'step')
   await rate(page, 'Easy')
   await expect(page.getByRole('button', { name: /From memory/ })).toHaveAttribute('aria-current', 'step')
-  await expect(page.getByTestId('verse')).toBeHidden()
-  await page.getByRole('button', { name: 'Show the verse' }).click()
+  await page.getByRole('button', { name: 'Hide some words' }).click()
+  while (await page.getByRole('button', { name: 'Hide more words' }).isVisible()) {
+    await page.getByRole('button', { name: 'Hide more words' }).click()
+  }
+  await expect(page.getByText('Every word is hidden.')).toBeVisible()
+  await page.getByRole('button', { name: 'I have said it' }).click()
   await rate(page, 'Easy')
   await expect(page.getByText('You have finished this verse.')).toBeVisible()
 }

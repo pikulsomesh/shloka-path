@@ -38,6 +38,7 @@ const pages = [
   'names/commentaries',
   'offering',
   'offering/say',
+  'vow',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
