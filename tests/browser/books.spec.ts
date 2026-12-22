@@ -22,3 +22,12 @@ test('a chapter that is not there says so', async ({ page }) => {
   await page.goto('#/book/padma-purana/6/9999')
   await expect(page.getByText('This chapter is not in the book.')).toBeVisible()
 })
+
+test('a book names its language and marks the verses in another one', async ({ page }) => {
+  await page.goto('#/book/ramcharitmanas/bala/1-10')
+  await expect(page.getByText('This is in Awadhi, except the verses marked “in Sanskrit”.')).toBeVisible()
+  await expect(page.getByText('Shloka, in Sanskrit').first()).toBeVisible()
+  await page.goto('#/book/hanuman-chalisa')
+  await page.getByRole('link', { name: 'Start reading' }).click()
+  await expect(page.getByText('This is in Awadhi.', { exact: true })).toBeVisible()
+})

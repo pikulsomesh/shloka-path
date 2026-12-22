@@ -83,7 +83,7 @@
 {:else if !blocks || !here}
   <p role="status">Loading the chapter</p>
 {:else}
-  {#if bookLanguage !== 'sa'}<p class="note">This is in {languageNames[bookLanguage]}, not Sanskrit.{#if blocks.some(({ language }) => language === 'sa')}{' '}The verses marked “in Sanskrit” are the exception.{/if}</p>{/if}
+  {#if bookLanguage !== 'sa'}<p class="note">This is in {languageNames[bookLanguage]}{#if blocks.some(({ language }) => language === 'sa')}, except the verses marked “in Sanskrit”{/if}.</p>{/if}
   {#if here.entry.title}<p class="title" lang="sa">{here.entry.title}</p>{/if}
   {#if here.entry.detailed}<p><a href="#/read/{here.entry.detailed}-1">Read this chapter with word breaks and meanings</a></p>{/if}
   {#if here.entry.note}<p class="note">{here.entry.note}</p>{/if}
