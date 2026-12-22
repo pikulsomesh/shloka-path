@@ -3,7 +3,7 @@
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
-  import { placeIn } from './place'
+  import { chapterName, placeIn } from './place'
   import type { BookIndex } from './types'
 
   let { book, opened }: { book: BookEntry; opened?: string } = $props()
@@ -54,7 +54,7 @@
 {:else}
   <p class="start">
     {#if last}
-      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {last.division.title} {last.chapter.id}</a>
+      <a class="filled" href="#/book/{book.id}/{place!.join('/')}">Continue: {chapterName(last.division.title, last.chapter.id)}</a>
     {:else if first}
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}

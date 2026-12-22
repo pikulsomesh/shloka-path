@@ -23,3 +23,6 @@ export function keepPlaceIn(book: string, place: string): void {
     // Storage is blocked, so the place lasts only as long as the address.
   }
 }
+
+/** "Bāla Kāṇḍa 5", but "Book 10, chapter 5" where the part is itself only a number. */
+export const chapterName = (part: string, chapter: string): string => (/\d$/.test(part) ? `${part}, chapter ${chapter}` : `${part} ${chapter}`)

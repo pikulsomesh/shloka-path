@@ -8,7 +8,7 @@
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
-  import { keepPlaceIn } from './place'
+  import { chapterName, keepPlaceIn } from './place'
   import type { BookIndex, PackedChapter } from './types'
   import { writeLine } from './write'
 
@@ -64,13 +64,13 @@
 
 {#snippet turn()}
   <nav aria-label="Chapters">
-    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`}</a>{:else}<span></span>{/if}
-    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : `${part.title} ${entry.id}`} →</a>{:else}<span></span>{/if}
+    {#if every[at - 1]}{const { part, entry } = $derived(every[at - 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">← {part.id === division ? `Chapter ${entry.id}` : chapterName(part.title, entry.id)}</a>{:else}<span></span>{/if}
+    {#if every[at + 1]}{const { part, entry } = $derived(every[at + 1]!)}<a href="#/book/{book.id}/{part.id}/{entry.id}">{part.id === division ? `Chapter ${entry.id}` : chapterName(part.title, entry.id)} →</a>{:else}<span></span>{/if}
   </nav>
 {/snippet}
 
 <p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
-<h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
+<h1>{here ? chapterName(here.part.title, here.entry.id) : book.title}</h1>
 
 {#if problem === 'missing'}
   <p>This chapter is not in the book. <a href="#/book/{book.id}">See all chapters</a>.</p>
