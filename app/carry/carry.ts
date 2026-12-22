@@ -1,13 +1,13 @@
 import { CHANGED } from '../lib/local'
 import type { ProgressStore } from '../progress/store'
 import { readBrowser, writeBrowser } from './browser'
-import { isSingle, reconcile, storedEntries, type Agreed } from './reconcile'
+import { isSingle, LISTENING, reconcile, storedEntries, type Agreed } from './reconcile'
 
 const KEY = 'shloka-path-carried'
 const SOON = 1_000
 /** Reading and listening move the place all the time, so it is sent only now and then. */
 const NOW_AND_THEN = 10_000
-const moving = (name: string) => name === 'readingPlace' || name === 'ekadashiPlace' || name === 'listeningPlaces'
+const moving = (name: string) => name === 'readingPlace' || name === 'ekadashiPlace' || name.startsWith(LISTENING)
 
 function readAgreed(): Record<string, Agreed> {
   try {

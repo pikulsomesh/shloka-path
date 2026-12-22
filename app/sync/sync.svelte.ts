@@ -177,10 +177,17 @@ class Sync {
     await this.#attempt(async () => {
       clearTimeout(this.#timer)
       // Sends the last changes if that is quick. Otherwise they stay here for the next time.
-      if (this.state === 'on') await Promise.race([this.#run(), new Promise((done) => setTimeout(done, 5_000))])
+      if (this.state === 'on') await Promise.race([this.#sendLast(), new Promise((done) => setTimeout(done, 5_000))])
       this.#stop('')
       await this.#firebase!.leave()
     })
+  }
+
+  /** A place that has only just moved is not in the saved progress yet, and a sync that is already running may have missed it. */
+  async #sendLast() {
+    await carryNow()
+    await this.#running
+    await this.#run()
   }
 
   async deleteAccount(): Promise<void> {
