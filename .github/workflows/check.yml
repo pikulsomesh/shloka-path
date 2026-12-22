@@ -30,13 +30,19 @@ jobs:
       - run: JAVA_HOME="$JAVA_HOME_21_X64" PATH="$JAVA_HOME_21_X64/bin:$PATH" npm run test:sync
 
   browser:
-    name: browser (${{ matrix.device }})
+    name: browser (${{ matrix.device }}${{ matrix.part && format(' {0} of 2', matrix.part) }})
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Tests take about 20 minutes. Installing the browsers takes half a minute, but once took 16 (2026-12-22).
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        device: [phone, laptop, iphone] # Every project in playwright.config.ts
+        # Every project in playwright.config.ts. Safari's engine is the slowest, so its tests are shared by two machines.
+        include:
+          - device: phone
+          - device: laptop
+          - { device: iphone, part: 1 }
+          - { device: iphone, part: 2 }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -48,14 +54,14 @@ jobs:
       # The chanting, as on the live site. The tests play it.
       - run: node tools/audio/fetch.mjs
       - run: npx playwright install --with-deps chromium webkit
-      - run: npm run test:browser -- --project ${{ matrix.device }}
+      - run: npm run test:browser -- --project ${{ matrix.device }} ${{ matrix.part && format('--shard {0}/2', matrix.part) }}
       # What was on the page when a test failed, in the log as well as in the report.
       - run: find test-results -name error-context.md -exec tail -n +1 {} +
         if: failure()
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: browser-test-report-${{ matrix.device }}
+          name: browser-test-report-${{ matrix.device }}${{ matrix.part }}
           path: playwright-report/
           retention-days: 7
 

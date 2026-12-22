@@ -47,7 +47,11 @@ test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) =
   await expect(page.locator('#block-0')).toBeVisible()
   // The link is below the whole chapter, and moves when the letters arrive.
   await page.evaluate(() => document.fonts.ready)
-  await page.getByRole('link', { name: /Chapter 2/ }).click()
+  const next = page.getByRole('link', { name: /Chapter 2/ })
+  // It is 27,000 pixels down, and Safari's engine needs a moment after such a scroll before a tap lands on it.
+  await next.scrollIntoViewIfNeeded()
+  await page.waitForTimeout(500)
+  await next.click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
 })
 
