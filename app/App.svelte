@@ -6,6 +6,7 @@
   import { book } from './lib/icons'
   import { isFind } from './lib/keys'
   import { bars, pluginPages } from './lib/plugins'
+  import { textAt } from './lib/text'
   import { followLaunches } from './lib/launch'
   import { parseRoute } from './lib/route'
   import { saveScriptFont, useScriptFont } from './lib/script-fonts'
@@ -29,7 +30,7 @@
   let main: HTMLElement
   const plugin = $derived(pluginPages.find((page) => page.route === route.page))
   const Plugin = $derived(plugin?.component)
-  const quiet = $derived(plugin?.quiet?.(route.rest) ?? false)
+  const quiet = $derived(route.page === 'read' ? settings.pages !== 'scroll' && !!textAt(route.rest) : (plugin?.quiet?.(route.rest) ?? false))
   const lit = $derived(plugin?.parent ?? route.page)
 
   onMount(() => {

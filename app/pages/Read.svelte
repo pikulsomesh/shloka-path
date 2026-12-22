@@ -3,15 +3,17 @@
   import { onArrival } from '../lib/local'
   import MoreLinks from '../lib/MoreLinks.svelte'
   import Shelf from '../lib/Shelf.svelte'
-  import { findText, findVerse, texts, verseTitle } from '../lib/text'
+  import { findVerse, textAt, texts, verseTitle } from '../lib/text'
   import { KEY as PLACE, lastPlace } from '../reader/place'
   import Search from '../reader/Search.svelte'
+  import { settings } from '../lib/settings.svelte'
+  import ReadPages from '../reader/ReadPages.svelte'
   import ReadText from './ReadText.svelte'
 
   /** Nothing for the shelf, "text" and the id of a text, a verse id, or a verse id and a name number. */
   let { rest }: { rest: string[] } = $props()
 
-  const chosen = $derived(rest[0] === 'text' ? findText(rest[1]) : findVerse(rest[0] ?? '')?.text)
+  const chosen = $derived(textAt(rest))
 
   let place = $state.raw(lastPlace()?.id)
   $effect(() => {
@@ -23,8 +25,10 @@
   const where = $derived(last && verseTitle(last.verse, last.text.sections.find(({ id }) => id === last.verse.section)!))
 </script>
 
-{#if chosen}
+{#if chosen && settings.pages === 'scroll'}
   <ReadText {rest} />
+{:else if chosen}
+  <ReadPages {rest} text={chosen} />
 {:else}
   <h1>Read</h1>
   <p>
