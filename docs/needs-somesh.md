@@ -34,15 +34,6 @@ Nothing else waits for this. The page is not linked from the app.
 6. Press **Save the results file** and add the file to the Claude project. It holds your voice, so never add it to this repository.
 
 If the page reloads by itself, or will not record, note the phone model and what you had just pressed. A phone with little memory may not manage the model.
-## Check breaks and audio (step D4)
-
-Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
-
-1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
-2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
-3. Choose **Save review file** and attach the file in the project chat.
-
-Answers stay on the device you used until you hand over the file.
 
 ## Done
 

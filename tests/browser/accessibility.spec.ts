@@ -3,26 +3,31 @@ import { expect, test } from '@playwright/test'
 
 const pages = ['today', 'read', 'help', 'ekadashi', 'ekadashi/read', 'my-verses', 'japa', 'japa/count', 'settings', 'status', 'credits']
 
+const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']
+const cases = [
+  ...['light', 'dark'].flatMap((theme) => ['roman', 'devanagari'].map((script) => ({ theme, script, pages }))),
+  // Colours do not depend on the script, so the others are checked once, on the pages that differ.
+  ...scripts.map((script) => ({ theme: 'light', script, pages: ['read', 'help', 'settings'] })),
+]
+
 // One test for each page, because checking the whole text takes a few seconds by itself.
-for (const theme of ['light', 'dark']) {
-  for (const script of ['roman', 'devanagari']) {
-    for (const name of pages) {
-      test(`${name} can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
-        await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
-        await page.goto(`./#/${name}`)
-        await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-        const keys = page.locator('summary')
-        if ((await keys.count()) > 0) await keys.first().click()
-        const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
-        expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
-      })
-    }
+for (const { theme, script, pages } of cases) {
+  for (const name of pages) {
+    test(`${name} can be read and used, in ${theme} colours and ${script}`, async ({ page }) => {
+      await page.addInitScript((saved) => localStorage.setItem('shloka-path-settings', saved), JSON.stringify({ theme, script, size: 'small' })) // Small text has the smallest tap areas.
+      await page.goto(`./#/${name}`)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      const keys = page.locator('summary')
+      if ((await keys.count()) > 0) await keys.first().click()
+      const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+      expect(violations.map(({ id, nodes }) => `${name}: ${id} at ${nodes[0]?.target}`)).toEqual([])
+    })
   }
 }
 
-test('the largest text still fits a narrow phone', async ({ page }) => {
+for (const script of ['roman', 'devanagari', ...scripts]) test(`the largest text still fits a narrow phone in ${script}`, async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
-  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge' })))
+  await page.addInitScript((script) => localStorage.setItem('shloka-path-settings', JSON.stringify({ size: 'huge', script })), script)
   for (const name of pages) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()

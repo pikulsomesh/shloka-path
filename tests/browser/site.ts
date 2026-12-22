@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process'
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { copyFileSync, cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import type { AddressInfo } from 'node:net'
 import { tmpdir } from 'node:os'
@@ -42,6 +42,9 @@ export async function serveCopy() {
       mkdirSync(dirname(join(root, path)), { recursive: true })
       writeFileSync(join(root, path), body)
     },
+    copy: (from: string, to: string) => copyFileSync(join(root, from), join(root, to)),
+    /** The files in a folder, as paths from the top of the site. */
+    list: (folder: string) => readdirSync(join(root, folder)).map((file) => `${folder}/${file}`),
     remove: (path: string) => rmSync(join(root, path)),
     release: () => execFileSync('node', ['tools/build-sw.mjs', root]),
     close() {

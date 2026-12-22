@@ -3,6 +3,7 @@
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
   import { dandaAfter } from '../lib/metre'
+  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { texts, verseTitle, type Section } from '../lib/text'
   import { progress } from '../progress/progress.svelte'
@@ -116,9 +117,12 @@
     <div class="row">
       <a href="#/ekadashi">Close</a>
       <span class="place">{place}</span>
-      <button type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
-        <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
-      </button>
+      <span class="tools">
+        <ScriptButton />
+        <button type="button" aria-expanded={displayOpen} aria-controls="display" onclick={() => (displayOpen = !displayOpen)}>
+          <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
+        </button>
+      </span>
     </div>
     <div id="display" hidden={!displayOpen}>
       <Choice
@@ -177,6 +181,7 @@
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
   .row button { padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); cursor: pointer; }
+  .tools { display: flex; }
   .place { overflow: hidden; text-align: center; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   #display { max-height: 65vh; overflow: auto; padding: 0.75rem 0; }

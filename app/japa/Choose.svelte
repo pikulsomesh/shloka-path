@@ -2,6 +2,8 @@
   import { onMount, tick, untrack } from 'svelte'
   import { nameOfDay } from '../daily/name'
   import Choice from '../lib/Choice.svelte'
+  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
   import '../progress/buttons.css'
@@ -77,7 +79,7 @@
 
 <svelte:window onstorage={() => japa.refresh()} />
 
-<h1>Japa</h1>
+<div class="top"><h1>Japa</h1><ScriptButton /></div>
 <p>Repeat a name or a line {BEADS} times. Tap anywhere on the counting screen each time you say it.</p>
 
 <section class="card" bind:this={chosen} tabindex="-1" aria-label="What you repeat">
@@ -112,12 +114,12 @@
 
 <h2>Repeat something else</h2>
 <Search label="Find a name or a line" address={(hit) => `#/japa/${keyOf(hit)}`} />
-<ul data-script={settings.script}>
+<ul>
   {#each others as other (other.key)}
     {const note = $derived(about(other))}
     <li>
       <a href="#/japa/{other.key}">
-        <span class="sanskrit" lang={settings.script === 'roman' ? 'sa-Latn' : 'sa'}>{show(other.roman)}</span>
+        <span class="sanskrit" lang={scripts[settings.script].lang}>{show(other.roman)}</span>
         {#if note}<span class="quiet">{note}</span>{/if}
       </a>
     </li>
@@ -126,6 +128,7 @@
 <p class="quiet">Finished rounds are part of your progress and count as a day of practice. A round you have not finished stays on this device.</p>
 
 <style>
+  .top { display: flex; align-items: center; justify-content: space-between; }
   section { outline: none; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }
@@ -134,8 +137,7 @@
   li { border-bottom: 1px solid var(--line); }
   li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
   li .quiet { font-size: 0.9rem; }
-  .sanskrit { font: 1.35rem/1.5 var(--script, var(--verse)); overflow-wrap: anywhere; }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); }
+  .sanskrit { font: 1.35rem/1.5 var(--script); overflow-wrap: anywhere; }
   @media (hover: hover) {
     li a:hover { background: var(--accent-wash); }
   }

@@ -90,7 +90,7 @@ test('odd text never breaks the page', () => {
       continue
     }
     for (const { verse } of reading.verses)
-      for (const line of verse.lines) for (const view of ['easy', 'printed'] as const) markLine(line, view, verse.metre, true)
+      for (const line of verse.lines) for (const view of ['easy', 'printed'] as const) markLine(line, view, verse.metre, 'devanagari')
   }
 })
 

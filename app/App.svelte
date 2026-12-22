@@ -2,8 +2,10 @@
   import { onMount, tick } from 'svelte'
   import Lotus from './lib/Lotus.svelte'
   import { prepareOffline, type OfflineState } from './lib/offline'
+  import { book } from './lib/icons'
   import { bars, pluginPages } from './lib/plugins'
   import { parseRoute } from './lib/route'
+  import { saveScriptFont, useScriptFont } from './lib/script-fonts'
   import { saveSettings, settings } from './lib/settings.svelte'
   import UpdateNotice from './offline/UpdateNotice.svelte'
   import Credits from './pages/Credits.svelte'
@@ -14,7 +16,7 @@
 
   const links = [
     { page: 'today', label: 'Today', order: 10, icon: 'M4 11l8-7 8 7v9h-5.5v-6h-5v6H4z' },
-    { page: 'read', label: 'Read', order: 20, icon: 'M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14' },
+    { page: 'read', label: 'Read', order: 20, icon: book },
     ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
   ].sort((a, b) => a.order - b.order)
   const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
@@ -39,8 +41,15 @@
     const root = document.documentElement
     if (settings.theme === 'auto') delete root.dataset.theme
     else root.dataset.theme = settings.theme
+    root.dataset.script = settings.script
     root.style.setProperty('--scale', String(scale[settings.size]))
     saveSettings()
+  })
+
+  // Before the page is drawn, so that whoever waits for the typefaces waits for this one too.
+  $effect.pre(() => useScriptFont(settings.script))
+  $effect(() => {
+    if (offline === 'ready') saveScriptFont(settings.script)
   })
 
   const appTitle = document.title

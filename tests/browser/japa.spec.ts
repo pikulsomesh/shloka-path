@@ -11,7 +11,8 @@ const withCounts = (page: Page, open: Record<string, number>, item = 'vsn-names-
   }, JSON.stringify({ item, open }))
 
 test('each tap counts once, and the count is kept when the app closes', async ({ page, hasTouch }) => {
-  await page.goto('./#/japa')
+  await page.goto('./#/practise')
+  await page.getByRole('link', { name: 'Japa' }).click()
   await expect(page.getByRole('region', { name: 'What you repeat' })).toContainText('bhagavate')
   await page.getByRole('link', { name: 'Start counting' }).click()
   await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0)
@@ -94,4 +95,7 @@ test('Today shows the name of the day, its meaning and its verse', async ({ page
   await page.goBack()
   await card.getByRole('link', { name: 'Name 58, in verse 7' }).click()
   await expect(page.getByRole('dialog')).toContainText('Name 58')
+  await page.getByRole('dialog').getByRole('link', { name: 'Repeat it 108 times' }).click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.getByRole('heading', { level: 1, name: 'Japa' })).toBeVisible()
 })

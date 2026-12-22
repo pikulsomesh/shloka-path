@@ -1,6 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { keepScreenOn } from '../ekadashi/wake-lock'
+  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { settings } from '../lib/settings.svelte'
   import '../progress/buttons.css'
   import { BEADS, japa, rounds } from './count.svelte'
   import ItemText from './ItemText.svelte'
@@ -51,12 +53,16 @@
   <div class="row">
     <a href="#/japa">Close</a>
     <h1>Japa</h1>
+    <span class="script"><ScriptButton /></span>
   </div>
 
   <div class="area">
     <!-- The whole area counts. The button lies over the text, so there is nothing else to hit. -->
     <button type="button" class="tap" aria-label="Count one" aria-describedby="japa-count" {onpointerdown} {onclick} {onkeydown} oncontextmenu={(event) => event.preventDefault()}></button>
-    <div class="text"><ItemText {item} /></div>
+    <div class="text">
+      <ItemText {item} />
+      {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
+    </div>
     <div class="mala">
       <svg viewBox="0 0 120 120" aria-hidden="true">
         <circle cx="60" cy="60" r="55" pathLength={BEADS} />
@@ -75,6 +81,7 @@
   .page { display: flex; flex-direction: column; min-height: calc(100dvh - 3.25rem - env(safe-area-inset-top)); max-width: 44rem; margin: 0 auto; }
   .row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
   .row a { justify-self: start; min-width: 2.75rem; line-height: 2.75rem; }
+  .script { justify-self: end; }
   h1 { font-size: 1.25rem; letter-spacing: 0; }
   .area {
     position: relative;

@@ -1,4 +1,5 @@
 import type { Component } from 'svelte'
+import type { Name, Verse } from '../../content/types'
 
 /**
  * How a feature joins the app. Put this in app/<feature>/plugin.ts:
@@ -16,6 +17,35 @@ export interface Plugin {
   settings?: Panel[]
   /** A small bar above the menu, such as what is playing. It takes no props and shows nothing when it has nothing to say. */
   bar?: Bar
+  /** Choices in the "Aa" panel and in Settings. They take no props. */
+  display?: Panel[]
+  /** Something in every verse on Read. The page holds more than a hundred verses, so draw little until it is tapped. */
+  verse?: VersePanel[]
+  /** Something for one of the thousand names, where a tapped word is explained and on the name's own page. */
+  name?: NamePanel[]
+  /** Lines under "More to read", "More to practise" and "More for Ekadashi". */
+  links?: Link[]
+}
+
+export interface VersePanel {
+  component: Component<{ verse: Verse }>
+  /** At the right of the title row, or under the text. */
+  place: 'title' | 'below'
+  order: number
+}
+
+export interface NamePanel {
+  component: Component<{ name: Name }>
+  order: number
+}
+
+export interface Link {
+  on: 'read' | 'practise' | 'ekadashi'
+  label: string
+  /** One short line on what it is. */
+  about: string
+  href: string
+  order: number
 }
 
 export interface PluginPage {

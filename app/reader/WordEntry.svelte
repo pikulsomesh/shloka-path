@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Word } from '../../content/types'
+  import { namePanels } from '../lib/plugins'
   import { settings, show } from '../lib/settings.svelte'
   import { nameOf } from '../lib/text'
   import Commentary from './Commentary.svelte'
@@ -26,7 +27,7 @@
     <p class="meaning">{word.meaning}</p>
   {/if}
   {#if word.parts.length > 1}
-    <p class="sanskrit parts">{word.parts.map(show).join(' + ')}</p>
+    <p class="sanskrit parts">{word.parts.map((part) => show(part)).join(' + ')}</p>
   {/if}
   {#if word.inside || word.join}
     <ul>
@@ -54,13 +55,14 @@
       <p class="source">From the Vyākhyā that Sastry prints after Śaṅkara. He says that it quotes mostly from Parāśara Bhaṭṭar.</p>
     </details>
   {/if}
+  {#if name}{#each namePanels as { component: Panel }, i (i)}<Panel {name} />{/each}{/if}
 </section>
 
 <style>
   section:global(:not(:first-child)) { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
   h2 { margin: 0; font-size: 1.6rem; }
-  .sanskrit { font-family: var(--verse); }
-  [data-script='devanagari'] .sanskrit { font-family: var(--deva); font-weight: 400; }
+  .sanskrit { font-family: var(--script); }
+  section:not([data-script='roman']) .sanskrit { font-weight: 400; }
   p { margin: 0.35rem 0; }
   .number { color: var(--muted); font-size: 0.9rem; }
   .meaning { font-size: 1.1rem; }
