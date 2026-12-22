@@ -15,13 +15,13 @@ jobs:
       - run: |
           cat > "$RUNNER_TEMP/get.py" <<'P'
           import collections, gzip, json, os, time, urllib.parse, urllib.request
-          API = 'https://sa.wikisource.org/w/api.php?'
+          API = 'https://sa.wikisource.org/w/api.php'
           def ask(**q):
               q.update(format='json', formatversion=2, action='query', maxlag=5)
               for wait in (0, 5, 15, 30):
                   time.sleep(wait)
                   try:
-                      with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
+                      with urllib.request.urlopen(urllib.request.Request(API, data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'text-fetch/1.0', 'Accept-Encoding': 'gzip'}), timeout=60) as r:
                           data = r.read()
                           if r.headers.get('Content-Encoding') == 'gzip': data = gzip.decompress(data)
                       answer = json.loads(data)
@@ -56,6 +56,7 @@ jobs:
                   for page in pages(names):
                       f.write(json.dumps(page, ensure_ascii=False) + '\n'); n += 1
               print(book, 'saved', n)
+              if n < len(names): print('::warning::some pages of', book, 'did not come through')
           json.dump(log, open('content/sources/books/titles.json', 'w'), ensure_ascii=False, indent=0)
           P
           python3 "$RUNNER_TEMP/get.py"
