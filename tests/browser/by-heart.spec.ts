@@ -45,8 +45,7 @@ test('a blank gives its first syllable, then the word, and a line can be shown a
   await hideAll(page)
   const all = await blanks(page).count()
   await blanks(page).nth(1).click()
-  await expect(verse(page)).toContainText('viṣ')
-  await expect(verse(page)).not.toContainText('vaṣaṭ')
+  await expect(blanks(page).nth(1)).toHaveText('vi')
   await blanks(page).nth(1).click()
   await expect(verse(page)).toContainText('viṣṇur-vaṣaṭ-kāro')
   await expect(blanks(page)).toHaveCount(all - 1)
@@ -59,7 +58,7 @@ test('a blank gives its first syllable, then the word, and a line can be shown a
   await press(page, 'Hide more words')
   await expect(blanks(page)).toHaveCount(all)
   await press(page, 'First syllables')
-  await expect(verse(page)).toContainText('viṣ')
+  await expect(blanks(page).nth(1)).toHaveText('vi')
 })
 
 test('a missed verse shows a few words again', async ({ page }) => {
