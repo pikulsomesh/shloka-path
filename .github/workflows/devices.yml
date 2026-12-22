@@ -21,6 +21,7 @@ jobs:
     timeout-minutes: 30
     strategy:
       fail-fast: false
+      max-parallel: 1 # Leaves GitHub's other machines to the checks.
       matrix:
         include:
           - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
