@@ -110,6 +110,8 @@
 
 {#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}{/snippet}
 
+{#snippet nothing()}{/snippet}
+
 {#snippet intro(entry: IndexedChapter)}
   {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
   {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
@@ -139,7 +141,8 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={script} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
+    {#snippet choices()}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{/if}
       <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
@@ -195,5 +198,6 @@
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
   nav a { line-height: 2.75rem; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .letters { margin: 1.25rem 0; }
   @media print { .tools, nav { display: none; } }
 </style>

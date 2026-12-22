@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 
-const inOdia = (page: Page) => page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'odia' })))
+const inOdia = (page: Page) => page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'odia', pages: 'scroll' })))
 
 async function download(page: Page, button: string) {
   const waiting = page.waitForEvent('download')

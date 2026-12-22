@@ -82,14 +82,14 @@
           </li>
         {/each}
       </ol>
-      {#if !book.division && divisions.length > 1}<Keep book={book.id} division={division.id} name="This part" bytes={division.bytes} bind:changes />{/if}
+      {#if !book.division && divisions.length > 1}<Keep book={book.id} division={division.id} bytes={division.bytes} bind:changes />{/if}
       {/if}
     </details>
   {/each}
 
   <h2>Read without a connection</h2>
-  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1} To keep one part, open it above.{/if}</p>
-  <Keep book={book.id} division={book.division} name={book.division ? 'This part' : 'The whole book'} bytes={book.bytes} bind:changes />
+  <p>Every chapter you open is kept, with the ones around it.{#if !book.division && divisions.length > 1}{' '}To keep one part, open it above.{/if}</p>
+  <Keep book={book.id} division={book.division} bytes={book.bytes} bind:changes />
 
   <h2>About this text</h2>
   <p>{index.edition}</p>
