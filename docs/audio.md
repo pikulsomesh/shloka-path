@@ -1,6 +1,6 @@
 # Chanting clips
 
-There are 3,126 clips of printed lines (242 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama and Trishati, the Shiva Sahasranama, the Soundarya Lahari, chapters 12 and 15 of the Bhagavad Gita, chapter 40 of the Padma Purana's last book, the Venkatesha hymns, the daily prayers and many short hymns. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
+There are 5,555 clips of printed lines (456 minutes). They cover the Vishnu Sahasranama and its stotrams, the Lalita Sahasranama and Trishati, the Shiva Sahasranama, the Soundarya Lahari, chapters 12 and 15 of the Bhagavad Gita, chapter 40 of the Padma Purana's last book, the Venkatesha hymns, the daily prayers, eight lists of names and about 80 other hymns. There are also 138 clips of long single words. The voice is synthetic. **No person has reviewed any of them**, so the app labels them unreviewed.
 
 ## Where they are
 
@@ -22,7 +22,7 @@ A pass only filters out bad clips. The listening model gets about 4% of letters 
 
 ## Lines that did not pass
 
-The app leaves out these 73 lines until someone listens to them.
+The app leaves out these 127 lines until someone listens to them.
 
 | Clip | Printed | Heard |
 |---|---|---|
@@ -99,6 +99,60 @@ The app leaves out these 73 lines until someone listens to them.
 | `soundarya-lahari-82-1` | karīndrāṇāṃ śuṇḍānkanakakadalīkāṇḍapaṭalīm | karīndrāṇāṃ śuṇḍān kanakadalī kāṇḍapaṭalīṃ |
 | `soundarya-lahari-91-3` | atasteṣāṃ śikṣāṃ subhagamaṇimañjīraraṇitacchalādācakṣāṇaṃ caraṇakamalaṃ cārucarite | atasteṣāṃ śikṣāṃ subhagamaṇimañjīraṇitacchalādācakṣāṇaṃ caraṇakamalaṃ cārucarite |
 | `surya-ashtakam-11-1` | strītailamadhumāṃsāni yastyajettu raverdine | sa trītailamadhumāṃsāni yastyajetturaverdine |
+| `daridrya-dahana-1-1` | viśveśvarāya narakārṇavatāraṇāya | viśveśvarāya narakārāṇavatāraṇāya |
+| `daridrya-dahana-7-2` | nāgapriyāya narakārṇavatāraṇāya | nāgapriyāya narakārārṇavatāraṇāya |
+| `devi-kavacham-24-1` | nāsikāyāṃ sugandhā ca uttaroṣṭhe ca carcikā | nāsikāyāṃ sugandhā cottaroṣṭhe ca carcikā |
+| `gajendra-moksha-4-2` | aviddhadṛksākṣyubhayaṃ tadīkṣate sa ātmamūlo’vatu māṃ parātparaḥ | aviddhadṛk sākṣyubhayanta dīkṣate sa ātmamūlo vatu māṃ parāt pararaḥ |
+| `gajendra-moksha-21-1` | tamakṣaraṃ brahma paraṃ pareśamavyaktamādhyātmikayogagamyam | tamakṣaraṃ brahma pararaṃ pareśamavyaktamādhyātmikayogagamyam |
+| `ganesha-108-names-2-2` | sarvasiddhipradaḥ śarvatanayaḥ śarvarīpriyaḥ | sarvasiddhipradaḥ śatanayaḥ śarvarīpriyaḥ |
+| `ganesha-108-names-5-2` | kālo grahapatiḥ kāmī somasūryāgnilocanaḥ | kālo grahapatiḥ kāmī somasūryā ganilocanaḥ |
+| `ganesha-bhujangam-9-1` | imaṃ sustavaṃ prātarutthāya bhaktyā paṭhedyastu martyo labhetsarvakāmān | imaṃ sustavaṃ prātarutthāya bhaktyā paṭheda yastu martyo labhet sarvakāmān |
+| `ganga-stotram-5-1` | patitoddhāriṇi jāhnavi gaṅge khaṇḍitagirivaramaṇḍitabhaṅge | patitoddhāriṇi jāhanavi gaṅge khaṇḍita girivaramaṇḍitabhaṅge |
+| `ganga-stotram-7-2` | narakanivāriṇi jāhnavi gaṅge kaluṣavināśini mahimottuṅge | narakanivāriṇi jāhanavigaṅge kaluṣavināśini mahimottuṅge |
+| `gopi-gita-1-2` | dayita dṛśyatāṃ dikṣu tāvakāstvayi dhṛtāsavastvāṃ vicinvate | daitadṛśyatāṃ dikṣutāvakāstvayi dhṛtāsavastvāṃ vicinvate |
+| `gopi-gita-10-2` | rahasi saṃvido yā hṛdispṛśaḥ kuhaka no manaḥ kṣobhayanti hi | rahasi saṃvido yā hṛdi sapṛśaḥ kuha ka no manaḥ kṣobhayanti hi |
+| `gopi-gita-16-1` | patisutānvayabhrātṛbāndhavānativilaṅghya te’ntyacyutāgatāḥ | patisutāna vaya bhrātṛbāndhavānati vilaṅghyate na tyacyutāgatāḥ |
+| `govindashtakam-9-2` | govindāṅghrisarojadhyānasudhājaladhautasamastāgho govindaṃ paramānandāmṛtamantaḥsthaṃ sa samabhyeti | govindāṅghrisarojadhyānasudhā jaladhautasamastāgho govindaṃ paramānandāmṛtamantasthaṃsa samabhyeti |
+| `krishna-108-names-18-1` | pārthasārathir avyakto gītāmṛtamahodadhiḥ | pārtha sārathiravyakto gītāmṛtamodadhiḥ |
+| `krishna-108-names-21-2` | ity evaṃ kṛṣṇadevasya nāmnām aṣṭottaraṃ śatam | itya evaṃ kṛṣṇadevasya nāmnāāmaṣṭottaraṃ śatam |
+| `lakshmi-108-names-4-1` | anugrahapradāṃ buddhim anaghāṃ harivallabhām | anugrahapradāṃ buddhima anaghāṃ harivallabham |
+| `lakshmi-108-names-8-1` | caturbhujāṃ candrarūpām indirām induśītalām | caturbhujāṃ candrarūpāmindirāminduśītalam |
+| `lakshmi-108-names-11-2` | nṛpaveśmagatānandāṃ varalakṣmīṃ vasupradām | nṛpaveśamagatānandāṃ varalakṣmīṃ vasupradām |
+| `lakshmi-nrisimha-karavalambam-8-1` | saṃsāravṛkṣamaghabījamanantakarmaśākhāyutaṃ karaṇapatramanaṅgapuṣpam | saṃsāravṛkṣamaghabījamanantakarma śākhāyutaṃ karṇapatramanaṅgapuṣpaṃ |
+| `lakshmi-nrisimha-pancharatnam-2-1` | śuktau rajatapratibhā jātā kaṭakādyarthasamarthā cedduḥkhamayī te saṃsṛtireṣā nirvṛtidāne nipuṇā syāt | śuktau rajatapratibhā jātā kaṭakādyarthasamarthā ced duḥkhamayīte saṃsṛtireṣā nirvṛtidāne nipuṇā syāt |
+| `mahalakshmi-ashtakam-6-1` | sthūlasūkṣmamahāraudre mahāśakti mahodare | sthūlasūkṣma mahahāraudre mahāśaktimodare |
+| `mahishasura-mardini-11-2` | śritarajanīrajanīrajanīrajanīrajanīkaravaktravṛte | śritarajanīranīra janīra janīra janīkara vaktravṛte |
+| `mahishasura-mardini-20-1` | tava vimalendukulaṃ vadanendumalaṃ kalayannanukūlayate | tava vimalendukulaṃ vadanendumalaṃ kalayannanukūlayate |
+| `narayana-kavacham-6-2` | oṃ namo nārāyaṇāyeti viparyayamathāpi vā | namo nārāyaṇāyeti viparyayamatha pi vā |
+| `narayana-kavacham-8-2` | ṣakāraṃ tu bhruvormadhye ṇakāraṃ śikhayā nyaset | ṣakāraṃ tu bhruvormadhya eṇakāraṃ śikhayāānyaset |
+| `narayana-kavacham-10-2` | oṃ viṣṇave nama iti | viṣṇave nama iti |
+| `narayana-kavacham-12-1` | oṃ harirvidadhyānmama sarvarakṣāṃ nyastāṅghripadmaḥ patagendrapṛṣṭhe | harirvidadhyānmama sarvarakṣānyastāṅghripadmaḥ patagendrapṛṣṭhe |
+| `narayana-kavacham-15-1` | rakṣatvasau mādhvani yajñakalpaḥ svadaṃṣṭrayonnītadharo varāhaḥ | rakṣatvasaumādhvaniyajñakalpaḥ svadaṃṣṭrayo naneītadharo varāhaḥ |
+| `narayana-stotram-5-1` | muralīgānavinoda vedastutabhūpāda | muralī gānavinodavedtuta bhūpāda |
+| `rama-108-names-17-2` | paraṃ jyotiḥ paraṃ dhāma parākāśaḥ parātparaḥ | paraṃ jyotiḥ paraṃ dhāma parākāśaḥ parāt pararaḥ |
+| `rama-raksha-11-1` | pātālabhūtalavyomacāriṇaśchadmacāriṇaḥ | pātālabhūtalavyomacāriṇchadmacāriṇaḥ |
+| `ramashtakam-vyasa-4-1` | sahaprapañcakalpitaṃ hyanāmarūpavāstavam | saḥ prapañcakalpitaṃ hyanāmarūpavāstavam |
+| `ranganathashtakam-11-1` | raṅgastotramidaṃ puṇyaṃ prātaḥkāle paṭhennaraḥ | raṅgtotramidaṃ puṇyaṃ prātaḥ kāle paṭhennaraḥ |
+| `shiva-108-names-3-1` | bhavaḥ śarvas trilokeśaḥ śitikaṇṭhaḥ śivāpriyaḥ | bhavaḥ śastrilokeśaḥ śitikaṇṭhaḥ śivāpriyaḥ |
+| `shiva-108-names-3-2` | ugraḥ kapālī kāmārir andhakāsurasūdanaḥ | ugraḥ kapālī kāmārira andhakāsurasūdanaḥ |
+| `shiva-108-names-11-2` | śāśvataḥ khaṇḍaparaśur ajaḥ pāśavimocakaḥ | śāśvataḥ khaṇḍapaśuurajaḥ pāśa vimocakaḥ |
+| `shiva-aparadha-1-3` | yadyadvai tatra duḥkhaṃ vyathayati nitarāṃ śakyate kena vaktum | yadyad vai tatrakhaṃ vyathayati nitarāṃ śakyate kena vaktum |
+| `shiva-aparadha-2-3` | nānārogātiduḥkhādruditaparavaśaḥ śaṅkaraṃ na smarāmi | nānārogātiduḥkhād ruditapavaśaḥ śaṅkaraṃ na smarāmi |
+| `shiva-aparadha-9-3` | unmanyāvasthayā tvāṃ vigatagatimatiḥ śaṅkaraṃ na smarāmi | unmanyāvasthayā tvāṃ vitagatimatiḥ śaṅkaraṃ na smarāmi |
+| `shiva-mahimna-6-1` | ajanmāno lokāḥ kimavayavavanto’pi jagatām | ajanmāno lokāḥ kimavaya bhavavanto pi jagatām |
+| `shiva-mahimna-11-2` | daśāsyo yadbāhūnabhṛta raṇakaṇḍūparavaśān | daśāsyo yadbāhūna bhṛta raṇakaṇḍūpavaśān |
+| `shiva-mahimna-32-4` | tadapi tava guṇānāmīśa pāraṃ na yāti | tadapi tava guṇānāmeṣa pāraṃ na yāti |
+| `shiva-manasa-puja-3-1` | chatraṃ cāmarayoryugaṃ vyajanakaṃ cādarśakaṃ nirmalam | ca chatraṃ cāmarayoryugaṃ vyajanakaṃ cādarśakaṃ nirmalaṃ |
+| `shiva-manasa-puja-4-1` | ātmā tvaṃ girijā matiḥ sahacarāḥ prāṇāḥ śarīraṃ gṛham | ātvvaṃ girijāmatiḥ sahacarāḥ prāṇāḥ śarīraṃ gṛham |
+| `shiva-manasa-puja-4-2` | pūjā te viṣayopabhogaracanā nidrā samādhisthitiḥ | pūjā te viṣayobhogaracanā nidrā samādhisthitiḥ |
+| `shiva-manasa-puja-4-4` | yadyatkarma karomi tattadakhilaṃ śambho tavārādhanam | yadya yat karma karomi tat tadakhilaṃ śambho tavārādhanam |
+| `shiva-raksha-p1-1` | oṃ asya śrīśivarakṣāstotramahāmantrasya yājñavalkya ṛṣiḥ | osya śrīśivarakṣā stotra mahāmantrasya yājñavalkya ṛṣiḥ |
+| `sita-rama-stotram-10-1` | anena stauti yaḥ stutyaṃ rāmaṃ sītāṃ ca bhaktitaḥ | anena stautiytutyaṃ rāmaṃ sītāṃ ca bhaktitaḥ |
+| `subrahmanya-bhujangam-28-2` | yajanto namantaḥ stuvanto bhavantaṃ smarantaśca te santu sarve kumāra | yajanto namanttuvanto bhavantaṃ smarantaśca te santu sarve kumāra |
+| `surya-108-names-2-1` | pṛthivy āpaś ca tejaś ca khaṃ vāyuś ca parāyaṇam | pṛthivī āpaśca tejaśca khaṃ vāyuśca parāyaṇam |
+| `surya-108-names-4-1` | vaidyuto jāṭharaś cāgnir aindhanas tejasāṃ patiḥ | vaidyuto jāṭharaścāgniraaindhanastejasāṃ patiḥ |
+| `vishnu-100-names-2-2` | avyaktaṃ śāśvataṃ viṣṇum anantam ajam avyayam | avyaktaṃ śāśvataṃ viṣṇumanantaṃ majaṃmavyayam |
+| `vishnu-100-names-7-2` | vareṇyaṃ varadaṃ viṣṇum ānandaṃ vasudevajam | vareṇyaṃ varadaṃ viṣṇuṃnandaṃ vasudevajaṃ |
 
 These 6 single words are left out too.
 

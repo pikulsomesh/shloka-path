@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest'
 import { clipVerse, namesOf } from '../../app/books/clips'
 import { clipsOf } from '../../app/player/catalog'
-import { sortClips, type MadeClip, type Spoken } from '../../tools/clips'
+import { restOf, sortClips, type MadeClip, type Spoken } from '../../tools/clips'
 
 const spoken: Spoken = new Map([
   ['a', { work: 'vsn', metre: 'anushtubh', lines: ['viśvaṃ viṣṇur', 'vaṣaṭkāro'] }],
@@ -46,4 +46,11 @@ test('every block of a long book that is chanted has a lasting name', () => {
     .toEqual(['27', '27-after', undefined, undefined, '28', 'end'])
   expect(clipVerse('devi-mahatmyam', 1, '1', '10', '27-after')).toBe('devi-mahatmyam-10-27-after')
   expect(clipVerse('ramayana', 7, '5', '1', '3')).toBe('ramayana-5-1-3')
+})
+
+test('the review page also gets the clips that must not be played', () => {
+  const clips = [clip('a', 0, 'viśvaṃ viṣṇur'), clip('a', 1, 'vaṣaṭkāro', { screen: { result: 'mismatch' } })]
+  const rest = restOf(clips, sortClips(clips, {}, spoken).files)
+  expect(rest.map(({ id, screen }) => [id, screen.result])).toEqual([['a-2', 'mismatch']])
+  expect(rest[0]).not.toHaveProperty('bytes')
 })
