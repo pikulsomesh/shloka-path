@@ -66,7 +66,7 @@
       <summary><h2>{division.title}</h2> <span>{count(division.chapters.length)}</span></summary>
       {#if shown[division.id]}
       {#if division.note}<p class="quiet">{division.note}</p>{/if}
-      <ol>
+      <ol class={{ numbers: !division.chapters.some(({ title, detailed, note }) => title || detailed || note) }}>
         {#each division.chapters as chapter (chapter.id)}
           <li>
             <a href="#/book/{book.id}/{division.id}/{chapter.id}" aria-current={last?.chapter === chapter ? 'true' : undefined}>
@@ -106,6 +106,9 @@
   summary span { color: var(--muted); white-space: nowrap; }
   ol { list-style: none; margin: 0 0 1rem; padding: 0; columns: 20rem 2; column-gap: 2rem; }
   li { break-inside: avoid; }
+  ol.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); columns: auto; }
+  .numbers a { justify-content: center; }
+  .numbers .n { min-width: 0; }
   ol a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; padding: 0.55rem 0; line-height: 1.6rem; }
   ol a[aria-current] { font-weight: 700; }
   .n { min-width: 2.25rem; font-variant-numeric: tabular-nums; }
