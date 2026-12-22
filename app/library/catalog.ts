@@ -1,6 +1,7 @@
 import type { TextLanguage } from '../../content/types'
 import filed from '../../content/library.json'
 import { books as longBooks } from '../books/list'
+import { sayName } from '../books/words'
 import { t } from '../lib/labels'
 import { texts, type Text } from '../lib/text'
 import { soundOf } from '../player/catalog'
@@ -70,7 +71,7 @@ function fromLongBook({ id: own, division, title, about, language, chapters, byt
   return {
     ...file,
     id,
-    get title() { return t(title) },
+    get title() { return sayName(title) },
     name: title,
     about,
     words: `${own}, ${bookWords[division ? `${own}/${division}` : own] ?? ''}`,

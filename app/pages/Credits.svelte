@@ -74,8 +74,9 @@
   corpus, for the lines that both have in the same words. We wrote the English meanings of the Sundara Kāṇḍa.
 </p>
 <p>
-  The complete Padma Purāṇa was typed by the volunteers of
-  <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a> and is shared under
+  The complete Padma Purāṇa was typed by Naresh Prasad Singh, and proofread by Maya Nand Sastri and Rashmi Sharma, for the
+  <a class="within" href="https://vedicreserve.miu.edu/puran.htm">Vedic Literature Collection</a> of Maharishi University of Management. We took it from
+  <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a>, where it is shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings of 25 chapters.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
 </p>
@@ -84,6 +85,9 @@
   <a class="within" href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्">Sanskrit Wikisource</a> and is shared under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/bhagavata/pages.tsv">Every page used is listed</a>.
+  Many of its word breaks are from the <a class="within" href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by
+  Oliver Hellwig, shared under <a class="within" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We made the other breaks and
+  wrote the English meanings.
 </p>
 <p>
   The Mahābhārata is the Kumbakonam edition of T. R. Krishnacharya and T. R. Vyasacharya (Bombay, 1906 to 1910). Shrinivasa

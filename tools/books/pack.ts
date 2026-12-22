@@ -19,7 +19,6 @@ const save = (path: string, data: unknown) => {
 
 export function packBook(info: BookInfo, chapterSource: (division: string, chapter: string) => string): { index: BookIndex, files: Record<string, Record<string, PackedChapter>> } {
   const files: Record<string, Record<string, PackedChapter>> = {}
-  let meanings = false as boolean
   const divisions = info.divisions.map((division) => {
     let file = ''
     let size = Infinity
@@ -36,13 +35,17 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
       }
       size += bytes
       total += bytes
-      meanings ||= verses.some(({ meaning }) => meaning)
       files[file]![`${division.id}/${chapter.id}`] = verses
-      return { ...chapter, file, verses: verses.filter((verse) => (verse.number || !verse.prose) && verse.lines.length).length }
+      const numbered = verses.filter(({ number }) => number)
+      const meanings = numbered.length > 0 && numbered.every(({ meaning }) => meaning)
+      return { ...chapter, file, ...(meanings && { meanings: true as const }), verses: verses.filter((verse) => (verse.number || !verse.prose) && verse.lines.length).length }
     })
     return { ...division, chapters, bytes: total }
   })
-  return { index: { ...info, divisions, ...(meanings && { meanings: true as const }) }, files }
+  // A book that has all its meanings says so once, on its page.
+  const complete = info.meanings || divisions.every(({ chapters }) => chapters.every(({ meanings }) => meanings))
+  if (complete) for (const { chapters } of divisions) for (const chapter of chapters) delete chapter.meanings
+  return { index: { ...info, divisions, ...(complete && { meanings: true as const }) }, files }
 }
 
 export function packBooks(): void {
