@@ -3,6 +3,7 @@
   import { noteBook } from '../library/opened.svelte'
   import { books } from './list'
   import { sayName } from './words'
+  import { t } from '../lib/labels'
 
   /** A book id, or a book id with a division, a chapter and perhaps a verse number. */
   let { rest }: { rest: string[] } = $props()
@@ -20,7 +21,7 @@
 {#if !book}
   <h1>Long books</h1>
   <ul>
-    {#each books as { title, about, href } (href)}<li class="opens"><a {href}>{sayName(title)}</a> <span>{about}</span></li>{/each}
+    {#each books as { title, about, href } (href)}<li class="opens"><a {href}>{sayName(title)}</a> <span>{t(about)}</span></li>{/each}
   </ul>
 {:else if rest[2]}
   {#await import('./ChapterPage.svelte') then { default: ChapterPage }}

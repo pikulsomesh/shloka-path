@@ -64,7 +64,7 @@
 {#if book.division}<p class="back"><a href="#/book/{book.id}">{index ? sayName(index.title) : 'The whole book'}</a></p>{/if}
 <h1>{sayName(book.title)}</h1>
 <LanguageTag language={book.language} />
-<p>{book.about}{language() === 'en' ? '.' : '।'}</p>
+<p>{t(book.about)}{language() === 'en' ? '.' : '।'}</p>
 {#if hasAbout(book.id)}<p><a class="go" href="#/about/{book.id}">The story behind this text</a></p>{/if}
 
 {#if failed}
