@@ -486,7 +486,7 @@ describe('player', () => {
 
 describe('drone', () => {
   test('repeats without a jump, is soft, and is tuned to the voice', () => {
-    const rate = 24000
+    const rate = 12000
     const round = droneRound(rate)
     const steps = round.map((sample, i) => Math.abs(sample - round[(i + 1) % round.length]!))
     expect(steps.at(-1)!).toBeLessThanOrEqual(steps.slice(0, -1).reduce((most, step) => Math.max(most, step)))

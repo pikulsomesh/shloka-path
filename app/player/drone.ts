@@ -2,7 +2,8 @@ import { wavOf } from './sound'
 
 /** The note the computer voice returns to, in hertz. Measured on 60 of its lines on 2026-12-22: half of them end within 0.3 of a semitone of it. */
 export const SA = 172
-const RATE = 24000
+/** Samples a second. Nothing in the drone is higher than 1800 hertz, so half of what the chanting uses is plenty. */
+const RATE = 12000
 /** Seconds from one round of the four strings to the next. */
 const ROUND = 6
 /** Rounds in the sound that repeats. A longer one hides the seam better. */
@@ -31,10 +32,19 @@ export function droneRound(rate = RATE): Float32Array {
       const step = (2 * Math.PI * pitch * overtone) / rate
       const start = Math.round(at * rate)
       const length = Math.round(4.5 * fade * rate)
+      // Each value follows from the ones before it. Asking for every sine and power would hold a phone up for a second.
+      const turn = 2 * Math.cos(step)
+      let wave = Math.sin(n + overtone)
+      let before = Math.sin(n + overtone - step)
+      let ringing = 1 / overtone ** 0.8
+      let unswollen = 1
+      const fading = Math.exp(-1 / (rate * fade))
+      const swelling = Math.exp(-1 / (rate * swell))
       for (let i = 0; i < length; i++) {
-        const time = i / rate
-        const envelope = (1 - Math.exp(-time / swell)) * Math.exp(-time / fade)
-        round[(start + i) % round.length]! += (envelope / overtone ** 0.8) * Math.sin(step * i + n + overtone)
+        round[(start + i) % round.length]! += (1 - unswollen) * ringing * wave
+        ;[wave, before] = [turn * wave - before, wave]
+        ringing *= fading
+        unswollen *= swelling
       }
     }
   }
