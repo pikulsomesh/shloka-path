@@ -35,7 +35,7 @@ test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline'
   await expect(verse.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
   await verse.getByText('Meaning and explanation').click()
   await expect(verse.locator('details [lang=or]')).toHaveCount(2)
-  await verse.getByRole('button').first().click()
+  await verse.getByRole('button', { name: 'viśvam' }).click()
   await expect(page.getByText('In English: The universe.')).toBeVisible()
   await expect(page.getByRole('dialog').locator('p [lang=or]')).toHaveCount(2)
 })

@@ -22,7 +22,7 @@ Any other browser gets general steps, and is sent to Chrome or Safari if those d
 
 - On iPhone and iPad, and with Safari on a Mac, the installed app does not share progress or settings with the browser. The page says so before the steps.
 - An iPad calls itself a Mac. It is recognised by its touch screen.
-- An Android tablet in desktop view calls itself Linux. Only Samsung Internet can be told apart then. Others can pick their device from the list.
+- An Android tablet in desktop view calls itself Linux. It is recognised by Samsung Internet, or by a finger being its main pointer. In Samsung's or Android's desktop mode that may fail, and Settings, "This device" corrects it. See [devices.md](devices.md).
 
 ## Not yet tried on real devices
 

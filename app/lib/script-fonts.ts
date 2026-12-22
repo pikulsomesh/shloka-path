@@ -18,6 +18,9 @@ const fonts: Partial<Record<Script, { family: string; url: string }>> = {
   tamil: { family: 'Tiro Tamil', url: tamil },
   telugu: { family: 'Tiro Telugu', url: telugu },
 }
+/** The family of a script that has a downloaded typeface. */
+export const familyOf = (script: Script): string | undefined => fonts[script]?.family
+
 const used = new Set<Script>()
 
 /** Starts loading at once, so that the lines do not change shape after they are drawn. */

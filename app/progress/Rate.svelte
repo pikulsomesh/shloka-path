@@ -46,7 +46,7 @@
 
 <div role="group" aria-labelledby="rate-question">
   <p id="rate-question" class="question">How did it go?</p>
-  <div class="row">
+  <div class="row rating">
     {#each choices as choice (choice.rating)}
       <button type="button" class="progress-button" aria-pressed={rating === choice.rating} disabled={busy} onclick={() => choose(choice.rating)}>
         {choice.label}
@@ -75,4 +75,8 @@
   .question { margin: 1.25rem 0 0.6rem; font-weight: 600; }
   .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
   .word { font: 1.15rem/1.4 var(--script); overflow-wrap: anywhere; }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .rating { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 40rem; }
+    .rating button { min-height: 3.75rem; border-radius: 1.9rem; }
+  }
 </style>

@@ -29,15 +29,17 @@
     {#if beside.length > 0}<span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>{/if}
   </header>
 
-  {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
-  {#if settings.view === 'meaning'}
-    <WordList {verse} {onpick} />
-  {:else}
-    {#each verse.lines as line, i (i)}
-      <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
-      <SecondLine {line} view={settings.view} />
-    {/each}
-  {/if}
+  <div class="text">
+    {#if verse.speaker}<p class="sanskrit speaker" lang="sa">{show(settings.view === 'easy' ? verse.speaker.easy : verse.speaker.printed)}</p>{/if}
+    {#if settings.view === 'meaning'}
+      <WordList {verse} {onpick} />
+    {:else}
+      {#each verse.lines as line, i (i)}
+        <SanskritLine {line} view={settings.view} metre={verse.metre} end={dandaAfter(verse, i)} onpick={(words) => onpick(i, words)} />
+        <SecondLine {line} view={settings.view} />
+      {/each}
+    {/if}
+  </div>
   {#if verse.meaning}<p class="meaning"><Meaning source={verseSource(verse)} english={verse.meaning} /></p>{/if}
   {#if verse.meaning || settings.view === 'meaning'}<TranslationNote />{/if}
   {#if verse.commentary}
@@ -49,8 +51,8 @@
 <style>
   /* Verses far from the screen are laid out only when they come near it. Without scroll anchoring they would jump. */
   @supports (overflow-anchor: auto) {
-    /* A close guess at the height until then: the heading, the row of buttons, the closed "Meaning and explanation" row, and its lines, which take two rows each on a phone. */
-    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(7.65rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
+    /* A close guess at the height until then: the heading, the closed "Meaning and explanation" row, and its lines, which take two rows each on a phone. */
+    article { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(4.9rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }
   }
   @media (max-width: 40rem) {
     article { --rows: 2; }
@@ -58,7 +60,7 @@
   @media (min-width: 60rem) {
     article { --rows: 1.15; } /* The letters are larger there. */
   }
-  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + 0.25rem); }
+  article { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar, 4rem) + var(--above) + 0.25rem); }
   header { display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.35rem; }
   .beside { display: inline-flex; align-self: center; margin-left: auto; }
   h3 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
@@ -68,4 +70,11 @@
   .sanskrit { font-family: var(--script); }
   .speaker { color: var(--muted); }
   .meaning { display: block; color: var(--muted); }
+  /* A tablet held upright shows the meaning beside the verse, whose quarters then each have a row of their own. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) and (max-width: 67.99rem) {
+    article:has(> .meaning):has(> .text > :global(.line)) { --quarter: block; --line-size: 1.65rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 2rem; }
+    article > :global(*) { grid-column: 1 / -1; }
+    article > .text { grid-column: 1; }
+    article > .meaning { grid-column: 2; margin: 0.6rem 0 0; }
+  }
 </style>

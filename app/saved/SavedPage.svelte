@@ -1,6 +1,7 @@
 <script lang="ts">
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import KeepButtons from './KeepButtons.svelte'
@@ -29,7 +30,7 @@
   {#if listed.length > 0}<ScriptButton />{/if}
 </div>
 {#if listed.length === 0}
-  <p>Nothing here yet. Tap “Favourite” or “Note” below any verse, or after tapping a name.</p>
+  <p>Nothing here yet. Tap the heart beside a verse. To write a note, open a verse by its number, or tap a name.</p>
   <p><a class="filled" href="#/read">Open the verses</a></p>
 {:else}
   <p class="quiet">Kept only on this device. To move them, export your progress in <a href="#/settings">Settings</a> and import the file on the other device.</p>
@@ -42,7 +43,7 @@
             <span class="title">{subject.title}</span>
             <span class="opening">{show(subject.opening)}{subject.name ? '' : ' …'}</span>
           </a>
-          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p>{/if}
+          {#if subject.name}<p class="quiet"><Meaning source={nameSource(subject.name.about)} english={subject.name.about.meaning} /></p><TranslationNote />{/if}
           <KeepButtons {id} what={subject.name ? 'name' : 'verse'} />
         {:else}
           <p>This verse is no longer in the app.</p>

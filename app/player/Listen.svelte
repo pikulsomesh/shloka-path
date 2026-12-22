@@ -14,6 +14,7 @@
   import { pauses, repeatCounts, sleepTimes, speeds, type ChoiceKind } from './preferences'
   import { playerSession, ready, sets, texts } from './session.svelte'
   import { catalog } from './source'
+  import { turnText } from './sound'
 
   /** #/listen/vsn-names-5 opens with that verse chosen. */
   let { rest }: { rest: string[] } = $props()
@@ -98,10 +99,10 @@
         {:else if player.state === 'playing' && player.loading}
           Loading the sound…
         {:else if player.active && player.cue?.kind === 'turn'}
-          Your turn. {player.cue.times === 2 ? 'Say it twice.' : 'Say it aloud.'}
+          {turnText(player.cue)}
         {/if}
       </p>
-      <Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} />
+      <div class="play"><Controls {player} {label} onstart={() => session.start()} disabled={session.playable.length === 0} /></div>
       {#if !player.active && session.place > 0}
         <button type="button" class="quiet" onclick={() => session.start(0)}>Start from the beginning</button>
       {:else if !player.active && choices.kind !== 'whole'}
@@ -237,7 +238,7 @@
 <style>
   .page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; margin-top: 1.25rem; }
   .stage { padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: var(--edge); }
-  .where { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
+  .where { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin: 0; }
   .where > span { color: var(--muted); }
   .where .script { margin-left: auto; }
   .verse { --line-size: 1.35rem; margin: 0.75rem 0; }
@@ -288,6 +289,15 @@
   @media (min-width: 52rem) {
     .page { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
     .stage { align-self: start; position: sticky; top: 1rem; }
+  }
+  /* On a tablet the buttons stay at the bottom edge, where the thumbs are, and the verse is larger. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) {
+    .page { padding-bottom: 5.5rem; }
+    .verse { --line-size: 1.6rem; }
+    .choices :global(p) { font-size: 1.05rem; }
+    .play { position: fixed; inset: auto 0 var(--menu-foot, 0px) var(--menu-side, 0px); z-index: 4; display: flex; justify-content: center; padding: 0.6rem 1rem; background: var(--raised); border-top: 1px solid var(--line); }
+    .play :global(button) { min-width: 4.5rem; height: 3.75rem; border-radius: 1.9rem; }
+    .play :global(.main) { min-width: 14rem; }
   }
   /* Nobody drives with a mouse. The page still opens by its address. */
   @media (min-width: 68rem) and (hover: hover) and (pointer: fine) {

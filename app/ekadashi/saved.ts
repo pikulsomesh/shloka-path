@@ -1,7 +1,10 @@
 export type ReadingView = 'easy' | 'printed'
+/** Whose days to show in the guide and put in a calendar. */
+export type Keeps = 'both' | 'smarta' | 'vaishnava'
 
 const PLACE = 'shloka-path-ekadashi-place'
 const VIEW = 'shloka-path-ekadashi-view'
+const KEEPS = 'shloka-path-ekadashi-keeps'
 
 function read(key: string): string | null {
   try {
@@ -27,3 +30,9 @@ export const savePlace = (verse: string | null): void => write(PLACE, verse)
 /** This page opens as "easy to say" whatever view the main reader is in. */
 export const savedView = (): ReadingView => (read(VIEW) === 'printed' ? 'printed' : 'easy')
 export const saveView = (view: ReadingView): void => write(VIEW, view)
+
+export function savedKeeps(): Keeps {
+  const saved = read(KEEPS)
+  return saved === 'smarta' || saved === 'vaishnava' ? saved : 'both'
+}
+export const saveKeeps = (keeps: Keeps): void => write(KEEPS, keeps)

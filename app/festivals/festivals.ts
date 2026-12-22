@@ -1,5 +1,5 @@
-import dates from '../../content/festivals/dallas.json'
 import { daysBetween, writeDate } from '../ekadashi/calendar'
+import { festivalDays } from './days.svelte'
 
 export type FestivalId =
   | 'bhishma-ashtami' | 'bhishma-ekadashi' | 'rama-navami' | 'narasimha-jayanti'
@@ -17,19 +17,19 @@ export interface Festival {
   days: Observed[]
 }
 
-/** Festivals in Dallas from 2026 to 2040, made by tools/festivals/write.ts. */
-export const allFestivals = dates as Festival[]
+/** Every festival we have for the reader's city. Empty while they are being worked out. */
+export const cityFestivals = (): Festival[] => festivalDays.list
 
 const every = (festival: Festival): string[] => festival.days.flatMap(({ on }) => on).sort()
 export const firstDay = (festival: Festival): string => every(festival)[0]!
 export const lastDay = (festival: Festival): string => every(festival).at(-1)!
 
 /** Festivals that are not over yet, soonest first. */
-export const upcomingFestivals = (day: string, list = allFestivals): Festival[] =>
+export const upcomingFestivals = (day: string, list = cityFestivals()): Festival[] =>
   list.filter((festival) => lastDay(festival) >= day).sort((a, b) => firstDay(a).localeCompare(firstDay(b)))
 
 /** Festivals to speak of on Today: from the day before the first day to the last day. */
-export const festivalsNear = (day: string, list = allFestivals): Festival[] =>
+export const festivalsNear = (day: string, list = cityFestivals()): Festival[] =>
   upcomingFestivals(day, list).filter((festival) => daysBetween(day, firstDay(festival)) <= 1)
 
 const traditions = { all: '', smarta: 'Smarta: ', vaishnava: 'Vaishnava: ' }

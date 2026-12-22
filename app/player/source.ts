@@ -1,3 +1,4 @@
+import { METRES } from '../lib/metre'
 import { texts } from '../lib/text'
 import { inText } from '../lib/titles'
 import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse, type Timings } from './catalog'
@@ -16,6 +17,7 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       text: { id: text.id, title: text.title },
       sectionId: section.id,
       section: inText(text, section.title),
+      quarter: METRES[verse.metre],
       lines: verse.lines,
       audioReview: verse.review.audio,
     })),

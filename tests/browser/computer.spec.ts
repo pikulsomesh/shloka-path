@@ -57,7 +57,13 @@ for (const address of ['read/vsn-names-7', 'ekadashi/read']) {
     await page.evaluate(() => document.fonts.ready)
     await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1)
     await page.locator('#vsn-names-7').evaluate((verse) => verse.scrollIntoView())
-    const start = await topOf(page, 'vsn-names-7')
+    // Verses are laid out as they come near the screen, which can still move this one a little.
+    let start = NaN
+    await expect.poll(async () => {
+      const before = start
+      start = await topOf(page, 'vsn-names-7')
+      return start - before
+    }, { intervals: [250] }).toBe(0)
     await page.keyboard.press('ArrowRight')
     await expect.poll(async () => Math.abs((await topOf(page, 'vsn-names-8')) - start)).toBeLessThanOrEqual(1)
     await page.keyboard.press('ArrowLeft')

@@ -15,7 +15,7 @@
     />
     Learn by ear
   </label>
-  <p {id}>Hear a line and say it twice, then say the lines so far together. You don’t need to look at the screen.</p>
+  <p {id}>Hear a short piece and say it twice, then put the pieces together until you have the whole verse. You don’t need to look at the screen.</p>
 </div>
 
 <style>

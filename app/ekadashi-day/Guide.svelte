@@ -1,17 +1,18 @@
 <script lang="ts">
-  import { untrack } from 'svelte'
   import dayVerses from '../../content/ekadashi/day-verses.json'
   import stories from '../../content/ekadashi/stories.json'
   import type { Line } from '../../content/types'
+  import { chosen } from '../almanac/place.svelte'
   import BreakFast from '../ekadashi/BreakFast.svelte'
-  import { daysBetween, endingsOf, whenIs, writeDate } from '../ekadashi/calendar'
+  import { daysBetween, endingsOf, iskconReason, whenIs, writeDate } from '../ekadashi/calendar'
   import Days from '../ekadashi/Days.svelte'
-  import { savedPlace } from '../ekadashi/saved'
+  import { ekadashiDays } from '../ekadashi/city-days.svelte'
+  import { savedKeeps, savedPlace, saveKeeps, type Keeps } from '../ekadashi/saved'
   import { currentDay } from '../ekadashi/today.svelte'
   import Choice from '../lib/Choice.svelte'
   import { findVerse } from '../lib/text'
   import { customs, intentionSources, padma, prayerSources, type Source } from './customs'
-  import { fastDays, fastToGuide, partNow, savedKeeps, saveKeeps, shiftDay, type Keeps, type Part } from './day'
+  import { fastDays, fastToGuide, partNow, shiftDay, type Part } from './day'
   import Sources from './Sources.svelte'
   import Verse from './Verse.svelte'
 
@@ -56,17 +57,31 @@
     return `is ${whenIs(keeps === 'both' ? date : { ...date, smarta: days[0]!, vaishnava: days[0]! }, day.value)}`
   })
 
-  // Chosen once, so that a part never closes while someone is reading it.
-  const now = untrack(() => parts.find(({ id }) => id === rest[0])?.id ?? (date && partNow(date, keeps, day.value, new Date().getHours())))
+  // Chosen once, when the dates are there, so that a part never closes while someone is reading it.
+  let now = $state<Part>()
+  $effect.pre(() => {
+    if (!now && date) now = parts.find(({ id }) => id === rest[0])?.id ?? partNow(date, keeps, day.value, new Date().getHours())
+  })
 
   const when = (shift: number) => days.map((one) => writeDate(shiftDay(one, shift))).join(' or ')
 </script>
 
 <h1>Guide for the day</h1>
+<p class="quiet">Dates for {chosen.place.name}. <a href="#/ekadashi/city">Change city</a></p>
+<p class="quiet" role="status">
+  {#if ekadashiDays.state === 'working'}
+    Working out the dates for {chosen.place.name} on this device…
+  {:else if ekadashiDays.state === 'failed'}
+    The dates for {chosen.place.name} could not be worked out. Close the app and open it again, or choose another city.
+  {/if}
+</p>
 
 {#if date}
   <h2>{date.name} Ekadashi {heading}</h2>
   {#if keeps === 'both'}<Days {date} />{:else}<p>{writeDate(days[0]!)}</p>{/if}
+  {#if date.iskcon && keeps !== 'smarta'}
+    <p class="quiet">ISKCON temples may fast a day later, on {writeDate(date.iskcon)}. {iskconReason} If you follow them, move each day in this guide by one and take the time to break the fast from your temple.</p>
+  {/if}
   <p>
     Ekadashi is the eleventh day of the waxing and the waning moon. It is kept for Viṣṇu, with a fast, reading and prayer.
   </p>
@@ -88,7 +103,7 @@
       <details open={id === now}>
         <summary><h2>{title}</h2><span>{when(from)}</span></summary>
         {#if id === 'after'}
-          <h3>When, in Dallas</h3>
+          <h3>When, in {chosen.place.name}</h3>
           <BreakFast endings={endingsOf(date).filter(({ tradition }) => keeps === 'both' || keeps === tradition)} dated />
           <p>We calculated these times. If your temple gives another, follow your temple.</p>
         {/if}
@@ -128,7 +143,7 @@
     <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     Claude wrote this guide, its translations and its retellings from the sources named. No person has checked them yet.
   </p>
-{:else}
+{:else if ekadashiDays.state === 'ready'}
   <p>The dates in this copy of the app have run out. Update the app to get more.</p>
 {/if}
 

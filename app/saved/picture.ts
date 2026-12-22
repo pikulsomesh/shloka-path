@@ -1,4 +1,7 @@
 import { tick } from 'svelte'
+import { familyOf } from '../lib/script-fonts'
+import { settings } from '../lib/settings.svelte'
+import { languages } from '../meanings/languages'
 import type { Share } from './subject'
 
 const WIDTH = 1080
@@ -34,14 +37,16 @@ function readLook() {
     probe.style.color = `var(--${name})`
     return getComputedStyle(probe).color
   }
-  const family = (name: string) => {
-    probe.style.fontFamily = `var(--${name})`
+  const family = (name: string, first?: string) => {
+    probe.style.fontFamily = `${first ? `'${first}', ` : ''}var(--${name})`
     return getComputedStyle(probe).fontFamily
   }
+  const { script } = languages[settings.meanings]
   const look = {
     paper: colour('paper'), ink: colour('ink'), muted: colour('muted'), accent: colour('accent'), wash: colour('accent-wash'),
     line: colour('line'), mark: colour('mark'), panel: colour('panel'), panelEnd: colour('panel-end'),
     script: family('script'), roman: family('verse'), ui: family('ui'),
+    meaning: script === 'devanagari' ? family('deva') : family('verse', familyOf(script)),
   }
   probe.remove()
   return look
@@ -68,11 +73,12 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   await tick() // The page takes on a newly chosen script, and its typeface, a moment after this is called.
   const look = readLook()
   const sanskrit = [share.speaker, ...share.lines.flat(), share.parts, ...share.words.map(({ word }) => word)].join(' ')
-  const plain = [share.title, share.meaning, ...share.words.map(({ meaning }) => meaning), share.unreviewed, share.by].join(' ')
+  const meanings = [share.meaning, ...share.words.map(({ meaning }) => meaning)].join(' ')
   // A canvas does not wait for typefaces by itself. If one cannot be loaded, the device's own is used.
   await Promise.allSettled([
     document.fonts.load(`40px ${look.script}`, sanskrit),
-    document.fonts.load(`40px ${look.roman}`, plain),
+    document.fonts.load(`40px ${look.meaning}`, meanings),
+    document.fonts.load(`40px ${look.roman}`, share.title),
     document.fonts.load(`700 40px ${look.roman}`, 'Shloka Path'),
   ])
 
@@ -113,14 +119,14 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share): Prom
   const panelRows = rows.length
 
   y += 44
-  if (share.meaning) add(share.meaning, { size: 42, leading: 1.4, colour: look.ink, family: look.roman }, { align: share.meaning.length < 90 ? 'center' : 'left' })
+  if (share.meaning) add(share.meaning, { size: 42, leading: 1.4, colour: look.ink, family: look.meaning }, { align: share.meaning.length < 90 ? 'center' : 'left' })
   for (const { word, meaning } of share.words) {
     const left = 380
     const top = y
     add(word, { size: 36, leading: 1.4, colour: look.accent, family: look.script }, { room: left - 24 })
     const below = y
     y = top
-    add(meaning, { size: 34, leading: 1.48, colour: look.ink, family: look.roman }, { x: EDGE + left, room: ROOM - left })
+    add(meaning, { size: 34, leading: 1.48, colour: look.ink, family: look.meaning }, { x: EDGE + left, room: ROOM - left })
     y = Math.max(y, below) + 10
   }
 

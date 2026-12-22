@@ -23,3 +23,18 @@ export const dallasSmarta: Days = [
 
 /** https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi, which also says that 2027 has none. */
 export const vaikuntha = ['2026-12-20', '2028-01-08']
+
+const inCity = (latitude: number, longitude: number, timeZone: string, ...[bhishma, rama, narasimha, krishna, vamana, gita]: string[]) => ({
+  place: { latitude, longitude, timeZone },
+  days: [
+    ['bhishma-ashtami', bhishma], ['rama-navami', rama], ['narasimha-jayanti', narasimha],
+    ['janmashtami', krishna], ['vamana-jayanti', vamana], ['gita-jayanti', gita],
+  ] as Days,
+})
+
+/** The same site for other cities: haindavam.org/festivals/festival_calendar/london, /mumbai and /melbourne. */
+export const cities2026 = [
+  inCity(51.5074, -0.1278, 'Europe/London', '2026-01-26', '2026-03-26', '2026-04-29', '2026-09-03', '2026-09-23', '2026-12-20'),
+  inCity(19.0728, 72.8826, 'Asia/Kolkata', '2026-01-26', '2026-03-26', '2026-04-30', '2026-09-04', '2026-09-23', '2026-12-20'),
+  inCity(-37.814, 144.9633, 'Australia/Melbourne', '2026-01-26', '2026-03-27', '2026-04-30', '2026-09-04', '2026-09-23', '2026-12-20'),
+]

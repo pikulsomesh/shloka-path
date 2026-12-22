@@ -1,5 +1,8 @@
 import { expect, test } from 'vitest'
-import { allDates, breaksOn, daysBetween, reasons, today, upcoming, whenIs, writeDate, writeWindow, type Ekadashi } from '../../../app/ekadashi/calendar'
+import saved from '../../../content/ekadashi/dallas.json'
+import { breaksOn, daysBetween, reasons, today, upcoming, whenIs, writeDate, writeWindow, type Ekadashi } from '../../../app/ekadashi/calendar'
+
+const allDates = saved as Ekadashi[]
 
 const same: Ekadashi = { name: 'Saphalā', smarta: '2027-01-02', vaishnava: '2027-01-02', breakFast: { smarta: ['2027-01-03T13:33', '2027-01-03T15:32'], vaishnava: ['2027-01-03T11:12', '2027-01-03T17:33'] } }
 const split: Ekadashi = { name: 'Mokṣadā', smarta: '2026-12-19', vaishnava: '2026-12-20', reason: 'short-dvadashi', breakFast: { smarta: ['2026-12-20T14:07', '2026-12-20T15:24'], vaishnava: ['2026-12-21T07:26', '2026-12-21T10:45'] } }
