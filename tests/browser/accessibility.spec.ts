@@ -23,7 +23,8 @@ const pages = [
   'names/avatars',
   'names/repeats',
   'names/others',
-  'name/1',
+  'ekadashi/city',
+  'ekadashi/calendar',
 ]
 
 const scripts = ['bengali', 'gujarati', 'kannada', 'malayalam', 'odia', 'tamil', 'telugu']

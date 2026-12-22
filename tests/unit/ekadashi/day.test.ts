@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { allDates, type Ekadashi } from '../../../app/ekadashi/calendar'
+import { cityDates, type Ekadashi } from '../../../app/ekadashi/calendar'
 import { customs, padma } from '../../../app/ekadashi-day/customs'
 import { fastDays, fastToGuide, partNow, shiftDay } from '../../../app/ekadashi-day/day'
 import { fitsMetre } from '../../../app/lib/metre'
@@ -41,7 +41,7 @@ test('days are shown for the chosen tradition', () => {
 })
 
 test('every Ekadashi in the dates has an entry, and every chapter link stands in order', () => {
-  expect(Object.keys(stories).sort()).toEqual([...new Set(allDates.map(({ name }) => name))].sort())
+  expect(Object.keys(stories).sort()).toEqual([...new Set(cityDates().map(({ name }) => name))].sort())
   expect(padma(38).href).toMatch(/doc365615\.html$/)
   expect(padma(63).href).toMatch(/doc365640\.html$/)
   for (const story of Object.values(stories)) if ('text' in story) expect(findVerse(story.text)).toBeDefined()

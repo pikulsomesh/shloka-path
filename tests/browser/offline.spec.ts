@@ -82,13 +82,23 @@ test('the whole text can be read without a connection', async ({ page, context }
   expect(unread).toEqual([])
 })
 
+test('dates for another city can be worked out without a connection', async ({ page, context }) => {
+  await page.goto('./')
+  await saved(page)
+  await context.setOffline(true)
+  await page.goto('./#/ekadashi/city')
+  await page.getByLabel('City').fill('Bombay')
+  await page.getByRole('button', { name: 'Mumbai' }).click()
+  await expect(page.getByRole('heading', { name: 'Dates for Mumbai' })).toBeVisible({ timeout: 20_000 })
+})
+
 test('every file of the build is saved, apart from those left out on purpose', async ({ page }) => {
   await page.goto('./')
   await saved(page)
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
     .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()

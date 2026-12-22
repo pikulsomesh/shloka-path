@@ -1,7 +1,7 @@
 // Writes the festival days that the app reads:
 //   node tools/festivals/write.ts
 import { writeFileSync } from 'node:fs'
-import { DALLAS } from '../ekadashi/calculate.ts'
+import { DALLAS } from '../../app/almanac/calculate.ts'
 import { YEARS } from '../ekadashi/write.ts'
 import { festivals } from './calculate.ts'
 
