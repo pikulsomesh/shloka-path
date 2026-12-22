@@ -10,7 +10,7 @@ test('every theme has its own address, and only names that exist', () => {
   expect(new Set(ids).size).toBe(ids.length)
   for (const theme of themes) {
     expect(theme.id).toMatch(/^[a-z]+$/)
-    expect(['repeats', 'others']).not.toContain(theme.id)
+    expect(['repeats', 'others', 'commentaries', 'questions']).not.toContain(theme.id)
     expect(theme.title && theme.about, theme.id).toBeTruthy()
     for (const { title, names: places } of theme.groups) {
       const numbers = places.map(({ n }) => n)
