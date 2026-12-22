@@ -1,12 +1,28 @@
 <script lang="ts" module>
-  import { findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { findText, findVerse, nameOf, texts, verseTitle } from '../lib/text'
+  import { fetchAll } from '../lib/chapters'
+  import { menuLanguage } from '../lib/language.svelte'
+  import { sourceOf, verseSource, type Source } from '../meanings/sources'
+  import { translate, translationsOf } from '../meanings/translations.svelte'
+  import { settings, show } from '../lib/settings.svelte'
   import { buildIndex, type SearchIndex } from './search'
 
-  let saved: SearchIndex | undefined
+  /** The chapters that are fetched when needed are all here, or some could not be fetched. */
+  let whole = $state(false)
 
-  /** Built once, the first time somebody searches. */
-  const everything = () =>
-    (saved ??= buildIndex(
+  let saved: { index: SearchIndex; made: unknown[] } | undefined
+
+  /** Built the first time somebody searches, and again after a change of language. */
+  function everything(): SearchIndex {
+    const made = [whole, menuLanguage(), settings.meanings, translationsOf(settings.meanings)]
+    if (!saved || made.some((each, i) => each !== saved!.made[i])) saved = { index: build(), made }
+    return saved.index
+  }
+
+  const translated = (source: Source, english: string | undefined) => (english ? translate(source, english) : undefined)
+
+  const build = () =>
+    buildIndex(
       texts.flatMap((text) =>
         text.sections.flatMap((section) =>
           section.verses.map((verse) => ({
@@ -15,39 +31,52 @@
             title: [text.title, section.id !== 'names' && section.title !== text.title && verse.number ? section.title : '', verseTitle(verse, section)].filter(Boolean).join(' · '),
             number: verse.number,
             meaning: verse.meaning,
+            translated: translated(verseSource(verse), verse.meaning),
             lines: verse.lines.map((line) => ({
               printed: line.printed,
-              words: line.words.map((word) => ({ name: word.name, form: word.form, meaning: nameOf(word)?.meaning ?? word.meaning })),
+              words: line.words.map((word) => {
+                const meaning = nameOf(word)?.meaning ?? word.meaning
+                return { name: word.name, form: word.form, meaning, ...(word.name && { translated: translated(sourceOf(word), meaning) }) }
+              }),
             })),
           })),
         ),
       ),
-    ))
+    )
 
-  /** The text on the page. Its address is #/read/<verse id>, or just #/read. */
-  const reading = (): string => findVerse(location.hash.split('/')[2] ?? '')?.text.id ?? texts[0]!.id
+  /** The text on the page. Its address is #/read/<verse id> or #/read/text/<text id>. */
+  const reading = (): string => {
+    const [, , verse, text] = location.hash.split('/')
+    return (findVerse(verse ?? '')?.text ?? findText(text) ?? texts[0]!).id
+  }
 </script>
 
 <script lang="ts">
-  import { settings, show } from '../lib/settings.svelte'
   import { search, type Hit } from './search'
+  import { t } from '../lib/labels'
 
   interface Props {
     label?: string
     /** Where a result leads. Without it, to its place in Read. */
     address?: (hit: Hit) => string
   }
-  let { label = 'Find a verse, name or meaning', address = inRead }: Props = $props()
+  let { label = t('Find a verse, name or meaning'), address = inRead }: Props = $props()
 
   let query = $state('')
   const typed = $derived(query.trim())
+  $effect(() => {
+    if (!typed || whole) return
+    const rest = fetchAll()
+    if (rest) rest.then(() => (whole = true), () => {}) // Without a connection it finds what is here.
+    else whole = true
+  })
   const found = $derived(typed ? search(everything(), typed, 40, reading()) : { hits: [], total: 0 })
 
   const message = $derived.by(() => {
     if (!typed) return ''
-    if (found.total > found.hits.length) return `${found.total} found. These are the closest ${found.hits.length}.`
-    if (found.total > 0) return `${found.total} found`
-    return typed.length < 2 ? 'Type at least two letters, or a number.' : 'Nothing found. Try the start of the word, or an English word from its meaning.'
+    if (found.total > found.hits.length) return t`${found.total} found. These are the closest ${found.hits.length}.`
+    if (found.total > 0) return t`${found.total} found`
+    return typed.length < 2 ? t('Type at least two letters, or a number.') : t('Nothing found. Try the start of the word, or an English word from its meaning.')
   })
 
   function inRead(hit: Hit): string {
@@ -97,7 +126,7 @@
         <li>
           <a href={address(hit)} onclick={(event) => follow(event, hit)}>
             <span class="sanskrit" lang="sa">{show(hit.kind === 'name' ? hit.form : hit.line)}</span>
-            {#if hit.kind === 'name' && hit.meaning}<span>{hit.meaning}</span>{/if}
+            {#if hit.kind === 'name' && hit.meaning}<span lang={hit.translated ? settings.meanings : 'en'}>{hit.translated ?? hit.meaning}</span>{/if}
             <span class="place">{hit.kind === 'name' ? `Name ${hit.name} · ` : ''}{hit.title}</span>
           </a>
         </li>

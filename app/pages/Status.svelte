@@ -1,14 +1,18 @@
 <script lang="ts">
   import roadmap from '../../content/roadmap.json'
+  import { t } from '../lib/labels'
 
-  const words: Record<string, string> = { live: 'Live', next: 'Next', later: 'Later' }
+  // labels
+  const words: Record<string, string> = {
+    live: 'Live', next: 'Next', later: 'Later',
+  }
 </script>
 
 <h1>What is new and next</h1>
 <ol>
   {#each roadmap.milestones as item (item.id)}
     <li data-state={item.state}>
-      <span class="state">{words[item.state]}</span>
+      <span class="state">{t(words[item.state]!)}</span>
       <span>{item.title}</span>
     </li>
   {/each}

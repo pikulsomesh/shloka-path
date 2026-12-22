@@ -35,10 +35,10 @@
   <p>The stories could not be loaded. Check your connection, then open this page again.</p>
 {:else if story}
   <article>
-    <h1>{story.title}</h1>
+    <h1 lang="en">{story.title}</h1>
     {@render label()}
-    {#each story.text as paragraph, i (i)}<p>{paragraph}</p>{/each}
-    {#if story.note}<p class="note">{story.note}</p>{/if}
+    {#each story.text as paragraph, i (i)}<p lang="en">{paragraph}</p>{/each}
+    {#if story.note}<p class="note" lang="en">{story.note}</p>{/if}
     <p class="quiet">
       Source: {story.source.work}. {story.source.place}.{#if story.source.translation}{' '}The English translation used: {story.source.translation}.{/if}
     </p>
@@ -60,7 +60,7 @@
     <ul>
       {#each file.stories as { id, title, names: own } (id)}
         <li>
-          <a href="#/stories/{id}"><strong>{title}</strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
+          <a href="#/stories/{id}"><strong lang="en">{title}</strong> <span class="sanskrit" lang="sa">{show(names[own[0]! - 1]!.roman)}</span></a>
         </li>
       {/each}
     </ul>

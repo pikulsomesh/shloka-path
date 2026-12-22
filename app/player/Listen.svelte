@@ -3,7 +3,11 @@
   import Choice from '../lib/Choice.svelte'
   import { playerKeys } from './keys'
   import { dandaAfter } from '../lib/metre'
-  import { findVerse } from '../lib/text'
+  import LanguageTag from '../lib/LanguageTag.svelte'
+  import Shelf from '../lib/Shelf.svelte'
+  import { noteText } from '../lib/shelves.svelte'
+  import TextOptions from '../lib/TextOptions.svelte'
+  import { findText, findVerse } from '../lib/text'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { describeRange } from './catalog'
@@ -16,14 +20,25 @@
   import { catalog } from './source'
   import { turnText } from './sound'
   import { voices } from '../voice/voices.svelte'
+  import { t } from '../lib/labels'
 
-  /** #/listen/vsn-names-5 opens with that verse chosen. */
+  /** #/listen/vsn-names-5 opens with that verse chosen, #/listen/text/gita with that text, and #/listen/now as it was left. */
   let { rest }: { rest: string[] } = $props()
   const verse = $derived(rest[0])
 
   const session = playerSession()
   const { player } = session
   const sections = [...new Set(catalog.items.map((item) => item.verse.section))]
+
+  $effect(() => {
+    const text = verse === 'text' && findText(rest[1])
+    if (!text) return
+    untrack(() => {
+      const { kind, text: before } = session.preferences
+      if (kind !== 'whole' || before !== text.id) session.chooseText(text.id)
+      noteText(text.id)
+    })
+  })
 
   $effect(() => {
     if (verse && catalog.items.some((item) => item.verse.id === verse)) {
@@ -39,7 +54,7 @@
   const shown = $derived(player.active ? player.item : (session.playable[session.place] ?? session.chosen[0]))
   const verseShown = $derived(shown && findVerse(shown.verse.id)?.verse)
 
-  const label = $derived(session.place > 0 ? 'Continue' : 'Play')
+  const label = $derived(session.place > 0 ? t('Continue') : t('Play'))
   const minutes = $derived(session.length === undefined ? undefined : Math.max(1, Math.round(session.length / 60)))
 
   const kinds: { value: ChoiceKind; label: string }[] = [
@@ -73,11 +88,12 @@
       {#if shown && verseShown}
         <p class="where">
           <strong>{describeRange(shown.verse, shown.verse)}</strong>
+          <LanguageTag language={findText(shown.verse.text.id)!.language} />
           {#if player.active}
             <span data-testid="place">
               {player.index + 1} of {player.items.length}{player.options.repeats > 1 ? `, time ${player.round} of ${player.options.repeats}` : ''}
             </span>
-          {:else if minutes}
+          {:else if minutes && session.playable.length > 0}
             <span>About {minutes} {minutes === 1 ? 'minute' : 'minutes'}{session.place > 0 ? ' left' : ''}</span>
           {/if}
           <span class="script"><ScriptButton /></span>
@@ -115,10 +131,12 @@
           <p>In the voice “{shown.voice}”, recorded on this device.</p>
         {:else if catalog.placeholder}
           <p>The chanting has not been made yet. You will hear soft test tones, one for each syllable.</p>
-        {:else if shown && shown.verse.audioReview !== 'approved'}
+        {:else if session.playable.length > 0 && shown && shown.verse.audioReview !== 'approved'}
           <p><span class="label">Unreviewed</span> A computer voice made this chanting, and no person has checked it yet.</p>
         {/if}
-        {#if session.missing > 0}
+        {#if session.playable.length === 0}
+          <p>There is no chanting for this yet.</p>
+        {:else if session.missing > 0}
           <p>{session.missing} {session.missing === 1 ? 'line has' : 'lines have'} no sound yet and will be passed over.</p>
         {/if}
         {#if player.skipped.length > 0}
@@ -128,6 +146,7 @@
     </section>
 
     <section class="choices" aria-label="Choices">
+      <Shelf fold="All texts" open={choices.kind === 'whole' ? findText(choices.text) : undefined} href={({ id }) => `#/listen/text/${id}`} />
       <div>
         <label class="tick">
           <input type="checkbox" checked={choices.meanings} onchange={(event) => session.showMeanings(event.currentTarget.checked)} />
@@ -148,7 +167,7 @@
             <label class="field">
               <span>Text</span>
               <select value={choices.text} onchange={(event) => session.chooseText(event.currentTarget.value)}>
-                {#each texts as text (text.id)}<option value={text.id}>{text.title}</option>{/each}
+                <TextOptions />
               </select>
             </label>
           {:else if choices.kind === 'one'}
@@ -177,7 +196,7 @@
                   {/if}
                   {#if ready.length}
                     <optgroup label="Ready-made">
-                      {#each ready as list (list.id)}<option value={list.id}>{list.name}</option>{/each}
+                      {#each ready as list (list.id)}<option value={list.id}>{t(list.name)}</option>{/each}
                     </optgroup>
                   {/if}
                 </select>

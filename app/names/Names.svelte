@@ -9,13 +9,17 @@
   import NameRow from './NameRow.svelte'
   import Repeat from './Repeat.svelte'
   import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
+  import { t } from '../lib/labels'
 
   /** Nothing, a theme, "repeats" (with the number of a name to open at), "others" or "commentaries". */
   let { rest }: { rest: string[] } = $props()
 
   const same = repeated(names)
   const page = $derived(rest[0] ?? '')
-  const titles: Record<string, string> = { repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side' }
+  // labels
+  const titles: Record<string, string> = {
+    repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side',
+  }
 
   let file = $state.raw<ThemeFile | null>(null)
   let failed = $state(false)
@@ -23,7 +27,7 @@
   /** Only these are translated. The rest of the page is in English. */
   const meanings = $derived((theme?.groups ?? []).flatMap((group) => group.names.map(({ n }): Piece => [nameSource(names[n - 1]!), names[n - 1]!.meaning])))
   const others = $derived(file ? withoutTheme(names, file.themes) : [])
-  const title = $derived(theme?.title ?? titles[page] ?? 'Names by theme')
+  const title = $derived(theme?.title ?? titles[page] ?? t('Names by theme'))
 
   loadThemes().then((loaded) => (file = loaded), () => (failed = true))
 
@@ -62,7 +66,7 @@
       {#each others as name (name.n)}<NameRow {name} />{/each}
     </ul>
   {:else}
-    <p>{theme ? theme.about : 'The thousand names of Viṣṇu, grouped by what they mean. A name can be in more than one theme.'}</p>
+    <p>{theme ? t(theme.about) : 'The thousand names of Viṣṇu, grouped by what they mean. A name can be in more than one theme.'}</p>
     {#if file.review === 'unreviewed'}
       <p class="quiet">
         <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
@@ -102,14 +106,14 @@
         {/each}
         <li>
           <a href="#/names/repeats">
-            <strong>{titles.repeats}</strong>
+            <strong>{t(titles.repeats)}</strong>
             <span class="quiet">{same.length} names</span>
             <span class="about">The same name in different places, such as <span class="sanskrit" lang="sa">{show(same[0]![0]!.roman)}</span>, and what the commentary says each time.</span>
           </a>
         </li>
         <li>
           <a href="#/names/commentaries">
-            <strong>{titles.commentaries}</strong>
+            <strong>{t(titles.commentaries)}</strong>
             <span class="about">Names that Śaṅkara explains one way and another commentary explains differently.</span>
           </a>
         </li>

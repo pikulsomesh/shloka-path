@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { writeTime } from '../lib/dates'
   import '../progress/buttons.css'
   import { syncing } from './sync.svelte'
 
@@ -7,13 +8,13 @@
 
   let asking = $state(false)
 
-  const time = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' })
+  const time = (at: Date | number) => writeTime(at, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }, [])
 </script>
 
 {#if syncing.state === 'on'}
   <p>
     Signed in as {syncing.email}.
-    {#if syncing.syncedAt}<span data-testid="synced">Last synced {time.format(syncing.syncedAt)}.</span>{/if}
+    {#if syncing.syncedAt}<span data-testid="synced">Last synced {time(syncing.syncedAt)}.</span>{/if}
   </p>
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my account">

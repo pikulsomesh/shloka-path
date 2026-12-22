@@ -12,7 +12,7 @@
 <p>
   Claude, an AI model by Anthropic, wrote the explanations, the meanings of whole name verses, and the meanings of the texts
   that have no open translation. For the thousand names it followed the commentary below. No person has checked them yet.
-  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu. No reader
+  Claude also translated the English meanings into Hindi, Odia, Bengali, Gujarati, Kannada, Malayalam, Tamil and Telugu, and the menus and buttons into Hindi and Odia. No reader
   of those languages has checked them yet.
 </p>
 <p>
@@ -34,9 +34,10 @@
   compared with copies by V. Sadagopan and <a href="https://github.com/stotrasamhita/stotra-sangrahah">Stotra Samhita</a>.
 </p>
 <p>
-  The Sanskrit of Bhagavad Gītā chapters 12 and 15 comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is
-  in the public domain. Its English meanings here were written for this app by Claude and have not been checked by a person
-  yet.
+  The Sanskrit of the Bhagavad Gītā comes from <a href="https://github.com/gita/gita">gita/gita</a>, which is in the public
+  domain. The word breaks of sixteen chapters were worked out with the help of the
+  <a href="https://github.com/OliverHellwig/sanskrit">Digital Corpus of Sanskrit</a> by Oliver Hellwig, shared under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and changed for this app. The English meanings were written for this app by Claude and have not been checked by a person yet.
 </p>
 <p>
   The Venkatesha Suprabhatam is traditional, by Prativādibhayaṅkara Aṇṇan (15th century). Its wording was compared across

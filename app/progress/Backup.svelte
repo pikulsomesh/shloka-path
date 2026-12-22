@@ -11,6 +11,7 @@
   import { saved } from '../saved/saved.svelte'
   import { resetSettings } from './settings-link.svelte'
   import { voices } from '../voice/voices.svelte'
+  import { t } from '../lib/labels'
 
   let message = $state('')
   let asking = $state(false)
@@ -18,7 +19,7 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial', 'shloka-path-texts']
 
   function clearDevice() {
     thisDevice.choose('auto')
@@ -34,7 +35,7 @@
   }
 
   function saving() {
-    if (!progress.store) throw new FormatError('This browser is not letting the app save, so there is nothing to export, import or delete.')
+    if (!progress.store) throw new FormatError(t('This browser is not letting the app save, so there is nothing to export, import or delete.'))
     return progress.store
   }
 
@@ -64,8 +65,8 @@
       link.click()
       noteExport(now)
       setTimeout(() => URL.revokeObjectURL(url), 60_000)
-      return `Your progress was sent to your downloads as ${name}.`
-    }, 'Your progress could not be exported. Try again.')
+      return t`Your progress was sent to your downloads as ${name}.`
+    }, t('Your progress could not be exported. Try again.'))
 
   async function importFile() {
     const file = picker.files?.[0]
@@ -76,18 +77,20 @@
       try {
         data = JSON.parse(text)
       } catch {
-        throw new FormatError('This is not a Shloka Path progress file.')
+        throw new FormatError(t('This is not a Shloka Path progress file.'))
       }
       const progressInFile = parseProgress(data)
       const kept = keptInFile(data)
       const added = await saving().importFile(progressInFile)
       const keptAdded = saved.add(kept)
       const history = added === 0
-        ? 'Everything in your practice history was already here.'
-        : `${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
-      if (keptAdded === 0) return `Imported. ${history}`
-      return `Imported. ${history} ${keptAdded} ${keptAdded === 1 ? 'favourite or note was' : 'favourites and notes were'} added.`
-    }, 'The file could not be imported. Nothing was changed.')
+        ? t('Everything in your practice history was already here.')
+        : added === 1
+          ? t('1 new entry was added to your practice history.')
+          : t`${added} new entries were added to your practice history.`
+      if (keptAdded === 0) return t`Imported. ${history}`
+      return keptAdded === 1 ? t`Imported. ${history} 1 favourite or note was added.` : t`Imported. ${history} ${keptAdded} favourites and notes were added.`
+    }, t('The file could not be imported. Nothing was changed.'))
     // Lets the same file be chosen again.
     picker.value = ''
   }
@@ -103,8 +106,8 @@
       clearDevice()
       saved.clear()
       asking = false
-      return 'Your progress was deleted.'
-    }, 'Your progress could not be deleted. Try again.')
+      return t('Your progress was deleted.')
+    }, t('Your progress could not be deleted. Try again.'))
 </script>
 
 <section aria-labelledby="backup-heading">

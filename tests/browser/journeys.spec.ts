@@ -32,7 +32,7 @@ test('listening follows a choice made after reading something else', async ({ pa
   const playing = page.getByRole('region', { name: 'Now playing' })
   await expect(playing).toContainText(/verse 3/i)
   await open(page, 'Read')
-  await title(page, 'Viṣṇu Sahasranāma')
+  await title(page, 'Read')
   await page.goto('./#/listen/vsn-names-8')
   await expect(playing).toContainText(/verse 8/i)
   await page.getByRole('button', { name: 'Play', exact: true }).click()
@@ -62,7 +62,7 @@ test('a lesson waits while the learner looks up a word', async ({ page }) => {
 })
 
 test('searching for the same verse again goes back to it', async ({ page }) => {
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   for (let turn = 0; turn < 2; turn++) {
     await page.getByRole('searchbox').fill('9')
     await page.getByRole('searchbox').press('Enter')
@@ -77,7 +77,7 @@ test('searching for the same verse again goes back to it', async ({ page }) => {
 test('the script chosen in Settings is used on every screen', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
-  for (const address of ['read', 'listen/vsn-names-1', 'practise/vsn-names-1', 'ekadashi/read']) {
+  for (const address of ['read/text/vsn', 'listen/vsn-names-1', 'practise/vsn-names-1', 'ekadashi/read']) {
     await page.goto(`./#/${address}`)
     await expect(page.getByRole('main'), address).toContainText('विश्वं')
   }

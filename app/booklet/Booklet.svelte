@@ -1,4 +1,7 @@
 <script lang="ts">
+  import TextOptions from '../lib/TextOptions.svelte'
+  import { fetchVerses } from '../lib/chapters'
+  import { t } from '../lib/labels'
   import { tick } from 'svelte'
   import type { Meanings } from '../../content/types'
   import { install } from '../help/install.svelte'
@@ -8,7 +11,7 @@
   import { scripts } from '../lib/scripts'
   import { settings } from '../lib/settings.svelte'
   import { texts } from '../lib/text'
-  import MeaningChoice from '../meanings/MeaningChoice.svelte'
+  import LanguageChoice from '../meanings/LanguageChoice.svelte'
   import Pages, { type Reading, type Extra } from './Pages.svelte'
 
   /** #/print/gita opens with that text chosen. */
@@ -45,7 +48,7 @@
   let before = ''
   function name() {
     before ||= document.title
-    document.title = `${title} (${scripts[settings.script].name})`
+    document.title = `${title} (${t(scripts[settings.script].name)})`
   }
   function unname() {
     if (before) document.title = before
@@ -57,6 +60,7 @@
     working = true
     try {
       await meanings.catch(() => {})
+      await fetchVerses(sections.flatMap(({ verses }) => verses.map(({ id }) => id)))
       await tick()
       await document.fonts.ready // Otherwise the first copy could come out in another typeface.
     } finally {
@@ -80,7 +84,7 @@
     <label>
       Text
       <select bind:value={chosen}>
-        {#each texts as { id, title } (id)}<option value={id}>{title}</option>{/each}
+        <TextOptions />
       </select>
     </label>
     {#if text.sections.length > 1}
@@ -96,7 +100,7 @@
     <Choice label="Lines" bind:value={reading} options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} />
     <Choice label="Letters on paper" bind:value={letters} options={[{ value: '14', label: 'Medium' }, { value: '18', label: 'Large' }, { value: '24', label: 'Huge' }]} />
     <Choice label="Meanings" bind:value={extra} options={[{ value: 'none', label: 'None' }, { value: 'verse', label: 'Each verse' }, { value: 'word', label: 'Each word' }]} />
-    {#if extra !== 'none'}<MeaningChoice />{/if}
+    {#if extra !== 'none'}<LanguageChoice />{/if}
     <Choice label="Page" bind:value={paper} options={[{ value: 'full', label: 'Full sheet' }, { value: 'small', label: 'Small (A5)' }]} />
   </div>
   {#if paper === 'small'}

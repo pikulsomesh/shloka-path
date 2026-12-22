@@ -8,7 +8,7 @@ import { draftText } from '../../tools/newtext/draft'
 import { identifyMetre } from '../../tools/newtext/metre'
 
 const lexicon = buildLexicon([])
-const HEAD = 'title: Test\nsource: Traditional\nlicence: Public domain\n\n'
+const HEAD = 'title: Test\nsource: Traditional\nlicence: Public domain\nlanguage: sa\n\n'
 const draft = (body: string, head = HEAD) => draftText('test', head + body, lexicon, 5)
 const versesOf = (body: string) => draft(body).parts.flatMap(({ part }) => part.verses)
 
@@ -17,7 +17,7 @@ const SECOND = 'यस्य द्विरदवक्त्राद्या
 
 test('a verse becomes Roman lines with breaks, a metre and an unreviewed label', () => {
   const { info, parts } = draft(`${FIRST}meaning: A prayer.\n`)
-  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, source: 'Traditional', licence: 'Public domain' })
+  expect(info).toEqual({ id: 'test', title: 'Test', order: 5, kind: 'hymns', language: 'sa', source: 'Traditional', licence: 'Public domain' })
   expect(parts).toHaveLength(1)
   const verse = parts[0]!.part.verses[0]!
   expect(verse).toMatchObject({
@@ -49,7 +49,7 @@ test('a line of the wrong length is not excused by the job itself', () => {
   const { parts, report } = draft(wrong)
   expect(parts[0]!.part.verses[0]!.metreNote).toBeUndefined()
   expect(report).toContain('Must be fixed')
-  expect(report).toContain('line 5 has 17 syllables')
+  expect(report).toContain('line 6 has 17 syllables')
   const excused = draft(`${wrong}metre note: The source has it.\n`)
   expect(excused.parts[0]!.part.verses[0]!.metreNote).toBe('The source has it.')
   expect(excused.report).not.toContain('Must be fixed')
@@ -57,6 +57,8 @@ test('a line of the wrong length is not excused by the job itself', () => {
 
 test('files that cannot be used are refused, with the reason', () => {
   expect(() => draft(FIRST, 'title: Test\nlicence: x\n\n')).toThrow('"source:" is missing')
+  expect(() => draft(FIRST, 'title: Test\nsource: x\nlicence: x\n\n')).toThrow('"language:" is missing')
+  expect(() => draft(FIRST, 'title: Test\nsource: x\nlicence: x\nlanguage: Klingon\n\n')).toThrow('"language:" must be one of')
   expect(() => draft(FIRST, HEAD.replace('Traditional', 'https://sanskritdocuments.org/doc_x.html'))).toThrow('may not be used')
   expect(() => draft(FIRST + FIRST)).toThrow('appears twice')
   expect(() => draft('')).toThrow('no verses')
