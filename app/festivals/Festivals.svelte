@@ -12,9 +12,10 @@
   import Observed from './Observed.svelte'
   import ToRead from './ToRead.svelte'
   import { t } from '../lib/labels'
+  import { holdInView } from '../lib/scroll'
 
-  /** Nothing follows this page's address. */
-  let {}: { rest: string[] } = $props()
+  /** Nothing, or a festival to open at. */
+  let { rest }: { rest: string[] } = $props()
 
   const day = currentDay()
   const city = $derived(chosen.place)
@@ -24,6 +25,15 @@
     upcoming.filter((festival, i, list) => list.findIndex(({ id }) => id === festival.id) === i),
   )
   let message = $state('')
+
+  // Once, because the dates can arrive after the page has opened.
+  let opened = ''
+  $effect(() => {
+    const [id = ''] = rest
+    if (id === opened || !next.some((festival) => festival.id === id)) return
+    opened = id
+    void holdInView(document.getElementById(id)!)
+  })
 
   function add() {
     const file = `festivals-${plain(city.name).replaceAll(' ', '-')}.ics`
