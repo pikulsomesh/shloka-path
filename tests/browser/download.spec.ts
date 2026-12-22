@@ -22,7 +22,7 @@ test('a text is downloaded in the reader’s script, as a PDF and as an e-book',
   const pdf = await download(page, 'Download PDF')
   expect(pdf.name).toBe('Madhurāṣṭakam (Odia).pdf')
   expect(pdf.data).toMatch(/^%PDF-1\.7/)
-  expect(pdf.data).toContain('SHLOKA+NotoSerifOriya')
+  expect(pdf.data).toContain('SHLOKA+Jagannatha')
   await expect(page.getByRole('main').getByRole('status').filter({ hasText: 'Saved to your downloads' })).toBeVisible()
   const book = await download(page, 'Download e-book (EPUB)')
   expect(book.name).toBe('Madhurāṣṭakam (Odia).epub')
@@ -40,7 +40,7 @@ test('one chapter of a long book can be downloaded', async ({ page }) => {
   await expect(page.getByLabel('Part')).toHaveValue('6')
   const pdf = await download(page, 'Download PDF')
   expect(pdf.name).toMatch(/^Padma Purāṇa, .+ \(Odia\)\.pdf$/)
-  expect(pdf.data).toContain('SHLOKA+NotoSerifOriya')
+  expect(pdf.data).toContain('SHLOKA+Jagannatha')
 })
 
 test('a file that could not be made says so', async ({ browser, baseURL }) => {

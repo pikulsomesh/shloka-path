@@ -57,7 +57,8 @@ No code from Vāgbodhinī is used here. No audio has been published yet.
 | Odia Bhāgabata by Jagannātha Dāsa, thirteen books, in Odia | [Odia Wikisource](https://or.wikisource.org/wiki/ଓଡ଼ିଆ_ଭାଗବତ), revisions 59694, 57655, 58145, 57657, 59743, 57659, 57660, 57661, 57662, 59652, 57652, 57653 and 57654 of its thirteen pages, typed by its volunteers. No printed edition is named. Letters are as in the source; bars, numbers and characters left by an old font were made regular. The names of all contributors are in `content/sources/odia/pages.jsonl.gz`. Book 12 seems to be by a poet named Mahādeva, who names himself in its chapters 1 and 13, and book 13 by a later one. The English meanings were written by Claude and are not checked by a person yet | CC BY-SA 4.0 |
 | Gentium Plus | SIL International | SIL Open Font License 1.1 |
 | Tiro Devanagari Sanskrit, Tiro Bangla, Tiro Kannada, Tiro Tamil, Tiro Telugu | Tiro Typeworks | SIL Open Font License 1.1 |
-| Noto Serif Gujarati, Noto Serif Oriya | The Noto Project | SIL Open Font License 1.1 |
+| Noto Serif Gujarati | The Noto Project | SIL Open Font License 1.1 |
+| Odia OT Jagannatha, changed: more joined letters | Sujata Patel, TechZ Solutions, from [OdiaWikimedia](https://github.com/OdiaWikimedia/Odia_OT_Jagannatha) | SIL Open Font License 1.1 inside the font, Apache License 2.0 in its repository |
 | Gayathri | Swathanthra Malayalam Computing | SIL Open Font License 1.1 |
 
 Nothing here is taken from sanskritdocuments.org.

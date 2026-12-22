@@ -3,9 +3,9 @@ import bengali from '@fontsource/tiro-bangla/files/tiro-bangla-bengali-400-norma
 import gujarati from '@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-400-normal.woff2?url'
 import kannada from '@fontsource/tiro-kannada/files/tiro-kannada-kannada-400-normal.woff2?url'
 import malayalam from '@fontsource/gayathri/files/gayathri-malayalam-400-normal.woff2?url'
-import odia from '@fontsource/noto-serif-oriya/files/noto-serif-oriya-oriya-400-normal.woff2?url'
 import tamil from '@fontsource/tiro-tamil/files/tiro-tamil-tamil-400-normal.woff2?url'
 import telugu from '@fontsource/tiro-telugu/files/tiro-telugu-telugu-400-normal.woff2?url'
+import odia from '../fonts/jagannatha/jagannatha-odia-400-normal.woff2?url'
 import { scripts, type Script } from './scripts'
 
 // tools/build-sw.mjs lists the same files. app.css names the families.
@@ -14,7 +14,7 @@ const fonts: Partial<Record<Script, { family: string; url: string }>> = {
   gujarati: { family: 'Noto Serif Gujarati', url: gujarati },
   kannada: { family: 'Tiro Kannada', url: kannada },
   malayalam: { family: 'Gayathri', url: malayalam },
-  odia: { family: 'Noto Serif Oriya', url: odia },
+  odia: { family: 'Jagannatha', url: odia },
   tamil: { family: 'Tiro Tamil', url: tamil },
   telugu: { family: 'Tiro Telugu', url: telugu },
 }

@@ -3,12 +3,12 @@ import latinExt from '@fontsource/gentium-plus/files/gentium-plus-latin-ext-400-
 import latin from '@fontsource/gentium-plus/files/gentium-plus-latin-400-normal.woff?url'
 import malayalam from '@fontsource/gayathri/files/gayathri-malayalam-400-normal.woff?url'
 import gujarati from '@fontsource/noto-serif-gujarati/files/noto-serif-gujarati-gujarati-400-normal.woff?url'
-import odia from '@fontsource/noto-serif-oriya/files/noto-serif-oriya-oriya-400-normal.woff?url'
 import bengali from '@fontsource/tiro-bangla/files/tiro-bangla-bengali-400-normal.woff?url'
 import devanagari from '@fontsource/tiro-devanagari-sanskrit/files/tiro-devanagari-sanskrit-devanagari-400-normal.woff?url'
 import kannada from '@fontsource/tiro-kannada/files/tiro-kannada-kannada-400-normal.woff?url'
 import tamil from '@fontsource/tiro-tamil/files/tiro-tamil-tamil-400-normal.woff?url'
 import telugu from '@fontsource/tiro-telugu/files/tiro-telugu-telugu-400-normal.woff?url'
+import odia from '../fonts/jagannatha/jagannatha-odia-400-normal.woff?url'
 import { unsqueeze } from './copy'
 
 interface Known {
@@ -23,7 +23,7 @@ interface Known {
 const KNOWN: Known[] = [
   { family: 'Gentium Plus', url: latin, letters: /[\u0000-\u00ff]/ },
   { family: 'Gentium Plus Ext', url: latinExt, letters: /[\u0100-\u02ba\u0300-\u036f\u1e00-\u1eff\ua789]/ },
-  { family: 'Noto Serif Oriya', url: odia, letters: /[\u0b00-\u0b7f]/ },
+  { family: 'Jagannatha', url: odia, letters: /[\u0b00-\u0b7f]/ },
   { family: 'Tiro Bangla', url: bengali, letters: /[\u0980-\u09ff]/ },
   { family: 'Noto Serif Gujarati', url: gujarati, letters: /[\u0a80-\u0aff]/ },
   { family: 'Tiro Kannada', url: kannada, letters: /[\u0c80-\u0cff]/ },

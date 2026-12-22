@@ -28,7 +28,7 @@ On 2026-12-21 all 3,295 different lines and words were compared once with [Aksha
 
 ## Fonts
 
-Tiro Bangla, Kannada, Tamil and Telugu, Noto Serif Gujarati and Oriya, and Gayathri for Malayalam, because it joins letters such as ഷ്ണ that Noto Serif Malayalam leaves apart. All have the SIL Open Font License. Each is 28 to 100 KB, is downloaded only when its script is chosen, and then works offline.
+Tiro Bangla, Kannada, Tamil and Telugu, Noto Serif Gujarati, Jagannatha for Odia, and Gayathri for Malayalam, because it joins letters such as ഷ്ണ that Noto Serif Malayalam leaves apart. All have the SIL Open Font License. Somesh chose Jagannatha, which looks like printed schoolbooks, over Noto Serif Oriya. It also writes the menus and meanings in Odia. It left many joined letters apart, so `tools/fonts/jagannatha.py` adds rules for them: [app/fonts/jagannatha/README.md](../app/fonts/jagannatha/README.md). Each is 28 to 100 KB, is downloaded only when its script is chosen, and then works offline.
 
 ## Learning to read
 
