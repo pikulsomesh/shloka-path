@@ -206,4 +206,26 @@
     main:not(.quiet) { padding-bottom: 2.5rem; }
     .bar { inset: auto 0 0; }
   }
+  /* On a tablet the menu stays near the hands: along the bottom when it is held upright, at the left when sideways.
+     docs/devices/tablets.md says why these widths. */
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: portrait) {
+    nav { position: fixed; inset: auto 0 0; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: 0 0.5rem; padding: 0 0.5rem env(safe-area-inset-bottom); background: var(--raised); border-top: 1px solid var(--line); }
+    nav a { flex: 0 1 9rem; flex-direction: row; justify-content: center; gap: 0.5rem; min-height: 3.5rem; border-bottom: 0; font-size: 1rem; }
+    nav svg { padding: 0; }
+    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: none; }
+    main:not(.quiet) { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    .bar { position: fixed; inset: auto 0 calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
+    :global(:root) { --menu-foot: calc(3.5rem + 1px + env(safe-area-inset-bottom)); scroll-padding-bottom: calc(var(--menu-foot) + 1rem); }
+  }
+  @media (min-width: 46rem) and (min-height: 30rem) and (pointer: coarse) and (orientation: landscape) {
+    nav { position: fixed; inset: 0 auto 0 0; z-index: 5; flex-direction: column; justify-content: center; gap: 0.5rem; width: calc(5.5rem + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left); background: var(--raised); border-right: 1px solid var(--line); }
+    nav a { flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; border-bottom: 0; font-size: 0.85rem; line-height: 1.2; }
+    nav svg { box-sizing: content-box; padding: 0.2rem 1rem; border-radius: 1rem; }
+    nav a[aria-current] { font-weight: 600; }
+    nav a[aria-current] svg { background: var(--accent-wash); }
+    :global(:root) { --menu-side: calc(5.5rem + env(safe-area-inset-left)); }
+    /* The full reading and Drive have no menu, so they keep the whole width. */
+    :global(body:has(nav[aria-label='Main'])) { padding-left: var(--menu-side); }
+  }
 </style>

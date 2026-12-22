@@ -112,7 +112,7 @@
 <style>
   .line { max-width: none; overflow-wrap: break-word; margin: 0 0 0.35em; font-family: var(--script); font-size: calc(var(--line-size, 1.45rem) * var(--scale)); line-height: 1.75; }
   .line:not([data-script='roman']) { line-height: 1.95; }
-  .quarter { display: inline-block; max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
+  .quarter { display: var(--quarter, inline-block); max-width: 100%; margin-right: 0.35em; padding-left: 1em; text-indent: -1em; }
   .line :global(.word) { padding: 0.15rem 0; border-radius: 0.3rem; cursor: pointer; }
   /* Neither the green-blue of the reading marks nor the bar that shows which line is playing. The thick edge below it is
      for people who do not see the colour. */

@@ -84,13 +84,21 @@ function computer(system: System, browser: Browser): string[] {
   return ['Look for an install button in the address bar, or for Install in the browser’s menu.', 'If neither is there, open this page in Chrome.']
 }
 
-export function guideFor({ system, browser, insideApp }: Device): Guide {
-  const find = finds[system]
+/** Everything but the kind, because phones and tablets with Android share their steps. */
+export function guideFor({ system, browser, insideApp }: Omit<Device, 'kind'>): Guide {
+  const find = system === 'unknown' ? 'Shloka Path then has an icon of its own.' : finds[system]
   if (insideApp) {
     const better = system === 'iphone' || system === 'ipad' ? 'Safari' : 'Chrome'
     return {
       title: `Open this page in ${better} first`,
       steps: ['You are inside another app, which cannot install anything.', `Open its menu and choose to open the page in your browser, or type this address into ${better}: pikulsomesh.github.io/shloka-path`, 'Then come back to this page for the steps.'],
+      find,
+    }
+  }
+  if (system === 'unknown') {
+    return {
+      title: 'On this device',
+      steps: ['Open the browser’s menu and look for Install app or Add to Home screen.', 'If neither is there, choose your device from the list below.'],
       find,
     }
   }
