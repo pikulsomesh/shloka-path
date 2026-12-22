@@ -96,3 +96,5 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-21 | Deleting data while signed in deletes it on every device. Deleting it while signed out affects only that device | Signing in again should never wipe an account by surprise |
 | 2026-12-21 | Google is contacted only after "Set up sync" is tapped | The app promises no tracking |
 | 2026-12-21 | The Firebase web configuration is in `app/sync/config.ts` | It is public by design. `firestore.rules` decides who can read what |
+| 2026-12-22 | Listen plays the whole text by default and continues where the listener stopped. Every other choice is folded away | Someone who only wants to hear the chanting needs one tap |
+| 2026-12-22 | The sleep timer lets the verse finish, and is off again the next day | Chanting should not break off in the middle of a verse, and a forgotten timer would stop a later drive |

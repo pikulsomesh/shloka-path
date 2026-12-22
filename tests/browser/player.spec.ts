@@ -11,11 +11,20 @@ const hurry = (page: Page) =>
   })
 
 const place = (page: Page) => page.getByTestId('place')
+const openChoices = (page: Page) => page.getByText('Choose what and how it plays').click()
+
+/** Chooses verses 1 to 10, as a learner would. */
+async function chooseTen(page: Page) {
+  await page.goto('./#/listen')
+  await openChoices(page)
+  await page.getByRole('radio', { name: 'A set of ten' }).check()
+}
 
 test('driving mode plays ten shlokas to the end after one tap', async ({ page }) => {
   test.setTimeout(90_000)
   await hurry(page)
-  await page.goto('./#/drive')
+  await chooseTen(page)
+  await page.getByRole('link', { name: 'Drive mode' }).click()
   await page.getByRole('button', { name: 'Start' }).click()
   await expect(place(page)).toHaveText('1 of 10')
   await expect(place(page)).toHaveText('10 of 10', { timeout: 60_000 })
@@ -36,7 +45,7 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
     page.evaluate((name) => (window as unknown as { lockScreen: Record<string, () => void> }).lockScreen[name]!(), action)
   const title = () => page.evaluate(() => navigator.mediaSession.metadata?.title)
 
-  await page.goto('./#/listen')
+  await chooseTen(page)
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
   const first = await title()
@@ -56,11 +65,13 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
 test('choices are remembered, and a pause gives the learner a turn', async ({ page }) => {
   await hurry(page)
   await page.goto('./#/listen')
+  await openChoices(page)
   await page.getByRole('radio', { name: 'One verse' }).check()
   await page.getByRole('radio', { name: '0.75×' }).check()
   await page.getByRole('radio', { name: 'After each line' }).check()
   await page.getByRole('radio', { name: '2', exact: true }).check()
   await page.reload()
+  await openChoices(page)
   await expect(page.getByRole('radio', { name: '0.75×' })).toBeChecked()
   await expect(page.getByRole('radio', { name: 'After each line' })).toBeChecked()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
@@ -85,7 +96,11 @@ test('player screens fit the width', async ({ page }) => {
   for (const name of ['listen', 'drive']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    if (name === 'listen') await page.getByRole('radio', { name: 'Any range' }).check()
+    if (name === 'listen') {
+      await openChoices(page)
+      await page.getByRole('radio', { name: 'Any range' }).check()
+      await page.getByRole('checkbox', { name: 'Show meanings' }).check()
+    }
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
   }
 })
@@ -98,6 +113,7 @@ test('a new choice counts after leaving the screen and coming back', async ({ pa
   await expect(heading).toBeHidden()
   await page.goto('./#/listen/vsn-names-9')
   await expect(heading).toContainText('verse 9')
+  await openChoices(page)
   await page.getByRole('radio', { name: 'A set of ten' }).check()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(place(page)).toHaveText('1 of 10')
@@ -114,4 +130,33 @@ test('Listen works when the browser refuses to store anything', async ({ page })
   })
   await page.goto('./#/listen')
   await expect(page.getByRole('button', { name: 'Play', exact: true })).toBeVisible()
+})
+
+test('someone who only listens presses Play, and continues another day', async ({ page }) => {
+  await page.goto('./#/listen')
+  const stage = page.getByRole('region', { name: 'Now playing' })
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  const next = page.getByRole('button', { name: 'Next verse' })
+  await next.click()
+  await next.click()
+  await expect(place(page)).toHaveText(/^3 of \d{3}$/)
+  const stoppedAt = await stage.locator('strong').textContent()
+
+  await page.reload()
+  await expect(stage.locator('strong')).toHaveText(stoppedAt!)
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await expect(place(page)).toHaveText(/^3 of /)
+
+  await page.reload()
+  await page.getByRole('button', { name: 'Start from the beginning' }).click()
+  await expect(place(page)).toHaveText(/^1 of /)
+})
+
+test('meanings follow the verse being heard', async ({ page }) => {
+  await page.goto('./#/listen/vsn-names-1')
+  await page.getByRole('checkbox', { name: 'Show meanings' }).check()
+  await expect(page.getByRole('term').first()).toHaveText('viśvam')
+  await expect(page.getByRole('term')).toHaveCount(9)
+  await page.goto('./#/listen/vsn-names-2')
+  await expect(page.getByRole('term').first()).toHaveText('pūtātmā')
 })

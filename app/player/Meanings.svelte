@@ -1,0 +1,39 @@
+<script lang="ts">
+  import type { Verse } from '../../content/types'
+  import { settings, show } from '../lib/settings.svelte'
+  import { nameOf } from '../lib/text'
+
+  let { verse }: { verse: Verse } = $props()
+
+  const words = $derived(
+    verse.lines.flatMap((line) =>
+      line.words.flatMap((word) => {
+        const meaning = nameOf(word)?.meaning ?? word.meaning
+        return meaning ? [{ form: word.form, meaning }] : []
+      }),
+    ),
+  )
+</script>
+
+{#if verse.meaning}<p>{verse.meaning}</p>{/if}
+{#if words.length}
+  <dl data-script={settings.script}>
+    {#each words as { form, meaning }, i (i)}
+      <div>
+        <dt lang="sa">{show(form)}</dt>
+        <dd>{meaning}</dd>
+      </div>
+    {/each}
+  </dl>
+{:else if !verse.meaning}
+  <p>This verse has no meaning in the app yet.</p>
+{/if}
+
+<style>
+  p { margin: 0.75rem 0; }
+  dl { margin: 0.5rem 0 0; }
+  div { padding: 0.5rem 0; border-top: 1px solid var(--line); }
+  dt { font: calc(1.15rem * var(--scale))/1.4 var(--verse); }
+  [data-script='devanagari'] dt { font-family: var(--deva); }
+  dd { margin: 0; color: var(--muted); }
+</style>
