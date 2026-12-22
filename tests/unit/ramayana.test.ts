@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { addMeanings } from '../../tools/books/add-meanings'
+import { BREAK_CORRECTIONS } from '../../tools/books/break-corrections'
+import { alone } from '../../tools/books/dcs-breaks'
 import { readChapter } from '../../tools/books/format'
 import { joinWords, skeleton } from '../../tools/books/join-words'
 import { CORRECTIONS, keepAdded, readPage } from '../../tools/books/ramayana'
@@ -81,4 +83,30 @@ test('a meaning is added to its verse, replaces an older one, and is refused for
 
 test('breaks that do not fit their line are refused', () => {
   expect(() => readChapter('1\nrāmo gacchati\n+ rāmo-tiṣṭhati | rāmaḥ tiṣṭhati\n')).toThrow('do not fit')
+})
+
+test.for([
+  ['kiṃcid', '', 'kiṃcit'],
+  ['kaścic', '', 'kaścit'],
+  ['rājaṃś', '', 'rājan'],
+  ['sarayvāś', '', 'sarayvāḥ'],
+  ['hanumato', 'Case=Gen|Number=Sing', 'hanumataḥ'],
+  ['prabho', 'Case=Voc|Number=Sing', 'prabho'],
+  ['atho', '', 'atho'],
+])('%s stands alone as %s', ([form, features, expected]) => {
+  expect(alone(form!, features)).toBe(expected)
+})
+
+test('the corrected divisions stand in the stored breaks, and no word keeps a changed last sound', () => {
+  const rows = (book: string, division: string, chapter: string) => readFileSync(`content/books/${book}/${division}/${chapter}.txt`, 'utf8')
+  for (const [place, [given, corrected]] of Object.entries(BREAK_CORRECTIONS)) {
+    const [, book, division, chapter, number] = /^(.+)\/(\d+)\/(\d+)\.(\d+)$/.exec(place)!
+    const block = rows(book!, division!, chapter!).split('\n\n').find((one) => one.trimStart().startsWith(`${number}\n`))!
+    const words = ` ${block.split('\n').filter((row) => row.startsWith('+ ')).map((row) => row.split(' | ')[1]).join(' ')} `
+    expect(words, place).toContain(corrected)
+    if (!corrected.includes(given)) expect(words.replaceAll(corrected, ''), place).not.toContain(` ${given} `)
+  }
+  for (let chapter = 1; chapter <= 68; chapter++)
+    for (const row of rows('ramayana', '5', `${chapter}`).split('\n').filter((one) => one.startsWith('+ ')))
+      expect(row.split(' | ')[1]!.split(' ').filter((word) => /[dgḍcjñśl]$/.test(word)), row).toEqual([])
 })
