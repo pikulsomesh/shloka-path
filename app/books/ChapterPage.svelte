@@ -3,13 +3,17 @@
   import DisplayButton from '../lib/DisplayButton.svelte'
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { t } from '../lib/labels'
+  import LanguageTag from '../lib/LanguageTag.svelte'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
+  import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings } from '../lib/settings.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
+  import OdiaLettersButton from './OdiaLettersButton.svelte'
+  import { odia, odiaLetters } from './odia-letters.svelte'
   import { keepPlaceIn } from './place'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
@@ -31,6 +35,14 @@
   const nameOf = ({ block, i }: Item) => block.number ?? `x${i}`
   const start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
   const bookLanguage = $derived(index?.language ?? 'sa')
+  const inOdia = $derived(bookLanguage === 'or')
+  const letters = $derived(odiaLetters[odia.letters])
+  $effect.pre(() => {
+    if (inOdia && odia.letters === 'odia') useScriptFont('odia')
+  })
+  $effect(() => {
+    if (inOdia && odia.letters === 'odia') saveScriptFont('odia')
+  })
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
@@ -96,8 +108,10 @@
   </nav>
 {/snippet}
 
+{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}{/snippet}
+
 {#snippet intro(entry: IndexedChapter)}
-  {#if entry.title}<p class="title" lang="sa">{entry.title}</p>{/if}
+  {#if entry.title}<p class="title" lang={bookLanguage === 'sa' ? 'sa' : 'en'}>{entry.title}</p>{/if}
   {#if entry.detailed}<p><a href="#/read/{entry.detailed}-1">Read {entry.detailedPart ?? 'this chapter'} with word breaks and meanings</a></p>{/if}
   {#if entry.note}<p class="note">{entry.note}</p>{/if}
 {/snippet}
@@ -109,10 +123,12 @@
       {#if isSong(block.kind)}
         {#if block.kind !== blocks?.[i - 1]?.kind}<h2>{block.kind}</h2>{/if}
       {:else if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
-      {#if block.speaker}<p class="speaker" lang={language}>{writeLine(block.speaker, language, settings.script)}</p>{/if}
+      {#if block.speaker}<p class="speaker" lang={language === 'or' ? letters.lang : language}>{language === 'or' ? letters.show(block.speaker) : writeLine(block.speaker, language, settings.script)}</p>{/if}
       {#each block.lines as line, l (l)}
       {#if sanskrit}
           <SanskritLine line={{ printed: line, easy: line, words: [] }} view="printed" metre={block.prose ? 'prose' : isSong(block.kind) ? 'song' : metreOf(line)} end={l === block.lines.length - 1 ? '॥' : '।'} />
+        {:else if language === 'or'}
+          <p class="plain" lang={letters.lang}>{letters.show(line)}{block.prose ? '' : l === block.lines.length - 1 ? ' ॥' : ' ।'}</p>
         {:else}
           <p class="plain" lang={language}>{writeLine(line, language, settings.script)}</p>
         {/if}
@@ -123,10 +139,10 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={blocks}>
+  <Pages title={book.title} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters]} letters={script} sanskrit={bookLanguage === 'sa'}>
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{/if}
-      {@render one(block, i)}
+      <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
     {/snippet}
     {#snippet after()}<p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>{/snippet}
     {#snippet finish()}
@@ -135,7 +151,7 @@
     {/snippet}
   </Pages>
 {:else}
-<p class="book"><a href="#/book/{book.id}">{book.title}</a></p>
+<p class="book"><a href="#/book/{book.id}">{book.title}</a> <LanguageTag language={bookLanguage} /></p>
 <h1>{here ? `${here.part.title} ${here.entry.id}` : book.title}</h1>
 
 {#if problem === 'missing'}
@@ -146,9 +162,9 @@
   <p role="status">Loading the chapter</p>
 {:else}
   {@render intro(here.entry)}
-  <div class="tools"><ScriptButton /><DisplayButton /></div>
+  <div class="tools">{@render script()}<DisplayButton sanskrit={bookLanguage === 'sa'} /></div>
 
-  <div class="text">
+  <div class={{ text: true, odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>
     {#each blocks as block, i (i)}{@render one(block, i)}{/each}
   </div>
   <p><a href="#/download/{book.id}/{division}/{chapter}">Download this chapter</a></p>
@@ -167,6 +183,8 @@
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
   .plain { max-width: none; margin: 0 0 0.35em; font-size: calc(1.45rem * var(--scale)); line-height: 1.95; }
+  /* Both halves of a short couplet share a row where they fit, as they are printed. */
+  .odia .plain { display: inline-block; margin-right: 0.6em; font-family: var(--script); }
   .prose { color: var(--muted); }
   @supports (overflow-anchor: auto) {
     .block { --rows: 1; content-visibility: auto; contain-intrinsic-size: auto calc(1.5rem + var(--lines) * (var(--rows) * 1.75 + 0.35) * 1.45rem * var(--scale)); }

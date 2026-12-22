@@ -28,6 +28,10 @@
     list: string
     /** More choices for the "Aa" panel. */
     choices?: Snippet
+    /** In place of the choice of script, for a book that has its own. */
+    letters?: Snippet
+    /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
+    sanskrit?: boolean
     /** Below the row at the top. */
     notice?: Snippet
     /** In place of Next on the last page. */
@@ -37,7 +41,7 @@
     /** Anything that changes the height of an item once it is drawn, besides the display choices. */
     redraw?: unknown
   }
-  let { title, items, start, item, place, onturn, close, list, choices, notice, finish, after, redraw }: Props = $props()
+  let { title, items, start, item, place, onturn, close, list, choices, letters, sanskrit = true, notice, finish, after, redraw }: Props = $props()
 
   /** More than any screen holds. */
   const MOST = 24
@@ -137,7 +141,7 @@
         <h1>{title}</h1>
         <p role="status">{shown.length ? place(shown[0]!, shown.at(-1)!) : ''}</p>
       </div>
-      <span class="tools"><ScriptButton /><DisplayButton><PageChoice />{@render choices?.()}</DisplayButton></span>
+      <span class="tools">{#if letters}{@render letters()}{:else}<ScriptButton />{/if}<DisplayButton {sanskrit}><PageChoice />{@render choices?.()}</DisplayButton></span>
     </div>
     {@render notice?.()}
   </div>
