@@ -6,6 +6,10 @@ export interface BookVerse {
   /** Who speaks, when it is printed above the verse. */
   speaker?: string
   prose?: true
+  /** What kind of verse it is, where the book names it, such as "doha". */
+  kind?: string
+  /** The language of this block, where it is not the book's own. A block in Sanskrit is always in the app's Roman spelling. */
+  language?: string
   lines: string[]
 }
 
@@ -19,7 +23,11 @@ export function readChapter(source: string): BookVerse[] {
       for (const row of block.split('\n').map((row) => row.trim())) {
         if (/^\d+[a-z]?(-\d+[a-z]?)?$/.test(row)) verse.number = row
         else if (row.startsWith('@ ')) verse.speaker = row.slice(2)
-        else if (row.startsWith('> ')) {
+        else if (row.startsWith('~ ')) {
+          const [kind, language] = row.slice(2).split(' ')
+          verse.kind = kind!
+          if (language) verse.language = language
+        } else if (row.startsWith('> ')) {
           verse.prose = true
           verse.lines.push(row.slice(2))
         } else if (row) verse.lines.push(row)

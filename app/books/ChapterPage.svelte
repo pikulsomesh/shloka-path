@@ -20,8 +20,7 @@
   const every = $derived(index?.divisions.flatMap((part) => part.chapters.map((entry) => ({ part, entry }))) ?? [])
   const at = $derived(every.findIndex(({ part, entry }) => part.id === division && entry.id === chapter))
   const here = $derived(every[at])
-  const language = $derived(index?.language ?? 'sa')
-  const sanskrit = $derived(language === 'sa')
+  const bookLanguage = $derived(index?.language ?? 'sa')
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
   const BY_LENGTH: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
@@ -86,7 +85,10 @@
 
   <div class="text">
     {#each blocks as block, i (i)}
+      {const language = $derived(block.language ?? bookLanguage)}
+      {const sanskrit = $derived(language === 'sa')}
       <div class={{ block: true, prose: block.prose }} id="block-{i}" style:--lines={block.lines.length}>
+        {#if block.kind}<p class="speaker" lang="en">{block.kind}</p>{/if}
         {#if block.speaker}<p class="speaker" lang={language}>{sanskrit ? show(block.speaker) : block.speaker}</p>{/if}
         {#each block.lines as line, l (l)}
 {#if sanskrit}

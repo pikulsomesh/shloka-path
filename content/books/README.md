@@ -20,6 +20,7 @@ One block for each verse, with a blank line between blocks:
 
 - The first row is the printed number, such as `12`, `12-13` or `12a`. Leave it out if there is none.
 - `@` is who speaks. `>` is prose, such as a closing line.
+- `~ doha` names the kind of verse. `~ shloka sa` also gives its language, where it is not the book's own. A Sanskrit block is in Roman spelling in every book.
 - Each other row is a half verse, in the app's Roman spelling (see `app/lib/sanskrit.ts`): no bars and no digits.
 
 `tools/books/pack.ts` packs the chapters into files of about 200 KB when the app is built. Nothing else has to change for a new book.
