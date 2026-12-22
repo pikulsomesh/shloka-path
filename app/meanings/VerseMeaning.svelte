@@ -1,16 +1,14 @@
 <script lang="ts">
   import type { Verse } from '../../content/types'
   import { meaningOfVerse } from '../lib/meanings'
-  import { findVerse } from '../lib/text'
   import { settings } from '../lib/settings.svelte'
   import DepthChoice from './DepthChoice.svelte'
   import Meaning from './Meaning.svelte'
   import { simpleMeaningOf } from './simple'
+  import { verseSource } from './sources'
 
   let { verse }: { verse: Verse } = $props()
   let open = $state(false)
-  const source = (field: 'meaning' | 'explanation' | 'uncertain') =>
-    ({ kind: 'verses', text: findVerse(verse.id)?.text.id ?? '', key: verse.id, field }) as const
 </script>
 
 <details bind:open>
@@ -24,10 +22,10 @@
         <p class="meaning" lang="en">{simple}</p>
       {:else}
         {#if settings.depth === 'simple'}<p class="source">This verse has no simple version yet.</p>{/if}
-        {#if more?.meaning}<p class="meaning"><Meaning source={source('meaning')} english={more.meaning} /></p>{/if}
+        {#if more?.meaning}<p class="meaning"><Meaning source={verseSource(verse, 'meaning')} english={more.meaning} /></p>{/if}
         {#if settings.depth !== 'short'}
-          {#if more?.explanation}<p><Meaning source={source('explanation')} english={more.explanation} /></p>{/if}
-          {#if more?.uncertain}<p class="doubt"><Meaning source={source('uncertain')} english={more.uncertain} /></p>{/if}
+          {#if more?.explanation}<p><Meaning source={verseSource(verse, 'explanation')} english={more.explanation} /></p>{/if}
+          {#if more?.uncertain}<p class="doubt"><Meaning source={verseSource(verse, 'uncertain')} english={more.uncertain} /></p>{/if}
         {:else if verse.meaning}
           <p>The short meaning is above. Choose “Full” to read the explanation.</p>
         {/if}

@@ -1,12 +1,16 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest'
 import { between, buildCatalog, describeRange, setsOfTen, type PlayerItem, type PlayerVerse } from '../../app/player/catalog'
+import { chanting } from '../../app/lib/chanting.svelte'
+import { listItems, movePart, readyLists } from '../../app/player/lists'
 import { Player } from '../../app/player/player.svelte'
 import { loadPreferences } from '../../app/player/preferences'
-import { cueAt, encodeWav, layOut, placeholderTones, turnSeconds, type Track } from '../../app/player/sound'
+import { cueAt, encodeWav, layOut, placeholderTones, playingSeconds, turnSeconds, wordAt, type Track } from '../../app/player/sound'
 
 const verse = (id: string, section = 'Names'): PlayerVerse => ({
   id,
   label: id,
+  text: { id: 'vsn', title: 'The text' },
+  sectionId: section.toLowerCase(),
   section,
   lines: [{ printed: 'viśvaṃ viṣṇur', easy: 'viśvaṃ viṣṇur' }, { printed: 'vaṣaṭkāro', easy: 'vaṣaṭ-kāro' }],
   audioReview: 'unreviewed',
@@ -34,6 +38,14 @@ describe('catalog', () => {
       ],
     ).items.map((item) => item.lines.map(({ line }) => line))
     expect(lines).toEqual([[1], [0]])
+  })
+
+  test('uses word times only for the very clip and text they were made from', () => {
+    const times = (sha256: string, words: number[]) =>
+      buildCatalog([verse('a')], [clip('a', 0, { sha256: 'abcdef0123' })], { 'a-1': { sha256, words } }).items[0]!.lines[0]!.words
+    expect(times('abcdef01', [0.1, 1])).toEqual([0.1, 1])
+    expect(times('99999999', [0.1, 1])).toBeUndefined()
+    expect(times('abcdef01', [0.1, 1, 2])).toBeUndefined()
   })
 
   test('makes sets of ten inside each section', () => {
@@ -74,8 +86,25 @@ describe('track layout', () => {
     expect(whole[3]!.end - whole[3]!.start).toBeGreaterThan(9)
   })
 
+  test('learning by ear builds up from one line to all of them', () => {
+    const cues = layOut([...lines, { line: 2, seconds: 3 }], 'ear').filter((cue) => cue.kind !== 'gap')
+    expect(cues.map((cue) => (cue.kind === 'line' ? cue.line : `say ${cue.times ?? 1}`))).toEqual([
+      0, 'say 2', 1, 'say 2', 0, 1, 'say 1', 2, 'say 2', 0, 1, 2, 'say 1',
+    ])
+    expect(cues[1]!.end - cues[1]!.start).toBeCloseTo(2 * turnSeconds(5))
+    expect(cues[6]!.end - cues[6]!.start).toBeGreaterThan(turnSeconds(9))
+  })
+
   test('is never too short for lock-screen controls', () => {
     expect(layOut([{ line: 0, seconds: 1 }], 'none').at(-1)!.end).toBeGreaterThan(5)
+  })
+
+  test('says how long a playlist takes, once every length is known', () => {
+    const items = (seconds?: number) =>
+      buildCatalog([verse('a')], [clip('a', 0, { seconds: 5 }), clip('a', 1, { seconds })]).items
+    const once = layOut([{ line: 0, seconds: 5 }, { line: 1, seconds: 4 }], 'half').at(-1)!.end
+    expect(playingSeconds(items(4), { pause: 'half', repeats: 3, speed: 0.75 })).toBeCloseTo((once * 3) / 0.75)
+    expect(playingSeconds(items(), { pause: 'none', repeats: 1, speed: 1 })).toBeUndefined()
   })
 
   test('finds what is playing', () => {
@@ -83,6 +112,19 @@ describe('track layout', () => {
     expect(cueAt(cues, 0)?.line).toBe(0)
     expect(cueAt(cues, 5.6)?.line).toBe(1)
     expect(cueAt(cues, 999)?.kind).toBe('gap')
+  })
+
+  test('finds the word that is heard, but never guesses one', () => {
+    const cues = layOut([{ line: 0, seconds: 5, words: [0.1, 2] }, { line: 1, seconds: 4 }], 'half')
+    expect([0, 1.9, 2.1].map((time) => wordAt(cues[0], time))).toEqual([0, 0, 1])
+    expect(wordAt(cues[1], 6)).toBeUndefined() // the learner's turn
+    expect(wordAt(cues[3], cues[3]!.start)).toBeUndefined() // a line whose words are not timed
+    const second = layOut([{ line: 0, seconds: 5 }, { line: 1, seconds: 4, words: [0, 1] }], 'none')[2]!
+    expect(second.words).toEqual([second.start, second.start + 1])
+    const byEar = layOut([{ line: 0, seconds: 5, words: [0, 2] }, { line: 1, seconds: 4, words: [0, 1] }], 'ear')
+    const sung = byEar.filter(({ kind }) => kind === 'line')
+    expect(sung.map(({ line }) => line)).toEqual([0, 1, 0, 1])
+    expect(sung.map(({ start, words }) => words![1]! - start)).toEqual([2, 1, 2, 1].map((time) => expect.closeTo(time)))
   })
 
   test('writes a valid sound file', () => {
@@ -94,10 +136,36 @@ describe('track layout', () => {
   })
 })
 
+describe('lists', () => {
+  const { items } = buildCatalog(['a', 'b', 'c', 'd'].map((id) => verse(id)), [])
+  const list = { id: 'own-1', name: 'Evening', parts: [{ from: 'c', to: 'd' }, { from: 'gone', to: 'b' }, { from: 'a', to: 'a' }] }
+
+  test('play in their own order and pass over verses that are gone', () => {
+    expect(listItems(items, list).map((item) => item.verse.id)).toEqual(['c', 'd', 'a'])
+  })
+
+  test('parts move up and down, and stop at the ends', () => {
+    const order = (moved: typeof list) => moved.parts.map(({ to }) => to)
+    expect(order(movePart(list, 2, -1))).toEqual(['d', 'a', 'b'])
+    expect(order(movePart(list, 0, 1))).toEqual(['b', 'd', 'a'])
+    expect(order(movePart(list, 0, -1))).toEqual(['d', 'b', 'a'])
+  })
+
+  test('ready-made ones wait until every section has sound', () => {
+    const verses = [verse('m', 'Dhyana'), verse('n', 'Names')]
+    expect(readyLists(buildCatalog(verses, [clip('n', 0)]).items).map(({ id }) => id)).toEqual(['ready-names'])
+    expect(readyLists(buildCatalog(verses, []).items).map(({ id }) => id)).toEqual(['ready-names', 'ready-short'])
+  })
+})
+
 test('damaged or unknown preferences fall back', () => {
   const read = (value: string | null) => loadPreferences({ getItem: () => value })
-  expect(read(null)).toMatchObject({ kind: 'ten', speed: 1, repeats: 1, pause: 'none', loop: false })
-  expect(read('{oops')).toMatchObject({ kind: 'ten' })
+  expect(read(null)).toMatchObject({ kind: 'whole', speed: 1, repeats: 1, pause: 'none', loop: false })
+  expect(read('{oops')).toMatchObject({ kind: 'whole' })
+  expect(read('{"places":{"vsn":"a","x":4}}')).toMatchObject({ places: { vsn: 'a' } })
+  expect(read('{"lists":[{"id":"x","name":"y","parts":[{"from":"a","to":"b"},{"from":1}]},{"id":3}]}').lists).toEqual([
+    { id: 'x', name: 'y', parts: [{ from: 'a', to: 'b' }], how: { speed: 1, repeats: 1, pause: 'none', loop: false } },
+  ])
   expect(read('{"speed":9,"repeats":3,"pause":"x"}')).toMatchObject({ speed: 1, repeats: 3, pause: 'none' })
 })
 
@@ -149,7 +217,7 @@ describe('player', () => {
       if (broken.has(item.verse.id)) throw new Error('no connection')
       const url = `blob:${item.verse.id}/${pause}/${made.length}`
       made.push(url)
-      return { url, cues: layOut([{ line: 0, seconds: 5 }], pause) }
+      return { url, cues: layOut([{ line: 0, seconds: 5, words: [0.1, 2] }], pause) }
     })
   })
 
@@ -186,6 +254,25 @@ describe('player', () => {
     expect([playing(), player.round]).toEqual(['a', 3])
     audio.end()
     expect([playing(), player.round]).toEqual(['b', 1])
+  })
+
+  test('a tapped word plays from there, even while loading or paused, and keeps the repeat', async () => {
+    const [first, second] = items[0]!.verse.lines as [object, object]
+    player.configure({ ...options, repeats: 2 })
+    player.start(items)
+    expect(chanting.lines).toEqual([first, second])
+    chanting.playFrom(first, 1)
+    await settle()
+    expect([audio.currentTime, player.word, chanting.word]).toEqual([2, 1, 1])
+    expect(chanting.line).toBe(first)
+    audio.end()
+    player.pause()
+    chanting.playFrom(first, 0)
+    expect([audio.currentTime, player.word, player.round, player.state]).toEqual([0, 0, 2, 'playing'])
+    chanting.playFrom({}, 1)
+    expect(audio.currentTime).toBe(0)
+    player.stop()
+    expect([chanting.line, chanting.lines.length]).toEqual([undefined, 0])
   })
 
   test('starts again at the end when asked, even with one verse', async () => {
@@ -260,6 +347,35 @@ describe('player', () => {
     player.previous()
     await settle()
     expect(playing()).toBe('a')
+  })
+
+  test('reports each verse as it begins, and the end', async () => {
+    const places: (string | undefined)[] = []
+    player.start(items.slice(0, 2), 1, (item) => places.push(item?.verse.id))
+    await settle()
+    player.previous()
+    await settle()
+    audio.end()
+    await settle()
+    audio.end()
+    expect(places).toEqual(['b', 'a', 'b', undefined])
+  })
+
+  test('the sleep timer lets the verse finish, then remembers the next one', async () => {
+    const places: (string | undefined)[] = []
+    player.configure({ ...options, repeats: 3 })
+    player.start(items, 0, (item) => places.push(item?.verse.id))
+    player.sleepAfter(15)
+    await settle()
+    audio.end()
+    expect(player.round).toBe(2)
+    vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 15 * 60_000)
+    expect(player.state).toBe('playing')
+    audio.end()
+    vi.mocked(Date.now).mockRestore()
+    expect(player.state).toBe('asleep')
+    expect(places.at(-1)).toBe('b')
+    expect(player.sleepAt).toBeUndefined()
   })
 
   test('lets go of every track except the one playing and the next two', async () => {

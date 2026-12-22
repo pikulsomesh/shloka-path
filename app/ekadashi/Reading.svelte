@@ -2,6 +2,7 @@
   import { onMount, tick } from 'svelte'
   import Choice from '../lib/Choice.svelte'
   import DisplayOptions from '../lib/DisplayOptions.svelte'
+  import { stepVerse } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { holdInView } from '../lib/scroll'
   import ScriptButton from '../lib/ScriptButton.svelte'
@@ -10,6 +11,7 @@
   import { progress } from '../progress/progress.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import SecondLine from '../reader/SecondLine.svelte'
   import { savedPlace, savedView, savePlace, saveView, type ReadingView } from './saved'
   import { keepScreenOn, type ScreenState } from './wake-lock'
 
@@ -64,7 +66,7 @@
 
   /** Keeps the same verse at the top when a display choice changes the length of the lines. */
   $effect.pre(() => {
-    void [view, settings.size, settings.script, settings.longMarks, settings.marks]
+    void [view, settings.size, settings.script, settings.second, settings.longMarks, settings.marks]
     if (!ready) return
     const verse = verseOnScreen()
     tick().then(() => {
@@ -111,7 +113,7 @@
   })
 </script>
 
-<svelte:window {onscroll} />
+<svelte:window {onscroll} onkeydown={stepVerse} />
 
 <div bind:this={page} class="page">
   <div class="bar">
@@ -161,6 +163,7 @@
         {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
         {#each verse.lines as line, i (i)}
           <SanskritLine {line} {view} metre={verse.metre} end={dandaAfter(verse, i)} />
+          <SecondLine {line} {view} />
         {/each}
       </article>
     {/each}
@@ -177,7 +180,8 @@
 </div>
 
 <style>
-  .page { max-width: 44rem; margin: 0 auto; --line-size: 1.5rem; }
+  /* Wider with larger letters, so that half a verse still fits on one row where there is room. */
+  .page { max-width: calc(44rem * max(1, var(--scale))); margin: 0 auto; --line-size: 1.5rem; }
   .bar { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; padding-top: env(safe-area-inset-top); background: var(--paper); border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; }
   .row a, .row button { line-height: 2.75rem; min-width: 2.75rem; }
@@ -203,4 +207,8 @@
   h2 .unreviewed { vertical-align: middle; white-space: nowrap; }
   .note { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; font-size: 0.85rem; }
   .end { margin: 2.5rem 0 1rem; }
+  @media print {
+    .bar, .quiet { display: none; }
+    .page { max-width: none; }
+  }
 </style>

@@ -3,11 +3,7 @@ import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
 import { settings } from '../lib/settings.svelte'
 import { fingerprint } from './fingerprint'
 import { languages, type OtherLanguage } from './languages'
-
-/** Which English string is meant. Words are found by their form in any text, because their meaning goes with it. */
-export type Source =
-  | { kind: 'verses' | 'names'; text: string; key: string; field: 'meaning' | 'explanation' | 'uncertain' }
-  | { kind: 'words'; form: string }
+import type { Source } from './sources'
 
 let loaded = $state.raw<Partial<Record<OtherLanguage, Record<string, Translations>>>>({})
 const status = $state({ failed: false })

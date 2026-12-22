@@ -76,7 +76,7 @@ test('searching for the same verse again goes back to it', async ({ page }) => {
 
 test('the script chosen in Settings is used on every screen', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script').selectOption('devanagari')
+  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
   for (const address of ['read', 'listen/vsn-names-1', 'practise/vsn-names-1', 'ekadashi/read']) {
     await page.goto(`./#/${address}`)
     await expect(page.getByRole('main'), address).toContainText('विश्वं')

@@ -3,6 +3,7 @@
   import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
+  import TranslationNote from '../meanings/TranslationNote.svelte'
   import NameRow from './NameRow.svelte'
   import Repeat from './Repeat.svelte'
   import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
@@ -61,6 +62,7 @@
         <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
         Written by Claude from the 1927 translation of Śaṅkara’s commentary.
       </p>
+      <TranslationNote />
     {/if}
     {#if theme}
       {#each theme.groups as group, i (i)}

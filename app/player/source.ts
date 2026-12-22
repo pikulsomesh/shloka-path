@@ -1,5 +1,6 @@
 import { texts } from '../lib/text'
-import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse } from './catalog'
+import { inText } from '../lib/titles'
+import { buildCatalog, type Clip, type PlayerItem, type PlayerVerse, type Timings } from './catalog'
 
 const opening = (printed: string) => {
   const words = printed.split(' ')
@@ -12,7 +13,9 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       id: verse.id,
       label: verse.number ? `Verse ${verse.number}` : opening(verse.lines[0]?.printed ?? section.title),
       number: verse.number,
-      section: section.title,
+      text: { id: text.id, title: text.title },
+      sectionId: section.id,
+      section: inText(text, section.title),
       lines: verse.lines,
       audioReview: verse.review.audio,
     })),
@@ -26,7 +29,11 @@ export const firstVerse = texts.flatMap((text) => text.verses).find((verse) => v
 const lists = import.meta.glob<{ clips: Clip[] }>('../../content/audio/clips.json', { eager: true, import: 'default' })
 const clips = Object.values(lists).flatMap((list) => list.clips)
 
-export const catalog = buildCatalog(verses, clips)
+/** Word times are kept apart from the clips, because they are worked out later. */
+const times = import.meta.glob<{ lines: Timings }>('../../content/audio/timings.json', { eager: true, import: 'default' })
+const timings: Timings = Object.assign({}, ...Object.values(times).map(({ lines }) => lines))
+
+export const catalog = buildCatalog(verses, clips, timings)
 
 /** The verse, if any of it can be heard as real chanting. */
 export const recordedVerse = (id: string): PlayerItem | undefined =>

@@ -1,6 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import { install } from './install.svelte'
   import InstallSteps from './InstallSteps.svelte'
+  import Keys from './Keys.svelte'
   import Letters from './Letters.svelte'
   import Marks from './Marks.svelte'
   import Scripts from './Scripts.svelte'
@@ -12,7 +14,8 @@
     { id: 'marks', title: 'Reading the marks' },
     { id: 'letters', title: 'Saying the letters' },
     { id: 'scripts', title: 'Reading in other scripts' },
-    { id: 'install', title: 'Putting it on your phone' },
+    ...(['android', 'iphone'].includes(install.device.system) ? [] : [{ id: 'keys', title: 'Using the keyboard' }]),
+    { id: 'install', title: 'Installing the app' },
     { id: 'unreviewed', title: 'What “unreviewed” means' },
   ]
 
@@ -45,6 +48,8 @@
       <Letters />
     {:else if id === 'scripts'}
       <Scripts />
+    {:else if id === 'keys'}
+      <Keys />
     {:else if id === 'install'}
       <InstallSteps />
     {:else}
