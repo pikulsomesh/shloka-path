@@ -73,6 +73,22 @@ export const about: Record<FestivalId, About> = {
     differs: 'It goes by the sun’s month, so a calendar year can have none, or two.',
     read: [fullReading, verse('Śrī Veṅkaṭeśa Suprabhātam', 'venkatesha-suprabhatam-1')],
   },
+  'ramanuja-jayanti': {
+    title: 'Śrī Rāmānuja Jayantī',
+    marks: 'The birth of Rāmānuja, the great teacher of the Śrī Vaiṣṇavas, who wrote a commentary on the Bhagavad Gītā. It is the day of the star Ārdrā (Tiruvātirai) in the Tamil month of Chithirai, from mid-April to mid-May.',
+    read: [verse('Bhagavad Gītā, chapter 12', 'gita-12-1'), verse('Bhagavad Gītā, chapter 15', 'gita-15-1'), fullReading],
+  },
+  nammalvar: {
+    title: 'Nammāḻvār’s birth star',
+    marks: 'The birth of Nammāḻvār, held to be the foremost of the Āḻvārs, the Tamil poets who sang of Viṣṇu. It is the day of the star Viśākha in the Tamil month of Vaikāsi, from mid-May to mid-June.',
+    differs: 'The same day is Vaikāsi Viśākham in the temples of Murugan.',
+    read: [fullReading],
+  },
+  'andal-jayanti': {
+    title: 'Āṇḍāl Jayantī (Āḍi Pūram)',
+    marks: 'The birth of Āṇḍāl, the poet who sang the Tiruppāvai in Tamil, and the one woman among the Āḻvārs. It is the day of the star Pūram (Pūrva Phalgunī) in the Tamil month of Āḍi, from mid-July to mid-August.',
+    read: [fullReading, verse('Govindaḥ among the thousand names, in verse 20', 'vsn-names-20', 187)],
+  },
 }
 
 /** What to read, without texts that this copy of the app does not have. */

@@ -8,7 +8,7 @@ import { festivals } from '../../../app/festivals/calculate'
 import { festivalsFile } from '../../../tools/festivals/write'
 import saved from '../../../content/festivals/dallas.json'
 import { festivalEvents } from '../../../app/festivals/events'
-import { cities2026, dallasSmarta, houstonVaishnava, vaikuntha } from './published'
+import { byStar, cities2026, dallasSmarta, houstonVaishnava, vaikuntha } from './published'
 
 const allFestivals = saved as Festival[]
 const HOUSTON = { latitude: 29.7667, longitude: -95.3667, timeZone: 'America/Chicago' }
@@ -50,8 +50,12 @@ test('festivals on an Ekadashi use its fasting days', () => {
 
 test('every yearly festival comes once a year, and a doubt is never wider than two neighbouring days', () => {
   const ids = Object.keys(about) as FestivalId[]
+  // In these years the star comes on the day the sun leaves the month, and the year is left out on purpose.
+  const leftOut: Partial<Record<FestivalId, number>> = { nammalvar: 2038, 'ramanuja-jayanti': 2040 }
+  const every = Array.from({ length: 15 }, (_, i) => 2026 + i)
   for (const id of ids.filter((id) => id !== 'vaikuntha-ekadashi')) {
-    expect(allFestivals.filter((festival) => festival.id === id), id).toHaveLength(15)
+    const years = allFestivals.filter((festival) => festival.id === id).map(({ days }) => Number(days[0]!.on[0]!.slice(0, 4)))
+    expect(years, id).toEqual(every.filter((year) => year !== leftOut[id]))
   }
   for (const { id, days } of allFestivals) {
     const all = days.flatMap(({ on }) => on).map(Date.parse)
@@ -100,10 +104,18 @@ test('Smarta days agree with a published calendar for cities in three other part
   }
 })
 
+test('days that go by a star agree with published calendars', () => {
+  for (const { source, place, days } of byStar) {
+    const years = days.map(([, day]) => Number(day.slice(0, 4)))
+    const list = [...festivals(Math.min(...years), Math.max(...years), place)]
+    for (const [id, day] of days) expect(daysOf(list, id, day.slice(0, 4), 'smarta'), `${id} in ${source}`).toEqual([day])
+  }
+})
+
 test('every festival is found from the far north to the far south', () => {
   for (const latitude of [65.5, 0, -54.8]) {
     const list = [...festivals(2026, 2028, { latitude, longitude: 25, timeZone: 'Europe/Helsinki' })]
-    expect(new Set(list.map(({ id }) => id)).size, String(latitude)).toBe(8)
+    expect(new Set(list.map(({ id }) => id)).size, String(latitude)).toBe(11)
   }
 })
 
