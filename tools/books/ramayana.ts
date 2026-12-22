@@ -17,6 +17,37 @@ const OUT = new URL('../../content/books/ramayana/', import.meta.url)
 
 /** Notes of a commentary that stand in the source as if they were verses. */
 const NOTES = ['वसिष्ठसाहचर्य्यादिति', 'चिरकालमित्यनेन', 'पितुरपतनहेतुत्वात्', 'समीपत्वात्तन्मूलदर्शनमिति', 'browser does not support', 'घनपाठिभ्यां वचनम्', 'युद्धरङ्गागमनम्']
+/**
+ * Typing mistakes in the Sundara Kāṇḍa, by chapter and verse. Each printed form is no Sanskrit word, has the wrong ending
+ * for its sentence or breaks the metre. Readings that only differ from the critical edition are left as they are.
+ */
+export const CORRECTIONS: Record<string, [printed: string, corrected: string]> = {
+  '5/1.26': ['ramaṇauḥ', 'ramaṇaiḥ'],
+  '5/1.69': ['abhidhnaṃstu', 'abhighnaṃstu'],
+  '5/1.99': ['hanūmām̐stvayi', 'hanūmāṃstvayi'],
+  '5/1.159': ['māruteḥpuraḥ', 'māruteḥ puraḥ'],
+  '5/1.169': ['namo’stute', 'namo’stu te'],
+  '5/2.24': ['sampūrṇā rākṣasair', 'sampūrṇāṃ rākṣasair'],
+  '5/3.40': ['krodharmūcchitaḥ', 'krodhamūrcchitaḥ'],
+  '5/9.27': ['pararghyāstaraṇopetāṃ', 'parārghyāstaraṇopetāṃ'],
+  '5/9.33': ['nānāveṣabibhūṣitam', 'nānāveṣavibhūṣitam'],
+  '5/9.45': ['kāścidudabhrāntanūpurāḥ', 'kāścidudbhrāntanūpurāḥ'],
+  '5/10.25': ['kāñcanena virājitā', 'kāñcanena virājatā'],
+  '5/29.3': ['anuttamenāghyuṣitaḥ', 'anuttamenādhyuṣitaḥ'],
+  '5/39.23': ['duḥkhāduḥkhaparāmṛṣṭāṃ', 'duḥkhādduḥkhaparāmṛṣṭāṃ'],
+  '5/44.10': ['pārśvetivipulāṃ', 'pārśve’tivipulāṃ'],
+  '5/44.16': ['ativegotivegena', 'ativego’tivegena'],
+  '5/44.18': ['bhūvau', 'bhūmau'],
+  '5/45.14': ['tatasteṣvavasan neṣu', 'tatasteṣvavasanneṣu'],
+  '5/47.28': ['mānasaḥsamīkṣate', 'mānasaḥ samīkṣate'],
+  '5/51.3': ['śrṛṇu', 'śṛṇu'],
+  '5/51.6': ['saha bhrātā', 'saha bhrātrā'],
+  '5/58.72': ['kiṃsvidvīrya tavānārya', 'kiṃsvidvīryaṃ tavānārya'],
+  '5/64.39': ['so’bhavadhṛṣṭamānasaḥ', 'so’bhavaddhṛṣṭamānasaḥ'],
+  '5/67.4': ['janayati vyathā', 'janayati vyathām'],
+  '5/68.6': ['dukhād', 'duḥkhād'],
+}
+
 /** An added chapter that the source prints at the end of 3.56 and that has no number in the count of chapters. */
 const ADDED = /^56अ प्रक्षिप्तः/
 
@@ -217,6 +248,12 @@ if (process.argv[1]?.endsWith('ramayana.ts')) {
       let last = 0
       for (const verse of verses) {
         if (verse.prose) continue
+        const correction = CORRECTIONS[`${b + 1}/${chapter}.${verse.number}`]
+        if (correction) {
+          const [printed, corrected] = correction
+          if (verse.lines.filter((line) => line.includes(printed)).length !== 1) throw new Error(`${b + 1}/${chapter}.${verse.number} does not have "${printed}" once`)
+          verse.lines = verse.lines.map((line) => line.replace(printed, corrected))
+        }
         count++
         if (verse.number?.endsWith('a')) continue
         if (Number(verse.number) !== last + 1) jumps.push(`${chapter}:${last}>${verse.number ?? '-'}`)
