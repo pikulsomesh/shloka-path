@@ -41,15 +41,6 @@
   label { display: block; margin-bottom: 0.4rem; }
   .tick { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; margin: 0.25rem 0 0; }
   .tick input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
-  select {
-    min-height: 2.75rem;
-    max-width: 100%;
-    padding: 0 0.9rem;
-    color: var(--ink);
-    background: var(--raised);
-    border: 1px solid var(--muted);
-    border-radius: 0.6rem;
-  }
   p { color: var(--muted); }
   p:empty { margin: 0; }
 </style>

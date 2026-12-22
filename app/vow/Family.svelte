@@ -97,7 +97,8 @@
   .back { margin: 0 0 0.25rem; }
   .choices { display: grid; gap: 1.25rem; max-width: 40rem; margin: 1.5rem 0; }
   label { display: grid; gap: 0.4rem; }
-  select, input { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; }
+  input { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
   label input { max-width: 8rem; }
   ol { list-style: none; max-width: 40rem; margin: 0; padding: 0; border-top: 1px solid var(--line); }
   li { padding: 0.75rem 0; border-bottom: 1px solid var(--line); }

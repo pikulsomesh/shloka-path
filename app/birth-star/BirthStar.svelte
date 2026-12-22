@@ -231,7 +231,8 @@
 
 <style>
   label { display: block; margin-top: 1rem; font-weight: 600; }
-  input:not([type='checkbox']), select { width: 100%; max-width: 26rem; min-height: 3rem; margin-top: 0.3rem; padding: 0 0.9rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; max-width: 26rem; margin-top: 0.3rem; }
+  input:not([type='checkbox']) { width: 100%; max-width: 26rem; min-height: 3rem; margin-top: 0.3rem; padding: 0 0.9rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
   input:disabled { opacity: 0.6; }
   .check { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; margin-top: 0.25rem; font-weight: 400; }
   .check input { width: 1.4rem; height: 1.4rem; accent-color: var(--accent); }
