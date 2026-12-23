@@ -20,7 +20,6 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   await foot.getByRole('link', { name: 'About', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'About Shloka Path' })).toBeVisible()
   await page.goBack()
-  await page.goBack()
   await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
 })

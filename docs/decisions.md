@@ -373,3 +373,4 @@ Newest last. Each entry says what was chosen and why.
 | 2026-12-23 | Home never says what is new, and there is no page of news. The line "New: …", "What is new and next" and `content/news.json` are gone, and must not come back with a later release. The version stands at the end of About | Somesh does not want anybody who opens the app to see such a notice |
 | 2026-12-23 | Settings is only the gear at the top. Below 400 pixels, where the gear has no room, it stands in the footer instead | Somesh found it twice on one page |
 | 2026-12-23 | Home no longer says that the app is saved on the device. Settings, Sound and offline says it | Somesh pointed at the line, and it asks nothing of the reader |
+| 2026-12-23 | About tells why Somesh made the app, in the first person, and who Somesh is. Vāgbodhinī stays in Roman letters in every language | Somesh dictated the reason and corrected the titles |

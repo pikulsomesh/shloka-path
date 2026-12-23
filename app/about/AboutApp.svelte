@@ -14,6 +14,22 @@
 </p>
 <p><a class="go" href="#/help/features">What you can do here</a></p>
 
+<h2>Why I made this</h2>
+<p>
+  I started reading the Viṣṇu Sahasranāma on Ekadashis, and then realised that some of my pronunciation might not be accurate. Looking
+  for a way to practise, I found Vāgbodhinī. I wanted something similar in a very structured form, so that I could learn it really well.
+  Inspired by the work of Professor Prathosh at IISc, I built this app to learn with, and to share with my family and friends so that
+  they can learn and practise too.
+</p>
+
+<h2>Who made it</h2>
+<p>
+  Śloka Path is made by Somesh Mohapatra, Director of Analytics at Caterpillar, who works on data science, digital twins and AI. Somesh
+  holds a PhD in artificial intelligence from MIT, an MBA from the MIT Sloan School of Management, and a Bachelor of Technology from
+  IIT Roorkee.
+</p>
+<p><a class="go" href="https://someshmohapatra.in" target="_blank" rel="noreferrer" lang="en">someshmohapatra.in</a></p>
+
 <h2>How it is made</h2>
 <p>
   The texts come from open libraries and old printed books. The word breaks and most of the meanings were prepared for this app, and
