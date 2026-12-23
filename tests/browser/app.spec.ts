@@ -212,14 +212,14 @@ test('Read, Listen and Practise can each be opened from Home, without the others
   }
 })
 
-test('Read, Listen and Practise look like one set, and Listen plays with one tap', async ({ page }) => {
+test('Read, Listen and Practise look like one set, with the drawings of the menu', async ({ page }) => {
   // On this width the three stand side by side, and their lines wrap differently.
   await page.setViewportSize({ width: 820, height: 1180 })
   await page.goto('./')
   const cards = page.getByRole('navigation', { name: 'Ways to begin' }).locator('.card')
   await expect(cards).toHaveCount(3)
   await page.evaluate(() => document.fonts.ready)
-  // Where the drawing or button, the title and the line below it stand inside each card.
+  // Where the drawing, the title and the line below it stand inside each card.
   const [read, listen, practise] = await cards.evaluateAll((all) => all.map((card) => {
     const box = card.getBoundingClientRect()
     const [sign, title, about] = [card.firstElementChild!, card.querySelector('strong')!, card.querySelector(':scope > span')!]
@@ -235,10 +235,10 @@ test('Read, Listen and Practise look like one set, and Listen plays with one tap
   }))
   expect(listen).toEqual(read)
   expect(practise).toEqual(read)
-  const play = cards.getByRole('button', { name: 'Play', exact: true })
-  await play.click()
-  await expect(cards.getByRole('button', { name: 'Pause', exact: true })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Home')
+  for (const [i, route] of ['read', 'listen', 'practise'].entries()) {
+    const drawing = await page.locator(`header a[href="#/${route}"] path, nav a[href="#/${route}"]:not(.card) path`).first().getAttribute('d')
+    await expect(cards.nth(i).locator('path')).toHaveAttribute('d', drawing!)
+  }
 })
 
 test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
