@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import SiteName from './lib/SiteName.svelte'
   import AaButton from './lib/AaButton.svelte'
   import { t } from './lib/labels'
   import Lotus from './lib/Lotus.svelte'
@@ -147,7 +148,7 @@
 
 {#if !quiet}
   <header>
-    <a class="name" href="#/today"><Lotus />Shloka Path</a>
+    <a class="name" href="#/today"><Lotus /><SiteName /></a>
     <nav class="menu" aria-label="Main">
       {#each links as link (link.page)}
         <a href="#/{link.page}" title={t(link.label)} aria-current={lit === link.page ? (route.page === link.page ? 'page' : 'true') : undefined}>
@@ -212,7 +213,7 @@
     padding: max(0.5rem, var(--above)) 1.25rem 0;
   }
   header a { line-height: 2.75rem; color: var(--muted); }
-  header .name { font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); display: flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
+  header .name { min-height: 2.75rem; font: 700 1.25rem/2.75rem var(--verse); color: var(--ink); display: flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
   .name > :global(svg) { width: 1.6rem; height: 1.6rem; color: var(--accent); }
   header a[aria-current] { color: var(--accent); }
   nav { display: flex; gap: 0 0.25rem; }
