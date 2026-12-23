@@ -23,7 +23,7 @@
   // labels
   const spoken: Record<Shown['verdict'], string> = {
     good: 'right',
-    practise: 'to fix',
+    practise: 'to look at',
     unclear: 'not sure',
   }
 </script>
@@ -40,7 +40,7 @@
 {#if unclear > 0}<p class="quiet">? means the app is not sure. It is not a mistake.</p>{/if}
 
 {#if fix.length > 0}
-  <ol class="fix" aria-label="Syllables to fix">
+  <ol class="fix" aria-label="Syllables to look at">
     {#each fix.slice(0, AT_ONCE) as { text, heard, word, tip }, i (i)}
       <li>
         <div>
@@ -52,6 +52,7 @@
     {/each}
   </ol>
   {#if fix.length > AT_ONCE}<p class="quiet">Start with these. {fix.length - AT_ONCE} more are marked above.</p>{/if}
+  <p class="quiet">The app can mishear. Trust your teacher and your own ear over it.</p>
 {/if}
 {#if extras.length > 0}<p>Also heard: <span {lang}>{extras.map((each) => show(each)).join(', ')}</span></p>{/if}
 

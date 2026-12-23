@@ -48,7 +48,7 @@ test('is offered in Practise, and downloads nothing until asked', async ({ page 
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
 
-test('shows what to fix, and is content once it is right', async ({ page, browserName }) => {
+test('shows what to look at, and is content once it is right', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'The pretend microphone needs Chromium.')
   await pretendMicrophone(page)
   const sent: string[] = []
@@ -61,8 +61,8 @@ test('shows what to fix, and is content once it is right', async ({ page, browse
   expect(await page.evaluate(() => crossOriginIsolated)).toBe(true)
 
   await say(page, first.replace('kāro', 'karo'))
-  await expect(page.getByRole('status').filter({ hasText: '1 syllable to fix.' })).toBeVisible()
-  const fix = page.getByRole('list', { name: 'Syllables to fix' }).getByRole('listitem')
+  await expect(page.getByRole('status').filter({ hasText: '1 syllable to look at.' })).toBeVisible()
+  const fix = page.getByRole('list', { name: 'Syllables to look at' }).getByRole('listitem')
   await expect(fix).toHaveCount(1)
   await expect(fix).toContainText('It sounded like ka. Hold the vowel longer, for two beats.')
   await expect(fix).toContainText('in viṣṇurvaṣaṭkāro')
@@ -72,7 +72,7 @@ test('shows what to fix, and is content once it is right', async ({ page, browse
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 
   await say(page, first)
-  await expect(page.getByText('Well chanted. Every syllable sounded right.')).toBeVisible()
+  await expect(page.getByText('Well chanted. Nothing to fix was heard.')).toBeVisible()
   expect(await verdicts(page)).toEqual(Array(16).fill('good'))
   await expect(fix).toHaveCount(0)
 

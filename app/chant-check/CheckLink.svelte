@@ -9,7 +9,7 @@
 {#if ear.possible}
   <p>
     <a class={['progress-button', { main }]} href="#/practise/{verse}/check">Check my chanting</a>
-    <span>The app listens and shows which syllables to fix.</span>
+    <span>The app listens and shows which syllables to look at.</span>
   </p>
 {/if}
 

@@ -31,7 +31,7 @@
   let loudness = $state(0)
   let message = $state('')
   let result = $state.raw<{ syllables: Shown[]; extras: string[]; fix: number } | undefined>()
-  /** How many syllables were to fix in the try before this one. */
+  /** How many syllables were to look at in the try before this one. */
   let before = $state<number | undefined>()
   let playback = $state('')
   let told = $state(wasTold())
@@ -48,12 +48,12 @@
   })
   const outcome = $derived.by(() => {
     if (!result) return ''
-    const { fix, syllables } = result
+    const { fix } = result
     if (fix > 0) {
-      const count = fix === 1 ? t('1 syllable to fix.') : t`${fix} syllables to fix.`
+      const count = fix === 1 ? t('1 syllable to look at.') : t`${fix} syllables to look at.`
       return before !== undefined && before > fix ? t`Better than last time. ${count}` : count
     }
-    return syllables.every(({ verdict }) => verdict === 'good') ? t('Well chanted. Every syllable sounded right.') : t('Well chanted. Nothing to fix was heard.')
+    return t('Well chanted. Nothing to fix was heard.')
   })
 
   function wasTold(): boolean {
