@@ -53,7 +53,8 @@ jobs:
       - run: npm run build
       # The chanting, as on the live site. The tests play it.
       - run: node tools/audio/fetch.mjs
-      - run: npx playwright install --with-deps chromium webkit
+      # Only the engine that this part uses, because Safari's needs many packages, and their server can be slow.
+      - run: npx playwright install --with-deps ${{ matrix.device == 'iphone' && 'webkit' || 'chromium' }}
       - run: npm run test:browser -- --project ${{ matrix.device }} ${{ matrix.part && format('--shard {0}/2', matrix.part) }}
       # What was on the page when a test failed, in the log as well as in the report.
       - run: find test-results -name error-context.md -exec tail -n +1 {} +
