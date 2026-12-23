@@ -25,7 +25,6 @@
   import { versesFor } from './reader/chapter'
   import Read from './pages/Read.svelte'
   import Settings from './pages/Settings.svelte'
-  import Status from './pages/Status.svelte'
   import Today from './pages/Today.svelte'
 
   const links = [
@@ -33,7 +32,7 @@
     { page: 'read', label: 'Read', order: 20, icon: book },
     ...pluginPages.flatMap(({ route, nav }) => (nav ? [{ page: route, ...nav }] : [])),
   ].sort((a, b) => a.order - b.order)
-  const pages = ['today', 'read', 'settings', 'status', 'credits', ...pluginPages.map((page) => page.route)]
+  const pages = ['today', 'read', 'settings', 'credits', ...pluginPages.map((page) => page.route)]
 
   const first = parseRoute(location.hash, pages)
   let route = $state(first)
@@ -171,7 +170,8 @@
 <div hidden={quiet}><UpdateNotice /></div>
 <FromLink alone={quiet} />
 
-<main bind:this={main} tabindex="-1" class={{ quiet }}>
+<!-- The tests and the check of the live site read there whether the app is saved. Settings says it to readers. -->
+<main bind:this={main} tabindex="-1" class={{ quiet }} data-offline={offline}>
   {#if fetching === 'slow'}<p role="status">Opening…</p>{/if}
   {#if fetching === 'failed'}
     <!-- Some browsers remember that a file failed until the page is loaded again. -->
@@ -184,12 +184,10 @@
     <Read rest={route.rest} />
   {:else if route.page === 'settings'}
     <Settings rest={route.rest} />
-  {:else if route.page === 'status'}
-    <Status />
   {:else if route.page === 'credits'}
     <Credits />
   {:else}
-    <Today {offline} />
+    <Today />
   {/if}
 </main>
 
@@ -247,7 +245,7 @@
     .tools > :global(button.theme), .settings { width: 2.5rem; min-width: 2.5rem; }
     .tools > :global(.account) { margin-left: 0.25rem; }
   }
-  /* The gear gives way first, because Settings is at the foot of every page too. */
+  /* The gear gives way first, and Settings then stands at the foot of the page. */
   @media (max-width: 24.99rem) {
     .settings { display: none; }
   }

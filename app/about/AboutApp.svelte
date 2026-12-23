@@ -27,4 +27,9 @@
   stays on your device, unless you sign in to use it on several devices.
 </p>
 <p>If something looks wrong, tap the word and choose “Report a mistake”.</p>
+<p class="build">Version <code data-testid="commit">{__COMMIT__}</code></p>
 </div>
+
+<style>
+  .build { margin-top: 2rem; color: var(--muted); }
+</style>

@@ -35,7 +35,6 @@ const pages = [
   'settings/device',
   'settings/data',
   'about-app',
-  'status',
   'credits',
   'ekadashi-day',
   'about/vsn',
@@ -123,7 +122,7 @@ test('only a link inside a sentence is underlined', async ({ page }) => {
 })
 
 test('all of a card or row opens its page', async ({ page }) => {
-  await page.goto('./#/status')
+  await page.goto('./#/help/features')
   const row = page.locator('li.opens').first()
   const address = await row.getByRole('link').getAttribute('href')
   const box = (await row.boundingBox())!

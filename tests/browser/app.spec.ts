@@ -11,13 +11,12 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   await page.goto('./')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   const foot = page.getByRole('navigation', { name: 'About this app' })
-  await foot.getByRole('link', { name: 'Settings' }).click()
+  await expect(foot.getByRole('link')).toHaveText(page.viewportSize()!.width < 400 ? ['About', 'Help', 'Credits', 'Settings'] : ['About', 'Help', 'Credits'])
+  await page.locator('a[href="#/settings"]:visible').click()
   await foot.getByRole('link', { name: 'Credits' }).click()
   await expect(page.getByRole('heading', { name: 'Credits' })).toBeVisible()
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
   await page.goBack()
-  await foot.getByRole('link', { name: 'What is new and next' }).click()
-  await expect(page.getByRole('link', { name: 'The whole Viṣṇu Sahasranāma' })).toBeVisible()
   await foot.getByRole('link', { name: 'About', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'About Shloka Path' })).toBeVisible()
   await page.goBack()
@@ -27,7 +26,7 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
 })
 
 test('nothing is wider than the screen', async ({ page }) => {
-  for (const name of ['today', 'read', 'settings', 'settings/sound', 'settings/device', 'settings/data', 'about-app', 'status', 'credits']) {
+  for (const name of ['today', 'read', 'settings', 'settings/sound', 'settings/device', 'settings/data', 'about-app', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const extra = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)

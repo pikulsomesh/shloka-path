@@ -49,7 +49,7 @@ export const pages: PageEntry[] = [
   { href: '#/settings/sound', title: 'Sound and offline', about: 'The computer voice, and audio saved on this device', words: 'offline, download audio, save audio, storage, computer voice, pro mode, no internet' },
   { href: '#/settings/device', title: 'City and device', about: 'Your city, and which device you use', words: 'change city, my device, place' },
   { href: '#/settings/data', title: 'Your data', about: 'Copy, bring in or delete your progress', words: 'backup, export, import, copy my progress, delete my data, privacy' },
-  { href: '#/about-app', title: 'About Shloka Path', words: 'about, about the app, who made this, free, privacy' },
+  { href: '#/about-app', title: 'About Shloka Path', words: 'about, about the app, who made this, free, privacy, version' },
   { href: '#/devices', title: 'Using the app on each device', words: 'phone, tablet, ipad, android, laptop, computer, windows, mac' },
   { href: '#/help', title: 'Help', words: 'how it works, support, questions' },
   { href: '#/help/features', title: 'What you can do here', words: 'features, everything in the app, list of pages' },
@@ -61,7 +61,6 @@ export const pages: PageEntry[] = [
   { href: '#/help/sources', title: 'Where the words come from', words: 'sources, word breaks, meanings, translations, report a mistake, corrections' },
   { href: '#/review', title: 'Check breaks and audio', words: 'reviewer, approve, corrections' },
   { href: '#/credits', title: 'Credits', words: 'sources, licence, license, copyright, thanks' },
-  { href: '#/status', title: 'What is new and next', words: 'news, updates, roadmap, changes, version' },
 ]
 
 /** Other names of the texts. */

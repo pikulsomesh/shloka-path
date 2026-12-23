@@ -5,7 +5,7 @@ const commit = process.env.LIVE_COMMIT?.slice(0, 7)
 test('the published site loads, is this version, and works offline', async ({ page, context }, info) => {
   // GitHub Pages can take a minute or two to show a new version.
   await expect(async () => {
-    await page.goto(`./?fresh=${Date.now()}#/status`)
+    await page.goto(`./?fresh=${Date.now()}#/about-app`)
     const shown = page.getByTestId('commit')
     if (commit) await expect(shown).toHaveText(commit, { timeout: 5000 })
     else await expect(shown).toBeVisible({ timeout: 5000 })
