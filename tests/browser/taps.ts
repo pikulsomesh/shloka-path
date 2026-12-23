@@ -1,4 +1,4 @@
-import type { Page, TestInfo } from '@playwright/test'
+import { expect, type Locator, type Page, type TestInfo } from '@playwright/test'
 
 /**
  * Notes every tap and what the sound does, and a failed test then prints them in its log.
@@ -33,4 +33,23 @@ export async function printTaps(page: Page, { status, expectedStatus, title }: T
   if (status === expectedStatus) return
   const taps = await page.evaluate(() => (window as unknown as { taps?: string[] }).taps).catch(() => undefined)
   console.log(`Taps in "${title}":\n${taps?.slice(-60).join('\n') ?? 'not known'}`)
+}
+
+/**
+ * Taps a link far down a long page, such as the next chapter. The verses on the way take their real height only when the
+ * page gets there, and the letters may arrive late, so the link can move just after the scroll and the tap would miss it.
+ * A reader taps what stands still, and so does this: once the link has kept its place on the screen for half a second.
+ */
+export async function tapFarDown(link: Locator): Promise<void> {
+  const page = link.page()
+  await page.evaluate(() => document.fonts.ready)
+  const place = async () => (await link.boundingBox())?.y
+  await expect(async () => {
+    await link.scrollIntoViewIfNeeded()
+    const before = await place()
+    await page.waitForTimeout(500)
+    await expect(link).toBeInViewport()
+    expect(await place()).toBe(before)
+  }).toPass({ timeout: 15_000 })
+  await link.click()
 }
