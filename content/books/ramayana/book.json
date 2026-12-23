@@ -9,12 +9,13 @@
   "edition": "This is the longer, traditional text, with 68 chapters in the Sundara Kāṇḍa. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.",
   "breaks": "The breaks are from the Digital Corpus of Sanskrit. It words the other lines differently, so they are shown without breaks.",
   "gaps": [
-    "Every chapter is here. The source has typing slips. In the Sundara Kāṇḍa we corrected them in 98 places, and 24 verses there have an open reading. The other books stand mostly as they were typed.",
+    "The source prints chapter 14 of the Araṇya Kāṇḍa again in the place of chapter 16. So chapter 16, on winter, is from the critical edition in the Digital Corpus of Sanskrit. It is shorter and numbers its verses differently.",
+    "The source has typing slips. In the Sundara Kāṇḍa we corrected them in 98 places, and 24 verses there have an open reading. The other books stand mostly as they were typed.",
     "The source prints 42 chapters word by word: Ayodhyā Kāṇḍa 48 to 54 and 56 to 88, and Araṇya Kāṇḍa 14 and 15. A program joined the words again, so some joins and spellings there may differ from a printed book.",
-    "English meanings are ready for the Sundara Kāṇḍa only. About half of all lines have word breaks."
+    "Every numbered verse has a meaning in English. About half of all lines have word breaks."
   ],
   "divisionName": "Book",
-  "state": "The whole text in Sanskrit. Every verse of the Sundara Kāṇḍa has a meaning in English, and about half of all lines have word breaks.",
+  "state": "The whole text in Sanskrit. Every numbered verse has a meaning in English, and about half of all lines have word breaks.",
   "divisions": [
     {
       "id": "1",
@@ -708,7 +709,8 @@
           "note": "The source prints this chapter word by word. A program joined the words again by the rules of Sanskrit, so some joins and spellings may differ from a printed book."
         },
         {
-          "id": "16"
+          "id": "16",
+          "note": "The source prints chapter 14 here a second time. This text is from the critical edition in the Digital Corpus of Sanskrit."
         },
         {
           "id": "17"

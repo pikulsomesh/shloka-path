@@ -34,7 +34,6 @@ export const BREAK_CORRECTIONS: Record<string, [given: string, corrected: string
   'ramayana/2/21.63': ['kāle na', 'kālena'],
   'ramayana/2/43.17': ['pātu kāmeṣu', 'pātu+kāmeṣu'],
   'ramayana/3/14.28': ['surasā janayat', 'surasā ajanayat'],
-  'ramayana/3/16.28': ['surasā janayat', 'surasā ajanayat'],
   'ramayana/3/19.5': ['antaka+samā gatā', 'antaka+samāgatā'],
   'ramayana/3/42.15': ['śrama+dvāri', 'āśrama+dvāri'],
   'ramayana/3/49.27': ['aṅgī bhavati', 'aṅgībhavati'],
