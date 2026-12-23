@@ -23,15 +23,15 @@ concurrency:
 
 jobs:
   devices:
-    name: ${{ matrix.system }} (${{ matrix.part }} of 4)
+    name: ${{ matrix.system }} (${{ matrix.part }} of 6)
     runs-on: ${{ fromJSON('{ "Windows":"windows-latest", "Linux":"ubuntu-latest", "macOS":"macos-latest" }')[matrix.system] }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
       max-parallel: 2 # Leaves GitHub's other machines to the changes that wait for their checks.
       matrix:
-        # All the tests on one machine take longer than three hours, so four machines share them.
-        part: [1, 2, 3, 4]
+        # All the tests on one machine take longer than three hours, so six machines share them.
+        part: [1, 2, 3, 4, 5, 6]
         system: ${{ fromJSON(contains(fromJSON('["Windows","Linux","macOS"]'), inputs.system) && format('["{0}"]', inputs.system) || '["Windows","Linux","macOS"]') }}
     env:
       PW_BROWSERS: ${{ fromJSON('{ "Windows":"chromium,msedge,firefox", "Linux":"chromium,firefox", "macOS":"chromium,webkit" }')[matrix.system] }}
@@ -49,7 +49,10 @@ jobs:
       - run: npm run build
       - run: node tools/audio/fetch.mjs
       - run: npx playwright install $INSTALL
-      - run: npx playwright test $TESTS --config playwright.devices.config.ts --shard ${{ matrix.part }}/4
+      # GitHub's Linux machines have no sound card, and Firefox plays nothing without one. This gives them a silent one.
+      - run: sudo apt-get install -y pulseaudio && pulseaudio --start && pactl load-module module-null-sink
+        if: matrix.system == 'Linux'
+      - run: npx playwright test $TESTS --config playwright.devices.config.ts --shard ${{ matrix.part }}/6
         env:
           TESTS: ${{ inputs.tests }}
       # What was on the page when a test failed, in the log as well as in the report.

@@ -194,10 +194,11 @@ test('Settings has four short parts, each at its own address', async ({ page }) 
   await expect(page.getByRole('group', { name: /Reading marks/ })).toBeVisible()
 })
 
-test('the first key press offers to skip the menu', async ({ page }) => {
+test('the first key press offers to skip the menu', async ({ page, browserName }) => {
   await page.goto('./#/credits')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.keyboard.press('Tab')
+  // Safari on a Mac stops at buttons and links only with Option, unless its settings say otherwise.
+  await page.keyboard.press(browserName === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab')
   await expect(page.getByRole('button', { name: 'Skip to the page' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()

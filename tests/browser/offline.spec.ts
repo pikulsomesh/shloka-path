@@ -40,7 +40,7 @@ test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
   page.on('requestfailed', (request) => {
     // Reloading cancels whatever is still on its way, which is not a missing file.
-    if (request.failure()?.errorText !== 'net::ERR_ABORTED') missing.push(request.url())
+    if (!['net::ERR_ABORTED', 'NS_BINDING_ABORTED'].includes(request.failure()?.errorText ?? '')) missing.push(request.url())
   })
   await page.goto('./')
   await saved(page)
@@ -272,6 +272,7 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
   expect(kept).toEqual(['?v=aaaa'])
 
   await context.setOffline(true)
+  site.close() // In Firefox the service worker still reaches the site when a test turns the connection off.
   const result = await page.evaluate(async () => {
     const piece = await fetch('audio/one.wav?v=aaaa', { headers: { range: 'bytes=0-1' } })
     const end = await fetch('audio/one.wav?v=aaaa', { headers: { range: 'bytes=-4' } })
