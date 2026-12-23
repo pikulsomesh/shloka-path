@@ -21,7 +21,7 @@
     },
     {
       title: 'Practise', href: '#/practise', about: 'Four steps for each verse. Difficult words come back for review.',
-      more: [{ label: 'Check my chanting', about: 'Chant a line, and the app shows which syllables to fix.', href: '#/practise/vsn-names-1/check' }, ...linksOn('practise'), { label: 'The names, one by one', about: 'Say each of the thousand names as an offering, at your own pace.', href: '#/offering' }],
+      more: [{ label: 'Check my chanting', about: 'Chant a line, and the app shows which syllables to look at.', href: '#/practise/vsn-names-1/check' }, ...linksOn('practise'), { label: 'The names, one by one', about: 'Say each of the thousand names as an offering, at your own pace.', href: '#/offering' }],
     },
     { title: 'Ekadashi', href: '#/ekadashi', about: 'The next dates for your city, and the whole text on one page.', more: linksOn('ekadashi') },
     { title: 'Settings', href: '#/settings', about: 'Language, script, size of the verses, light or dark, saved audio, and your data.', more: [] },
