@@ -53,7 +53,9 @@ export async function place(files, clips, folder, get = download) {
     if (hash(data) !== sha256) throw new Error(`Checksum differs for ${name}`)
     const zip = join(await mkdtemp(join(tmpdir(), 'clips-')), name)
     await writeFile(zip, data)
-    execFileSync('unzip', ['-qo', zip, '*.mp3', '-d', folder])
+    // Windows has no unzip, but its own tar opens zip files too.
+    if (process.platform === 'win32') execFileSync(join(process.env.SystemRoot, 'System32', 'tar.exe'), ['-xf', zip, '-C', folder, '*.mp3'])
+    else execFileSync('unzip', ['-qo', zip, '*.mp3', '-d', folder])
   }
   for (const { file, sha256 } of clips) {
     if (hash(await readFile(join(folder, file))) !== sha256) throw new Error(`Checksum differs for ${file}`)

@@ -11,23 +11,21 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   await page.goto('./')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   const foot = page.getByRole('navigation', { name: 'About this app' })
-  await foot.getByRole('link', { name: 'Settings' }).click()
+  await expect(foot.getByRole('link')).toHaveText(page.viewportSize()!.width < 400 ? ['About', 'Help', 'Credits', 'Settings'] : ['About', 'Help', 'Credits'])
+  await page.locator('a[href="#/settings"]:visible').click()
   await foot.getByRole('link', { name: 'Credits' }).click()
   await expect(page.getByRole('heading', { name: 'Credits' })).toBeVisible()
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
   await page.goBack()
-  await foot.getByRole('link', { name: 'What is new and next' }).click()
-  await expect(page.getByRole('link', { name: 'The whole Viṣṇu Sahasranāma' })).toBeVisible()
   await foot.getByRole('link', { name: 'About', exact: true }).click()
-  await expect(page.getByRole('heading', { name: 'About Shloka Path' })).toBeVisible()
-  await page.goBack()
+  await expect(page.getByRole('heading', { name: 'About Śloka Path' })).toBeVisible()
   await page.goBack()
   await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
 })
 
 test('nothing is wider than the screen', async ({ page }) => {
-  for (const name of ['today', 'read', 'settings', 'settings/sound', 'settings/device', 'settings/data', 'about-app', 'status', 'credits']) {
+  for (const name of ['today', 'read', 'settings', 'settings/sound', 'settings/device', 'settings/data', 'about-app', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const extra = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
@@ -153,9 +151,9 @@ for (const signedIn of [false, true]) test(`the name of the app follows the lang
   if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
   await page.goto('./#/credits')
   const name = page.getByRole('banner').locator('.site-name')
-  await expect(name).toHaveText('Shloka Path')
-  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Shloka Path').then((all) => all.length))).toBe(1)
-  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Shloka Path']] as const) {
+  await expect(name).toHaveText('Śloka Path')
+  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Śloka Path').then((all) => all.length))).toBe(1)
+  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Śloka Path']] as const) {
     await page.setViewportSize({ width: 412, height: 800 })
     await pick(page, page.getByRole('banner'), { language })
     await expect(name).toHaveText(own)
@@ -194,10 +192,11 @@ test('Settings has four short parts, each at its own address', async ({ page }) 
   await expect(page.getByRole('group', { name: /Reading marks/ })).toBeVisible()
 })
 
-test('the first key press offers to skip the menu', async ({ page }) => {
+test('the first key press offers to skip the menu', async ({ page, browserName }) => {
   await page.goto('./#/credits')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.keyboard.press('Tab')
+  // Safari on a Mac stops at buttons and links only with Option, unless its settings say otherwise.
+  await page.keyboard.press(browserName === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab')
   await expect(page.getByRole('button', { name: 'Skip to the page' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()
@@ -212,14 +211,14 @@ test('Read, Listen and Practise can each be opened from Home, without the others
   }
 })
 
-test('Read, Listen and Practise look like one set, and Listen plays with one tap', async ({ page }) => {
+test('Read, Listen and Practise look like one set, with the drawings of the menu', async ({ page }) => {
   // On this width the three stand side by side, and their lines wrap differently.
   await page.setViewportSize({ width: 820, height: 1180 })
   await page.goto('./')
   const cards = page.getByRole('navigation', { name: 'Ways to begin' }).locator('.card')
   await expect(cards).toHaveCount(3)
   await page.evaluate(() => document.fonts.ready)
-  // Where the drawing or button, the title and the line below it stand inside each card.
+  // Where the drawing, the title and the line below it stand inside each card.
   const [read, listen, practise] = await cards.evaluateAll((all) => all.map((card) => {
     const box = card.getBoundingClientRect()
     const [sign, title, about] = [card.firstElementChild!, card.querySelector('strong')!, card.querySelector(':scope > span')!]
@@ -235,10 +234,10 @@ test('Read, Listen and Practise look like one set, and Listen plays with one tap
   }))
   expect(listen).toEqual(read)
   expect(practise).toEqual(read)
-  const play = cards.getByRole('button', { name: 'Play', exact: true })
-  await play.click()
-  await expect(cards.getByRole('button', { name: 'Pause', exact: true })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Home')
+  for (const [i, route] of ['read', 'listen', 'practise'].entries()) {
+    const drawing = await page.locator(`header a[href="#/${route}"] path, nav a[href="#/${route}"]:not(.card) path`).first().getAttribute('d')
+    await expect(cards.nth(i).locator('path')).toHaveAttribute('d', drawing!)
+  }
 })
 
 test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
@@ -300,3 +299,19 @@ for (const narrow of [false, true]) {
     expect(await page.evaluate(() => [...(globalThis as unknown as { moved: Set<string> }).moved])).toEqual([])
   })
 }
+
+test('short notes do not break beside empty room', async ({ page }) => {
+  test.skip(page.viewportSize()!.width < 1200, 'A narrow screen has no empty room.')
+  await page.goto('./')
+  await expect(page.getByRole('button', { name: 'Sign in or sign up' })).toBeVisible()
+  const rows = (selector: string) =>
+    page.locator(selector).evaluateAll((all) =>
+      all.map((each) => Math.round(each.getBoundingClientRect().height / parseFloat(getComputedStyle(each).lineHeight))),
+    )
+  expect(await rows('section[aria-label="Start here"] :is(p, .account)')).toEqual([1, 1, 1, 1])
+  // Text to read at length keeps short lines.
+  await page.goto('./#/credits')
+  await expect(page.getByRole('heading', { level: 1, name: 'Credits' })).toBeVisible()
+  const widest = await page.locator('main p').evaluateAll((all) => Math.max(...all.map((each) => each.getBoundingClientRect().width)))
+  expect(widest).toBeLessThanOrEqual(640)
+})

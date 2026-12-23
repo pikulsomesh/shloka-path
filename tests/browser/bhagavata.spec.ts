@@ -1,5 +1,6 @@
 import { expect } from '@playwright/test'
 import { test } from './scroll'
+import { expectPlace } from './place'
 
 test('the Bhagavatam opens, turns from one book to the next and remembers the place', async ({ page }) => {
   await page.goto('#/book/bhagavata')
@@ -16,7 +17,7 @@ test('the Bhagavatam opens, turns from one book to the next and remembers the pl
 test('reading page by page keeps the number of the book and of the chapter apart', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'one' })))
   await page.goto('#/book/bhagavata/10/29')
-  await expect(page.getByText('Book 10, chapter 29 · Verse 1 of 48')).toBeVisible()
+  await expectPlace(page, 'Book 10, chapter 29 · Verse 1 of 48')
 })
 
 test('a verse shows its meaning', async ({ page }) => {

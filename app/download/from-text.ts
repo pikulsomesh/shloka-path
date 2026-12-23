@@ -17,7 +17,7 @@ export interface Choices {
   extra: 'none' | 'verse' | 'word'
 }
 
-export const madeOn = (): string => t`Made with Shloka Path on ${writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' })}. Corrections appear at pikulsomesh.github.io/shloka-path.`
+export const madeOn = (): string => t`Made with Śloka Path on ${writeTime(new Date(), { day: 'numeric', month: 'long', year: 'numeric' })}. Corrections appear at pikulsomesh.github.io/shloka-path.`
 
 export const sourceOfText = ({ language, source, licence }: Text): string =>
   language === 'sa' ? t`Sanskrit text: ${source}. ${licence}.` : t`Source: ${source}. Licence: ${licence}.`

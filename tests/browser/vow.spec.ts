@@ -86,6 +86,7 @@ test('a reading is shared out, and each link opens its own verses', async ({ pag
   })
   await page.goto('./#/vow')
   await page.getByRole('link', { name: 'Share out a reading in your family' }).click()
+  await expect(page.getByRole('heading', { name: 'Share out a reading' })).toBeVisible() // The page before has a list of texts too.
   await page.getByRole('combobox', { name: 'Text' }).selectOption({ label: 'Śrī Pañcāyudha Stotram' })
   await page.getByLabel('Number of people').fill('9')
   await expect(page.getByText('Choose a whole number from 2 to 8.')).toBeVisible()

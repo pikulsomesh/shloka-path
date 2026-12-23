@@ -106,7 +106,7 @@ test('difficult words come back the next day, then three days later', async ({ p
 test('progress and settings survive export, deletion and import', async ({ page }, info) => {
   await page.goto('./#/practise/vsn-names-1')
   await finishVerse(page)
-  await page.getByRole('navigation', { name: 'About this app' }).getByRole('link', { name: 'Settings' }).click()
+  await page.locator('a[href="#/settings"]:visible').click()
   await page.getByRole('radio', { name: 'Dark' }).check()
   await page.getByRole('link', { name: 'Your data' }).click()
 

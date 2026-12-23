@@ -64,9 +64,9 @@ test('a meaning says who wrote it', () => {
   const by = (id: string) => toShare(findSubject(id)!, options).by
   const nameWith = (source?: string) => `name/${names.find(({ meaningSource }) => meaningSource === source)!.n}`
   expect(by(nameWith())).toBe('Meaning by R. A. Sastry, 1927')
-  expect(by(nameWith('editorial-from-sastry'))).toBe('Meaning by Shloka Path, from R. A. Sastry, 1927')
-  expect(by(nameWith('editorial'))).toBe('Meaning by Shloka Path')
-  expect(by('pancayudha-1')).toBe('Meaning by Shloka Path')
+  expect(by(nameWith('editorial-from-sastry'))).toBe('Meaning by Śloka Path, from R. A. Sastry, 1927')
+  expect(by(nameWith('editorial'))).toBe('Meaning by Śloka Path')
+  expect(by('pancayudha-1')).toBe('Meaning by Śloka Path')
 })
 
 test('an address the texts no longer have is not found', () => {

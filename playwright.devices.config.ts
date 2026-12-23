@@ -5,6 +5,8 @@ import base from './playwright.config.ts'
 // PW_BROWSERS picks browsers, such as "chromium,msedge". Without it, only Chromium runs.
 const wanted = (process.env.PW_BROWSERS ?? 'chromium').split(',')
 const launchOptions = process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {}
+// Safari's engine needs a moment after each tap, as playwright.config.ts explains.
+const unhurried = { slowMo: 150 }
 
 const android = (name: string, width: number, height: number): Project => ({
   name,
@@ -24,10 +26,10 @@ const projects: Record<string, Project[]> = {
   msedge: [{ name: 'edge', use: { ...devices['Desktop Edge'], channel: 'msedge' } }],
   firefox: [{ name: 'firefox', use: devices['Desktop Firefox'] }],
   webkit: [
-    { name: 'safari', use: devices['Desktop Safari'], testIgnore: '**/offline.spec.ts' },
-    { name: 'small-iphone', use: devices['iPhone SE (3rd gen)'], testIgnore: '**/offline.spec.ts' },
-    { name: 'large-iphone', use: devices['iPhone 15 Pro Max'], testIgnore: '**/offline.spec.ts' },
-    { name: 'ipad', use: devices['iPad (gen 7)'], testIgnore: '**/offline.spec.ts' },
+    { name: 'safari', use: { ...devices['Desktop Safari'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },
+    { name: 'small-iphone', use: { ...devices['iPhone SE (3rd gen)'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },
+    { name: 'large-iphone', use: { ...devices['iPhone 15 Pro Max'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },
+    { name: 'ipad', use: { ...devices['iPad (gen 7)'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },
   ],
 }
 

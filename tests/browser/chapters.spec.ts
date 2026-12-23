@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { test as longPage } from './scroll'
+import { expectPlace } from './place'
 
 /** The files of chapters that the page has asked for. */
 function chaptersAsked(page: Page): string[] {
@@ -76,7 +77,7 @@ test('pages turn from one chapter into the next and back, and the book opens whe
   const asked = chaptersAsked(page)
   await page.goto('./#/read/gita-18-30')
   await expect(page.locator('#gita-18-30')).toContainText('pravṛttiṃ')
-  await expect(page.getByText('Chapter 18 · Verse 30 of 78')).toBeVisible()
+  await expectPlace(page, 'Chapter 18 · Verse 30 of 78')
   await page.waitForLoadState('networkidle')
   expect(asked).toEqual(['18'])
   await page.goto('./#/read/gita-1-47')

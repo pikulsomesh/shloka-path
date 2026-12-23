@@ -57,6 +57,7 @@
 <!-- A swipe or an arrow key does the same as the links under the verse. -->
 <svelte:window ontouchstart={(event) => (start = event.touches.length === 1 ? event.touches[0]! : null)} {ontouchend} {onkeydown} />
 
+<div class="prose">
 <p class="back"><a href="#/read/{verse.id}">{text.title}</a></p>
 <div class="head">
   <h1>{title}</h1>
@@ -104,6 +105,7 @@
 {#if picked}
   {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}
 {/if}
+</div>
 
 <style>
   .back { margin: 0; }

@@ -7,6 +7,10 @@ on:
     inputs:
       tests:
         description: Only the test files with this in their name, such as "tablet". Leave empty for all.
+      system:
+        description: One system, or all three.
+        type: choice
+        options: [all, Windows, Linux, macOS]
   schedule:
     - cron: '20 9 * * 1'
 
@@ -14,22 +18,27 @@ permissions:
   contents: read
 
 concurrency:
-  group: devices-${{ github.ref }}
+  group: devices-${{ github.ref }}-${{ inputs.system }}
   cancel-in-progress: true
 
 jobs:
   devices:
-    name: ${{ matrix.name }}
-    runs-on: ${{ matrix.machine }}
+    name: ${{ matrix.system }} (${{ matrix.part }} of 6)
+    runs-on: ${{ fromJSON('{ "Windows":"windows-latest", "Linux":"ubuntu-latest", "macOS":"macos-latest" }')[matrix.system] }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 1 # Leaves GitHub's other machines to the changes that wait for their checks.
+      max-parallel: 2 # Leaves GitHub's other machines to the changes that wait for their checks.
       matrix:
-        include:
-          - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
-          - { name: Linux, machine: ubuntu-latest, browsers: 'chromium,firefox', install: '--with-deps chromium firefox' }
-          - { name: macOS, machine: macos-latest, browsers: 'chromium,webkit', install: 'chromium webkit' }
+        # All the tests on one machine take longer than three hours, so six machines share them.
+        part: [1, 2, 3, 4, 5, 6]
+        system: ${{ fromJSON(contains(fromJSON('["Windows","Linux","macOS"]'), inputs.system) && format('["{0}"]', inputs.system) || '["Windows","Linux","macOS"]') }}
+    env:
+      PW_BROWSERS: ${{ fromJSON('{ "Windows":"chromium,msedge,firefox", "Linux":"chromium,firefox", "macOS":"chromium,webkit" }')[matrix.system] }}
+      INSTALL: ${{ fromJSON('{ "Windows":"chromium firefox", "Linux":"--with-deps chromium firefox", "macOS":"chromium webkit" }')[matrix.system] }}
+    defaults:
+      run:
+        shell: bash # Windows would otherwise not know $TESTS, and has "unzip" for the chanting only here.
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -38,15 +47,20 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx playwright install ${{ matrix.install }}
-      - run: npx playwright test $TESTS --config playwright.devices.config.ts
-        shell: bash # Windows would otherwise not know $TESTS.
+      - run: node tools/audio/fetch.mjs
+      - run: npx playwright install $INSTALL
+      # GitHub's Linux machines have no sound card, and Firefox plays nothing without one. This gives them a silent one.
+      - run: sudo apt-get install -y pulseaudio && pulseaudio --start && pactl load-module module-null-sink
+        if: matrix.system == 'Linux'
+      - run: npx playwright test $TESTS --config playwright.devices.config.ts --shard ${{ matrix.part }}/6
         env:
           TESTS: ${{ inputs.tests }}
-          PW_BROWSERS: ${{ matrix.browsers }}
+      # What was on the page when a test failed, in the log as well as in the report.
+      - run: find test-results -name error-context.md -exec tail -n +1 {} +
+        if: failure()
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: report-${{ matrix.name }}
+          name: report-${{ matrix.system }}-${{ matrix.part }}
           path: playwright-report/
           retention-days: 7

@@ -1,4 +1,6 @@
 import { beforeEach, expect, test } from 'vitest'
+import { languages } from '../../app/meanings/languages'
+import { scripts } from '../../app/lib/scripts'
 import { chooseLanguage, chooseScript, readSettings, settings } from '../../app/lib/settings.svelte'
 
 beforeEach(() => { Object.assign(settings, readSettings(null)) })
@@ -69,4 +71,8 @@ test('what was saved before the language followed the script', () => {
   expect(read({ script: 'odia', meanings: 'en', menus: 'on', languageFrom: 'reader' })).toEqual(['en', 'on', 'reader'])
   expect(read({ script: 'odia', meanings: 'hi', menus: 'on' })).toEqual(['hi', 'on', 'reader'])
   expect(read({ script: 'devanagari', meanings: 'en' })).toEqual(['en', 'on', 'script'])
+})
+
+test('letters are listed in the order of the languages', () => {
+  expect(Object.keys(scripts)).toEqual(Object.values(languages).map(({ script }) => script))
 })

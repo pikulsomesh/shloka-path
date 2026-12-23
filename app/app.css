@@ -84,7 +84,9 @@ h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem); letter-spacing: -0.01em; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
 /* A long word of Tamil or Malayalam breaks rather than leave a narrow phone. */
 h1, h2, h3, p { overflow-wrap: break-word; }
-p { margin: 0.6rem 0; max-width: 40rem; }
+/* A short note runs as wide as its page, so that it does not break beside empty room. What is read at length keeps short lines: a verse, a fold, and a page or part marked .prose. */
+p { margin: 0.6rem 0; }
+:is(article, details, .prose) p { max-width: 40rem; }
 a { color: var(--accent); text-decoration: none; }
 button, select { font: inherit; color: inherit; }
 /* Every box that opens a list. The arrow is drawn here, because browsers put their own against the right edge. A page only sets the width. */
@@ -191,8 +193,8 @@ a.back::before, .back > a::before { transform: rotate(-135deg); }
 .arriving .today { margin: 1.25rem 0 1rem; font: 700 clamp(2rem, 1.6rem + 1.8vw, 2.75rem)/1.2 var(--verse); letter-spacing: -0.01em; }
 .arriving section { min-height: 15rem; padding: 1.5rem; border-radius: 1.5rem; background: linear-gradient(150deg, var(--panel), var(--panel-end)); }
 .arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
-.arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
-.arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving h2 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+.arriving section p { margin: 0 0 1.1rem; }
 .arriving .new { margin: 0 0 0.35rem; font-weight: 600; }
 .arriving [role='status'] { color: var(--muted); }
 
