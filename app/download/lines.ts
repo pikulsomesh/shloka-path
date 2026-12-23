@@ -22,13 +22,6 @@ export function sanskritLine(line: Line, view: 'easy' | 'printed', metre: string
   return { kind: 'line', lang: langOf(script), quarters, ...(end && { end }) }
 }
 
-/** A title in the letters of the text, or nothing where it holds English words, such as "chapters 12 and 15". */
-export function titleInScript(title: string): string | undefined {
-  if (settings.script === 'roman' || !/^[\p{L}\p{M} -]+$/u.test(title) || /\b(and|the|from|for|of|to|with|verses?|names?|opening|closing|chapters?|prayers?)\b/i.test(title)) return
-  const own = showIn(settings.script, title.toLowerCase().normalize('NFC').replaceAll('-', ''))
-  return /\p{Script=Latin}/u.test(own) ? undefined : own
-}
-
 /** A name the file can have on any computer. */
 export const fileName = ({ title }: Pick<Copy, 'title'>, script: Script, ending: string): string =>
   `${title} (${scripts[script].name})`.replace(/[\\/:*?"<>|]+/g, ' ').replace(/ +/g, ' ').trim() + `.${ending}`

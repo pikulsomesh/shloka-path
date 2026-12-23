@@ -12,7 +12,8 @@ import { settings } from '../lib/settings.svelte'
 import { languageName } from '../lib/text-language'
 import type { Block, Chapter, Copy } from './copy'
 import { madeOn } from './from-text'
-import { sanskritLine, titleInScript } from './lines'
+import { sanskritLine } from './lines'
+import { titleInScript } from '../lib/titles'
 
 const SCRIPT_CODES = { sa: '', or: 'Orya', awa: 'Deva' } as const
 
