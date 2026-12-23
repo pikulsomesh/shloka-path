@@ -7,6 +7,10 @@ on:
     inputs:
       tests:
         description: Only the test files with this in their name, such as "tablet". Leave empty for all.
+      system:
+        description: One system, or all three.
+        type: choice
+        options: [all, Windows, Linux, macOS]
   schedule:
     - cron: '20 9 * * 1'
 
@@ -14,13 +18,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: devices-${{ github.ref }}
+  group: devices-${{ github.ref }}-${{ inputs.system }}
   cancel-in-progress: true
 
 jobs:
   devices:
-    name: ${{ matrix.on.name }} (${{ matrix.part }} of 4)
-    runs-on: ${{ matrix.on.machine }}
+    name: ${{ matrix.system }} (${{ matrix.part }} of 4)
+    runs-on: ${{ fromJSON('{ "Windows":"windows-latest", "Linux":"ubuntu-latest", "macOS":"macos-latest" }')[matrix.system] }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
@@ -28,10 +32,13 @@ jobs:
       matrix:
         # All the tests on one machine take longer than three hours, so four machines share them.
         part: [1, 2, 3, 4]
-        on:
-          - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
-          - { name: Linux, machine: ubuntu-latest, browsers: 'chromium,firefox', install: '--with-deps chromium firefox' }
-          - { name: macOS, machine: macos-latest, browsers: 'chromium,webkit', install: 'chromium webkit' }
+        system: ${{ fromJSON(contains(fromJSON('["Windows","Linux","macOS"]'), inputs.system) && format('["{0}"]', inputs.system) || '["Windows","Linux","macOS"]') }}
+    env:
+      PW_BROWSERS: ${{ fromJSON('{ "Windows":"chromium,msedge,firefox", "Linux":"chromium,firefox", "macOS":"chromium,webkit" }')[matrix.system] }}
+      INSTALL: ${{ fromJSON('{ "Windows":"chromium firefox", "Linux":"--with-deps chromium firefox", "macOS":"chromium webkit" }')[matrix.system] }}
+    defaults:
+      run:
+        shell: bash # Windows would otherwise not know $TESTS, and has "unzip" for the chanting only here.
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -41,15 +48,16 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: node tools/audio/fetch.mjs
-      - run: npx playwright install ${{ matrix.on.install }}
+      - run: npx playwright install $INSTALL
       - run: npx playwright test $TESTS --config playwright.devices.config.ts --shard ${{ matrix.part }}/4
-        shell: bash # Windows would otherwise not know $TESTS.
         env:
           TESTS: ${{ inputs.tests }}
-          PW_BROWSERS: ${{ matrix.on.browsers }}
+      # What was on the page when a test failed, in the log as well as in the report.
+      - run: find test-results -name error-context.md -exec tail -n +1 {} +
+        if: failure()
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: report-${{ matrix.on.name }}-${{ matrix.part }}
+          name: report-${{ matrix.system }}-${{ matrix.part }}
           path: playwright-report/
           retention-days: 7
