@@ -2,8 +2,9 @@
 //
 //   node tools/books/ramayana.ts <pages.jsonl.gz> [folder made by dcs.py]
 //
-// The second folder holds the critical edition from the Digital Corpus of Sanskrit. It is used only for the chapters
-// that Wikisource prints with their words taken apart (see `joinWords`), to spell a joined line where both have it.
+// The second folder holds the critical edition from the Digital Corpus of Sanskrit. It spells the joined
+// lines of the chapters that Wikisource prints with their words taken apart (see `joinWords`), where both have the line,
+// and it stands in for a chapter that Wikisource does not have (see `FROM_CRITICAL`).
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { gunzipSync } from 'node:zlib'
@@ -16,7 +17,7 @@ const BOOKS = ['बालकाण्डम्', 'अयोध्याकाण
 const OUT = new URL('../../content/books/ramayana/', import.meta.url)
 
 /** Notes of a commentary that stand in the source as if they were verses. */
-const NOTES = ['वसिष्ठसाहचर्य्यादिति', 'चिरकालमित्यनेन', 'पितुरपतनहेतुत्वात्', 'समीपत्वात्तन्मूलदर्शनमिति', 'browser does not support', 'घनपाठिभ्यां वचनम्', 'युद्धरङ्गागमनम्']
+const NOTES = ['वसिष्ठसाहचर्य्यादिति', 'चिरकालमित्यनेन', 'पितुरपतनहेतुत्वात्', 'समीपत्वात्तन्मूलदर्शनमिति', 'browser does not support', 'घनपाठिभ्यां वचनम्', 'युद्धरङ्गागमनम्', 'प्रथममर्धमुत्तरार्धेन']
 /**
  * Typing mistakes in the Sundara Kāṇḍa, by chapter and verse, or `end` for the closing line of a chapter. Each printed form is no Sanskrit word, has the wrong ending
  * for its sentence or breaks the metre. Readings that only differ from the critical edition are left as they are.
@@ -122,6 +123,12 @@ export const CORRECTIONS: Record<string, [printed: string, corrected: string][]>
   '5/68.6': [['dukhād', 'duḥkhād']],
 }
 
+/**
+ * Chapters that the source fills with another chapter by mistake, with the same chapter of the critical edition. The
+ * page of 3.16, Lakṣmaṇa on winter, repeats the text of 3.14.
+ */
+const FROM_CRITICAL: Record<string, string> = { '3/16': '3/15' }
+
 /** An added chapter that the source prints at the end of 3.56 and that has no number in the count of chapters. */
 const ADDED = /^56अ प्रक्षिप्तः/
 
@@ -154,7 +161,7 @@ export const mendSigns = (text: string): string =>
 export function readPage(wiki: string): { verses: BookVerse[]; problems: string[] } {
   const problems: string[] = []
   const verses: BookVerse[] = []
-  const body = mendSigns(plainText(wiki.replace(/\[\[[^\]|]*:[^\]]*\]\]/g, '')).split(/^==/m)[0]!)
+  const body = mendSigns(plainText(wiki.replace(/\[\[[^\]|]*:[^\]]*\]\]/g, '').replace(/।\t*\[http[^\]]*\]/g, '।')).split(/^==/m)[0]!)
   let lines: string[] = []
   let part = ''
   const endLine = () => {
@@ -258,6 +265,16 @@ function critical(book: number): Map<string, string> {
   return known
 }
 
+/** One chapter of the critical edition. */
+function criticalChapter(place: string): BookVerse[] {
+  if (!process.argv[3]) throw new Error(`${place} is taken from the critical edition: name its folder`)
+  const blocks = readFileSync(new URL(`${place}.txt`, pathToFileURL(`${process.argv[3]}/`)), 'utf8').trim().split(/\n\s*\n/)
+  return blocks.map((block) => {
+    const [number, ...rows] = block.split('\n')
+    return { number: number!, lines: rows }
+  })
+}
+
 const METRES = new Set([11, 12, 16, 22, 23, 24, 26, 28, 30, 34, 38, 42])
 /** Joins the words of a chapter that is printed taken apart. A line that then has a wrong length stays as printed. */
 function rejoin(verses: BookVerse[], known: Map<string, string>): string {
@@ -312,7 +329,8 @@ if (process.argv[1]?.endsWith('ramayana.ts')) {
     for (const page of pages) {
       const chapter = arabic(page.title).match(new RegExp(`^रामायणम्/${name}/सर्गः\\s*(\\d+)$`))?.[1]
       if (!chapter) continue
-      const { verses, problems } = readPage(page.text)
+      const instead = FROM_CRITICAL[`${b + 1}/${chapter}`]
+      const { verses, problems } = instead ? { verses: criticalChapter(instead), problems: [] } : readPage(page.text)
       for (const problem of problems) console.log(`${b + 1}/${chapter}: ${problem}`)
       let result = ''
       if (apart(verses.flatMap(({ lines }) => lines)) > 0.07) {
