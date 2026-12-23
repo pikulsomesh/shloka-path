@@ -17,13 +17,14 @@ Updated 2026-12-22 (UTC), with pull request 40. After every publish the [live te
 - **Since the fourth release:** long books, such as the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
 - **Since the fifth release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and all thirteen books of the Odia Bhāgabata.
 - **Since pull request 40:** a top bar of drawings, one Aa button for language and letters, short Settings, links that carry a language, and new Odia letters, and the recordings of the whole Gītā, the Devī Māhātmya and most hymns.
+- **Check my chanting (M5), with the next release:** in Practise, for all 113 Sanskrit texts. The learner chants a line and sees which syllables to fix. Not yet tried on a real phone or with a person's voice.
 - **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
 ## Next
 
 - **Meanings:** the next round of work on them waits until Thursday, 2026-12-24, as Somesh asked.
 - **More chanting for the long books:** in about a month, when Somesh has Colab units again, or with the voice on the device.
-- **Speech checking (M5):** a hidden trial page only. Stage 1 (2026-12-22) used computer-made clips. On the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). This does not yet show that it works for a person. Stage 2, with Somesh's voice, decides that, and it goes public only if Prof. Prathosh agrees. Details are in [speech-trial.md](speech-trial.md).
+- **Speech checking (M5):** Stage 1 (2026-12-22) used computer-made clips: on the held-out half, 0.9% of correct syllables were marked wrong (limit 5%), and 86% of the 72 planted mistakes were caught or marked unclear (target 70%). Stage 2, with Somesh's voice, will show how well it works for a person, and improve it.
 
 ## Unreviewed
 

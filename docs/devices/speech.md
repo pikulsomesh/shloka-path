@@ -1,6 +1,6 @@
 # Speech checking on each kind of device
 
-The speech page is a trial and is not linked from the app. This file says how the listening model is set up on each device, and what is known and not known. The rules are in `app/coach/fit.ts` and `app/coach/speed.ts`.
+Two pages listen: “Check my chanting” in Practise (`app/chant-check`), for every reader, and the trial page `#/speech-test`, which is not linked and also measures speed. This file says how the listening model is set up on each device, and what is known and not known. The rules are in `app/coach/fit.ts`, `app/coach/speed.ts` and `app/chant-check/ear.svelte.ts`.
 
 ## What the model needs
 
@@ -22,6 +22,14 @@ The speech page is a trial and is not linked from the app. This file says how th
 | A device the app does not recognise | The same as an iPhone. Settings lets the reader say what it is |
 
 If the device shuts the page down while the model starts, the page says "Not on this device" at the next visit and offers another try.
+
+## In Practise
+
+- The table above is for the trial page. “Check my chanting” follows the same limits of memory, but does not time the threads. It uses 4 from 8 cores, 2 from 3 cores, else 1, and falls back to 1 if several fail. If the trial page has timed this device, that result is used.
+- Safari and Firefox use one thread there, because their stricter headers would break signing in.
+- On a device with 2 GB or less, or a browser that cannot record, Practise does not mention listening.
+- If the device closed the page while the model started, the page says so, and offers to try again or to practise without it.
+- The model is let go a minute after the reader leaves the page, to give the memory back.
 
 ## Measured
 

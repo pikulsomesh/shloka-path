@@ -258,6 +258,11 @@ class DeviceVoice {
     if (at >= 0) this.queue.splice(at, 1)[0]!.reject(new Error('No longer needed'))
   }
 
+  /** Gives back the memory of a voice that is not making anything, for something else that needs much. The next line starts it again. */
+  rest(): void {
+    if (!this.current && this.state === 'idle') this.close(new Error('Closed'))
+  }
+
   private async work(): Promise<void> {
     if (this.current) return
     clearTimeout(this.idle)

@@ -3,8 +3,9 @@
   import { thisDevice } from '../lib/this-device.svelte.ts'
   import { findVerse } from '../lib/text'
   import Choice from '../lib/Choice.svelte'
-  import { checkTake, padSilence, SAMPLE_RATE, toWav, type TakeProblem } from './audio.ts'
+  import { checkTake, padSilence, SAMPLE_RATE, toWav } from './audio.ts'
   import { Listener } from './listen.ts'
+  import { TAKE } from './messages.ts'
   import { modelFiles } from './model-files.ts'
   import { Recorder } from './recorder.ts'
   import { scoreLine, SETTINGS } from './score.ts'
@@ -16,12 +17,6 @@
 
   const STORE = 'shloka-path-speech-trial'
   const tasks = buildTasks(Array.from({ length: 10 }, (_, i) => findVerse(`vsn-names-${i + 1}`)!.verse))
-  const problems: Record<TakeProblem, string> = {
-    'too-short': 'That was too short to check. Record the whole line.',
-    'too-long': 'That was longer than 30 seconds. Record one line at a time.',
-    silent: 'No voice was heard. Hold the phone closer and record again.',
-    damaged: 'That sound could not be read. Record it again.',
-  }
 
   interface Saved {
     takes: Record<string, TakeResult>
@@ -228,7 +223,7 @@
   async function score(pcm: Float32Array) {
     const { id, printed, slips } = task
     const check = checkTake(pcm)
-    if (!check.ok) throw new Error(problems[check.reason])
+    if (!check.ok) throw new Error(TAKE[check.reason])
     if (check.warnings.length) message = 'The sound was too loud in places. Hold the phone a little further away.'
     playback = URL.createObjectURL(new Blob([toWav(pcm)], { type: 'audio/wav' }))
     const began = performance.now()

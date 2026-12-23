@@ -2,6 +2,7 @@
 import threadPath from 'onnxruntime-web/ort-wasm-simd-threaded.mjs?url'
 import runtimePath from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url'
 import type { FromWorker, ToWorker } from './listen.worker.ts'
+import { LISTENING } from './messages.ts'
 import { cacheName, modelFiles, type ModelFiles } from './model-files.ts'
 import type { ModelOutput } from './types.ts'
 
@@ -77,7 +78,7 @@ export class Listener {
     worker.onmessage = ({ data }: MessageEvent<FromWorker>) => this.#receive(data)
     worker.onerror = (event) => {
       event.preventDefault()
-      this.#stop(new Error('The listening model could not run on this device. Please try again.', { cause: event.message }))
+      this.#stop(new Error(LISTENING.run, { cause: event.message }))
     }
     const answer = await this.#call({ type: 'load', files: { ...currentFiles() }, runtimeUrl: runtimeUrl(), threadUrl: new URL(threadPath, location.href).href, threads }, onProgress)
     if (answer.type !== 'ready') throw new Error('The listening model gave an unexpected answer.')
