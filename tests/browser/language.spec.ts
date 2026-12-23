@@ -90,7 +90,7 @@ test.describe('with a browser that asks for Hindi', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
     const aa = page.locator('header .aa')
     await expect(aa).toHaveText('Aaहिन्दी')
-    await aa.click()
+    await aa.press('Enter') // With the keyboard, because a click in Safari on a Mac does not give a button the focus.
     await page.getByRole('dialog').getByRole('button', { name: 'हिन्दी' }).click()
     await expect(page.getByRole('heading', { level: 1, name: 'होम', includeHidden: true })).toBeVisible()
     await page.keyboard.press('Escape')
