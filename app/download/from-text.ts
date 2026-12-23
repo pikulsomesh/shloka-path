@@ -10,7 +10,8 @@ import { languages } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
 import type { Block, Copy } from './copy'
-import { langOf, sanskritLine, titleInScript } from './lines'
+import { langOf, sanskritLine } from './lines'
+import { titleInScript } from '../lib/titles'
 
 export interface Choices {
   reading: 'easy' | 'printed'

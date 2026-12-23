@@ -40,3 +40,23 @@ test('Home and the list of features fit a narrow phone in Hindi and Odia', async
     }
   }
 })
+
+test('Home names the text in the letters of the reader', async ({ page }) => {
+  const card = page.locator('main section').first()
+  const open = async (set: Record<string, string>) => {
+    await page.goto('./#/today')
+    await page.evaluate((s) => localStorage.setItem('shloka-path-settings', JSON.stringify(s)), set)
+    await page.reload()
+    await expect(card.getByRole('heading')).toBeVisible()
+  }
+  await open({ script: 'roman', meanings: 'en' })
+  await expect(card).toContainText('विष्णु सहस्रनाम')
+  await expect(card).not.toContainText('विश्वं')
+  await open({ script: 'odia', meanings: 'en' })
+  await expect(card).toContainText('ବିଷ୍ଣୁ ସହସ୍ରନାମ')
+  await expect(card).not.toContainText('विष्णु')
+  // In Hindi the title below has the name in the same letters, so it stands there once.
+  await open({ script: 'devanagari', meanings: 'hi', menus: 'on' })
+  await expect(card).toContainText('विष्णु सहस्रनाम')
+  expect((await card.innerText()).split('विष्णु सहस्रनाम')).toHaveLength(2)
+})

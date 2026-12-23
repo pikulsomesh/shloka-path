@@ -9,8 +9,11 @@
   import Lotus from '../lib/Lotus.svelte'
   import { onArrival } from '../lib/local'
   import { linksOn } from '../lib/plugins'
-  import { toDevanagari } from '../lib/sanskrit'
+  import { scripts } from '../lib/scripts'
+  import { settings } from '../lib/settings.svelte'
   import { findVerse, texts } from '../lib/text'
+  import { titleInScript } from '../lib/titles'
+  import { languages } from '../meanings/languages'
   import type { Step } from '../progress/format'
   import { progress } from '../progress/progress.svelte'
   import { account } from '../sync/account-window.svelte'
@@ -33,19 +36,26 @@
   let place = $state(lastPlace()?.id)
   $effect(() => onArrival([PLACE], () => (place = lastPlace()?.id)))
   const reading = $derived(findVerse(place ?? '') ?? { verse: first, text: texts[0]! })
-  const words = toDevanagari(first.lines[0]!.printed.split(' ').slice(0, 2).join(' '))
+
+  const greeting = $derived(welcome.open && !started)
+  // The text that the card is about, by name, in the reader's letters. For Roman letters the name is in Devanagari.
+  const text = $derived(onTheDay || greeting ? texts[0]! : !started ? reading.text : ((lesson && findVerse(lesson.verse.id)?.text) ?? texts[0]!))
+  const script = $derived(settings.script === 'roman' ? 'devanagari' : settings.script)
+  // Where the menus are in Hindi or Odia, the title below can hold the name in the same letters. Then it stands there only.
+  const inTitle = $derived(!onTheDay && !started && text.title !== text.name && languages[settings.meanings].script === script)
+  const name = $derived(inTitle ? undefined : titleInScript(text.name, script))
 </script>
 
 <!-- The one main thing to do today. -->
 <section aria-label="Start here">
   <div class="flower"><Lotus /></div>
-  <p class="words" lang="sa">{words}</p>
+  {#if name}<p class="words" lang={scripts[script].lang} data-script={script}>{name}</p>{/if}
   {#if ekadashi && onTheDay}
     <h2>{t(ekadashi.name)} Ekadashi is {whenIs(ekadashi, day.value)}</h2>
     <Days date={ekadashi} />
     <StartReading />
     <span class="more"><a class="chip" href="#/ekadashi">Dates and times</a>{#each linksOn('ekadashi') as { href, label } (href)}<a class="chip" {href}>{label}</a>{/each}</span>
-  {:else if welcome.open && !started}
+  {:else if greeting}
     <p class="new">New here? Start with the button below.</p>
     <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
     <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
@@ -84,7 +94,7 @@
   section {
     position: relative;
     isolation: isolate;
-    overflow: hidden;
+    overflow: clip; /* A hidden overflow could still be scrolled sideways, by a key or by a tap that moves the page. */
     min-height: 15rem;
     margin: 1rem 0 1.25rem;
     padding: 1.5rem;
@@ -92,7 +102,7 @@
     background: linear-gradient(150deg, var(--panel), var(--panel-end));
   }
   .flower { position: absolute; z-index: -1; top: -5rem; right: -5rem; width: 17rem; color: var(--action); opacity: 0.16; }
-  .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
+  .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--script); }
   h2 { margin: 0 0 0.5rem; font-size: 1.75rem; }
   p { margin: 0 0 1.1rem; }
   section :global(.filled) { margin-right: 1.25rem; }
