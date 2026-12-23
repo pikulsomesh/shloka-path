@@ -2,7 +2,6 @@
   let {}: { rest: string[] } = $props()
 </script>
 
-<div class="prose">
 <h1>About Śloka Path</h1>
 <p>
   Śloka Path helps you read, hear and learn sacred verses. It began with the Viṣṇu Sahasranāma, which many people recite on
@@ -44,7 +43,6 @@
 </p>
 <p>If something looks wrong, tap the word and choose “Report a mistake”.</p>
 <p class="build">Version <code data-testid="commit">{__COMMIT__}</code></p>
-</div>
 
 <style>
   .build { margin-top: 2rem; color: var(--muted); }
