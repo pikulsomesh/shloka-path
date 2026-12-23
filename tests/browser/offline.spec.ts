@@ -102,7 +102,7 @@ test('every file of the build is saved, apart from those left out on purpose', a
   await saved(page)
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
-    .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
+    .map((entry) => `${entry.parentPath}/${entry.name}`.replaceAll('\\', '/').replace(/^dist\//, ''))
     .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx|woff)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !longBooks.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))

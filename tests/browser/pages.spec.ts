@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { expectPlace } from './place'
 
 const next = (page: Page) => page.getByRole('button', { name: 'Next', exact: true })
 const back = (page: Page) => page.getByRole('button', { name: 'Back', exact: true })
@@ -25,7 +26,7 @@ test('a book opens on one verse with its meaning in view, and turns page by page
   await expect(back(page)).toBeDisabled()
 
   await page.goto('./#/read/vsn-names-43')
-  await expect(page.getByText('Verse 43 of 107')).toBeVisible()
+  await expectPlace(page, 'Verse 43 of 107')
   await expect(page.getByText('in whom yogis delight').first()).toBeInViewport()
   await expect(page.locator('details:not(.panel *)')).toHaveCount(0) // Nothing is folded away.
   await next(page).click()
@@ -41,13 +42,14 @@ test('a book opens on one verse with its meaning in view, and turns page by page
 
 test('a swipe turns the page, but not from the edge of the screen', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'Only with a touch screen')
+  const right = page.viewportSize()!.width - 60 // Clear of the edge, also on a narrow phone.
   await page.goto('./#/read/vsn-names-43')
   await expect(page.locator('#vsn-names-43')).toBeVisible()
-  await swipe(page, 300, 100)
+  await swipe(page, right, 100)
   await expect(page.locator('#vsn-names-44')).toBeVisible()
-  await swipe(page, 100, 300)
+  await swipe(page, 100, right)
   await expect(page.locator('#vsn-names-43')).toBeVisible()
-  await swipe(page, 5, 300)
+  await swipe(page, 5, right)
   await page.waitForTimeout(200)
   expect(await shown(page)).toEqual(['vsn-names-43'])
 })
@@ -100,8 +102,11 @@ test('the page size and the meanings are chosen in one place and remembered', as
   await page.keyboard.press('Escape')
   await expect(page.locator('#vsn-names-43')).toBeVisible()
   await expect(page.getByText('in whom yogis delight')).toHaveCount(0)
+  // The lowest screens have room for one verse only.
+  if (page.viewportSize()!.height > 600) await expect(page.locator('#vsn-names-44')).toBeVisible()
+  const before = await shown(page)
   await page.reload()
-  await expect(page.locator('#vsn-names-44')).toBeVisible()
+  await expect.poll(() => shown(page)).toEqual(before)
   await expect(page.getByText('in whom yogis delight')).toHaveCount(0)
   await page.getByRole('button', { name: 'Reading settings' }).click()
   await page.getByRole('radio', { name: 'Scroll' }).click()
@@ -116,13 +121,13 @@ test('the list finds a verse, and leads back to the page that was left', async (
   await expect(page.locator('li#vsn-names-43 a')).toHaveAttribute('aria-current', 'true')
   await expect(page.getByRole('link', { name: 'Continue: Verse 43' })).toHaveAttribute('href', '#/read/vsn-names-43')
   await page.locator('li#vsn-names-46 a').click()
-  await expect(page.getByText('Verse 46 of 107')).toBeVisible()
+  await expectPlace(page, 'Verse 46 of 107')
   await page.getByRole('link', { name: 'All verses' }).click()
   await page.getByRole('button', { name: 'Go to verse 91' }).click()
   await expect(page.locator('li#vsn-names-91 a')).toBeInViewport()
   await page.getByRole('searchbox').fill('7')
   await page.keyboard.press('Enter')
-  await expect(page.getByText('Verse 7 of 107')).toBeVisible()
+  await expectPlace(page, 'Verse 7 of 107')
 })
 
 test('every book opens where it was left, and Back in the browser leaves the book', async ({ page }) => {
@@ -146,7 +151,7 @@ test('a word and an address with a name open its explanation', async ({ page }) 
   await page.locator('#vsn-names-7 .word').first().click()
   await expect(page.getByRole('dialog')).toBeVisible()
   await page.keyboard.press('ArrowRight')
-  await expect(page.getByText('Verse 7 of 107')).toBeVisible()
+  await expectPlace(page, 'Verse 7 of 107')
 })
 
 test('the full reading turns page by page, keeps its place and is finished on the last page', async ({ page }) => {
@@ -161,7 +166,7 @@ test('the full reading turns page by page, keeps its place and is finished on th
   await expect(page.locator(`#${left[0]}`)).toBeVisible()
   await page.evaluate(() => localStorage.setItem('shloka-path-ekadashi-place', 'vsn-names-107'))
   await page.reload()
-  await expect(page.getByText('Verse 107 of 107')).toBeVisible()
+  await expectPlace(page, 'Verse 107 of 107')
   const finish = page.getByRole('button', { name: 'Finish the reading' })
   while (!(await finish.isVisible())) await next(page).click()
   await finish.click()

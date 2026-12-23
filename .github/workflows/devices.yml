@@ -19,14 +19,16 @@ concurrency:
 
 jobs:
   devices:
-    name: ${{ matrix.name }}
-    runs-on: ${{ matrix.machine }}
+    name: ${{ matrix.on.name }} (${{ matrix.part }} of 4)
+    runs-on: ${{ matrix.on.machine }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 1 # Leaves GitHub's other machines to the changes that wait for their checks.
+      max-parallel: 2 # Leaves GitHub's other machines to the changes that wait for their checks.
       matrix:
-        include:
+        # All the tests on one machine take longer than three hours, so four machines share them.
+        part: [1, 2, 3, 4]
+        on:
           - { name: Windows, machine: windows-latest, browsers: 'chromium,msedge,firefox', install: 'chromium firefox' }
           - { name: Linux, machine: ubuntu-latest, browsers: 'chromium,firefox', install: '--with-deps chromium firefox' }
           - { name: macOS, machine: macos-latest, browsers: 'chromium,webkit', install: 'chromium webkit' }
@@ -38,15 +40,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx playwright install ${{ matrix.install }}
-      - run: npx playwright test $TESTS --config playwright.devices.config.ts
+      - run: node tools/audio/fetch.mjs
+      - run: npx playwright install ${{ matrix.on.install }}
+      - run: npx playwright test $TESTS --config playwright.devices.config.ts --shard ${{ matrix.part }}/4
         shell: bash # Windows would otherwise not know $TESTS.
         env:
           TESTS: ${{ inputs.tests }}
-          PW_BROWSERS: ${{ matrix.browsers }}
+          PW_BROWSERS: ${{ matrix.on.browsers }}
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: report-${{ matrix.name }}
+          name: report-${{ matrix.on.name }}-${{ matrix.part }}
           path: playwright-report/
           retention-days: 7
