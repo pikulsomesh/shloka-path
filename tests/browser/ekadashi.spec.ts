@@ -1,6 +1,18 @@
 import { expect, type Page } from '@playwright/test'
 import { test } from './scroll'
 
+const place = (page: Page) => page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))
+
+/** Goes to a verse and waits until the page has settled. The verses above take their real height only then, which can move
+    this one down again. The app's own jumps hold the verse in place meanwhile. */
+async function goTo(page: Page, id: string) {
+  await expect(async () => {
+    await page.locator(`#${id}`).evaluate((verse) => verse.scrollIntoView())
+    await page.waitForTimeout(400)
+    expect(await place(page)).toBe(id)
+  }).toPass()
+}
+
 const topOf = (page: Page, id: string) => page.locator(`#${id}`).evaluate((verse) => verse.getBoundingClientRect().top)
 
 test('Today says nothing about Ekadashi on other days, and the dates open from Read', async ({ page }) => {
@@ -63,19 +75,14 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
   await expect(page.getByRole('radio', { name: 'Easy to say' })).toBeChecked()
   await page.getByRole('button', { name: 'Reading settings' }).click()
 
-  const place = () => page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))
-  await expect(async () => {
-    await page.locator('#vsn-names-5').evaluate((verse) => verse.scrollIntoView())
-    expect(await place()).toBe('vsn-names-5')
-  }).toPass()
-
+  await goTo(page, 'vsn-names-5')
   await expect(page.getByText('Verse 5 of')).toBeVisible()
 
   await page.getByRole('button', { name: 'Reading settings' }).click()
   await page.getByRole('radio', { name: 'Huge' }).check()
   await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
-  expect(await place()).toBe('vsn-names-5')
+  expect(await place(page)).toBe('vsn-names-5')
 
   await page.reload()
   await expect.poll(() => topOf(page, 'vsn-names-5')).toBeLessThan(80)
@@ -88,7 +95,7 @@ test('the reading keeps its place until it is finished', async ({ page }) => {
   await page.getByRole('button', { name: 'Finish the reading' }).click()
   await expect(page.getByRole('link', { name: 'Start the full reading' })).toBeVisible()
   await expect(page.getByRole('status').filter({ hasText: 'Reading finished. That makes 1 full reading.' })).toBeVisible()
-  expect(await place()).toBeNull()
+  expect(await place(page)).toBeNull()
   await page.goto('./#/today')
   await expect(page.getByText('Full readings: 1')).toBeVisible()
   await page.goto('./#/ekadashi')
@@ -111,10 +118,7 @@ test('on the day itself, Today starts the full reading in one tap, or goes on wi
   await page.goto('./')
   await expect(page.getByRole('link', { name: 'Dates and times' })).toHaveAttribute('href', '#/ekadashi')
   await page.getByRole('link', { name: 'Start the full reading' }).click()
-  await expect(async () => {
-    await page.locator('#vsn-names-5').evaluate((verse) => verse.scrollIntoView())
-    expect(await page.evaluate(() => localStorage.getItem('shloka-path-ekadashi-place'))).toBe('vsn-names-5')
-  }).toPass()
+  await goTo(page, 'vsn-names-5')
   await page.getByRole('link', { name: 'Close' }).click()
   await expect(page).toHaveURL(/#\/today$|\/$/)
   await page.getByRole('link', { name: 'Continue the full reading from verse 5' }).click()
