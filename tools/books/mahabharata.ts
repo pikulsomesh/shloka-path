@@ -296,7 +296,7 @@ if (import.meta.main) {
     source: 'SARIT, from the e-text by Shrinivasa Varakhedi and his team, prepared by Dominik Wujastyk and Patrick Mc Allister. This app changed the spelling to its own and left out the footnotes',
     licence: 'CC BY-SA 3.0',
     edition: `The Kumbakonam edition by T. R. Krishnacharya and T. R. Vyasacharya, printed in Bombay from 1906 to 1910, with ${(chapters.length + missing.length).toLocaleString('en')} chapters. It follows the southern copies of the text. Northern editions, and the critical edition made in Pune, have other verses and other chapter numbers.`,
-    state: 'The whole text is here in Sanskrit. Five parts also have English meanings, written by Claude: Nala and Damayantī, Sāvitrī and the Yakṣa’s questions in the Āraṇya Parva, and the Vidura Nīti and the Sanatsujātīya in the Udyoga Parva. The other chapters have none yet, except where a chapter says otherwise. Word breaks are only in the Bhagavad Gītā and the Viṣṇu Sahasranāma. No person has checked the text or the meanings yet.',
+    state: 'The whole text is here in Sanskrit. Five parts also have English meanings: Nala and Damayantī, Sāvitrī and the Yakṣa’s questions in the Āraṇya Parva, and the Vidura Nīti and the Sanatsujātīya in the Udyoga Parva. The other chapters have none yet, except where a chapter says otherwise. Word breaks are only in the Bhagavad Gītā and the Viṣṇu Sahasranāma.',
     gaps: [
       `The text of ${missing.length} chapters is missing in the source: ${list(missing)}.`,
       `Letters are missing in ${brokenVerses} verses. The chapter says where.`,

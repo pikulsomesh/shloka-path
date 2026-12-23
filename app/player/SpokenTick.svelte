@@ -26,7 +26,7 @@
       Read the meaning aloud after each verse
     </label>
     <div {id}>
-      <p>In this device’s own voice, which may say Sanskrit names wrongly. Most of the meanings are unreviewed.</p>
+      <p>In this device’s own voice, which says Sanskrit names in its own way.</p>
       <p>On a phone or tablet this voice stops when the screen is off. The chanting then goes on without the meanings.</p>
       {#if missing}
         <p class="missing">This device has no voice for {language.own || language.name}, so translated meanings are passed over. You may be able to add a voice in the device’s settings.</p>

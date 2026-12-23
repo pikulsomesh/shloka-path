@@ -17,8 +17,7 @@
     <li>Each row that starts at the edge is a quarter verse, and its end is a good place to breathe. An indented row carries on the one above. On a wide screen two quarters sit side by side.</li>
   </ul>
   <p><a class="go" href="#/help/letters">How to say the letters</a></p>
-  <p class="quiet">The hyphens and shading come from word splits that are still unreviewed.</p>
-  <p class="quiet"><a class="go" href="#/settings">Turn the underlines and shading on or off</a></p>
+  <p class="quiet"><a class="go" href="#/settings/marks">Turn the underlines and shading on or off</a></p>
 </details>
 
 <style>

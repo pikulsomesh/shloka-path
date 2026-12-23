@@ -31,13 +31,18 @@
      height follows that is laid out again each time. Other browsers only know the present amount. */
   --below: max(env(safe-area-max-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
   --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* The arrow of a list box, in the accent colour. A picture cannot use light-dark(). */
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23b0430c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
 }
 :root[data-theme='light'] { color-scheme: light; }
-:root[data-theme='dark'] { color-scheme: dark; }
+:root[data-theme='dark'] { color-scheme: dark; --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ff9f5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E"); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ff9f5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E"); }
+}
 
 /* The app's own words in Hindi and Odia. app/lib/language.svelte.ts sets the language of the page. */
 :root:lang(hi) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Sans Devanagari', var(--deva); --verse: 'Gentium Plus', var(--deva); }
-:root:lang(or) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', 'Noto Serif Oriya', sans-serif; --verse: 'Gentium Plus', 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+:root:lang(or) { --ui: 'Jagannatha', system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', sans-serif; --verse: 'Gentium Plus', 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* Their vowel signs stand above and below the letters. */
 :root:is(:lang(hi), :lang(or)) :is(h1, h2, h3) { line-height: 1.35; }
 
@@ -47,7 +52,7 @@
 [data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
 [data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
 [data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
-[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+[data-script='odia'] { --script: 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
 [data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
 [data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }
@@ -73,9 +78,28 @@ h1, h2, h3 { font-family: var(--verse); line-height: 1.2; margin: 0; text-wrap: 
 :root :is(h1, h2, h3):is(.sanskrit, :lang(sa)), :root :is(h1, h2, h3) :is(.sanskrit, :lang(sa)) { font-size-adjust: none; }
 h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem); letter-spacing: -0.01em; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
+/* A long word of Tamil or Malayalam breaks rather than leave a narrow phone. */
+h1, h2, h3, p { overflow-wrap: break-word; }
 p { margin: 0.6rem 0; max-width: 40rem; }
 a { color: var(--accent); text-decoration: none; }
 button, select { font: inherit; color: inherit; }
+/* Every box that opens a list. The arrow is drawn here, because browsers put their own against the right edge. A page only sets the width. */
+select {
+  appearance: none;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0 2.6rem 0 0.9rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.6rem;
+  background: var(--arrow) no-repeat right 1rem center / 0.8rem, var(--raised);
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+option, optgroup { background: var(--raised); color: var(--ink); }
+select:disabled { cursor: default; opacity: 0.6; }
+@media (forced-colors: active) {
+  select { appearance: auto; padding-right: 0.9rem; }
+}
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -138,21 +162,8 @@ a.back::before, .back > a::before { transform: rotate(-135deg); }
   .chip:hover { border-color: var(--accent); }
   .opens:hover { background: var(--accent-wash); }
 }
-/* The label on word breaks and audio that no person has approved. It is at least 24 pixels high, so it can be tapped. */
-.unreviewed {
-  padding: 0.15rem 0.5rem;
-  border-radius: 1rem;
-  background: var(--accent-wash);
-  color: var(--accent);
-  font: 0.8rem/1.55 var(--ui);
-}
-/* Where it is not a link, it does not look like a button either. */
-span.unreviewed { padding-inline: 0; background: none; color: var(--muted); }
-a.unreviewed { position: relative; }
-/* The label is small, so the area around it can be tapped too. */
-a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
 @media (forced-colors: active) {
-  .filled, .unreviewed { outline: 1px solid; }
+  .filled { outline: 1px solid; }
 }
 
 /* A block that stands apart from the page. */

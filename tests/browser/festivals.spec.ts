@@ -21,7 +21,7 @@ test('Today has a card only from the day before a festival to its last day', asy
     await page.goto('./#/settings')
     await page.goto('./#/today')
     await page.reload()
-    await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
     if (title) await expect(card.getByRole('heading', { name: title })).toBeVisible()
     else await expect(card).toHaveCount(0)
   }

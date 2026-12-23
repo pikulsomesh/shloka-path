@@ -4,9 +4,9 @@ Each item has exact steps. Nothing here stops other work unless it says so.
 
 ## Check breaks and audio (step D4)
 
-Whenever it suits you. This only removes "unreviewed" labels and holds nothing up.
+Whenever it suits you. It holds nothing up.
 
-1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Check breaks and audio**.
+1. Open <https://pikulsomesh.github.io/shloka-path/#/review>, or **Settings** > **Your data** > **Check breaks and audio**.
 2. For each item choose **Approve**, **Correct** or **Leave a note**. Uncertain and long words come first. You can stop at any time.
 3. Choose **Save review file** and attach the file in the project chat.
 
@@ -23,7 +23,7 @@ Answers stay on the device you used until you hand over the file.
 
 The tests use a stand-in for Google's window, so only you can check the real one. Do this once the site offers sync.
 
-1. On your phone, open <https://pikulsomesh.github.io/shloka-path/#/settings>.
+1. On your phone, open <https://pikulsomesh.github.io/shloka-path/#/>.
 2. Tap **Sign in** at the top of any page and choose your Google account. If Google’s window does not open, tap **Sign in with Google**.
 3. Do the same on your laptop with the same account.
 4. Finish one step of a verse on the phone. On the laptop, choose **Sync now** and open the same verse.

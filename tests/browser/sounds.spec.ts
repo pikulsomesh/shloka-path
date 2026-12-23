@@ -101,7 +101,7 @@ test('a change opens the word in its verse', async ({ page }) => {
 test('Delete my data forgets the finished lessons', async ({ page }) => {
   await page.goto('./#/sounds/long-and-short')
   await page.getByRole('link', { name: /^Next:/ }).click()
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

@@ -14,7 +14,8 @@ export default defineConfig({
   projects: [
     { name: 'phone', use: { ...devices['Pixel 7'], launchOptions } },
     { name: 'laptop', use: { ...devices['Desktop Chrome'], launchOptions } },
-    // Safari's engine is only installed on GitHub's machines.
-    ...(process.env.CI ? [{ name: 'iphone', use: devices['iPhone 15'], testIgnore: '**/offline.spec.ts' }] : []),
+    // Safari's engine is only installed on GitHub's machines. When a page gets shorter, it can take 0.1 seconds to settle its
+    // scrolling, and a tap in that time misses. So the tests wait a moment after each tap, which is still faster than a person.
+    ...(process.env.CI ? [{ name: 'iphone', use: { ...devices['iPhone 15'], launchOptions: { slowMo: 150 } }, testIgnore: '**/offline.spec.ts' }] : []),
   ],
 })

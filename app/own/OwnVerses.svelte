@@ -5,7 +5,6 @@
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import type { PlayerVerse } from '../player/catalog'
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
   import MarksKey from '../reader/MarksKey.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
@@ -42,9 +41,10 @@
     section: t('Your own verses'),
     metre: metre.name ? verse.metre : undefined,
     lines: verse.lines,
-    audioReview: 'unreviewed',
     page: `#/my-verses/${open}`,
   })))
+  /** None of them is recorded. */
+  const items = $derived(verses.map((verse) => ({ verse, lines: [] })))
 
   const spellings: { value: Scheme; label: string }[] = [
     { value: 'itrans', label: 'ITRANS' },
@@ -106,7 +106,7 @@
     {#if typeof reading === 'string'}
       <p role="alert">{reading}</p>
     {:else}
-      <p><span class="unreviewed">Unreviewed</span> These word breaks were made automatically and may be wrong.</p>
+      <p>These word breaks were made automatically.</p>
       {#if reading.scheme === 'itrans' || reading.scheme === 'hk'}
         <Choice
           label="Roman spelling it was typed in"
@@ -117,11 +117,10 @@
       {#each reading.notes as note, i (i)}<p class="note">{note}</p>{/each}
       <div class="view">
         <Choice label="View" hideLabel options={[{ value: 'easy', label: 'Easy to say' }, { value: 'printed', label: 'As printed' }]} bind:value={view} />
-        <ScriptButton />
       </div>
       {#if view === 'easy'}<MarksKey />{/if}
       {#each reading.verses as own, i (own.verse.id)}
-        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {verses} at={i} /></OwnVerse>
+        <OwnVerse {...own} {view} title={own.verse.number ? `Verse ${own.verse.number}` : ''} onpick={(words) => (picked = words)}><ChantFrom {items} at={i} /></OwnVerse>
       {/each}
     {/if}
   </section>

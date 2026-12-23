@@ -101,7 +101,8 @@
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-  input, select {
+  select { width: 100%; }
+  input {
     width: 100%;
     min-height: 2.75rem;
     padding: 0 0.6rem;

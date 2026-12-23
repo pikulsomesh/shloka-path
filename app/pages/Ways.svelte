@@ -30,10 +30,12 @@
 
 <style>
   nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.75rem; margin: 0 0 1.25rem; }
-  nav :global(.card) { margin: 0; }
-  a { display: grid; grid-template-columns: auto 1fr; align-content: center; align-items: center; gap: 0 1rem; color: var(--ink); }
-  svg { grid-row: span 2; width: 1.75rem; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-  strong { font: 700 1.2rem/1.4 var(--verse); }
-  span { color: var(--muted); }
-  @media (hover: hover) { a:hover { border-color: var(--accent); } }
+  /* Listen is a card of its own, app/player/ListenCard.svelte. These rules reach it too, so that the three are one set.
+     The titles start at one height, however long the lines below them are. */
+  nav :global(.card) { display: grid; grid-template: auto 1fr / 1.75rem 1fr; align-items: start; gap: 0 1rem; margin: 0; color: var(--ink); }
+  nav :global(.card > :first-child) { grid-row: span 2; align-self: center; }
+  nav :global(strong) { display: block; font: 700 1.2rem/1.4 var(--verse); }
+  nav :global(.card > span) { color: var(--muted); }
+  svg { width: 1.75rem; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  @media (hover: hover) { nav :global(.card:hover) { border-color: var(--accent); } }
 </style>

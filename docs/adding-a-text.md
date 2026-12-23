@@ -9,7 +9,7 @@ You write one plain text file. The app needs no code change.
 3. Replace the example with your text, then press **Commit changes** and choose **Create a new branch and start a pull request**.
 4. Wait about a minute. A job drafts the text and leaves a comment on the pull request that says what to check.
 5. If the comment lists something under "Must be fixed", edit your file in the same pull request. The job then drafts it again.
-6. When `check` is green, merge. The text goes live, marked "Unreviewed".
+6. When `check` is green, merge. The text goes live.
 
 Only people who can write to this repository can start the job. Anyone else can suggest a text in an issue.
 

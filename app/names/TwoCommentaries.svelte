@@ -16,7 +16,7 @@
   <h3>Explained in two ways</h3>
   <Pair {explained} />
   <p class="source">
-    Put in short by Claude from the two commentaries in Sastry’s book of 1927{#if file?.review === 'unreviewed'}. <a class="within" href="#/help/unreviewed">Unreviewed</a>{/if}.
+    Put in short from the two commentaries in Sastry’s book of 1927.
     <a class="go" href="#/names/commentaries">More names like this</a>
   </p>
 {/if}

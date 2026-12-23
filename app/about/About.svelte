@@ -32,12 +32,6 @@
   <p class="title">{text.title}</p>
   {#await loadAbout(text.id) then about}
     {#if about}
-      {#if about.review === 'unreviewed'}
-        <p class="quiet">
-          <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-          Claude wrote this page from the sources named. No person has checked it yet.
-        </p>
-      {/if}
       <h2>What the text says</h2>
       {@render list(about.text)}
       <h2>What came later</h2>
@@ -53,7 +47,6 @@
 
 <style>
   .title { font-size: 1.2rem; }
-  .quiet { color: var(--muted); }
   h3 { margin-top: 1.25rem; font-size: 1.1rem; }
   ul { max-width: 40rem; margin: 0.5rem 0; padding-left: 1.25rem; }
   li { margin-bottom: 0.9rem; }

@@ -1,6 +1,10 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect } from '@playwright/test'
 import { test } from './scroll'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit, and can be changed', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ script: 'tamil', pages: 'scroll' })))
@@ -9,18 +13,21 @@ test('an Odia book opens in Odia letters, whatever script is chosen for Sanskrit
   await expect(first).toContainText('ନମସ୍ତେ କମଳା ମାଗୋ ସାଗର ଦୁଲ୍ଲଣୀ ।')
   await expect(first.locator('.plain').first()).toHaveAttribute('lang', 'or')
   await expect(page.getByText('Odia', { exact: true })).toBeVisible()
-  await expect(page.getByLabel('Change script')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Language and letters' }).first().click()
+  await expect(page.getByRole('dialog').getByRole('button', { name: 'ଓଡ଼ିଆ' })).toBeVisible()
+  await expect(page.getByText('Verses in other letters')).toHaveCount(0)
+  await page.keyboard.press('Escape')
 
-  await page.getByLabel('Letters').selectOption('roman')
+  await page.getByRole('combobox', { name: 'Letters' }).selectOption('roman')
   await expect(first).toContainText('namaste kamaḷā māgo sāgara dullaṇī ।')
   await expect(first.locator('.plain').first()).toHaveAttribute('lang', 'or-Latn')
   await page.reload()
   await expect(first).toContainText('namaste kamaḷā')
-  await page.getByLabel('Letters').selectOption('devanagari')
+  await page.getByRole('combobox', { name: 'Letters' }).selectOption('devanagari')
   await expect(first).toContainText('नमस्ते कमळा मागो')
 
   // The choices about Sanskrit spelling would change nothing here.
-  await page.getByRole('button', { name: 'Display' }).click()
+  await page.getByRole('button', { name: 'Reading settings' }).click()
   await expect(page.getByText('Verse size')).toBeVisible()
   await expect(page.getByText(/Reading marks/)).toHaveCount(0)
 })
@@ -38,7 +45,13 @@ test('the pages of the Odia books have no accessibility faults and fit the scree
 test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) => {
   await page.goto('#/book/odia-bhagabata/10/1')
   await expect(page.locator('#block-0')).toBeVisible()
-  await page.getByRole('link', { name: /Chapter 2/ }).click()
+  // The link is below the whole chapter, and moves when the letters arrive.
+  await page.evaluate(() => document.fonts.ready)
+  const next = page.getByRole('link', { name: /Chapter 2/ })
+  // It is 27,000 pixels down, and Safari's engine needs a moment after such a scroll before a tap lands on it.
+  await next.scrollIntoViewIfNeeded()
+  await page.waitForTimeout(500)
+  await next.click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
 })
 

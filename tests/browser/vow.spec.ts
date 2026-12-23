@@ -43,7 +43,7 @@ test('a vow of daily parts survives a missed day and ends on the last verse', as
   await page.getByRole('button', { name: 'I have read this' }).click()
   await expect(page.getByText('Your vow is complete.')).toBeVisible()
   await page.goto('./#/today')
-  await expect(page.getByRole('heading', { name: 'Today', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Home', exact: true })).toBeVisible()
   await expect(card).toHaveCount(0)
   await page.goto('./#/vow')
   await page.getByRole('button', { name: 'Make another vow' }).click()

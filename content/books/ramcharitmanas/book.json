@@ -9,11 +9,11 @@
   "licence": "The poem is old and free to use. DharmicData: Open Database License (ODbL) 1.0, which also covers this copy of the text. hindu-devotional-texts: MIT. Hindi Wikisource: CC BY-SA 4.0",
   "edition": "The sources do not name the printed edition. The dohas are numbered as in the copies commonly read today: 361, 326, 46, 30, 60, 121 and 130 in the seven books.",
   "gaps": [
-    "The closing verses of Ayodhyā 326 and Araṇya 46 come from scanned pages that nobody has proofread. Slips of the scan were corrected with the help of the explanation printed below each verse.",
+    "The closing verses of Ayodhyā 326 and Araṇya 46 come from scanned pages. Slips of the scan were corrected with the help of the explanation printed below each verse.",
     "The two Sanskrit verses at the very end of the poem were misspelled in the source. Their spelling was corrected with the 1925 print.",
     "Clear slips of typing were corrected, such as मुददित for मुदित. A missing word was filled in from the 1925 print in two lines: जोग in Bāl 206 and तोहि in Sundar 32."
   ],
-  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. The English meanings are drafts: 1,073 come from an open package, and Claude wrote the other 483. Each one covers the lines above it, back to the meaning before. No person has checked the text or the meanings yet.",
+  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. Of the English meanings, 1,073 come from an open package, and the other 483 were written for this app. Each one covers the lines above it, back to the meaning before.",
   "divisions": [
     {
       "id": "bala",

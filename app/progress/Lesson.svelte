@@ -1,6 +1,5 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import Recall from '../by-heart/Recall.svelte'
   import type { Verse } from '../../content/types'
   import { sharedPlayer } from '../player/player.svelte'
@@ -10,7 +9,6 @@
   import { nextStep, wordsOf } from './path'
   import { progress } from './progress.svelte'
   import Rate from './Rate.svelte'
-  import Unreviewed from './Unreviewed.svelte'
   import VerseText from './VerseText.svelte'
   import { levelOf, titleOf, verseAfter } from './verses'
   import { t } from '../lib/labels'
@@ -81,7 +79,7 @@
 </script>
 
 <p class="back"><a href="#/practise/text/{levelOf(verse)?.textId}">All levels</a></p>
-<div class="head"><h1>{titleOf(verse)}</h1><ScriptButton /></div>
+<h1>{titleOf(verse)}</h1>
 {#if !verse.number || levelOf(verse)?.number}<p class="level">{levelOf(verse)?.title}</p>{/if}
 
 <ol class="steps">
@@ -107,7 +105,6 @@
   <div class="work">
     <p class="advice">{step === 'hear' ? hearing : t(advice[step])}</p>
     <VerseText {verse} view={step === 'line' ? 'whole' : 'pieces'} />
-    {#if step !== 'line'}<Unreviewed {verse} />{/if}
     <div class="act">
       {#if step === 'hear'}
         {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
@@ -122,7 +119,6 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .steps { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.25rem; max-width: 40rem; }
   .steps button {
     display: flex; flex-direction: column; align-items: center;

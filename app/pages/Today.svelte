@@ -16,7 +16,7 @@
   }
 </script>
 
-<h1>Today</h1>
+<h1>Home</h1>
 <Opening />
 <Ways />
 {#each inOrder(todayPanels) as { component: Panel }, i (i)}

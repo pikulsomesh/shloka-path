@@ -8,7 +8,7 @@ All 107 name verses were compared, word by word, between the open source text ([
 - **The commentary explains the other reading in many of these places**, because it follows Śaṅkara. The app shows both forms.
 - **Spelling follows the usual standard.** The PDF often writes amṛtaśśāśvataḥ or pauses between words (viṣṇuḥ vṛṣaparvā). We write amṛtaḥ śāśvataḥ and join the words (viṣṇurvṛṣaparvā). Those places are not listed.
 - **Verse 7 is still open.** The PDF has trikakuddhāma and the source has trikakubdhāma, which we print. They sound different and come from two words, kakud, "peak", and kakubh, "region". Somesh decides which one to chant.
-- Meanings given for the PDF’s readings are ours and unreviewed.
+- Meanings given for the PDF’s readings are ours.
 
 Verses 54 and 92 have 17 syllables in their second line in both sources, so that is not an error. Verse 43 only looked too long because the source prints two readings in one line.
 

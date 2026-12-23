@@ -13,7 +13,6 @@ async function startAt(page: Page, n: number) {
 test('the names go by one at a time, and the place is kept', async ({ page, hasTouch }) => {
   await page.goto('./#/japa')
   await page.getByRole('link', { name: 'Say the thousand names, one by one' }).click()
-  await expect(page.getByRole('link', { name: 'Unreviewed' })).toBeVisible()
   await page.getByRole('link', { name: 'Start', exact: true }).click()
   await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0)
   await expect(page.getByText('oṃ viśvasmai namaḥ')).toBeVisible()
@@ -81,7 +80,7 @@ test('Delete my data forgets the place', async ({ page }) => {
   await startAt(page, 43)
   await page.getByRole('link', { name: 'Close' }).click()
   await expect.poll(() => savedPlace(page)).toBe('43-43')
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()

@@ -1,6 +1,9 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import { t } from '../lib/labels'
+  import { linkTo } from '../lib/preset'
+  import { settings } from '../lib/settings.svelte'
+  import ForWhom from '../share/ForWhom.svelte'
   import { texts } from '../lib/text'
   import { MOST_PEOPLE, partAddress, peopleIn, shareOut } from './family'
   import { describe } from './vow'
@@ -15,6 +18,8 @@
   let people = $state<number | null>(untrack(() => peopleIn(rest[1], Math.min(MOST_PEOPLE, start.verses.length))) ?? Math.min(USUAL, start.verses.length))
   let sent = $state.raw<{ part: number; message: string; link?: string } | null>(null)
 
+  let reader = $state.raw({ language: settings.meanings, script: settings.script })
+
   const text = $derived(texts.find(({ id }) => id === textId)!)
   const most = $derived(Math.min(MOST_PEOPLE, text.verses.length))
   const parts = $derived(people !== null && Number.isInteger(people) && people >= 2 && people <= most ? shareOut(text.verses, people) : [])
@@ -24,11 +29,11 @@
     if (parts.length > 0) history.replaceState(history.state, '', `#/vow/family/${textId}/${parts.length}`)
   })
   $effect(() => {
-    void parts
+    void [parts, reader]
     sent = null
   })
 
-  const linkOf = (verses: (typeof parts)[number]) => `${location.origin}${location.pathname}${partAddress(verses)}`
+  const linkOf = (verses: (typeof parts)[number]) => linkTo(partAddress(verses), reader, `${location.origin}${location.pathname}`)
 
   async function send(part: number) {
     const verses = parts[part]!
@@ -68,6 +73,7 @@
     Number of people
     <input type="number" inputmode="numeric" min="2" max={most} bind:value={people} />
   </label>
+  <div><ForWhom bind:reader /></div>
 </div>
 
 {#if parts.length === 0}
@@ -90,14 +96,15 @@
       </li>
     {/each}
   </ol>
-  <p class="quiet">Each link holds only the first and last verse of a part. It holds no names, and the app does not know who reads which part.</p>
+  <p class="quiet">Each link holds only the first and last verse of a part, the language and the letters. It holds no names, and the app does not know who reads which part.</p>
 {/if}
 
 <style>
   .back { margin: 0 0 0.25rem; }
   .choices { display: grid; gap: 1.25rem; max-width: 40rem; margin: 1.5rem 0; }
   label { display: grid; gap: 0.4rem; }
-  select, input { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; }
+  input { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0.6rem; background: var(--raised); color: var(--ink); font: inherit; }
   label input { max-width: 8rem; }
   ol { list-style: none; max-width: 40rem; margin: 0; padding: 0; border-top: 1px solid var(--line); }
   li { padding: 0.75rem 0; border-bottom: 1px solid var(--line); }

@@ -28,7 +28,6 @@ const verses: PlayerVerse[] = texts.flatMap((text) =>
       quarter: METRES[verse.metre],
       metre: verse.metre,
       get lines() { return verse.lines },
-      audioReview: verse.review.audio,
     })),
   ),
 )

@@ -145,7 +145,7 @@ test('one tap on any page switches between light and dark, and the choice is kep
   await page.reload()
   await expect(paper).toHaveCSS('background-color', 'rgb(26, 17, 13)')
   await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked()
-  await page.getByRole('radio', { name: 'Same as device' }).check()
+  await page.getByRole('radio', { name: 'Device', exact: true }).check()
   await expect(paper).toHaveCSS('background-color', 'rgb(255, 248, 241)')
 })
 

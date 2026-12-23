@@ -5,5 +5,5 @@ import { CLOSING } from './saved'
 
 export default {
   pages: [{ route: 'ekadashi', load: () => import('./Ekadashi.svelte'), parent: 'read', quiet: ([first]) => first === 'read', needs: ([first]) => (first === 'read' ? CLOSING : []) }],
-  settings: [{ component: CitySetting, order: 5 }],
+  settings: [{ component: CitySetting, part: 'device', order: 5 }],
 } satisfies Plugin

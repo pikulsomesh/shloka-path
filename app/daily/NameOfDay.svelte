@@ -1,6 +1,7 @@
 <script lang="ts">
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
+  import { texts } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
   import { nameSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
@@ -16,16 +17,11 @@
   <p class="sanskrit" lang={scripts[settings.script].lang}>{show(name.roman)}</p>
   <p class="meaning"><Meaning source={nameSource(name)} english={name.meaning} /></p>
   <TranslationNote of={[[nameSource(name), name.meaning]]} />
-  <p class="source">
-    {#if !name.meaningSource?.startsWith('editorial')}
-      Meaning by R. A. Sastry, 1927
-    {:else}
-      {name.meaningSource === 'editorial' ? 'Meaning written by Claude' : 'Meaning written by Claude from Sastry’s commentary'}
-      <span class="unreviewed">Unreviewed</span>
-    {/if}
-  </p>
+  {#if name.meaningSource !== 'editorial'}
+    <p class="source">{name.meaningSource === 'editorial-from-sastry' ? 'Meaning based on Sastry’s commentary' : 'Meaning by R. A. Sastry, 1927'}</p>
+  {/if}
   <p class="links">
-    <a class="go" href="#/read/{today.key}">Name {name.n}, in verse {name.verse}</a>
+    <a class="go" href="#/read/{today.key}">Name {name.n} of the {texts[0]?.title}, verse {name.verse}</a>
     <a class="go" href="#/japa/{today.key}">Repeat it 108 times</a>
   </p>
 </section>

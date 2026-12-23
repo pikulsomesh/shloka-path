@@ -85,10 +85,7 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
     language: languageName(language),
     lang: langIn(language, writeLine('', language, settings.script)),
     notesLang: menuLanguage(),
-    notes: [
-      `${t('Unreviewed')}. ${t('No person has checked this text yet.')}`,
-      ...(language === 'sa' && settings.marks === 'on' ? [t('A line under a letter means a long vowel, held for two beats.')] : []),
-    ],
+    notes: language === 'sa' && settings.marks === 'on' ? [t('A line under a letter means a long vowel, held for two beats.')] : [],
     chapters,
     credits: [
       sayAbout(index.edition),
@@ -96,6 +93,5 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
       t`Source: ${sayAbout(index.source)}. Licence: ${sayAbout(index.licence)}.`,
       madeOn(),
     ],
-    unreviewed: t('Unreviewed'),
   }
 }

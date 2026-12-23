@@ -39,13 +39,11 @@ export interface Copy {
   lang: string
   /** The language of the notes and headings. */
   notesLang: string
-  /** At the start: what no person has checked, and how to read the marks. */
+  /** At the start: how to read the marks. */
   notes: string[]
   chapters: Chapter[]
   /** At the end: sources, licences and what is missing. */
   credits: string[]
-  /** Printed at the foot of every page. Empty when a person has approved everything in the file. */
-  unreviewed: string
 }
 
 export interface Work {

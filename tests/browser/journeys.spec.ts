@@ -56,7 +56,7 @@ test('a lesson waits while the learner looks up a word', async ({ page }) => {
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'trivikramaḥ' })).toBeVisible()
   await page.keyboard.press('Escape')
 
-  await open(page, 'Today')
+  await open(page, 'Home')
   await expect(page.getByText('Next step: say it in pieces.')).toBeVisible()
   await page.getByRole('link', { name: 'Continue: Verse 1' }).click()
   await expect(step).toContainText('In pieces')
@@ -77,7 +77,7 @@ test('searching for the same verse again goes back to it', async ({ page }) => {
 
 test('the script chosen in Settings is used on every screen', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('devanagari')
+  await page.getByLabel('Letters of the verses').selectOption('devanagari')
   for (const address of ['read/text/vsn', 'listen/vsn-names-1', 'practise/vsn-names-1', 'ekadashi/read']) {
     await page.goto(`./#/${address}`)
     await expect(page.getByRole('main'), address).toContainText('विश्वं')

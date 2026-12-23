@@ -37,7 +37,9 @@
     }
   }
 
-  function saving() {
+  /** Somebody can press a button before the saved progress has been opened. */
+  async function saving() {
+    await progress.open()
     if (!progress.store) throw new FormatError(t('This browser is not letting the app save, so there is nothing to export, import or delete.'))
     return progress.store
   }
@@ -56,7 +58,7 @@
 
   const exportFile = () =>
     attempt(async () => {
-      const store = saving()
+      const store = await saving()
       // A place that has only just moved belongs in the file too.
       await carryNow()
       const now = Date.now()
@@ -84,7 +86,7 @@
       }
       const progressInFile = parseProgress(data)
       const kept = keptInFile(data)
-      const added = await saving().importFile(progressInFile)
+      const added = await (await saving()).importFile(progressInFile)
       const keptAdded = saved.add(kept)
       const history = added === 0
         ? t('Everything in your practice history was already here.')
@@ -100,7 +102,7 @@
 
   const remove = () =>
     attempt(async () => {
-      const store = saving()
+      const store = await saving()
       // Always, because this page may not know of a recording made in another tab, or of one it failed to list.
       await voices.removeAll()
       await deleteAllTakes()

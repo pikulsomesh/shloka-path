@@ -43,14 +43,16 @@ test('a sitting goes from the verse through the silence to the last bell', async
   expect(await page.evaluate(() => window.heard!.paused)).toBe(false)
 })
 
-test('a sitting goes on when the browser refuses the sound the first time', async ({ page }) => {
+test('a sitting goes on when the browser refuses the sound three times', async ({ page }) => {
   await page.addInitScript(() => {
     const play = HTMLMediaElement.prototype.play
-    let refused = false
+    let refused = 0
     HTMLMediaElement.prototype.play = function () {
-      if (refused) return play.call(this)
-      refused = true
+      if (refused === 3) return play.call(this)
+      refused++
+      // A slow phone can report one refusal twice.
       queueMicrotask(() => this.dispatchEvent(new Event('error')))
+      setTimeout(() => this.dispatchEvent(new Event('error')), 50)
       return Promise.reject(new DOMException('Refused', 'NotSupportedError'))
     }
   })
@@ -90,7 +92,7 @@ test('the verse and the minutes are kept until the learner deletes their data', 
   await page.reload()
   await expect(page.getByRole('region', { name: 'Meditation verse' })).toContainText('dark as a cloud')
   await expect(page.getByRole('radio', { name: '20' })).toBeChecked()
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
@@ -145,7 +147,6 @@ test('the page and the silence can be read in Odia', async ({ page }) => {
   await page.goto('./#/japa/sit')
   const verse = page.locator('main section')
   await expect(verse.locator('.translated')).toHaveAttribute('lang', 'or')
-  await expect(verse.locator('a[href="#/help/unreviewed"]').first()).toBeVisible()
   await page.locator('button.filled').click()
   await expect(page.getByTestId('left')).toHaveText('10 ମିନିଟ୍ ବାକି')
 })

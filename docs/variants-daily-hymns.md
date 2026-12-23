@@ -1,6 +1,6 @@
 # Differences in the daily hymns
 
-This page covers the Āditya Hṛdayam, Śiva Sahasranāma, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram. All six are in Sanskrit. **No person has checked the text, the word breaks, the meanings or the explanations yet.**
+This page covers the Āditya Hṛdayam, Śiva Sahasranāma, Lalitā Triśatī, Soundarya Laharī, Bhaja Govindam and Śiva Tāṇḍava Stotram. All six are in Sanskrit.
 
 ## Where the text comes from
 

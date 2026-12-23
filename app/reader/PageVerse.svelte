@@ -7,7 +7,6 @@
   import Meaning from '../meanings/Meaning.svelte'
   import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
-  import MeaningLabel from '../review/MeaningLabel.svelte'
   import SanskritLine from './SanskritLine.svelte'
   import SecondLine from './SecondLine.svelte'
   import WordList from './WordList.svelte'
@@ -45,7 +44,6 @@
     {#if section.verses[0] === verse && title !== section.title}<p class="section">{section.title}</p>{/if}
     <header>
       <h2 id="{verse.id}-title">{title}</h2>
-      {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
       <span class="beside">{#each beside as { component: Panel }, i (i)}<Panel {verse} />{/each}</span>
     </header>
     {#if verse.speaker}<div class="speaker"><SanskritLine line={verse.speaker} {view} metre="prose" /></div>{/if}
@@ -61,7 +59,6 @@
       {#if alone}
         {#if settings.depth === 'full' && more?.explanation}<p><Meaning source={verseSource(verse, 'explanation')} english={more.explanation} /></p>{/if}
         {#if settings.depth === 'full' && more?.uncertain}<p class="doubt"><Meaning source={verseSource(verse, 'uncertain')} english={more.uncertain} /></p>{/if}
-        {#if more}<p class="source"><MeaningLabel id="sense/{text}/{verse.id}" meaning={more} {verse} /></p>{/if}
         <h3>Word by word</h3>
         <WordList {verse} {onpick} />
         <TranslationNote of={piecesOf(verse)} />
@@ -80,11 +77,10 @@
   .beside { display: inline-flex; margin-left: auto; }
   h2 { margin: 0; font: 400 0.9rem var(--ui); color: var(--muted); }
   h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
-  .speaker, .source { color: var(--muted); }
+  .speaker { color: var(--muted); }
   .meaning { margin: 0.35rem 0 0; }
   .alone .meaning { margin-top: 0.75rem; font-size: 1.1rem; }
   .doubt { color: var(--accent); }
-  .source { font-size: 0.9rem; }
   .more a { line-height: 2.75rem; text-decoration: none; }
   @media (min-width: 60rem) {
     .both { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }

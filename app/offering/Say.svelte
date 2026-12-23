@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { keepScreenOn } from '../ekadashi/wake-lock'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
@@ -74,7 +74,7 @@
   <div class="row">
     <a class="chip" href="#/offering">Close</a>
     <h1>One by one</h1>
-    <span class="script"><ScriptButton /></span>
+    <span class="script"><AaButton /></span>
   </div>
 
   {#if done}
@@ -92,7 +92,6 @@
         <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
       </div>
       <p class="count"><strong data-testid="place">{now}</strong> of {LAST}</p>
-      {#if file.review === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
       {#if offering.failed}<p role="alert">This could not be saved. Tap to try again.</p>{/if}
     </div>
     <progress max={LAST} value={now} aria-label="Names said"></progress>

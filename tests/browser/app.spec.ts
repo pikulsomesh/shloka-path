@@ -1,4 +1,6 @@
+import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
+import { pick } from './letters'
 
 test('opens, moves between pages and has no errors', async ({ page }) => {
   const problems: string[] = []
@@ -8,20 +10,24 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   })
   await page.goto('./')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.getByRole('link', { name: 'Settings' }).click()
-  await page.getByRole('link', { name: 'Credits' }).click()
+  const foot = page.getByRole('navigation', { name: 'About this app' })
+  await foot.getByRole('link', { name: 'Settings' }).click()
+  await foot.getByRole('link', { name: 'Credits' }).click()
   await expect(page.getByRole('heading', { name: 'Credits' })).toBeVisible()
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
   await page.goBack()
-  await page.getByRole('link', { name: 'What is new and next' }).click()
+  await foot.getByRole('link', { name: 'What is new and next' }).click()
   await expect(page.getByRole('link', { name: 'The whole Viṣṇu Sahasranāma' })).toBeVisible()
+  await foot.getByRole('link', { name: 'About', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'About Shloka Path' })).toBeVisible()
+  await page.goBack()
   await page.goBack()
   await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
 })
 
 test('nothing is wider than the screen', async ({ page }) => {
-  for (const name of ['today', 'read', 'settings', 'status', 'credits']) {
+  for (const name of ['today', 'read', 'settings', 'settings/sound', 'settings/device', 'settings/data', 'about-app', 'status', 'credits']) {
     await page.goto(`./#/${name}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const extra = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
@@ -45,7 +51,7 @@ test('can be installed from its subfolder', async ({ page, request }) => {
 test('the menu has five entries that stay on one row, and names each page', async ({ page }) => {
   await page.goto('./')
   const entries = page.getByRole('navigation', { name: 'Main' }).getByRole('link')
-  await expect(entries).toHaveText(['Today', 'Library', 'Read', 'Listen', 'Practise'])
+  await expect(entries).toHaveText(['Home', 'Library', 'Read', 'Listen', 'Practise'])
   const { width, height } = page.viewportSize()!
   for (const size of [320, 360, 412, width]) {
     await page.setViewportSize({ width: size, height })
@@ -60,6 +66,112 @@ test('the menu has five entries that stay on one row, and names each page', asyn
   await expect(entries).toHaveCount(0)
 })
 
+test('every page changes language, script and colours, and opens Settings', async ({ page }) => {
+  await page.goto('./#/credits')
+  const top = page.getByRole('banner')
+  await pick(page, top, { letters: 'తెలుగు' })
+  await expect(page.locator('html')).toHaveAttribute('data-script', 'telugu')
+  expect((await top.getByRole('button', { name: 'Dark colours' }).boundingBox())!.height).toBeGreaterThanOrEqual(44) // As tall as a finger needs.
+  await top.getByRole('button', { name: 'Dark colours' }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await top.getByRole('button', { name: 'Light colours' }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  // A phone narrower than 400 pixels has no room for the gear, and Settings is at the foot of the page.
+  await (page.viewportSize()!.width < 400 ? page.getByRole('contentinfo') : top).getByRole('link', { name: 'Settings' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
+  await pick(page, top, { language: 'ଓଡ଼ିଆ' })
+  await expect(page.locator('html')).toHaveAttribute('lang', 'or')
+})
+
+test('"Aa" makes language and letters one choice, and shows what each of them changes', async ({ page }) => {
+  await page.goto('./#/read')
+  const top = page.getByRole('banner')
+  await top.getByRole('button', { name: 'Language and letters' }).click()
+  await expect(page.getByRole('dialog', { name: 'Language and letters' })).toBeVisible()
+  const panel = page.locator('dialog[open]') // Its name changes with the language.
+  const languages = panel.getByRole('group').first()
+  await expect(languages.getByRole('button')).toHaveText(['English', 'हिन्दी', 'ଓଡ଼ିଆ', 'বাংলা', 'ગુજરાતી', 'ಕನ್ನಡ', 'മലയാളം', 'தமிழ்', 'తెలుగు'])
+  const [verse, meaning] = [panel.locator('dd').first(), panel.locator('dd').last()]
+  await expect(verse).toHaveText('oṃ namo bhagavate vāsudevāya')
+  // One tap is enough for most people: the verses come in the letters of the language.
+  await languages.getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await expect(verse).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
+  await expect(meaning).toHaveText(/[\u0b00-\u0b7f]/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'or')
+  await languages.getByRole('button', { name: 'English' }).click()
+  await expect(verse).toHaveText('oṃ namo bhagavate vāsudevāya')
+  // English with Odia letters. English was tapped, so it stays, and the panel says so.
+  await expect(panel.getByRole('button', { name: 'English letters' })).toBeHidden()
+  await panel.getByText('Verses in other letters').click()
+  await expect(panel).toContainText('the meaning stays in the language you chose')
+  await panel.getByRole('group', { name: 'Letters of the verses' }).getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await expect(verse).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
+  await expect(meaning).toHaveText('I bow to the Lord, Vāsudeva.')
+  const { violations } = await new AxeBuilder({ page }).include('dialog[open]').withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+  expect(violations.map(({ id, nodes }) => `${id} at ${nodes[0]?.target}`)).toEqual([])
+  await page.keyboard.press('Escape')
+  await expect(panel).toHaveCount(0)
+  await page.reload()
+  await expect(page.locator('html')).toHaveAttribute('data-script', 'odia')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+})
+
+test('letters bring the meaning in their language while none is chosen, the panel says so, and English brings it back', async ({ page }) => {
+  await page.goto('./#/credits')
+  await page.getByRole('banner').getByRole('button', { name: 'Language and letters' }).click()
+  const panel = page.locator('dialog[open]')
+  await panel.getByText('Verses in other letters').click()
+  await expect(panel).toContainText('To keep it in English, tap English above.')
+  await panel.getByRole('group', { name: 'Letters of the verses' }).getByRole('button', { name: 'ଓଡ଼ିଆ' }).click()
+  await expect(panel.locator('dd').last()).toHaveText(/[\u0b00-\u0b7f]/)
+  await panel.getByRole('button', { name: 'English', exact: true }).click()
+  await expect(panel.locator('dd').last()).toHaveText('I bow to the Lord, Vāsudeva.')
+  await expect(panel.locator('dd').first()).toHaveText(/^[\u0b00-\u0b7f\s]+$/)
+})
+
+test('the panel behind "Aa" shows all of its languages, however low the button stands', async ({ page }) => {
+  await page.setViewportSize({ width: 412, height: 915 })
+  await page.addInitScript(() => localStorage.setItem('shloka-path-settings', JSON.stringify({ pages: 'scroll' })))
+  await page.goto('./#/read/text/vsn')
+  const button = page.getByRole('main').getByRole('button', { name: 'Language and letters' })
+  await button.click()
+  const panel = page.locator('dialog[open]')
+  await expect.poll(() => panel.evaluate((box) => box.scrollHeight - box.clientHeight)).toBeLessThanOrEqual(0)
+  const box = (await panel.boundingBox())!
+  expect(box.y).toBeGreaterThanOrEqual(0)
+  expect(box.y + box.height).toBeLessThanOrEqual(915)
+  await page.keyboard.press('Escape')
+  // The smallest phones have a narrower button, and the panel keeps its width.
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('./#/credits')
+  await page.getByRole('banner').getByRole('button', { name: 'Language and letters' }).click()
+  expect((await panel.boundingBox())!.width).toBeGreaterThan(280)
+})
+
+test('a list box keeps its arrow away from the edge, in both colours', async ({ page }) => {
+  await page.goto('./#/settings')
+  const box = page.getByRole('main').getByLabel('Language')
+  const look = () => box.evaluate((select) => { const { backgroundImage, paddingRight, appearance } = getComputedStyle(select); return { backgroundImage, room: parseFloat(paddingRight), appearance } })
+  const light = await look()
+  expect(light).toMatchObject({ appearance: 'none', backgroundImage: expect.stringContaining('svg') })
+  expect(light.room).toBeGreaterThan(36)
+  await page.getByRole('radio', { name: 'Dark' }).check()
+  expect((await look()).backgroundImage).not.toBe(light.backgroundImage)
+})
+
+test('Settings has four short parts, each at its own address', async ({ page }) => {
+  await page.goto('./#/settings')
+  const parts = page.getByRole('navigation', { name: 'Parts of Settings' })
+  for (const [name, address, heading] of [['Sound and offline', 'sound', 'Offline use'], ['City and device', 'device', 'City'], ['Your data', 'data', 'Your progress'], ['Reading', '', 'Look']] as const) {
+    await parts.getByRole('link', { name }).click()
+    await expect(page).toHaveURL(new RegExp(`#/settings/?${address}$`))
+    await expect(page.getByRole('heading', { name: heading, exact: true })).toBeVisible()
+    await expect(parts.getByRole('link', { name })).toHaveAttribute('aria-current', 'page')
+  }
+  await page.goto('./#/settings/marks')
+  await expect(page.getByRole('group', { name: /Reading marks/ })).toBeVisible()
+})
+
 test('the first key press offers to skip the menu', async ({ page }) => {
   await page.goto('./#/credits')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
@@ -70,12 +182,41 @@ test('the first key press offers to skip the menu', async ({ page }) => {
   await expect(page).toHaveURL(/#\/credits$/)
 })
 
-test('Read, Listen and Practise can each be opened from Today, without the others', async ({ page }) => {
+test('Read, Listen and Practise can each be opened from Home, without the others', async ({ page }) => {
   for (const [name, title] of [['Read', 'Read'], ['Listen', 'Listen'], ['Practise', 'Practise']] as const) {
     await page.goto('./')
     await page.getByRole('navigation', { name: 'Ways to begin' }).getByRole('link', { name: new RegExp(`^${name}`) }).click()
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
   }
+})
+
+test('Read, Listen and Practise look like one set, and Listen plays with one tap', async ({ page }) => {
+  // On this width the three stand side by side, and their lines wrap differently.
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await page.goto('./')
+  const cards = page.getByRole('navigation', { name: 'Ways to begin' }).locator('.card')
+  await expect(cards).toHaveCount(3)
+  await page.evaluate(() => document.fonts.ready)
+  // Where the drawing or button, the title and the line below it stand inside each card.
+  const [read, listen, practise] = await cards.evaluateAll((all) => all.map((card) => {
+    const box = card.getBoundingClientRect()
+    const [sign, title, about] = [card.firstElementChild!, card.querySelector('strong')!, card.querySelector(':scope > span')!]
+    const [signBox, titleBox, aboutBox] = [sign, title, about].map((part) => part.getBoundingClientRect())
+    return {
+      signCentre: Math.round(signBox!.left + signBox!.width / 2 - box.left),
+      signOffCentre: Math.round(Math.abs(signBox!.top + signBox!.height / 2 - box.top - box.height / 2)),
+      title: Math.round(titleBox!.left - box.left),
+      about: Math.round(aboutBox!.left - box.left),
+      titleTop: Math.round(titleBox!.top - box.top),
+      colour: getComputedStyle(about).color,
+    }
+  }))
+  expect(listen).toEqual(read)
+  expect(practise).toEqual(read)
+  const play = cards.getByRole('button', { name: 'Play', exact: true })
+  await play.click()
+  await expect(cards.getByRole('button', { name: 'Pause', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Home')
 })
 
 test('someone who only reads is taken back to their verse, not to a lesson', async ({ page }) => {
@@ -88,14 +229,15 @@ test('someone who only reads is taken back to their verse, not to a lesson', asy
   await expect(page.locator('#vsn-names-43')).toBeInViewport()
 })
 
-test('the script changes in one step wherever a verse is shown', async ({ page }) => {
+test('the script changes in one place wherever a verse is shown', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
-  for (const [name, script, letters] of [
-    ['read/text/vsn', 'devanagari', /[\u0900-\u097f]/], ['listen/now', 'kannada', /[\u0c80-\u0cff]/], ['ekadashi/read', 'telugu', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'tamil', /[\u0b80-\u0bff]/],
+  for (const [name, script, looks] of [
+    ['read/text/vsn', 'देवनागरी', /[\u0900-\u097f]/], ['listen/now', 'ಕನ್ನಡ', /[\u0c80-\u0cff]/], ['ekadashi/read', 'తెలుగు', /[\u0c00-\u0c7f]/], ['practise/vsn-names-1', 'தமிழ்', /[\u0b80-\u0bff]/],
   ] as const) {
     await page.goto(`./#/${name}`)
-    await page.getByLabel('Change script').selectOption(script)
-    await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(letters)
+    await page.reload() // Or the button of the page before is still there.
+    await pick(page, page.locator('body'), { letters: script })
+    await expect(page.getByRole('main').locator('[lang^="sa"]').first()).toContainText(looks)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), name).toBeLessThanOrEqual(0)
   }
 })
@@ -129,7 +271,7 @@ for (const narrow of [false, true]) {
       }
       requestAnimationFrame(look)
     })
-    await page.goto('./#/settings')
+    await page.goto('./#/settings/sound')
     await expect(page.getByText('Checking what is saved')).toBeHidden()
     await expect(page.getByRole('heading', { name: 'Keeping your data' })).toBeVisible()
     await page.waitForTimeout(500)

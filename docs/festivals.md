@@ -80,4 +80,4 @@ Later years rest on the same rules, but no published calendar was found to compa
 - **The first day of Dhanurmāsa.** The sun enters Dhanu at a known moment, but calendars differ on which day is then the first. [HinduTone](https://hindutone.com/festivals/dhanurmasam-2026-usa-dates-tiruppavai-city-wise/) says so and gives no rule.
 - **Kārttikai Dīpam and Onam.** They go by a star too. For Dīpam in Dallas in 2026 the star at sunrise gives a day later than the published one, so it follows another rule. For Onam we compared one year only.
 
-The descriptions and the choice of readings were written by Claude and are not checked by a person yet.
+The descriptions and the choice of readings were made for this app.

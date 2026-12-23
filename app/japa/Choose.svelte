@@ -4,7 +4,6 @@
   import { onMount, tick, untrack } from 'svelte'
   import { nameOfDay } from '../daily/name'
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
@@ -82,7 +81,7 @@
 
 <svelte:window onstorage={() => japa.refresh()} />
 
-<div class="top"><h1>Japa</h1><ScriptButton /></div>
+<h1>Japa</h1>
 <p>Repeat a name or a line {BEADS} times. Tap anywhere on the counting screen each time you say it.</p>
 
 <section class="card" bind:this={chosen} tabindex="-1" aria-label="What you repeat">
@@ -90,9 +89,6 @@
   {#if item.meaning && item.source}<p><Meaning source={item.source} english={item.meaning} /></p><TranslationNote of={[[item.source, item.meaning]]} />{/if}
   <p class="quiet">
     <a class="go" href="#/read/{item.verse.id}{item.name ? `/${item.name}` : ''}">{item.name ? `Name ${item.name} in its verse` : 'See the verse'}</a>
-    {#if item.line && settings.view !== 'printed' && item.verse.review.breaks === 'unreviewed'}
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    {/if}
   </p>
   <p><a class="filled" href="#/japa/count">{count > 0 ? `Continue from ${count}` : 'Start counting'}</a></p>
   {#if done.all > 0}<p data-testid="rounds">{inRounds(done.today)} today, {done.all} in all.</p>{/if}
@@ -133,11 +129,9 @@
 <p class="quiet">Finished rounds are part of your progress and count as a day of practice. A round you have not finished stays on this device.</p>
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; }
   section { outline: none; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }
-  .unreviewed { margin-left: 0.6rem; }
   ul { max-width: 40rem; margin: 0.5rem 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }

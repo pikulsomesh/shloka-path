@@ -8,8 +8,6 @@ test('a verse opens on a page of its own, and leads to the next', async ({ page 
   await page.locator('#vsn-names-2').getByRole('link', { name: 'Verse 2' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 2')
   await expect(page.getByRole('main')).toContainText('pūtātmā')
-  // The first one is about the words of the verse, the other about the chanting.
-  await expect(page.getByRole('link', { name: 'Unreviewed' }).first()).toBeVisible()
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
   await page.getByRole('link', { name: 'Next', exact: true }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verse 3')
@@ -22,8 +20,9 @@ test('a verse opens on a page of its own, and leads to the next', async ({ page 
 test('two scripts stand together on a narrow phone', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 })
   await page.goto('./#/verse/vsn-names-1')
-  await page.getByRole('button', { name: 'Display' }).click()
-  await page.getByLabel('Script', { exact: true }).selectOption('odia')
+  await page.getByRole('button', { name: 'Reading settings' }).click()
+  await page.getByLabel('Letters of the verses').selectOption('odia')
+  await page.getByText('More choices').click()
   await page.getByLabel('Second script').selectOption('roman')
   await page.keyboard.press('Escape')
   for (const name of ['verse/vsn-names-1', 'read/vsn-names-1', 'ekadashi/read']) {

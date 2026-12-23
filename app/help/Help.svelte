@@ -18,7 +18,7 @@
     { id: 'scripts', title: 'Reading in other scripts' },
     ...(['android', 'iphone'].includes(install.device.system) ? [] : [{ id: 'keys', title: 'Using the keyboard' }]),
     { id: 'install', title: 'Installing the app' },
-    { id: 'unreviewed', title: 'What “unreviewed” means' },
+    { id: 'sources', title: 'Where the words come from' },
   ]
 
   const show = (id: string | undefined) => document.getElementById(`help-${id}`)?.scrollIntoView()
@@ -57,12 +57,9 @@
     {:else if id === 'install'}
       <InstallSteps />
     {:else}
-      <p>The word breaks, and the way each word is divided by meaning, were prepared by a computer using published sources. “Unreviewed” means they have not been checked by a person yet.</p>
-      <p>Automatic checks make sure that the pieces add up to the printed line and that each piece can be said by itself. They cannot tell whether a word was divided the way a scholar would divide it. Where the sources disagree or a split is uncertain, the word’s details say so.</p>
-      <p>Meanings, menus and buttons in languages other than English were translated by Claude from the English ones. They stay unreviewed until someone who reads that language has checked them. Tap a word to see the English beside its meaning.</p>
-      <p>The simple meanings and the stories behind the names were written by Claude too. Each story names the text it follows.</p>
-      <p>Recordings made with a computer voice stay unreviewed until a person has listened to them.</p>
-      <p>If something looks wrong, tap the word and choose “Report a mistake”. That opens a form on GitHub, which needs a free account.</p>
+      <p>The texts come from open editions and libraries, named in <a class="within" href="#/credits">Credits</a>. The word breaks, meanings, stories and translations were prepared for this app from published sources. The chanting is by a computer voice.</p>
+      <p>Where the sources read or divide a word differently, the word’s details say so. In other languages, tap a word to see the English beside its meaning.</p>
+      <p>To suggest a correction, tap the word and choose “Report a mistake”. That opens a form on GitHub, which needs a free account.</p>
     {/if}
   </section>
 {/each}

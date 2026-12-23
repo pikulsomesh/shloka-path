@@ -8,7 +8,6 @@ test('Read leads to the story behind a text, and its sources lead back to the ve
   await expect(page.getByRole('heading', { level: 1, name: 'The story behind this text' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'What the text says' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'What came later' })).toBeVisible()
-  await expect(page.getByText('No person has checked it yet.')).toBeVisible()
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
   await page.getByRole('link', { name: 'verses 4 and 5 of the closing' }).click()
   await expect(page.locator('#vsn-closing-4')).toBeInViewport()

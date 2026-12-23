@@ -4,7 +4,7 @@
   /** Most lines come from the features themselves, so that a new one appears here without a change. */
   const parts = [
     {
-      title: 'Read', href: '#/read', about: 'One verse on each page with its meaning, or as many as your screen holds. Tap a word for its parts. “Aa” changes the page, and “All verses” finds a verse.',
+      title: 'Read', href: '#/read', about: 'One verse on each page with its meaning, or as many as your screen holds. Tap a word for its parts. The gear changes the page, and “All verses” finds a verse.',
       more: [
         ...linksOn('read'),
         { label: 'Stories behind the names', about: 'What the hymn refers to, told in short', href: '#/stories' },
@@ -24,7 +24,7 @@
       more: [...linksOn('practise'), { label: 'The names, one by one', about: 'Say each of the thousand names as an offering, at your own pace.', href: '#/offering' }],
     },
     { title: 'Ekadashi', href: '#/ekadashi', about: 'The next dates for your city, and the whole text on one page.', more: linksOn('ekadashi') },
-    { title: 'Settings', href: '#/settings', about: 'Language, script, size of the verses, light or dark, and sync between your devices.', more: [] },
+    { title: 'Settings', href: '#/settings', about: 'Language, script, size of the verses, light or dark, saved audio, and your data.', more: [] },
   ]
 </script>
 

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { noteTaps, printTaps } from './taps'
 
 /** Plays the real sound many times faster, so that a whole playlist fits in a test. */
 const hurry = (page: Page) =>
@@ -38,6 +39,9 @@ test('driving mode plays ten shlokas to the end after one tap', async ({ page })
   await expect(page.getByText('Finished.')).toBeVisible({ timeout: 20_000 })
 })
 
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
+
 test('the lock screen shows the shloka and controls it', async ({ page }) => {
   await page.addInitScript(() => {
     const handlers: Record<string, () => void> = {}
@@ -63,7 +67,8 @@ test('the lock screen shows the shloka and controls it', async ({ page }) => {
   expect(await title()).not.toBe(first)
   await press('pause')
   await expect(page.getByRole('button', { name: 'Resume' })).toBeVisible()
-  expect(await page.evaluate(() => navigator.mediaSession.playbackState)).toBe('paused')
+  // Once, Safari's engine still said "playing" just after the button had changed (2026-12-22). It has to come right by itself.
+  await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe('paused')
   await press('play')
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible()
   await press('previoustrack')

@@ -8,6 +8,7 @@
   import type { BookEntry } from './list'
   import Keep from './Keep.svelte'
   import { loadIndex } from './load'
+  import ShareLink from '../share/ShareLink.svelte'
   import { chapterName } from './names'
   import { placeIn } from './place'
   import type { BookIndex, IndexedChapter } from './types'
@@ -79,8 +80,9 @@
       <a class="filled" href="#/book/{book.id}/{first.id}/{first.chapters[0]!.id}">Start reading</a>
     {/if}
     <a class="progress-button" href="#/download/{book.id}{book.division ? `/${book.division}` : ''}">Download</a>
+    <ShareLink label="Share this book" name={sayName(book.title)} hash="#/book/{book.id}{book.division ? `/${book.division}` : ''}" />
   </p>
-  <p class="quiet">{#if book.chapters > 1}{count(book.chapters)},{' '}{/if}{verses.toLocaleString('en')} verses. {index.state ? sayAbout(index.state) : (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise. No person has checked the text or the meanings yet.' : `The ${t(textLanguages[book.language])} text only: word breaks and meanings are still to come, except where a chapter says otherwise. No person has checked the text yet.`)}</p>
+  <p class="quiet">{#if book.chapters > 1}{count(book.chapters)},{' '}{/if}{verses.toLocaleString('en')} verses. {index.state ? sayAbout(index.state) : (index.meanings ? 'Every verse has a meaning in English. Word breaks are still to come, except where a chapter says otherwise.' : `The ${t(textLanguages[book.language])} text only: word breaks and meanings are still to come, except where a chapter says otherwise.`)}</p>
 
   {#each book.chapters > 1 ? divisions : [] as division (division.id)}
     <details bind:open={shown[division.id]}>
@@ -115,7 +117,7 @@
   {#if index.gaps.length > 0}
     <ul class="gaps">{#each index.gaps as gap (gap)}<li>{sayAbout(gap)}</li>{/each}</ul>
   {/if}
-  {#if missing > 0}<p>Chapters marked “Note” say at the top what is missing or uncertain.</p>{/if}
+  {#if missing > 0}<p>Chapters marked “Note” say at the top what to know about them.</p>{/if}
   <p>Source: {sayAbout(index.source)}. Licence: {sayAbout(index.licence)}.</p>
 {/if}
 

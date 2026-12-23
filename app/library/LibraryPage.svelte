@@ -3,7 +3,7 @@
   import { t } from '../lib/labels'
   import { askInside } from '../reader/ask'
   import BookRow from './BookRow.svelte'
-  import { allUnreviewed, books, modes } from './catalog'
+  import { books, modes } from './catalog'
   import { addressFor, everything, found, groups, options, readView, type Group, type Order, type View } from './filter'
   import Filters from './Filters.svelte'
   import { mine } from './mine.svelte'
@@ -59,7 +59,6 @@
 
 <p>
   {view.mode ? t(purpose[view.mode]) : t('Every book in the app. Choose one, then read it, hear it or practise it.')}
-  {#if allUnreviewed}Word breaks, meanings and chanting are <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
 </p>
 
 <div class="page">
@@ -126,7 +125,8 @@
   /* Stays in reach on a long list. */
   .tools { position: sticky; top: var(--above); z-index: 2; display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem; padding: 0.35rem 0; background: var(--paper); }
   .find { flex: 1; min-width: 0; }
-  .find input, select { width: 100%; min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--raised); color: var(--ink); font: inherit; }
+  select { width: 100%; border-radius: 1.4rem; }
+  .find input { width: 100%; min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--raised); color: var(--ink); font: inherit; }
   .order { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); }
   .chosen, .books { list-style: none; margin: 0; padding: 0; }
   .chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.75rem; }

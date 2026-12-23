@@ -63,8 +63,6 @@ test('in Read each verse has one heart, and shows its note', async ({ page }) =>
   await expect(heart).toHaveAttribute('aria-pressed', 'true')
   const box = (await heart.boundingBox())!
   expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44)
-  const label = (await article.getByRole('link', { name: 'Unreviewed', exact: true }).boundingBox())!
-  expect(label.x + label.width).toBeLessThanOrEqual(box.x)
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 
   await article.getByRole('link', { name: 'Verse 107' }).click()
@@ -92,7 +90,7 @@ test('favourites and notes survive export, deletion and import', async ({ page }
   await verse(page).getByRole('button', { name: 'Favourite' }).click()
   await verse(page).getByRole('button', { name: 'Note', exact: true }).click()
   await page.keyboard.type('dawn')
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export my progress' }).click()
   const file = info.outputPath('progress.json')
@@ -107,7 +105,7 @@ test('favourites and notes survive export, deletion and import', async ({ page }
   await page.goto('./#/saved')
   await expect(page.getByText('Nothing here yet.')).toBeVisible()
 
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByLabel('Progress file', { exact: true }).setInputFiles(file)
   await expect(page.getByText('1 favourite or note was added.')).toBeVisible()
   await page.goto('./#/saved')
@@ -123,14 +121,14 @@ test('a verse is shared as a picture and as text, in the chosen script', async (
   await page.keyboard.type('private words')
   await verse(page).getByRole('button', { name: 'Share', exact: true }).click()
   const sheet = page.getByRole('dialog', { name: 'Share this verse' })
-  await sheet.getByLabel('Change script').selectOption('devanagari')
+  await sheet.getByLabel('Letters of the verses').selectOption('devanagari')
   await sheet.getByRole('button', { name: 'Share text' }).click()
   await sheet.getByRole('button', { name: 'Share picture' }).click()
   await expect.poll(async () => (await given(page)).length).toBe(2)
   const [text, picture] = await given(page)
   expect(text!.text).toContain('अग्राह्यः शाश्वतः कृष्णो')
-  expect(text!.text).toContain('Unreviewed: word breaks and meanings not checked by a person yet.')
   expect(text!.text).not.toContain('private words')
+  expect(text!.text).toContain('?language=en&script=devanagari#/verse/vsn-names-7')
   expect(picture!.files).toMatchObject([{ name: 'vsn-names-7.png', type: 'image/png' }])
   expect(picture!.files![0]!.size).toBeGreaterThan(20_000)
   expect(sent).toEqual([])
@@ -145,14 +143,16 @@ test('a newly chosen script is drawn in its own typeface', async ({ page }) => {
   const picture = page.getByRole('button', { name: 'Share picture' })
   await share.click()
   await expect(picture).toBeEnabled()
-  await page.getByRole('dialog').getByLabel('Change script').selectOption('telugu')
+  const letters = page.getByRole('dialog').getByLabel('Letters of the verses')
+  await letters.selectOption('telugu')
   await picture.click()
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toBeHidden()
   await share.click()
+  await letters.selectOption('telugu')
   await picture.click()
   await expect.poll(async () => (await given(page)).length).toBe(2)
-  // The second picture was opened with the script and its typeface long in place.
+  // The second picture was made with the typeface long in place.
   const [first, second] = await given(page)
   expect(first!.files![0]!.size).toBe(second!.files![0]!.size)
 })
@@ -169,7 +169,7 @@ for (const [language, name, universe] of [['hi', 'Hindi', 'यह सारा �
       await shareText.click()
       expect((await given(page)).at(-1)!.text).toContain(`viśvam: ${universe}`)
     }).toPass()
-    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Claude (AI), unreviewed`)
+    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Shloka Path`)
   })
 }
 

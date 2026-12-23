@@ -14,7 +14,7 @@ const test = base.extend<{ site: Awaited<ReturnType<typeof serveCopy>> }>({
 /** The menus follow the language too. These tests read them in English. */
 const keepEnglishMenus = (page: Page) => page.locator('.tick input').uncheck()
 
-test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline', async ({ page, context, site }) => {
+test('meanings in Odia stand beside Sanskrit in Roman and work offline', async ({ page, context, site }) => {
   const translations = () => [...new Set(site.requests.filter((path) => path.startsWith('assets/meanings-')))]
   const open = async () => {
     await page.goto(`${site.url}#/read/vsn-names-1`)
@@ -26,7 +26,7 @@ test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline'
   await page.goto(`${site.url}#/settings`)
   await page.getByLabel('Language', { exact: true }).selectOption({ label: 'ଓଡ଼ିଆ · Odia' })
   await keepEnglishMenus(page)
-  await expect(page.getByText('no Odia reader has checked them')).toBeVisible()
+  await page.getByLabel('Letters of the verses').selectOption('roman') // Odia had brought its own.
   const files = site.list('assets').filter((path) => path.includes('/meanings-or-'))
   expect(files.length).toBeGreaterThan(3)
   const kept = () => page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url))
@@ -39,7 +39,6 @@ test('meanings in Odia, beside Sanskrit in Roman, are labelled and work offline'
   await page.getByRole('radio', { name: 'By meaning' }).check()
   await expect(verse).toContainText('ସମଗ୍ର ଜଗତ')
   await expect(verse).toContainText('viśvam')
-  await expect(verse.getByRole('link', { name: 'Unreviewed translation' })).toBeVisible()
   await verse.getByText('Meaning and explanation').click()
   await expect(verse.locator('details [lang=or]')).toHaveCount(2)
   await verse.getByRole('button', { name: 'viśvam' }).click()
@@ -55,7 +54,7 @@ test('a language that cannot be downloaded leaves English and says so', async ({
   await expect(page.getByText('This language could not be downloaded')).toBeVisible()
 })
 
-test('English that has no translation yet is not called a translation', async ({ page, site }) => {
+test('English that has no translation yet says so', async ({ page, site }) => {
   const empty = JSON.stringify({ verses: {}, names: {}, words: {} })
   for (const file of site.list('assets').filter((path) => path.includes('/meanings-hi-'))) site.write(file, empty)
   site.release()
@@ -64,18 +63,17 @@ test('English that has no translation yet is not called a translation', async ({
   await keepEnglishMenus(page)
   await page.goto(`${site.url}#/verse/vsn-names-1`)
   await expect(page.getByText('Not translated into Hindi yet, so this is in English.')).toBeVisible()
-  await expect(page.getByText('Unreviewed translation')).toHaveCount(0)
 })
 
-test('the list of themes, which is in English, is not called a translation', async ({ page }) => {
+test('the list of themes, which is in English, does not say that a translation is missing', async ({ page }) => {
   await page.goto('./#/settings')
   await page.getByLabel('Language', { exact: true }).selectOption('hi')
   await keepEnglishMenus(page)
   await page.goto('./#/names/avatars')
-  await expect(page.getByText('Unreviewed translation')).toBeVisible()
+  await expect(page.locator('main .translated[lang="hi"]').first()).toBeVisible()
   await page.goto('./#/names')
   await expect(page.getByRole('link', { name: 'Stories behind the names' })).toBeVisible()
-  await expect(page.getByText('Unreviewed translation')).toHaveCount(0)
+  await expect(page.getByText('Not translated into Hindi yet')).toHaveCount(0)
 })
 
 test('translated verses pass the accessibility check', async ({ page }) => {
@@ -95,7 +93,6 @@ test('a verse of names opens to its whole meaning', async ({ page }) => {
   await verse.getByText('Meaning and explanation').click()
   await expect(verse).toContainText('He is the whole universe, and he pervades it.')
   await expect(verse).toContainText('The hymn opens with its largest claim')
-  await expect(verse).toContainText('Written by Claude. Unreviewed.')
 })
 
 test('a tapped name is explained and leads to its own page', async ({ page }) => {

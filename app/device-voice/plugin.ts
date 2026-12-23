@@ -6,5 +6,5 @@ import VoicePanel from './VoicePanel.svelte'
 goOn()
 
 export default {
-  settings: [{ component: ProMode, order: 89 }, { component: VoicePanel, order: 90 }],
+  settings: [{ component: VoicePanel, part: 'sound', order: 85 }, { component: ProMode, part: 'sound', order: 89 }],
 } satisfies Plugin

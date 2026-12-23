@@ -50,7 +50,7 @@ test('a PDF is well formed, holds its typefaces and says what was written', asyn
   const rows = [...text.slice(start).matchAll(/^(\d{10}) 00000 n/gm)].map(([, offset]) => Number(offset))
   expect(rows.length).toBeGreaterThan(10)
   rows.forEach((offset, i) => expect(text.slice(offset, offset + 12)).toMatch(new RegExp(`^${i + 1} 0 obj`)))
-  expect(text).toContain('SHLOKA+NotoSerifOriya')
+  expect(text).toContain('SHLOKA+Jagannatha')
   expect(text).toContain('/MediaBox [0 0 419.53 595.28]')
   const pages = [...text.matchAll(/\/Contents (\d+) 0 R/g)].map(([, id]) => {
     const from = data.indexOf('stream\n', rows[Number(id) - 1]) + 7
@@ -74,11 +74,9 @@ test('a file can be cancelled', async () => {
   await expect(makePdf(copy, { letters: 14, paper: 'a4' }, { signal: work.signal }, fetcher)).rejects.toThrow()
 })
 
-test('every file says what is unreviewed, and names its source and licence', async () => {
+test('every file names its source and licence', async () => {
   for (const text of texts) {
     const copy = await copyOf(text.id, { reading: 'easy', extra: 'verse' })
-    expect(copy.unreviewed).toBe('Unreviewed')
-    expect(copy.notes[0]).toMatch(/^Unreviewed\. /)
     expect(copy.credits[0]).toContain(text.source)
     expect(copy.credits[0]).toContain(text.licence)
   }

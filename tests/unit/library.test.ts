@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import filed from '../../content/library.json'
 import { books as longBooks } from '../../app/books/list'
-import { books, findBook } from '../../app/library/catalog'
+import { books, findBook, soundNote } from '../../app/library/catalog'
 import { deities, kinds } from '../../app/library/filing'
 import { addressFor, countIn, everything, found, readView, type View } from '../../app/library/filter'
 import { parseRoute } from '../../app/lib/route'
@@ -73,3 +73,11 @@ test('the address keeps every choice, and leaves out what it does not know', () 
 })
 
 test('a book under its old or new address stays the same favourite', () => expect(findBook('text/gita')?.text?.id).toBe('gita'))
+
+test('a book of which only some chapters can be heard is not called ready', () => {
+  const note = (heard: number, all: number) => soundNote({ ...books[0]!, sound: { heard, all } })
+  expect(note(80, 1403)).toBe('Chanting for 80 of 1403 lines')
+  expect(note(98, 100)).toBe('Chanting ready, 2 lines missing')
+  expect(note(99, 100)).toBe('Chanting ready, 1 line missing')
+  expect(note(100, 100)).toBe('Chanting ready')
+})

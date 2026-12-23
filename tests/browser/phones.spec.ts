@@ -57,7 +57,7 @@ test('the menu clears the gesture bar and never changes the length of the page',
   await page.goto('./#/credits') // Nothing on this page arrives later.
   await expect(page.locator('main h1')).toBeVisible()
   const menu = page.getByRole('navigation', { name: 'Main' })
-  const label = menu.getByText('Today')
+  const label = menu.getByRole('link', { name: 'Home' }).locator('svg')
   const length = () => page.evaluate(() => document.documentElement.scrollHeight)
   await keepEdges(page, { bottom: 24 })
   await expect.poll(async () => { const box = (await label.boundingBox())!; return box.y + box.height }).toBeLessThanOrEqual(921 - 24)

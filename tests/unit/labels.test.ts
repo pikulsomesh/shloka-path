@@ -33,7 +33,7 @@ describe.each(languages())('%s', (language) => {
   // A label nobody has translated is shown in English, so most may wait. These may not: half a warning can mislead.
   test('has every warning, and every word of the guide to the fast', () => {
     const mustHave = [...english].filter(([label, place]) =>
-      /^(app\/(ekadashi-day|review)|content\/ekadashi)\//.test(place) || /unreviewed|delete|erase|cannot be undone|not been checked|doctor|health|pregnan|medicine/i.test(label))
+      /^(app\/(ekadashi-day|review)|content\/ekadashi)\//.test(place) || /delete|erase|cannot be undone|doctor|health|pregnan|medicine/i.test(label))
     expect(mustHave.length).toBeGreaterThan(100)
     expect(mustHave.filter(([label]) => !labels[label])).toEqual([])
   })

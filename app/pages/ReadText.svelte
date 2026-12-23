@@ -8,7 +8,7 @@
   import { textPanels } from '../lib/plugins'
   import { holdInView } from '../lib/scroll'
   import StartReading from '../ekadashi/StartReading.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { noteText } from '../library/opened.svelte'
   import { settings } from '../lib/settings.svelte'
@@ -143,7 +143,7 @@
 <h1>{text.title}</h1>
 <LanguageTag language={text.language} />
 <p class="start"><a class="go" href="#/list/text/{text.id}">All verses</a></p>
-<p class="review">Tap a word for its parts and meaning. Word breaks marked “Unreviewed” have not been checked by a person yet.</p>
+<p class="review">Tap a word for its parts and meaning.</p>
 {#if text.id === 'vsn'}<p class="start"><StartReading /> <a class="go" href="#/ekadashi">Ekadashi days</a></p>{/if}
 {#each textPanels as { component: Panel }, i (i)}<Panel {text} />{/each}
 
@@ -166,8 +166,8 @@
   <div class="row">
     <Choice label="View" hideLabel options={views} bind:value={() => settings.view, changeView} />
     <span class="tools">
-      <ScriptButton />
-      <DisplayButton><PageChoice /></DisplayButton>
+      <AaButton />
+      <DisplayButton>{#snippet page()}<PageChoice />{/snippet}</DisplayButton>
     </span>
   </div>
   <Elsewhere key={PLACE} there={() => lastPlace()?.id} here={() => currentPlace(bar)?.id} />
@@ -213,7 +213,7 @@
     .tools :global(button) { min-width: 2rem; }
   }
   .tools { display: flex; flex: none; }
-  .tools :global(.script) { min-width: 2.25rem; }
+  .tools > :global(.aa) { min-width: 2.25rem; }
   @media (min-width: 68rem) {
     .columns { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 21rem; column-gap: 2.5rem; }
     .text { grid-area: 2 / 1; min-width: 0; }

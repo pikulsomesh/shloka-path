@@ -7,7 +7,6 @@
   import type { Rating, WordKey } from '../progress/format'
   import { wordsOf } from '../progress/path'
   import Rate from '../progress/Rate.svelte'
-  import Unreviewed from '../progress/Unreviewed.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
   import { hiddenIn, roundsFor } from './ladder'
 
@@ -121,7 +120,6 @@
 {:else}
   <Rate words={words.flat()} save={rate} />
 {/if}
-{#if view === 'easy'}<Unreviewed {verse} />{/if}
 
 <style>
   .message { min-height: 3.1em; margin: 0.75rem 0 0; }

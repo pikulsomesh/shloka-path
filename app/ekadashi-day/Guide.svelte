@@ -147,10 +147,7 @@
   </div>
 
   <p class="quiet">“Kane” is P. V. Kane’s <cite>History of Dharmaśāstra</cite>, volume 5, which quotes the older books.</p>
-  <p class="quiet">
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    Claude wrote this guide, its translations and its retellings from the sources named. No person has checked them yet.
-  </p>
+  <p class="quiet">This guide, its translations and its retellings were written for this app from the sources named.</p>
 {:else if ekadashiDays.state === 'ready'}
   <p>The dates in this copy of the app have run out. Update the app to get more.</p>
 {/if}

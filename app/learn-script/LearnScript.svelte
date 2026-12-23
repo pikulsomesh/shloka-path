@@ -79,8 +79,7 @@
   {/each}
 
   <p class="quiet">
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    Claude wrote these lessons, and no reader of {t(scripts[course].name)} has checked them yet. For how each letter is said, see <a class="within" href="#/sounds">sounds and rhythm</a>.
+    For how each letter is said, see <a class="within" href="#/sounds">sounds and rhythm</a>.
   </p>
 {/if}
 
@@ -94,7 +93,6 @@
   .shapes { font: 1.5rem/1.6 var(--script); word-spacing: 0.35em; }
   .quiet { color: var(--muted); }
   .done { color: var(--accent); }
-  .unreviewed { margin-right: 0.35rem; }
   @media (hover: hover) {
     li a:hover { background: var(--accent-wash); }
   }

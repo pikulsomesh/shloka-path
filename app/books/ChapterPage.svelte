@@ -3,18 +3,20 @@
   import { canChant } from '../device-voice/can-chant'
   import ChantFrom from '../device-voice/ChantFrom.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { frame } from '../lib/frame.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { t } from '../lib/labels'
   import LanguageTag from '../lib/LanguageTag.svelte'
   import { holdInView } from '../lib/scroll'
   import { countSyllables } from '../lib/sanskrit'
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { settings, show } from '../lib/settings.svelte'
-  import type { PlayerVerse } from '../player/catalog'
+  import type { PlayerLine, PlayerVerse } from '../player/catalog'
   import { sharedPlayer } from '../player/player.svelte'
   import Translated from '../meanings/Translated.svelte'
   import Pages from '../reader/Pages.svelte'
   import SanskritLine from '../reader/SanskritLine.svelte'
+  import { linesOf, recordedIn } from './chant'
   import { detailedAt } from './detailed'
   import type { BookEntry } from './list'
   import { loadChapter, loadIndex } from './load'
@@ -22,7 +24,6 @@
   import { odia, odiaLetters } from './odia-letters.svelte'
   import { bookMeaning, loadBookMeanings, meaningsOf, nameOfBlock } from './meanings.svelte'
   import { keepPlaceIn } from './place'
-  import type { Line } from '../../content/types'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
   import Choice from '../lib/Choice.svelte'
@@ -36,6 +37,8 @@
 
   let index = $state.raw<BookIndex>()
   let blocks = $state.raw<PackedChapter>()
+  /** The recorded chanting, by block. It comes a little after the chapter. */
+  let recorded = $state.raw(new Map<number, PlayerLine[]>())
   let problem = $state<'' | 'missing' | 'offline'>('')
 
   const every = $derived(index?.divisions.flatMap((part) => part.chapters.map((entry) => ({ part, entry }))) ?? [])
@@ -51,6 +54,10 @@
   const bookLanguage = $derived(index?.language ?? 'sa')
   const inOdia = $derived(bookLanguage === 'or')
   const letters = $derived(odiaLetters[odia.letters])
+  $effect.pre(() => {
+    frame.script = !inOdia
+    return () => (frame.script = true)
+  })
   $effect.pre(() => {
     if (inOdia && odia.letters === 'odia') useScriptFont('odia')
   })
@@ -71,7 +78,7 @@
   /** The stanzas of a song share one heading, and their lines are counted in beats, so none is broken at a syllable. */
   const isSong = (kind?: string) => !!kind?.startsWith('Song ')
 
-  /** The Sanskrit of the chapter for the computer voice, and the block each verse of it is. */
+  /** The Sanskrit of the chapter for the player, and the block each verse of it is. */
   const spoken = $derived.by(() => {
     // The voice does not sing the tones of the Veda, and without them the chanting would be wrong.
     if (!blocks || !here || toned || !canChant(`book/${book.id}`, 'sa')) return []
@@ -87,26 +94,17 @@
         section,
         metre: block.prose ? 'prose' : undefined,
         lines: linesOf(block),
-        audioReview: 'unreviewed',
         page: `#/book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
       }
       return { verse, block: i }
     })
   })
-  const verses = $derived(spoken.map(({ verse }) => verse))
+  const chanted = $derived(spoken.map(({ verse, block }) => ({ verse, lines: recorded.get(block) ?? [] })))
   const placeOf = $derived(new Map(spoken.map(({ block }, at) => [block, at])))
-
-  /** The same objects for the page and the player, so that the line being chanted lights up. */
-  const shownLines = new WeakMap<BookVerse, Line[]>()
-  function linesOf(block: BookVerse): Line[] {
-    let lines = shownLines.get(block)
-    if (!lines) shownLines.set(block, (lines = block.lines.map((line, l) => ({ printed: line, easy: block.breaks?.[l]?.easy ?? line, words: [] }))))
-    return lines
-  }
 
   // The page turns with the chanting.
   const player = sharedPlayer()
-  const heard = $derived(player.active ? spoken.find(({ verse }) => verse === player.item?.verse)?.block : undefined)
+  const heard = $derived(player.active ? spoken.find(({ verse }) => verse.id === player.item?.verse.id)?.block : undefined)
   $effect(() => {
     const block = heard
     if (block !== undefined && settings.pages !== 'scroll' && !document.getElementById(`block-${block}`)) untrack(() => (start = block))
@@ -122,6 +120,8 @@
       const found = index.divisions.find(({ id }) => id === division)?.chapters.find(({ id }) => id === chapter)
       if (!found) return (problem = 'missing')
       blocks = await loadChapter(book.id, division, found)
+      // Without a connection the chapter can still be read.
+      recordedIn(book.id, index.divisions.length, division, chapter, blocks).then((lines) => (recorded = lines), () => {})
       await tick()
       if (settings.pages !== 'scroll') return
       const target = verse ? blocks.findIndex(({ number }, i) => number === verse || `x${i}` === verse) : -1
@@ -173,9 +173,8 @@
   </nav>
 {/snippet}
 
-{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<ScriptButton />{/if}{/snippet}
+{#snippet script()}{#if inOdia}<OdiaLettersButton />{:else}<AaButton />{/if}{/snippet}
 
-{#snippet nothing()}{/snippet}
 
 {#snippet intro(entry: IndexedChapter)}
   {#if bookLanguage !== 'sa'}
@@ -191,7 +190,6 @@
     <p class="note">
       {#if divided < verseLines}{divided} of the {verseLines} lines here have word breaks.{:else}Every line here has word breaks.{/if}
       {sayAbout(index?.breaks ?? '')}
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
     </p>
   {/if}
 {/snippet}
@@ -223,18 +221,18 @@
           <p class="plain" lang={language}>{#each quarters(line) as quarter, q (q)}<span>{writeLine(quarter, language, settings.script)}</span>{' '}{/each}</p>
         {/if}
       {/each}
-      {#if placeOf.has(i)}<ChantFrom {verses} at={placeOf.get(i)!} />{/if}
+      {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
         {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
-        <p class="meaning"><Translated {...meaning} /> <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+        <p class="meaning"><Translated {...meaning} /></p>
       {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
     </div>
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={inOdia ? nothing : undefined} sanskrit={bookLanguage === 'sa'}>
-    {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<div class="letters"><OdiaLettersButton /></div>{/if}{/snippet}
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
+    {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
       <div class={{ odia: inOdia }} data-script={inOdia ? odia.letters : undefined}>{@render one(block, i)}</div>
@@ -275,7 +273,6 @@
   .speaker { margin: 0.5rem 0 0.25rem; font-size: 1.15rem; }
   .note { padding: 0.75rem 1rem; border-radius: 0.75rem; background: var(--accent-wash); }
   .part, .key { color: var(--muted); font-size: 0.9rem; }
-  .unreviewed { display: inline-block; }
   .tools { display: flex; justify-content: flex-end; position: sticky; top: var(--above); z-index: 1; background: var(--paper); }
   .block { position: relative; padding: 0.75rem 0 0.75rem 3rem; scroll-margin-top: 4rem; }
   .number { position: absolute; left: 0; top: 1.25rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
@@ -295,6 +292,5 @@
   }
   nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 1.5rem 0; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .letters { margin: 1.25rem 0; }
   @media print { .tools, nav { display: none; } }
 </style>

@@ -3,7 +3,6 @@
   import Choice from '../lib/Choice.svelte'
   import { t } from '../lib/labels'
   import { dandaAfter } from '../lib/metre'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import Meaning from '../meanings/Meaning.svelte'
@@ -46,7 +45,7 @@
 </script>
 
 <p class="back"><a href="#/japa">Japa</a></p>
-<div class="top"><h1>Quiet sitting</h1><ScriptButton /></div>
+<h1>Quiet sitting</h1>
 <p>Read or say the verse, then sit in silence. A soft bell rings at the start and at the end.</p>
 
 <section class="card" bind:this={card} tabindex="-1" aria-label="Meditation verse">
@@ -62,7 +61,6 @@
   <TranslationNote of={meanings} />
   <p class="quiet">
     <a class="go" href="#/read/{verses[0]?.id}">See the verse</a>
-    {#if view === 'easy' && verses.some(({ review }) => review.breaks === 'unreviewed')}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
   </p>
 </section>
 
@@ -75,7 +73,7 @@
   <button type="button" class="filled" onclick={start}>Start sitting</button>
   <button type="button" class="progress-button" onclick={() => sharedSitting().ring()}>Hear the bell</button>
 </p>
-<p class="quiet">Leave this page open and the screen on. Nobody has tried yet whether the last bell rings on a locked phone.</p>
+<p class="quiet">Leave this page open and the screen on, so that you hear the last bell.</p>
 
 <details>
   <summary>Choose another verse</summary>
@@ -87,12 +85,10 @@
 </details>
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
   section { outline: none; --line-size: 1.45rem; }
   .quiet { color: var(--muted); }
   section .quiet { line-height: 2.75rem; }
-  .unreviewed { margin-left: 0.6rem; }
   .buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1.25rem 0 0.75rem; }
   summary { line-height: 2.75rem; cursor: pointer; }
   ul { max-width: 40rem; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }

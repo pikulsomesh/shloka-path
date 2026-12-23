@@ -92,7 +92,7 @@ test('leaving a page that is still being fetched leaves no message behind', asyn
     await route.continue()
   })
   await page.goto('./#/today')
-  await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
   await page.evaluate(() => { location.hash = '#/library' })
   await page.evaluate(() => { location.hash = '#/settings' })
   await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()

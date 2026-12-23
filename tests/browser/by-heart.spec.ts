@@ -1,4 +1,8 @@
 import { expect, test, type Page } from '@playwright/test'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 const press = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
 const verse = (page: Page) => page.getByTestId('by-heart')

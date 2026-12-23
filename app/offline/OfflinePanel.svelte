@@ -3,13 +3,14 @@
   import { everythingSaved } from '../lib/offline'
   import { removeClips, removeSome, removeStaleClips, savedClips, saveClips, type Clip, type SaveResult } from './audio'
   import { dataKept, keepData, type Kept } from './storage'
+  import { books } from '../books/list'
   import { t } from '../lib/labels'
   import { findText, texts } from '../lib/text'
   import type { ClipFiles } from '../player/clips'
 
   // A glob, unlike an import, allows for the file not being there yet.
   const load = Object.values(import.meta.glob<ClipFiles>('../../content/audio/clips.json', { import: 'default', query: '?files' }))[0]
-  /** The clips of each text, in the order of the shelf. Missing until the list is here. */
+  /** The clips of each text and long book, in the order of the shelf. Missing until the list is here. */
   let works = $state.raw<{ id: string; title: string; clips: Clip[] }[]>()
   const clips = $derived(works?.flatMap((work) => work.clips) ?? [])
 
@@ -63,10 +64,11 @@
   async function list() {
     try {
       const files = (await load?.()) ?? {}
-      const order = texts.map(({ id }) => id)
+      const order = [...texts.map(({ id }) => id), ...books.map(({ id }) => id)]
+      const titleOf = (id: string) => findText(id)?.title ?? books.find((book) => book.id === id && !book.division)?.title ?? id
       works = Object.entries(files)
         .toSorted(([a], [b]) => order.indexOf(a) - order.indexOf(b))
-        .map(([id, own]) => ({ id, title: findText(id)?.title ?? id, clips: own.map(([clip, bytes, sha256]) => ({ id: clip, src: `audio/${clip}.mp3`, bytes, sha256 })) }))
+        .map(([id, own]) => ({ id, title: titleOf(id), clips: own.map(([clip, bytes, sha256]) => ({ id: clip, src: `audio/${clip}.mp3`, bytes, sha256 })) }))
       await count()
     } catch {
       message = t('The list of audio could not be loaded. Check your connection and open this page again.')

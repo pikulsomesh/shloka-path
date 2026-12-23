@@ -23,7 +23,7 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 }
 
 /** The fonts that are saved only when their script is chosen. */
-const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
+const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-gujarati|jagannatha|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
 const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
 /** The long books, saved a part at a time when the reader opens a chapter or asks for the whole book. */
@@ -306,7 +306,7 @@ test('all the chanting can be saved, and then plays without a connection', async
   test.setTimeout(90_000)
   await page.goto('./')
   await saved(page)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/sound')
   await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
   await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
   await context.setOffline(true)
@@ -318,7 +318,7 @@ test('all the chanting can be saved, and then plays without a connection', async
 
 test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
   page.on('dialog', (dialog) => dialog.accept())
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/sound')
   await page.getByText('Choose by book').click()
   const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
   await book.getByRole('button', { name: /^Save/ }).click()
@@ -332,7 +332,7 @@ test('the chanting of one book can be saved and removed by itself', async ({ pag
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
   test.slow()
   const kept = () =>
-    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
+    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]).filter((name) => name?.endsWith('.woff2'))) // The meanings in that language are kept there too.
   const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
   const shown = async () => {
     await page.goto(`${site.url}#/read/vsn-names-1`)
@@ -344,7 +344,7 @@ test('the font of a chosen script is kept for offline use and through updates, a
   await saved(page)
   expect(fetched()).toEqual([])
   await page.goto(`${site.url}#/settings`)
-  await page.getByLabel('Script', { exact: true }).selectOption({ label: 'Telugu · తెలుగు' })
+  await page.getByLabel('Letters of the verses').selectOption({ label: 'తెలుగు · Telugu' })
   await expect.poll(kept).toEqual([expect.stringContaining('tiro-telugu')])
   expect(fetched()).toHaveLength(1)
 

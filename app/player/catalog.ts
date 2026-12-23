@@ -21,7 +21,6 @@ export interface PlayerVerse {
   quarter?: number
   metre?: string
   lines: { printed: string; easy: string }[]
-  audioReview: string
   /** Where it can be read, for a verse that Listen does not have. */
   page?: string
 }
@@ -93,7 +92,7 @@ function toneTimes(printed: string): number[] {
 }
 
 /** A line that can be heard. Its times are looked up when they are needed, because they come later than the clips. */
-const sung = (clip: Clip, find?: FindTimes): PlayerLine => ({
+export const sung = (clip: Clip, find?: FindTimes): PlayerLine => ({
   line: clip.line,
   source: { kind: 'clip', clip },
   get words() { return find?.(clip.id)?.words },
