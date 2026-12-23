@@ -1,3 +1,4 @@
+<div class="prose">
 <h1>Credits</h1>
 <p>Inspired by Vāgbodhinī. Voice by Vāgdhenu. Both by Prof. Prathosh A P, Indian Institute of Science, Bengaluru.</p>
 <p>No audio has been published yet. When it is, it will be made with Vāgdhenu.</p>
@@ -216,3 +217,4 @@
   address is kept by the sign-in service and is not copied into your progress. Deleting your account, in the panel that opens from the top of the page, removes
   all of it.
 </p>
+</div>

@@ -93,11 +93,11 @@
   }
   .flower { position: absolute; z-index: -1; top: -5rem; right: -5rem; width: 17rem; color: var(--action); opacity: 0.16; }
   .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
-  h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
-  p { max-width: 30rem; margin: 0 0 1.1rem; }
+  h2 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+  p { margin: 0 0 1.1rem; }
   section :global(.filled) { margin-right: 1.25rem; }
   .new { margin: 0 0 0.35rem; font-weight: 600; }
-  .account { max-width: 30rem; margin: 0.5rem 0 0; }
+  .account { margin: 0.5rem 0 0; }
   .account button { padding: 0; border: 0; background: none; color: var(--ink); line-height: inherit; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
   .more { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
 </style>

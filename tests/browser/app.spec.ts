@@ -300,3 +300,19 @@ for (const narrow of [false, true]) {
     expect(await page.evaluate(() => [...(globalThis as unknown as { moved: Set<string> }).moved])).toEqual([])
   })
 }
+
+test('short notes do not break beside empty room', async ({ page }) => {
+  test.skip(page.viewportSize()!.width < 1200, 'A narrow screen has no empty room.')
+  await page.goto('./')
+  await expect(page.getByRole('button', { name: 'Sign in or sign up' })).toBeVisible()
+  const rows = (selector: string) =>
+    page.locator(selector).evaluateAll((all) =>
+      all.map((each) => Math.round(each.getBoundingClientRect().height / parseFloat(getComputedStyle(each).lineHeight))),
+    )
+  expect(await rows('section[aria-label="Start here"] :is(p, .account)')).toEqual([1, 1, 1, 1])
+  // Text to read at length keeps short lines.
+  await page.goto('./#/credits')
+  await expect(page.getByRole('heading', { level: 1, name: 'Credits' })).toBeVisible()
+  const widest = await page.locator('main p').evaluateAll((all) => Math.max(...all.map((each) => each.getBoundingClientRect().width)))
+  expect(widest).toBeLessThanOrEqual(640)
+})

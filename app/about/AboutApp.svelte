@@ -2,6 +2,7 @@
   let {}: { rest: string[] } = $props()
 </script>
 
+<div class="prose">
 <h1>About Shloka Path</h1>
 <p>
   Shloka Path helps you read, hear and learn sacred verses. It began with the Viṣṇu Sahasranāma, which many people recite on
@@ -26,3 +27,4 @@
   stays on your device, unless you sign in to use it on several devices.
 </p>
 <p>If something looks wrong, tap the word and choose “Report a mistake”.</p>
+</div>

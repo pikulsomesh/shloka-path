@@ -15,6 +15,7 @@
   const word = $derived<Word | undefined>(verse?.lines.flatMap((line) => line.words).find((item) => item.name === name?.n))
 </script>
 
+<div class="prose">
 {#if name && verse && word}
   <h1 lang="sa" data-script={settings.script}>{show(word.form)}</h1>
   {#if textId !== 'vsn'}<p class="place">{text?.title}</p>{/if}
@@ -28,6 +29,7 @@
   <h1>Name not found</h1>
   <p>The names are numbered from 1 to {names.length || 1000}. <a class="go" href="#/read/text/{text?.id ?? 'vsn'}">Go to the text</a></p>
 {/if}
+</div>
 
 <style>
   h1 { margin: 0; min-width: 0; overflow-wrap: anywhere; font-family: var(--script); }

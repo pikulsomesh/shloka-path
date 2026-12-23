@@ -32,6 +32,7 @@
 
 <svelte:window onhashchange={() => show(rest[0])} />
 
+<div class="prose">
 <h1>Help</h1>
 <nav aria-label="On this page">
   <ul>
@@ -63,6 +64,7 @@
     {/if}
   </section>
 {/each}
+</div>
 
 <style>
   nav ul { max-width: 40rem; margin: 0.5rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
