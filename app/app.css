@@ -1,3 +1,6 @@
+/* Only the letters of the app's name. app/fonts/cinzel/README.md says how it is made. */
+@font-face { font-family: 'Cinzel Name'; font-weight: 700; src: url('./fonts/cinzel/cinzel-name-700.woff2?inline') format('woff2'); }
+
 /*
  * Every colour of the app is here, by day and by night. Accent is for links and choices, action for the filled button,
  * panel for the opening panel, and mark only for the reading marks, so that nothing else looks like one.
@@ -22,6 +25,7 @@
   --edge: 1rem;
   --page: 60rem; /* the widest a page gets */
   --verse: 'Gentium Plus', 'Gentium', 'Charis SIL', Georgia, serif;
+  --name: 'Cinzel Name', 'Trajan Pro', 'Gentium Plus', Georgia, serif; /* the name of the app, in English */
   --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Serif Devanagari', serif;
   --script: var(--verse); /* the typeface of the chosen script */
   --scale: 1;
@@ -183,7 +187,7 @@ a.back::before, .back > a::before { transform: rotate(-135deg); }
  * that the device has: fetching the app's typefaces now would hold up the app itself, by 1.4 seconds on a slow phone.
  */
 .arriving { --verse: Georgia, 'Noto Serif', serif; --deva: serif; max-width: var(--page); margin: 0 auto; padding: max(0.5rem, var(--above)) 1.25rem; }
-.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--verse); }
+.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--name); letter-spacing: 0.02em; }
 .arriving .today { margin: 1.25rem 0 1rem; font: 700 clamp(2rem, 1.6rem + 1.8vw, 2.75rem)/1.2 var(--verse); letter-spacing: -0.01em; }
 .arriving section { min-height: 15rem; padding: 1.5rem; border-radius: 1.5rem; background: linear-gradient(150deg, var(--panel), var(--panel-end)); }
 .arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }

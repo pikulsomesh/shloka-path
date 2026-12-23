@@ -199,7 +199,7 @@
   <a class="within" href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> by Don Cross (MIT).
 </p>
 <p>
-  Typefaces: Gentium Plus by SIL International; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro
+  Typefaces: Gentium Plus by SIL International; Cinzel by Natanael Gama, for the name of the app; Tiro Devanagari Sanskrit, Bangla, Kannada, Tamil and Telugu by Tiro
   Typeworks; Noto Serif Gujarati by the Noto Project; Odia OT Jagannatha by Sujata Patel; and Gayathri by Swathanthra Malayalam Computing. All are under
   the SIL Open Font License.
 </p>
