@@ -11,8 +11,17 @@ test('the published site loads, is this version, and works offline', async ({ pa
     else await expect(shown).toBeVisible({ timeout: 5000 })
   }).toPass({ timeout: 150_000, intervals: [5000] })
 
-  await page.goto('./')
-  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 30_000 })
+  // For 10 minutes after a release, GitHub's servers may still hand out files of the one before. The app never saves a
+  // mixture, and tries again at the next visit. So this visits again until those 10 minutes are over.
+  await expect(async () => {
+    await page.goto('about:blank')
+    await page.goto('./')
+    const offline = page.locator('[data-offline]')
+    await expect(offline).toHaveAttribute('data-offline', /ready|failed/, { timeout: 60_000 })
+    const state = await offline.getAttribute('data-offline')
+    if (state !== 'ready') console.log(`${info.project.name}: offline is "${state}" at ${new Date().toISOString()}`)
+    expect(state).toBe('ready')
+  }).toPass({ timeout: 720_000, intervals: [30_000] })
   await page.screenshot({ path: `screenshots/${info.project.name}-today.png`, fullPage: true })
 
   await context.setOffline(true)
