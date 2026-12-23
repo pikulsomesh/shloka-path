@@ -2,9 +2,9 @@
   import { languages, type Language } from '../meanings/languages'
   import { settings } from './settings.svelte'
 
-  /** The name of the app as it sounds, in the letters of each language. English has classic Roman capitals. */
+  /** The name of the app as it sounds, in the letters of each language. English has the Roman spelling with its mark, in classic capitals. */
   const names: Record<Language, string> = {
-    en: 'Shloka Path',
+    en: 'Śloka Path',
     hi: 'श्लोक पथ',
     or: 'ଶ୍ଳୋକ ପଥ',
     bn: 'শ্লোক পথ',

@@ -153,9 +153,9 @@ for (const signedIn of [false, true]) test(`the name of the app follows the lang
   if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
   await page.goto('./#/credits')
   const name = page.getByRole('banner').locator('.site-name')
-  await expect(name).toHaveText('Shloka Path')
-  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Shloka Path').then((all) => all.length))).toBe(1)
-  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Shloka Path']] as const) {
+  await expect(name).toHaveText('Śloka Path')
+  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Śloka Path').then((all) => all.length))).toBe(1)
+  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Śloka Path']] as const) {
     await page.setViewportSize({ width: 412, height: 800 })
     await pick(page, page.getByRole('banner'), { language })
     await expect(name).toHaveText(own)
