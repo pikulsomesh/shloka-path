@@ -169,7 +169,7 @@ for (const [language, name, universe] of [['hi', 'Hindi', 'यह सारा �
       await shareText.click()
       expect((await given(page)).at(-1)!.text).toContain(`viśvam: ${universe}`)
     }).toPass()
-    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Shloka Path`)
+    expect((await given(page)).at(-1)!.text).toContain(`${name} translation by Śloka Path`)
   })
 }
 
