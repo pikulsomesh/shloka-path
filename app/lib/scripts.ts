@@ -2,15 +2,18 @@
 import { plainNasal, settleTones } from './tones.ts'
 import { isConsonant, isVowel, toDevanagari, toRoman, toSounds } from './sanskrit.ts'
 
-/** `lang` tells browsers and screen readers that this is Sanskrit in that script. */
+/**
+ * In the order of the languages in app/meanings/languages.ts, because the two lists stand one above the other.
+ * `lang` tells browsers and screen readers that this is Sanskrit in that script.
+ */
 export const scripts = {
   roman: { name: 'Roman', own: '', lang: 'sa-Latn' },
   devanagari: { name: 'Devanagari', own: 'देवनागरी', lang: 'sa' },
+  odia: { name: 'Odia', own: 'ଓଡ଼ିଆ', lang: 'sa-Orya' },
   bengali: { name: 'Bengali', own: 'বাংলা', lang: 'sa-Beng' },
   gujarati: { name: 'Gujarati', own: 'ગુજરાતી', lang: 'sa-Gujr' },
   kannada: { name: 'Kannada', own: 'ಕನ್ನಡ', lang: 'sa-Knda' },
   malayalam: { name: 'Malayalam', own: 'മലയാളം', lang: 'sa-Mlym' },
-  odia: { name: 'Odia', own: 'ଓଡ଼ିଆ', lang: 'sa-Orya' },
   tamil: { name: 'Tamil', own: 'தமிழ்', lang: 'sa-Taml' },
   telugu: { name: 'Telugu', own: 'తెలుగు', lang: 'sa-Telu' },
 } as const
