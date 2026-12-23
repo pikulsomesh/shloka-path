@@ -303,12 +303,12 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
 })
 
 test('all the chanting can be saved, and then plays without a connection', async ({ page, context }) => {
-  test.setTimeout(90_000)
+  test.setTimeout(210_000) // There are more than 8,000 clips to save, which takes about 30 seconds on a machine that does nothing else.
   await page.goto('./')
   await saved(page)
   await page.goto('./#/settings/sound')
   await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
-  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 180_000 })
   await context.setOffline(true)
   await page.goto('./#/listen/vsn-names-50')
   await page.reload()

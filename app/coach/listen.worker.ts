@@ -1,6 +1,7 @@
 // Adapted from Vākya, copyright (c) 2026 CharanNampally, MIT licence. Full text in LICENSE-vakya.txt.
 import * as ort from 'onnxruntime-web/wasm'
 import { DownloadError, freeNow, getFile, isWasm, openCache, type Bytes } from '../lib/model-download.ts'
+import { LISTENING } from './messages.ts'
 import { CACHE_PREFIX, cacheName, type ModelFile, type ModelFiles } from './model-files.ts'
 import type { ModelOutput } from './types.ts'
 
@@ -19,11 +20,6 @@ const CLASSES = 257
 // Only used to show progress, so it does not have to be exact.
 const RUNTIME_SIZE = 15_000_000
 
-const DOWNLOAD_FAILED = 'The listening model could not be downloaded. Check your connection and try again.'
-const DAMAGED = 'The listening model arrived damaged, so it was not kept. Please try again.'
-const CANNOT_START = 'The listening model could not start. This device may be short of memory. Close other tabs and try again.'
-const CANNOT_LISTEN = 'The listening model could not work through this recording. Please try again.'
-
 /** An error whose message can be shown to the learner as it is. */
 class PlainError extends Error {}
 
@@ -40,8 +36,8 @@ self.onmessage = ({ data }: MessageEvent<ToWorker & { id: number }>) => {
       if (data.type === 'load') await load(data.id, data)
       else await listen(data.id, data.pcm)
     } catch (error) {
-      const fallback = data.type === 'load' ? CANNOT_START : CANNOT_LISTEN
-      const message = error instanceof PlainError ? error.message : error instanceof DownloadError ? (error.damaged ? DAMAGED : DOWNLOAD_FAILED) : fallback
+      const fallback = data.type === 'load' ? LISTENING.start : LISTENING.listen
+      const message = error instanceof PlainError ? error.message : error instanceof DownloadError ? (error.damaged ? LISTENING.damaged : LISTENING.connection) : fallback
       const cause = error instanceof PlainError || error instanceof DownloadError ? error.cause : error
       send({ id: data.id, type: 'failed', message, detail: String(cause ?? '') })
     }

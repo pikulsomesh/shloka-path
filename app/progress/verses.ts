@@ -1,5 +1,5 @@
 import type { Line, Verse } from '../../content/types'
-import { findVerse, texts, verseTitle } from '../lib/text'
+import { findText, findVerse, texts, verseTitle } from '../lib/text'
 import { inText } from '../lib/titles'
 import { isKnown, type SavedEvent, type WordKey } from './format'
 import { levels, nextLesson, verseOf, versesDone, wordsOf, type Lesson, type Level, type StepsDone } from './path'
@@ -55,6 +55,9 @@ const byId = new Map(inOrder.map((verse) => [verse.id, verse]))
 export const lessonFor = (id: string | undefined): Verse | undefined => (id ? byId.get(id) : undefined)
 export const levelOf = (verse: Verse): TitledLevel | undefined => path.find((level) => level.verses.includes(verse))
 export const verseAfter = (verse: Verse): Verse | undefined => inOrder[inOrder.indexOf(verse) + 1]
+
+/** Whether the app can listen to somebody chanting this verse. It only knows Sanskrit. */
+export const canCheck = (verse: Verse): boolean => findText(levelOf(verse)?.textId)?.language === 'sa'
 
 export const levelsOf = (textId: string): TitledLevel[] => path.filter((level) => level.textId === textId)
 
