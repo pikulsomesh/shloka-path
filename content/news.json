@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "check-my-chanting",
+      "date": "2026-12-23",
+      "notes": [
+        { "title": "Check my chanting", "about": "In Practise, chant a line and see which syllables to fix, hear them again and try once more. It needs one download of about 200 MB, and your voice stays on your device.", "href": "#/practise/vsn-names-1/check" }
+      ]
+    },
+    {
       "id": "ramayana-meanings",
       "date": "2026-12-23",
       "notes": [

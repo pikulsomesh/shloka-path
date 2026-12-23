@@ -190,8 +190,10 @@
   on AI4Bharat IndicF5 and Vocos, both MIT, and runs with ONNX Runtime Web by Microsoft, also MIT.
 </p>
 <p>
-  Speech checking is still a private trial. It uses Su-śrotā (Prof. Prathosh A P) in a browser version by gnumanth, ONNX
-  Runtime Web by Microsoft (MIT), and code adapted from Vākya by Charan Nampally (MIT).
+  “Check my chanting” listens with <a class="within" href="https://huggingface.co/prathoshap/sushrota-sanskrit-asr">Su-śrotā</a> by Prof. Prathosh A P, built on
+  <a class="within" href="https://github.com/AI4Bharat/IndicConformerASR">AI4Bharat IndicConformer</a> (MIT). The
+  <a class="within" href="https://huggingface.co/gnumanth/sushrota-sanskrit-asr-onnx">browser version</a> is by gnumanth (Apache 2.0) and downloads from Hugging Face when
+  you ask for it. It runs with ONNX Runtime Web by Microsoft (MIT) and code adapted from Vākya by Charan Nampally (MIT).
 </p>
 <p>
   The list of cities is shortened from <a class="within" href="https://www.geonames.org/">GeoNames</a>, under

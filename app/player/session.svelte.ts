@@ -117,9 +117,9 @@ class Session {
   }
 
   /** Plays verses that are in none of the texts here, such as a chapter of a long book, from one of them to the last. */
-  playHere(verses: PlayerItem[], from: number): void {
+  playHere(verses: PlayerItem[], from: number, speed = this.preferences.speed): void {
     this.owner = 'lesson'
-    this.player.configure({ ...plain, speed: this.preferences.speed })
+    this.player.configure({ ...plain, speed })
     this.player.accompany(undefined)
     this.player.readMeanings(undefined)
     this.player.start(verses, from)

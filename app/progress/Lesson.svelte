@@ -1,6 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import Recall from '../by-heart/Recall.svelte'
+  import CheckLink from '../chant-check/CheckLink.svelte'
   import type { Verse } from '../../content/types'
   import { sharedPlayer } from '../player/player.svelte'
   import { recordedVerse } from '../player/source'
@@ -10,7 +11,7 @@
   import { progress } from './progress.svelte'
   import Rate from './Rate.svelte'
   import VerseText from './VerseText.svelte'
-  import { levelOf, titleOf, verseAfter } from './verses'
+  import { canCheck, levelOf, titleOf, verseAfter } from './verses'
   import { t } from '../lib/labels'
 
   let { verse }: { verse: Verse } = $props()
@@ -99,8 +100,10 @@
   <VerseText {verse} view="whole" />
   <p>You have finished this verse. Open any step above to practise it again.</p>
   {#if next}<p><a class="progress-button main" href="#/practise/{next.id}">Next: {titleOf(next)}</a></p>{/if}
+  {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
 {:else if step === 'memory'}
   <Recall {verse} whole={finished?.has('memory')} save={rate} />
+  {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
 {:else}
   <div class="work">
     <p class="advice">{step === 'hear' ? hearing : t(advice[step])}</p>
@@ -110,7 +113,9 @@
         {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
         <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
         {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+        {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
       {:else}
+        {#if canCheck(verse)}<CheckLink verse={verse.id} main />{/if}
         {#key step}<Rate {words} save={rate} />{/key}
       {/if}
     </div>
