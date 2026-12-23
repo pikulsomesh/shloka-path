@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { addMeanings } from '../../tools/books/add-meanings'
 import { BREAK_CORRECTIONS } from '../../tools/books/break-corrections'
@@ -56,6 +56,23 @@ test('every verse of the Sundara Kāṇḍa has a meaning, and the breaks fit th
   expect(verses).toHaveLength(2865)
   expect(verses.filter((one) => !one.meaning).map((one) => one.number)).toEqual([])
   expect(verses.filter((one) => one.breaks).length).toBeGreaterThan(1500)
+})
+
+test('every numbered verse of the other six books has a meaning', () => {
+  const counts = { 1: 2271, 2: 4303, 3: 2469, 4: 2462, 6: 5789, 7: 3460 }
+  for (const [division, count] of Object.entries(counts)) {
+    const folder = `content/books/ramayana/${division}`
+    const verses = readdirSync(folder).flatMap((file) => readChapter(readFileSync(`${folder}/${file}`, 'utf8'))).filter((one) => one.number)
+    expect(verses, division).toHaveLength(count)
+    expect(verses.filter((one) => !one.meaning), division).toEqual([])
+  }
+})
+
+test('chapter 16 of the Araṇya Kāṇḍa is the one on winter, not chapter 14 again', () => {
+  const lines = readChapter(readFileSync('content/books/ramayana/3/16.txt', 'utf8')).flatMap((one) => one.lines)
+  expect(lines[1]).toContain('hemanta')
+  const other = new Set(readChapter(readFileSync('content/books/ramayana/3/14.txt', 'utf8')).flatMap((one) => one.lines))
+  expect(lines.filter((line) => other.has(line))).toEqual([])
 })
 
 test('the corrected spelling stands in the stored text, and the printed one is gone', () => {
