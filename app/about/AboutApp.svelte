@@ -3,9 +3,9 @@
 </script>
 
 <div class="prose">
-<h1>About Shloka Path</h1>
+<h1>About Śloka Path</h1>
 <p>
-  Shloka Path helps you read, hear and learn sacred verses. It began with the Viṣṇu Sahasranāma, which many people recite on
+  Śloka Path helps you read, hear and learn sacred verses. It began with the Viṣṇu Sahasranāma, which many people recite on
   Ekadashi, and now holds a whole library.
 </p>
 <p>

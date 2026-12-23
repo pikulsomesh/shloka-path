@@ -50,7 +50,7 @@
     <div class="body" bind:offsetHeight={wish}>
       <LanguageLetters language={settings.meanings} script={settings.script} onlanguage={chooseLanguage} onscript={chooseScript} {letters} follows={settings.languageFrom === 'script'} />
       {#if settings.meanings !== 'en' && !hasLabels(settings.meanings)}<p>The meanings are in this language. Menus and buttons are in English.</p>{/if}
-      <p class="share"><ShareLink label="Share the app" name="Shloka Path" hash="#/today" plain /></p>
+      <p class="share"><ShareLink label="Share the app" name="Śloka Path" hash="#/today" plain /></p>
       <button type="button" class="filled" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Done</button>
     </div>
   </dialog>

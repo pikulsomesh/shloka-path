@@ -18,7 +18,7 @@ test('opens, moves between pages and has no errors', async ({ page }) => {
   await expect(page.getByText('Voice by Vāgdhenu')).toBeVisible()
   await page.goBack()
   await foot.getByRole('link', { name: 'About', exact: true }).click()
-  await expect(page.getByRole('heading', { name: 'About Shloka Path' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'About Śloka Path' })).toBeVisible()
   await page.goBack()
   await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
   expect(problems).toEqual([])
@@ -151,9 +151,9 @@ for (const signedIn of [false, true]) test(`the name of the app follows the lang
   if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
   await page.goto('./#/credits')
   const name = page.getByRole('banner').locator('.site-name')
-  await expect(name).toHaveText('Shloka Path')
-  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Shloka Path').then((all) => all.length))).toBe(1)
-  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Shloka Path']] as const) {
+  await expect(name).toHaveText('Śloka Path')
+  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Śloka Path').then((all) => all.length))).toBe(1)
+  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Śloka Path']] as const) {
     await page.setViewportSize({ width: 412, height: 800 })
     await pick(page, page.getByRole('banner'), { language })
     await expect(name).toHaveText(own)
@@ -192,10 +192,11 @@ test('Settings has four short parts, each at its own address', async ({ page }) 
   await expect(page.getByRole('group', { name: /Reading marks/ })).toBeVisible()
 })
 
-test('the first key press offers to skip the menu', async ({ page }) => {
+test('the first key press offers to skip the menu', async ({ page, browserName }) => {
   await page.goto('./#/credits')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await page.keyboard.press('Tab')
+  // Safari on a Mac stops at buttons and links only with Option, unless its settings say otherwise.
+  await page.keyboard.press(browserName === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab')
   await expect(page.getByRole('button', { name: 'Skip to the page' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()

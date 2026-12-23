@@ -78,7 +78,7 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share, reade
     document.fonts.load(`40px ${look.script}`, sanskrit),
     document.fonts.load(`40px ${look.meaning}`, meanings),
     document.fonts.load(`40px ${look.roman}`, share.title),
-    document.fonts.load(`700 40px ${look.roman}`, 'Shloka Path'),
+    document.fonts.load(`700 40px ${look.roman}`, 'Śloka Path'),
   ])
 
   const context = canvas.getContext('2d')!
@@ -136,7 +136,7 @@ export async function drawPicture(canvas: HTMLCanvasElement, share: Share, reade
   if (share.by) add(share.by, small)
   add(`Licence: ${share.licence}`, small)
   y += 12
-  add('Shloka Path', { size: 34, leading: 1.4, colour: look.accent, family: look.roman, weight: 700 })
+  add('Śloka Path', { size: 34, leading: 1.4, colour: look.accent, family: look.roman, weight: 700 })
   add(share.link.replace('https://', '').split('?')[0]!, small)
   y += EDGE - 24
 

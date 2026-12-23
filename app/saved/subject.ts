@@ -82,7 +82,7 @@ export interface Share {
 
 const SASTRY = 'R. A. Sastry, 1927'
 const OPEN_DATA = 'the Śrī Viṣṇu Sahasranāma library'
-const OURS = 'Shloka Path'
+const OURS = 'Śloka Path'
 const SHORTENED = `${OURS}, from ${SASTRY}`
 
 function nameBy({ meaningSource }: Name): string {

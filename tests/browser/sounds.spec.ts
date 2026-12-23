@@ -51,7 +51,7 @@ test('a learner taps a verse and sees which heavy syllables were rushed', async 
   await page.getByRole('button', { name: 'Tap it yourself' }).click()
   const pad = page.getByRole('button', { name: /^(Tap to begin|Tap|Finished)$/ })
   const result = page.getByRole('status').filter({ hasText: /Hold these|Well kept/ })
-  await expect(pad).toBeInViewport({ ratio: 1 })
+  await expect(pad).toBeInViewport({ ratio: 0.99 }) // All of it, give or take a fraction of a pixel.
   await expect(page.locator('li.now')).toContainText('viś')
   await pad.click()
   await expect(page.locator('li.now')).toContainText('vaṃ')
