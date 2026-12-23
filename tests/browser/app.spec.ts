@@ -148,6 +148,28 @@ test('the panel behind "Aa" shows all of its languages, however low the button s
   expect((await panel.boundingBox())!.width).toBeGreaterThan(280)
 })
 
+for (const signedIn of [false, true]) test(`the name of the app follows the language, and leaves room for the bar when signed ${signedIn ? 'in' : 'out'}`, async ({ page }) => {
+  await page.route(/assets\/firebase/, (route) => route.abort())
+  if (signedIn) await page.addInitScript(() => localStorage.setItem('shloka-path-sync', JSON.stringify({ uid: 'x', signedIn: true, joined: true })))
+  await page.goto('./#/credits')
+  const name = page.getByRole('banner').locator('.site-name')
+  await expect(name).toHaveText('Shloka Path')
+  expect(await page.evaluate(() => document.fonts.load("700 20px 'Cinzel Name'", 'Shloka Path').then((all) => all.length))).toBe(1)
+  for (const [language, own] of [['हिन्दी', 'श्लोक पथ'], ['ଓଡ଼ିଆ', 'ଶ୍ଳୋକ ପଥ'], ['বাংলা', 'শ্লোক পথ'], ['ગુજરાતી', 'શ્લોક પથ'], ['ಕನ್ನಡ', 'ಶ್ಲೋಕ ಪಥ'], ['മലയാളം', 'ശ്ലോക പഥം'], ['தமிழ்', 'சுலோகப் பாதை'], ['తెలుగు', 'శ్లోక పథం'], ['English', 'Shloka Path']] as const) {
+    await page.setViewportSize({ width: 412, height: 800 })
+    await pick(page, page.getByRole('banner'), { language })
+    await expect(name).toHaveText(own)
+    await page.evaluate(() => document.fonts.ready)
+    // The smallest phones may need a second row for somebody who is signed in.
+    for (const width of [...(signedIn ? [] : [320]), 360, 393, 412, 768, 1280]) {
+      await page.setViewportSize({ width, height: 800 })
+      const [text, button] = [(await name.boundingBox())!, (await page.locator('header .aa').boundingBox())!]
+      expect(Math.abs(text.y + text.height / 2 - button.y - button.height / 2), `${language} at ${width}`).toBeLessThan(6)
+      expect(text.x + text.width, `${language} at ${width}`).toBeLessThanOrEqual(button.x)
+    }
+  }
+})
+
 test('a list box keeps its arrow away from the edge, in both colours', async ({ page }) => {
   await page.goto('./#/settings')
   const box = page.getByRole('main').getByLabel('Language')

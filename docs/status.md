@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-22 (UTC), with pull request 40. After every publish the [live test](https://github.com/pikulsomesh/shloka-path/actions/workflows/live-test.yml) opens the real site by itself.
+Updated 2026-12-23 (UTC), with the release after pull request 41. After every publish the [live test](https://github.com/pikulsomesh/shloka-path/actions/workflows/live-test.yml) opens the real site by itself.
 
 ## Live
 
@@ -17,6 +17,7 @@ Updated 2026-12-22 (UTC), with pull request 40. After every publish the [live te
 - **Since the fourth release:** long books, such as the Rāmāyaṇa and the Padma Purāṇa, and downloads as PDF or e-book.
 - **Since the fifth release:** a Library page for all books, 85 more hymns, eleven lists of 108 names, the whole Gītā in eight languages, English meanings for the whole Bhāgavatam and all thirteen books of the Odia Bhāgabata.
 - **Since pull request 40:** a top bar of drawings, one Aa button for language and letters, short Settings, links that carry a language, and new Odia letters, and the recordings of the whole Gītā, the Devī Māhātmya and most hymns.
+- **Since the release after pull request 41:** English meanings for all seven books of the Rāmāyaṇa. Doubtful verses are listed in [ramayana-doubts.md](ramayana-doubts.md). The app's name in the top bar follows the language.
 - **Sync (M6):** optional, with a Google sign-in. Not yet confirmed with a real Google account.
 
 ## Next

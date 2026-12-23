@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "id": "ramayana-meanings",
+      "date": "2026-12-23",
+      "notes": [
+        { "title": "Meanings for the whole Rāmāyaṇa", "about": "Every verse of all seven books has a meaning in English.", "href": "#/book/ramayana" },
+        { "title": "The name in your language", "about": "The name at the top is now written in the letters of the language you choose.", "href": "#/settings" }
+      ]
+    },
+    {
       "id": "easier-bar",
       "date": "2026-12-22",
       "notes": [
