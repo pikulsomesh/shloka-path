@@ -4,33 +4,42 @@ The text is from Sanskrit Wikisource. Its typing mistakes were found on 22 Decem
 
 The corrected lines are in `content/sources/bhagavata/corrections.tsv`, with the printed form beside the corrected one.
 
-The notes below were written while the meanings were drafted. They name words that may be mistyped, places where the meaning follows another reading than the printed one, and verses whose sense is not certain. Where the line has been corrected since, the verse is marked "corrected". What a note says about other editions or commentators is from memory and has not been looked up.
+The notes below were written while the meanings were drafted. They name words that may be mistyped, places where the meaning follows another reading than the printed one, and verses whose sense is not certain. Where the line has been corrected since, the verse is marked "corrected". What a note says about other editions or commentators is from memory and has not been looked up. All chapters were then read a second time, by AI, and the notes were brought up to date.
 
 ## Book 1
 
 - **1.1.1**: yatra trisargo’mṛṣā: also read as mṛṣā, "in whom the threefold creation is false".
 - **1.1.13** (corrected): śuṣrūṣamāṇānāṃ: a typing mistake for śuśrūṣamāṇānāṃ.
 - **1.2.15** (corrected): yad adanudhyāsinā: a typing mistake for yadanudhyāsinā.
+- **1.2.18**: bhāgavata+sevayā: also possible, "by constant service of the devotees of the Lord".
 - **1.2.23**: hariviriñcihareti: hara without its ending before iti.
+- **1.3.13**: vartma dhīrāṇām: also possible, "he showed the path of the wise, which people of every stage of life honour".
 - **1.3.24**: nāmnāṃ janasutaḥ: probably nāmnāñjanasutaḥ, that is nāmnā añjana+sutaḥ. Other texts have ajanasutaḥ, son of Ajana.
 - **1.3.38** (corrected): yo’māyaya: a typing mistake for yo’māyayā.
 - **1.4.30** (corrected): asampampanna: a typing mistake for asampanna.
 - **1.5.10**: niramantyuśikkṣayāḥ: read as uśik+kṣayāḥ, "whose home is lovely".
 - **1.5.33**: "na punāti cikitsitam" is taken as a question, as the next verse calls for.
 - **1.6.5** (corrected): akāraṣam: an unusual form for akārṣam.
+- **1.7.16**: tvākramya: the draft reads tvā ākramya, but tu ākramya is also possible.
+- **1.7.27**: vettha: strictly "you know", taken here as "know", since Arjuna has just said that he does not know.
 - **1.7.45** (corrected): patnyāḥ te: a typing mistake for patnyāste (patnī āste).
 - **1.7.46** (corrected): bhavadbhiḥ rgauravaṃ: a typing mistake for bhavadbhirgauravaṃ.
+- **1.8.1**: sakṛṣṇāḥ: with Kṛṣṇā, Draupadī, or with Kṛṣṇa.
 - **1.8.2** (corrected): pādābjaḥ ajaḥpūta: a typing mistake for pādābjarajaḥpūta.
+- **1.8.3**: kurupatiṃ sahānujam is taken of Yudhiṣṭhira, since Dhṛtarāṣṭra has no younger brothers with him. It could also be Dhṛtarāṣṭra with Vidura.
 - **1.8.24**: puruṣādadarśanād: taken as puruṣāda+darśanāt, the meeting with man-eating demons.
 - **1.8.35** (corrected): kariṣyam: a typing mistake for kariṣyan.
 - **1.8.46**: īśvarehā jñaiḥ: the text prints one compound apart.
 - **1.8.48**: hatāḥ: nominative in the text, though the sense is "I have killed".
 - **1.9.36** (corrected): yaḥ caścaraṇaratiḥ: a typing mistake for yaścaraṇaratiḥ.
+- **1.10.1**: pratyavaruddhabhojanaḥ: held back from pleasures, or having won back his enjoyments. akāraṣīt: an unusual form for akārṣīt.
 - **1.10.6** (corrected): avabhavan: a typing mistake for abhavan.
+- **1.10.10**: matsyasutā: taken as Satyavatī, since Uttarā, daughter of the Matsya king, is already named in verse 9.
 - **1.10.29**: caidyaḥ pramukhān: a typing mistake for caidyapramukhān.
 - **1.10.36**: the second line is hard: gaviṣṭho gāṃ gataḥ is taken of the sun in the sky that has gone into the water.
 - **1.11.27**: navarṣaiḥ: letters are missing in the source, read as prasūnavarṣaiḥ. ghanaḥ, "a cloud", seems lost before yathā.
 - **1.11.31**: letters are missing in the source: vilokya for kya, and sākam before vrataiḥ.
+- **1.11.38**: ātmasthaiḥ: also possible, as the mind that rests on the self does not take on the self's own qualities.
 - **1.12.31**: śukla iva: taken as śukle iva, in the bright fortnight.
 - **1.12.32**: labdhadhano dadhyau anyatra: other printings have nānyatra, he had no wealth apart from taxes and fines.
 - **1.13.29**: manasvinām iva satsamprahāraḥ: the case does not fit well, the comparison is taken as with praharṣam.
@@ -39,6 +48,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **1.15.16**: naptṛ: means only a grandson, taken as Bhūriśravas, the grandson of Bāhlika.
 - **1.15.30** (corrected): ya t tat: a typing mistake for yat tat.
 - **1.15.44**: dhyāyan āvarteta: taken as dhyāyan nāvarteta, one n is missing.
+- **1.15.48**: vidhūtakalmaṣā sthānaṃ: taken as vidhūtakalmaṣāḥ, they whose sins were shaken off. It can also be divided vidhūtakalmaṣa+āsthānam, the abode of those free of sin.
 - **1.16.5**: śūdra ko’sau: read as one word, śūdrako’sau.
 - **1.17.3**: vivatsāmāśruvadanāṃ: the long ā is odd, probably for vivatsāmaśruvadanāṃ.
 - **1.17.19**: vikalpavasanāḥ: the sense is not certain, taken as those who cover (deny) all difference.
@@ -81,13 +91,15 @@ The notes below were written while the meanings were drafted. They name words th
 ## Book 3
 
 - **3.1.1** (corrected): svagṛha ṛddhimat: written for svagṛham ṛddhimat.
+- **3.1.15**: parakṛtya āste may be parakṛtye āste, he is busy with the work of the enemy. The sense is the same.
 - **3.1.25** (corrected): bhāgavatprajānām: a typing mistake for bhagavatprajānām.
-- **3.1.27**: varatarpaṇena may mean by pleasing their husbands or by satisfying their wishes.
+- **3.1.27**: varatarpaṇena may mean by pleasing their husbands or by satisfying their wishes. bhāmaḥ is strictly a sister's husband, but Vasudeva is the brother of Pāṇḍu's wife Kuntī.
 - **3.1.36**: vijayānuvṛttyā may also mean by the unbroken run of victories.
 - **3.3.3**: savarṇena in the first line is difficult: it may mean her beauty equal to Śrī's, or her brother Rukmin, whose name has the same sounds as hers; the line is left undivided.
 - **3.3.11**: Bāṇa was defeated and spared in Book 10; the verse names him in the same list.
 - **3.4.8** (corrected): vāma ūrau avadhiśritya: a typing mistake for vāma ūrāv adhiśritya.
 - **3.5.36**: yad yad yad: one yad too many for the metre, probably yad yad bhavyāvarāvaram.
+- **3.5.40**: padaṃ padam is taken as the foot that is the source of the river, not as step by step.
 - **3.5.50**: matpramukhā: taken as those headed by mahat, the great principle. The form is unusual, and other copies may differ.
 - **3.7.35** (corrected): tustuṣyed: a typing mistake for tuṣyed.
 - **3.8.10**: āmīlitadṛṅ nyamīlayat: could also be read as amīlita-dṛk, with unclosed sight. The meaning gives both sides.
@@ -105,7 +117,9 @@ The notes below were written while the meanings were drafted. They name words th
 - **3.15.34**: The three enemies are desire, anger and greed, which the verse does not name.
 - **3.15.38**: vāyulolaḥ śubhra: for vāyulolacchubhra, lolat+śubhra.
 - **3.16.8** (corrected): vitāneḥ cyotad: for vitāne ścyotad.
+- **3.16.21**: punītaḥ is the dual verb "they two purify": the dust and the mark.
 - **3.17.22**: trastaḥ: a typing mistake for trastāḥ.
+- **3.18.27**: agāt can also mean that the hour has almost passed.
 - **3.19.6**: tatrāsmāsan: probably for tatra smāsan, tatra sma āsan.
 - **3.20.4**: line 1: the source has anvapṛcchan, a joined t before m.
 - **3.20.12**: line 2: bhagavataḥ belongs with the qualities or with the stirring, and the verse leaves this open.
@@ -116,12 +130,14 @@ The notes below were written while the meanings were drafted. They name words th
 - **3.23.1** (corrected): line 1: iṅkita is likely a typing mistake for iṅgita.
 - **3.24.14**: prabhāvaiḥ in the source, literally by their powers, and prasavaiḥ (by their offspring) may be meant.
 - **3.24.20** (corrected): line 1: āvāśvāsya seems to repeat a syllable. The words are likely tāv āśvāsya.
+- **3.24.26**: line 2: vivikta may also stand for vivikte, in a lonely place.
 - **3.24.30** (corrected): line 1: the source has kartumaṃ atīrṇo, a wrong separation of kartum avatīrṇo.
 - **3.25.30**: vijānīhi: "know", used here in the sense of "make known".
 - **3.25.32**: sattva eva: taken as sattve eva, the Lord as pure goodness. The sentence runs on into the next verse.
 - **3.25.38**: śāntarūpe: may also mean "in the peaceful world".
 - **3.26.54**: line 2: prāṇo’to in the source could also be prāṇaḥ ataḥ (the breath, and from it), or prāṇotaḥ as one word (joined with the breath).
 - **3.27.10**: line 1: the printed break dūrībhūtāni adarśanaḥ looks wrong. The sense asks for dūrī+bhūta+anya+darśanaḥ.
+- **3.28.37**: Another reading has caramam, “his last body”, for caramaḥ.
 - **3.29.18**: line 2: the printed break ari+asaṅgena is wrong. It should be ārya+saṅgena.
 - **3.29.26**: antarodaram is a rare expression. It is taken here as “even a small difference”
 - **3.29.32**: bhūyāt: probably a typing mistake for bhūyān, “greater”
@@ -130,6 +146,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **3.31.10**: line 1: saptamān is only the joined form of saptamāt.
 - **3.31.32** (corrected): yadyasadbhi: a typing mistake for yadyasadbhiḥ.
 - **3.31.36**: ṛkṣa usually means a bear. The sense asks for a stag (ṛśya).
+- **3.32.9**: bhūtādi can also be a name for the sense of “I”
 - **3.32.20**: line 1: the printed break patha+aryamṇaḥ looks wrong. It should be pathā aryamṇaḥ.
 - **3.33.9**: line 2: a+viklavayā (calm) is read. The letters could also be taken as viklavayā, “with a moved voice”
 
@@ -140,7 +157,6 @@ The notes below were written while the meanings were drafted. They name words th
 - **4.2.14**: aṭatu unmattavat: likely a typing mistake for aṭatyunmattavat (aṭati unmattavat).
 - **4.2.15**: pretasraṅ asthibhūṣaṇaḥ: likely for pretasraṅnrasthibhūṣaṇaḥ, "ornaments of human bones".
 - **4.3.8**: yadyarthitāmī: taken as yadi arthitā amī, "if you have the wish".
-- **4.5.4**: tvamagraṇī: likely a typing mistake for tvamagraṇīḥ.
 - **4.5.19**: bhagavān bhavaḥ: here and in the next verses the names of Śiva stand for Vīrabhadra, who is a part of him.
 - **4.6.4** (corrected): bhūyāt nanna prāyeṇa: a typing mistake for bhūyānna prāyeṇa.
 - **4.6.21**: karṇāntra: the name of an animal that cannot be identified with certainty.
@@ -165,28 +181,22 @@ The notes below were written while the meanings were drafted. They name words th
 - **4.17.33**: dravya, kriyā, kāraka, cetanā, ātman: taken in the common sense of elements, senses, their gods, mind and self (ego).
 - **4.18.22**: bila: "hole", taken as the mouths of the snakes.
 - **4.19.23**: The verse explains the word pākhaṇḍa (false ascetic) as pāpasya khaṇḍa, a sign of sin.
+- **4.20.2**: kṣamāpayata can also be kṣamāpayataḥ, "of him who is asking forgiveness", with amuṣya.
 - **4.20.15**: anyatamo is taken as "not attached to other things"; the commonly accepted sense is not certain.
 - **4.21.27**: bhuvaḥ can mean places or bodies. "Realms" is chosen here.
 - **4.21.30**: "The daughter's son of Death" is Vena, the father of Pṛthu.
-- **4.22.21**: The breaks given for line 1 are wrong: sadhryagvimṛśeṣu is sadhryak+vimṛśeṣu, "fully examined".
-- **4.22.37** (corrected): tasthūṣām is an unusual form of tasthuṣām.
-- **4.22.39**: The breaks given for line 2 are wrong at the end: gaṇāstamaraṇam is gaṇāḥ tam araṇam.
-- **4.22.40** (corrected): titīraṣanti is likely a typing mistake for titīrṣanti.
 - **4.22.44**: guhāśca: a likely typing mistake for gṛhāśca.
 - **4.22.47**: vinodapātram may also be divided as vinā udapātram, "except by offering a bowl of water".
-- **4.23.20** (corrected): cāraṣa: a likely typing mistake for cārṣa (ca ārṣa).
-- **4.23.31** (corrected): śruṇuyād: a likely typing mistake for śṛṇuyād.
+- **4.23.38**: kṛtamatimartyaṃ is likely a typing mistake for kṛtamatirmartyaḥ, "a mortal who has set his mind on it". As printed it could only be kṛtam atimartyam, "a deed more than human".
 - **4.24.28**: raṃhasaḥ: the sense is uncertain, taken as the swift course of the three qualities.
 - **4.24.33**: sarvasmā ātmane: short for sarvasmai ātmane.
 - **4.25.8**: chindati: a likely typing mistake for chindanti.
-- **4.25.21** (corrected): añcaśīrṣāhinā: a typing mistake for pañcaśīrṣāhinā, with the first letter missing.
-- **4.26.13**: The breaks given for line 2 are wrong: varārohām is one compound, vara+ārohām.
-- **4.26.19** (corrected): śkakṣṇayā: a typing mistake for ślakṣṇayā.
-- **4.26.21**: The breaks given for line 1 are wrong: tvakṛtapuṇyās is tu a+kṛta+puṇyāḥ.
 - **4.27.7** (corrected): duhitīr looks like a typing mistake for duhitṝr.
 - **4.28.1** (corrected): dindiṣṭakāriṇaḥ: a typing mistake, probably for diṣṭakāriṇaḥ.
+- **4.28.33**: kulācala is a common word for one of the chief mountain ranges, here probably the Malaya, not a name.
 - **4.28.40**: the sense of svapna ivāmarśasākṣiṇam is dense; taken as the self that witnesses the mind's states as in a dream.
 - **4.28.58**: śaktyadhīśaḥ: taken as one whose ruler is the power (the woman), in line with strīdhavam in 56.
+- **4.29.59**: the king's doubt, left unspoken: how can a deed that is gone still bear fruit in another body.
 - **4.29.77**: the first two lines are obscure and may be an added verse; the sense given is the most likely one.
 - **4.29.85**: striyā’’śramaḥ is not clear; taken as a man's life bound to a woman.
 - **4.30.3** (corrected): apayajñena and purañjanaṇam: typing mistakes, probably for japayajñena and purañjanam.
@@ -222,45 +232,26 @@ The notes below were written while the meanings were drafted. They name words th
 - **5.16.28**: ayutayojanasāhasrī: ten thousand times a thousand yojanas. This is larger than the summit in verse 7, and may be a measure of area.
 - **5.17.17**: avyaktāyanama iti: written together for avyaktāya nama iti.
 - **5.17.19**: kṣībeva: joined twice, for kṣība iva.
-- **5.18.15** (corrected): duhittṝṇāṃ: a typing mistake for duhitṝṇāṃ.
 - **5.18.23**: tvat is taken as "by you", an old form.
 - **5.19.25**: vanaukā iva: read as vanaukāḥ, the creatures of the forest, such as birds, that return to the snare.
 - **5.20.8**: chandaḥstutaḥ: taken as “who praises with Vedic hymns”, it can also be “who is praised by the hymns”
+- **5.20.35**: tāvatī bhūmiḥ kāñcany anyā: read as one land, it can also mean a land of that width and then another one of gold.
 - **5.21.8**: savyenācalaṃ dakṣiṇena karoti: the sense, his own motion against the turning of the whole sky, is brief and not certain.
-- **5.22.2**: gṛhāṇāṃ: a typing mistake for grahāṇāṃ.
-- **5.22.3** (corrected): thopajoṣam: a typing mistake for yathopajoṣam.
-- **5.22.4** (corrected): ukṣāvacaiḥ: a typing mistake for uccāvacaiḥ.
+- **5.22.2** (corrected): gṛhāṇāṃ: a typing mistake for grahāṇāṃ.
 - **5.22.5**: divā naktaṃ: the text does not say whose day and night, “of the ancestors” is added for the sense.
-- **5.23.1** (corrected): dhuva: a typing mistake for dhruva.
-- **5.23.4** (corrected): etajyotir: a typing mistake for etaj jyotir.
 - **5.24.2**: tadvyavadhānakṛd: taken of the grudge over the nectar, it can also mean that Rāhu himself blocks their light.
 - **5.24.21**: a fragment that goes on from verse 19, “Bali gave” is added for the sense.
 - **5.24.23**: sampratimukto: taken as “bound, fastened”, as the sense requires.
-- **5.25.2**: kṣitimaṇḍale: a typing mistake for kṣitimaṇḍalaṃ.
-- **5.25.3**: bhramadbhuvor: a typing mistake for bhramadbhruvor.
-- **5.25.8** (corrected): hṛdayagnanthiṃ: a typing mistake for hṛdayagranthiṃ.
-- **5.25.10** (corrected): ’navadyā mādātuṃ: the source splits anavadyām ādātuṃ wrongly.
-- **5.25.12**: sahasramūrdho: a typing mistake for sahasramūrdhno.
-- **5.25.15** (corrected): yathāprannaṃ: a typing mistake for yathāpraśnaṃ.
-- **5.26.5** (corrected): adhastāddhamer: a typing mistake for adhastād bhūmer.
-- **5.26.7** (corrected): sūkaramukhayadhakūpaḥ: a typing mistake for sūkaramukham andhakūpaḥ.
-- **5.26.16** (corrected): yathai ve he kṣukhaṇḍa: the source splits yathaivehekṣukhaṇḍa wrongly.
-- **5.26.17** (corrected): nirvṛtirabdhāvasthānaḥ: a typing mistake for nirvṛtiralabdhāvasthānaḥ.
-- **5.26.18** (corrected): anirmitapaścayajño: a typing mistake for anirmitapañcayajño.
-- **5.26.23** (corrected): nipatantita devāti: the source splits nipatanti tad evāti wrongly.
-- **5.26.28** (corrected): girimūrdhraḥ: a typing mistake for girimūrdhnaḥ.
-- **5.26.29** (corrected): niṣiścanti: a typing mistake for niṣiñcanti. The words can also mean any of the three classes, or his wife.
-- **5.26.30**: aśrute: a typing mistake for aśnute.
-- **5.26.31** (corrected): nṛpaśan: a typing mistake for nṛpaśūn.
-- **5.26.34**: nirudhyadhanti: a typing mistake for nirundhanti.
+- **5.25.2** (corrected): kṣitimaṇḍale: a typing mistake for kṣitimaṇḍalaṃ.
+- **5.25.3** (corrected): bhramadbhuvor: a typing mistake for bhramadbhruvor.
+- **5.25.7** (corrected): madhukaratrāta: a typing mistake for madhukaravrāta.
+- **5.25.12** (corrected): sahasramūrdho: a typing mistake for sahasramūrdhno.
+- **5.26.29** (corrected): The words can also mean any of the three classes, or his wife.
+- **5.26.34** (corrected): nirudhyadhanti: a typing mistake for nirundhanti.
 
 ## Book 6
 
-- **6.1.19** (corrected): svansvapne’pi: a typing mistake for svapne’pi, and rniveśitaṃ for niveśitaṃ.
-- **6.1.23** (corrected): naṣṭāśītyāyuṣaḥ: the n belongs to rājan (rājannaṣṭāśītyāyuṣaḥ).
 - **6.1.33**: upadevā yā: perhaps for vā, not certain.
-- **6.1.40** (corrected): sākṣāy: a typing mistake for sākṣāt.
-- **6.1.57** (corrected): mirmitavāg: a typing mistake, probably for mitavāg.
 - **6.1.61**: kāmalipta: possibly an arm smeared with turmeric or a love ointment.
 - **6.2.8**: nārāyaṇāyeti: read either as the dative or as nārāyaṇa āya, “Nārāyaṇa, come”, so left without breaks.
 - **6.2.43**: bhagavan pārśvavartinām: for bhagavatpārśvavartinām.
@@ -268,7 +259,6 @@ The notes below were written while the meanings were drafted. They name words th
 - **6.3.31**: the source marks no change of speaker, but from here Śuka speaks to Parīkṣit.
 - **6.3.34**: the construction of na eva is loose, "approach" is supplied.
 - **6.4.22**: kasya: "with Ka", a name of Prajāpati.
-- **6.4.25** (corrected): bhūtamātrāmātmānam: taken as a typing mistake for bhūtamātrā nātmānam, the sense needs "not".
 - **6.4.27**: pāñcadaśyam: the fire kindled with the fifteen sāmidhenī verses.
 - **6.4.49**: svargakarmaṇi: probably a typing mistake for sargakarmaṇi, "the work of creation", which is translated.
 - **6.5.5**: pitrādeśena is a compound (pitṛ + ādeśa) or pitrā with ādeśena.
@@ -277,25 +267,19 @@ The notes below were written while the meanings were drafted. They name words th
 - **6.6.2**: dviṣaṭ is "twice six", but thirteen wives of Kaśyapa are named in verses 25 and 26, and the total of sixty needs thirteen.
 - **6.6.5** (corrected): indra senas: printed apart for indrasenas.
 - **6.6.36**: indra priyaṅkaraḥ: printed apart for indrapriyaṅkaraḥ.
-- **6.6.39**: śatru: a typing mistake for śakra.
+- **6.6.39** (corrected): śatru: a typing mistake for śakra.
 - **6.7.19**: visṛṣṭeṣubhis tīkṣṇaiḥ is read as “with the sharp arrows shot by them”
 - **6.7.33**: chandobhyo ’nyatra: the sense taken is that Vedic knowledge, not age, makes one senior.
-- **6.7.34** (corrected): paurahitye: a typing mistake for paurohitye.
 - **6.8.16**: ugradharma: harmful rites such as black magic is the usual sense.
 - **6.8.18**: lokād, janāntād: brief words, the objects of danger are inferred.
-- **6.8.34** (corrected): prahāpaya: probably a typing mistake for prahāpayan (prahāpayaṃl lokabhayam).
 - **6.9.11**: tad dharati kṣipan is brief: another possible sense is that one who throws foam away takes the sin.
 - **6.10.23**: bhuśuṇḍi: an old weapon of uncertain kind, so the name is kept.
 - **6.10.28**: ūṣatī: read as “hurtful, burning”; the usual form is ruśatīḥ or uṣatīḥ.
-- **6.10.31** (corrected): manasvināṃ muvāca: a typing mistake for manasvinām uvāca.
 - **6.11.4**: uccaritaiḥ mātuḥ: read as an insult to the fleeing demons, spoken to the gods; the line is brief.
-- **6.11.15** (corrected): avṛścay: a typing mistake for avṛścat.
 - **6.11.27** (corrected): the last “na ... bhūyāt” is brief: it may also mean friendship not with those whose hearts cling to body and home.
 - **6.12.30**: mahāsarpa eva: a likely typing mistake for mahāsarpa iva.
-- **6.14.9** (corrected): śṛṇuṣu avahito: a typing mistake for śṛṇuṣvāvahito.
 - **6.14.18**: naradevāhitādhayaḥ: the division and the sense of ādhi (cares, or property) are not certain.
 - **6.14.34**: arbuda is counted as a hundred million here; some counts take it as ten million.
-- **6.14.50** (corrected): prapatam: a typing mistake for prapatan.
 - **6.16.24**: the last quarter is terse: tad may be Brahman, which in waking and the other states is called the seer.
 - **6.16.58**: buddhyeta: a spelling of budhyeta.
 - **6.16.60** (corrected): dukhasya: a typing mistake for duḥkhasya.
@@ -307,83 +291,19 @@ The notes below were written while the meanings were drafted. They name words th
 ## Book 7
 
 - **7.1.20**: bhagavān hy atra kāraṇam: could also mean "the Lord is surely the cause here".
-- **7.1.39**: dānavavavanditau: a typing mistake for dānavavanditau.
-- **7.2.1**: this chapter is full of typing mistakes (final a added after consonants, u for ū, letters changed); here: hiraṇyakaśipū rājan paryatapyad ruṣā.
-- **7.2.2**: read ghūrṇaḥ sandaṣṭadaśanacchadaḥ, kopojjvaladbhyāṃ cakṣurbhyāṃ nirīkṣan dhūmram ambaram.
-- **7.2.3**: read śūlam, abravīt.
-- **7.2.4** (corrected): read dvimūrdhaṃs tryakṣa.
-- **7.2.5**: read puloman, sarve, ciram.
-- **7.2.6**: read suhṛt.
-- **7.2.8**: read macchūlabhinna, bhūriṇā.
-- **7.2.9**: read tasmin kūṭe, kṛttamūle.
-- **7.2.10**: read yūyaṃ, samedhitām, sūdayadhvaṃ.
-- **7.2.11**: read viṣṇur dvijakriyāmūlo, pumān, bhūtānāṃ, parāyaṇam.
-- **7.2.13**: read bhartṛnirdeśam, ādṛtāḥ.
-- **7.2.14**: read ārāmāśramākarān, kharvaṭa.
-- **7.2.15** (corrected): read gopurān, ājīvyāṃś cicchidur vṛkṣān, paraśupāṇayaḥ, prādahan, prajānāṃ jvalitolmukaiḥ.
-- **7.2.16**: read daityendrānucarair.
-- **7.2.17**: read kaṭodakādīni bhrātṛputrān asāntvayat.
-- **7.2.18**: read vṛkam, utkacam.
-- **7.2.20**: read vadhūḥ, śocitum, śūrāṇāṃ.
-- **7.2.21**: read bhūtānām iha saṃvāsaḥ, unnītānāṃ.
-- **7.2.22**: read sarvavit paraḥ, liṅgaṃ, guṇān.
-- **7.2.23**: read yathāmbhasā, cakṣuṣā.
-- **7.2.24**: read pumān, tatsāmyatāṃ, hy aliṅgo.
-- **7.2.25**: read hy aliṅge, priyāpriyair.
-- **7.2.26**: read avivekaś.
-- **7.2.27**: read purātanam, pretabandhūnāṃ.
-- **7.2.28**: read uśīnareṣv abhūd rājā.
-- **7.2.29**: read vibhraṣṭābharaṇasrajam, āvilam.
-- **7.2.30**: read dacchadam, mṛdhe.
-- **7.2.31**: read upāpatan.
-- **7.2.32**: read rudatya uccair dayitāṅghripaṅkajaṃ siñcantya asraiḥ kucakuṅkumāruṇaiḥ.
-- **7.2.33**: read bhavān praṇīto dṛgagocarāṃ daśām, asi.
-- **7.2.34**: read śuśrūṣatīnāṃ diśa.
-- **7.2.35**: read parigṛhya, patim, nirhāram arko.
-- **7.2.36**: read pretabandhūnām, paridevitam, tān, bhūtvā, svayam.
-- **7.2.37**: read vayasādhikānāṃ, lokavidhiṃ, yatrāgatas, śocanty apārtham.
-- **7.2.38**: read pitṛbhyāṃ, garbhe.
-- **7.2.39**: read īśituś carācaraṃ nigrahasaṅgrahe.
-- **7.2.41**: read bhūtāni.
-- **7.2.42**: read bhautikam, gṛham, kālena jāto.
-- **7.2.43**: read pṛthak, na sajjate, pumān.
-- **7.2.44**: read mūḍhā, karhicit.
-- **7.2.46**: read bhūtendriyamanoliṅgān dehān uccāvacān vibhuḥ, hy anyas tac cāpi.
-- **7.2.47** (corrected): read yāvalliṅgānvito, tāvat, nibandhanam.
-- **7.2.48** (corrected): read yad guṇeṣv.
-- **7.2.49**: read kartuṃ.
-- **7.2.50**: read pralobhayan.
-- **7.2.51**: read kuliṅgī.
-- **7.2.52**: read paryadevayat.
-- **7.2.53**: read anuśocantyā.
-- **7.2.55**: read tān mātṛhīnān bibharmy aham, mandabhāgyāḥ.
-- **7.2.56**: read kuliṅgaṃ vilapantam ārāt, aśrukaṇṭham.
-- **7.2.57** (corrected): read yūyam, abuddhayaḥ.
-- **7.2.58**: read utthitam.
-- **7.2.59**: read sāmparāyikam.
-- **7.2.60**: read yūyaṃ, dehinām.
-- **7.2.61**: read adhārayat.
+- **7.2.8**: mat śūla: printed apart, read macchūla.
+- **7.2.27**: udāharantīṃ: a syllable is missing, read udāharantīmam.
 - **7.3.14**: parito: probably a typing mistake for parīto.
 - **7.3.29**: cittair: probably a mistake for citter, "of consciousness", and it is translated so.
-- **7.4.3**: pūjito'suravaryeṇa is printed with a second mark for the lost a.
 - **7.4.17**: kṣaudra is usually honey, here it stands for the ocean of sugarcane juice in the usual list of seven.
-- **7.4.19** (corrected): viyān: a typing mistake for viṣayān.
-- **7.4.30** (corrected): mahāṃn: a typing mistake for mahāṃs or mahān.
-- **7.4.36** (corrected): asaṅkhyeyai: a typing mistake for asaṅkhyeyair.
-- **7.4.42** (corrected): dusaṅga: a typing mistake for duḥsaṅga.
 - **7.5.28**: kadadāḥ sma mā naḥ: read as kat (blame) adāḥ, an unusual use.
 - **7.5.29**: 'bhadrā satī: read as abhadra asatī, printed with the wrong space.
-- **7.5.45** (corrected): taistaidrohair: a letter is missing, read taistairdrohair.
 - **7.5.46**: śunaḥ śepa: taken as the name Śunaḥśepa, printed as two words.
-- **7.6.12** (corrected): manojñoḥ uparicchadāṃś: a typing mistake for manojñoruparicchadāṃś.
 - **7.6.26**: line 2 can also be read: all this is true if it leads to the offering of oneself.
 - **7.7.24**: svargasthāna is probably a mistake for sargasthāna, and the meaning follows sarga (creation).
-- **7.7.38** (corrected): chidra vatsataḥ is wrongly spaced for chidravat sataḥ.
 - **7.8.10**: taddhi hyanantasya: hi is there twice, probably read taddhyanantasya.
 - **7.8.38**: vetālāḥ: these seem to be the Vaitālikas, the bards, who speak in verse 54.
-- **7.8.42** (corrected): kima: a typing mistake for kim.
 - **7.8.52**: narahara: read as narahare.
-- **7.8.54** (corrected): dviṣṭyā: a typing mistake for diṣṭyā.
 - **7.9.14**: hatyā: understood as hatyayā, by the killing.
 - **7.9.24**: āśiṣo’jña: printed as ajñaḥ, not knowing, but jñaḥ, knowing, gives the likely sense and is translated here.
 - **7.9.30**: jagadetamamuṣya: probably a typing mistake for jagadetadamuṣya.
@@ -393,15 +313,12 @@ The notes below were written while the meanings were drafted. They name words th
 - **7.9.50** (corrected): bhaktiṃṃ: a typing mistake for bhaktiṃ.
 - **7.10.64**: the sentence runs on into the first line of verse 65.
 - **7.11.17**: the exception for the kṣatriya is usually taken to be accepting gifts, but the verse does not say so.
-- **7.11.18** (corrected): ṛtāṃ ṛtābhyāṃ: a typing mistake for ṛtāmṛtābhyāṃ.
 - **7.11.34**: line 2 is very short in the Sanskrit; the sense follows the usual comparison with drops of ghee.
-- **7.12.12** (corrected): tryavalekhā: a typing mistake for stryavalekhā.
-- **7.12.25** (corrected): tajaḥsūṣmāṇam: a typing mistake for tejaḥsūṣmāṇam.
 - **7.12.26**: vayasi is printed; Viṣṇu, the deity of the feet, is meant.
 - **7.12.27**: adhyātmani: the wind, the deity of touch, seems to be meant.
 - **7.12.30**: kūṭastha usually means the unchanging one; here the ego seems to be meant, since it comes before the great principle.
 - **7.14.5**: yāvad artham: also taken as one word, yāvadartham.
-- **7.14.11** (corrected): savibhajed: a typing mistake for saṃvibhajed. The second line only says that he should share even his one wife. "The service of" is the usual sense, serving the guests.
+- **7.14.11** (corrected): The second line only says that he should share even his one wife. "The service of" is the usual sense, serving the guests.
 - **7.14.18**: brāhmaṇān anu can mean "after the brāhmaṇas".
 - **7.14.36**: aṇḍakośāṅghripo: the tree (aṅghripa) of the egg of the universe.
 - **7.15.13**: upadharma here explains upamā in verse 12.
@@ -418,13 +335,11 @@ The notes below were written while the meanings were drafted. They name words th
 
 ## Book 8
 
-- **8.2.12** (corrected): tamālai rasanārjunaiḥ: the words are divided wrongly, for tamālairasanārjunaiḥ.
-- **8.2.18**: kūṭajeṅgudaiḥ: a typing mistake for kuṭajeṅgudaiḥ.
+- **8.2.18** (corrected): kūṭajeṅgudaiḥ: a typing mistake for kuṭajeṅgudaiḥ.
 - **8.2.21**: sarabhāś: usually written śarabhāś.
 - **8.2.26**: kareṇuḥ: read as kareṇūḥ, the females.
 - **8.3.14**: asatācchāyayoktāya: read as asatā chāyayā uktāya, the exact sense is open.
 - **8.3.33**: ucchriyāṇām: usriyāṇām is perhaps meant; either way it seems to mean the exalted ones, the gods.
-- **8.4.6** (corrected): gajenbhagavatsparśād: letters are missing, read gajendro bhagavatsparśād.
 - **8.4.13**: upagīyamāna karmādbhutaṃ: the first word is part of a compound with karmā.
 - **8.5.19** (corrected): gagataprabhān: a typing mistake for vigataprabhān.
 - **8.5.27**: prāṇamanodhiyātmanām: the form dhiyā inside the compound is unusual. gṛdhrapakṣau is taken as the two sides, ignorance and knowledge, of the greedy soul.
@@ -432,53 +347,26 @@ The notes below were written while the meanings were drafted. They name words th
 - **8.5.35**: antaḥsamudre: "within the ocean", also understood as the belly.
 - **8.6.1**: bhavān: a likely typing mistake for bhagavān, the line is one syllable short.
 - **8.6.20**: ahimūṣikavat: refers to a fable of a snake that made friends with a mouse to escape from a basket.
-- **8.6.25**: the breaks already in the source divide kāmastu as kām astu, but it should be kāmaḥ tu.
-- **8.7.17** (corrected): mathyamānāttā: a typing mistake for mathyamānāttathā.
-- **8.7.26** (corrected): prāṇendriyadra vyaguṇaḥ: wrong space, prāṇendriyadravyaguṇaḥ.
 - **8.8.22**: ajavega: taken as the force of time. The last quarter can also mean that there is no second one free from the qualities.
 - **8.8.24**: tayāguṇāśrayam: read as aguṇāśrayam, while the breaks already in the source give guṇa+āśrayam.
-- **8.8.25** (corrected): utīṃ: a typing mistake for uśatīṃ.
 - **8.10.9**: gauramukhair: perhaps a kind of white-faced monkey, taken here simply as pale-faced animals.
 - **8.10.10**: gavayāruṇaiḥ: aruṇa as a kind of animal is not certain.
 - **8.10.13**: verses 13 to 15 are one sentence.
-- **8.10.25** (corrected): udayādri maharpatiḥ: the words are wrongly spaced, for udayādrim aharpatiḥ.
 - **8.10.41**: caturo vāhān: literally the four mounts, taken as the riders who guard the elephant's feet.
 - **8.11.10**: āha: here either said again, or struck again, as he was already struck by the insults.
-- **8.11.20** (corrected): parusair indra mardayanto: wrongly spaced, for indram ardayanto.
-- **8.11.26** (corrected): iṣubaddhañjarād: a typing mistake for iṣubaddhapañjarād.
-- **8.11.37** (corrected): nādrairvadham: a typing mistake for nārdrairvadham.
-- **8.11.40** (corrected): cādrerṇa: a typing mistake for cārdreṇa.
 - **8.11.45**: upagīyamānānucarair: the usual reading is upagīyamānā anucarair.
 - **8.12.19**: calau padapravālaṃ: calau does not fit, probably a mistake for calatpadapravālaṃ.
-- **8.12.33**: apatan: the singular apatat is expected with retas.
 - **8.12.42**: ātmāṃśabhūtāṃ tāṃ māyāṃ bhavānīṃ: it may also call Bhavānī herself the māyā that is a part of him.
-- **8.12.45** (corrected): śāraṅgadhanvanaḥ: probably a typing mistake for śārṅgadhanvanaḥ.
 - **8.13.3**: tarūṣa: other lists of these sons have Karūṣa.
 - **8.15.12**: line 2 has its breaks already.
 - **8.15.21**: murajeṣṭaveṇubhiḥ: iṣṭa may also be ṛṣṭi, a kind of instrument, in other texts.
-- **8.16.38** (corrected): hṛrhṛṣīkeśaṃ: a typing mistake for hṛṣīkeśaṃ.
 - **8.16.55**: annādyena aśvapākāṃśca: probably for annādyenāśvapākāṃśca, with ā śvapākān, down to the outcastes.
-- **8.17.15** (corrected): susamṛddhān tva: a typing mistake for tvaṃ.
 - **8.17.26**: trinābhāya tripṛṣṭhāya: literally of three navels, of three backs.
-- **8.18.3** (corrected): madhuvrātavrata: a typing mistake for madhuvratavrāta, a swarm of bees.
-- **8.18.6** (corrected): dvadaśyāṃ and savitātiṣṭhamadhyandina: typing mistakes for dvādaśyāṃ and savitātiṣṭhanmadhyandina.
-- **8.18.20** (corrected): tatrālisāra: a typing mistake for tatrākhilasāra.
-- **8.18.28** (corrected): mūrtyadadhāt: a typing mistake for mūrdhnyadadhāt.
-- **8.19.1** (corrected): prīnprītaḥ: a typing mistake for prītaḥ.
 - **8.19.11**: the line division in the source is broken: the verse should be four quarters.
-- **8.19.41** (corrected): oṅkun: a typing mistake for oṅkurvan.
-- **8.20.7** (corrected): dadhyaṅgaśibi: probably a typing mistake for dadhyaṅśibi.
-- **8.20.9** (corrected): hii: a typing mistake for hi or hy.
 - **8.20.28**: retasāmbhaḥ: the sense needs a locative, "in the seed".
-- **8.21.9** (corrected): yāñcayā: a typing mistake for yācñayā.
 - **8.21.25**: viṣṇupārṣada tāḍitāḥ: one compound, written apart in the source.
 - **8.22.8**: tvaṃ paramaḥ: probably a mistake for tvatparamaḥ, "devoted to you above all".
-- **8.22.18** (corrected): anuśṛvato: a typing mistake for anuśṛṇvato.
-- **8.23.19** (corrected): rājam: a typing mistake for rājan.
-- **8.24.4** (corrected): bhagavān bānbādarāyaṇiḥ: a typing mistake for bhagavān bādarāyaṇiḥ.
 - **8.24.5**: tanu dhatte: for tanūrdhatte, bodies.
-- **8.24.18** (corrected): kamaṇḍalau avasmin: a mistake for kamaṇḍalāvasmin.
-- **8.24.43** (corrected): saṅksd asmād: a typing mistake for saṅkaṭādasmād.
 - **8.24.44**: niyuta: usually a million, sometimes a hundred thousand.
 - **8.24.47**: granthiṃ ... hṛdayaṃ: the knot that is the heart, or in the heart.
 - **8.24.48**: rudrarodana: Rudra's tears, a name for silver.
@@ -486,95 +374,68 @@ The notes below were written while the meanings were drafted. They name words th
 
 ## Book 9
 
-- **9.1.22** (corrected): ivilābhavat: a typing mistake for ilābhavat.
 - **9.1.25**: su kumāto vanam: a typing mistake, probably for sukumāravanam (the forest called Sukumāra) or sa kumāro vanam.
-- **9.1.30**: bharturaṅgāta: a typing mistake for bharturaṅkāt.
+- **9.1.30** (corrected): bharturaṅgāta: a typing mistake for bharturaṅkāt.
 - **9.2.26**: āvīkṣit and cakravarti: for avīkṣit and cakravartī.
 - **9.2.34**: sahadevajaḥ: also read as “the son of Sahadeva”, but here taken as “together with Devaja”
-- **9.3.2** (corrected): vyavanāśramam: a typing mistake for cyavanāśramam.
 - **9.3.5**: śakṛt mūtranirodho: one compound, śakṛn-mūtra-nirodhaḥ, written apart.
-- **9.4.4** (corrected): tāṃn tvaṃ: for tāṃstvaṃ.
-- **9.4.19** (corrected): sparśeṅga: the sign ’ is missing, sparśe’ṅga.
 - **9.4.25**: paśyataḥ stands where paśyatas for the plural is meant, and na is taken with samarddhayanti.
 - **9.4.34**: nyarbuda: taken as a hundred million, other counts differ.
 - **9.4.56**: ajajīvakośāḥ: taken as the world eggs that house Brahmā and other beings.
 - **9.4.63**: bhaktajanapriyaḥ: also, one who holds his devotees dear.
 - **9.5.2**: sodyamanam: some editions have sodyamam, the sense is the same.
 - **9.5.7**: prakāśaśca dṛśo: some editions have dhṛto; taken as the light of the eyes.
-- **9.5.18** (corrected): uvupasaṅgṛhya: a typing mistake for upasaṅgṛhya.
 - **9.6.10**: jāpakena: other editions may read jñāpakena; the brahmin is most likely his teacher Vasiṣṭha.
 - **9.6.15**: viśikhānchitān: for viśikhāñ chitān, that is viśikhān śitān.
 - **9.6.19**: paraṃ: probably puraṃ, “city”, which explains the name Purañjaya; āhṛtaḥ probably stands for āhūtaḥ, “called”
 - **9.6.43**: ekaṃ: probably ekaḥ, “he alone”
-- **9.7.15** (corrected): snehayan tritacetasā: snehayantritacetasā written apart in the wrong place.
-- **9.7.24** (corrected): satyaṃsārāṃ: a typing mistake for satyasārāṃ.
-- **9.8.5**: the verb, “did not kill”, comes in verse 6; “defeated” is supplied to close the sentence. yavanāt: a typing mistake for yavanān.
-- **9.8.9** (corrected): nyakhanan manmahīm: a typing mistake for nyakhanan mahīm.
-- **9.9.17**: tatsutam: a typing mistake for tatsutaḥ.
+- **9.8.5** (corrected): the verb, “did not kill”, comes in verse 6; “defeated” is supplied to close the sentence. yavanāt: a typing mistake for yavanān.
+- **9.9.17** (corrected): tatsutam: a typing mistake for tatsutaḥ.
 - **9.9.31**: babhroḥ: taken as “a brown cow”
-- **9.9.32** (corrected): yai ayaṃ: a typing mistake for yady ayaṃ.
 - **9.9.49**: vāsudeveti: irregular joining of vāsudevaḥ iti.
-- **9.10.1** (corrected): khaṭvāṅgāta: a typing mistake for khaṭvāṅgāt.
 - **9.10.6**: sajjyīkṛtam: an odd spelling of sajyīkṛtam, “strung”
 - **9.10.7**: trirarājabījām: “three times”; tradition says thrice seven times.
-- **9.10.12** (corrected): aṅghri at the end of the line: the final ḥ is missing.
-- **9.10.23** (corrected): tadhṛdayaṃ: a typing mistake for taddhṛdayaṃ.
 - **9.10.24**: prarudantya upādravan: other editions have prarudatya.
 - **9.10.32**: bhrātṛbhyām: “two brothers”, though only Lakṣmaṇa is with him; the second may be Sugrīva.
-- **9.10.46** (corrected): bhrātrābhirnanditaḥ: a typing mistake for bhrātrābhinanditaḥ.
 - **9.11.3**: niḥspṛhaḥ: may describe Rāma or the brahmin.
-- **9.11.7** (corrected): aṅghryaye: a typing mistake for aṅghraye.
 - **9.11.8**: bhāryām uddiśya: may also mean that the words were about Rāma's wife.
-- **9.11.16** (corrected): tar śrutvā: a typing mistake for tac chrutvā.
-- **9.11.21** (corrected): nṛpasassu: a typing mistake for nṛpasadassu.
-- **9.11.31** (corrected): koṣāḍhyaṃ manarghyoru: ṃ and m are both typed, read koṣāḍhyamanarghyoru.
-- **9.11.32** (corrected): bhājatsphaṭika: a typing mistake for bhrājatsphaṭika.
-- **9.12.7** (corrected): mahasvāṃn: a typing mistake for mahasvān.
-- **9.12.9** (corrected): īkṣvāku: a typing mistake for ikṣvāku.
-- **9.13.3**: ārabhatāmātmavān: a typing mistake for ārabhatātmavān.
+- **9.13.3** (corrected): ārabhatāmātmavān: a typing mistake for ārabhatātmavān.
 - **9.13.10**: mṛtyuṃ: the sense asks for mṛtyuḥ.
 - **9.14.20**: cyavate ha: the subject is not stated; taken as the woman (or her mind) losing composure.
 - **9.14.30**: biddhaḥ, pratottraiḥ: likely typing mistakes for viddhaḥ, pratotraiḥ.
 - **9.14.39**: vasyati: probably for vatsyati, “will stay”
-- **9.14.49** (corrected): tvayī: a typing mistake for trayī.
 - **9.15.9**: tayāyacchan: the final n stands for ayacchat before mātre.
 - **9.15.11**: bhūriti: bhūḥ iti, where the sense asks for bhūt iti.
 - **9.15.12**: sumahapuṇyā: a likely typing mistake for sumahāpuṇyā or sumahatpuṇyā.
-- **9.15.25**: tannādriyata: tat na, or tam na in the sense of not honouring the sage.
-- **9.15.35** (corrected): śṛṅam: a typing mistake for śṛṅgam.
+- **9.15.25**: tannādriyata: tat na, or tam na in the sense of not honouring the sage. sa haihayaḥ: or sahaihayaḥ, “together with his Haihayas”
 - **9.16.18**: tad raktena: tat may be the first part of the compound tad-raktena.
 - **9.17.18**: kṣatradharmā may be another name of this Jaya.
-- **9.18.15**: śvasanti uraṅgīghgīva: a typing mistake for śvasantyuraṅgīva.
+- **9.18.15** (corrected): śvasanti uraṅgīghgīva: a typing mistake for śvasantyuraṅgīva.
 - **9.18.17**: vāse ādāya: a typing mistake for vāsa ādāya.
 - **9.18.37**: the second line is Śukra's answer, though the text does not mark a change of speaker.
 - **9.19.19**: brahmaṇyadhyāya: a likely typing mistake for brahmaṇyādhyāya or brahmaṇyādhāya.
 - **9.19.20**: sandiśet: perhaps for saṃviśet, “nor enter into it”
-- **9.19.28** (corrected): saṅgaghgam: a typing mistake for saṅgam.
 - **9.20.15**: vṛṇute: singular with the plural kanyakāḥ, perhaps for vṛṇate.
 - **9.20.26**: badvaśaḥ: by the badva, a very large number.
 - **9.20.27**: trayastriṃśacchatam: taken as 133, which is 55 and 78 together. It could also be 3300. The end of the second line may be read in other ways.
 - **9.20.31**: prāṇibhiḥ: perhaps for paṇibhiḥ, the demons called Paṇis.
-- **9.20.33** (corrected): mṛnmṛṣety: a typing mistake for prāṇān mṛṣety.
-- **9.20.37** (corrected): bhartutyāga: a typing mistake for bhartṛtyāga.
 - **9.20.38**: the name is explained as bhara dvājam, “support the one born of two”
-- **9.21.4**: ahani: a typing mistake for ahāni.
+- **9.21.4** (corrected): ahani: a typing mistake for ahāni.
 - **9.21.25**: gavi: “in Gau”, taken as the name of the wife.
 - **9.21.26**: bārhadīṣavāḥ: a typing mistake for bārhadiṣavāḥ.
-- **9.22.4** (corrected): niṣadhāśva: the final visarga is missing.
-- **9.22.10**: ’toyutāyvabhūt: probably a typing mistake for ’to’yutāyurabhūt.
-- **9.23.9** (corrected): vibhramāliṃṅganārhaṇaiḥ: a typing mistake for vibhramāliṅganārhaṇaiḥ.
+- **9.22.10**: ’yutāyvabhūt: ayutāyu used without its final s, for ayutāyurabhūt.
+- **9.22.40**: uktaḥ: taken as a name, Ukta. It could also mean “is told”, with Citraratha as the son of Nemicakra.
 - **9.23.26**: akṣayyaṣaḍvasu: taken as the enjoyments of the six senses. anaṣṭavittasmaraṇa can also mean that remembering him keeps wealth from being lost.
 - **9.23.31**: svāhito'to: other printings have the name Svāhi here (svāhis tato).
-- **9.23.32**: cakravarti: a typing mistake for cakravartī.
+- **9.23.32** (corrected): cakravarti: a typing mistake for cakravartī.
 - **9.24.10**: the number can also be read as fourteen thousand and sixty-five.
-- **9.24.25** (corrected): rāṣṭapālikā: a typing mistake for rāṣṭrapālikā.
 - **9.24.44**: ṛtadhāmājayau: the names could be Ṛtadhāman and Jaya, or Ṛtadhāman and Ajaya.
-- **9.24.53** (corrected): śrata: a typing mistake for śruta.
 
 ## Book 10
 
 - **10.1.13**: mukhāmbhoja acyutaṃ: very likely a typing mistake for mukhāmbhojacyutaṃ, flowing from the lotus mouth.
 - **10.1.22** (corrected): iśvareśvaraḥ: a typing mistake for īśvareśvaraḥ.
+- **10.3.1**: ajanajanmarkṣam: read as the birth star of the unborn one; it can also name the star Rohiṇī, whose lord is Brahmā, born from the unborn one.
 - **10.3.5**: asuradruhām: read as "whom the demons harm"; it can also mean "who oppose the demons".
 - **10.3.9**: śaṅkhagadāryudāyudham: divided as gadā + ari (discus) + udāyudha.
 - **10.3.23**: sucismitā: likely for śucismitā, "with a bright smile".
@@ -583,8 +444,9 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.4.9** (corrected): tadhastāt: a typing mistake for taddhastāt.
 - **10.4.12** (corrected): kvaṃ vā: a typing mistake for kva vā.
 - **10.4.28**: anujñāto āviśat: the usual sandhi would give anujñāto’viśat, with aviśat.
-- **10.4.38**: yathāmayoṃ’ge: a typing mistake for yathāmayo’ṅge.
+- **10.4.38** (corrected): yathāmayoṃ’ge: a typing mistake for yathāmayo’ṅge.
 - **10.6.14** (corrected): taddeha trigavyūty: the source may have lost the s of taddehas.
+- **10.6.38**: anumātaraḥ: read as the cows and the mothers; some texts divide gāvaḥ nu mātaraḥ.
 - **10.7.16**: gāvaḥ: the form is nominative where gāḥ, the object, is meant.
 - **10.7.19**: jagatām can belong to mahāpuruṣam, the great Person of the worlds, or to karmasu, the works of the worlds.
 - **10.7.24** (corrected): atikarumanusmaranty: a typing mistake for atikaruṇamanusmaranty.
@@ -594,7 +456,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.8.29** (corrected): bhinnatti: a typing mistake for bhinatti.
 - **10.8.31**: uśati: taken as a word of address to Yaśodā. It may also describe the clean house.
 - **10.9.11**: karṣantam: likely a typing mistake for kaṣantam, "rubbing".
-- **10.10.9**: dehaḥ: a typing mistake for deham.
+- **10.10.9** (corrected): dehaḥ: a typing mistake for deham.
 - **10.11.15**: kṣutkṣāntaḥ: probably a mistake for kṣutkṣāmaḥ, weak with hunger.
 - **10.11.53**: indriyo gaṇaḥ: the usual word would be aindriyo gaṇaḥ, the group of the senses.
 - **10.12.2** (corrected): sahasro parisaṅkhyayā: words divided wrongly for sahasropari saṅkhyayā.
@@ -603,10 +465,11 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.12.13**: abhyapatan: from abhyapatat before m. yadantar: taken as the hour of his death.
 - **10.12.14** (corrected): tayoraḥ: a typing mistake for tayoḥ. Bakī is Pūtanā.
 - **10.12.24** (corrected): niviṣṭā nayaṃ: words divided wrongly for niviṣṭān ayaṃ.
-- **10.13.4**: mṛtyo: a typing mistake for mṛtyoḥ.
 - **10.13.13** (corrected): santrasn: a typing mistake for santrastān. viramat: for viramata.
 - **10.13.19** (corrected): ryāvat: a typing mistake for yāvat.
 - **10.13.20** (corrected): govatsāna prativārya: words divided wrongly for govatsān prativārya.
+- **10.13.25**: snehardhikāṃ: printed with one letter less, for sneharddhikāṃ.
+- **10.13.35**: premardheḥ: printed with one letter less, for premarddheḥ.
 - **10.13.37**: nāryutāsurī: here nārī means of human beings.
 - **10.14.10**: ajāvalepa: ajā can be māyā, or aja the title "unborn"; then "pride in being the unborn".
 - **10.14.35**: sadveṣādiva: read sat+veṣāt, "from the dress of a good woman".
@@ -617,7 +480,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.16.48** (corrected): taddraṣṭe: a typing mistake for taddraṣṭre.
 - **10.16.49**: akṛta: read as a verb, "made"; another reading is anīho'kṛtakālaśaktidhṛk, "holder of the uncreated power of time".
 - **10.16.51** (corrected): śāntātmam: a typing mistake for śāntātman.
-- **10.16.56**: tamasā: likely for tāmasā, "of the quality of darkness".
+- **10.16.56**: tamasā: read as it stands, "with darkness"; tāmasāḥ, "of the quality of darkness", may be meant.
 - **10.17.2**: upahāryaiḥ: taken as the serpents who would otherwise be his food.
 - **10.17.6** (corrected): karāla jihrocchvasitogra: a likely typing mistake for karālajihvocchvasitogra.
 - **10.17.15**: labdhamanorathā: the final ḥ is missing.
@@ -660,7 +523,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.26.19**: ādhāsyad: read as the future, "will bring".
 - **10.26.25** (corrected): vajrāsma: a typing mistake for vajrāśma.
 - **10.27.2** (corrected): vrīḍītaḥ: a typing mistake for vrīḍitaḥ.
-- **10.27.4**: grahaṇānubandhaḥ may also be read as agrahaṇānubandhaḥ, "tied to ignorance".
+- **10.27.4**: tapomayam: literally "made of penance", taken here as full of knowledge. grahaṇānubandhaḥ may also be read as agrahaṇānubandhaḥ, "tied to ignorance".
 - **10.27.5** (corrected): budhalinga: a typing mistake for budhaliṅga.
 - **10.27.21** (corrected): viśvātmam: a typing mistake for viśvātman.
 - **10.27.26**: abibhrad is unusual with a plural subject.
@@ -686,9 +549,9 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.33.18** (corrected): dūkūlaṃ: a typing mistake for dukūlaṃ.
 - **10.33.23**: vā śrānto: read as vāḥ, "water".
 - **10.33.27** (corrected): bhagavānaṃn aṃśena: a typing mistake for bhagavān aṃśena.
-- **10.33.37**: krīḍa yāḥ: a typing mistake for krīḍā yāḥ.
+- **10.33.37** (corrected): krīḍa yāḥ: a typing mistake for krīḍā yāḥ.
 - **10.34.2** (corrected): ṇṛpate: a typing mistake for nṛpate.
-- **10.35.10**: gītām: a typing mistake for gītam.
+- **10.35.10** (corrected): gītām: a typing mistake for gītam.
 - **10.35.20** (corrected): praṇayiṇāṃ: a typing mistake for praṇayināṃ.
 - **10.35.21** (corrected): upavātyanakūlaṃ: a typing mistake for upavātyanukūlaṃ.
 - **10.35.23** (corrected): unnaya khura: a typing mistake for unnayan khura. suhṛdāsiṣa: for suhṛdāśiṣa.
@@ -697,12 +560,13 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.36.30** (corrected): sutau āvānakadundubheḥ: a typing mistake for sutāv ānakadundubheḥ.
 - **10.36.40** (corrected): viṣṛjya: a typing mistake for visṛjya.
 - **10.37.2** (corrected): namdasya: a typing mistake for nandasya.
-- **10.37.4**: makhena: a typing mistake for mukhena.
+- **10.37.4** (corrected): makhena: a typing mistake for mukhena.
 - **10.37.14** (corrected): sādhunāṃ: a typing mistake for sādhūnāṃ.
 - **10.37.27** (corrected): pālāḥn: a typing mistake for pālāḥ.
 - **10.38.5** (corrected): kalanadyā: a typing mistake for kālanadyā, the river of time.
 - **10.38.11**: the second line is hard: the sense taken is that he is inferred in bodies through the breath, senses and minds that māyā makes.
 - **10.38.16** (corrected): ṇṛnām: a typing mistake for nṛṇām, and bhujāṅga is probably for bhujaṅga.
+- **10.38.17**: kauśikaḥ: a name of Indra, which fits the rule of the three worlds, though it can also mean Viśvāmitra.
 - **10.38.23** (corrected): praveṣya: a typing mistake for praveśya.
 - **10.38.28** (corrected): śaradamburahekṣaṇau: a typing mistake for śaradamburuhekṣaṇau.
 - **10.38.29**: baladviradavikramau: probably for bāladviradavikramau, young elephants.
@@ -738,6 +602,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.44.41**: saṃyattāt: a likely typing mistake for saṃyattān.
 - **10.44.44** (corrected): śayānān nvīraśayyāyāṃ: a likely typing mistake for śayānān vīraśayyāyāṃ.
 - **10.45.2** (corrected): sātvarṣabhaḥ: a likely typing mistake for sātvatarṣabhaḥ.
+- **10.45.9**: kliṣṭayoḥ can also describe the two sons, whom Kaṃsa troubled.
 - **10.45.12**: tūgrasenaṃ stands for tu + ugrasenaṃ.
 - **10.46.40**: avanhantyajaḥ is read as avan hanti ajaḥ; the usual reading may be avati hanti ajaḥ.
 - **10.46.44** (corrected): daudhīnyamanthun: a likely typing mistake for dadhīnyamanthan.
@@ -782,9 +647,9 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.54.42**: the syntax is loose; it could also mean that she thinks good for relatives who are hostile to all beings.
 - **10.54.46**: ca sataḥ: could also be read ca asataḥ, with something else that is not real.
 - **10.55.8**: sūdaudana: likely a typing mistake for sūpaudana, soup and rice.
-- **10.55.11**: tāmaha: a typing mistake for tāmāha.
+- **10.55.11** (corrected): tāmaha: a typing mistake for tāmāha.
 - **10.55.20** (corrected): bhagavānan and prāhiṇor: typing mistakes for bhagavān and prāhiṇot.
-- **10.55.21**: mayadarśitam: a typing mistake for mayadarśitām.
+- **10.55.21** (corrected): mayadarśitam: a typing mistake for mayadarśitām.
 - **10.55.35** (corrected): mīmāṃsamaṇāyāṃ: a typing mistake for mīmāṃsamānāyāṃ.
 - **10.55.37** (corrected): abhyanandan bbahūn: a typing mistake for abhyanandan bahūn.
 - **10.56.2**: kilbiṣaḥ: likely a typing mistake for kilbiṣam, the wrong that he did.
@@ -809,25 +674,26 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.59.38** (corrected): sahendryāṇyā: a typing mistake for sahendrāṇyā.
 - **10.59.39** (corrected): pārījātaṃ: a typing mistake for pārijātaṃ.
 - **10.59.43**: anapāyyatarkakṛt: atarkyakṛt is the more usual form.
-- **10.60.3**: tasminantar: a typing mistake for tasminnantar.
+- **10.60.3** (corrected): tasminantar: a typing mistake for tasminnantar.
 - **10.60.9** (corrected): śrīyam: a typing mistake for śriyam.
-- **10.60.19**: ānitāsi: a typing mistake for ānītāsi. tejopaharatā satām: for tejo’paharatāsatām, "of the wicked".
+- **10.60.19** (corrected): ānitāsi: a typing mistake for ānītāsi. tejopaharatā satām: for tejo’paharatāsatām, "of the wicked".
 - **10.60.20**: gehayoḥ: dual, taken as the house and the body.
 - **10.60.24**: vāyuvihato: before p it should be vāyuvihataḥ.
-- **10.60.27**: rājanananya: a typing mistake for rājannananya.
+- **10.60.27** (corrected): rājanananya: a typing mistake for rājannananya.
 - **10.60.41**: aikyapatyam: usually aikapatyam.
 - **10.60.42**: arthavivītadṛṣṭiḥ: a typing mistake for arthaviviktadṛṣṭiḥ.
 - **10.60.49**: rājaputrī: printed with a long ī; taken as a form of address.
 - **10.60.50** (corrected): nityada: a typing mistake for nityadā.
 - **10.61.14**: ekalaḥ: "single, alone"; taken with Bhadra, so that there are ten names.
 - **10.61.24**: balī: a name, or "strong".
+- **10.61.25**: rukmyādadāt: ādadāt would be “took”. The sense asks for adadāt, “gave”
 - **10.61.38** (corrected): dudravur: a typing mistake for dudruvur.
 - **10.61.39** (corrected): rakmiṇī: a typing mistake for rukmiṇī.
 - **10.62.3** (corrected): bānaḥ: a typing mistake for bāṇaḥ.
 - **10.62.20** (corrected): vṛṣnīn: a typing mistake for vṛṣṇīn.
 - **10.62.32**: madhumallikāśritāṃ: feminine beside srajam, taken as the garland. tasyāgra: joined twice, for tasyā agre "before her".
 - **10.63.12** (corrected): śāṅrgiṇe: a typing mistake for śārṅgiṇe; piṇākī is usually pinākī.
-- **10.63.15**: śikhināpakramad: a typing mistake for śikhināpākramad.
+- **10.63.15** (corrected): śikhināpakramad: a typing mistake for śikhināpākramad.
 - **10.63.16** (corrected): tadanīkani: a typing mistake for tadanīkāni.
 - **10.63.19** (corrected): dhanūṃsi: a typing mistake for dhanūṃṣi.
 - **10.63.20** (corrected): maktaśiroruhā: a typing mistake for muktaśiroruhā.
@@ -852,17 +718,17 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.68.14** (corrected): naicchay: a typing mistake for naicchat.
 - **10.68.24**: duratyayā: one expects duratyayayā with kālagatyā.
 - **10.68.29** (corrected): śrīyonnaddha: a typing mistake for śriyonnaddha.
-- **10.68.32**: susaṃrabdhām: a typing mistake for susaṃrabdhān.
+- **10.68.32** (corrected): susaṃrabdhām: a typing mistake for susaṃrabdhān.
 - **10.68.39** (corrected): anuśāsītā: a typing mistake for anuśāsitā.
 - **10.68.40**: niṣkauravaṃ: niṣkauravāṃ is expected with pṛthvīm.
-- **10.69.14**: sahasotthitaśrī: the true words are probably sahasā utthitaḥ śrī+paryaṅkataḥ.
+- **10.69.14**: sahasotthitaśrī: printed for sahasā utthitaḥ śrī+paryaṅkataḥ.
 - **10.69.34** (corrected): kūrpārāma: a typing mistake for kūpārāma.
-- **10.69.39**: līlā: a typing mistake for līlāṃ.
+- **10.69.39** (corrected): līlā: a typing mistake for līlāṃ.
 - **10.69.40** (corrected): dhannasya: a typing mistake for dharmasya.
 - **10.70.1** (corrected): bhādhavyo: a typing mistake for mādhavyo.
 - **10.70.9**: badva: the name of a very large number, here "vast herd".
 - **10.70.23** (corrected): dukhaṃ: a typing mistake for duḥkhaṃ.
-- **10.70.37**: dṛṣṭā māyā te: a typing mistake for dṛṣṭā mayā te, as the metre shows.
+- **10.70.37** (corrected): dṛṣṭā māyā te: a typing mistake for dṛṣṭā mayā te, as the metre shows. viśvasṛjaś ca māyinaḥ can also go with te: the māyā of you, the magician who creates the world.
 - **10.71.9**: The genitives kuñjarapateḥ, janakātmajāyāḥ and pitroḥ are taken with "release" (vimokṣaṇam).
 - **10.71.10**: pākavipākena is taken as "by the ripening of the fruit of deeds".
 - **10.71.16**: ambarād upaskarā is likely a typing mistake for ambarādyupaskarā.
@@ -900,7 +766,7 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.79.14** (corrected): śrīrangākhyaṃ: a typing mistake for śrīraṅgākhyaṃ.
 - **10.79.18**: asparśat: an unusual form for aspṛśat, "touched", used of giving away.
 - **10.79.24** (corrected): tuṣṇīṃ: a typing mistake for tūṣṇīṃ.
-- **10.79.32**: svapatyāvabhṛtha: a typing mistake for svapatnyāvabhṛtha.
+- **10.79.32** (corrected): svapatyāvabhṛtha: a typing mistake for svapatnyāvabhṛtha.
 - **10.80.4** (corrected): ubhayaliṅgamānaṃ ettadeva: a typing mistake for ubhayaliṅgam ānamet tad eva. the "both forms" may be the moving and the unmoving (verse 3), or the Lord and his devotees.
 - **10.80.9**: bhagavataḥ is taken as said of the husband ("of you, the blessed one").
 - **10.80.21** (corrected): candanāgurukuṅkamaiḥ: a typing mistake for candanāgurukuṅkumaiḥ.
@@ -925,15 +791,16 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.84.14** (corrected): akuṇtha: a typing mistake for akuṇṭha.
 - **10.84.26** (corrected): anugṛhāna: a typing mistake for anugṛhāṇa.
 - **10.84.34** (corrected): śṛṇatāṃ: a typing mistake for śṛṇvatāṃ.
+- **10.84.57**: The names run on into 58, where the verb is: “they went to their own lands”.
 - **10.84.61** (corrected): nṛnāṃ: a typing mistake for nṛṇāṃ or nṝṇāṃ.
-- **10.84.70**: āsannād: a typing mistake for āsannāṃ.
+- **10.84.70** (corrected): āsannād: a typing mistake for āsannāṃ.
 - **10.85.6**: The second line is very brief, and its sense is uncertain. vaisādṛśyāt, "because of unlikeness", could also be read vai sādṛśyāt, "because of likeness".
 - **10.85.11**: anuśāyinam: probably a typing mistake for anuśāyinām.
 - **10.85.14**: anyadā vyāvahārikaḥ: joined it reads anyadāvyāvahārikaḥ, with avyāvahārikaḥ, "beyond worldly dealings".
 - **10.85.24**: bahudheyate: joined from bahudhā īyate.
 - **10.85.30** (corrected): kalavidhvasta: a typing mistake for kālavidhvasta.
 - **10.85.45**: viśvaśaraṇāṅghri: "the feet of those who shelter all" is taken as the feet of trees. The verse does not name them.
-- **10.85.47**: sutaṃ: a typing mistake for sutāṃ, "daughter".
+- **10.85.47** (corrected): sutaṃ: a typing mistake for sutāṃ, "daughter".
 - **10.85.52**: The text has no heading for Śuka, but the story goes on from here.
 - **10.85.59**: jagadaghabhidalaṃ: taken as jagadaghabhid alam.
 - **10.86.18**: Kṛṣṇa and Rāma in this list of sages are taken as Vyāsa and Paraśurāma.
@@ -960,10 +827,10 @@ The notes below were written while the meanings were drafted. They name words th
 - **10.89.4**: utthitammanyum: a typing mistake for utthitaṃ manyum.
 - **10.89.27**: the second line is short: ete is taken as the kṣatriyas of the city, compared to brahmins at a sacrifice.
 - **10.89.56**: the source repeats verse 55 word for word as verse 56. The true verse 56 is probably missing and should be checked against a printed edition.
-- **10.89.65**: ghāṭayitvā: a typing mistake for ghātayitvā.
+- **10.89.65** (corrected): ghāṭayitvā: a typing mistake for ghātayitvā.
 - **10.90.10** (corrected): jihīrṣayayo: a typing mistake for jihīrṣayo.
 - **10.90.11** (corrected): viṣat jita is taken as viṣajjita, and munmuhur as a typing mistake for muhur.
-- **10.90.16**: gata: a typing mistake for gatā.
+- **10.90.16** (corrected): gata: a typing mistake for gatā.
 - **10.90.18** (corrected): gakundagaditāni: a typing mistake for mukundagaditāni.
 - **10.90.23** (corrected): karaśitā: a typing mistake for karśitā.
 - **10.90.24**: kṣaudra is hard here: taken as a teasing address, servant of a petty one.
@@ -974,79 +841,46 @@ The notes below were written while the meanings were drafted. They name words th
 
 - **11.1.6**: verses 6 and 7 are one sentence. The verb ācchidya, taking away, stands in verse 7.
 - **11.1.11**: nisṛṣṭāḥ is taken as dismissed, sent on their way after the sacred rites.
-- **11.2.2** (corrected): mukandacaraṇambujam: a typing mistake for mukundacaraṇāmbujam.
 - **11.2.24**: ajanābhermahātmanaḥ is taken as ajanābhe mahātmanaḥ, in the land of Ajanābha.
 - **11.2.38**: dvayoḥ is taken as dvayaḥ (dvayo dhyātuḥ), duality.
-- **11.2.49** (corrected): dehendriprāṇa: a typing mistake for dehendriyaprāṇa.
-- **11.2.55**: ghṛtāṅghripadmaḥ: a typing mistake for dhṛtāṅghripadmaḥ.
-- **11.3.17** (corrected): yathetām: probably a typing mistake for yathaitām.
+- **11.2.55** (corrected): ghṛtāṅghripadmaḥ: a typing mistake for dhṛtāṅghripadmaḥ.
 - **11.3.29**: ubhayatra: taken as moving and unmoving beings. It could also mean the Lord and his devotees.
-- **11.3.31** (corrected): smārantaśca: probably a typing mistake for smārayantaśca.
-- **11.3.40** (corrected): yahyabjanābha...eṣaṇayorubhaktyā: yahya is a typing mistake for yarhya (yarhi abjanābha).
-- **11.3.43**: śrīāvihotra: the usual name is āvirhotra.
-- **11.4.5** (corrected): śatadhṛtī and sthittau: typing mistakes for śatadhṛtiḥ/śatadhṛtī and sthitau.
-- **11.4.11** (corrected): jaihvaśaiśyān: probably a typing mistake for jaihvaśaiśnyān.
+- **11.3.48**: labdhvānugraha: probably a typing mistake for labdhānugraha.
 - **11.4.16**: tatrāsa: taken as tatra āsa. It may also be read as tatrāsa, “was afraid”
-- **11.4.17** (corrected): kalayāvatirṇaḥ: a typing mistake for kalayāvatīrṇaḥ.
-- **11.4.21** (corrected): haihayakulāpi ayabhārgavāgniḥ: a typing mistake for haihayakulāpyayabhārgavāgniḥ.
 - **11.5.8** (corrected): asṛṣṭānavidhāna: probably a typing mistake for asṛṣṭānnavidhāna.
 - **11.5.11**: madyasevā nityāstu: taken as sevāḥ nityāḥ.
 - **11.5.18**: atyāyāracitā: probably a typing mistake for atyāyāsaracitā.
 - **11.5.32**: tviṣākṛṣṇam: taken as tviṣā akṛṣṇam, “by his splendour not dark”. The breaks in the source have tviṣā kṛṣṇam.
 - **11.5.51** (corrected): śṛtvā: a typing mistake for śrutvā.
 - **11.6.16**: yayāsya: taken as Māyā, through whom he creates.
-- **11.6.36** (corrected): yakṣmaṇodurāṭ: a typing mistake for yakṣmaṇoḍurāṭ.
-- **11.7.10** (corrected): atmānubhava: a typing mistake for ātmānubhava.
+- **11.6.18**: smāyāvaloka: probably a typing mistake for smayāvaloka.
 - **11.7.36**: nāhuṣātmaja is an address to Yadu, the son of Yayāti (Nāhuṣa).
-- **11.8.19** (corrected): asadbudhiḥ: a typing mistake for asadbuddhiḥ.
-- **11.8.29**: hyaṅgājjātanirvedo: a typing mistake for hyaṅgājātanirvedo.
-- **11.8.40** (corrected): viharāmimunaivāham: a typing mistake for viharāmyamunaivāham.
-- **11.9.6** (corrected): teṣam: a typing mistake for teṣām.
-- **11.10.1** (corrected): The first two lines are a chapter heading (“that the self is bound through taking the body for itself, and that the world is unreal”), not part of the verse.
+- **11.8.29** (corrected): hyaṅgājjātanirvedo: a typing mistake for hyaṅgājātanirvedo.
 - **11.11.12**: the source has no number 13. These three lines are its verses 12 and 13.
-- **11.11.14** (corrected): prāṇendriyarnanodhiyām: a typing mistake for prāṇendriyamanodhiyām.
 - **11.12.17**: vivaraprasūtiḥ, guhām: taken as the centres of yoga in the body.
 - **11.12.23**: the two fruits are not named in the verse. They are usually taken as sorrow and happiness.
-- **11.13.4** (corrected): āgamopaḥ: probably a typing mistake for āgamo’paḥ, scripture and water.
-- **11.13.20** (corrected): brahmāmagrataḥ: a typing mistake for brahmāṇamagrataḥ.
-- **11.13.32** (corrected): samastakaraṇaihṛdi: a typing mistake for samastakaraṇairhṛdi.
 - **11.13.40**: sāmyāsaṅgādayoguṇāḥ: written without the avagraha, probably sāmyāsaṅgādayo’guṇāḥ.
-- **11.14.34** (corrected): prāṇenaudīrya: a typing mistake for prāṇenodīrya.
 - **11.15.3**: guṇa is taken here as sattva, goodness.
 - **11.16.6**: vinaśane: the place where the river Sarasvatī disappears, here the field of Kurukṣetra.
-- **11.16.12** (corrected): cchandusām: a typing mistake for cchandasām. padāni is usually taken as the three feet of the Gāyatrī.
+- **11.16.12** (corrected): padāni is usually taken as the three feet of the Gāyatrī.
 - **11.16.26**: sunṛtaṃ: a likely typing mistake for sūnṛtaṃ.
-- **11.17.32** (corrected): upasīta: a typing mistake for upāsīta.
+- **11.16.37**: ahaṃ in the first line can also mean the sense of “I”, one of the principles in this list.
+- **11.17.24**: japoccāre: read as japa+uccāra, the uttering of mantras. It can also be "in mantra repetition and at the call of nature".
 - **11.17.34**: aspṛśyā abhakṣya sambhāṣya: read as aspṛśyābhakṣyāsambhāṣya.
-- **11.17.35**: madbhavaḥ: a typing mistake for madbhāvaḥ.
-- **11.18.9** (corrected): muniḥ rdhamani: a typing mistake for muniḥ dhamani.
-- **11.18.24** (corrected): saricchaiśaila: a typing mistake for saricchaila.
+- **11.17.35** (corrected): madbhavaḥ: a typing mistake for madbhāvaḥ.
 - **11.18.32**: yathedamudapātreṣu: a likely typing mistake for yathendurudapātreṣu, translated so.
-- **11.18.33** (corrected): daivataṃ tritam: a typing mistake for daivatantritam.
-- **11.19.27** (corrected): guṇesvasaṅgo: a typing mistake for guṇeṣvasaṅgo.
 - **11.19.32**: āḍhyaḥ ko: a syllable is missing, the line should begin ka āḍhyaḥ.
 - **11.19.38**: sunṛtā: usually sūnṛtā.
-- **11.20.18** (corrected): saṃyatandriyaḥ: a typing mistake for saṃyatendriyaḥ.
 - **11.21.8**: asauvīra-kīkaṭa: asauvīra is taken as "without worthy people". It could also name a country.
-- **11.21.25**: na tān: better read as one word, natān, "those who bow to it".
+- **11.21.25**: na tān: read as one word, natān, "those who bow", which is taken as bowing to the Veda.
 - **11.22.23**: trayodaśa: five elements, five senses and the mind make eleven, so the self is probably counted in two forms, as individual and highest.
 - **11.22.42**: asajjanakṛt: taken as "one who makes unreal people". It could also mean the father of a bad son.
 - **11.22.61**: śāntāste: probably a typing mistake for śāntāṃste.
-- **11.23.2** (corrected): duraktair: a typing mistake for duruktair.
-- **11.23.11** (corrected): jñātyo: a typing mistake for jñātayo.
-- **11.23.15** (corrected): prāyeṇāthāḥ: a typing mistake for prāyeṇārthāḥ.
-- **11.24.9** (corrected): utpādayāmāsuṃ: a typing mistake for utpādayāmāsur.
-- **11.24.20** (corrected): pauvāparyeṇa: a typing mistake for paurvāparyeṇa.
-- **11.24.26** (corrected): guṇeśu: a typing mistake for guṇeṣu.
 - **11.25.2**: dayā stands twice in this verse.
-- **11.25.11**: vidyāthiṃsām: a typing mistake for vidyāddhiṃsām.
+- **11.25.11** (corrected): vidyāthiṃsām: a typing mistake for vidyāddhiṃsām.
 - **11.25.17**: cādhīr: taken as ca ā dhīḥ, "as far as the intellect".
-- **11.26.35**: mahīmetam: a typing mistake for mahīmetām. vaitasena must mean Purūravas, but why he has this name is not clear from the text.
-- **11.27.2** (corrected): ’ggirasaḥ: a typing mistake for ’ṅgirasaḥ.
+- **11.26.35** (corrected): mahīmetam: a typing mistake for mahīmetām. vaitasena must mean Purūravas, but why he has this name is not clear from the text.
 - **11.27.7**: samarcaret: probably a typing mistake for samarcayet.
-- **11.27.25** (corrected): °sparśāhaṇādīn: a typing mistake for °sparśārhaṇādīn.
-- **11.27.43** (corrected): athāhayet: a typing mistake for athārhayet.
-- **11.27.55** (corrected): sārathehetoḥ: a typing mistake for sārather hetoḥ.
 - **11.28.1** (corrected): gahayet: a typing mistake for garhayet.
 - **11.28.3**: taijasa: here the senses, which arise from the active quality.
 - **11.28.7**: nirūpite’yaṃ and nirmūla: likely mistakes for nirūpiteyaṃ and nirmūlā.
@@ -1054,27 +888,19 @@ The notes below were written while the meanings were drafted. They name words th
 - **11.28.30** (corrected): ānipatāt: a typing mistake for ānipātāt.
 - **11.28.37**: the syntax is loose and vyarthena is unusual, so the sense is the most likely one.
 - **11.29.16**: aśva-: a likely mistake for āśva- (ā śva, “down to the dog”).
-- **11.29.17** (corrected): yāvar: a typing mistake for yāvat.
 - **11.29.21**: the syntax is difficult, and this is the most likely sense.
-- **11.29.28** (corrected): śraraddhayā: a typing mistake for śraddhayā.
 - **11.29.45**: harimedhasoddhavaḥ: harimedhas is a name of the Lord, whose wisdom takes away the round of birth.
-- **11.29.47** (corrected): antarhudi: a typing mistake for antarhṛdi.
 - **11.30.11**: sarvaśreyopabṛṃhitam: irregular joining for sarvaśreya-upabṛṃhitam.
+- **11.30.15**: patat+patākaiḥ: the banners may also be flying, not falling.
 - **11.30.16**: sumitrā-: the name is probably Sumitra.
-- **11.30.20** (corrected): bhajyamānesu and kṣīyamāneṣu: typing mistakes for bhajyamāneṣu and kṣīyamāṇeṣu.
 - **11.30.25**: avaśeṣitaḥ is taken with bhāraḥ, the remaining burden.
-- **11.30.27** (corrected): tuṣṇīm: a typing mistake for tūṣṇīm.
-- **11.30.49** (corrected): vijñayopaśamaṃ: a typing mistake for vijñāyopaśamaṃ.
 - **11.31.6**: āgneyyā dagdhvā: as printed “having burned”, but it can also be divided āgneyyā adagdhvā, “without burning”, which is how traditional commentators take it. Please choose.
-- **11.31.16** (corrected): śokavirmūrcchitāḥ: a typing mistake for śokavimūrcchitāḥ.
 
 ## Book 12
 
-- **12.1.6** (corrected): saṣṭyuttara: a typing mistake for ṣaṣṭyuttara.
 - **12.1.14**: the text says ten, but verses 12 and 13 name only nine.
 - **12.1.24**: cakoro bahavo yatra: bahavaḥ may be a name (Bahu) or simply “many”
 - **12.2.11**: triṃśadviṃśati varṣāṇi: "twenty or thirty years"; added together it could also mean fifty.
-- **12.2.30** (corrected): spṛśanāste: a likely typing mistake for spṛśannāste.
 - **12.3.3**: karīndrān asya kaṇṭakān: how asya and kaṇṭakān belong together is not certain.
 - **12.3.7**: bhrātṛṇāṃ: usually bhrātṝṇāṃ.
 - **12.6.4** (corrected): anavarṇyate: a likely typing mistake for anuvarṇyate.
@@ -1085,24 +911,14 @@ The notes below were written while the meanings were drafted. They name words th
 - **12.6.75** (corrected): samagasya: a likely typing mistake for sāmagasya.
 - **12.7.3**: athāṅgirasaḥ: Aṅgiras is taken by the commentators to be Śunaka of the verse before.
 - **12.8.21**: gopadruma: the sense of gopa here is not certain; taken as sheltering or embracing trees.
+- **12.8.33**: pavitrapāṇī: hands that purify, or hands holding pavitra, the ring of kuśa grass.
 - **12.8.44**: abhijñamātram: the sense is not certain; taken as "only an appearance".
 - **12.9.13**: atidyubhiḥ and kharaiḥ: taken as waters rising past the sky, and harsh (winds). Kharaiḥ may also mean harsh rays.
-- **12.9.14** (corrected): varaṣadbhir: a typing mistake for varṣadbhir.
-- **12.9.18** (corrected): dukhaṃ: a typing mistake for duḥkhaṃ.
 - **12.9.19**: ayutāyata: read as ayutāyuta, tens of thousands times ten thousand.
 - **12.10.23**: The first line may also mean: places of water are not the real holy places, and lifeless images are not the real gods.
 - **12.10.30**: na is printed twice (naitāvatā, na duṣyeta); taken as one negation.
-- **12.10.36** (corrected): tvaṃ amadhokṣaje and puṇyaṃ amajarāmaratā: typing mistakes for tvam adhokṣaje and puṇyam ajarāmaratā.
 - **12.10.41**: The syntax is loose; the verse may also say that the ignorant take the beginningless round of birth to be a passing event.
-- **12.11.24** (corrected): dvijabha: a typing mistake for dvijaṛṣabha.
 - **12.11.29**: avidyayā: here the power of ignorance that belongs to Viṣṇu, his māyā.
 - **12.11.34**: athaujāḥ: taken as atha ojāḥ; some take the name as Athaujas.
-- **12.12.1** (corrected): brahmaṇebhyo: a typing mistake for brāhmaṇebhyo.
 - **12.12.11**: ardhanārīśvarasya normally names Śiva; here it is the divided body of Brahmā.
-- **12.12.17**: naga: trees or mountains by itself; read as nāga, serpents, or trees.
-- **12.12.25** (corrected): niḥkṣatṛīkaraṇaṃ: a typing mistake for niḥkṣatrīkaraṇaṃ.
-- **12.12.32** (corrected): yajñabhiṣekaṃ: a typing mistake for yajñābhiṣekaṃ.
-- **12.12.67**: bhagavata: the case should be dative (bhagavate); taken so in sense.
-- **12.13.14** (corrected): dṛṣyate: a typing mistake for dṛśyate.
-- **12.13.18** (corrected): āviskṛtaṃ: a typing mistake for āviṣkṛtaṃ.
-- **12.13.23** (corrected): ta namāmi: a typing mistake for taṃ namāmi.
+- **12.12.17**: naga: what does not move, trees or mountains; some read it as nāga, serpents.

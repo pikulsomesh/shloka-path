@@ -12,7 +12,7 @@
 //   # yataś ca: the source has yatedaṃ
 //
 // "# " is a note on a doubt or a typing mistake. It is only listed. "+ -" leaves a line as it is, with the breaks it may have. A line gets its breaks only when its words, joined again by the rules in
-// tools/sandhi.ts, give the printed line. The others are listed, and stay without breaks. --check writes nothing.
+// tools/sandhi.ts, give the printed line. The others are listed, and lose breaks that were made from other words. --check writes nothing.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pieceProblem } from '../../app/lib/sanskrit.ts'
 import { buildLine } from '../draft-line.ts'
@@ -102,7 +102,8 @@ export function addStudy(chapter: string, drafts: Map<string, Draft>): { text: s
         return [row, breakRow(row, words)]
       } catch (error) {
         problems.push(`${rows[0]}, line ${l}: ${row}\n    ${(error as Error).message}`)
-        return [row, ...old]
+        // Breaks made from other words than the draft's are wrong, so they go.
+        return [row, ...old.filter((one) => one.endsWith(`| ${words}`))]
       }
     })
     return [...out, `= ${draft.meaning}`].join('\n')
