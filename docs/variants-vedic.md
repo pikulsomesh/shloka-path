@@ -80,6 +80,7 @@ Wikisource also has pages that point to sanskritdocuments.org, or carry the mark
 ## Doubtful meanings
 
 - Several names in the Namakam have no settled sense: sobhya, ālādya, vikṣīṇaka, bhuvanti, śipiviṣṭa, niveṣpya. The app says so for the first three and for śipiviṣṭa.
+- In Vājasaneyi Saṃhitā 16, sūrvya (45) has no settled sense, and the app says so. Also uncertain: ahanti (18), read as “who does not kill” where the Namakam has “who cannot be slain”; niveṣya (44), read like niveṣpya; kṛtsnāyata (20), read as a bow fully drawn; āyuryudh (60), read as “who fight for life”; and vikṣiṇatka (46), read as “those who destroy”.
 - The last names in the Chamakam (11.4) are read as months, as commentators do.
 - “Kāṃ sosmitām” in Śrī Sūkta 4 is obscure. The meaning passes over the first word.
 - “Smara klibe smara” in the Mādhyandina Īśa 15 is explained in more than one way.
