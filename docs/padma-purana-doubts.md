@@ -2733,3 +2733,133 @@ Each line names a verse by chapter and number. "Read as" and "source has" give t
 - **25.78**: the compassionate Brahmin of 25.78 to 25.82 is not named, Lomaśa or Anapatyapati
 - **26.42**: "martyenaiva" does not construe, sense given from the context; doubt: "martyenaiva" may be for nāmnaiva ("by the name alone"), which would fit 26.43
 - **26.45+**: read as saphalaṃ, source has sakalaṃ
+
+## Noticed while the meanings were translated into Odia
+
+On 24 December 2026. S is the Sanskrit and E the English. Unless a line says otherwise, the Odia follows the English. Eight English meanings were changed at the same time: 5.59.70, 5.72.92, 5.72.111, 6.203.38, 6.204.60, 6.204.96, 6.204.111 and 6.204.112. The two in 5.72 are now worded more plainly than the Sanskrit, for reading at home.
+
+- **1.3.31**: "the holder of waters" is loose: toyādhāra is the place that holds the waters, taken so in Odia.
+- **1.4.88**: Sanskrit seems to say the city was made by Bhṛgu together with Śrī; English followed. 4.95 says he built it himself.
+- **1.4.114**: English gives Nārada's speech (4.114 to 4.128) without speech marks; kept so.
+- **1.8.71**: English says "another male"; I took it as another man than her husband.
+- **1.9.92**: the English counts "from the south"; I kept it, though the Sanskrit may mean "on the southern side".
+- **1.10.59**: to 10.127: the seven are called Brahmins, hunters, deer and birds in turn; told with respect all through.
+- **1.10.93**: the father lives in the forest in the English, though 10.88 has him in the city; kept as given.
+- **1.13.49**: the Sanskrit has "andhas tu" (blind, or the name Andhaka); the English leaves it out.
+- **1.13.246**: the curse ends inside this verse and Pulastya's telling goes on; no speech marks in the English.
+- **1.13.330**: the Sanskrit "tatra tenaiva kurvate" may be read "there they do it with that very thing"; the English has "there they do not do it".
+- **1.13.391**: a double mark closes the speech begun in 13.379, but the talk and the single-mark speech of 13.386 run on to 13.393 and 13.396.
+- **1.17.107**: Gaurī is named here again after 17.106; kept as in the English.
+- **1.17.124**: English says her father gave her too; the Sanskrit may be read "not given by her father" (pitrā'dattā), which fits 16.159-163.
+- **1.33.39**: "great king" is said here by the sage Mṛkaṇḍu to his son; probably Pulastya's address to Bhīṣma slipping in. Kept as in the English.
+- **1.34.312**: the vow is of eight Mondays (34.311) but the meal is given when the ninth is complete; so also in the Sanskrit
+- **1.38.66**: The Sanskrit reads caitrāśuklacaturdaśi, which could be bright or dark half; dark half followed.
+- **1.39.63**: "Kṛṣṇa became a great cloud": Sanskrit kṛṣṇo mahāghanaḥ may only mean "a great dark cloud".
+- **1.40.40**: "like two fat birds": pīvarau may describe the two demons, not the birds.
+- **1.40.49**: The Sanskrit babhāṣe ("spoke") is taken by the English as "shone"; followed.
+- **1.45.156**: S makes "śailaḥ kāñcanaśobhitaḥ" probably the Udaya mountain of 45.160; English kept.
+- **1.46.51**: S "akṣara vahnipātho" gives Fire and Water; Varuṇa kept as in the English.
+- **1.46.177-178**: S has "dakṣiṇe" and "uttare" of the face: could also mean the south and north faces; English kept.
+- **1.48.39-40**: E "the sages have never allowed": the sages are supplied, S has only "they"; kept.
+- **1.49.32**: The Sanskrit line is cut short ("at the root" is missing from it); the English supplies it, rightly.
+- **1.50.77**: "barley" rests on yavānrasaṃ, which may be only yāvān rasaṃ ("whatever juices").
+- **1.52.92**: The English "does not ask for it" follows the Sanskrit; the sense seems to concern a gift that was promised and not given.
+- **1.52.94**: The English "becomes a servant" is feminine in the Sanskrit (dāsītvam, a slave woman); translated as the English.
+- **1.56.+**: The row stands at the head of chapter 56 but the Sanskrit and English both say fifty-seventh, as does 57.+.
+- **1.59.169**: "Mahāsena" (also 59.175) is probably Śiva addressing Skanda, as in 60.5, not a name of the bead; translated as the English.
+- **1.60.91**: English "very long" and "go where there is no return" follows apunarbhavam in S; S has sukhaṃ "in comfort", perhaps for ciraṃ. English followed.
+- **1.65.120**: The one called Madhu is fighting Citraratha, though the duel is with Kālakeya; English followed.
+- **1.78.35**: The English counts Āditya to Tvaṣṭṛ as ten and Timirāśa as twelfth, but the twelve names should end with Svayambhū as eleventh; kept as given.
+- **1.80.24**: The verse says "budham" and "saumye vāre" inside the Moon's worship; the English is unsure and so is the Odia.
+- **2.17.12**: The Sanskrit calls Vasiṣṭha kumbhaja, jar-born, usually Agastya's name; kept as in the English.
+- **2.18.33**: "cast off the longing for your sons" sits oddly after 18.32 (greedy love for sons); kept as in the English.
+- **2.39.7**: The English says "let me reach that highest place of Viṣṇu" while Vena speaks to Viṣṇu himself; kept as it stands.
+- **2.40.31**: "best of Brahmins" is said to King Vena (as 39.31 "lord of Brahmins" to Aṅga); kept.
+- **2.40.45**: "Two sandals" is given as a pair of sandals.
+- **2.41.77**: "prince" is spoken inside Sukalā's talk to her friends (nṛpanandana, Viṣṇu to Vena); kept.
+- **2.43.20**: The army is four-limbed (elephants, chariots, horse, foot), given as ଚତୁରଙ୍ଗ.
+- **2.46.16**: The Gandharva is Raṅgavidyādhara here and Gītavidyādhara from 46.20 on, the same person; both names kept.
+- **2.46.65**: Pulastya's speech to Indra runs into the sow's own words ("So I have told you"); kept as in the English, with ଆପଣ for both hearers.
+- **2.48.6**: and 48.19 "O king", "king of kings" stand inside the Brahmin wife's talk to her husband; kept.
+- **2.62.30**: The English says no yogin has ever seen his form, while 62.55 says the yogins clearly see him; both kept.
+- **2.62.52**: Sukarman is speaking to Pippala here, yet the verse says "O king" (nṛpa); kept as in the English.
+- **2.67.65**: "going to a woman of one's own class": taken as another man's wife of one's own class (ପରସ୍ତ୍ରୀ), else marriage itself would be blamed.
+- **2.72.24**: "O Brahmin, O Pippala" stands inside Yayāti's speech to Mātali; it is the narrator Sukarman's aside to his hearer. Kept as in the English.
+- **2.93.19**: the English "full thighs and breasts" is "full hips and breasts" in the Sanskrit (śroṇi).
+- **2.101.47**: "Sūta said" (also in the Sanskrit) is out of place: this is still Kapiñjala speaking to his father. The same at 102.69, where Kuñjala is the teller.
+- **2.103.96**: The English follows the Sanskrit "in her own city, called Kāñcana", but Kāñcana is Huṇḍa's city (103.60, 105.18) and 103.93 has her stay on the bank of the Gaṅgā.
+- **2.120.28**: "Brahmin" (dvija) stands in Nārada's speech to Kāmodā; kept as in the English
+- **2.122.27**: "But I, Kuñjala, did not" is outside the father's speech; kept in the same row
+- **2.124.13**: "his servants, Brahmins": Brahmins is Sūta's address to his hearers (viprāḥ), not the servants; translated so
+- **2.125.42**: onward the English (as the Sanskrit) says twelve thousand verses "will be lost" though 125.44 says they are recited in the Kali age; kept
+- **3.5.13**: S has naṣṭagandhāḥ "without smell"; the English says "sweet to smell". Followed the English.
+- **3.6.50**: S reads mumallikāḥ, the English Sumallikas. Followed the English.
+- **3.18.46**: S has śuktikāṃ "shell"; the English "clay" reads mṛttikāṃ. Followed the English.
+- **3.55.87**: English says to kindle fire with the mouth, but 55.81 forbids it. The Sanskrit has the same contradiction, kept as is.
+- **4.11.13**: the Sanskrit has "jahi hi", read by the English as "open"; followed.
+- **4.13.61**: says an Eighth with the Ninth is kept even without the star, 13.64 says not without it; both follow the Sanskrit.
+- **4.21.24**: "one should not call Hari to mind" after eating bṛhatī: followed, but the Sanskrit may mean that one then fails to remember Hari.
+- **4.21.25**: "snake gourd" is Sanskrit paṭola; given as ପୋଟଳ, the usual Odia vegetable of that name.
+- **5.10.24**: "King" (nṛpa) in the English, but the hearer is the sage Vātsyāyana; kept as in the English.
+- **5.11.21**: "nine heroes", but only six or seven are named.
+- **5.11.70**: Sanskrit calls Vasiṣṭha "pitcher-born", which elsewhere is Agastya's name; kept as given.
+- **5.15.9**: Sukanyā is "Śaryāti's daughter" here but "Manu's daughter" in 14.49-15.2 (both are in the Sanskrit); kept as given.
+- **5.16.35**: "my Lord" for Sanskrit māmakīyasya rūpasya: followed the English.
+- **5.18.21**: "king" inside the Kirātas' speech to the Brahmin: the Sanskrit has it too (the Brahmin is retelling it to the king); kept.
+- **5.30.33**: English "in a body carried by servants": the Sanskrit is unclear here; followed the English.
+- **5.35.71**: Lomaśa is speaking to the Brahmin Āraṇyaka, yet S and E call him "great king"; kept.
+- **5.36.91**: S has vānarādhipaḥ (monkey king), probably a slip for a word for king; the English says king.
+- **5.77.38**: Candrakūṭa is kept as in both texts; Sītā's hill is usually Citrakūṭa.
+- **5.88.11**: "lord of the earth" (mahīpate) sits oddly in Sumanā's speech to her Brahmin husband; followed as given.
+- **5.92.35**: Citrā is called a Brahmin woman here, but 92.62 makes her the wife of a Vaiśya; followed as given.
+- **5.97.71**: Sanskrit has siddhayaḥ (attainments); English reads "rivers", followed
+- **5.98.117**: next number is 98.119 in the source; no 98.118
+- **5.99.67**: the name Śṛṅgalī stands twice, in Sanskrit too; kept
+- **5.99.92**: Sanskrit has taṇḍula (rice grain) and its husk; Odia says ଧାନର ଚୋପା, the natural phrase
+- **5.105.102**: repeats 105.101 word for word in the source
+- **5.105.119**: gopayanti may be "keep him hidden"; English says "guard him"
+- **5.105.153**: "O sage" (mune) stands in Śambhu's speech to Rāma; kept
+- **5.106.11**: the lodging is a Brahmin's house in 106.5 but her own house here; so in the source
+- **5.107.59**: "The Asuras fled": the gods seem meant, but the Sanskrit also has asurāḥ; kept
+- **5.107.78**: "killed by you" (tvayā) though Nārada is reporting to the three gods; kept
+- **5.111.26**: "strike, strike" kept as ପ୍ରହର, since 111.42 and 111.43 explain the word as holding the name Hara
+- **5.112.105**: The disguised wife (Viṣṇu) scolds her old husband with ତୁମେ, since ଆପଣ does not fit "thin wretch"
+- **5.114.229**: The Sanskrit has harir ... took the betel; the English reads it as the monkey (hari = monkey), and the Odia follows the English
+- **5.116.91**: The recital in 116.87-90 follows "Gārgya recited", but here it is called what Nārada said; translated as the English has it.
+- **5.116.141**: "beautifully dressed" is suveṣā in the Sanskrit; it may be the name of queen Suveṣā (116.38), though there Bharata is the son of Surūpā.
+- **5.117.87**: The Sanskrit "purūravārdravāṇām" is the usual pair Purūravas and Ārdrava (elsewhere Mādrava); kept as in the English.
+- **5.117.185**: Rāma calls Śiva "unfailing one" (acyuta, usually Viṣṇu's name); kept as ଅଚ୍ୟୁତ.
+- **6.1.54**: "adyāpi kāśyāṃ japati" has no object in the Sanskrit; Odia says "that mantra" for the English "prayer".
+- **6.7.18**: In 5.92 Vajraroman and in 7.17 Śailaroman are two demons; Śailaroman, killed in 7.22, fights again in 12.3 (so in the Sanskrit).
+- **6.15.38**: The English has Rudra cut off his head "with his discus"; the Sanskrit agrees, but 15.64 says he was killed by an arrow. Left as is.
+- **6.28.19**: English "At these words he became a jackal": the cursed attendant is told with respect throughout, since he is freed in 28.21.
+- **6.28.31**: The speaker is not named here; I took the hearer as a sage and used ଆପଣ.
+- **6.30.53**: The number is missing in the input (30.52 is followed by 30.54).
+- **6.38.86**: Dhanaṃjaya (Arjuna) is addressed though the hearer is Yudhiṣṭhira; kept as in the source.
+- **6.48.16**: The Sanskrit has krītvā (buying); the English "sells" gives the better sense and is followed.
+- **6.53.7**: The Sanskrit and English call the bright Āṣāḍha day Kāmikā here and in 53.24, though chapter 53 names it Śayanī and chapter 54 gives Kāmikā to dark Śrāvaṇa. Kept as given.
+- **6.61.62**: The English and Sanskrit list eight acts, though 61.63 speaks of ninefold devotion.
+- **6.77.21**: The ox's speech has no quotation marks in the English though the dog's has. Kept as is.
+- **6.77.42**: The son is Devaśarman in 77.4 but Ugrajanman here and in 77.47. Kept both; the source may mean "Agrajanman" (Brahmin).
+- **6.83.18**: "May we know" is given as "we know" (vidmahe), the usual sense of the Gāyatrī form; likewise 84.13.
+- **6.84.1**: damanaka is glossed once as ଦଅଣା, the herb's everyday Odia name.
+- **6.108.17**: Sanskrit here has mukti (release); the English "devotion" fits the context (108.15 bhakti) and was followed.
+- **6.110.17**: The Lord's speech opens at 110.15 without a mark, yet 110.17 opens with one; marks kept as in the English.
+- **6.122.80**: Sanskrit has "pavitrā" (pure) for the eight finger-breadths; the English says impure. The English is followed; perhaps apavitrā is meant.
+- **6.133.6**: the second half repeats 133.8 (Kānyakubja as eleventh); the sixth holy place is missing in the text.
+- **6.176.10**: "the city named Saupura": the Sanskrit pure’sau puranāmani may rather mean "he, in the city named Pura"; Odia follows the English.
+- **6.179.2**: "Among the good people": bhadreṣu may be the name of a country (the Bhadras); Odia follows the English.
+- **6.181.34**: S has ṣaṣṭham (sixth) and iṣṭatamam; doubtful, kept as the English.
+- **6.185.15**: S mukuṭe is "on the crown"; English "crest of that city" kept.
+- **6.187.20**: S manobhavamahāsiṃha... reads "a knife to the throat of the wanton women, who are the great elephants/lions of the love-god"; English "it was the great lion" kept.
+- **6.200.72**: Perhaps not a real error: the Sanskrit gives prayāgādika, "Prayāga and the rest"; the English takes it as distance from Prayāga.
+- **6.204.12**: The Sanskrit seems to give "all this I heard from my father's mouth, only twenty years" ago or old; the English chooses old.
+- **6.205.2**: "water elephant" (ambuhastin) is called nakra, a crocodile, in 205.14.
+- **6.206.39**: The Brahmin says "turn away from this man", meaning himself (Sanskrit ato janāt).
+- **6.208.7**: The words are the two friends' farewell to each other, not Nārada's; "Nārada said" only marks the narrator.
+- **6.208.21**: The Sanskrit of 208.21+ calls this Brahmin haridattaja, "son of Haridatta", though he is Vimala's friend; the English leaves it out.
+- **6.229.146**: The English and the Sanskrit give seven Powers here, though eight stand around elsewhere.
+- **6.253.17**: The Sanskrit siṃhādri is taken as Simhachalam (ସିଂହାଚଳ) for "the Lion's Hill".
+- **7.3.81**: The vulture speaks to the king, yet the verse says "best of Brahmins" (so also in the Sanskrit); kept.
+- **7.22.62**: The Sanskrit laṅghitā tithiḥ could also mean the day is violated; the English reads it as kept by fasting.
+- **7.25.51**: The story opens with the cowherd Jñātidharma but goes on with the yogi Jñānabhadra, also called best of Brahmins and then cowherd; kept as in the English.
