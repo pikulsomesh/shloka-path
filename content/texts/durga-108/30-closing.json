@@ -1,0 +1,176 @@
+{
+  "section": "closing",
+  "title": "After the 108 names of Durgā",
+  "verses": [
+    {
+      "id": "durga-108-closing-1",
+      "section": "closing",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ya idaṃ prapaṭhen nityaṃ durgānāmaśatāṣṭakam",
+          "easy": "ya idaṃ prapaṭhen nityaṃ durgā-nāma-śatāṣṭakam",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before i",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "prapaṭhet",
+              "parts": [
+                "prapaṭhet"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before n becomes n",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "durgānāmaśatāṣṭakam",
+              "parts": [
+                "durgā",
+                "nāma",
+                "śata",
+                "aṣṭakam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the hundred and eight names of Durgā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāsādhyaṃ vidyate devi triṣu lokeṣu pārvati",
+          "easy": "nāsādhyaṃ vidyate devi triṣu lokeṣu pārvati",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "asādhyam",
+              "parts": [
+                "asādhyam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "impossible",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyate",
+              "parts": [
+                "vidyate"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "there is",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O goddess",
+              "confidence": "high"
+            },
+            {
+              "form": "triṣu",
+              "parts": [
+                "triṣu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "in the three",
+              "confidence": "high"
+            },
+            {
+              "form": "lokeṣu",
+              "parts": [
+                "lokeṣu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "pārvati",
+              "parts": [
+                "pārvati"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "O Pārvatī",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "O goddess Pārvatī, for one who recites these hundred and eight names of Durgā every day, nothing in the three worlds is impossible.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

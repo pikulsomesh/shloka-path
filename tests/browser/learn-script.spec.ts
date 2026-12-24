@@ -46,7 +46,7 @@ test('letters come back the next day, and Delete my data forgets them', async ({
   await page.getByRole('link', { name: 'Done' }).click()
   await expect(page.getByRole('link', { name: 'Continue: Lesson 2' })).toBeVisible()
   await expect(page.getByRole('link', { name: /look at again/ })).toHaveCount(0)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
@@ -56,7 +56,7 @@ test('letters come back the next day, and Delete my data forgets them', async ({
 
 test('the script choice leads to its lessons', async ({ page }) => {
   await page.goto('./#/settings')
-  await page.getByLabel('Script', { exact: true }).selectOption('odia')
+  await page.getByLabel('Letters of the verses').selectOption('odia')
   await page.getByRole('link', { name: 'Learn to read Odia' }).click()
   await expect(page.getByRole('link', { name: 'Odia', exact: true })).toHaveAttribute('aria-current', 'true')
 })

@@ -8,7 +8,7 @@
 
 {#if player.active && player.item}
   <section aria-label="Playing">
-    <a href="#/listen">{describeRange(player.item.verse, player.item.verse)}</a>
+    <a class="go" href={player.item.verse.page ?? '#/listen/now'}><span>{describeRange(player.item.verse, player.item.verse)}</span></a>
     <button type="button" onclick={() => player.toggle()}>{player.state === 'playing' ? 'Pause' : 'Resume'}</button>
   </section>
 {/if}
@@ -23,7 +23,8 @@
     background: var(--raised);
     border-top: 1px solid var(--line);
   }
-  a { min-width: 0; padding: 0.6rem 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  a { flex: 1; min-width: 0; }
+  span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   button {
     flex: none;
     min-width: 5.5rem;

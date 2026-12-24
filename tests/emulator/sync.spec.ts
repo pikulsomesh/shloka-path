@@ -14,9 +14,16 @@ async function open(browser: Browser, account: string, options = {}): Promise<Pa
   return context.newPage()
 }
 
+/** The account panel, which opens from the top of every page. */
+async function openAccount(page: Page) {
+  await page.goto('./#/settings')
+  if (!(await page.getByRole('dialog').isVisible())) await page.getByRole('banner').getByRole('button', { name: /^(Signed in|Not synced)$/ }).click()
+}
+
+/** One tap signs in, and the panel stays open to say so. */
 async function signIn(page: Page) {
   await page.goto('./#/settings')
-  await page.getByRole('main').getByRole('button', { name: 'Sign in with Google' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'Sign in' }).click()
 }
 
 const synced = (page: Page) => expect(page.getByTestId('synced')).toBeVisible()
@@ -34,7 +41,7 @@ const isDone = async (page: Page, verse: number) => {
 }
 
 async function syncNow(page: Page) {
-  await page.goto('./#/settings')
+  await openAccount(page)
   const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('shloka-path-sync')!).syncedAt as number)
   await synced(page)
   const before = await saved()
@@ -67,7 +74,7 @@ test('practice on the phone appears on the laptop, and offline work on both is c
 
   // It carries on by itself after the app is opened again.
   await laptop.reload()
-  await laptop.goto('./#/settings')
+  await openAccount(laptop)
   await synced(laptop)
   expect(await laptop.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
@@ -83,6 +90,15 @@ test('one tap at the top of any page signs in, and sign out is one tap away', as
   await page.reload()
   await page.getByRole('banner').getByRole('button', { name: 'Signed in' }).click()
   await expect(panel).toContainText('Last synced')
+  // A sync that fails is said in words, and goes away once it works again.
+  await page.context().setOffline(true)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).toContainText('No connection.')
+  await panel.getByRole('button', { name: 'Close' }).click()
+  await page.getByRole('banner').getByRole('button', { name: 'Not synced' }).click()
+  await page.context().setOffline(false)
+  await panel.getByRole('button', { name: 'Sync now' }).click()
+  await expect(panel).not.toContainText('No connection.')
   await panel.getByRole('button', { name: 'Sign out' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
   await expect(page.getByRole('banner').getByRole('button', { name: 'Sign in' })).toBeVisible()
@@ -129,7 +145,7 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   await expect(laptop.getByText('private words')).toHaveCount(0)
 
   // A change made after signing in is sent without being asked.
-  await phone.goto('./#/listen')
+  await phone.goto('./#/listen/now')
   const written = phone.waitForRequest((request) => request.url().includes(':commit') && !!request.postData()?.includes('My list 1'))
   await phone.evaluate(() => {
     const key = 'shloka-path.player'
@@ -154,11 +170,12 @@ test('favourites, playlists, places and Ekadashi choices follow the learner, and
   const offer = laptop.getByText(/On another device: Verse 4[23]/)
   await expect(offer).toBeVisible({ timeout: 15_000 })
   await expect(laptop.locator('#vsn-names-2')).toBeInViewport()
+  const [, offered] = (await offer.textContent())!.match(/Verse (\d+)/)!
   await laptop.getByRole('button', { name: 'Go there' }).click()
-  await expect(laptop.locator('#vsn-names-43')).toBeInViewport()
+  await expect(laptop.locator(`#vsn-names-${offered}`)).toBeInViewport()
   await expect(offer).toBeHidden()
 
-  await openAt(laptop, 'listen')
+  await openAt(laptop, 'listen/now')
   expect(await laptop.evaluate(() => JSON.parse(localStorage.getItem('shloka-path.player')!).lists[0].name)).toBe('My list 1')
   expect(await laptop.evaluate(() => localStorage.getItem('shloka-path-ekadashi-keeps'))).toBe('vaishnava')
   // Taking off a favourite reaches the other device too.
@@ -283,7 +300,7 @@ test('a vow and a script lesson travel, a part read on both counts once, and del
     await expect(page.getByText('1 of 2 parts done.')).toBeVisible()
   }
 
-  await phone.goto('./#/settings')
+  await phone.goto('./#/settings/data')
   await phone.getByRole('button', { name: 'Delete my data' }).click()
   await phone.getByRole('button', { name: 'Delete it all' }).click()
   await expect(phone.getByText('Your progress was deleted.')).toBeVisible()

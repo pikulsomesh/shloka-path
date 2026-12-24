@@ -1,0 +1,1873 @@
+{
+  "section": "hymn",
+  "title": "Ṛṇamocana Maṅgala Stotram",
+  "verses": [
+    {
+      "id": "mangala-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "maṅgalo bhūmiputraśca ṛṇahartā dhanapradaḥ",
+          "easy": "maṅgalo bhūmi-putraśca ṛṇahartā dhanapradaḥ",
+          "words": [
+            {
+              "form": "maṅgalaḥ",
+              "parts": [
+                "maṅgalaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Maṅgala, Mars, \"the auspicious\"",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūmiputraḥ",
+              "parts": [
+                "bhūmi",
+                "putraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the son of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṇahartā",
+              "parts": [
+                "ṛṇa",
+                "hartā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a and ṛ stay apart, because of the pause",
+              "meaning": "the one who takes away debts",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanapradaḥ",
+              "parts": [
+                "dhana",
+                "pradaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the giver of wealth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sthirāsano mahākāyaḥ sarvakarmavirodhakaḥ",
+          "easy": "sthirāsano mahākāyaḥ sarva-karma-virodhakaḥ",
+          "words": [
+            {
+              "form": "sthirāsanaḥ",
+              "parts": [
+                "sthira",
+                "āsanaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "the one with a steady seat",
+              "confidence": "high"
+            },
+            {
+              "form": "mahākāyaḥ",
+              "parts": [
+                "mahā",
+                "kāyaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "the one with a great body",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvakarmavirodhakaḥ",
+              "parts": [
+                "sarva",
+                "karma",
+                "virodhakaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the one who holds back all work",
+              "confidence": "medium",
+              "note": "Some people sing sarvakāmārthasādhakaḥ, \"who grants every wish\", instead."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Maṅgala. The son of the Earth. The one who takes away debts. The giver of wealth. The one with a steady seat. The one with a great body. The one who holds back all work.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "lohito lohitākṣaśca sāmagānāṃ kṛpākaraḥ",
+          "easy": "lohito lohitā-kṣaśca sāmagānāṃ kṛpākaraḥ",
+          "words": [
+            {
+              "form": "lohitaḥ",
+              "parts": [
+                "lohitaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the red one",
+              "confidence": "high"
+            },
+            {
+              "form": "lohitākṣaḥ",
+              "parts": [
+                "lohita",
+                "akṣaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before l becomes o",
+              "meaning": "the one with red eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sāmagānām",
+              "parts": [
+                "sāma",
+                "gānām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "to singers of the Sāma Veda",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛpākaraḥ",
+              "parts": [
+                "kṛpā",
+                "karaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the one who is kind",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dharātmajaḥ kujo bhaumo bhūtido bhūminandanaḥ",
+          "easy": "dharātmajaḥ kujo bhaumo bhūtido bhūmi-nandanaḥ",
+          "words": [
+            {
+              "form": "dharātmajaḥ",
+              "parts": [
+                "dharā",
+                "ātma",
+                "jaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "the son of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "kujaḥ",
+              "parts": [
+                "ku",
+                "jaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one born of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaumaḥ",
+              "parts": [
+                "bhaumaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the one of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūtidaḥ",
+              "parts": [
+                "bhūti",
+                "daḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the giver of prosperity",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūminandanaḥ",
+              "parts": [
+                "bhūmi",
+                "nandanaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before bh becomes o",
+              "meaning": "the joy of the Earth",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The red one. The one with red eyes. The one who is kind to singers of the Sāma Veda. The son of the Earth. Kuja. Bhauma. The giver of prosperity. The joy of the Earth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "aṅgārako yamaścaiva sarvarogāpahārakaḥ",
+          "easy": "aṅgārako yamaścaiva sarva-rogā-pahārakaḥ",
+          "words": [
+            {
+              "form": "aṅgārakaḥ",
+              "parts": [
+                "aṅgārakaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the glowing coal",
+              "confidence": "high"
+            },
+            {
+              "form": "yamaḥ",
+              "parts": [
+                "yamaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "the one who restrains",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvarogāpahārakaḥ",
+              "parts": [
+                "sarva",
+                "roga",
+                "apahārakaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the one who takes away every illness",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vṛṣṭeḥ kartāpahartā ca sarvakāmaphalapradaḥ",
+          "easy": "vṛṣṭeḥ kartā-pahartā ca sarva-kāma-phala-pradaḥ",
+          "words": [
+            {
+              "form": "vṛṣṭeḥ",
+              "parts": [
+                "vṛṣṭeḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of rain",
+              "confidence": "high"
+            },
+            {
+              "form": "kartā",
+              "parts": [
+                "kartā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the maker",
+              "confidence": "high"
+            },
+            {
+              "form": "apahartā",
+              "parts": [
+                "apahartā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "the one who takes away",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvakāmaphalapradaḥ",
+              "parts": [
+                "sarva",
+                "kāma",
+                "phala",
+                "pradaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the one who grants every wish",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The glowing coal. Yama, who restrains. The one who takes away every illness. The one who makes the rain and takes it away. The one who grants every wish.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etāni kujanāmāni nityaṃ yaḥ śraddhayā paṭhet",
+          "easy": "etāni kuja-nāmāni nityaṃ yaḥ śraddhayā paṭhet",
+          "words": [
+            {
+              "form": "etāni",
+              "parts": [
+                "etāni"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "these",
+              "confidence": "high"
+            },
+            {
+              "form": "kujanāmāni",
+              "parts": [
+                "ku",
+                "ja",
+                "nāmāni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "names of Mars",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "śraddhayā",
+              "parts": [
+                "śraddhayā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with trust",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "would recite",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ṛṇaṃ na jāyate tasya dhanaṃ śīghramavāpnuyāt",
+          "easy": "ṛṇaṃ na jāyate tasya dhanaṃ śīghra-mavāpnuyāt",
+          "words": [
+            {
+              "form": "ṛṇam",
+              "parts": [
+                "ṛṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "debt",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyate",
+              "parts": [
+                "jāyate"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "arises",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "for that person",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanam",
+              "parts": [
+                "dhanam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "śīghram",
+              "parts": [
+                "śīghram"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "soon",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnuyāt",
+              "parts": [
+                "avāpnuyāt"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "would gain",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever always recites these names of Mars with trust will not run into debt, and would soon gain wealth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dharaṇīgarbhasambhūtaṃ vidyutkāntisamaprabham",
+          "easy": "dharaṇī-garbha-sambhūtaṃ vidyut-kānti-sama-prabham",
+          "words": [
+            {
+              "form": "dharaṇīgarbhasambhūtam",
+              "parts": [
+                "dharaṇī",
+                "garbha",
+                "sambhūtam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "born from the womb of the Earth",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyutkāntisamaprabham",
+              "parts": [
+                "vidyut",
+                "kānti",
+                "sama",
+                "prabham"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "whose glow is like lightning",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kumāraṃ śaktihastaṃ ca maṅgalaṃ praṇamāmyaham",
+          "easy": "kumāraṃ śaktihastaṃ ca maṅgalaṃ praṇa-māmyaham",
+          "words": [
+            {
+              "form": "kumāram",
+              "parts": [
+                "kumāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a youth",
+              "confidence": "high"
+            },
+            {
+              "form": "śaktihastam",
+              "parts": [
+                "śakti",
+                "hastam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "with a spear in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "maṅgalam",
+              "parts": [
+                "maṅgalam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to Maṅgala",
+              "confidence": "high"
+            },
+            {
+              "form": "praṇamāmi",
+              "parts": [
+                "praṇamāmi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "aham",
+              "parts": [
+                "aham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "I",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He was born from the womb of the Earth. He glows like a flash of lightning. He is a youth with a spear in his hand. I bow to Maṅgala.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "stotramaṅgārakasyaitatpaṭhanīyaṃ sadā nṛbhiḥ",
+          "easy": "stotra-maṅgāra-kasyaitat-paṭhanīyaṃ sadā nṛbhiḥ",
+          "words": [
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "aṅgārakasya",
+              "parts": [
+                "aṅgārakasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the glowing one, Mars",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhanīyam",
+              "parts": [
+                "paṭhanīyam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "is to be recited",
+              "confidence": "high"
+            },
+            {
+              "form": "sadā",
+              "parts": [
+                "sadā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "nṛbhiḥ",
+              "parts": [
+                "nṛbhiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by people",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "na teṣāṃ bhaumajā pīḍā svalpāpi bhavati kvacit",
+          "easy": "na teṣāṃ bhaumajā pīḍā svalpāpi bhavati kvacit",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "teṣām",
+              "parts": [
+                "teṣām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "for them",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaumajā",
+              "parts": [
+                "bhauma",
+                "jā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "coming from Mars",
+              "confidence": "high"
+            },
+            {
+              "form": "pīḍā",
+              "parts": [
+                "pīḍā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "trouble",
+              "confidence": "high"
+            },
+            {
+              "form": "svalpā",
+              "parts": [
+                "svalpā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "small",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavati",
+              "parts": [
+                "bhavati"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "kvacit",
+              "parts": [
+                "kvacit"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "anywhere",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "People should always recite this hymn to the glowing one. Then they never have even a small trouble from Mars.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "aṅgāraka mahābhāga bhagavanbhaktavatsala",
+          "easy": "aṅgāraka mahābhāga bhagavan-bhakta-vatsala",
+          "words": [
+            {
+              "form": "aṅgāraka",
+              "parts": [
+                "aṅgāraka"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O glowing one",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābhāga",
+              "parts": [
+                "mahā",
+                "bhāga"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O greatly fortunate one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhagavan",
+              "parts": [
+                "bhagavan"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O holy one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhaktavatsala",
+              "parts": [
+                "bhakta",
+                "vatsala"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "O you who are kind to devotees",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tvāṃ namāmi mamāśeṣamṛṇamāśu vināśaya",
+          "easy": "tvāṃ namāmi mamā-śeṣa-mṛṇamāśu vināśaya",
+          "words": [
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "aśeṣam",
+              "parts": [
+                "a",
+                "śeṣam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṇam",
+              "parts": [
+                "ṛṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "debt",
+              "confidence": "high"
+            },
+            {
+              "form": "āśu",
+              "parts": [
+                "āśu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "vināśaya",
+              "parts": [
+                "vināśaya"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "destroy",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Glowing one, greatly fortunate, holy one, kind to your devotees, I bow to you. Quickly destroy all my debt.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ṛṇarogādidāridryaṃ ye cānye hyapamṛtyavaḥ",
+          "easy": "ṛṇa-rogādi-dāridryaṃ ye cānye hyapa-mṛtyavaḥ",
+          "words": [
+            {
+              "form": "ṛṇarogādidāridryam",
+              "parts": [
+                "ṛṇa",
+                "roga",
+                "ādi",
+                "dāridryam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "debt, illness, poverty and such",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "which",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "anye",
+              "parts": [
+                "anye"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "other",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "apamṛtyavaḥ",
+              "parts": [
+                "apamṛtyavaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "untimely deaths",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhayakleśamanastāpā naśyantu mama sarvadā",
+          "easy": "bhaya-kleśa-manas-tāpā naśyantu mama sarvadā",
+          "words": [
+            {
+              "form": "bhayakleśamanastāpāḥ",
+              "parts": [
+                "bhaya",
+                "kleśa",
+                "manaḥ",
+                "tāpāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before t becomes s"
+              ],
+              "meaning": "fear, pain and burning of the mind",
+              "confidence": "high"
+            },
+            {
+              "form": "naśyantu",
+              "parts": [
+                "naśyantu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ drops before n",
+              "meaning": "may they perish",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvadā",
+              "parts": [
+                "sarvadā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May debt, illness, poverty, the other untimely deaths, and the fear, pain and burning of my mind always come to an end.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ativakra durārādhya bhogamuktajitātmanaḥ",
+          "easy": "ativakra durārādhya bhoga-mukta-jitātmanaḥ",
+          "words": [
+            {
+              "form": "ativakra",
+              "parts": [
+                "ati",
+                "vakra"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "O you who move very crookedly",
+              "confidence": "high"
+            },
+            {
+              "form": "durārādhya",
+              "parts": [
+                "dur",
+                "ārādhya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O you who are hard to please",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogamuktajitātmanaḥ",
+              "parts": [
+                "bhoga",
+                "mukta",
+                "jita",
+                "ātmanaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "of one free of pleasures, whose mind is mastered",
+              "confidence": "low",
+              "note": "The ending does not fit the rest of the line, so this is one reading of it."
+            }
+          ]
+        },
+        {
+          "printed": "tuṣṭo dadāsi sāmrājyaṃ ruṣṭo harasi tatkṣaṇāt",
+          "easy": "tuṣṭo dadāsi sāmrājyaṃ ruṣṭo harasi tatkṣaṇāt",
+          "words": [
+            {
+              "form": "tuṣṭaḥ",
+              "parts": [
+                "tuṣṭaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "pleased",
+              "confidence": "high"
+            },
+            {
+              "form": "dadāsi",
+              "parts": [
+                "dadāsi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "you give",
+              "confidence": "high"
+            },
+            {
+              "form": "sāmrājyam",
+              "parts": [
+                "sāmrājyam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a kingdom",
+              "confidence": "high"
+            },
+            {
+              "form": "ruṣṭaḥ",
+              "parts": [
+                "ruṣṭaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "angry",
+              "confidence": "high"
+            },
+            {
+              "form": "harasi",
+              "parts": [
+                "harasi"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "you take away",
+              "confidence": "high"
+            },
+            {
+              "form": "tatkṣaṇāt",
+              "parts": [
+                "tat",
+                "kṣaṇāt"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "in a moment",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You move very crookedly and are hard to please. You are free of pleasures and your mind is mastered. Pleased, you give a kingdom. Angry, you take it away in a moment.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "viriñciśakraviṣṇūnāṃ manuṣyāṇāṃ tu kā kathā",
+          "easy": "viriñci-śakra-viṣṇūnāṃ manuṣyāṇāṃ tu kā kathā",
+          "words": [
+            {
+              "form": "viriñciśakraviṣṇūnām",
+              "parts": [
+                "viriñci",
+                "śakra",
+                "viṣṇūnām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of Brahmā, Indra and Viṣṇu",
+              "confidence": "high"
+            },
+            {
+              "form": "manuṣyāṇām",
+              "parts": [
+                "manuṣyāṇām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "of people",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "kā",
+              "parts": [
+                "kā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            },
+            {
+              "form": "kathā",
+              "parts": [
+                "kathā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "is there to say",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tena tvaṃ sarvasattvena graharājo mahābalaḥ",
+          "easy": "tena tvaṃ sarva-sattvena graharājo mahābalaḥ",
+          "words": [
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "by that",
+              "confidence": "high"
+            },
+            {
+              "form": "tvam",
+              "parts": [
+                "tvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "you",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvasattvena",
+              "parts": [
+                "sarva",
+                "sattvena"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "whole strength",
+              "confidence": "high"
+            },
+            {
+              "form": "graharājaḥ",
+              "parts": [
+                "graha",
+                "rājaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the king of the planets",
+              "confidence": "high"
+            },
+            {
+              "form": "mahābalaḥ",
+              "parts": [
+                "mahā",
+                "balaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of great strength",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "You do so even to Brahmā, Indra and Viṣṇu, so what is there to say of people? By that whole strength you are the mighty king of the planets.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "putrāndehi dhanaṃ dehi tvāmasmi śaraṇaṃ gataḥ",
+          "easy": "putrāndehi dhanaṃ dehi tvāmasmi śaraṇaṃ gataḥ",
+          "words": [
+            {
+              "form": "putrān",
+              "parts": [
+                "putrān"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "children, literally \"sons\"",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanam",
+              "parts": [
+                "dhanam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "wealth",
+              "confidence": "high"
+            },
+            {
+              "form": "dehi",
+              "parts": [
+                "dehi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "give",
+              "confidence": "high"
+            },
+            {
+              "form": "tvām",
+              "parts": [
+                "tvām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to you",
+              "confidence": "high"
+            },
+            {
+              "form": "asmi",
+              "parts": [
+                "asmi"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "I have",
+              "confidence": "high"
+            },
+            {
+              "form": "śaraṇam",
+              "parts": [
+                "śaraṇam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "for refuge",
+              "confidence": "high"
+            },
+            {
+              "form": "gataḥ",
+              "parts": [
+                "gataḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "come",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ṛṇadāridryaduḥkhena śatrūṇāṃ ca bhayāttataḥ",
+          "easy": "ṛṇa-dāridrya-duḥkhena śatrūṇāṃ ca bhayāttataḥ",
+          "words": [
+            {
+              "form": "ṛṇadāridryaduḥkhena",
+              "parts": [
+                "ṛṇa",
+                "dāridrya",
+                "duḥkhena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "because of the sorrow of debt and poverty",
+              "confidence": "high"
+            },
+            {
+              "form": "śatrūṇām",
+              "parts": [
+                "śatrūṇām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayāt",
+              "parts": [
+                "bhayāt"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "from fear",
+              "confidence": "high"
+            },
+            {
+              "form": "tataḥ",
+              "parts": [
+                "tataḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Give me children, give me wealth. I have come to you for refuge from the sorrow of debt and poverty, and from fear of enemies.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "mangala-stotram-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ebhirdvādaśabhiḥ ślokairyaḥ stauti ca dharāsutam",
+          "easy": "ebhir-dvādaśabhiḥ ślokairyaḥ stauti ca dharāsutam",
+          "words": [
+            {
+              "form": "ebhiḥ",
+              "parts": [
+                "ebhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with these",
+              "confidence": "high"
+            },
+            {
+              "form": "dvādaśabhiḥ",
+              "parts": [
+                "dvādaśabhiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before d becomes r",
+              "meaning": "twelve",
+              "confidence": "high"
+            },
+            {
+              "form": "ślokaiḥ",
+              "parts": [
+                "ślokaiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "verses",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before y becomes r",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "stauti",
+              "parts": [
+                "stauti"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "praises",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "dharāsutam",
+              "parts": [
+                "dharā",
+                "sutam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the son of the Earth",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahatīṃ śriyamāpnoti hyaparo dhanado yuvā",
+          "easy": "mahatīṃ śriya-māpnoti hyaparo dhanado yuvā",
+          "words": [
+            {
+              "form": "mahatīm",
+              "parts": [
+                "mahatīm"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "great",
+              "confidence": "high"
+            },
+            {
+              "form": "śriyam",
+              "parts": [
+                "śriyam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "fortune",
+              "confidence": "high"
+            },
+            {
+              "form": "āpnoti",
+              "parts": [
+                "āpnoti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "gains",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "aparaḥ",
+              "parts": [
+                "a",
+                "paraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "another",
+              "confidence": "high"
+            },
+            {
+              "form": "dhanadaḥ",
+              "parts": [
+                "dhana",
+                "daḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before dh becomes o",
+              "meaning": "god of wealth, \"giver of wealth\"",
+              "confidence": "high"
+            },
+            {
+              "form": "yuvā",
+              "parts": [
+                "yuvā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "young",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever praises the son of the Earth with these twelve verses gains great fortune and is young, like another god of wealth.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

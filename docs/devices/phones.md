@@ -15,14 +15,20 @@ What someone gets on a phone, why, and what is still untried. Shared rules are i
 - **First browsers:** Chrome, then Samsung Internet. Both are built on the same engine.
 - **Installing:** Chrome gives the app its own install button. Samsung Internet does not always do so, and its steps are shown instead.
 - **Saved data:** an origin may use up to [60% of the disk](https://developer.mozilla.org/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria). The app asks the browser to keep its data. Chrome decides without asking the reader. Chrome and Samsung Internet do not share progress.
-- **Sound:** Listen uses the phone's own media controls. A test with a locked phone is still to be done.
+- **Chanting made on the phone:** offered in Chrome and other Chromium browsers with 4 GB of memory and four processor cores or more. It uses the processor, with the shorter settings of the voice's own trial page for phones. Its maker measured [about 15.5 seconds for a verse of 7.6 seconds](https://github.com/hemanth/sanskrit-tts-web/blob/main/benchmark.md) on a Pixel 10 Pro XL, so there are waits between new verses. Our version is untried on a real phone.
+- **Sound:** Listen uses the phone's own media controls. A test with a locked phone is still to be done. Spoken meanings stop with the screen: Chrome speaks only while the app can be seen ([source](https://chromium.googlesource.com/chromium/src/+/main/content/browser/speech/tts_environment_android_impl.h)). The chanting goes on without them.
 
 ## iPhone
 
 - **Every browser uses Safari's engine** in most countries, so limits are mostly the same in Chrome.
 - **Installing first matters most here.** Safari may delete saved progress after seven days of use without a visit, and the installed app does not share progress with Safari. That is why the iPhone guide begins with this.
+- **Chanting made on the device:** not offered. Safari gives a page less memory than this voice needs, and nobody has tried it. Recorded chanting works.
 - **Space:** from version 17, up to about 60% of the disk, also when installed ([WebKit](https://webkit.org/?p=14403)).
-- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). Listen plays one clip for each verse, so chanting may stop after a verse. Whether current versions still do this is unknown. The report says that an ordinary Safari tab is not affected, so the guide suggests Safari for listening with the screen off.
+- **Sound with the screen off:** installed apps can play on since iOS 15.4 ([198277](https://bugs.webkit.org/show_bug.cgi?id=198277)). An open report says that the next clip does not start in the background, in iOS 16 and 17 ([261858](https://bugs.webkit.org/show_bug.cgi?id=261858)). The report says that an ordinary Safari tab is not affected, so the guide suggests Safari if the chanting stops.
+  - **What other developers found:** the app's sound is closed when a track plays to its *end* in the background, not when it is paused or moved ([Andy Yeung](https://amsyn.org/articles/iphone-music-pwa-lock-screen-playback), and a [report from Safari 27](https://github.com/ChadFarrow/boostmebitch/pull/651)). Apple has not confirmed this.
+  - **What Listen does on an iPhone or iPad:** it joins about five minutes of verses into one track. Repeats, starting again and the change to the next track happen in the silence half a second before the end, so no track ends while more is to come. The buttons for the lock screen are set again whenever sound begins.
+  - **State:** untested on a real iPhone or iPad. In Chromium that was told it is an iPhone, and in WebKitGTK, a relative of Safari for Linux, ten verses played as one track without an end, and the lit words matched. Other devices keep one track for each verse.
+  - **Spoken meanings and the drone:** Safari stops the device's voice when the screen goes off ([report](https://weboutloud.io/bulletin/speech_synthesis_in_safari/)), so the meanings are passed over until it is on again. Whether the drone goes on with the screen off, and whether iOS lowers the chanting while the voice speaks, is untested.
 - **Keeping the screen on:** works in installed apps from iOS 18.4 ([254545](https://bugs.webkit.org/show_bug.cgi?id=254545)).
 
 ## What was tried
@@ -64,6 +70,17 @@ Measured on 2026-12-21 in Chromium, middle of three runs, first with the app as 
 
 A first visitor also sees the welcome from `index.html` while the app itself loads. On the slow phone with all eight texts in, on 2026-12-22, it appears after 0.6 s and the app is ready after 2.6 s. Before, the screen stayed empty until then.
 
-Every text is part of the first download. Loading the others only when they are opened would save about 0.7 s of those 2.6 s, on a first visit only. It has not been done: Search, Practise, Listen, Review and saved verses all expect every text to be there from the start.
+With the long books and the whole Gītā in, the same first visit had grown to 4.5 s. Since then the app starts with the Viṣṇu Sahasranāma and a short outline of every other text, and fetches words, pages and lists of clips when they are first needed. A first visit then takes 2.5 s, over HTTP/2 as on GitHub Pages:
+
+| Slow phone, 2026-12-22 | All texts at the start | Fetched when needed |
+|---|---|---|
+| First visit, until the app is ready | 4.5 s | 2.5 s |
+| First download, compressed | 671 KB | 341 KB |
+| First visit straight to a chapter of the Mahābhārata | 7.2 s | 5.1 s |
+| First search | 3.6 s | 2.4 s |
+
+With 114 short texts, the Library and the voice on the device in, the same measurement gave 6.0 s with the texts at the start and 3.2 s with them fetched when needed. The first search went from 9.8 s to 3.5 s.
+
+Later visits need no network: the short texts and all pages are saved on the device after the first one. Search needs the words of every text, so a search made at once after a first visit has to wait for them, and shows what it finds meanwhile.
 
 An iPhone gets the quicker opening of long texts from Safari 27. Older versions lay out the whole text at once, because they would otherwise jump while scrolling ([release notes](https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes)).

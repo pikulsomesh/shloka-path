@@ -1,0 +1,1029 @@
+{
+  "section": "hymn",
+  "title": "Śrī Rāmāṣṭakam",
+  "verses": [
+    {
+      "id": "ramashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kṛtārtadevavandanaṃ dineśavaṃśanandanam",
+          "easy": "kṛtārta-deva-vandanaṃ dineśa-vaṃśa-nandanam",
+          "words": [
+            {
+              "form": "kṛtārtadevavandanam",
+              "parts": [
+                "kṛta",
+                "ārta",
+                "deva",
+                "vandanam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "whom the troubled gods praised",
+              "confidence": "high"
+            },
+            {
+              "form": "dineśavaṃśanandanam",
+              "parts": [
+                "dina",
+                "īśa",
+                "vaṃśa",
+                "nandanam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ī becomes e"
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "the joy of the family of the sun",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "suśobhibhālacandanaṃ namāmi rāmamīśvaram",
+          "easy": "suśobhi-bhāla-candanaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "suśobhibhālacandanam",
+              "parts": [
+                "su",
+                "śobhi",
+                "bhāla",
+                "candanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose forehead is adorned with sandal paste",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The troubled gods praised him, the joy of the family of the sun. Sandal paste adorns his forehead. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "munīndrayajñakārakaṃ śilāvipattihārakam",
+          "easy": "munīndra-yajña-kārakaṃ śilā-vipatti-hārakam",
+          "words": [
+            {
+              "form": "munīndrayajñakārakam",
+              "parts": [
+                "muni",
+                "indra",
+                "yajña",
+                "kārakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "meaning": "who brought about the great sage's sacrifice",
+              "confidence": "high"
+            },
+            {
+              "form": "śilāvipattihārakam",
+              "parts": [
+                "śilā",
+                "vipatti",
+                "hārakam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "who ended the misery of the stone, Ahalyā",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahādhanurvidārakaṃ namāmi rāmamīśvaram",
+          "easy": "mahā-dhanur-vidārakaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "mahādhanurvidārakam",
+              "parts": [
+                "mahā",
+                "dhanuḥ",
+                "vidārakam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ḥ before v becomes r"
+              ],
+              "meaning": "who broke the great bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He brought about the great sage's sacrifice, he ended the misery of the stone, and he broke the great bow. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "svatātavākyakāriṇaṃ tapovane vihāriṇam",
+          "easy": "svatāta-vākya-kāriṇaṃ tapovane vihāriṇam",
+          "words": [
+            {
+              "form": "svatātavākyakāriṇam",
+              "parts": [
+                "sva",
+                "tāta",
+                "vākya",
+                "kāriṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who did what his father said",
+              "confidence": "high"
+            },
+            {
+              "form": "tapovane",
+              "parts": [
+                "tapovane"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "in the forest of hermits",
+              "confidence": "high"
+            },
+            {
+              "form": "vihāriṇam",
+              "parts": [
+                "vihāriṇam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who walked",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kare sucāpadhāriṇaṃ namāmi rāmamīśvaram",
+          "easy": "kare sucāpa-dhāriṇaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "kare",
+              "parts": [
+                "kare"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "sucāpadhāriṇam",
+              "parts": [
+                "su",
+                "cāpa",
+                "dhāriṇam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "who held a fine bow",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He did what his father said, he walked in the forest of hermits, and he held a fine bow in his hand. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kuraṅgamuktasāyakaṃ jaṭāyumokṣadāyakam",
+          "easy": "kuraṅga-mukta-sāyakaṃ jaṭāyu-mokṣa-dāyakam",
+          "words": [
+            {
+              "form": "kuraṅgamuktasāyakam",
+              "parts": [
+                "kuraṅga",
+                "mukta",
+                "sāyakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who let an arrow fly at the deer",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭāyumokṣadāyakam",
+              "parts": [
+                "jaṭāyu",
+                "mokṣa",
+                "dāyakam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "who gave freedom to Jaṭāyu",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "praviddhakīśanāyakaṃ namāmi rāmamīśvaram",
+          "easy": "praviddha-kīśa-nāyakaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "praviddhakīśanāyakam",
+              "parts": [
+                "praviddha",
+                "kīśa",
+                "nāyakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who shot down the leader of the monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He let an arrow fly at the deer, gave freedom to Jaṭāyu, and shot down the leader of the monkeys, Vāli. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "plavaṅgasaṅgasammatiṃ nibaddhanimnagāpatim",
+          "easy": "plavaṅga-saṅga-sammatiṃ nibaddha-nimna-gāpatim",
+          "words": [
+            {
+              "form": "plavaṅgasaṅgasammatim",
+              "parts": [
+                "plavaṅga",
+                "saṅga",
+                "sammatim"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who agreed to an alliance with the monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "nibaddhanimnagāpatim",
+              "parts": [
+                "nibaddha",
+                "nimnagā",
+                "patim"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "who bound the lord of rivers, the ocean",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "daśāsyavaṃśasaṅkṣatiṃ namāmi rāmamīśvaram",
+          "easy": "daśāsya-vaṃśa-saṅkṣatiṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "daśāsyavaṃśasaṅkṣatim",
+              "parts": [
+                "daśa",
+                "āsya",
+                "vaṃśa",
+                "saṅkṣatim"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who destroyed the line of ten-faced Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He made an alliance with the monkeys, he bound the lord of rivers, and he destroyed the line of ten-faced Rāvaṇa. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "vidīnadevaharṣaṇaṃ kapīpsitārthavarṣaṇam",
+          "easy": "vidīna-deva-harṣaṇaṃ kapīpsi-tārtha-varṣaṇam",
+          "words": [
+            {
+              "form": "vidīnadevaharṣaṇam",
+              "parts": [
+                "vidīna",
+                "deva",
+                "harṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who gladdened the wretched gods",
+              "confidence": "high"
+            },
+            {
+              "form": "kapīpsitārthavarṣaṇam",
+              "parts": [
+                "kapi",
+                "īpsita",
+                "artha",
+                "varṣaṇam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + ī becomes ī",
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "who rained down what the monkeys wished for",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "svabandhuśokakarṣaṇaṃ namāmi rāmamīśvaram",
+          "easy": "svabandhu-śoka-karṣaṇaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "svabandhuśokakarṣaṇam",
+              "parts": [
+                "sva",
+                "bandhu",
+                "śoka",
+                "karṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who drew away the grief of his kin",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He gladdened the wretched gods, he rained down what the monkeys wished for, and he drew away the grief of his kin. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gatārirājyarakṣaṇaṃ prajājanārtibhakṣaṇam",
+          "easy": "gatāri-rājya-rakṣaṇaṃ prajā-janārti-bhakṣaṇam",
+          "words": [
+            {
+              "form": "gatārirājyarakṣaṇam",
+              "parts": [
+                "gata",
+                "ari",
+                "rājya",
+                "rakṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who guarded a kingdom free of enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "prajājanārtibhakṣaṇam",
+              "parts": [
+                "prajā",
+                "jana",
+                "ārti",
+                "bhakṣaṇam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "who swallowed up the pain of his people",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛtāstamohalakṣaṇaṃ namāmi rāmamīśvaram",
+          "easy": "kṛtāsta-moha-lakṣaṇaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "kṛtāstamohalakṣaṇam",
+              "parts": [
+                "kṛta",
+                "asta",
+                "moha",
+                "lakṣaṇam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who put out every sign of delusion",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He guarded a kingdom free of enemies, he swallowed up the pain of his people, and he put out every sign of delusion. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "hṛtākhilācalābharaṃ svadhāmanītanāgaram",
+          "easy": "hṛtākhilā-calābharaṃ svadhāma-nīta-nāgaram",
+          "words": [
+            {
+              "form": "hṛtākhilācalābharam",
+              "parts": [
+                "hṛta",
+                "akhila",
+                "acalā",
+                "bharam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "meaning": "who took away the whole burden of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "svadhāmanītanāgaram",
+              "parts": [
+                "sva",
+                "dhāma",
+                "nīta",
+                "nāgaram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "who led the people of the city to his own home",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jagattamodivākaraṃ namāmi rāmamīśvaram",
+          "easy": "jagat-tamo-divā-karaṃ namāmi rāma-mīśvaram",
+          "words": [
+            {
+              "form": "jagattamodivākaram",
+              "parts": [
+                "jagat",
+                "tamas",
+                "divākaram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "as before d becomes o"
+              ],
+              "meaning": "the sun in the darkness of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "namāmi",
+              "parts": [
+                "namāmi"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "I bow to",
+              "confidence": "high"
+            },
+            {
+              "form": "rāmam",
+              "parts": [
+                "rāmam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "īśvaram",
+              "parts": [
+                "īśvaram"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the Lord",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He took away the whole burden of the earth, he led the people of the city to his own home, and he is the sun in the darkness of the world. I bow to Lord Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "ramashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "idaṃ samāhitātmanā naro raghūttamāṣṭakam",
+          "easy": "idaṃ samā-hitātmanā naro raghūt-tamāṣṭakam",
+          "words": [
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "samāhitātmanā",
+              "parts": [
+                "samāhita",
+                "ātmanā"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "with a settled mind",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            },
+            {
+              "form": "raghūttamāṣṭakam",
+              "parts": [
+                "raghu",
+                "uttama",
+                "aṣṭakam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "u + u becomes ū",
+                "a + a becomes ā"
+              ],
+              "join": "aḥ before r becomes o",
+              "meaning": "the eight verses to the best of the Raghus",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "paṭhannirantaraṃ bhayaṃ bhavodbhavaṃ na vindate",
+          "easy": "paṭhan-niran-taraṃ bhayaṃ bhavod-bhavaṃ na vindate",
+          "words": [
+            {
+              "form": "paṭhan",
+              "parts": [
+                "paṭhan"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "reciting",
+              "confidence": "high"
+            },
+            {
+              "form": "nirantaram",
+              "parts": [
+                "nirantaram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "steadily",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayam",
+              "parts": [
+                "bhayam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "fear",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavodbhavam",
+              "parts": [
+                "bhava",
+                "udbhavam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "that comes from worldly life",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "vindate",
+              "parts": [
+                "vindate"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "meets",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A person who steadily recites these eight verses to the best of the Raghus, with a settled mind, does not meet the fear that comes from worldly life.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

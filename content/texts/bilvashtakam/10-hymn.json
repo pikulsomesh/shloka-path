@@ -1,0 +1,1454 @@
+{
+  "section": "hymn",
+  "title": "Bilvāṣṭakam",
+  "verses": [
+    {
+      "id": "bilvashtakam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "tridalaṃ triguṇākāraṃ trinetraṃ ca triyāyudham",
+          "easy": "tridalaṃ tri-guṇākāraṃ trinetraṃ ca triyāyudham",
+          "words": [
+            {
+              "form": "tridalam",
+              "parts": [
+                "tridalam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with three leaflets",
+              "confidence": "high"
+            },
+            {
+              "form": "triguṇākāram",
+              "parts": [
+                "tri",
+                "guṇa",
+                "ākāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "with the form of the three qualities",
+              "confidence": "high"
+            },
+            {
+              "form": "trinetram",
+              "parts": [
+                "trinetram"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "with three eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "triyāyudham",
+              "parts": [
+                "triyāyudham"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with three weapons",
+              "confidence": "medium",
+              "note": "The regular form is tryāyudham (tri + āyudham). The extra syllable keeps the metre."
+            }
+          ]
+        },
+        {
+          "printed": "trijanmapāpasaṃhāram ekabilvaṃ śivārpaṇam",
+          "easy": "trijanma-pāpa-saṃhāram ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "trijanmapāpasaṃhāram",
+              "parts": [
+                "tri",
+                "janma",
+                "pāpa",
+                "saṃhāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which takes away the wrongs of three births",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "trijanmapāpasaṃhāraṃ ekabilvaṃ śivārpitam",
+              "source": "Bṛhat Stotra Ratnākara (Wikisource, revision 320354)",
+              "note": "\"is offered to Śiva\", in every verse"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Three leaflets, the form of the three qualities, three eyes and three weapons: the one bilva leaf that takes away the wrongs of three births is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "triśākhairbilvapatraiśca acchidraiḥ komalaiḥ śubhaiḥ",
+          "easy": "triśākhair-bilva-patraiśca acchidraiḥ komalaiḥ śubhaiḥ",
+          "words": [
+            {
+              "form": "triśākhaiḥ",
+              "parts": [
+                "tri",
+                "śākhaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with three branches",
+              "confidence": "high"
+            },
+            {
+              "form": "bilvapatraiḥ",
+              "parts": [
+                "bilva",
+                "patraiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before b becomes r",
+              "meaning": "with bilva leaves",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before c becomes ś",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "acchidraiḥ",
+              "parts": [
+                "acchidraiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "without holes",
+              "confidence": "high"
+            },
+            {
+              "form": "komalaiḥ",
+              "parts": [
+                "komalaiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "soft",
+              "confidence": "high"
+            },
+            {
+              "form": "śubhaiḥ",
+              "parts": [
+                "śubhaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "lovely",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tava pūjāṃ kariṣyāmi ekabilvaṃ śivārpaṇam",
+          "easy": "tava pūjāṃ kariṣyāmi ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "tava",
+              "parts": [
+                "tava"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "your",
+              "confidence": "high"
+            },
+            {
+              "form": "pūjām",
+              "parts": [
+                "pūjām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "worship",
+              "confidence": "high"
+            },
+            {
+              "form": "kariṣyāmi",
+              "parts": [
+                "kariṣyāmi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "I shall do",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "With threefold bilva leaves, without holes, soft and lovely, I shall worship you. One bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "darśanaṃ bilvavṛkṣasya sparśanaṃ pāpanāśanam",
+          "easy": "darśanaṃ bilva-vṛkṣasya sparśanaṃ pāpa-nāśanam",
+          "words": [
+            {
+              "form": "darśanam",
+              "parts": [
+                "darśanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the sight",
+              "confidence": "high"
+            },
+            {
+              "form": "bilvavṛkṣasya",
+              "parts": [
+                "bilva",
+                "vṛkṣasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "of the bilva tree",
+              "confidence": "high"
+            },
+            {
+              "form": "sparśanam",
+              "parts": [
+                "sparśanam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the touch",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpanāśanam",
+              "parts": [
+                "pāpa",
+                "nāśanam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "which destroys wrong",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "aghorapāpasaṃhāram ekabilvaṃ śivārpaṇam",
+          "easy": "aghora-pāpa-saṃhāram ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "aghorapāpasaṃhāram",
+              "parts": [
+                "aghora",
+                "pāpa",
+                "saṃhāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which takes away terrible wrongs",
+              "confidence": "low",
+              "note": "Aghora normally means \"not terrible\" and is a name of Śiva. Here it seems to stand for \"most terrible\". Many people chant ghora or mahāghora."
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To see the bilva tree and to touch it destroys wrong. One bilva leaf, which takes away terrible wrongs, is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "kāśīkṣetranivāsaṃ ca kālabhairavadarśanam",
+          "easy": "kāśī-kṣetra-nivāsaṃ ca kāla-bhairava-darśanam",
+          "words": [
+            {
+              "form": "kāśīkṣetranivāsam",
+              "parts": [
+                "kāśī",
+                "kṣetra",
+                "nivāsam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "living in the holy land of Kāśī",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "kālabhairavadarśanam",
+              "parts": [
+                "kālabhairava",
+                "darśanam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the sight of Kālabhairava",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prayāge mādhavaṃ dṛṣṭvā ekabilvaṃ śivārpaṇam",
+          "easy": "prayāge mādhavaṃ dṛṣṭvā ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "prayāge",
+              "parts": [
+                "prayāge"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "at Prayāga",
+              "confidence": "high"
+            },
+            {
+              "form": "mādhavam",
+              "parts": [
+                "mādhavam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Mādhava",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛṣṭvā",
+              "parts": [
+                "dṛṣṭvā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "having seen",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To live in the holy land of Kāśī, to see Kālabhairava, to see Mādhava at Prayāga: one bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "tulasī bilvanirguṇḍī jambīrāmalakaṃ tathā",
+          "easy": "tulasī bilva-nirguṇḍī jambīrā-malakaṃ tathā",
+          "words": [
+            {
+              "form": "tulasī",
+              "parts": [
+                "tulasī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "holy basil",
+              "confidence": "high"
+            },
+            {
+              "form": "bilvanirguṇḍī",
+              "parts": [
+                "bilva",
+                "nirguṇḍī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bilva and nirguṇḍī",
+              "confidence": "high"
+            },
+            {
+              "form": "jambīrāmalakam",
+              "parts": [
+                "jambīra",
+                "āmalakam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "citron and āmalaka",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "and also",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "pañcabilvamiti khyātā ekabilvaṃ śivārpaṇam",
+          "easy": "pañca-bilvamiti khyātā ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "pañcabilvam",
+              "parts": [
+                "pañca",
+                "bilvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the five bilvas",
+              "confidence": "high"
+            },
+            {
+              "form": "iti",
+              "parts": [
+                "iti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "khyātāḥ",
+              "parts": [
+                "khyātāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "are known",
+              "confidence": "medium",
+              "note": "The word is plural and does not match pañcabilvam, which is singular. The sense is clear."
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ drops before e",
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Tulasī, bilva, nirguṇḍī, citron and āmalaka are known as the five bilvas. One bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "taṭākaṃ dhananikṣepaṃ brahmasthāpyaṃ śivālayam",
+          "easy": "taṭākaṃ dhana-nikṣepaṃ brahma-sthāpyaṃ śivālayam",
+          "words": [
+            {
+              "form": "taṭākam",
+              "parts": [
+                "taṭākam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "a pool",
+              "confidence": "high"
+            },
+            {
+              "form": "dhananikṣepam",
+              "parts": [
+                "dhana",
+                "nikṣepam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "laying by treasure",
+              "confidence": "high"
+            },
+            {
+              "form": "brahmasthāpyam",
+              "parts": [
+                "brahma",
+                "sthāpyam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "the settling of Brahmins",
+              "confidence": "low",
+              "note": "The form is unusual, and this is one reading of it."
+            },
+            {
+              "form": "śivālayam",
+              "parts": [
+                "śiva",
+                "ālayam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "a temple of Śiva",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "koṭikanyāmahādānam ekabilvaṃ śivārpaṇam",
+          "easy": "koṭi-kanyā-mahā-dānam ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "koṭikanyāmahādānam",
+              "parts": [
+                "koṭi",
+                "kanyā",
+                "mahā",
+                "dānam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the great gift of ten million daughters in marriage",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "To make a pool, to lay by treasure, to found Brahmin homes or a temple of Śiva, to give ten million daughters in marriage: one bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dantyaśvakoṭidānāni aśvamedhaśatāni ca",
+          "easy": "dantyaśva-koṭi-dānāni aśvamedha-śatāni ca",
+          "words": [
+            {
+              "form": "dantyaśvakoṭidānāni",
+              "parts": [
+                "danti",
+                "aśva",
+                "koṭi",
+                "dānāni"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "gifts of ten million elephants and horses",
+              "confidence": "high"
+            },
+            {
+              "form": "aśvamedhaśatāni",
+              "parts": [
+                "aśvamedha",
+                "śatāni"
+              ],
+              "at": [
+                1
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "hundreds of horse sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "koṭikanyāmahādānam ekabilvaṃ śivārpaṇam",
+          "easy": "koṭi-kanyā-mahā-dānam ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "koṭikanyāmahādānam",
+              "parts": [
+                "koṭi",
+                "kanyā",
+                "mahā",
+                "dānam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the great gift of ten million daughters in marriage",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The gift of ten million elephants and horses, hundreds of horse sacrifices, the great gift of ten million daughters in marriage: one bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sālagrāmasahasrāṇi viprānnaṃ śatakoṭikam",
+          "easy": "sālagrāma-sahasrāṇi viprānnaṃ śata-koṭikam",
+          "words": [
+            {
+              "form": "sālagrāmasahasrāṇi",
+              "parts": [
+                "sālagrāma",
+                "sahasrāṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thousands of śālagrāma stones",
+              "confidence": "high"
+            },
+            {
+              "form": "viprānnam",
+              "parts": [
+                "vipra",
+                "annam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "food for Brahmins",
+              "confidence": "high"
+            },
+            {
+              "form": "śatakoṭikam",
+              "parts": [
+                "śata",
+                "koṭikam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "a hundred times ten million",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "yajñakoṭisahasrāṇi ekabilvaṃ śivārpaṇam",
+          "easy": "yajña-koṭi-sahasrāṇi ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "yajñakoṭisahasrāṇi",
+              "parts": [
+                "yajña",
+                "koṭi",
+                "sahasrāṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "thousands of tens of millions of sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Thousands of śālagrāma stones, food for a thousand million Brahmins, thousands of tens of millions of sacrifices: one bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ajñānena kṛtaṃ pāpaṃ jñānenāpi kṛtaṃ ca yat",
+          "easy": "ajñānena kṛtaṃ pāpaṃ jñānenāpi kṛtaṃ ca yat",
+          "words": [
+            {
+              "form": "ajñānena",
+              "parts": [
+                "ajñānena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without knowing",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "done",
+              "confidence": "high"
+            },
+            {
+              "form": "pāpam",
+              "parts": [
+                "pāpam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "wrong",
+              "confidence": "high"
+            },
+            {
+              "form": "jñānena",
+              "parts": [
+                "jñānena"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "knowingly",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                3
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "kṛtam",
+              "parts": [
+                "kṛtam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "done",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "yat",
+              "parts": [
+                "yat"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "what",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tatsarvaṃ nāśamāyātu ekabilvaṃ śivārpaṇam",
+          "easy": "tatsarvaṃ nāśa-māyātu ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "nāśam",
+              "parts": [
+                "nāśam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "to an end",
+              "confidence": "high"
+            },
+            {
+              "form": "āyātu",
+              "parts": [
+                "āyātu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may it come",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "the two vowels stay apart, because of the pause",
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whatever wrong was done without knowing, and whatever was done knowingly, may all of it come to an end. One bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ekaikabilvapatreṇa koṭiyajñaphalaṃ labhet",
+          "easy": "ekaika-bilva-patreṇa koṭi-yajña-phalaṃ labhet",
+          "words": [
+            {
+              "form": "ekaikabilvapatreṇa",
+              "parts": [
+                "ekaika",
+                "bilva",
+                "patreṇa"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with each single bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "koṭiyajñaphalam",
+              "parts": [
+                "koṭi",
+                "yajña",
+                "phalam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the fruit of ten million sacrifices",
+              "confidence": "high"
+            },
+            {
+              "form": "labhet",
+              "parts": [
+                "labhet"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before l becomes ṃ",
+              "meaning": "one gains",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mahādevasya pūjārtham ekabilvaṃ śivārpaṇam",
+          "easy": "mahā-devasya pūjārtham ekabilvaṃ śivārpaṇam",
+          "words": [
+            {
+              "form": "mahādevasya",
+              "parts": [
+                "mahā",
+                "devasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of Mahādeva",
+              "confidence": "high"
+            },
+            {
+              "form": "pūjārtham",
+              "parts": [
+                "pūjā",
+                "artham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + a becomes ā"
+              ],
+              "meaning": "for the worship",
+              "confidence": "high"
+            },
+            {
+              "form": "ekabilvam",
+              "parts": [
+                "ekabilvam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "one bilva leaf",
+              "confidence": "high"
+            },
+            {
+              "form": "śivārpaṇam",
+              "parts": [
+                "śiva",
+                "arpaṇam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "an offering to Śiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "With each single bilva leaf one gains the fruit of ten million sacrifices. For the worship of Mahādeva, one bilva leaf is my offering to Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "bilvashtakam-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "amṛtodbhavavṛkṣasya mahādevapriyasya ca",
+          "easy": "amṛ-todbhava-vṛkṣasya mahā-deva-priyasya ca",
+          "words": [
+            {
+              "form": "amṛtodbhavavṛkṣasya",
+              "parts": [
+                "amṛta",
+                "udbhava",
+                "vṛkṣasya"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "of the tree that rose from the nectar",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādevapriyasya",
+              "parts": [
+                "mahā",
+                "deva",
+                "priyasya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "dear to Mahādeva",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "mucyante kaṇṭakāghātāḥ kaṇṭakebhyo hi mānavāḥ",
+          "easy": "mucyante kaṇṭa-kāghātāḥ kaṇṭakebhyo hi mānavāḥ",
+          "words": [
+            {
+              "form": "mucyante",
+              "parts": [
+                "mucyante"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "are freed",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭakāghātāḥ",
+              "parts": [
+                "kaṇṭaka",
+                "āghātāḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "wounded by thorns",
+              "confidence": "low",
+              "note": "The copy prints this without its ending. We added ḥ. It may once have been kaṇṭakāghātāt, \"from the wounds of thorns\"."
+            },
+            {
+              "form": "kaṇṭakebhyaḥ",
+              "parts": [
+                "kaṇṭakebhyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "from thorns",
+              "confidence": "high"
+            },
+            {
+              "form": "hi",
+              "parts": [
+                "hi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before h becomes o",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "mānavāḥ",
+              "parts": [
+                "mānavāḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "people",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "It is the tree that rose from the nectar and is dear to Mahādeva. By it people are freed from thorns and from their wounds.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

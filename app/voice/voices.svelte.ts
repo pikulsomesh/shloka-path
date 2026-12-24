@@ -2,6 +2,7 @@ import { SAMPLE_RATE } from '../player/sound'
 import { readVoice, writeVoice } from './file'
 import { louder, stretches } from './shape'
 import { keyOf, putTakes, putVoice, readAll, readSound, removeAll, removeTake, removeVoice, type Sound, type Take, type Voice } from './store'
+import { t } from '../lib/labels'
 
 /** A part of a longer recording, with a tap for the start of each line after the first. */
 export interface Marked {
@@ -67,7 +68,7 @@ class Voices {
   }
 
   async add(name: string): Promise<Voice> {
-    const voice = { id: crypto.randomUUID(), name: name.trim() || 'My voice' }
+    const voice = { id: crypto.randomUUID(), name: name.trim() || t('My voice') }
     await putVoice(voice)
     this.list = [...this.list, voice]
     // Asks the browser not to clear these when space runs low. Whatever it answers, the recordings are used the same way.
@@ -142,6 +143,6 @@ export const voices = new Voices()
 export async function voiceSamples(voice: string, verse: string, line: number): Promise<Float32Array> {
   const stretch = voices.take(voice, verse)?.lines[line]
   const sound = stretch && (await readSound(voice, verse))
-  if (!sound) throw new Error(`No recording of ${verse}`)
+  if (!sound) throw new Error(t`No recording of ${verse}`)
   return Float32Array.from(sound.subarray(Math.round(stretch.from * SAMPLE_RATE), Math.round(stretch.to * SAMPLE_RATE)), (sample) => sample / 32768)
 }

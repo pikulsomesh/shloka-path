@@ -1,0 +1,110 @@
+{
+  "id": "sri-rudram",
+  "title": "Śrī Rudram",
+  "about": "The Namakam and Chamakam, the great Vedic homage to Rudra, with a second version that has tone marks",
+  "order": 52,
+  "source": "Sanskrit Wikisource, revisions 398350, 398317 and 399162",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The Namakam is Taittirīya Saṃhitā 4.5.1 to 4.5.11 and the Chamakam is 4.7.1 to 4.7.11, of the Kṛṣṇa Yajurveda. The Vājasaneyi version is chapter 16 of the Vājasaneyi Saṃhitā, Mādhyandina school, as printed in the Rudrāṣṭādhyāyī. The Wikisource pages do not name the printed editions they were typed from.",
+  "gaps": [
+    "The Namakam and the Chamakam, the version most often chanted, have no tone marks. No free copy with them was found.",
+    "The Vājasaneyi version has tone marks, but no English meanings yet. Its wording and order differ from the Namakam, so its marks cannot be used for the Namakam.",
+    "The opening meditation and the closing prayers that some books print around the Rudram are not part of the Saṃhitā and are left out.",
+    "The numbers inside each section are this app’s own, to make a verse easy to find.",
+    "The English meanings were written for this app.",
+    "There is no recorded chanting. This text is recited with Vedic tones, and the voice this app uses for its recordings cannot keep them."
+  ],
+  "state": "Every verse of the Namakam and Chamakam has a meaning in English. The second version, with tone marks, has none. Word breaks are still to come.",
+  "divisions": [
+    {
+      "id": "namakam",
+      "title": "Namakam",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda, in 11 sections. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this version with them was found.",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        }
+      ]
+    },
+    {
+      "id": "chamakam",
+      "title": "Chamakam",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda, in 11 sections. This copy has no tone marks: a line below a letter shows a long vowel. No free copy of this version with them was found.",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        }
+      ]
+    },
+    {
+      "id": "shukla",
+      "title": "Vājasaneyi version",
+      "note": "Mādhyandina school of the Śukla Yajurveda, 66 verses, with tone marks. The source had slips, which were corrected against a second copy. Meanings are still to come.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

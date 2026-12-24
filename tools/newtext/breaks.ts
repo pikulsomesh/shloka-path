@@ -133,8 +133,8 @@ export function draftWords(printed: string, divided: Lexicon['divided']): { word
   }
 
   let text = ''
-  const words = groups.map(({ form, at }): Word => {
-    const joined = text ? join(text, form) : { text: form, change: null }
+  const words = groups.map(({ form, at }, i): Word => {
+    const joined = text ? join(text, form, groups[i - 1]!.form) : { text: form, change: null }
     text = joined.text
     const change = joined.change ? { join: joined.change } : {}
     const known = divided.get(comparable(form))

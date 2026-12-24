@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { forgetArrivals } from '../lib/local'
   import { thisDevice } from '../lib/this-device.svelte'
   import './buttons.css'
   import { carryNow } from '../carry/carry'
@@ -10,7 +11,9 @@
   import { keptInFile } from '../saved/format'
   import { saved } from '../saved/saved.svelte'
   import { resetSettings } from './settings-link.svelte'
+  import { deviceVoice } from '../device-voice/device-voice.svelte'
   import { voices } from '../voice/voices.svelte'
+  import { t } from '../lib/labels'
 
   let message = $state('')
   let asking = $state(false)
@@ -18,10 +21,11 @@
   let picker: HTMLInputElement
 
   /** What other pages keep about the learner on this device. */
-  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-speech-trial']
+  const placesAndChoices = ['shloka-path-city', 'shloka-path-city-days-ekadashi', 'shloka-path-city-days-festivals', 'shloka-path-ekadashi-keeps', 'shloka-path-ekadashi-place', 'shloka-path-ekadashi-view', 'shloka-path-reading-place', 'shloka-path.player', 'shloka-path-exported', 'shloka-path-own-verses', 'shloka-path-japa', 'shloka-path-sitting', 'shloka-path-sounds', 'shloka-path-birth-star', 'shloka-path-texts', 'shloka-path-text-places', 'shloka-path-speech-trial']
 
   function clearDevice() {
     thisDevice.choose('auto')
+    forgetArrivals()
     try {
       for (const key of placesAndChoices) {
         localStorage.removeItem(key)
@@ -33,8 +37,10 @@
     }
   }
 
-  function saving() {
-    if (!progress.store) throw new FormatError('This browser is not letting the app save, so there is nothing to export, import or delete.')
+  /** Somebody can press a button before the saved progress has been opened. */
+  async function saving() {
+    await progress.open()
+    if (!progress.store) throw new FormatError(t('This browser is not letting the app save, so there is nothing to export, import or delete.'))
     return progress.store
   }
 
@@ -52,7 +58,7 @@
 
   const exportFile = () =>
     attempt(async () => {
-      const store = saving()
+      const store = await saving()
       // A place that has only just moved belongs in the file too.
       await carryNow()
       const now = Date.now()
@@ -64,8 +70,8 @@
       link.click()
       noteExport(now)
       setTimeout(() => URL.revokeObjectURL(url), 60_000)
-      return `Your progress was sent to your downloads as ${name}.`
-    }, 'Your progress could not be exported. Try again.')
+      return t`Your progress was sent to your downloads as ${name}.`
+    }, t('Your progress could not be exported. Try again.'))
 
   async function importFile() {
     const file = picker.files?.[0]
@@ -76,39 +82,43 @@
       try {
         data = JSON.parse(text)
       } catch {
-        throw new FormatError('This is not a Shloka Path progress file.')
+        throw new FormatError(t('This is not a Shloka Path progress file.'))
       }
       const progressInFile = parseProgress(data)
       const kept = keptInFile(data)
-      const added = await saving().importFile(progressInFile)
+      const added = await (await saving()).importFile(progressInFile)
       const keptAdded = saved.add(kept)
       const history = added === 0
-        ? 'Everything in your practice history was already here.'
-        : `${added} new ${added === 1 ? 'entry was' : 'entries were'} added to your practice history.`
-      if (keptAdded === 0) return `Imported. ${history}`
-      return `Imported. ${history} ${keptAdded} ${keptAdded === 1 ? 'favourite or note was' : 'favourites and notes were'} added.`
-    }, 'The file could not be imported. Nothing was changed.')
+        ? t('Everything in your practice history was already here.')
+        : added === 1
+          ? t('1 new entry was added to your practice history.')
+          : t`${added} new entries were added to your practice history.`
+      if (keptAdded === 0) return t`Imported. ${history}`
+      return keptAdded === 1 ? t`Imported. ${history} 1 favourite or note was added.` : t`Imported. ${history} ${keptAdded} favourites and notes were added.`
+    }, t('The file could not be imported. Nothing was changed.'))
     // Lets the same file be chosen again.
     picker.value = ''
   }
 
   const remove = () =>
     attempt(async () => {
-      const store = saving()
+      const store = await saving()
       // Always, because this page may not know of a recording made in another tab, or of one it failed to list.
       await voices.removeAll()
       await deleteAllTakes()
+      await deviceVoice.remove()
       await store.clear()
       resetSettings()
       clearDevice()
       saved.clear()
       asking = false
-      return 'Your progress was deleted.'
-    }, 'Your progress could not be deleted. Try again.')
+      return t('Your progress was deleted.')
+    }, t('Your progress could not be deleted. Try again.'))
 </script>
 
 <section aria-labelledby="backup-heading">
   <h2 id="backup-heading">Your progress</h2>
+  <p><a class="reached go" href="#/progress">How far you have come</a></p>
   <p>
     Your progress is saved in this browser, which may clear it if space runs low. Export a file to keep a copy, or to
     import on another device. Importing adds to what is there and never removes anything. The file holds your favourites,

@@ -3,8 +3,6 @@
   import { meaningOfVerse } from '../lib/meanings'
   import { settings } from '../lib/settings.svelte'
   import DepthChoice from './DepthChoice.svelte'
-  import { findVerse } from '../lib/text'
-  import MeaningLabel from '../review/MeaningLabel.svelte'
   import Meaning from './Meaning.svelte'
   import { simpleMeaningOf } from './simple'
   import { verseSource } from './sources'
@@ -32,13 +30,7 @@
           <p>The short meaning is above. Choose “Full” to read the explanation.</p>
         {/if}
       {/if}
-      {#if settings.depth === 'simple' && simple}
-        <p class="source">Written by Claude. <a href="#/help/unreviewed">Unreviewed</a>.</p>
-      {:else if more}
-        <p class="source"><MeaningLabel id="sense/{findVerse(verse.id)?.text.id}/{verse.id}" meaning={more} {verse} /></p>
-      {:else}
-        <p>This verse has no explanation yet.</p>
-      {/if}
+      {#if !more && !(settings.depth === 'simple' && simple)}<p>This verse has no explanation yet.</p>{/if}
     {:catch}
       <p>The explanation could not be loaded. Check your connection, then close this and open it again.</p>
     {/await}

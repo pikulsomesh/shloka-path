@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { keepScreenOn } from '../ekadashi/wake-lock'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import AaButton from '../lib/AaButton.svelte'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
   import { names } from '../lib/text'
@@ -72,9 +72,9 @@
 
 <div class="page">
   <div class="row">
-    <a href="#/offering">Close</a>
+    <a class="chip" href="#/offering">Close</a>
     <h1>One by one</h1>
-    <span class="script"><ScriptButton /></span>
+    <span class="script"><AaButton /></span>
   </div>
 
   {#if done}
@@ -92,7 +92,6 @@
         <p><Meaning source={nameSource(name)} english={name.meaning} /></p>
       </div>
       <p class="count"><strong data-testid="place">{now}</strong> of {LAST}</p>
-      {#if file.review === 'unreviewed'}<span class="unreviewed">Unreviewed</span>{/if}
       {#if offering.failed}<p role="alert">This could not be saved. Tap to try again.</p>{/if}
     </div>
     <progress max={LAST} value={now} aria-label="Names said"></progress>
@@ -108,7 +107,7 @@
 <style>
   .page { display: flex; flex-direction: column; min-height: calc(100dvh - 3.25rem - env(safe-area-inset-top)); max-width: 44rem; margin: 0 auto; }
   .row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
-  .row a { justify-self: start; min-width: 2.75rem; line-height: 2.75rem; }
+  .row a { justify-self: start; padding: 0 0.8rem; }
   .script { justify-self: end; }
   h1 { font-size: 1.25rem; letter-spacing: 0; }
   .area {

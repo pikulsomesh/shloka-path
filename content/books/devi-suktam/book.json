@@ -1,0 +1,38 @@
+{
+  "id": "devi-suktam",
+  "title": "Devī Sūkta and Rātri Sūkta",
+  "about": "Two hymns of the Rigveda to the Goddess, recited with the Devī Māhātmya",
+  "order": 58,
+  "source": "Sanskrit Wikisource, revisions 400730 and 203194",
+  "licence": "CC BY-SA 4.0",
+  "edition": "The Devī Sūkta is hymn 10.125 and the Rātri Sūkta is hymn 10.127 of the Rigveda, Śākala school. The Wikisource pages do not name the printed editions they were typed from.",
+  "gaps": [
+    "Where the voice shakes on one syllable, printed books write a small 1 or 3. This app shows a plain high tone there, in verses 2 and 7 of the Devī Sūkta and 1, 2 and 6 of the Rātri Sūkta.",
+    "The later Devī Sūkta, “namo devyai mahādevyai”, is a different hymn. It stands in chapter 5 of the Devī Māhātmya.",
+    "The English meanings were written for this app.",
+    "There is no recorded chanting. This text is recited with Vedic tones, and the voice this app uses for its recordings cannot keep them."
+  ],
+  "divisionName": "Hymn",
+  "divisions": [
+    {
+      "id": "devi",
+      "title": "Devī Sūkta",
+      "note": "Rigveda 10.125, 8 verses, with tone marks. The Goddess speaks of herself.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "ratri",
+      "title": "Rātri Sūkta",
+      "note": "Rigveda 10.127, 8 verses, with tone marks. To the goddess Night.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

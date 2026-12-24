@@ -16,11 +16,12 @@
          Its words are those of app/pages/Opening.svelte, which tests/browser/speed.spec.ts compares. -->
     <div id="app">
       <div class="arriving" hidden>
-        <p class="name">Shloka Path</p>
+        <p class="name">Śloka Path</p>
         <div class="welcome" hidden>
-          <p class="today">Today</p>
+          <p class="today">Home</p>
           <section>
-            <p class="words" lang="sa">विश्वं विष्णुर्वषट्कारो</p>
+            <p class="words" lang="sa">विष्णु सहस्रनाम</p>
+            <p class="new">New here? Start with the button below.</p>
             <h2>Learn to recite the Viṣṇu Sahasranāma</h2>
             <p>Long Sanskrit words are split into short pieces. Say the pieces in a row and you have the whole line.</p>
           </section>
@@ -34,11 +35,12 @@
         const { theme } = JSON.parse(localStorage.getItem('shloka-path-settings')) ?? {}
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
       } catch {}
-      // Somebody who has been here before has the app on the device, where it opens at once.
+      // Somebody who has been here before has the app on the device, where it opens at once. A link that sets the language
+      // shows no English welcome first.
       try {
         if (localStorage.length === 0) {
           document.querySelector('.arriving').hidden = false
-          document.querySelector('.welcome').hidden = !/^(#\/?(today)?)?$/.test(location.hash)
+          document.querySelector('.welcome').hidden = !/^(#\/?(today)?)?$/.test(location.hash) || /[?&](language|script)=/.test(location.search)
         }
       } catch {}
     </script>

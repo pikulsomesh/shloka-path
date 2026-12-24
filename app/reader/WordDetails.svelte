@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Verse, Word } from '../../content/types'
   import WordEntry from './WordEntry.svelte'
+  import { openDialog } from '../lib/dialog'
   import { reportLink } from '../lib/text'
   import WordSound from './WordSound.svelte'
   import { wordClips } from './words'
@@ -18,12 +19,6 @@
 
   const clips = $derived(verse?.lines[line] ? wordClips(verse.lines[line], words) : [])
 
-  function open(dialog: HTMLDialogElement) {
-    if (beside) dialog.show()
-    else dialog.showModal()
-    dialog.focus({ preventScroll: true }) // Otherwise the first link or button inside is highlighted.
-  }
-
   let dialog: HTMLDialogElement
 
   /** The browser only does this itself for a dialog over the page. */
@@ -38,7 +33,7 @@
 <dialog
   bind:this={dialog}
   class={{ beside }}
-  {@attach open}
+  {@attach (dialog) => openDialog(dialog, beside)}
   {onclose}
   tabindex="-1"
   onclick={(event) => !beside && event.target === event.currentTarget && event.currentTarget.close()}
@@ -48,7 +43,7 @@
     {#each clips as clip (clip.id)}<WordSound {clip} />{/each}
     {#each words as word, i (i)}<WordEntry {word} />{/each}
     <footer>
-      {#if verse}<a href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}
+      {#if verse}<a class="chip" href={reportLink(verse, line, words)} target="_blank" rel="noreferrer">Report a mistake</a>{/if}
       <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
     </footer>
   </div>
@@ -90,6 +85,5 @@
     background: var(--raised);
     border-top: 1px solid var(--line);
   }
-  footer a { line-height: 2.75rem; }
   button { min-height: 2.75rem; margin-left: auto; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); cursor: pointer; }
 </style>

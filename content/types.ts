@@ -1,12 +1,20 @@
 export type Confidence = 'high' | 'medium' | 'low'
 export type Review = 'unreviewed' | 'approved'
 
+/** The shelf a text stands on. Their names are in app/lib/shelves.svelte.ts. */
+export type Kind = 'names' | 'scripture' | 'venkatesha' | 'hymns' | 'prayers'
+
+/** The language a text is written in. Another one also needs its name in app/lib/text-language.ts. */
+export type TextLanguage = 'sa' | 'or' | 'awa'
+
 /** content/texts/<id>/text.json */
 export interface TextInfo {
   id: string
   title: string
   /** Place in the list of texts, lowest first. */
   order: number
+  kind: Kind
+  language: TextLanguage
   source: string
   licence: string
 }
@@ -27,7 +35,9 @@ export interface Verse {
   section: string
   /** The printed verse number. Missing for prose and unnumbered verses. */
   number?: number
-  /** A key of METRES in app/lib/metre.ts, or "prose". */
+  /** The song it is a stanza of, in a text where songs stand between other verses. */
+  song?: number
+  /** A key of METRES in app/lib/metre.ts, "prose", or "names" for a list with one name on each line, which is practised like a verse. */
   metre: string
   /** Why a line does not have the usual number of syllables. Required when one does not. */
   metreNote?: string

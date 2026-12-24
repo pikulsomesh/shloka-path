@@ -1,23 +1,3251 @@
 {
-  "id": "padma-purana",
-  "title": "Padma Purāṇa",
-  "about": "One of the eighteen great Purāṇas, in seven parts",
-  "order": 1,
-  "source": "Sanskrit Wikisource",
-  "licence": "CC BY-SA 4.0",
-  "edition": "Sample.",
-  "gaps": [],
-  "divisions": [
+ "id": "padma-purana",
+ "title": "Padma Purāṇa",
+ "about": "One of the eighteen great Purāṇas, in seven parts",
+ "order": 1,
+ "source": "Sanskrit Wikisource, where above all the user Puranastudy added it",
+ "licence": "CC BY-SA 4.0",
+ "edition": "The text as it stands on Sanskrit Wikisource, in seven parts with 693 chapters. Its pages were last changed between 2015 and 2025, and were read on 22 December 2026. Notes at the end of the first and the last part say that the text was typed from an edition by Khemraj Shri Krishna Das, 1984, for the Vedic Literature Collection of Maharishi University of Management. We have not compared it with that book. Other versions of the Purāṇa have five or six parts, in another order, so a chapter number from another book may not match.",
+ "state": "The whole Sanskrit text, with an English meaning for every verse. Word breaks are only in chapter 40 of the Uttara Khaṇḍa.",
+ "gaps": [
+  "The end of 3 chapters is missing in the source: Pātāla Khaṇḍa 104, Uttara Khaṇḍa 135 and Kriyā Khaṇḍa 6.",
+  "The text was compared with the number of verses in the source’s own table of contents. 503 of the 536 chapters that could be compared agree, and most of the others differ by a few verses or by a slip in the table.",
+  "Typing slips of the source are still in the text. Only signs, spacing, doubled letters such as rtt, and mistyped verse numbers were made regular.",
+  "The names of the chapters come from their closing lines. Chapters without a name have none there."
+ ],
+ "divisionName": "part",
+ "divisions": [
+  {
+   "id": "1",
+   "title": "Sṛṣṭi Khaṇḍa",
+   "chapters": [
     {
-      "id": "6",
-      "title": "Uttara Khaṇḍa",
-      "chapters": [
-        {
-          "id": "40",
-          "title": "Saphalā Ekādaśī",
-          "detailed": "padma-purana-6-40"
-        }
-      ]
+     "id": "1",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "title": "Lakṣmyutpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Dakṣayajñavidhvaṃsaḥ",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "title": "Manvantaravarṇanam",
+     "note": "The verse numbers in the source go from 46 to 48, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "title": "Sādhāraṇābhyudayakīrtanam",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Pitṛmāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "title": "Śrāddhaprakaraṇam",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "title": "Yaduvaṃśakīrtanam",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "title": "Avatāracaritam",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "title": "Kṣetravāsamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "title": "Gāyatrīsaṅgrahaḥ",
+     "note": "The verse numbers in the source go from 117 to 119, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "title": "Sāvitrī vivādagāyatrī varapradānam",
+     "note": "A sign in the source could not be read and was left out.",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "title": "Saptarṣisaṃvādaḥ",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "title": "Snānavidhiḥ",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "title": "Veśyāvratakathanam",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "title": "Aṅgārakacaturthīvratam",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "title": "Ādityaśayanavratam",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "title": "Rohiṇīcandraśayanavratam",
+     "note": "The verse numbers in the source go from 5 to 8, so lines may be missing there. The table of contents of the source counts 31 verses here, and the text has 30.",
+     "meanings": true
+    },
+    {
+     "id": "27",
+     "title": "Taṭākapratiṣṭhāvidhiḥ",
+     "meanings": true
+    },
+    {
+     "id": "28",
+     "title": "Vṛkṣāropaṇavidhiḥ",
+     "meanings": true
+    },
+    {
+     "id": "29",
+     "meanings": true
+    },
+    {
+     "id": "30",
+     "title": "Viṣṇupadotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "31",
+     "title": "Śivadūtīcaritam",
+     "meanings": true
+    },
+    {
+     "id": "32",
+     "title": "Tīrthāvatāraḥ",
+     "meanings": true
+    },
+    {
+     "id": "33",
+     "title": "Mārkaṇḍeyāśramadarśanam",
+     "meanings": true
+    },
+    {
+     "id": "34",
+     "title": "Brahmāṇḍadānam",
+     "meanings": true
+    },
+    {
+     "id": "35",
+     "title": "Śūdratāpasavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "36",
+     "title": "Rāmāgastyasaṃvādaḥ",
+     "note": "The verse numbers in the source go from 123 to 127, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "37",
+     "title": "Yajñanivāraṇam",
+     "meanings": true
+    },
+    {
+     "id": "38",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "title": "Padmaprādurbhāvaḥ",
+     "note": "A sign in the source could not be read and was left out.",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "title": "Daityasenāvarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "41",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "title": "Devāsurasaṅgrāme tārakajayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "title": "Gaurīvivāhavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "title": "Kumārasambhavatārakavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "title": "Narasiṃhaprādurbhāvaḥ",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "title": "Brāhmaṇasaṃskāraḥ",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "title": "Garuḍotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "title": "Sadācāravarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "title": "Pañcākhyānaḥ",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "title": "Pativratopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "title": "Strīṇāmākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "title": "Śūdrasyālobhākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "title": "Ahalyāharaṇam",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "title": "Lauhityotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "title": "Pañcākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "title": "Khātādikīrtanam",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "title": "Rudrākṣamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "title": "Tulasīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "title": "Tulasīstavamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "title": "Gaṅgāmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "63",
+     "title": "Gaṇapatistotram",
+     "meanings": true
+    },
+    {
+     "id": "64",
+     "title": "Gaṇapatistotram",
+     "meanings": true
+    },
+    {
+     "id": "65",
+     "title": "Kālakeyavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "66",
+     "title": "Kāleyavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "67",
+     "title": "Balanamucivadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "68",
+     "meanings": true
+    },
+    {
+     "id": "69",
+     "title": "Tāreyavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "70",
+     "title": "Devāntakardurdharṣadurmukhavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "71",
+     "title": "Dvitīya namucivadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "72",
+     "title": "Madhuvadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "73",
+     "title": "Vṛtrāsuravadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "74",
+     "title": "Traipurivimardaḥ",
+     "meanings": true
+    },
+    {
+     "id": "75",
+     "title": "Devāsurasaṅgrāmasamāptau vijayastotram",
+     "meanings": true
+    },
+    {
+     "id": "76",
+     "title": "Puṇyavyaktiḥ",
+     "meanings": true
+    },
+    {
+     "id": "77",
+     "title": "Arkāṅgasaptamīvratam",
+     "meanings": true
+    },
+    {
+     "id": "78",
+     "meanings": true
+    },
+    {
+     "id": "79",
+     "title": "Bhadreśvarākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "80",
+     "meanings": true
+    },
+    {
+     "id": "81",
+     "title": "Bhaumotpattipūjanam",
+     "meanings": true
+    },
+    {
+     "id": "82",
+     "title": "Purāṇāvatāre grahārcanavarṇanam",
+     "meanings": true
     }
-  ]
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Bhūmi Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Devāsure indrābhiṣekaḥ",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "title": "Devāsure ditivilāpaḥ",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "title": "Devāsureśarīrakathanam",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "title": "Devāsure ditisambodhanam",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Daityatapaścaryāvarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "title": "Pāpamaraṇavivakṣā",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "title": "Pāpapuṇyavivakṣā",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "title": "Suvratotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "title": "Aindre suvratopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "title": "Baladaityavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "title": "Vṛtravañcanam",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "title": "Vṛtrāsuravadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "title": "Marudutpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "27",
+     "title": "Rājyābhiṣekaḥ",
+     "meanings": true
+    },
+    {
+     "id": "28",
+     "meanings": true
+    },
+    {
+     "id": "29",
+     "meanings": true
+    },
+    {
+     "id": "30",
+     "meanings": true
+    },
+    {
+     "id": "31",
+     "meanings": true
+    },
+    {
+     "id": "32",
+     "title": "Aṅgavarapradānam",
+     "meanings": true
+    },
+    {
+     "id": "33",
+     "title": "Sunīthācaritam",
+     "meanings": true
+    },
+    {
+     "id": "34",
+     "meanings": true
+    },
+    {
+     "id": "35",
+     "meanings": true
+    },
+    {
+     "id": "36",
+     "meanings": true
+    },
+    {
+     "id": "37",
+     "meanings": true
+    },
+    {
+     "id": "38",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "meanings": true
+    },
+    {
+     "id": "41",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "title": "Sukalācaritre sudevāsvargārohaṇam",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "meanings": true
+    },
+    {
+     "id": "63",
+     "meanings": true
+    },
+    {
+     "id": "64",
+     "meanings": true
+    },
+    {
+     "id": "65",
+     "meanings": true
+    },
+    {
+     "id": "66",
+     "meanings": true
+    },
+    {
+     "id": "67",
+     "meanings": true
+    },
+    {
+     "id": "68",
+     "meanings": true
+    },
+    {
+     "id": "69",
+     "meanings": true
+    },
+    {
+     "id": "70",
+     "meanings": true
+    },
+    {
+     "id": "71",
+     "meanings": true
+    },
+    {
+     "id": "72",
+     "meanings": true
+    },
+    {
+     "id": "73",
+     "meanings": true
+    },
+    {
+     "id": "74",
+     "meanings": true
+    },
+    {
+     "id": "75",
+     "meanings": true
+    },
+    {
+     "id": "76",
+     "meanings": true
+    },
+    {
+     "id": "77",
+     "meanings": true
+    },
+    {
+     "id": "78",
+     "meanings": true
+    },
+    {
+     "id": "79",
+     "meanings": true
+    },
+    {
+     "id": "80",
+     "meanings": true
+    },
+    {
+     "id": "81",
+     "meanings": true
+    },
+    {
+     "id": "82",
+     "meanings": true
+    },
+    {
+     "id": "83",
+     "title": "Pitṛtīrthavarṇane yayāticaritre yayāteḥ svargārohaṇam",
+     "meanings": true
+    },
+    {
+     "id": "84",
+     "title": "Mātāpitṛtīrthamāhātmyavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "85",
+     "meanings": true
+    },
+    {
+     "id": "86",
+     "meanings": true
+    },
+    {
+     "id": "87",
+     "meanings": true
+    },
+    {
+     "id": "88",
+     "meanings": true
+    },
+    {
+     "id": "89",
+     "meanings": true
+    },
+    {
+     "id": "90",
+     "meanings": true
+    },
+    {
+     "id": "91",
+     "meanings": true
+    },
+    {
+     "id": "92",
+     "meanings": true
+    },
+    {
+     "id": "93",
+     "meanings": true
+    },
+    {
+     "id": "94",
+     "meanings": true
+    },
+    {
+     "id": "95",
+     "meanings": true
+    },
+    {
+     "id": "96",
+     "meanings": true
+    },
+    {
+     "id": "97",
+     "meanings": true
+    },
+    {
+     "id": "98",
+     "meanings": true
+    },
+    {
+     "id": "99",
+     "meanings": true
+    },
+    {
+     "id": "100",
+     "meanings": true
+    },
+    {
+     "id": "101",
+     "meanings": true
+    },
+    {
+     "id": "102",
+     "note": "A sign in the source could not be read and was left out.",
+     "meanings": true
+    },
+    {
+     "id": "103",
+     "note": "A sign in the source could not be read and was left out.",
+     "meanings": true
+    },
+    {
+     "id": "104",
+     "meanings": true
+    },
+    {
+     "id": "105",
+     "meanings": true
+    },
+    {
+     "id": "106",
+     "meanings": true
+    },
+    {
+     "id": "107",
+     "meanings": true
+    },
+    {
+     "id": "108",
+     "meanings": true
+    },
+    {
+     "id": "109",
+     "meanings": true
+    },
+    {
+     "id": "110",
+     "meanings": true
+    },
+    {
+     "id": "111",
+     "meanings": true
+    },
+    {
+     "id": "112",
+     "meanings": true
+    },
+    {
+     "id": "113",
+     "meanings": true
+    },
+    {
+     "id": "114",
+     "meanings": true
+    },
+    {
+     "id": "115",
+     "meanings": true
+    },
+    {
+     "id": "116",
+     "meanings": true
+    },
+    {
+     "id": "117",
+     "meanings": true
+    },
+    {
+     "id": "118",
+     "meanings": true
+    },
+    {
+     "id": "119",
+     "meanings": true
+    },
+    {
+     "id": "120",
+     "meanings": true
+    },
+    {
+     "id": "121",
+     "meanings": true
+    },
+    {
+     "id": "122",
+     "meanings": true
+    },
+    {
+     "id": "123",
+     "meanings": true
+    },
+    {
+     "id": "124",
+     "meanings": true
+    },
+    {
+     "id": "125",
+     "meanings": true
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Svarga Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "title": "Puṣkaratīrthamāhātmya varṇanam",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "note": "The closing line of this chapter is missing in the source.",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "meanings": true
+    },
+    {
+     "id": "27",
+     "meanings": true
+    },
+    {
+     "id": "28",
+     "note": "The closing line of this chapter is missing in the source.",
+     "meanings": true
+    },
+    {
+     "id": "29",
+     "meanings": true
+    },
+    {
+     "id": "30",
+     "meanings": true
+    },
+    {
+     "id": "31",
+     "meanings": true
+    },
+    {
+     "id": "32",
+     "note": "The closing line of this chapter is missing in the source.",
+     "meanings": true
+    },
+    {
+     "id": "33",
+     "meanings": true
+    },
+    {
+     "id": "34",
+     "meanings": true
+    },
+    {
+     "id": "35",
+     "meanings": true
+    },
+    {
+     "id": "36",
+     "meanings": true
+    },
+    {
+     "id": "37",
+     "meanings": true
+    },
+    {
+     "id": "38",
+     "title": "Gayāditīrthamāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "title": "Nānāvidhatīrthakathanam",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "meanings": true
+    },
+    {
+     "id": "41",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "title": "Prayāgamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "title": "Viṣṇubhaktipraśaṃsanam",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "title": "Karmayogakathanam",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "title": "Karmayogakathanam",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "title": "Bhakṣyābhakṣyaniyamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "title": "Gṛhasthadharmanirṇayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "title": "Yatidharmanirūpaṇam",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "meanings": true
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Brahma Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "title": "Harimandiralepanamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "title": "Dīpadānamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "title": "Jayantīvratamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Karmavipākakathanam",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "title": "Śrīrādhāṣṭamīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "title": "Samudramathanam",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Samudramathanam",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "title": "Brāhmaṇapālanam",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "title": "Harijanmāṣṭamīvratamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "title": "Brāhmaṇamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "title": "Harivāsaramāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "title": "Rādhādāmodarapūjāmāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "title": "Tulasyā māhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "title": "Viṣṇupañcakamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "meanings": true
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Pātāla Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "title": "Rāmāśvamedhe raghunāthasya bharatāvāsanandigrāmadarśanaḥ",
+     "note": "The table of contents of the source counts 45 verses here, and the text has 42.",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "title": "Rāmarājadhānīdarśanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "title": "Rāmāśvamedhe raghunāthasya purapraveśanam",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "title": "Rāmāśvamedhe raghuvarasya rājyābhiṣekaḥ",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Rāmāśvamedhe agastyasamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "title": "Rāmāśvamedhe rāvaṇotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "title": "Rāmāśvamedhe rāvaṇotpattivipattikathanam",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "title": "Rāmāśvamedhe sarvadharmopadeśaḥ",
+     "note": "The table of contents of the source counts 67 verses here, and the text has 63.",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Rāmāśvamedhe śatrughnaśikṣākathanam",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "title": "Rāmāśvamedhe hayamocana puṣkalabhāryāsamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "title": "Rāmāśvamedhe kāmākṣopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "title": "Rāmāśvamedhe śatrughnāhicchatrāpurīpraveśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "title": "Rāmāśvamedhe cyavanopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "title": "Rāmāśvamedhe cyavanasya tapobhogavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "title": "Rāmāśvamedhe cyavanāśrame hayagamanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "title": "Rāmāśvamedhe brāhmaṇasamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "title": "Rāmāśvamedhe ratnagrīvasya tīrthaprayāṇam",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "title": "Gaṇḍakīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "title": "Rāmāśvamedhe saṃnyāsidarśanam",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "title": "Rāmāśvamedhe nīlagirimahimavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "title": "Rāmāśvamedhe rājaputrayuddhakathanam",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "title": "Rāmāśvamedhe puṣkalavijayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "title": "Rāmāśvamedhe subāhusainyasamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "title": "Rāmāśvamedhe gadāyuddham",
+     "meanings": true
+    },
+    {
+     "id": "27",
+     "title": "Rāmāśvamedhe citrāṅgavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "28",
+     "title": "Rāmāśvamedhe subāhuparājayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "29",
+     "title": "Rāmāśvamedhe śatrughnasya subāhunā saha niryāṇam",
+     "meanings": true
+    },
+    {
+     "id": "30",
+     "title": "Janakena narakasthaprāṇimocanam",
+     "meanings": true
+    },
+    {
+     "id": "31",
+     "title": "Dhenuvratavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "32",
+     "title": "Rāmāśvamedhe satyavatsamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "33",
+     "title": "Rāmāśvamedhe vīrapratijñākathanam",
+     "meanings": true
+    },
+    {
+     "id": "34",
+     "title": "Rāmāśvamedhe vidyunmāli",
+     "meanings": true
+    },
+    {
+     "id": "35",
+     "title": "Lomaśāraṇyakasaṃvādaḥ",
+     "meanings": true
+    },
+    {
+     "id": "36",
+     "title": "Rāmacaritrakathanam",
+     "meanings": true
+    },
+    {
+     "id": "37",
+     "title": "Rāmāśvamedhe āraṇyakamunerviṣṇulokagamanam",
+     "meanings": true
+    },
+    {
+     "id": "38",
+     "title": "Rāmāśvamedhe śatrughnasya yoginīdarśanajalamadhyādvāhaprāptiḥ",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "title": "Rāmāśvamedhe vīramaṇiputreṇa hayagrahaṇam",
+     "note": "The table of contents of the source counts 57 verses here, and the text has 56.",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "title": "Rāmāśvamedhe vīra maṇinā saha yuddhaniścayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "41",
+     "title": "Rāmāśvamedhe rukmāṅgadaparājaya puṣkalavijayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "title": "Rāmāśvamedhe vīramaṇeḥ parābhavaḥ",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "title": "Rāmāśvamedhe puṣkalaśatrughnaparājayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "title": "Rāmāśvamedhe droṇagirau devānāṃ parājayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "title": "Rāmāśvamedhe śrīrāmasamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "title": "Rāmāśvamedhe hayaprasthānam",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "title": "Rāmāśvamedhe śāpakīrtanam",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "title": "Rāmāśvamedhe suratharājñā hayagrahaṇam",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "title": "Rāmāśvamedhe surathadūtayoḥ saṃvādaḥ",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "title": "Rāmāśvamedhepuṣkalamocanam",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "title": "Rāmāśvamedhe surathavijayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "title": "Rāmāśvamedhe raghunāthasamāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "title": "Rāmāśvamedhe lavena hayabandhanam",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "title": "Rāmāśvamedhe cāranirīkṣaṇam",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "title": "Rāmāśvamedhe bharatavākyam",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "title": "Rāmāśvamedhe rajakaprāgjanmakathanam",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "title": "Rāmāśvamedhe jānakyā gaṅgādarśanam",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "title": "Rāmāśvamedhe kuśalavotpattikathānakam",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "title": "Rāmāśvamedhe kuśalavayuddhe sainyaparājaya kālajitsenānīmaraṇam",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "title": "Rāmāśvamedhe hanumatpatanam",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "title": "Rāmāśvamedhe lavamūrcchā",
+     "meanings": true
+    },
+    {
+     "id": "63",
+     "title": "Rāmāśvamedhe śatrughnamūrcchane kuśajayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "64",
+     "title": "Rāmāśvamedhe sainyajīvanam",
+     "meanings": true
+    },
+    {
+     "id": "65",
+     "title": "Rāmāśvamedhe sumatinivedanam",
+     "meanings": true
+    },
+    {
+     "id": "66",
+     "title": "Rāmāśvamedhe rāmāyaṇagānam",
+     "meanings": true
+    },
+    {
+     "id": "67",
+     "title": "Rāmāśvamedhe yajñaprārambhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "68",
+     "meanings": true
+    },
+    {
+     "id": "69",
+     "meanings": true
+    },
+    {
+     "id": "70",
+     "meanings": true
+    },
+    {
+     "id": "71",
+     "meanings": true
+    },
+    {
+     "id": "72",
+     "meanings": true
+    },
+    {
+     "id": "73",
+     "title": "Vṛndāvanādimathurāmāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "74",
+     "title": "Arjunyanunayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "75",
+     "meanings": true
+    },
+    {
+     "id": "76",
+     "meanings": true
+    },
+    {
+     "id": "77",
+     "title": "Śrīkṛṣṇarūpavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "78",
+     "meanings": true
+    },
+    {
+     "id": "79",
+     "title": "Tilakādinirṇayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "80",
+     "meanings": true
+    },
+    {
+     "id": "81",
+     "meanings": true
+    },
+    {
+     "id": "82",
+     "meanings": true
+    },
+    {
+     "id": "83",
+     "meanings": true
+    },
+    {
+     "id": "84",
+     "title": "Bhagavaddhynāvarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "85",
+     "meanings": true
+    },
+    {
+     "id": "86",
+     "meanings": true
+    },
+    {
+     "id": "87",
+     "meanings": true
+    },
+    {
+     "id": "88",
+     "note": "The verse numbers in the source go from 4 to 7, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "89",
+     "meanings": true
+    },
+    {
+     "id": "90",
+     "meanings": true
+    },
+    {
+     "id": "91",
+     "meanings": true
+    },
+    {
+     "id": "92",
+     "meanings": true
+    },
+    {
+     "id": "93",
+     "meanings": true
+    },
+    {
+     "id": "94",
+     "title": "Pāpapraśamanam",
+     "meanings": true
+    },
+    {
+     "id": "95",
+     "meanings": true
+    },
+    {
+     "id": "96",
+     "meanings": true
+    },
+    {
+     "id": "97",
+     "meanings": true
+    },
+    {
+     "id": "98",
+     "note": "The verse numbers in the source go from 117 to 119, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "99",
+     "meanings": true
+    },
+    {
+     "id": "100",
+     "meanings": true
+    },
+    {
+     "id": "101",
+     "meanings": true
+    },
+    {
+     "id": "102",
+     "meanings": true
+    },
+    {
+     "id": "103",
+     "meanings": true
+    },
+    {
+     "id": "104",
+     "note": "The source breaks off at verse 100. Its table of contents counts 170 verses, so the end of the chapter is missing.",
+     "meanings": true
+    },
+    {
+     "id": "105",
+     "meanings": true
+    },
+    {
+     "id": "106",
+     "meanings": true
+    },
+    {
+     "id": "107",
+     "meanings": true
+    },
+    {
+     "id": "108",
+     "meanings": true
+    },
+    {
+     "id": "109",
+     "meanings": true
+    },
+    {
+     "id": "110",
+     "title": "Śivapūjāmāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "111",
+     "note": "The verse numbers in the source go from 37 to 39, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "112",
+     "title": "Śivam",
+     "meanings": true
+    },
+    {
+     "id": "113",
+     "meanings": true
+    },
+    {
+     "id": "114",
+     "note": "The verse numbers in the source go from 477 to 480, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "115",
+     "title": "Purāṇamāhātmyakathanam",
+     "meanings": true
+    },
+    {
+     "id": "116",
+     "title": "Purākalpīyarāmāyaṇakathanam",
+     "note": "The verse numbers in the source go from 76 to 78, 79 to 81, 81 to 83, 106 to 108, 154 to 156 and 234 to 236, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "117",
+     "title": "Uparibhāge rāmamokṣaḥ",
+     "note": "The verse numbers in the source go from 219 to 221, so lines may be missing there.",
+     "meanings": true
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Uttara Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "title": "Bījasamuccayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "title": "Rudraprasādaḥ",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "title": "Jālandharotpatti brahmāgamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "title": "Vṛndāvivāho jālandharābhiṣekaḥ",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Devadānavayuddham",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "title": "Baladaitya svargārohaṇam",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "title": "Sarva devatejomayacakrotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Kailāsādrāhupratyāgamanam",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "title": "Daityasainyaparājayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "title": "Śrīmahādevaraṇamāgamanam",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "title": "Jālandharamāyāmaheśāgamanam",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "title": "Śrīmanmādhavamāyākathanam",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "title": "Vṛndāyā brahmapadaprāptiḥ",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "title": "Jālandharasya māyārūpaparityāgaḥ",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "title": "Śukrayonipraveśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "title": "Gaṅgotpattipūrvakaṃ haridvāramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "title": "Gaṅgāprayāgayamunāstutiḥ",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "title": "Tulasīśālagrāmamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "title": "Tulasītrirātravratavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "title": "Annadānapraśaṃsā",
+     "meanings": true
+    },
+    {
+     "id": "27",
+     "title": "Vṛkṣaprapāsarovaratapo’dhyayana dharmavyākhyāna māhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "28",
+     "meanings": true
+    },
+    {
+     "id": "29",
+     "title": "Gopīcandanamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "30",
+     "title": "Dīpavratamāhātmyam",
+     "note": "The verse numbers in the source go from 52 to 54, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "31",
+     "title": "Janmāṣṭamīvratam",
+     "meanings": true
+    },
+    {
+     "id": "32",
+     "meanings": true
+    },
+    {
+     "id": "33",
+     "title": "Daśarathakṛtaśanistotram",
+     "meanings": true
+    },
+    {
+     "id": "34",
+     "title": "Trispṛśākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "35",
+     "title": "Unmīlanīvratam",
+     "meanings": true
+    },
+    {
+     "id": "36",
+     "title": "Pakṣavarddhanī ekādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "37",
+     "title": "Dvādaśīekādaśījāgaraṇamahimā",
+     "meanings": true
+    },
+    {
+     "id": "38",
+     "meanings": true
+    },
+    {
+     "id": "39",
+     "title": "Mārgaśīrṣaśukla mokṣadā ekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "40",
+     "title": "Pauṣakṛṣṇāsaphalaikādaśī",
+     "detailed": "padma-purana-6-40",
+     "meanings": true
+    },
+    {
+     "id": "41",
+     "title": "Pauṣaśuklaputradaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "42",
+     "title": "Māghakṛṣṇāṣaṭtilaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "43",
+     "title": "Māghaśuklajayaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "44",
+     "title": "Phālgunakṛṣṇāvijayāmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "45",
+     "title": "Phālgunaśuklāmalakyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "46",
+     "title": "Caitrakṛṣṇaikādaśī pāpamocanī",
+     "meanings": true
+    },
+    {
+     "id": "47",
+     "title": "Caitraśuklā kāmadā",
+     "meanings": true
+    },
+    {
+     "id": "48",
+     "title": "Vaiśākhakṛṣṇavarūthinī ekādaśī",
+     "note": "The table of contents of the source counts 27 verses here, and the text has 25.",
+     "meanings": true
+    },
+    {
+     "id": "49",
+     "title": "Vaiśākhaśukle mohanyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "50",
+     "title": "Jyeṣṭhakṛṣṇāparaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "51",
+     "title": "Jyeṣṭhaśuklā nirjalaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "52",
+     "title": "Āṣāḍhakṛṣṇayoginyekādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "53",
+     "title": "Devaśayanyekādaśī",
+     "meanings": true
+    },
+    {
+     "id": "54",
+     "title": "Śrāvaṇakṛṣṇaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "55",
+     "title": "Śrāvaṇaśuklāpavitrāropaṇī putradaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "56",
+     "title": "Bhādrapadakṛṣṇājaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "57",
+     "title": "Bhādrapadaśuklā padmaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "58",
+     "meanings": true
+    },
+    {
+     "id": "59",
+     "title": "Āśvinaśuklapāpāṅkuśaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "60",
+     "title": "Kārtika kṛṣṇā ramaikādaśī",
+     "meanings": true
+    },
+    {
+     "id": "61",
+     "title": "Kārttike śuklaikādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "62",
+     "title": "Puruṣottamamāsasya kṛṣṇā kamalā",
+     "meanings": true
+    },
+    {
+     "id": "63",
+     "title": "Puruṣottamamāsasya śuklā kāmadā",
+     "meanings": true
+    },
+    {
+     "id": "64",
+     "title": "Cāturmāsyamahimā",
+     "meanings": true
+    },
+    {
+     "id": "65",
+     "title": "Cāturmāsyodyāpanam",
+     "meanings": true
+    },
+    {
+     "id": "66",
+     "title": "Yamārādhanam",
+     "meanings": true
+    },
+    {
+     "id": "67",
+     "meanings": true
+    },
+    {
+     "id": "68",
+     "title": "Vaiṣṇavamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "69",
+     "title": "Śravaṇadvādaśīvratam",
+     "meanings": true
+    },
+    {
+     "id": "70",
+     "title": "Nadītrirātravratam",
+     "meanings": true
+    },
+    {
+     "id": "71",
+     "title": "Viṣṇoḥ",
+     "meanings": true
+    },
+    {
+     "id": "72",
+     "title": "Sahasram",
+     "meanings": true
+    },
+    {
+     "id": "73",
+     "title": "Rāmakṣāstotram",
+     "meanings": true
+    },
+    {
+     "id": "74",
+     "title": "Dānadharmaḥ",
+     "meanings": true
+    },
+    {
+     "id": "75",
+     "title": "Gaṇḍikātīrthamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "76",
+     "title": "Ābhyudayikamūrdhvadaihikastotram",
+     "meanings": true
+    },
+    {
+     "id": "77",
+     "title": "Ṛṣipañcamīvratam",
+     "meanings": true
+    },
+    {
+     "id": "78",
+     "title": "Apāmārjanastotram",
+     "meanings": true
+    },
+    {
+     "id": "79",
+     "title": "Apāmārjanamahimā",
+     "meanings": true
+    },
+    {
+     "id": "80",
+     "meanings": true
+    },
+    {
+     "id": "81",
+     "title": "Gaṅgāmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "82",
+     "title": "Dāsavaiṣṇavānāṃ mahimā",
+     "meanings": true
+    },
+    {
+     "id": "83",
+     "title": "Dolāmahotsavaḥ",
+     "meanings": true
+    },
+    {
+     "id": "84",
+     "title": "Damanakamahotsavaḥ",
+     "meanings": true
+    },
+    {
+     "id": "85",
+     "title": "Śayanamahotsavaḥ",
+     "meanings": true
+    },
+    {
+     "id": "86",
+     "title": "Pavitrāropaṇam",
+     "meanings": true
+    },
+    {
+     "id": "87",
+     "title": "Māsikapuṣpaḥ",
+     "meanings": true
+    },
+    {
+     "id": "88",
+     "meanings": true
+    },
+    {
+     "id": "89",
+     "title": "Satyāpūrvajanmavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "90",
+     "title": "Śaṅkhāsuravadhaudyamaḥ",
+     "meanings": true
+    },
+    {
+     "id": "91",
+     "title": "Śaṅkhāsuravadho vedāgame prayāgamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "92",
+     "title": "Niyamavarṇanam",
+     "note": "The table of contents of the source counts 32 verses here, and the text has 30.",
+     "meanings": true
+    },
+    {
+     "id": "93",
+     "title": "Snānavidhivarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "94",
+     "title": "Niyamavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "95",
+     "title": "Udyāpanavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "96",
+     "title": "Jālandharotpattivarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "97",
+     "title": "Amarāvatīvijayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "98",
+     "title": "Jalandharapraveśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "99",
+     "title": "Dūtasaṃvādo jālandharopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "100",
+     "title": "Daityasenāvadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "101",
+     "title": "Daityasenāparābhavaḥ",
+     "meanings": true
+    },
+    {
+     "id": "102",
+     "title": "Daityakapaṭavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "103",
+     "title": "Vṛndācitāgnipraveśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "104",
+     "title": "Jālandharavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "105",
+     "title": "Dhātrītulasyormāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "106",
+     "title": "Kalahopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "107",
+     "title": "Kalahopākhyānaḥ",
+     "meanings": true
+    },
+    {
+     "id": "108",
+     "meanings": true
+    },
+    {
+     "id": "109",
+     "title": "Kalahopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "110",
+     "title": "Gaṇapūrvapuṇyavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "111",
+     "title": "Kṛṣṇāveṇyāmāhātmyavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "112",
+     "title": "Puṇyapāpāṃśakathanam",
+     "meanings": true
+    },
+    {
+     "id": "113",
+     "meanings": true
+    },
+    {
+     "id": "114",
+     "meanings": true
+    },
+    {
+     "id": "115",
+     "title": "Aśvatthavaṭapraśaṃsanam",
+     "meanings": true
+    },
+    {
+     "id": "116",
+     "title": "Alakṣmyupākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "117",
+     "meanings": true
+    },
+    {
+     "id": "118",
+     "title": "Praśnottaraḥ",
+     "meanings": true
+    },
+    {
+     "id": "119",
+     "title": "Māso pavāsakathanam",
+     "meanings": true
+    },
+    {
+     "id": "120",
+     "title": "Śāligrāmamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "121",
+     "title": "Dīpa gandha dhātrī māhātmyavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "122",
+     "meanings": true
+    },
+    {
+     "id": "123",
+     "title": "Māsopavāsakathanam",
+     "meanings": true
+    },
+    {
+     "id": "124",
+     "meanings": true
+    },
+    {
+     "id": "125",
+     "meanings": true
+    },
+    {
+     "id": "126",
+     "title": "Māghasnānapraśaṃsāyāṃ sundopasundadaityavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "127",
+     "title": "Rākṣasamokṣaḥ",
+     "meanings": true
+    },
+    {
+     "id": "128",
+     "title": "Yogasārastotrakathanam",
+     "meanings": true
+    },
+    {
+     "id": "129",
+     "title": "Gandharvakanyāpariṇayaḥ",
+     "meanings": true
+    },
+    {
+     "id": "130",
+     "title": "Viṣṇu bhaktimahimāvarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "131",
+     "title": "Śālagrāmaśilāpūjanamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "132",
+     "title": "Viṣṇusmaraṇam",
+     "meanings": true
+    },
+    {
+     "id": "133",
+     "title": "Jambūdvīpatīrthavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "134",
+     "meanings": true
+    },
+    {
+     "id": "135",
+     "note": "The source breaks off at verse 101. Its table of contents counts 135 verses, so the end of the chapter is missing.",
+     "meanings": true
+    },
+    {
+     "id": "136",
+     "title": "Nanditīrthamahimā",
+     "meanings": true
+    },
+    {
+     "id": "137",
+     "title": "Śvetātīrtham",
+     "meanings": true
+    },
+    {
+     "id": "138",
+     "meanings": true
+    },
+    {
+     "id": "139",
+     "title": "Agnipāleśvaramahimā",
+     "meanings": true
+    },
+    {
+     "id": "140",
+     "title": "Hiraṇyāsaṅgamaṃ tīrtham",
+     "meanings": true
+    },
+    {
+     "id": "141",
+     "title": "Madhurādityamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "142",
+     "title": "Kapitīrthamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "143",
+     "title": "Saptadhāratīrthamahimā",
+     "meanings": true
+    },
+    {
+     "id": "144",
+     "title": "Khaṇḍatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "145",
+     "title": "Someśvaratīrthamahimā",
+     "meanings": true
+    },
+    {
+     "id": "146",
+     "title": "Rudra mahālayatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "147",
+     "title": "Khaḍgatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "148",
+     "title": "Mālārkatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "149",
+     "title": "Candaneśvaramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "150",
+     "title": "Jāmbavatatīrthamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "151",
+     "title": "Dhavaleśvaramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "152",
+     "title": "Bālāpendraṃ tīrtham",
+     "meanings": true
+    },
+    {
+     "id": "153",
+     "title": "Durddharṣeśvaramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "154",
+     "title": "Dhāreśvaramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "155",
+     "title": "Dugdheśvaramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "156",
+     "title": "Umā candreśvara candrabhāgā mahimā",
+     "meanings": true
+    },
+    {
+     "id": "157",
+     "title": "Pippalādatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "158",
+     "meanings": true
+    },
+    {
+     "id": "159",
+     "title": "Koṭarātīrtham",
+     "meanings": true
+    },
+    {
+     "id": "160",
+     "title": "Vāmanatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "161",
+     "title": "Somatīrthavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "162",
+     "title": "Kapotatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "163",
+     "title": "Gotīrtham",
+     "meanings": true
+    },
+    {
+     "id": "164",
+     "title": "Kaśyapahradamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "165",
+     "title": "Vijayītīrthamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "166",
+     "title": "Pāṇḍurāryātīrtham",
+     "meanings": true
+    },
+    {
+     "id": "167",
+     "title": "Gaṇatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "168",
+     "meanings": true
+    },
+    {
+     "id": "169",
+     "title": "Vārāhatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "170",
+     "title": "Saṅgamatīrtham",
+     "meanings": true
+    },
+    {
+     "id": "171",
+     "title": "Sattīrthamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "172",
+     "title": "Nīlakaṇṭhamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "173",
+     "title": "Sābhramatīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "174",
+     "title": "Nṛsiṃhotpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "175",
+     "meanings": true
+    },
+    {
+     "id": "176",
+     "meanings": true
+    },
+    {
+     "id": "177",
+     "meanings": true
+    },
+    {
+     "id": "178",
+     "meanings": true
+    },
+    {
+     "id": "179",
+     "meanings": true
+    },
+    {
+     "id": "180",
+     "meanings": true
+    },
+    {
+     "id": "181",
+     "meanings": true
+    },
+    {
+     "id": "182",
+     "meanings": true
+    },
+    {
+     "id": "183",
+     "meanings": true
+    },
+    {
+     "id": "184",
+     "meanings": true
+    },
+    {
+     "id": "185",
+     "meanings": true
+    },
+    {
+     "id": "186",
+     "meanings": true
+    },
+    {
+     "id": "187",
+     "meanings": true
+    },
+    {
+     "id": "188",
+     "meanings": true
+    },
+    {
+     "id": "189",
+     "meanings": true
+    },
+    {
+     "id": "190",
+     "meanings": true
+    },
+    {
+     "id": "191",
+     "meanings": true
+    },
+    {
+     "id": "192",
+     "meanings": true
+    },
+    {
+     "id": "193",
+     "meanings": true
+    },
+    {
+     "id": "194",
+     "meanings": true
+    },
+    {
+     "id": "195",
+     "meanings": true
+    },
+    {
+     "id": "196",
+     "meanings": true
+    },
+    {
+     "id": "197",
+     "meanings": true
+    },
+    {
+     "id": "198",
+     "meanings": true
+    },
+    {
+     "id": "199",
+     "title": "Indrayāgavidhinaḥ",
+     "meanings": true
+    },
+    {
+     "id": "200",
+     "title": "Bhillasiṃhavaikuṇṭhārohaṇam",
+     "meanings": true
+    },
+    {
+     "id": "201",
+     "meanings": true
+    },
+    {
+     "id": "202",
+     "meanings": true
+    },
+    {
+     "id": "203",
+     "meanings": true
+    },
+    {
+     "id": "204",
+     "meanings": true
+    },
+    {
+     "id": "205",
+     "title": "Nigamabodhopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "206",
+     "title": "Dvārakāvarṇaṃnam",
+     "meanings": true
+    },
+    {
+     "id": "207",
+     "meanings": true
+    },
+    {
+     "id": "208",
+     "title": "Dvārakāyākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "209",
+     "meanings": true
+    },
+    {
+     "id": "210",
+     "meanings": true
+    },
+    {
+     "id": "211",
+     "title": "Mukundopākhyānam",
+     "meanings": true
+    },
+    {
+     "id": "212",
+     "title": "Kośalāmahimāvarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "213",
+     "meanings": true
+    },
+    {
+     "id": "214",
+     "title": "Madhuvanamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "215",
+     "title": "Madhuvanavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "216",
+     "title": "Badarikāśramavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "217",
+     "title": "Indraprasthamāhāmtye haridvāravarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "218",
+     "meanings": true
+    },
+    {
+     "id": "219",
+     "title": "Puṣkaramahimāvarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "220",
+     "title": "Indraprasthavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "221",
+     "title": "Prayāgavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "222",
+     "title": "Indraprasthagata kāśīgokarṇaśivakāñcītīrthasaptaka bhīmakuṇḍavarṇanaḥ",
+     "meanings": true
+    },
+    {
+     "id": "223",
+     "title": "Vidyopadeśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "224",
+     "title": "Sudarśanādimāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "225",
+     "title": "Ūrddhvapuṇḍramāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "226",
+     "title": "Mantrārthopadeśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "227",
+     "title": "Tripādvibhūtikathanam",
+     "meanings": true
+    },
+    {
+     "id": "228",
+     "title": "Paramavyomādivarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "229",
+     "title": "Viṣṇuvyūhabhedavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "230",
+     "title": "Matsyāvatāravarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "231",
+     "title": "Durvāsasaḥśāpakathanam",
+     "meanings": true
+    },
+    {
+     "id": "232",
+     "title": "Lakṣmyutpattiḥ",
+     "meanings": true
+    },
+    {
+     "id": "233",
+     "title": "Ekādaśyupavāsakathanam",
+     "meanings": true
+    },
+    {
+     "id": "234",
+     "title": "Dvādaśīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "235",
+     "title": "Pāṣaṇḍotpattivarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "236",
+     "title": "Tāmasaśāstrakathanam",
+     "meanings": true
+    },
+    {
+     "id": "237",
+     "title": "Varāhāvatārakathanam",
+     "meanings": true
+    },
+    {
+     "id": "238",
+     "meanings": true
+    },
+    {
+     "id": "239",
+     "title": "Vāmanaprādurbhāvaḥ",
+     "meanings": true
+    },
+    {
+     "id": "240",
+     "title": "Vāmanaprādurbhāvaḥ",
+     "meanings": true
+    },
+    {
+     "id": "241",
+     "title": "Paraśurāmacaritam",
+     "meanings": true
+    },
+    {
+     "id": "242",
+     "title": "Rāmasyāyodhyāpraveśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "243",
+     "title": "Viśvadarśanam",
+     "meanings": true
+    },
+    {
+     "id": "244",
+     "title": "Śrīrāmacaritakathanam",
+     "meanings": true
+    },
+    {
+     "id": "245",
+     "title": "Kaṃsavadhaḥ",
+     "meanings": true
+    },
+    {
+     "id": "246",
+     "title": "Mucukundamokṣaḥ",
+     "meanings": true
+    },
+    {
+     "id": "247",
+     "title": "Vidarbhasenāvidhvaṃsanam",
+     "meanings": true
+    },
+    {
+     "id": "248",
+     "title": "Rukmiṇīvivāhakathanam",
+     "meanings": true
+    },
+    {
+     "id": "249",
+     "title": "Śrīvāsudevavivāhakathanam",
+     "meanings": true
+    },
+    {
+     "id": "250",
+     "title": "Bāṇāsurasaṅgrāmakathanam",
+     "meanings": true
+    },
+    {
+     "id": "251",
+     "title": "Pauṇḍrakaputrakṛtyāvidhvaṃsanam",
+     "meanings": true
+    },
+    {
+     "id": "252",
+     "title": "Śrīkṛṣṇasvadhāmagamananirūpaṇam",
+     "meanings": true
+    },
+    {
+     "id": "253",
+     "title": "Viṣṇupūjāvidhānavaiṣṇavācārakathanam",
+     "meanings": true
+    },
+    {
+     "id": "254",
+     "title": "Rāmacandrāṣṭottaraśatam",
+     "meanings": true
+    },
+    {
+     "id": "255",
+     "title": "Bhṛguparīkṣākathanam",
+     "meanings": true
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Kriyā Khaṇḍa",
+   "chapters": [
+    {
+     "id": "1",
+     "meanings": true
+    },
+    {
+     "id": "2",
+     "meanings": true
+    },
+    {
+     "id": "3",
+     "meanings": true
+    },
+    {
+     "id": "4",
+     "title": "Prayāgavarṇanam",
+     "meanings": true
+    },
+    {
+     "id": "5",
+     "title": "Kriyāyogasāre vīravarapradarśaḥ",
+     "meanings": true
+    },
+    {
+     "id": "6",
+     "note": "The source breaks off at verse 100. Its table of contents counts 204 verses, so the end of the chapter is missing.",
+     "meanings": true
+    },
+    {
+     "id": "7",
+     "meanings": true
+    },
+    {
+     "id": "8",
+     "meanings": true
+    },
+    {
+     "id": "9",
+     "meanings": true
+    },
+    {
+     "id": "10",
+     "title": "Kriyāyogasāre campakapuṣpamahimā",
+     "meanings": true
+    },
+    {
+     "id": "11",
+     "title": "Kriyāyogasāre haripūjāvidhiḥ",
+     "meanings": true
+    },
+    {
+     "id": "12",
+     "meanings": true
+    },
+    {
+     "id": "13",
+     "meanings": true
+    },
+    {
+     "id": "14",
+     "title": "Kriyāyogasāre bhagavatpūjāmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "15",
+     "meanings": true
+    },
+    {
+     "id": "16",
+     "meanings": true
+    },
+    {
+     "id": "17",
+     "title": "Kriyāyogasāre puruṣottamakṣetre bhadratanuvarapradānam",
+     "meanings": true
+    },
+    {
+     "id": "18",
+     "title": "Kriyāyogasāre puruṣottamamāhatmyam",
+     "meanings": true
+    },
+    {
+     "id": "19",
+     "meanings": true
+    },
+    {
+     "id": "20",
+     "title": "Kriyāyogasāre sarvadānamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "21",
+     "title": "Kriyāyogasāre annadānajaladānamāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "22",
+     "note": "The verse numbers in the source go from 53 to 55, so lines may be missing there.",
+     "meanings": true
+    },
+    {
+     "id": "23",
+     "meanings": true
+    },
+    {
+     "id": "24",
+     "title": "Kriyāyogasāre tulasīmāhātmyam",
+     "meanings": true
+    },
+    {
+     "id": "25",
+     "meanings": true
+    },
+    {
+     "id": "26",
+     "title": "Yugadharmanirūpaṇa pūrvakaṃ purāṇamāhātmyavarṇanam",
+     "meanings": true
+    }
+   ]
+  }
+ ]
 }

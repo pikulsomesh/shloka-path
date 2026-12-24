@@ -1,5 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 const rate = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
 
@@ -34,7 +38,6 @@ test('a verse is learned in four steps, and Today carries on from there', async 
   await page.getByRole('main').getByRole('link', { name: /^Practise/ }).click()
   await page.getByRole('link', { name: 'Start learning: Verse 1' }).click()
   await expect(page.getByRole('heading', { name: 'Verse 1', exact: true })).toBeVisible()
-  await expect(page.getByText('These word breaks have not been checked by a person yet.')).toBeVisible()
   await noSideways(page)
   await finishVerse(page)
   await page.getByRole('link', { name: 'All levels' }).click()
@@ -66,7 +69,11 @@ test('a level can be finished', async ({ page }) => {
   }
   await page.getByRole('link', { name: 'All levels' }).click()
   await expect(page.getByRole('region', { name: 'Viṣṇu Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('Finished')
-  // Another list of names has a Level 1 of its own, under its own heading, and it is untouched.
+  // Another list of names has a Level 1 of its own, and it is untouched.
+  await page.getByRole('main').getByRole('link', { name: 'Practise' }).click()
+  await expect(page.getByRole('list', { name: 'Used last' }).getByRole('listitem').first()).toContainText(/Viṣṇu Sahasranāma\s*10 of \d+ done/)
+  await page.getByRole('link', { name: /^Choose from all/ }).click()
+  await page.getByRole('link', { name: 'Lalitā Sahasranāma', exact: true }).click()
   await expect(page.getByRole('region', { name: 'Lalitā Sahasranāma' }).locator('summary', { hasText: 'Level 1:' })).toContainText('0 of 10 done')
   await noSideways(page)
 })
@@ -99,8 +106,9 @@ test('difficult words come back the next day, then three days later', async ({ p
 test('progress and settings survive export, deletion and import', async ({ page }, info) => {
   await page.goto('./#/practise/vsn-names-1')
   await finishVerse(page)
-  await page.getByRole('link', { name: 'Settings' }).click()
+  await page.locator('a[href="#/settings"]:visible').click()
   await page.getByRole('radio', { name: 'Dark' }).check()
+  await page.getByRole('link', { name: 'Your data' }).click()
 
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export my progress' }).click()
@@ -115,29 +123,30 @@ test('progress and settings survive export, deletion and import', async ({ page 
   await page.evaluate(() => {
     localStorage.setItem('shloka-path-ekadashi-place', 'x')
     localStorage.setItem('shloka-path-review', 'kept')
+    localStorage.setItem('shloka-path-texts', '["gita"]')
   })
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Keep my data' }).click()
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
-  await expect(page.getByLabel('Same as device')).toBeChecked()
-  expect(await page.evaluate(() => [localStorage.getItem('shloka-path-ekadashi-place'), localStorage.getItem('shloka-path-review')])).toEqual([null, 'kept'])
-  await page.getByRole('link', { name: 'Today' }).click()
+  await expect(page.locator('html')).not.toHaveAttribute('data-theme')
+  expect(await page.evaluate(() => ['shloka-path-ekadashi-place', 'shloka-path-review', 'shloka-path-texts'].map((key) => localStorage.getItem(key)))).toEqual([null, 'kept', null])
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Home' }).click()
   await page.getByRole('button', { name: 'Not now' }).click()
   await expect(page.getByRole('link', { name: 'Start reading: Verse 1' })).toBeVisible()
 
-  await page.getByRole('link', { name: 'Settings' }).click()
+  await page.goto('./#/settings/data')
   const picker = page.getByLabel('Progress file', { exact: true })
   await picker.setInputFiles({ name: 'notes.json', mimeType: 'application/json', buffer: Buffer.from('not json') })
   await expect(page.getByText('This is not a Shloka Path progress file.')).toBeVisible()
   await picker.setInputFiles(file)
   await expect(page.getByText('4 new entries were added')).toBeVisible()
-  await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await picker.setInputFiles(file)
   await expect(page.getByText('was already here')).toBeVisible()
   await page.reload()
-  await page.getByRole('link', { name: 'Today' }).click()
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Home' }).click()
   await expect(page.getByRole('link', { name: 'Continue: Verse 2' })).toBeVisible()
 })
 

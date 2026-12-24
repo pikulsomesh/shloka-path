@@ -11,6 +11,7 @@
   import { VoiceError } from './store'
   import { voices } from './voices.svelte'
   import WhoseVoice from './WhoseVoice.svelte'
+  import { t } from '../lib/labels'
 
   let { verse, text }: { verse: Verse; text: Text } = $props()
 
@@ -38,13 +39,13 @@
     // stop() then says what happened, or returns the sound if only the time ran out.
     if (reason === 'limit' && line < verse.lines.length - 1) {
       phase = 'idle'
-      message = 'The recording became too long, so it was not kept. Tap “Next line” each time you begin a new line.'
+      message = t('The recording became too long, so it was not kept. Tap “Next line” each time you begin a new line.')
     } else void finish()
   }
   $effect(() => () => recorder.cancel())
 
   const explain = (error: unknown) =>
-    error instanceof RecorderError || error instanceof VoiceError ? error.message : 'The recording did not work. Reload the page and try again.'
+    error instanceof RecorderError ? t(error.message) : error instanceof VoiceError ? error.message : t('The recording did not work. Reload the page and try again.')
 
   async function start() {
     player.stop()
@@ -78,10 +79,10 @@
         name = ''
       }
       const unclear = await voices.save(id, [{ verse: verse.id, samples, taps }])
-      if (unclear.length) message = 'One of the lines could not be heard, so nothing was saved. Tap “Next line” just as you begin each new line, and try again.'
+      if (unclear.length) message = t('One of the lines could not be heard, so nothing was saved. Tap “Next line” just as you begin each new line, and try again.')
       else {
         voices.choose(id)
-        message = 'Saved on this device.'
+        message = t('Saved on this device.')
       }
     } catch (error) {
       message = explain(error)
@@ -97,7 +98,7 @@
   function forget() {
     player.stop()
     voices.forget(id, verse.id).then(
-      () => (message = 'Deleted.'),
+      () => (message = t('Deleted.')),
       (error) => (message = explain(error)),
     )
   }
@@ -142,8 +143,8 @@
     </div>
   {/if}
   <ul>
-    <li><a href="#/voice/{verse.id}/file">Use one long recording instead</a></li>
-    <li><a href="#/voice">Your voices</a></li>
+    <li><a class="go" href="#/voice/{verse.id}/file">Use one long recording instead</a></li>
+    <li><a class="go" href="#/voice">Your voices</a></li>
   </ul>
 {/if}
 
@@ -154,8 +155,6 @@
   .verse .now { background: var(--raised); box-shadow: inset 4px 0 var(--accent); }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1rem 0; }
   .big { flex: 1 1 12rem; max-width: 24rem; min-height: 4rem; font-size: 1.15rem; }
-  .actions a { text-decoration: none; }
   .message { min-height: 1.55em; font-weight: 600; }
   ul { margin: 1.5rem 0 0; padding: 0; list-style: none; }
-  li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 </style>

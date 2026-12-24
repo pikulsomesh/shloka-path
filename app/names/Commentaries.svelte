@@ -13,12 +13,7 @@
   <p>The comparisons could not be loaded. Check your connection, then open this page again.</p>
 {:else if file}
   <p>These {file.names.length} names are explained in clearly different ways by two commentaries.</p>
-  {#if file.review === 'unreviewed'}
-    <p class="quiet">
-      <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-      Put in short by Claude. Open a name to read what the book itself says.
-    </p>
-  {/if}
+  <p class="quiet">Each is put in short here. Open a name to read what the book itself says.</p>
   <details>
     <summary>Where these come from</summary>
     <p>Both commentaries are in R. A. Sastry’s English book of 1927. The first is Śaṅkara’s, the main commentary of the Advaita tradition.</p>
@@ -28,7 +23,7 @@
   <ul>
     {#each file.names as explained (explained.n)}
       <li>
-        <h2><a class="sanskrit" lang="sa" href="#/name/{explained.n}">{show(names[explained.n - 1]!.roman)}</a> <span class="quiet">Name {explained.n}</span></h2>
+        <h2><a class="sanskrit go" lang="sa" href="#/name/{explained.n}">{show(names[explained.n - 1]!.roman)}</a> <span class="quiet">Name {explained.n}</span></h2>
         <Pair {explained} />
       </li>
     {/each}
@@ -42,5 +37,5 @@
   li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   h2 { margin: 0; font-size: 1rem; }
   h2 .quiet { font: 400 0.9rem var(--ui); }
-  .sanskrit { display: inline-block; margin-right: 0.6rem; font: calc(1.35rem * var(--scale))/2 var(--script); overflow-wrap: anywhere; }
+  .sanskrit { margin-right: 0.6rem; font: calc(1.35rem * var(--scale))/2 var(--script); overflow-wrap: anywhere; }
 </style>

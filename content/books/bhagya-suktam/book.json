@@ -1,0 +1,26 @@
+{
+  "id": "bhagya-suktam",
+  "title": "Bhāgya Sūkta",
+  "about": "The morning hymn to Bhaga, giver of good fortune, from the Rigveda",
+  "order": 59,
+  "source": "Sanskrit Wikisource, revision 224749",
+  "licence": "CC BY-SA 4.0",
+  "edition": "Hymn 7.41 of the Rigveda, Śākala school. The Wikisource page does not name the printed edition it was typed from.",
+  "gaps": [
+    "The Kṛṣṇa Yajurveda recites the same hymn with a few different words. That version is not here.",
+    "The English meanings were written for this app.",
+    "There is no recorded chanting. This text is recited with Vedic tones, and the voice this app uses for its recordings cannot keep them."
+  ],
+  "divisions": [
+    {
+      "id": "text",
+      "title": "The whole hymn",
+      "note": "Rigveda 7.41, 7 verses, with tone marks.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

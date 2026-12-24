@@ -1,6 +1,7 @@
 <script lang="ts">
   import { saveScriptFont, useScriptFont } from '../lib/script-fonts'
   import { scripts, toScript } from '../lib/scripts'
+  import { t } from '../lib/labels'
   import { settings, showIn } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
   import '../progress/buttons.css'
@@ -48,7 +49,7 @@
   <p>Twenty short lessons. The most common letters come first, and every word is one of the thousand names.</p>
   <nav aria-label="Script to learn">
     {#each all as one (one)}
-      <a class={{ 'progress-button': true, chosen: one === course }} aria-current={one === course ? 'true' : undefined} href="#/learn-script/{one}">{scripts[one].name}</a>
+      <a class={{ 'progress-button': true, chosen: one === course }} aria-current={one === course ? 'true' : undefined} href="#/learn-script/{one}">{t(scripts[one].name)}</a>
     {/each}
   </nav>
   <p>
@@ -57,16 +58,16 @@
     </a>
   </p>
   {#if due > 0}
-    <p><a href="#/learn-script/{course}/review">{due === 1 ? '1 letter' : `${due} letters`} to look at again</a></p>
+    <p><a class="go" href="#/learn-script/{course}/review">{due === 1 ? '1 letter' : `${due} letters`} to look at again</a></p>
   {/if}
 
   {#each new Set(lessons.map(({ group }) => group)) as group (group)}
-    <h2>{group}</h2>
+    <h2>{t(group)}</h2>
     <ul>
       {#each lessons as { id, letters, group: own }, i (id)}
         {#if own === group}
           <li>
-            <a href="#/learn-script/{course}/{id}">
+            <a class="opens" href="#/learn-script/{course}/{id}">
               <span class="title">Lesson {i + 1}{#if done.has(id)}{' · '}<span class="done">Done</span>{/if}</span>
               <span class="shapes" data-script={course} lang={scripts[course].lang}>{letters.map((letter) => toScript(romanOf(letter), course)).join(' ')}</span>
               <span class="quiet" lang="sa-Latn">{letters.map((letter) => showIn('roman', kindOf(letter) === 'sign' ? letter.replace('+', '') : romanOf(letter))).join(', ')}</span>
@@ -78,8 +79,7 @@
   {/each}
 
   <p class="quiet">
-    <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-    Claude wrote these lessons, and no reader of {scripts[course].name} has checked them yet. For how each letter is said, see <a href="#/sounds">sounds and rhythm</a>.
+    For how each letter is said, see <a class="within" href="#/sounds">sounds and rhythm</a>.
   </p>
 {/if}
 
@@ -88,12 +88,11 @@
   .chosen { border-color: var(--accent); background: var(--accent-wash); color: var(--accent); }
   ul { max-width: 40rem; margin: 0.5rem 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
-  li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); text-decoration: none; }
+  li a { display: grid; gap: 0.1rem; padding: 0.7rem 0; color: var(--ink); }
   .title { font-weight: 600; }
   .shapes { font: 1.5rem/1.6 var(--script); word-spacing: 0.35em; }
   .quiet { color: var(--muted); }
   .done { color: var(--accent); }
-  .unreviewed { margin-right: 0.35rem; }
   @media (hover: hover) {
     li a:hover { background: var(--accent-wash); }
   }

@@ -1,0 +1,1954 @@
+{
+  "section": "hymn",
+  "title": "Śiva Rakṣā Stotram",
+  "verses": [
+    {
+      "id": "shiva-raksha-p1",
+      "section": "hymn",
+      "metre": "prose",
+      "lines": [
+        {
+          "printed": "oṃ asya śrīśivarakṣāstotramahāmantrasya yājñavalkya ṛṣiḥ",
+          "easy": "oṃ asya śrīśiva-rakṣā-stotra-mahā-mantrasya yājñavalkya ṛṣiḥ",
+          "words": [
+            {
+              "form": "om",
+              "parts": [
+                "om"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "oṃ",
+              "confidence": "high"
+            },
+            {
+              "form": "asya",
+              "parts": [
+                "asya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "oṃ keeps its ṃ, because of the pause",
+              "meaning": "of this",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśivarakṣāstotramahāmantrasya",
+              "parts": [
+                "śrī",
+                "śiva",
+                "rakṣā",
+                "stotra",
+                "mahā",
+                "mantrasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "great mantra, the Śrī Śiva Rakṣā hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "yājñavalkyaḥ",
+              "parts": [
+                "yājñavalkyaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Yājñavalkya",
+              "confidence": "high"
+            },
+            {
+              "form": "ṛṣiḥ",
+              "parts": [
+                "ṛṣiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ḥ drops before ṛ",
+              "meaning": "the seer",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīsadāśivo devatā",
+          "easy": "śrī-sadāśivo devatā",
+          "words": [
+            {
+              "form": "śrīsadāśivaḥ",
+              "parts": [
+                "śrī",
+                "sadāśivaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śrī Sadāśiva",
+              "confidence": "high"
+            },
+            {
+              "form": "devatā",
+              "parts": [
+                "devatā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before d becomes o",
+              "meaning": "the deity",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "anuṣṭup chandaḥ",
+          "easy": "anuṣṭup chandaḥ",
+          "words": [
+            {
+              "form": "anuṣṭup",
+              "parts": [
+                "anuṣṭup"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "anuṣṭubh",
+              "confidence": "high"
+            },
+            {
+              "form": "chandaḥ",
+              "parts": [
+                "chandaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the metre",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śrīsadāśivaprītyarthe śrīśivarakṣāstotrajape viniyogaḥ",
+          "easy": "śrī-sadāśiva-prītyarthe śrīśiva-rakṣā-stotra-jape viniyogaḥ",
+          "words": [
+            {
+              "form": "śrīsadāśivaprītyarthe",
+              "parts": [
+                "śrī",
+                "sadāśiva",
+                "prīti",
+                "arthe"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "to please Śrī Sadāśiva",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīśivarakṣāstotrajape",
+              "parts": [
+                "śrī",
+                "śiva",
+                "rakṣā",
+                "stotra",
+                "jape"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in reciting the Śrī Śiva Rakṣā hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "viniyogaḥ",
+              "parts": [
+                "viniyogaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the use",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Oṃ. Of this great mantra, the Śrī Śiva Rakṣā hymn, the seer is Yājñavalkya, the deity is Śrī Sadāśiva, and the metre is anuṣṭubh. It is used in reciting the Śrī Śiva Rakṣā hymn to please Śrī Sadāśiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "caritaṃ devadevasya mahādevasya pāvanam",
+          "easy": "caritaṃ deva-devasya mahā-devasya pāvanam",
+          "words": [
+            {
+              "form": "caritam",
+              "parts": [
+                "caritam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "devadevasya",
+              "parts": [
+                "deva",
+                "devasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "of the god of gods",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādevasya",
+              "parts": [
+                "mahā",
+                "devasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Mahādeva",
+              "confidence": "high"
+            },
+            {
+              "form": "pāvanam",
+              "parts": [
+                "pāvanam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "making pure",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "apāraṃ paramodāraṃ caturvargasya sādhanam",
+          "easy": "apāraṃ para-modāraṃ catur-vargasya sādhanam",
+          "words": [
+            {
+              "form": "apāram",
+              "parts": [
+                "apāram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without a far shore",
+              "confidence": "high"
+            },
+            {
+              "form": "paramodāram",
+              "parts": [
+                "parama",
+                "udāram"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "most generous",
+              "confidence": "high"
+            },
+            {
+              "form": "caturvargasya",
+              "parts": [
+                "catuḥ",
+                "vargasya"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "ḥ before v becomes r"
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "of the four aims",
+              "confidence": "high"
+            },
+            {
+              "form": "sādhanam",
+              "parts": [
+                "sādhanam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the means",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "The deeds of Mahādeva, the god of gods, make pure. They have no far shore, they are most generous, and they bring the four aims of life.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gaurīvināyakopetaṃ pañcavaktraṃ trinetrakam",
+          "easy": "gaurī-vināya-kopetaṃ pañca-vaktraṃ tri-netrakam",
+          "words": [
+            {
+              "form": "gaurīvināyakopetam",
+              "parts": [
+                "gaurī",
+                "vināyaka",
+                "upetam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "with Gaurī and Vināyaka",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcavaktram",
+              "parts": [
+                "pañca",
+                "vaktram"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "with five faces",
+              "confidence": "high"
+            },
+            {
+              "form": "trinetrakam",
+              "parts": [
+                "tri",
+                "netrakam"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "with three eyes",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śivaṃ dhyātvā daśabhujaṃ śivarakṣāṃ paṭhennaraḥ",
+          "easy": "śivaṃ dhyātvā daśa-bhujaṃ śiva-rakṣāṃ paṭhen-naraḥ",
+          "words": [
+            {
+              "form": "śivam",
+              "parts": [
+                "śivam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "dhyātvā",
+              "parts": [
+                "dhyātvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before dh becomes ṃ",
+              "meaning": "having thought of",
+              "confidence": "high"
+            },
+            {
+              "form": "daśabhujam",
+              "parts": [
+                "daśa",
+                "bhujam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "with ten arms",
+              "confidence": "high"
+            },
+            {
+              "form": "śivarakṣām",
+              "parts": [
+                "śiva",
+                "rakṣām"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the Śiva Rakṣā",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may recite",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before n becomes n",
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A person should think of Śiva with Gaurī and Vināyaka, with five faces, three eyes and ten arms, and then recite the Śiva Rakṣā.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "gaṅgādharaḥ śiraḥ pātu bhālamardhenduśekharaḥ",
+          "easy": "gaṅgā-dharaḥ śiraḥ pātu bhāla-mardhendu-śekharaḥ",
+          "words": [
+            {
+              "form": "gaṅgādharaḥ",
+              "parts": [
+                "gaṅgā",
+                "dharaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one who holds Gaṅgā",
+              "confidence": "high"
+            },
+            {
+              "form": "śiraḥ",
+              "parts": [
+                "śiraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the head",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "bhālam",
+              "parts": [
+                "bhālam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the brow",
+              "confidence": "high"
+            },
+            {
+              "form": "ardhenduśekharaḥ",
+              "parts": [
+                "ardha",
+                "indu",
+                "śekharaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + i becomes e"
+              ],
+              "meaning": "the one crowned with the half moon",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nayane madanadhvaṃsī karṇau sarpavibhūṣaṇaḥ",
+          "easy": "nayane madana-dhvaṃsī karṇau sarpa-vibhūṣaṇaḥ",
+          "words": [
+            {
+              "form": "nayane",
+              "parts": [
+                "nayane"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "madanadhvaṃsī",
+              "parts": [
+                "madana",
+                "dhvaṃsī"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one who burnt the god of love",
+              "confidence": "high"
+            },
+            {
+              "form": "karṇau",
+              "parts": [
+                "karṇau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "both ears",
+              "confidence": "high"
+            },
+            {
+              "form": "sarpavibhūṣaṇaḥ",
+              "parts": [
+                "sarpa",
+                "vibhūṣaṇaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the one adorned with snakes",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the one who holds Gaṅgā protect my head, and the one crowned with the half moon my brow. May the one who burnt the god of love protect my eyes, and the one adorned with snakes my ears.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "ghrāṇaṃ pātu purārātirmukhaṃ pātu jagatpatiḥ",
+          "easy": "ghrāṇaṃ pātu purārātir-mukhaṃ pātu jagat-patiḥ",
+          "words": [
+            {
+              "form": "ghrāṇam",
+              "parts": [
+                "ghrāṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the nose",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "purārātiḥ",
+              "parts": [
+                "pura",
+                "arātiḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the enemy of the cities",
+              "confidence": "high"
+            },
+            {
+              "form": "mukham",
+              "parts": [
+                "mukham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before m becomes r",
+              "meaning": "the mouth",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatpatiḥ",
+              "parts": [
+                "jagat",
+                "patiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the lord of the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "jihvāṃ vāgīśvaraḥ pātu kandharāṃ śaśikandharaḥ",
+          "easy": "jihvāṃ vāgīśvaraḥ pātu kandharāṃ śaśi-kandharaḥ",
+          "words": [
+            {
+              "form": "jihvām",
+              "parts": [
+                "jihvām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the tongue",
+              "confidence": "high"
+            },
+            {
+              "form": "vāgīśvaraḥ",
+              "parts": [
+                "vāk",
+                "īśvaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "k before ī becomes g"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the lord of speech",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "kandharām",
+              "parts": [
+                "kandharām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the neck",
+              "confidence": "high"
+            },
+            {
+              "form": "śaśikandharaḥ",
+              "parts": [
+                "śaśi",
+                "kandharaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "the one whose neck is like the moon",
+              "confidence": "medium",
+              "note": "Many copies have śitikandharaḥ, \"the dark-necked one\", which fits the neck better."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the enemy of the cities protect my nose, and the lord of the world my mouth. May the lord of speech protect my tongue, and the one whose neck is like the moon my neck.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śrīkaṇṭhaḥ pātu me kaṇṭhaṃ skandhau viśvadhurandharaḥ",
+          "easy": "śrīkaṇṭhaḥ pātu me kaṇṭhaṃ skandhau viśva-dhurandharaḥ",
+          "words": [
+            {
+              "form": "śrīkaṇṭhaḥ",
+              "parts": [
+                "śrī",
+                "kaṇṭhaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the one with the glorious throat",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "me",
+              "parts": [
+                "me"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "my",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭham",
+              "parts": [
+                "kaṇṭham"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "throat",
+              "confidence": "high"
+            },
+            {
+              "form": "skandhau",
+              "parts": [
+                "skandhau"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before s becomes ṃ",
+              "meaning": "both shoulders",
+              "confidence": "high"
+            },
+            {
+              "form": "viśvadhurandharaḥ",
+              "parts": [
+                "viśva",
+                "dhurandharaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "the one who bears the yoke of the world",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhujau bhūbhārasaṃhartā karau pātu pinākadhṛt",
+          "easy": "bhujau bhūbhāra-saṃhartā karau pātu pināka-dhṛt",
+          "words": [
+            {
+              "form": "bhujau",
+              "parts": [
+                "bhujau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both arms",
+              "confidence": "high"
+            },
+            {
+              "form": "bhūbhārasaṃhartā",
+              "parts": [
+                "bhū",
+                "bhāra",
+                "saṃhartā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the one who takes away the burden of the earth",
+              "confidence": "high"
+            },
+            {
+              "form": "karau",
+              "parts": [
+                "karau"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "both hands",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "pinākadhṛt",
+              "parts": [
+                "pināka",
+                "dhṛt"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "the one who holds the Pināka",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the one with the glorious throat protect my throat, and the one who bears the yoke of the world my shoulders. May the one who takes away the burden of the earth protect my arms, and the one who holds the Pināka my hands.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "hṛdayaṃ śaṅkaraḥ pātu jaṭharaṃ girijāpatiḥ",
+          "easy": "hṛdayaṃ śaṅkaraḥ pātu jaṭharaṃ girijā-patiḥ",
+          "words": [
+            {
+              "form": "hṛdayam",
+              "parts": [
+                "hṛdayam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the heart",
+              "confidence": "high"
+            },
+            {
+              "form": "śaṅkaraḥ",
+              "parts": [
+                "śaṅkaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "Śaṅkara",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "jaṭharam",
+              "parts": [
+                "jaṭharam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the belly",
+              "confidence": "high"
+            },
+            {
+              "form": "girijāpatiḥ",
+              "parts": [
+                "giri",
+                "jā",
+                "patiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before g becomes ṃ",
+              "meaning": "the husband of the mountain's daughter",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nābhiṃ mṛtyuñjayaḥ pātu kaṭiṃ vyāghrājināmbaraḥ",
+          "easy": "nābhiṃ mṛtyuñjayaḥ pātu kaṭiṃ vyāghrāji-nāmbaraḥ",
+          "words": [
+            {
+              "form": "nābhim",
+              "parts": [
+                "nābhim"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the navel",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtyuñjayaḥ",
+              "parts": [
+                "mṛtyuñjayaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before m becomes ṃ",
+              "meaning": "the one who conquers death",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṭim",
+              "parts": [
+                "kaṭim"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "the hips",
+              "confidence": "high"
+            },
+            {
+              "form": "vyāghrājināmbaraḥ",
+              "parts": [
+                "vyāghra",
+                "ajina",
+                "ambaraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the one who wears a tiger skin",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May Śaṅkara protect my heart, and the husband of the mountain's daughter my belly. May the one who conquers death protect my navel, and the one who wears a tiger skin my hips.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sakthinī pātu dīnārtaśaraṇāgatavatsalaḥ",
+          "easy": "sakthinī pātu dīnārta-śara-ṇāgata-vatsalaḥ",
+          "words": [
+            {
+              "form": "sakthinī",
+              "parts": [
+                "sakthinī"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both thigh bones",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "dīnārtaśaraṇāgatavatsalaḥ",
+              "parts": [
+                "dīna",
+                "ārta",
+                "śaraṇa",
+                "āgata",
+                "vatsalaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + ā becomes ā"
+              ],
+              "meaning": "the one tender to those who suffer and come for shelter",
+              "confidence": "high",
+              "note": "The printed copy puts a break after dīnārtaḥ, which would mean \"the poor sufferer\". We read one long word."
+            }
+          ]
+        },
+        {
+          "printed": "ūrū maheśvaraḥ pātu jānunī jagadīśvaraḥ",
+          "easy": "ūrū maheśvaraḥ pātu jānunī jaga-dīśvaraḥ",
+          "words": [
+            {
+              "form": "ūrū",
+              "parts": [
+                "ūrū"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both thighs",
+              "confidence": "high"
+            },
+            {
+              "form": "maheśvaraḥ",
+              "parts": [
+                "mahā",
+                "īśvaraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "ā + ī becomes e"
+              ],
+              "meaning": "the great lord",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "jānunī",
+              "parts": [
+                "jānunī"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "both knees",
+              "confidence": "high"
+            },
+            {
+              "form": "jagadīśvaraḥ",
+              "parts": [
+                "jagat",
+                "īśvaraḥ"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "t before ī becomes d"
+              ],
+              "meaning": "the lord of the world",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the one tender to those who suffer and come for shelter protect my thigh bones. May the great lord protect my thighs, and the lord of the world my knees.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jaṅghe pātu jagatkartā gulphau pātu gaṇādhipaḥ",
+          "easy": "jaṅghe pātu jagat-kartā gulphau pātu gaṇādhipaḥ",
+          "words": [
+            {
+              "form": "jaṅghe",
+              "parts": [
+                "jaṅghe"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both shins",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "jagatkartā",
+              "parts": [
+                "jagat",
+                "kartā"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the maker of the world",
+              "confidence": "high"
+            },
+            {
+              "form": "gulphau",
+              "parts": [
+                "gulphau"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "both ankles",
+              "confidence": "high"
+            },
+            {
+              "form": "pātu",
+              "parts": [
+                "pātu"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "may he protect",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇādhipaḥ",
+              "parts": [
+                "gaṇa",
+                "adhipaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the overlord of the Gaṇas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "caraṇau karuṇāsindhuḥ sarvāṅgāni sadāśivaḥ",
+          "easy": "caraṇau karuṇā-sindhuḥ sarvāṅgāni sadāśivaḥ",
+          "words": [
+            {
+              "form": "caraṇau",
+              "parts": [
+                "caraṇau"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "both feet",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇāsindhuḥ",
+              "parts": [
+                "karuṇā",
+                "sindhuḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the ocean of compassion",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvāṅgāni",
+              "parts": [
+                "sarva",
+                "aṅgāni"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "all limbs",
+              "confidence": "high"
+            },
+            {
+              "form": "sadāśivaḥ",
+              "parts": [
+                "sadāśivaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Sadāśiva",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "May the maker of the world protect my shins, and the overlord of the Gaṇas my ankles. May the ocean of compassion protect my feet, and Sadāśiva all my limbs.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "etāṃ śivabalopetāṃ rakṣāṃ yaḥ sukṛtī paṭhet",
+          "easy": "etāṃ śiva-balopetāṃ rakṣāṃ yaḥ sukṛtī paṭhet",
+          "words": [
+            {
+              "form": "etām",
+              "parts": [
+                "etām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śivabalopetām",
+              "parts": [
+                "śiva",
+                "bala",
+                "upetām"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "full of the strength of Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "rakṣām",
+              "parts": [
+                "rakṣām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "protection",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "sukṛtī",
+              "parts": [
+                "su",
+                "kṛtī"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "a person of good deeds",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhet",
+              "parts": [
+                "paṭhet"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "may recite",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sa bhuktvā sakalānkāmān śivasāyujyamāpnuyāt",
+          "easy": "sa bhuktvā sakalān-kāmān śiva-sāyujya-māpnuyāt",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuktvā",
+              "parts": [
+                "bhuktvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "having enjoyed",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalān",
+              "parts": [
+                "sakalān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "kāmān",
+              "parts": [
+                "kāmān"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "wishes",
+              "confidence": "high"
+            },
+            {
+              "form": "śivasāyujyam",
+              "parts": [
+                "śiva",
+                "sāyujyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "union with Śiva",
+              "confidence": "high"
+            },
+            {
+              "form": "āpnuyāt",
+              "parts": [
+                "āpnuyāt"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may reach",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "A person of good deeds who recites this protection, full of the strength of Śiva, enjoys all that is wished for and reaches union with Śiva.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "grahabhūtapiśācādyāstrailokye vicaranti ye",
+          "easy": "graha-bhūta-piśācādyās-trailokye vicaranti ye",
+          "words": [
+            {
+              "form": "grahabhūtapiśācādyāḥ",
+              "parts": [
+                "graha",
+                "bhūta",
+                "piśāca",
+                "ādyāḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "seizing spirits, ghosts, goblins and others",
+              "confidence": "high"
+            },
+            {
+              "form": "trailokye",
+              "parts": [
+                "trailokye"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "in the three worlds",
+              "confidence": "high"
+            },
+            {
+              "form": "vicaranti",
+              "parts": [
+                "vicaranti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "roam",
+              "confidence": "high"
+            },
+            {
+              "form": "ye",
+              "parts": [
+                "ye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dūrādāśu palāyante śivanāmābhirakṣaṇāt",
+          "easy": "dūrādāśu palāyante śiva-nāmā-bhirakṣaṇāt",
+          "words": [
+            {
+              "form": "dūrāt",
+              "parts": [
+                "dūrāt"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "far away",
+              "confidence": "high"
+            },
+            {
+              "form": "āśu",
+              "parts": [
+                "āśu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before ā becomes d",
+              "meaning": "quickly",
+              "confidence": "high"
+            },
+            {
+              "form": "palāyante",
+              "parts": [
+                "palāyante"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "flee",
+              "confidence": "high"
+            },
+            {
+              "form": "śivanāmābhirakṣaṇāt",
+              "parts": [
+                "śiva",
+                "nāma",
+                "abhirakṣaṇāt"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "because Śiva's name protects",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Seizing spirits, ghosts, goblins and others that roam in the three worlds quickly flee far away, because Śiva's name protects.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "abhayaṅkaranāmedaṃ kavacaṃ pārvatīpateḥ",
+          "easy": "abha-yaṅkara-nāmedaṃ kavacaṃ pārvatī-pateḥ",
+          "words": [
+            {
+              "form": "abhayaṅkaranāma",
+              "parts": [
+                "abhayaṅkara",
+                "nāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "named \"giver of safety\"",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + i becomes e",
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "kavacam",
+              "parts": [
+                "kavacam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "armour",
+              "confidence": "high"
+            },
+            {
+              "form": "pārvatīpateḥ",
+              "parts": [
+                "pārvatī",
+                "pateḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "of the lord of Pārvatī",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhaktyā bibharti yaḥ kaṇṭhe tasya vaśyaṃ jagattrayam",
+          "easy": "bhaktyā bibharti yaḥ kaṇṭhe tasya vaśyaṃ jagat-trayam",
+          "words": [
+            {
+              "form": "bhaktyā",
+              "parts": [
+                "bhaktyā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with devotion",
+              "confidence": "high"
+            },
+            {
+              "form": "bibharti",
+              "parts": [
+                "bibharti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "bears",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "kaṇṭhe",
+              "parts": [
+                "kaṇṭhe"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "on the neck",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of that one",
+              "confidence": "high"
+            },
+            {
+              "form": "vaśyam",
+              "parts": [
+                "vaśyam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "in the power",
+              "confidence": "high"
+            },
+            {
+              "form": "jagattrayam",
+              "parts": [
+                "jagat",
+                "trayam"
+              ],
+              "at": [
+                6
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "the three worlds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "This armour of the lord of Pārvatī has the name \"giver of safety\". The three worlds are in the power of the one who bears it on the neck with devotion.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "shiva-raksha-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "imāṃ nārāyaṇaḥ svapne śivarakṣāṃ yathādiśat",
+          "easy": "imāṃ nārāyaṇaḥ svapne śiva-rakṣāṃ yathādiśat",
+          "words": [
+            {
+              "form": "imām",
+              "parts": [
+                "imām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "nārāyaṇaḥ",
+              "parts": [
+                "nārāyaṇaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "Nārāyaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "svapne",
+              "parts": [
+                "svapne"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "in a dream",
+              "confidence": "high"
+            },
+            {
+              "form": "śivarakṣām",
+              "parts": [
+                "śiva",
+                "rakṣām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "Śiva Rakṣā",
+              "confidence": "high"
+            },
+            {
+              "form": "yathā",
+              "parts": [
+                "yathā"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "as",
+              "confidence": "high"
+            },
+            {
+              "form": "ādiśat",
+              "parts": [
+                "ādiśat"
+              ],
+              "at": [
+                4
+              ],
+              "join": "ā + ā becomes ā",
+              "meaning": "taught",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "prātarutthāya yogīndro yājñavalkyastathālikhat",
+          "easy": "prāta-rutthāya yogīndro yājñavalkyas-tathālikhat",
+          "words": [
+            {
+              "form": "prātar",
+              "parts": [
+                "prātar"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the morning",
+              "confidence": "high"
+            },
+            {
+              "form": "utthāya",
+              "parts": [
+                "utthāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having risen",
+              "confidence": "high"
+            },
+            {
+              "form": "yogīndraḥ",
+              "parts": [
+                "yogi",
+                "indraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + i becomes ī"
+              ],
+              "meaning": "the best of yogis",
+              "confidence": "high"
+            },
+            {
+              "form": "yājñavalkyaḥ",
+              "parts": [
+                "yājñavalkyaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before y becomes o",
+              "meaning": "Yājñavalkya",
+              "confidence": "high"
+            },
+            {
+              "form": "tathā",
+              "parts": [
+                "tathā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "alikhat",
+              "parts": [
+                "alikhat"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "wrote",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Nārāyaṇa taught this Śiva Rakṣā in a dream. The best of yogis, Yājñavalkya, rose in the morning and wrote it down just as he had heard it.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -1,21 +1,28 @@
 <script lang="ts">
   import { tick } from 'svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { show } from '../lib/settings.svelte'
-  import { names } from '../lib/text'
+  import { names as vishnu, namesOf } from '../lib/text'
   import { nameSource, type Piece } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import Commentaries from './Commentaries.svelte'
   import NameRow from './NameRow.svelte'
+  import Questions from './Questions.svelte'
   import Repeat from './Repeat.svelte'
-  import { loadThemes, numbersIn, repeated, withoutTheme, type ThemeFile } from './themes'
+  import { hasThemes, loadThemes, numbersIn, repeated, themesPage, withoutTheme, type ThemeFile } from './themes'
+  import { t } from '../lib/labels'
 
-  /** Nothing, a theme, "repeats" (with the number of a name to open at), "others" or "commentaries". */
+  /** Nothing, a theme, "repeats" (with the number of a name to open at), "others", "commentaries" or "questions". The id of another text may stand before it. */
   let { rest }: { rest: string[] } = $props()
 
-  const same = repeated(names)
-  const page = $derived(rest[0] ?? '')
-  const titles: Record<string, string> = { repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side' }
+  const same = repeated(vishnu)
+  const textId = $derived(rest[0] && hasThemes(rest[0]) ? rest[0] : 'vsn')
+  const names = $derived(namesOf(textId))
+  const page = $derived((textId === rest[0] ? rest[1] : rest[0]) ?? '')
+  // labels
+  const titles: Record<string, string> = {
+    repeats: 'Names that repeat', others: 'Names without a theme', commentaries: 'Two commentaries, side by side',
+    questions: 'Five gentle questions',
+  }
 
   let file = $state.raw<ThemeFile | null>(null)
   let failed = $state(false)
@@ -23,18 +30,23 @@
   /** Only these are translated. The rest of the page is in English. */
   const meanings = $derived((theme?.groups ?? []).flatMap((group) => group.names.map(({ n }): Piece => [nameSource(names[n - 1]!), names[n - 1]!.meaning])))
   const others = $derived(file ? withoutTheme(names, file.themes) : [])
-  const title = $derived(theme?.title ?? titles[page] ?? 'Names by theme')
+  const title = $derived(theme?.title ?? titles[page] ?? (textId === 'lsn' ? t('The names of Lalitā') : t('Names by theme')))
 
-  loadThemes().then((loaded) => (file = loaded), () => (failed = true))
+  $effect(() => {
+    const wanted = textId
+    file = null
+    failed = false
+    loadThemes(wanted).then((loaded) => { if (wanted === textId) file = loaded }, () => { if (wanted === textId) failed = true })
+  })
 
   // The app moves to the top only when the page itself changes, and one theme to the next is the same page.
   let shown: string | undefined
   $effect(() => {
-    const [now, name] = [page, Number(rest[1])]
+    const [now, name] = [`${textId}/${page}`, Number(rest[1])]
     const moved = shown !== undefined && shown !== now
     shown = now
     tick().then(() => {
-      if (now === 'repeats' && name) {
+      if (page === 'repeats' && name) {
         const entry = same.find((group) => group.some(({ n }) => n === name))
         const details = document.getElementById(`same-${entry?.[0]?.n}`) as HTMLDetailsElement | null
         if (details) details.open = true
@@ -44,15 +56,17 @@
   })
 </script>
 
-{#if page}<p class="back"><a href="#/names">All themes</a></p>{/if}
-<div class="top"><h1>{title}</h1><ScriptButton /></div>
+{#if page}<p class="back"><a href={themesPage(textId)}>All themes</a></p>{/if}
+<h1>{title}</h1>
 
 {#if page === 'repeats'}
   <p>{same.length} of the names are printed more than once. Open one to see how Śaṅkara’s commentary explains it in each place.</p>
-  <p class="quiet">Translated by R. A. Sastry, 1927. The text comes from a machine scan and has not been checked against the book, so expect stray marks.</p>
+  <p class="quiet">Translated by R. A. Sastry, 1927. The text comes from a scan of the book, so it has some stray marks.</p>
   {#each same as group (group[0]!.n)}<Repeat same={group} />{/each}
 {:else if page === 'commentaries'}
   <Commentaries />
+{:else if page === 'questions'}
+  <Questions />
 {:else if failed}
   <p>The themes could not be loaded. Check your connection, then open this page again.</p>
 {:else if file}
@@ -62,14 +76,9 @@
       {#each others as name (name.n)}<NameRow {name} />{/each}
     </ul>
   {:else}
-    <p>{theme ? theme.about : 'The thousand names of Viṣṇu, grouped by what they mean. A name can be in more than one theme.'}</p>
-    {#if file.review === 'unreviewed'}
-      <p class="quiet">
-        <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>
-        Written by Claude from the 1927 translation of Śaṅkara’s commentary.
-      </p>
-      <TranslationNote of={meanings} />
-    {/if}
+    <p>{theme ? t(theme.about) : textId === 'lsn' ? 'The thousand names of Lalitā, grouped by what they mean. A name can be in more than one theme.' : 'The thousand names of Viṣṇu, grouped by what they mean. A name can be in more than one theme.'}</p>
+    <p class="quiet">{textId === 'lsn' ? 'Based on Bhāskararāya’s commentary.' : 'Based on the 1927 translation of Śaṅkara’s commentary.'}</p>
+    <TranslationNote of={meanings} />
     {#if theme}
       {#each theme.groups as group, i (i)}
         {#if group.title}<h2>{group.title}</h2>{/if}
@@ -79,59 +88,82 @@
       {/each}
     {:else}
       <ul class="themes">
-        <li>
-          <a href="#/birth-star">
-            <strong>Your birth star</strong>
-            <span class="about">Find it from your date, time and place of birth, and read the verse that goes with it.</span>
-          </a>
-        </li>
-        <li>
-          <a href="#/stories">
-            <strong>Stories behind the names</strong>
-            <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
-          </a>
-        </li>
+        {#if textId === 'vsn'}
+          <li>
+            <a class="opens" href="#/birth-star">
+              <strong>Your birth star</strong>
+              <span class="about">Find it from your date, time and place of birth, and read the verse that goes with it.</span>
+            </a>
+          </li>
+          <li>
+            <a class="opens" href="#/stories">
+              <strong>Stories behind the names</strong>
+              <span class="about">How he came to be called Dāmodara, Madhusūdana and Govinda, retold from the old books.</span>
+            </a>
+          </li>
+          <li>
+            <a class="opens" href="#/names/questions">
+              <strong>{t(titles.questions)}</strong>
+              <span class="about">See which meanings have stayed with you. No timer and no score.</span>
+            </a>
+          </li>
+        {/if}
         {#each file.themes as item (item.id)}
           <li>
-            <a href="#/names/{item.id}">
+            <a class="opens" href={themesPage(textId, item.id)}>
               <strong>{item.title}</strong>
               <span class="quiet">{numbersIn(item).length} names</span>
               <span class="about">{item.about}</span>
             </a>
           </li>
         {/each}
-        <li>
-          <a href="#/names/repeats">
-            <strong>{titles.repeats}</strong>
-            <span class="quiet">{same.length} names</span>
-            <span class="about">The same name in different places, such as <span class="sanskrit" lang="sa">{show(same[0]![0]!.roman)}</span>, and what the commentary says each time.</span>
-          </a>
-        </li>
-        <li>
-          <a href="#/names/commentaries">
-            <strong>{titles.commentaries}</strong>
-            <span class="about">Names that Śaṅkara explains one way and another commentary explains differently.</span>
-          </a>
-        </li>
-        <li>
-          <a href="#/offering">
-            <strong>The names, one by one</strong>
-            <span class="about">Say all thousand in order, each with “namaḥ”, a bow.</span>
-          </a>
-        </li>
+        {#if textId === 'vsn'}
+          <li>
+            <a class="opens" href="#/names/repeats">
+              <strong>{t(titles.repeats)}</strong>
+              <span class="quiet">{same.length} names</span>
+              <span class="about">The same name in different places, such as <span class="sanskrit" lang="sa">{show(same[0]![0]!.roman)}</span>, and what the commentary says each time.</span>
+            </a>
+          </li>
+          <li>
+            <a class="opens" href="#/names/commentaries">
+              <strong>{t(titles.commentaries)}</strong>
+              <span class="about">Names that Śaṅkara explains one way and another commentary explains differently.</span>
+            </a>
+          </li>
+          <li>
+            <a class="opens" href="#/offering">
+              <strong>The names, one by one</strong>
+              <span class="about">Say all thousand in order, each with “namaḥ”, a bow.</span>
+            </a>
+          </li>
+          <li>
+            <a class="opens" href="#/names/lsn">
+              <strong>The names of Lalitā</strong>
+              <span class="about">The thousand names of the Goddess in the Lalitā Sahasranāma, grouped in the same way.</span>
+            </a>
+          </li>
+        {:else}
+          <li>
+            <a class="opens" href="#/names">
+              <strong>The names of Viṣṇu</strong>
+              <span class="about">The thousand names in the Viṣṇu Sahasranāma, by theme.</span>
+            </a>
+          </li>
+        {/if}
       </ul>
-      <p><a class="more" href="#/names/others">{others.length} names without a theme</a></p>
+      {#if others.length > 0}<p><a class="more go" href={themesPage(textId, 'others')}>{others.length} names without a theme</a></p>{/if}
     {/if}
   {/if}
 {/if}
 
 <style>
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .back { margin: 0; }
-  .back a, .more { display: inline-block; line-height: 2.75rem; }
+  
   .quiet { color: var(--muted); }
   ul { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--line); }
   .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0.75rem; border: 0; }
+.themes a::after { right: 1.1rem; }
   .themes a {
     display: flex;
     flex-wrap: wrap;
@@ -140,12 +172,11 @@
     justify-content: space-between;
     gap: 0.1rem 0.75rem;
     height: 100%;
-    padding: 1rem 1.1rem;
+    padding: 1rem 2.5rem 1rem 1.1rem;
     border: 1px solid var(--line);
     border-radius: var(--edge);
     background: var(--raised);
     color: var(--ink);
-    text-decoration: none;
   }
   strong { font: 700 1.2rem/1.4 var(--verse); }
   .about { flex: 1 0 100%; }

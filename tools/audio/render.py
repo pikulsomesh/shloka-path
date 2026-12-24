@@ -26,7 +26,7 @@ sys.path[:0] = [HERE, f"{HOME}/vagdhenu/src", f"{HOME}/BigVGAN"]
 from indic_transliteration import sanscript  # noqa: E402
 
 from download import path  # noqa: E402
-from screen import compare  # noqa: E402
+from screen import compare, longest_pause  # noqa: E402
 
 VOICE = "prathoshap/vagdhenu"
 EARS = "gnumanth/sushrota-sanskrit-asr-onnx"
@@ -97,16 +97,6 @@ class Listener:
         return "".join(self.vocab.get(int(t), "") for t in kept).replace("\u2581", " ").strip()
 
 
-def longest_pause(audio, rate):
-    step = int(0.02 * rate)
-    level = [np.sqrt((audio[i : i + step] ** 2).mean()) for i in range(0, len(audio) - step, step)]
-    longest = run = 0
-    for x in level:
-        run = run + 1 if x < 0.01 else 0
-        longest = max(longest, run)
-    return longest * 0.02
-
-
 def level(audio, rate):
     import pyloudnorm
 
@@ -138,6 +128,11 @@ def pick_metre(voice, job):
     return "anushtubh" if job.get("metre", "prose") in ("", "prose") else "vasantatilaka"
 
 
+def sound(check):
+    """Nothing is wrong that the listening model can judge."""
+    return check["result"] == "pass" or check["problems"] == ["om"]
+
+
 def make(voice, ears, job, out, tries):
     metre, text = pick_metre(voice, job), devanagari(job.get("say", job["text"]))
     best, attempts = None, []
@@ -150,9 +145,10 @@ def make(voice, ears, job, out, tries):
         check = compare(job["text"], ears.hear(audio, rate), longest_pause(audio, rate))
         attempts.append({"seed": seed, "took": round(took, 1), **check})
         print(job["id"], metre, json.dumps(attempts[-1], ensure_ascii=False), flush=True)
-        if best is None or (check["result"] == "pass", check["score"]) > best[0]:
-            best = ((check["result"] == "pass", check["score"]), audio, rate, seed, check)
-        if check["result"] == "pass":
+        if best is None or (sound(check), check["score"]) > best[0]:
+            best = ((sound(check), check["score"]), audio, rate, seed, check)
+        # Another try would not help the listening model to hear oṃ.
+        if sound(check):
             break
     _, audio, rate, seed, check = best
     if job.get("wav"):

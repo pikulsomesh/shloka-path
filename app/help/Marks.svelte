@@ -3,18 +3,18 @@
 
   // From verse 1. A test compares these with the text.
   const views = [
-    { name: 'As printed', text: 'viṣṇurvaṣaṭkāro', about: 'The words run together, as in a book.' },
-    { name: 'Easy to say', text: 'viṣṇur-vaṣaṭ-kāro', about: 'The same sounds in short pieces. Say them slowly, then run them together without stopping at the hyphens.' },
-    { name: 'By meaning', text: 'viṣṇuḥ, vaṣaṭ + kāraḥ', about: 'The real words. A plus sign joins the parts of one word.' },
+    { title: 'As printed', text: 'viṣṇurvaṣaṭkāro', about: 'The words run together, as in a book.' },
+    { title: 'Easy to say', text: 'viṣṇur-vaṣaṭ-kāro', about: 'The same sounds in short pieces. Say them slowly, then run them together without stopping at the hyphens.' },
+    { title: 'By meaning', text: 'viṣṇuḥ, vaṣaṭ + kāraḥ', about: 'The real words. A plus sign joins the parts of one word.' },
   ]
 </script>
 
 <div data-script={settings.script}>
-  <p>Every verse can be shown in three ways. Choose one at the top of the Read page.</p>
+  <p>Every verse can be shown in three ways. While you read, the gear switches between the first two, and “Word by word” below the verse is the third.</p>
   <dl class="views">
-    {#each views as { name, text, about } (name)}
+    {#each views as { title, text, about } (title)}
       <div>
-        <dt>{name}</dt>
+        <dt>{title}</dt>
         <dd><span class="sanskrit" lang="sa">{show(text)}</span>{about}</dd>
       </div>
     {/each}
@@ -47,7 +47,7 @@
       <dd>The end of a line, and the end of a verse. Breathe here.</dd>
     </div>
   </dl>
-  <p><a href="#/settings">Turn the underlines and shading on or off</a></p>
+  <p><a class="go" href="#/settings/marks">Turn the underlines and shading on or off</a></p>
 </div>
 
 <style>

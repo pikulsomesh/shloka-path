@@ -1,6 +1,10 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
+  import { names } from '../lib/text'
+  import Meaning from '../meanings/Meaning.svelte'
+  import { nameSource } from '../meanings/sources'
   import { scripts, toScript } from '../lib/scripts'
-  import { settings, showIn } from '../lib/settings.svelte'
+  import { chooseScript, settings, showIn } from '../lib/settings.svelte'
   import { progress } from '../progress/progress.svelte'
   import { lessons, type Lesson } from './lessons'
   import { kindOf, romanOf, wordsFor } from './letters'
@@ -17,7 +21,7 @@
 
 <p class="back"><a href="#/learn-script/{course}">All lessons</a></p>
 <h1>Lesson {number}</h1>
-<p class="quiet">{scripts[course].name} <a class="unreviewed" href="#/help/unreviewed">Unreviewed</a></p>
+<p class="quiet">{t(scripts[course].name)}</p>
 <p>{lesson.about}</p>
 
 <h2>New letters</h2>
@@ -28,7 +32,7 @@
       <span>
         <b lang="sa-Latn">{showIn('roman', romanOf(letter))}</b>
         {#if kindOf(letter) === 'sign'}<span class="note">The sign for {showIn('roman', letter.replace('+', ''))}, here on na</span>{/if}
-        <span class="note">{noteOn(course, letter)}</span>
+        <span class="note">{t(noteOn(course, letter) ?? '')}</span>
       </span>
     </li>
   {/each}
@@ -41,7 +45,7 @@
     <li>
       <details>
         <summary data-script={course} {lang}>{toScript(roman, course)}</summary>
-        <p><b lang="sa-Latn">{showIn('roman', roman)}</b> {meaning} <a href="#/read/vsn-names-{verse}/{n}">Name {n}</a></p>
+        <p><b lang="sa-Latn">{showIn('roman', roman)}</b> <Meaning source={nameSource(names[n - 1]!)} english={meaning} /> <a class="go" href="#/read/vsn-names-{verse}/{n}">Name {n}</a></p>
       </details>
     </li>
   {/each}
@@ -53,7 +57,7 @@
     <a class="filled" href="#/learn-script/{course}/{next.id}">Next: Lesson {number + 1}</a>
   {:else}
     <p>That was the last lesson. Less common joined letters are left, and most of them show their parts.</p>
-    <a class="filled" href="#/read" onclick={() => (settings.script = course)}>Read the verses in {scripts[course].name}</a>
+    <a class="filled" href="#/read/text/vsn" onclick={() => chooseScript(course)}>Read the verses in {t(scripts[course].name)}</a>
   {/if}
 </Round>
 
@@ -61,7 +65,6 @@
   .back { margin: 0 0 0.25rem; }
   .quiet, .note { color: var(--muted); }
   .quiet { margin-top: 0.25rem; }
-  .unreviewed { margin-left: 0.5rem; }
   ul { max-width: 40rem; margin: 0.75rem 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
   li { border-bottom: 1px solid var(--line); }
   .letters li { display: grid; grid-template-columns: minmax(5rem, auto) 1fr; align-items: center; gap: 1rem; padding: 0.5rem 0; }

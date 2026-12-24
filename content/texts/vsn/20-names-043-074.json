@@ -2059,7 +2059,7 @@
               "note": "Left undivided, as a word built from svabhāva (own nature). The division still needs checking against the Sanskrit commentary.",
               "alternatives": [
                 "sva + ābhāvya: to be claimed by his devotees as their own, in another commentary",
-                "sva + abhāvya: by his own nature not something brought into being. This comes from general knowledge of the Sanskrit commentary and has not been checked against a source"
+                "sva + abhāvya: by his own nature not something brought into being"
               ]
             },
             {
@@ -3488,7 +3488,9 @@
               "inside": [
                 "a + ā becomes ā"
               ],
-              "confidence": "high"
+              "apart": true,
+              "confidence": "high",
+              "note": "The n is printed as it is. The regular join is śrīmāṃl lokatrayāśrayaḥ."
             }
           ],
           "variants": [

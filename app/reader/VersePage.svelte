@@ -4,13 +4,12 @@
   import { arrow } from '../lib/keys'
   import { dandaAfter } from '../lib/metre'
   import { versePanels } from '../lib/plugins'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { settings } from '../lib/settings.svelte'
   import { findVerse, texts, verseTitle } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
   import { piecesOf, verseSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
-  import { recordedVerse } from '../player/source'
+  import { couldBeMade, recordedVerse } from '../player/source'
   import VersePlayer from '../player/VersePlayer.svelte'
   import Commentary from './Commentary.svelte'
   import SanskritLine from './SanskritLine.svelte'
@@ -58,15 +57,16 @@
 <!-- A swipe or an arrow key does the same as the links under the verse. -->
 <svelte:window ontouchstart={(event) => (start = event.touches.length === 1 ? event.touches[0]! : null)} {ontouchend} {onkeydown} />
 
+<div class="prose">
 <p class="back"><a href="#/read/{verse.id}">{text.title}</a></p>
 <div class="head">
   <h1>{title}</h1>
   <span class="tools"><a class="record" href="#/voice/{verse.id}" aria-label="Record this verse in a voice you know">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" /></svg>
-    </a><ScriptButton /><DisplayButton /></span>
+    </a><DisplayButton /></span>
 </div>
 <div class="about">
-  {#if verse.review.breaks === 'unreviewed'}<a class="unreviewed" href="#/help/unreviewed">Unreviewed</a>{/if}
+  {#if verse.song}<span class="song">Song {verse.song}</span>{/if}
   {#key verse}{#each versePanels.filter(({ place }) => place === 'title') as { component: Panel }, i (i)}<Panel {verse} page />{/each}{/key}
 </div>
 
@@ -81,11 +81,11 @@
     </div>
 
     <nav aria-label="Other verses">
-      {#if before}<a href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
-      {#if after}<a class="next" href="#/verse/{after.id}" rel="next">Next</a>{/if}
+      {#if before}<a class="back" href="#/verse/{before.id}" rel="prev">Previous</a>{/if}
+      {#if after}<a class="next go" href="#/verse/{after.id}" rel="next">Next</a>{/if}
     </nav>
 
-    {#if recordedVerse(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
+    {#if recordedVerse(verse.id) || couldBeMade(verse.id)}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
   </div>
   <div>
     {#if verse.meaning}
@@ -105,6 +105,7 @@
 {#if picked}
   {#key picked}<WordDetails {verse} {...picked} onclose={() => (picked = null)} />{/key}
 {/if}
+</div>
 
 <style>
   .back { margin: 0; }
@@ -112,6 +113,7 @@
   .tools { display: flex; flex: none; }
   .record { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; }
   .record svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  .song { margin-right: 0.75rem; color: var(--muted); }
   .about { display: flex; align-items: center; min-height: 1.5rem; }
   .verse { --line-size: 1.75rem; margin: 1.25rem 0; }
   .player { margin: 1.25rem 0; }

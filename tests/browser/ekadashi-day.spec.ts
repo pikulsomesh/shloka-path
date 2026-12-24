@@ -9,7 +9,6 @@ test('the guide opens at the part for this moment', async ({ page }) => {
   await expect(page.getByText('Be my refuge, Acyuta.')).toBeVisible()
   await expect(page.getByText('Many eat one meal only')).toBeHidden()
   await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
-  await expect(page.getByText('No person has checked them yet.')).toBeVisible()
 })
 
 test('the day after, it still guides the same Ekadashi and gives the time', async ({ page }) => {
@@ -43,4 +42,12 @@ test('the guide follows the chosen city', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Dates for Chennai' })).toBeVisible({ timeout: 20_000 })
   await page.goto('./#/ekadashi-day/after')
   await expect(page.getByRole('heading', { name: 'When, in Chennai' })).toBeVisible()
+})
+
+test('the guide of every other Ekadashi opens its chapter of the Padma Purāṇa', async ({ page }) => {
+  // The Ekadashi after this day is Pauṣa Putradā.
+  await page.clock.setFixedTime(new Date(2027, 0, 16, 9))
+  await page.goto('./#/ekadashi-day')
+  await page.getByText('The story of Pauṣa Putradā').click()
+  await expect(page.getByRole('link', { name: 'Read the whole chapter' })).toHaveAttribute('href', '#/book/padma-purana/6/41')
 })

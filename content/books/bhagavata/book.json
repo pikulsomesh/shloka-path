@@ -1,0 +1,1149 @@
+{
+  "id": "bhagavata",
+  "title": "Śrīmad Bhāgavatam",
+  "about": "The stories of Viṣṇu and Kṛṣṇa in twelve books, also called the Bhāgavata Purāṇa",
+  "order": 5,
+  "language": "sa",
+  "source": "Sanskrit Wikisource, where volunteers typed it. Saved in December 2026",
+  "licence": "CC BY-SA 4.0",
+  "edition": "All twelve books, with 335 chapters. Wikisource does not name the printed edition it was typed from, so wording and verse numbers can differ from your book.",
+  "breaks": "Many of the breaks in Books 1 to 4 and 11 are from the Digital Corpus of Sanskrit. The others were made for this app, and a program checked that the words join into the printed line. A line with a typing slip in the source has no breaks.",
+  "meanings": true,
+  "state": "The whole Sanskrit text, with an English meaning for every verse and word breaks for most lines.",
+  "gaps": [
+    "Every chapter is here. We corrected clear typing slips of the source. The lines with an open reading are listed in the app’s public files (docs/bhagavata-doubts.md).",
+    "In many verses the source writes words apart that are recited joined, such as “yato’nvayāditarataḥ cārtheṣu”. A line can then have a syllable too many.",
+    "Where two verses stood under one number, or a number was misprinted, a program put the numbers in order again.",
+    "The English meanings were made from the Sanskrit for this app.",
+    "The short summaries that the website puts above some chapters are left out."
+  ],
+  "divisionName": "Book",
+  "divisions": [
+    {
+      "id": "1",
+      "title": "Book 1",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Book 2",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9",
+          "title": "Catuḥślokī Bhāgavata"
+        },
+        {
+          "id": "10"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Book 3",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13",
+          "title": "Varāha"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24"
+        },
+        {
+          "id": "25",
+          "title": "Kapila Gītā"
+        },
+        {
+          "id": "26"
+        },
+        {
+          "id": "27"
+        },
+        {
+          "id": "28"
+        },
+        {
+          "id": "29"
+        },
+        {
+          "id": "30"
+        },
+        {
+          "id": "31"
+        },
+        {
+          "id": "32"
+        },
+        {
+          "id": "33"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Book 4",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8",
+          "title": "Dhruva"
+        },
+        {
+          "id": "9",
+          "title": "Dhruva"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21",
+          "note": "The source skips the number 45. We could not tell whether a verse is missing."
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24",
+          "title": "Rudra Gītā"
+        },
+        {
+          "id": "25"
+        },
+        {
+          "id": "26"
+        },
+        {
+          "id": "27"
+        },
+        {
+          "id": "28"
+        },
+        {
+          "id": "29"
+        },
+        {
+          "id": "30"
+        },
+        {
+          "id": "31"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Book 5",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24"
+        },
+        {
+          "id": "25"
+        },
+        {
+          "id": "26"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Book 6",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Ajāmila"
+        },
+        {
+          "id": "2",
+          "title": "Ajāmila"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8",
+          "title": "Nārāyaṇa Kavaca"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Book 7",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5",
+          "title": "Prahlāda"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8",
+          "title": "Narasiṃha"
+        },
+        {
+          "id": "9",
+          "title": "Prahlāda Stuti"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Book 8",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "title": "Gajendra Mokṣa"
+        },
+        {
+          "id": "3",
+          "title": "Gajendra Mokṣa"
+        },
+        {
+          "id": "4",
+          "title": "Gajendra Mokṣa"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7",
+          "title": "Samudra Manthana",
+          "note": "The source skips the number 5. We could not tell whether a verse is missing."
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18",
+          "title": "Vāmana"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24",
+          "title": "Matsya"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Book 9",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "title": "Ambarīṣa"
+        },
+        {
+          "id": "5",
+          "title": "Ambarīṣa"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10",
+          "title": "Rāma"
+        },
+        {
+          "id": "11",
+          "title": "Rāma"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Book 10",
+      "note": "The life of Kṛṣṇa. Chapters 1 to 49 are its first half and 50 to 90 its second.",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "title": "Kṛṣṇa Janma"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9",
+          "title": "Dāmodara"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        },
+        {
+          "id": "14",
+          "title": "Brahma Stuti"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16",
+          "title": "Kāliya"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21",
+          "title": "Veṇu Gīta"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23"
+        },
+        {
+          "id": "24",
+          "title": "Govardhana"
+        },
+        {
+          "id": "25",
+          "title": "Govardhana"
+        },
+        {
+          "id": "26"
+        },
+        {
+          "id": "27"
+        },
+        {
+          "id": "28"
+        },
+        {
+          "id": "29",
+          "title": "Rāsa Pañcādhyāyī 1"
+        },
+        {
+          "id": "30",
+          "title": "Rāsa Pañcādhyāyī 2"
+        },
+        {
+          "id": "31",
+          "title": "Rāsa Pañcādhyāyī 3, Gopī Gīta"
+        },
+        {
+          "id": "32",
+          "title": "Rāsa Pañcādhyāyī 4"
+        },
+        {
+          "id": "33",
+          "title": "Rāsa Pañcādhyāyī 5"
+        },
+        {
+          "id": "34"
+        },
+        {
+          "id": "35",
+          "title": "Yugala Gīta"
+        },
+        {
+          "id": "36"
+        },
+        {
+          "id": "37"
+        },
+        {
+          "id": "38"
+        },
+        {
+          "id": "39"
+        },
+        {
+          "id": "40"
+        },
+        {
+          "id": "41"
+        },
+        {
+          "id": "42"
+        },
+        {
+          "id": "43"
+        },
+        {
+          "id": "44"
+        },
+        {
+          "id": "45"
+        },
+        {
+          "id": "46"
+        },
+        {
+          "id": "47",
+          "title": "Bhramara Gīta"
+        },
+        {
+          "id": "48"
+        },
+        {
+          "id": "49"
+        },
+        {
+          "id": "50"
+        },
+        {
+          "id": "51"
+        },
+        {
+          "id": "52"
+        },
+        {
+          "id": "53",
+          "title": "Rukmiṇī"
+        },
+        {
+          "id": "54"
+        },
+        {
+          "id": "55"
+        },
+        {
+          "id": "56"
+        },
+        {
+          "id": "57"
+        },
+        {
+          "id": "58"
+        },
+        {
+          "id": "59"
+        },
+        {
+          "id": "60"
+        },
+        {
+          "id": "61"
+        },
+        {
+          "id": "62"
+        },
+        {
+          "id": "63"
+        },
+        {
+          "id": "64"
+        },
+        {
+          "id": "65"
+        },
+        {
+          "id": "66"
+        },
+        {
+          "id": "67"
+        },
+        {
+          "id": "68"
+        },
+        {
+          "id": "69"
+        },
+        {
+          "id": "70"
+        },
+        {
+          "id": "71"
+        },
+        {
+          "id": "72"
+        },
+        {
+          "id": "73"
+        },
+        {
+          "id": "74"
+        },
+        {
+          "id": "75"
+        },
+        {
+          "id": "76"
+        },
+        {
+          "id": "77"
+        },
+        {
+          "id": "78"
+        },
+        {
+          "id": "79"
+        },
+        {
+          "id": "80",
+          "title": "Sudāmā"
+        },
+        {
+          "id": "81",
+          "title": "Sudāmā"
+        },
+        {
+          "id": "82"
+        },
+        {
+          "id": "83"
+        },
+        {
+          "id": "84"
+        },
+        {
+          "id": "85"
+        },
+        {
+          "id": "86"
+        },
+        {
+          "id": "87",
+          "title": "Veda Stuti"
+        },
+        {
+          "id": "88"
+        },
+        {
+          "id": "89",
+          "note": "The source prints the same words for verses 55 and 56, so the real verse 56 may be missing."
+        },
+        {
+          "id": "90"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Book 11",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7",
+          "title": "Avadhūta Gītā"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11",
+          "note": "The source skips the number 13. We could not tell whether a verse is missing."
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13",
+          "title": "Haṃsa Gītā"
+        },
+        {
+          "id": "14"
+        },
+        {
+          "id": "15"
+        },
+        {
+          "id": "16"
+        },
+        {
+          "id": "17"
+        },
+        {
+          "id": "18"
+        },
+        {
+          "id": "19"
+        },
+        {
+          "id": "20"
+        },
+        {
+          "id": "21"
+        },
+        {
+          "id": "22"
+        },
+        {
+          "id": "23",
+          "title": "Bhikṣu Gītā"
+        },
+        {
+          "id": "24"
+        },
+        {
+          "id": "25"
+        },
+        {
+          "id": "26",
+          "title": "Aila Gīta"
+        },
+        {
+          "id": "27"
+        },
+        {
+          "id": "28"
+        },
+        {
+          "id": "29"
+        },
+        {
+          "id": "30"
+        },
+        {
+          "id": "31"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Book 12",
+      "chapters": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        },
+        {
+          "id": "11"
+        },
+        {
+          "id": "12"
+        },
+        {
+          "id": "13"
+        }
+      ]
+    }
+  ]
+}

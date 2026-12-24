@@ -8,11 +8,13 @@ const out = process.argv[2] ?? 'dist'
 
 // Everything the app needs is saved at once. Audio is saved by choice, speech models are far too large, and the calendar to follow is read by calendar apps.
 // Fonts and translations are saved when their script or language is chosen, and long books as they are opened. app/lib/script-fonts.ts uses the same ones.
-const SCRIPT_FONTS = ['tiro-bangla', 'tiro-kannada', 'tiro-tamil', 'tiro-telugu', 'noto-serif-gujarati', 'noto-serif-oriya', 'gayathri']
+const SCRIPT_FONTS = ['tiro-bangla', 'tiro-kannada', 'tiro-tamil', 'tiro-telugu', 'noto-serif-gujarati', 'jagannatha', 'gayathri']
 const isScriptFont = (file) => file.endsWith('.woff2') && SCRIPT_FONTS.some((font) => file.startsWith(`assets/${font}-`))
-const isTranslation = (file) => /^assets\/meanings-[a-z]{2}-.*\.json$/.test(file)
+const isTranslation = (file) => /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/.test(file)
 const isBook = (file) => /^assets\/book-.*\.json$/.test(file)
-const leftOut = (file) => file === 'sw.js' || file.startsWith('audio/') || file.startsWith('calendar/') || /\.(map|wasm|onnx)$/.test(file)
+// What a download is made with: typefaces that go inside the file, and the program that joins their letters. Saved on first use.
+const isForFiles = (file) => /^assets\/(.*\.woff|harfbuzz-.*\.wasm)$/.test(file)
+const leftOut = (file) => file === 'sw.js' || file.startsWith('audio/') || file.startsWith('calendar/') || (/\.(map|wasm|onnx)$/.test(file) && !isForFiles(file))
 
 const sha256 = (data) => createHash('sha256').update(data).digest('hex')
 const files = {}
@@ -25,7 +27,7 @@ const paths = readdirSync(out, { recursive: true, withFileTypes: true })
   .sort()
 for (const path of paths) {
   const data = readFileSync(join(out, path))
-  if (isScriptFont(path) || isTranslation(path) || isBook(path)) {
+  if (isScriptFont(path) || isTranslation(path) || isBook(path) || isForFiles(path)) {
     chosen[path] = sha256(data)
     continue
   }

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { book } from '../lib/icons'
   import { pluginPages } from '../lib/plugins'
-  import ListenCard from '../player/ListenCard.svelte'
+  import ListenPlace from '../player/ListenPlace.svelte'
   import { catalog } from '../player/source'
 
   const iconOf = (page: string) => pluginPages.find(({ route }) => route === page)?.nav?.icon ?? book
@@ -16,23 +16,19 @@
 
 <nav aria-label="Ways to begin">
   {#each ways as { route, label, about } (route)}
-    {#if route === 'listen' && !catalog.placeholder}
-      <ListenCard />
-    {:else}
-      <a class="card" href="#/{route}">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={iconOf(route)} /></svg>
-        <strong>{label}</strong>
-        <span>{about}</span>
-      </a>
-    {/if}
+    <a class="card opens" href="#/{route}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d={iconOf(route)} /></svg>
+      <strong>{label}</strong>
+      <span>{#if route === 'listen' && !catalog.placeholder}<ListenPlace />{:else}{about}{/if}</span>
+    </a>
   {/each}
 </nav>
 
 <style>
   nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.75rem; margin: 0 0 1.25rem; }
-  nav :global(.card) { margin: 0; }
-  a { display: grid; grid-template-columns: auto 1fr; align-content: center; align-items: center; gap: 0 1rem; color: var(--ink); text-decoration: none; }
-  svg { grid-row: span 2; width: 1.75rem; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  /* The titles start at one height, however long the lines below them are. */
+  a.card { display: grid; grid-template: auto 1fr / 1.75rem 1fr; align-items: start; gap: 0 1rem; margin: 0; color: var(--ink); }
+  svg { grid-row: span 2; align-self: center; width: 1.75rem; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   strong { font: 700 1.2rem/1.4 var(--verse); }
   span { color: var(--muted); }
   @media (hover: hover) { a:hover { border-color: var(--accent); } }

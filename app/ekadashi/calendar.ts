@@ -1,4 +1,6 @@
 import { ekadashiDays } from './city-days.svelte'
+import { writeTime } from '../lib/dates'
+import { t } from '../lib/labels'
 
 /** Why the Smarta and Vaishnava days differ. */
 export type Reason = 'no-sunrise' | 'two-sunrises' | 'dashami-before-dawn' | 'long-dvadashi' | 'short-dvadashi'
@@ -23,6 +25,7 @@ export interface Ekadashi {
 /** Every Ekadashi we have for the reader's city. Empty while they are being worked out. */
 export const cityDates = (): Ekadashi[] => ekadashiDays.list
 
+// labels
 export const reasons: Record<Reason, string> = {
   'no-sunrise': 'The eleventh lunar day begins after one sunrise and ends before the next.',
   'two-sunrises': 'The eleventh lunar day covers two sunrises, and the twelfth is over before a third.',
@@ -48,6 +51,9 @@ export interface Ending {
 export const endingsOf = ({ breakFast }: Ekadashi): Ending[] =>
   (['smarta', 'vaishnava'] as const).map((tradition) => ({ tradition, window: breakFast[tradition] }))
 
+/** True once the time to break a fast has passed. "now" is the local time in the same city, as YYYY-MM-DDTHH:MM. */
+export const isOver = ({ window }: Ending, now: string): boolean => now > window[1]
+
 /** The fasts that are broken on a day. */
 export const breaksOn = (day: string, dates = cityDates()): Ending[] =>
   dates.flatMap(endingsOf).filter(({ window }) => window[0].startsWith(day))
@@ -59,7 +65,7 @@ export const daysBetween = (from: string, to: string): number => Math.round((Dat
 
 /** "Saturday, January 2", or "Sat, Jan 2, 2027" for lists that run into the next year. */
 export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string =>
-  new Date(day).toLocaleDateString('en-US', {
+  writeTime(new Date(day), {
     timeZone: 'UTC',
     weekday: style,
     month: style,
@@ -70,8 +76,8 @@ export const writeDate = (day: string, style: 'long' | 'short' = 'long'): string
 /** "7:29 AM to 10:54 AM", with "Tue, Jan 19, " in front when asked. */
 export function writeWindow([from, to]: Window, dated = false): string {
   const time = (at: string) =>
-    new Date(`${at}Z`).toLocaleTimeString('en-US', { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
-  return `${dated ? `${writeDate(from.slice(0, 10), 'short').replace(/, \d+$/, '')}, ` : ''}${time(from)} to ${time(to)}`
+    writeTime(new Date(`${at}Z`), { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }).replace(/\s/, ' ')
+  return t`${dated ? `${writeTime(new Date(from.slice(0, 10)), { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' })}, ` : ''}${time(from)} to ${time(to)}`
 }
 
 /** True on the first day to keep it, the last, and any between, when the full reading is the main thing on Today. */
@@ -80,7 +86,7 @@ export const isOn = (date: Ekadashi, day: string): boolean => daysBetween(day, d
 /** How far off an Ekadashi is, such as "in 12 days" or "today for Vaishnavas". */
 export function whenIs(date: Ekadashi, day: string): string {
   const away = daysBetween(day, date.smarta)
-  if (away < 0) return 'today for Vaishnavas'
-  if (away === 0) return date.smarta === date.vaishnava ? 'today' : 'today for Smartas'
-  return away === 1 ? 'tomorrow' : `in ${away} days`
+  if (away < 0) return t('today for Vaishnavas')
+  if (away === 0) return date.smarta === date.vaishnava ? t('today') : t('today for Smartas')
+  return away === 1 ? t('tomorrow') : t`in ${away} days`
 }

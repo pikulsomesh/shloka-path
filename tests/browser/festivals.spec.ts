@@ -6,7 +6,7 @@ test('the festival list opens from Ekadashi, with the next one first', async ({ 
   await page.goto('./#/ekadashi')
   await page.getByRole('link', { name: 'Festival days' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Festival days' })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(8)
+  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(11)
   await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText('Bhīṣma Aṣṭamī')
   await expect(page.getByText('Smarta: Sun, Feb 14, 2027')).toBeVisible()
   await expect(page.getByRole('navigation').getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current')
@@ -21,7 +21,7 @@ test('Today has a card only from the day before a festival to its last day', asy
     await page.goto('./#/settings')
     await page.goto('./#/today')
     await page.reload()
-    await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Home' })).toBeVisible()
     if (title) await expect(card.getByRole('heading', { name: title })).toBeVisible()
     else await expect(card).toHaveCount(0)
   }
@@ -55,8 +55,8 @@ test('the next year of festivals can be saved as a calendar file', async ({ page
   const file = await download
   expect(file.suggestedFilename()).toBe('festivals-dallas.ics')
   const text = readFileSync(await file.path(), 'utf8')
-  // Seven festivals in 2027, three of them on two days.
-  expect(text.match(/BEGIN:VEVENT/g)).toHaveLength(10)
+  // Ten festivals in 2027, three of them on two days.
+  expect(text.match(/BEGIN:VEVENT/g)).toHaveLength(13)
   expect(text).toContain('DTSTART;VALUE=DATE:20270414')
   await expect(page.getByText('Saved as festivals-dallas.ics')).toBeVisible()
 })

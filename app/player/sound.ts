@@ -1,3 +1,5 @@
+import { t } from '../lib/labels'
+import { toPcm, wavOf } from '../lib/wav'
 import { TONE, type Clip, type PlayerItem, type PlayerLine } from './catalog'
 
 export const SAMPLE_RATE = 24000
@@ -6,7 +8,8 @@ export const SAMPLE_RATE = 24000
 export type PauseMode = 'none' | 'half' | 'shloka' | 'ear'
 
 export interface Cue {
-  kind: 'line' | 'turn' | 'gap'
+  /** "meaning" is silence that can be repeated for as long as the meaning is being read. */
+  kind: 'line' | 'turn' | 'gap' | 'meaning'
   /** Index in the verse's lines. A turn after several lines has none. One line can have several cues. */
   line?: number
   /** Which half of the line this is, when only half is sung or said. */
@@ -26,6 +29,8 @@ const LINE_GAP = 0.5
 const VERSE_GAP = 1.2
 /** Chrome on Android gives no lock-screen controls to a sound shorter than five seconds. */
 const SHORTEST_TRACK = 6
+/** Silence at the end of a verse that a spoken meaning is laid over. */
+const MEANING_ROOM = 4
 
 /** One line to lay out. The cut is where its second half begins, and that half's first word. */
 export interface SungLine {
@@ -43,7 +48,7 @@ export const turnSeconds = (heard: number) => heard * 1.1 + 0.6
  * then the whole line is said, and then all the lines so far together. A line that cannot be halved is itself said twice.
  * The verse is a single track, so that the phone never has a silent moment in which to stop the app.
  */
-export function layOut(lines: SungLine[], pause: PauseMode): Cue[] {
+export function layOut(lines: SungLine[], pause: PauseMode, meaning = false): Cue[] {
   const cues: Cue[] = []
   let at = 0
   const add = (kind: Cue['kind'], seconds: number, line?: number, more: Partial<Cue> = {}) => {
@@ -85,6 +90,7 @@ export function layOut(lines: SungLine[], pause: PauseMode): Cue[] {
   })
   if (pause === 'shloka') add('turn', turnSeconds(at))
   add('gap', Math.max(VERSE_GAP, SHORTEST_TRACK - at))
+  if (meaning) add('meaning', MEANING_ROOM)
   return cues
 }
 
@@ -98,7 +104,7 @@ export function playingSeconds(
     const lengths = lines.map(({ line, source, words, half }) => ({
       line,
       cut: half && words ? { word: half, at: words[half]! } : undefined,
-      seconds: source.kind === 'clip' ? source.clip.seconds : source.kind === 'own' ? source.seconds : source.syllables * TONE,
+      seconds: source.kind === 'clip' ? source.clip.seconds : source.kind === 'tones' ? source.syllables * TONE : source.seconds,
     }))
     if (lengths.some(({ seconds }) => seconds === undefined)) return undefined
     total += layOut(lengths as SungLine[], pause).at(-1)!.end
@@ -116,8 +122,8 @@ export function wordAt(cue: Cue | undefined, time: number): number | undefined {
 
 /** What the learner should do now. */
 export function turnText({ part, times }: Cue): string {
-  if (part) return `Your turn. Say the ${part === 1 ? 'first' : 'second'} half twice.`
-  return `Your turn. ${times === 2 ? 'Say it twice.' : 'Say it aloud.'}`
+  if (part) return part === 1 ? t('Your turn. Say the first half twice.') : t('Your turn. Say the second half twice.')
+  return times === 2 ? t('Your turn. Say it twice.') : t('Your turn. Say it aloud.')
 }
 
 /** The quietest moment just before a word, so that a cut there takes nothing off either side. Word times can be late. */
@@ -142,27 +148,6 @@ function soften(piece: Float32Array, rate = SAMPLE_RATE): Float32Array {
     piece[piece.length - 1 - i]! *= i / length
   }
   return piece
-}
-
-export function encodeWav(samples: Float32Array, rate = SAMPLE_RATE): ArrayBuffer {
-  const buffer = new ArrayBuffer(44 + samples.length * 2)
-  const view = new DataView(buffer)
-  const text = (at: number, value: string) => [...value].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)))
-  text(0, 'RIFF')
-  view.setUint32(4, 36 + samples.length * 2, true)
-  text(8, 'WAVEfmt ')
-  view.setUint32(16, 16, true)
-  view.setUint16(20, 1, true)
-  view.setUint16(22, 1, true)
-  view.setUint32(24, rate, true)
-  view.setUint32(28, rate * 2, true)
-  view.setUint16(32, 2, true)
-  view.setUint16(34, 16, true)
-  text(36, 'data')
-  view.setUint32(40, samples.length * 2, true)
-  const out = new Int16Array(buffer, 44)
-  for (let i = 0; i < samples.length; i++) out[i] = Math.max(-1, Math.min(1, samples[i]!)) * 32767
-  return buffer
 }
 
 /** Soft notes, one for each syllable. They stand in for chanting that has not been made and cannot be mistaken for it. */
@@ -205,19 +190,28 @@ class MissingSound extends Error {}
 
 async function lineSamples({ source }: PlayerLine): Promise<Float32Array> {
   if (source.kind === 'tones') return placeholderTones(source.syllables)
-  if (source.kind === 'own') return source.load()
+  if (source.kind !== 'clip') return source.load()
   const file = await download(clipUrl(source.clip))
   const decoded = await new OfflineAudioContext(1, 1, SAMPLE_RATE).decodeAudioData(file)
   return decoded.getChannelData(0)
 }
 
+/** Where one verse lies in a track that holds several. */
+export interface Span {
+  /** Counted from the first verse that was asked for. */
+  index: number
+  start: number
+  end: number
+}
+
 export interface Track {
   url: string
   cues: Cue[]
+  /** Only in a track of several verses. A verse that could not be loaded has none. */
+  spans?: Span[]
 }
 
-/** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
-export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Track> {
+async function render(item: PlayerItem, pause: PauseMode, meaning: boolean): Promise<{ samples: Float32Array; cues: Cue[] }> {
   const sounds = await Promise.all(item.lines.map(lineSamples))
   const cues = layOut(
     item.lines.map(({ line, words, half }, index) => {
@@ -226,6 +220,7 @@ export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Tra
       return { line, words, cut, seconds: sound.length / SAMPLE_RATE }
     }),
     pause,
+    meaning,
   )
   const samples = new Float32Array(Math.ceil(cues.at(-1)!.end * SAMPLE_RATE))
   // By line and not by position, because learning by ear plays a line more than once.
@@ -237,9 +232,60 @@ export async function makeTrack(item: PlayerItem, pause: PauseMode): Promise<Tra
     const piece = cue.part ? soften(sound.slice(from, from + Math.round((cue.end - cue.start) * SAMPLE_RATE))) : sound
     samples.set(piece, Math.round(cue.start * SAMPLE_RATE))
   }
-  return { url: URL.createObjectURL(new Blob([encodeWav(samples)], { type: 'audio/wav' })), cues }
+  return { samples, cues }
+}
+
+/** Makes the sound for one verse. The caller must revoke the address when it is no longer needed. */
+export async function makeTrack(item: PlayerItem, pause: PauseMode, meaning = false): Promise<Track> {
+  const { samples, cues } = await render(item, pause, meaning)
+  return { url: URL.createObjectURL(wavOf([toPcm(samples)], SAMPLE_RATE)), cues }
+}
+
+/** Verses made at the same time. More would hold too much unpacked sound in memory. */
+const TOGETHER = 4
+/** Stop trying when this many verses failed and none was loaded. */
+const HOPELESS = 3
+
+/** Lays rendered verses end to end, each with its own place and its cues on the shared clock. */
+export function joinVerses(verses: { index: number; length: number; cues: Cue[] }[]): { cues: Cue[]; spans: Span[] } {
+  let samples = 0
+  const cues: Cue[] = []
+  const spans = verses.map(({ index, length, cues: own }) => {
+    // Counted in samples, so that the words of the last verse are as exact as those of the first.
+    const start = samples / SAMPLE_RATE
+    samples += length
+    for (const cue of own) {
+      cues.push({ ...cue, start: cue.start + start, end: cue.end + start, ...(cue.words && { words: cue.words.map((time) => time + start) }) })
+    }
+    return { index, start, end: samples / SAMPLE_RATE }
+  })
+  return { cues, spans }
+}
+
+/** Makes one track from several verses, leaving out those that cannot be loaded. It fails when none can. */
+export async function makeLongTrack(items: PlayerItem[], pause: PauseMode, meaning = false): Promise<Track> {
+  const made: { index: number; length: number; cues: Cue[]; pcm: Int16Array<ArrayBuffer> }[] = []
+  let next = 0
+  let failed = 0
+  let reason: unknown
+  const work = async () => {
+    while (next < items.length && !(failed >= HOPELESS && made.length === 0)) {
+      const index = next++
+      try {
+        const { samples, cues } = await render(items[index]!, pause, meaning)
+        made.push({ index, length: samples.length, cues, pcm: toPcm(samples) })
+      } catch (error) {
+        failed++
+        reason = error
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: TOGETHER }, work))
+  if (made.length === 0) throw reason
+  made.sort((a, b) => a.index - b.index)
+  return { url: URL.createObjectURL(wavOf(made.map(({ pcm }) => pcm), SAMPLE_RATE)), ...joinVerses(made) }
 }
 
 /** Ten seconds of nothing. It keeps the phone's sound going while a verse is still loading. */
 export const makeSilence = () =>
-  URL.createObjectURL(new Blob([encodeWav(new Float32Array(80000), 8000)], { type: 'audio/wav' }))
+  URL.createObjectURL(wavOf([new Int16Array(80000)], 8000))

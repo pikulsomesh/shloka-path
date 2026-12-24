@@ -5,6 +5,7 @@
   import { VoiceFileError } from './file'
   import { VoiceError } from './store'
   import { voices } from './voices.svelte'
+  import { t } from '../lib/labels'
 
   const session = playerSession()
   let message = $state('')
@@ -18,7 +19,7 @@
     try {
       message = await work()
     } catch (error) {
-      message = error instanceof VoiceError || error instanceof VoiceFileError ? error.message : 'That did not work. Reload the page and try again.'
+      message = error instanceof VoiceError || error instanceof VoiceFileError ? error.message : t('That did not work. Reload the page and try again.')
     } finally {
       busy = false
     }
@@ -34,7 +35,7 @@
       link.download = `${name.replace(/[\\/:*?"<>|]+/g, ' ').trim() || 'voice'}.shloka-voice`
       link.click()
       setTimeout(() => URL.revokeObjectURL(url), 60_000)
-      return `${name} was sent to your downloads.`
+      return t`${name} was sent to your downloads.`
     })
 
   async function bringIn() {
@@ -43,7 +44,7 @@
     await attempt(async () => {
       const voice = await voices.fromFile(file)
       session.chooseVoice(voice.id)
-      return `${voice.name} was added, with ${verses(voices.count(voice.id))}.`
+      return t`${voice.name} was added, with ${verses(voices.count(voice.id))}.`
     })
     picker.value = ''
   }
@@ -53,7 +54,7 @@
       session.player.stop()
       await voices.remove(id)
       asking = ''
-      return `${name} was deleted from this device.`
+      return t`${name} was deleted from this device.`
     })
 </script>
 
@@ -97,7 +98,6 @@
 <p class="message" role="status">{message}</p>
 
 <style>
-  .main { text-decoration: none; }
   fieldset { margin: 0; padding: 0; border: 0; }
   legend { color: var(--muted); }
   label { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }

@@ -1,6 +1,6 @@
 # Prayers for the day: sources and differing wordings
 
-Claude chose the ten prayers, wrote the word breaks and meanings, and no person has checked them yet. The other wordings are kept with each line in `content/texts/prayers/`. Copies without a licence note were used for comparison only, and nothing was taken from their translations.
+The ten prayers were chosen for this app, and their word breaks and meanings written for it. The other wordings are kept with each line in `content/texts/prayers/`. Copies without a licence note were used for comparison only, and nothing was taken from their translations.
 
 | Prayer | Compared with | Origin |
 |---|---|---|

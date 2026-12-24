@@ -1,15 +1,14 @@
 import type { Name, Verse, Word } from '../../content/types'
 import { dandaAfter } from '../lib/metre'
-import { settings, show } from '../lib/settings.svelte'
+import { APP, linkTo } from '../lib/preset'
+import { showIn } from '../lib/settings.svelte'
 import type { Script } from '../lib/scripts'
-import { findVerse, nameOf, namesOf, texts, verseTitle } from '../lib/text'
-import { languages } from '../meanings/languages'
+import { findVerse, nameOf, namesOf, pageOfName, texts, verseTitle } from '../lib/text'
+import { languages, type Language } from '../meanings/languages'
 import { sourceOf, verseSource, type Source } from '../meanings/sources'
 import { translate } from '../meanings/translations.svelte'
 import { markLine, soundsBefore } from '../reader/marks'
-
-/** The public address of the app. A shared verse links to it, wherever it was shared from. */
-const APP = 'https://pikulsomesh.github.io/shloka-path/'
+import { t } from '../lib/labels'
 
 export interface Subject {
   /** What the entry is kept under: see AllKept. */
@@ -51,23 +50,23 @@ function findName(id: string): Subject | undefined {
   for (const verse of text.verses) {
     const word = verse.lines.flatMap(({ words }) => words).find((word) => nameOf(word) === about)
     if (!word) continue
-    // Only the names of the Viṣṇu Sahasranāma have pages of their own.
-    const href = textId === 'vsn' ? `#/name/${about.n}` : `#/read/${verse.id}/${about.n}`
-    return { id, verse, licence: text.licence, title: `${text.title}, name ${about.n}`, href, opening: word.form, name: { about, word } }
+    return { id, verse, licence: text.licence, title: t`${text.title}, name ${about.n}`, href: pageOfName(about), opening: word.form, name: { about, word } }
   }
 }
 
 export interface Options {
   breaks: boolean
   meaning: boolean
+  /** What the person who gets it reads. The link opens the app in the same way. */
   script: Script
+  language: Language
 }
 
 /** What goes on the picture and into the text. The learner's own note is never part of it. */
 export interface Share {
   title: string
   speaker?: string
-  /** The verse in the learner's script, one entry for each printed line, split into quarters. */
+  /** The verse in the chosen script, one entry for each printed line, split into quarters. */
   lines: string[][]
   /** The parts of a name, joined by plus signs. */
   parts?: string
@@ -75,8 +74,6 @@ export interface Share {
   meaning?: string
   /** The words with their meanings, for a verse that has no meaning as a whole. */
   words: { word: string; meaning: string }[]
-  /** Says what no person has checked. */
-  unreviewed?: string
   /** Who wrote the meanings. */
   by?: string
   licence: string
@@ -85,7 +82,7 @@ export interface Share {
 
 const SASTRY = 'R. A. Sastry, 1927'
 const OPEN_DATA = 'the Śrī Viṣṇu Sahasranāma library'
-const OURS = 'Claude (AI)'
+const OURS = 'Śloka Path'
 const SHORTENED = `${OURS}, from ${SASTRY}`
 
 function nameBy({ meaningSource }: Name): string {
@@ -94,7 +91,8 @@ function nameBy({ meaningSource }: Name): string {
 }
 const verseBy = ({ meaningSource }: Verse) => (meaningSource === 'open data' ? OPEN_DATA : OURS)
 
-export function toShare({ title, href, verse, licence, name }: Subject, { breaks, meaning, script }: Options): Share {
+export function toShare({ title, href, verse, licence, name }: Subject, { breaks, meaning, script, language }: Options): Share {
+  const show = (roman: string, before?: string) => showIn(script, roman, before)
   const view = breaks ? 'easy' : 'printed'
   const words = name ? [name.word] : verse.lines.flatMap((line) => line.words)
   const listed = !name && !verse.meaning
@@ -102,9 +100,9 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
   const parts = name && breaks && name.word.parts.length > 1 ? name.word.parts.map((part) => show(part)).join(' + ') : undefined
 
   let translated = false
-  /** In the language the learner chose, or in English where there is no translation. */
+  /** In the chosen language, or in English where there is no translation. */
   const inLanguage = (source: Source, english: string) => {
-    const text = translate(source, english)
+    const text = translate(source, english, language)
     if (text) translated = true
     return text ?? english
   }
@@ -115,10 +113,9 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     const english = nameOf(word)?.meaning ?? word.meaning
     return english ? [{ word: show(word.form), meaning: inLanguage(sourceOf(word), english) }] : []
   }) : []
-  const translator = translated ? `. ${languages[settings.meanings].name} translation by ${OURS}, unreviewed` : ''
+  const translator = translated ? t`. ${t(languages[language].name)} translation by ${OURS}` : ''
 
-  const breaksShown = verse.review.breaks === 'unreviewed' && breaks && (!name || !!parts)
-  const unchecked = [breaksShown && 'word breaks', meaning && (listed ? 'meanings' : 'meaning')].filter(Boolean).join(' and ')
+  const by = [...new Set(sources)].join('; ')
 
   return {
     title,
@@ -136,10 +133,9 @@ export function toShare({ title, href, verse, licence, name }: Subject, { breaks
     ...(parts && { parts }),
     ...(meaning && about && { meaning: about }),
     words: meaning ? list : [],
-    ...(unchecked && { unreviewed: `Unreviewed: ${unchecked} not checked by a person yet.` }),
-    ...(sources.length && { by: `${words.length > 1 && listed ? 'Meanings' : 'Meaning'} by ${[...new Set(sources)].join('; ')}${translator}` }),
+    ...(sources.length && { by: (words.length > 1 && listed ? t`Meanings by ${by}` : t`Meaning by ${by}`) + translator }),
     licence,
-    link: APP + href,
+    link: linkTo(href, { language, script }),
   }
 }
 
@@ -151,7 +147,6 @@ export function asText(share: Share): string {
     share.title,
     [...(share.speaker ? [share.speaker] : []), ...lines, ...(share.parts ? [share.parts] : [])].join('\n'),
     share.meaning ?? share.words.map(({ word, meaning }) => `${word}: ${meaning}`).join('\n'),
-    share.unreviewed ?? '',
-    [share.link, ...(share.by ? [share.by] : []), `Licence: ${share.licence}. Sources: ${APP}#/credits`].join('\n'),
+    [share.link, ...(share.by ? [share.by] : []), t`Licence: ${share.licence}. Sources: ${`${APP}#/credits`}`].join('\n'),
   ].filter(Boolean).join('\n\n')
 }

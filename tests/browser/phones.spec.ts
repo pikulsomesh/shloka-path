@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test } from './scroll'
 
 test.beforeEach(({ browserName }) => test.skip(browserName !== 'chromium', 'Only Chromium can imitate the camera, the clock and the gesture bar'))
 
@@ -10,7 +11,7 @@ async function keepEdges(page: Page, { top = 0, right = 0, bottom = 0, left = 0,
   await devtools.send('Emulation.setSafeAreaInsetsOverride', { insets: { top, right, bottom, left, topMax: top, rightMax: right, bottomMax, leftMax: left } })
 }
 
-const pages = ['today', 'read/vsn-names-43', 'listen', 'practise/vsn-names-1', 'drive', 'ekadashi/read', 'settings']
+const pages = ['today', 'read/vsn-names-43', 'read', 'listen', 'listen/now', 'practise/vsn-names-1', 'drive', 'ekadashi/read', 'settings']
 
 /** Text outside the part of the screen that is free, counted from the left and the right. */
 const outside = (page: Page, left: number, right: number) =>
@@ -32,7 +33,7 @@ test('text keeps clear of the camera when the phone is on its side', async ({ pa
   await keepEdges(page, { left: 62, right: 62, bottom: 20 })
   for (const place of pages) {
     await page.goto(`./#/${place}`)
-    await expect(page.locator('main').getByRole('button').first()).toBeVisible()
+    await expect(page.locator('main').locator('a, button').first()).toBeVisible()
     expect(await outside(page, 62, 62), place).toEqual([])
   }
 })
@@ -56,7 +57,7 @@ test('the menu clears the gesture bar and never changes the length of the page',
   await page.goto('./#/credits') // Nothing on this page arrives later.
   await expect(page.locator('main h1')).toBeVisible()
   const menu = page.getByRole('navigation', { name: 'Main' })
-  const label = menu.getByText('Today')
+  const label = menu.getByRole('link', { name: 'Home' }).locator('svg')
   const length = () => page.evaluate(() => document.documentElement.scrollHeight)
   await keepEdges(page, { bottom: 24 })
   await expect.poll(async () => { const box = (await label.boundingBox())!; return box.y + box.height }).toBeLessThanOrEqual(921 - 24)
@@ -72,10 +73,10 @@ for (const [phone, width, height] of [['the outer screen of a folding phone', 32
     await page.setViewportSize({ width, height })
     for (const place of pages) {
       await page.goto(`./#/${place}`)
-      await expect(page.locator('main').getByRole('button').first()).toBeVisible()
+      await expect(page.locator('main').locator('a, button').first()).toBeVisible()
       expect(await page.evaluate(() => document.documentElement.scrollWidth), place).toBeLessThanOrEqual(width)
     }
-    await page.goto('./#/read')
+    await page.goto('./#/read/text/vsn')
     const tops = await page.getByRole('radio', { name: /^(Easy to say|As printed|By meaning)$/ }).evaluateAll((choices) => choices.map((choice) => Math.round(choice.parentElement!.getBoundingClientRect().y)))
     expect(new Set(tops).size).toBe(1)
   })

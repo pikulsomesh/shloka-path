@@ -1,0 +1,138 @@
+{
+  "section": "opening",
+  "title": "Before the 108 names of Subrahmaṇya",
+  "verses": [
+    {
+      "id": "subrahmanya-108-opening-1",
+      "section": "opening",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śaktihastaṃ virūpākṣaṃ śikhivāhaṃ ṣaḍānanam",
+          "easy": "śaktihastaṃ virūpākṣaṃ śikhivāhaṃ ṣaḍānanam",
+          "words": [
+            {
+              "form": "śaktihastam",
+              "parts": [
+                "śakti",
+                "hastam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "him who has a spear in his hand",
+              "confidence": "high"
+            },
+            {
+              "form": "virūpākṣam",
+              "parts": [
+                "virūpa",
+                "akṣam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "of unusual eyes",
+              "confidence": "high"
+            },
+            {
+              "form": "śikhivāham",
+              "parts": [
+                "śikhi",
+                "vāham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "riding a peacock",
+              "confidence": "high"
+            },
+            {
+              "form": "ṣaḍānanam",
+              "parts": [
+                "ṣaṭ",
+                "ānanam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "ṭ before ā becomes ḍ"
+              ],
+              "join": "m before ṣ becomes ṃ",
+              "meaning": "six-faced",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāruṇaṃ ripurogaghnaṃ bhāvaye kukkuṭadhvajam",
+          "easy": "dāruṇaṃ ripu-rogaghnaṃ bhāvaye kukkuṭa-dhvajam",
+          "words": [
+            {
+              "form": "dāruṇam",
+              "parts": [
+                "dāruṇam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "fierce",
+              "confidence": "high"
+            },
+            {
+              "form": "ripurogaghnam",
+              "parts": [
+                "ripu",
+                "roga",
+                "ghnam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before r becomes ṃ",
+              "meaning": "who ends enemies and illness",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāvaye",
+              "parts": [
+                "bhāvaye"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before bh becomes ṃ",
+              "meaning": "I meditate on",
+              "confidence": "high"
+            },
+            {
+              "form": "kukkuṭadhvajam",
+              "parts": [
+                "kukkuṭa",
+                "dhvajam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "whose banner shows a cock",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I meditate on him who holds the spear, whose eyes are unusual, who rides a peacock and has six faces; fierce, ending enemies and illness, with a cock on his banner.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -6,8 +6,6 @@ test('the prayers open from Read, grouped by moment of the day', async ({ page }
   await expect(page.getByRole('heading', { level: 1, name: 'Prayers for the day' })).toBeVisible()
   await expect(page.getByRole('heading', { level: 2 })).toHaveText(['On waking', 'Lighting the lamp', 'Before study', 'Before eating', 'Before sleep'])
   await expect(page.locator('article')).toHaveCount(10)
-  await expect(page.locator('article .unreviewed')).toHaveCount(10)
-  await expect(page.getByText('No person has checked them yet.')).toBeVisible()
 })
 
 test('a moment has its own address', async ({ page }) => {

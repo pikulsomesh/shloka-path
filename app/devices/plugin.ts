@@ -1,8 +1,7 @@
 import type { Plugin } from '../lib/plugin'
-import DevicePage from './DevicePage.svelte'
 import DevicePanel from './DevicePanel.svelte'
 
 export default {
-  pages: [{ route: 'devices', component: DevicePage, parent: 'settings' }],
-  settings: [{ component: DevicePanel, order: 60 }],
+  pages: [{ route: 'devices', load: () => import('./DevicePage.svelte'), parent: 'settings' }],
+  settings: [{ component: DevicePanel, part: 'device', order: 60 }],
 } satisfies Plugin

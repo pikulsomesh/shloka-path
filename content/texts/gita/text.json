@@ -1,7 +1,9 @@
 {
   "id": "gita",
-  "title": "Bhagavad Gītā, chapters 12 and 15",
+  "title": "Bhagavad Gītā",
   "order": 6,
-  "source": "gita/gita, commit c6fce395",
+  "kind": "scripture",
+  "language": "sa",
+  "source": "gita/gita, commit c6fce395. Word divisions checked against the Digital Corpus of Sanskrit (Oliver Hellwig), commit 8aeed5a",
   "licence": "Public domain (Unlicense). Word breaks and meanings: CC BY-SA 4.0"
 }

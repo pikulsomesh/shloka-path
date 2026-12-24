@@ -79,7 +79,7 @@ test('another name can be found and chosen, and each keeps its own count', async
 
 test('Delete my data removes japa counts too', async ({ page }) => {
   await withCounts(page, { 'vsn-names-7/58': 40 })
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await page.getByRole('button', { name: 'Delete it all' }).click()
   await expect(page.getByText('Your progress was deleted.')).toBeVisible()
@@ -101,11 +101,10 @@ test('Today shows the name of the day, its meaning and its verse', async ({ page
   const card = page.getByRole('region', { name: 'Name of the day' })
   await expect(card).toContainText('kṛṣṇaḥ')
   await expect(card).toContainText('the dark-hued')
-  await expect(card).toContainText('Unreviewed')
   await card.getByRole('link', { name: 'Repeat it 108 times' }).click()
   await expect(page.getByRole('region', { name: 'What you repeat' })).toContainText('kṛṣṇaḥ')
   await page.goBack()
-  await card.getByRole('link', { name: 'Name 58, in verse 7' }).click()
+  await card.getByRole('link', { name: 'Name 58 of the Viṣṇu Sahasranāma, verse 7' }).click()
   await expect(page.getByRole('dialog')).toContainText('Name 58')
   await page.getByRole('dialog').getByRole('link', { name: 'Repeat it 108 times' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)

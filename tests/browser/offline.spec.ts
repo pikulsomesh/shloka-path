@@ -1,4 +1,5 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
+import { test as base } from './scroll'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Part, Verse } from '../../content/types'
@@ -12,7 +13,8 @@ const test = base.extend<{ site: Awaited<ReturnType<typeof serveCopy>> }>({
   },
 })
 
-const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible()
+/** A first visit saves more than 500 files, which takes a busy machine some seconds. */
+const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
 const appCopies = (page: Page) =>
   page.evaluate(async () => (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-')))
 
@@ -21,10 +23,10 @@ function retitle(site: { read(path: string): string; write(path: string, body: s
 }
 
 /** The fonts that are saved only when their script is chosen. */
-const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-(gujarati|oriya)|gayathri)-.*\.woff2$/
+const scriptFonts = /^assets\/(tiro-(bangla|kannada|tamil|telugu)|noto-serif-gujarati|jagannatha|gayathri)-.*\.woff2$/
 /** The meanings in other languages, saved only when their language is chosen. */
-const translations = /^assets\/meanings-[a-z]{2}-.*\.json$/
-// Long books are saved a part at a time, when the reader opens a chapter or asks for the whole book.
+const translations = /^assets\/(meanings|labels)-[a-z]{2}-.*\.json$/
+/** The long books, saved a part at a time when the reader opens a chapter or asks for the whole book. */
 const longBooks = /^assets\/book-.*\.json$/
 
 /**
@@ -38,7 +40,7 @@ test('every page opens without a connection', async ({ page, context }) => {
   const missing: string[] = []
   page.on('requestfailed', (request) => {
     // Reloading cancels whatever is still on its way, which is not a missing file.
-    if (request.failure()?.errorText !== 'net::ERR_ABORTED') missing.push(request.url())
+    if (!['net::ERR_ABORTED', 'NS_BINDING_ABORTED'].includes(request.failure()?.errorText ?? '')) missing.push(request.url())
   })
   await page.goto('./')
   await saved(page)
@@ -60,6 +62,7 @@ test('every page opens without a connection', async ({ page, context }) => {
 })
 
 test('the whole text can be read without a connection', async ({ page, context }) => {
+  test.setTimeout(90_000) // It opens every verse of every text, one after another.
   const verses: Verse[] = readdirSync('content/texts', { recursive: true, encoding: 'utf8' })
     .filter((file) => file.endsWith('.json'))
     .flatMap((file) => (JSON.parse(readFileSync(join('content/texts', file), 'utf8')) as Partial<Part>).verses ?? [])
@@ -68,7 +71,7 @@ test('the whole text can be read without a connection', async ({ page, context }
   await saved(page)
   await context.setOffline(true)
   await page.reload()
-  await page.goto('./#/read')
+  await page.goto('./#/read/text/vsn')
   const unread = await page.evaluate(async (verses) => {
     const letters = (text: string) => text.replace(/[^\p{L}\p{M}]/gu, '')
     const unread: string[] = []
@@ -99,8 +102,8 @@ test('every file of the build is saved, apart from those left out on purpose', a
   await saved(page)
   const built = readdirSync('dist', { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile())
-    .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/^dist\//, ''))
-    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !longBooks.test(file))
+    .map((entry) => `${entry.parentPath}/${entry.name}`.replaceAll('\\', '/').replace(/^dist\//, ''))
+    .filter((file) => file !== 'sw.js' && !file.startsWith('audio/') && !file.startsWith('calendar/') && !/\.(map|wasm|onnx|woff)$/.test(file) && !scriptFonts.test(file) && !translations.test(file) && !longBooks.test(file))
   const kept = await page.evaluate(async () => {
     const [name] = (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-'))
     const requests = await (await caches.open(name)).keys()
@@ -269,6 +272,7 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
   expect(kept).toEqual(['?v=aaaa'])
 
   await context.setOffline(true)
+  site.close() // In Firefox the service worker still reaches the site when a test turns the connection off.
   const result = await page.evaluate(async () => {
     const piece = await fetch('audio/one.wav?v=aaaa', { headers: { range: 'bytes=0-1' } })
     const end = await fetch('audio/one.wav?v=aaaa', { headers: { range: 'bytes=-4' } })
@@ -300,12 +304,12 @@ test('saved audio plays and seeks without a connection, and unsaved audio is not
 })
 
 test('all the chanting can be saved, and then plays without a connection', async ({ page, context }) => {
-  test.setTimeout(90_000)
+  test.setTimeout(210_000) // There are more than 8,000 clips to save, which takes about 30 seconds on a machine that does nothing else.
   await page.goto('./')
   await saved(page)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/sound')
   await page.getByRole('button', { name: /^Save all audio \(\d+(\.\d+)? MB\)$/ }).click()
-  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByText('Done. All audio is saved.')).toBeVisible({ timeout: 180_000 })
   await context.setOffline(true)
   await page.goto('./#/listen/vsn-names-50')
   await page.reload()
@@ -313,10 +317,23 @@ test('all the chanting can be saved, and then plays without a connection', async
   await expect(page.locator('.heard')).toHaveCount(1)
 })
 
+test('the chanting of one book can be saved and removed by itself', async ({ page }) => {
+  page.on('dialog', (dialog) => dialog.accept())
+  await page.goto('./#/settings/sound')
+  await page.getByText('Choose by book').click()
+  const book = page.getByRole('listitem').filter({ hasText: 'Viṣṇu Sahasranāma' }).first()
+  await book.getByRole('button', { name: /^Save/ }).click()
+  await expect(page.getByText('Done. It is saved on this device.')).toBeVisible({ timeout: 60_000 })
+  await expect(page.getByRole('button', { name: /^Save the rest/ })).toBeVisible()
+  await book.getByRole('button', { name: /^Remove/ }).click()
+  await expect(page.getByText('Saved audio removed.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Save all audio/ })).toBeVisible()
+})
+
 test('the font of a chosen script is kept for offline use and through updates, and no other', async ({ page, context, site }) => {
   test.slow()
   const kept = () =>
-    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]))
+    page.evaluate(async () => (await (await caches.open('shloka-path-fonts')).keys()).map(({ url }) => url.split('/assets/')[1]).filter((name) => name?.endsWith('.woff2'))) // The meanings in that language are kept there too.
   const fetched = () => [...new Set(site.requests.filter((path) => scriptFonts.test(path)))]
   const shown = async () => {
     await page.goto(`${site.url}#/read/vsn-names-1`)
@@ -328,7 +345,7 @@ test('the font of a chosen script is kept for offline use and through updates, a
   await saved(page)
   expect(fetched()).toEqual([])
   await page.goto(`${site.url}#/settings`)
-  await page.getByLabel('Script', { exact: true }).selectOption({ label: 'Telugu · తెలుగు' })
+  await page.getByLabel('Letters of the verses').selectOption({ label: 'తెలుగు · Telugu' })
   await expect.poll(kept).toEqual([expect.stringContaining('tiro-telugu')])
   expect(fetched()).toHaveLength(1)
 
@@ -349,4 +366,19 @@ test('the font of a chosen script is kept for offline use and through updates, a
   await expect.poll(kept).toEqual([after])
   await context.setOffline(true)
   await shown()
+})
+
+test('a text can be downloaded again without a connection', async ({ page, context, site }) => {
+  await page.goto(site.url)
+  await saved(page)
+  await page.goto(`${site.url}#/download/madhurashtakam`)
+  await page.reload()
+  const make = async () => {
+    const waiting = page.waitForEvent('download')
+    await page.getByRole('button', { name: 'Download PDF' }).click()
+    return (await waiting).suggestedFilename()
+  }
+  expect(await make()).toContain('.pdf')
+  await context.setOffline(true)
+  expect(await make()).toContain('.pdf')
 })

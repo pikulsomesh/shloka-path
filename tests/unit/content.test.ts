@@ -1,8 +1,11 @@
 import { expect, test } from 'vitest'
-import { fitsMetre } from '../../app/lib/metre'
+import { TIMED_METRES, fitsMetre } from '../../app/lib/metre'
 import { countSyllables, pieceProblem, toDevanagari, toRoman } from '../../app/lib/sanskrit'
+import { languageName, textLanguages } from '../../app/lib/text-language'
+import { shelves } from '../../app/lib/shelves.svelte'
 import { nameOf, names, namesOf, texts } from '../../app/lib/text'
 import sourceList from '../../content/sources/vsn-name-verses.json'
+import { identifyMetre } from '../../tools/newtext/metre'
 import { comparable, join, joinAll } from '../../tools/sandhi'
 
 const verses = texts.flatMap((text) => text.verses)
@@ -28,6 +31,16 @@ test('every verse has its own id, and the id starts with the text', () => {
 
 test('every text names its source and licence', () => {
   for (const text of texts) expect(text.source && text.licence && text.title, text.id).toBeTruthy()
+})
+
+test('every text says which language it is in, and only Sanskrit goes unnamed', () => {
+  for (const text of texts) expect(Object.keys(textLanguages), text.id).toContain(text.language)
+  expect([languageName('sa'), languageName('or'), languageName('awa')]).toEqual(['', 'Odia', 'Awadhi'])
+})
+
+test('every text stands on one shelf', () => {
+  expect(shelves.flatMap((shelf) => shelf.texts.map(({ id }) => id)).toSorted()).toEqual(texts.map(({ id }) => id).toSorted())
+  for (const shelf of shelves) expect(shelf.texts.length, shelf.title).toBeGreaterThan(0)
 })
 
 test('each text numbers its own names from 1, and every numbered word finds its name there', () => {
@@ -72,8 +85,11 @@ test.for(nameVerses)('$id: the printed lines match the open data, or say how the
   })
 })
 
-test.for(verses)('$id: the metre is right, or the reason is given', ({ metre, metreNote, lines: printed }) => {
-  const fits = printed.every((line) => fitsMetre(countSyllables(line.printed), metre))
+test.for(verses)('$id: the metre is right, or the reason is given', ({ id, metre, metreNote, lines: printed }) => {
+  // Beats are measured on the whole verse, syllables line by line. A song has a beat of its own, which only its note can
+  // explain. The songs of the Gīta Govinda need no note, because songs.test.ts counts them.
+  const counted = metre === 'song' && /^(gita-govinda|dashavatara)-/.test(id)
+  const fits = counted || (TIMED_METRES.has(metre) ? identifyMetre(printed.map((line) => line.printed))?.id === metre : printed.every((line) => fitsMetre(countSyllables(line.printed), metre)))
   if (metreNote) expect(fits, 'has a metreNote that it does not need').toBe(false)
   else expect(printed.map((line) => countSyllables(line.printed)), metre).toSatisfy(() => fits)
 })

@@ -1,3 +1,6 @@
+/* Only the letters of the app's name. app/fonts/cinzel/README.md says how it is made. */
+@font-face { font-family: 'Cinzel Name'; font-weight: 700; src: url('./fonts/cinzel/cinzel-name-700.woff2?inline') format('woff2'); }
+
 /*
  * Every colour of the app is here, by day and by night. Accent is for links and choices, action for the filled button,
  * panel for the opening panel, and mark only for the reading marks, so that nothing else looks like one.
@@ -22,6 +25,7 @@
   --edge: 1rem;
   --page: 60rem; /* the widest a page gets */
   --verse: 'Gentium Plus', 'Gentium', 'Charis SIL', Georgia, serif;
+  --name: 'Cinzel Name', 'Trajan Pro', 'Gentium Plus', Georgia, serif; /* the name of the app, in English */
   --deva: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Serif Devanagari', serif;
   --script: var(--verse); /* the typeface of the chosen script */
   --scale: 1;
@@ -31,9 +35,20 @@
      height follows that is laid out again each time. Other browsers only know the present amount. */
   --below: max(env(safe-area-max-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
   --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* The arrow of a list box, in the accent colour. A picture cannot use light-dark(). */
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23b0430c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
 }
 :root[data-theme='light'] { color-scheme: light; }
-:root[data-theme='dark'] { color-scheme: dark; }
+:root[data-theme='dark'] { color-scheme: dark; --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ff9f5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E"); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ff9f5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E"); }
+}
+
+/* The app's own words in Hindi and Odia. app/lib/language.svelte.ts sets the language of the page. */
+:root:lang(hi) { --ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Sans Devanagari', var(--deva); --verse: 'Gentium Plus', var(--deva); }
+:root:lang(or) { --ui: 'Jagannatha', system-ui, -apple-system, 'Segoe UI', Roboto, 'Oriya Sangam MN', 'Nirmala UI', 'Noto Sans Oriya', sans-serif; --verse: 'Gentium Plus', 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+/* Their vowel signs stand above and below the letters. */
+:root:is(:lang(hi), :lang(or)) :is(h1, h2, h3) { line-height: 1.35; }
 
 [data-script='roman'] { --script: var(--verse); }
 [data-script='devanagari'] { --script: var(--deva); }
@@ -41,7 +56,7 @@
 [data-script='gujarati'] { --script: 'Noto Serif Gujarati', 'Kohinoor Gujarati', 'Nirmala UI', serif; }
 [data-script='kannada'] { --script: 'Tiro Kannada', 'Nirmala UI', 'Noto Serif Kannada', serif; }
 [data-script='malayalam'] { --script: 'Gayathri', 'Malayalam Sangam MN', 'Nirmala UI', 'Noto Serif Malayalam', serif; }
-[data-script='odia'] { --script: 'Noto Serif Oriya', 'Oriya Sangam MN', 'Nirmala UI', serif; }
+[data-script='odia'] { --script: 'Jagannatha', 'Oriya Sangam MN', 'Nirmala UI', serif; }
 /* The raised numbers come from the Roman typeface, and ऽ from the Devanagari one. */
 [data-script='tamil'] { --script: 'Tiro Tamil', var(--verse), var(--deva), 'Nirmala UI'; }
 [data-script='telugu'] { --script: 'Tiro Telugu', 'Kohinoor Telugu', 'Nirmala UI', 'Noto Serif Telugu', serif; }
@@ -62,11 +77,35 @@ body {
 /* Keeps scrolled text from showing behind the clock where the app reaches the top edge of the screen. */
 body::before { content: ''; position: fixed; inset: 0 0 auto; z-index: 4; height: var(--above); background: var(--paper); }
 h1, h2, h3 { font-family: var(--verse); line-height: 1.2; margin: 0; text-wrap: balance; }
+/* The height of Gentium's small letters. The device's own typeface, shown until Gentium arrives, takes the same size, so a heading keeps its number of rows. */
+:root:not(:lang(hi), :lang(or)) :is(h1, h2, h3) { font-size-adjust: 0.454; }
+:root :is(h1, h2, h3):is(.sanskrit, :lang(sa)), :root :is(h1, h2, h3) :is(.sanskrit, :lang(sa)) { font-size-adjust: none; }
 h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem); letter-spacing: -0.01em; }
 h2 { font-size: 1.35rem; margin-top: 2rem; }
-p { margin: 0.6rem 0; max-width: 40rem; }
-a { color: var(--accent); text-underline-offset: 0.2em; }
+/* A long word of Tamil or Malayalam breaks rather than leave a narrow phone. */
+h1, h2, h3, p { overflow-wrap: break-word; }
+/* A short note runs as wide as its page, so that it does not break beside empty room. What is read at length keeps short lines: a verse, a fold, and a page or part marked .prose. */
+p { margin: 0.6rem 0; }
+:is(article, details, .prose) p { max-width: 40rem; }
+a { color: var(--accent); text-decoration: none; }
 button, select { font: inherit; color: inherit; }
+/* Every box that opens a list. The arrow is drawn here, because browsers put their own against the right edge. A page only sets the width. */
+select {
+  appearance: none;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0 2.6rem 0 0.9rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.6rem;
+  background: var(--arrow) no-repeat right 1rem center / 0.8rem, var(--raised);
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+option, optgroup { background: var(--raised); color: var(--ink); }
+select:disabled { cursor: default; opacity: 0.6; }
+@media (forced-colors: active) {
+  select { appearance: auto; padding-right: 0.9rem; }
+}
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -82,23 +121,55 @@ button, select { font: inherit; color: inherit; }
   color: var(--on-action);
   font-weight: 600;
   line-height: 3rem;
-  text-decoration: none;
   cursor: pointer;
 }
-/* The label on word breaks and audio that no person has approved. It is at least 24 pixels high, so it can be tapped. */
-.unreviewed {
-  padding: 0.15rem 0.5rem;
-  border-radius: 1rem;
-  background: var(--accent-wash);
-  color: var(--accent);
-  font: 0.8rem/1.55 var(--ui);
-  text-decoration: none;
+/*
+ * How to see what can be pressed. Nothing that opens a page or does something is underlined, except a link inside a
+ * sentence, which would otherwise be told from the words around it by its colour alone.
+ *   go      a link on its own, with an arrow
+ *   back    a link to the page before, with an arrow to the left. It can also be on the paragraph around the link
+ *   opens   a row or card with an arrow. All of it can be pressed, also when the link is only a part of it
+ *   chip    a small button, or one of several short links in a row
+ *   within  a link inside a sentence
+ */
+.go, a.back, .back > a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-weight: 600; }
+.go::after, a.back::before, .back > a::before, .opens::after {
+  content: '';
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
 }
-a.unreviewed { position: relative; }
-/* The label is small, so the area around it can be tapped too. */
-a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
+a.back::before, .back > a::before { transform: rotate(-135deg); }
+/* Named three times, so that the padding of the row's own styles does not put words under the arrow. */
+.opens.opens.opens { position: relative; padding-right: 1.75rem; }
+.opens::after { position: absolute; top: calc(50% - 0.25rem); right: 0.5rem; color: var(--accent); }
+.card.opens.opens.opens { padding-right: 2.5rem; }
+.card.opens::after { right: 1.25rem; }
+.opens > a::before, .opens > h2 > a::before { content: ''; position: absolute; inset: 0; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  background: var(--raised);
+  color: var(--accent);
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.within { text-decoration: underline; text-underline-offset: 0.2em; }
+@media (hover: hover) {
+  .chip:hover { border-color: var(--accent); }
+  .opens:hover { background: var(--accent-wash); }
+}
 @media (forced-colors: active) {
-  .filled, .unreviewed { outline: 1px solid; }
+  .filled { outline: 1px solid; }
 }
 
 /* A block that stands apart from the page. */
@@ -118,12 +189,13 @@ a.unreviewed::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; 
  * that the device has: fetching the app's typefaces now would hold up the app itself, by 1.4 seconds on a slow phone.
  */
 .arriving { --verse: Georgia, 'Noto Serif', serif; --deva: serif; max-width: var(--page); margin: 0 auto; padding: max(0.5rem, var(--above)) 1.25rem; }
-.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--verse); }
+.arriving .name { margin: 0; padding-left: 2.1rem; font: 700 1.25rem/2.75rem var(--name); letter-spacing: 0.02em; }
 .arriving .today { margin: 1.25rem 0 1rem; font: 700 clamp(2rem, 1.6rem + 1.8vw, 2.75rem)/1.2 var(--verse); letter-spacing: -0.01em; }
 .arriving section { min-height: 15rem; padding: 1.5rem; border-radius: 1.5rem; background: linear-gradient(150deg, var(--panel), var(--panel-end)); }
 .arriving .words { margin: 0 0 1rem; font: 1.6rem/1.5 var(--deva); }
-.arriving h2 { max-width: 22rem; margin: 0 0 0.5rem; font-size: 1.75rem; }
-.arriving section p { max-width: 30rem; margin: 0 0 1.1rem; }
+.arriving h2 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+.arriving section p { margin: 0 0 1.1rem; }
+.arriving .new { margin: 0 0 0.35rem; font-weight: 600; }
 .arriving [role='status'] { color: var(--muted); }
 
 /* On paper: dark letters whatever the theme, nothing to press, and no verse cut in two. */

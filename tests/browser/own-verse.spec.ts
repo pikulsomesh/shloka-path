@@ -6,7 +6,6 @@ const BROKEN = /karma\S*-\S*kāraste/
 
 test('a pasted verse is shown with breaks, kept, and deleted', async ({ page }) => {
   await page.goto('./#/read')
-  await page.getByText('Contents', { exact: true }).click()
   await page.getByRole('link', { name: 'Read your own verse' }).click()
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Read' })).toHaveAttribute('aria-current', 'true')
   const box = page.getByLabel('Paste a verse')
@@ -17,7 +16,7 @@ test('a pasted verse is shown with breaks, kept, and deleted', async ({ page }) 
 
   const verse = page.getByRole('region', { name: 'Your verse' })
   await expect(verse).toBeFocused()
-  await expect(verse).toContainText('Unreviewed')
+  await expect(verse).toContainText('These word breaks were made automatically.')
   await expect(verse).toContainText(BROKEN)
   await expect(verse).toContainText('anuṣṭubh (śloka). Every line fits.')
   await page.getByRole('radio', { name: 'As printed' }).check()
@@ -70,7 +69,7 @@ test('Delete my data removes pasted verses too', async ({ page }) => {
   await page.getByLabel('Paste a verse').fill(VERSE)
   await page.getByRole('button', { name: 'Show the verse' }).click()
   await expect(page.getByRole('region', { name: 'Your verse' })).toContainText(BROKEN)
-  await page.goto('./#/settings')
+  await page.goto('./#/settings/data')
   await page.getByRole('button', { name: 'Delete my data' }).click()
   await expect(page.getByRole('group', { name: 'Delete my data' })).toContainText('the verses you pasted')
   await page.getByRole('button', { name: 'Delete it all' }).click()

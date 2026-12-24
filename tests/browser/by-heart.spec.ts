@@ -1,4 +1,8 @@
 import { expect, test, type Page } from '@playwright/test'
+import { noteTaps, printTaps } from './taps'
+
+test.beforeEach(({ page }) => noteTaps(page))
+test.afterEach(({ page }, info) => printTaps(page, info))
 
 const press = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
 const verse = (page: Page) => page.getByTestId('by-heart')
@@ -37,6 +41,8 @@ test('words disappear a few at a time, and the verse is then known', async ({ pa
 
   await page.goto('./#/by-heart')
   await expect(page.getByRole('link', { name: 'Continue: Verse 2' })).toBeVisible()
+  await expect(page.getByRole('listitem').filter({ hasText: '1 by heart' }).last()).toContainText('Viṣṇu Sahasranāma')
+  await page.getByRole('link', { name: 'Viṣṇu Sahasranāma' }).last().click()
   await expect(page.getByText('1 of 10 by heart')).toBeVisible()
 })
 

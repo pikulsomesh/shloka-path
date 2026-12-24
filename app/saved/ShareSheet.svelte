@@ -1,16 +1,32 @@
 <script lang="ts">
   import Choice from '../lib/Choice.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
+  import { useScriptFont } from '../lib/script-fonts'
   import { settings } from '../lib/settings.svelte'
+  import { load } from '../meanings/translations.svelte'
+  import ForWhom from '../share/ForWhom.svelte'
+  import { canShare, copy, hand } from '../share/hand'
+  import Sheet from '../share/Sheet.svelte'
   import { drawPicture, toFile } from './picture'
   import { asText, findSubject, toShare } from './subject'
+  import { t } from '../lib/labels'
 
   let { id, onclose }: { id: string; onclose: () => void } = $props()
 
   const subject = $derived(findSubject(id)!)
   let breaks = $state<'shown' | 'printed'>(settings.view === 'printed' ? 'printed' : 'shown')
   let meaning = $state<'with' | 'without'>('with')
-  const share = $derived(toShare(subject, { breaks: breaks === 'shown', meaning: meaning === 'with', script: settings.script }))
+  let reader = $state.raw({ language: settings.meanings, script: settings.script })
+  const share = $derived(toShare(subject, { breaks: breaks === 'shown', meaning: meaning === 'with', ...reader }))
+
+  $effect.pre(() => useScriptFont(reader.script))
+  $effect(() => {
+    const { language } = reader
+    message = ''
+    if (language === 'en') return
+    void load(language).then((here) => {
+      if (!here && reader.language === language) message = t('This language could not be downloaded, so the meanings are in English.')
+    })
+  })
 
   let picture = $state.raw<File>()
   let address = $state('')
@@ -18,12 +34,11 @@
 
   // The file is made ahead of the tap, because phones only open their share sheet straight after one.
   $effect(() => {
-    void [settings.script, settings.longMarks, settings.meanings]
-    const now = share
+    const [now, whom] = [share, reader]
     let old = false
     picture = undefined
     const canvas = document.createElement('canvas')
-    drawPicture(canvas, now)
+    drawPicture(canvas, now, whom)
       .then(() => toFile(canvas, `${id.replaceAll('/', '-')}.png`))
       .then((file) => {
         if (old) return
@@ -31,122 +46,50 @@
         address = URL.createObjectURL(file)
         picture = file
       })
-      .catch(() => { if (!old) message = 'The picture could not be made. You can still share the text.' })
+      .catch(() => { if (!old) message = t('The picture could not be made. You can still share the text.') })
     return () => { old = true }
   })
   $effect(() => () => { if (address) URL.revokeObjectURL(address) })
 
   /** Only phones and some computers can hand a picture to another app. Elsewhere it is saved as a file. */
-  const canShare = typeof navigator.share === 'function'
   const canShareFiles = canShare && !!navigator.canShare?.({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })
-
-  async function hand(data: ShareData) {
-    message = ''
-    try {
-      await navigator.share(data)
-    } catch (error) {
-      // Closing the share sheet is not a failure.
-      if (!(error instanceof DOMException && error.name === 'AbortError')) message = 'It could not be shared. Try again.'
-    }
-  }
 
   function savePicture() {
     const link = document.createElement('a')
     link.href = address
     link.download = picture!.name
     link.click()
-    message = `Saved to your downloads as ${picture!.name}.`
+    message = t`Saved to your downloads as ${picture!.name}.`
   }
 
-  async function copy() {
-    try {
-      await navigator.clipboard.writeText(asText(share))
-      message = 'Copied.'
-    } catch {
-      message = 'This browser did not let the app copy.'
-    }
-  }
-
-  function open(dialog: HTMLDialogElement) {
-    dialog.showModal()
-    dialog.focus()
-  }
+  const tell = async (done: Promise<string>) => (message = await done)
 </script>
 
-<dialog
-  {@attach open}
-  {onclose}
-  tabindex="-1"
-  onclick={(event) => event.target === event.currentTarget && event.currentTarget.close()}
-  aria-labelledby="share-title"
->
-  <div class="body">
-    <header>
-      <h2 id="share-title">Share {subject.name ? 'this name' : 'this verse'}</h2>
-      <ScriptButton />
-    </header>
-    <div class="preview" aria-busy={!picture}>
-      {#if address}<img src={address} class={{ old: !picture }} alt="{share.title}, as a picture" />{/if}
-    </div>
-    <div class="choices">
-      <Choice label="Word breaks" bind:value={breaks} options={[{ value: 'shown', label: 'Shown' }, { value: 'printed', label: 'As printed' }]} />
-      <Choice label="Meaning" bind:value={meaning} options={[{ value: 'with', label: 'Included' }, { value: 'without', label: 'Left out' }]} />
-    </div>
-    <p class="quiet">The picture is made on this device. Your note is never included.</p>
-    <footer>
-      <button type="button" class="filled" disabled={!picture} onclick={() => (canShareFiles ? hand({ files: [picture!] }) : savePicture())}>
-        {canShareFiles ? 'Share picture' : 'Save picture'}
-      </button>
-      {#if canShare}<button type="button" onclick={() => hand({ text: asText(share) })}>Share text</button>{/if}
-      <button type="button" onclick={copy}>Copy text</button>
-      <button type="button" onclick={(event) => event.currentTarget.closest('dialog')?.close()}>Close</button>
-      <p role="status">{message}</p>
-    </footer>
+<Sheet title={subject.name ? t('Share this name') : t('Share this verse')} {onclose} {message}>
+  <div class="preview" aria-busy={!picture}>
+    {#if address}<img src={address} class={{ old: !picture }} alt="{share.title}, as a picture" />{/if}
   </div>
-</dialog>
+  <div class="choices">
+    <div><ForWhom bind:reader /></div>
+    <Choice label="Word breaks" bind:value={breaks} options={[{ value: 'shown', label: 'Shown' }, { value: 'printed', label: 'As printed' }]} />
+    <Choice label="Meaning" bind:value={meaning} options={[{ value: 'with', label: 'Included' }, { value: 'without', label: 'Left out' }]} />
+  </div>
+  <p class="quiet">The picture is made on this device. Your note is never included.</p>
+  {#snippet buttons()}
+    <button type="button" class="filled" disabled={!picture} onclick={() => (canShareFiles ? tell(hand({ files: [picture!] })) : savePicture())}>
+      {canShareFiles ? 'Share picture' : 'Save picture'}
+    </button>
+    {#if canShare}<button type="button" class="chip" onclick={() => tell(hand({ text: asText(share) }))}>Share text</button>{/if}
+    <button type="button" class="chip" onclick={() => tell(copy(asText(share)))}>Copy text</button>
+    <button type="button" class="chip" onclick={() => tell(copy(share.link))}>Copy link</button>
+  {/snippet}
+</Sheet>
 
 <style>
-  dialog {
-    width: 100%;
-    max-width: 34rem;
-    max-height: 90dvh;
-    margin: auto auto 0;
-    padding: 0;
-    border: 0;
-    border-radius: 1rem 1rem 0 0;
-    background: var(--raised);
-    color: var(--ink);
-    overflow: auto;
-    outline: none;
-    overscroll-behavior: contain;
-    scroll-padding-bottom: 8rem; /* the buttons that stay in sight */
-  }
-  dialog::backdrop { background: rgb(24 14 8 / 0.55); }
-  @media (min-width: 48rem) {
-    dialog { margin: auto; border-radius: 1rem; }
-  }
-  .body { padding: 1.25rem 1.25rem 0; }
-  header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; }
-  h2 { margin: 0; }
   .preview { display: grid; place-items: center; min-height: 14rem; }
   img { max-width: 100%; max-height: 48dvh; border: 1px solid var(--line); border-radius: 0.5rem; }
   .old { opacity: 0.5; }
   .choices { display: grid; gap: 1rem; margin-top: 1rem; justify-items: start; }
+  .choices > div { width: 100%; }
   .quiet { color: var(--muted); font-size: 0.9rem; }
-  footer {
-    position: sticky;
-    bottom: 0;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem 1rem;
-    margin: 1rem -1.25rem 0;
-    padding: 0.6rem 1.25rem max(0.6rem, env(safe-area-inset-bottom));
-    background: var(--raised);
-    border-top: 1px solid var(--line);
-  }
-  footer p { flex-basis: 100%; margin: 0; color: var(--muted); }
-  footer p:empty { display: none; }
-  .filled:disabled { opacity: 0.6; cursor: default; }
-  button:not(.filled) { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 </style>

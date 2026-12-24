@@ -1,0 +1,2428 @@
+{
+  "section": "hymn",
+  "title": "Kīlaka Stotram",
+  "verses": [
+    {
+      "id": "kilaka-stotram-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "viśuddhajñānadehāya trivedīdivyacakṣuṣe",
+          "easy": "viśuddha-jñāna-dehāya trivedī-divya-cakṣuṣe",
+          "words": [
+            {
+              "form": "viśuddhajñānadehāya",
+              "parts": [
+                "viśuddha",
+                "jñāna",
+                "dehāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to him whose body is pure knowledge",
+              "confidence": "high"
+            },
+            {
+              "form": "trivedīdivyacakṣuṣe",
+              "parts": [
+                "trivedī",
+                "divya",
+                "cakṣuṣe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "to him whose divine eye is the three Vedas",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śreyaḥprāptinimittāya namaḥ somārdhadhāriṇe",
+          "easy": "śreyaḥ-prāpti-nimittāya namaḥ somārdha-dhāriṇe",
+          "words": [
+            {
+              "form": "śreyaḥprāptinimittāya",
+              "parts": [
+                "śreyaḥ",
+                "prāpti",
+                "nimittāya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "to the cause of gaining the highest good",
+              "confidence": "high"
+            },
+            {
+              "form": "namaḥ",
+              "parts": [
+                "namaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a bow",
+              "confidence": "high"
+            },
+            {
+              "form": "somārdhadhāriṇe",
+              "parts": [
+                "soma",
+                "ardha",
+                "dhāriṇe"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "to him who wears the half moon",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Mārkaṇḍeya said: I bow to the one who wears the half moon, whose body is pure knowledge, whose divine eye is the three Vedas, and through whom the highest good is gained.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed",
+      "speaker": {
+        "printed": "mārkaṇḍeya uvāca",
+        "easy": "mārkaṇḍeya uvāca",
+        "words": [
+          {
+            "form": "mārkaṇḍeyaḥ",
+            "parts": [
+              "mārkaṇḍeyaḥ"
+            ],
+            "at": [
+              0
+            ],
+            "meaning": "Mārkaṇḍeya",
+            "confidence": "high"
+          },
+          {
+            "form": "uvāca",
+            "parts": [
+              "uvāca"
+            ],
+            "at": [
+              1
+            ],
+            "join": "ḥ drops before u",
+            "meaning": "said",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kilaka-stotram-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "sarvametadvijānīyānmantrāṇāmabhikīlakam",
+          "easy": "sarva-metadvi-jānīyān-mantrāṇā-mabhi-kīlakam",
+          "words": [
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "vijānīyāt",
+              "parts": [
+                "vijānīyāt"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before v becomes d",
+              "meaning": "one should know",
+              "confidence": "high"
+            },
+            {
+              "form": "mantrāṇām",
+              "parts": [
+                "mantrāṇām"
+              ],
+              "at": [
+                0
+              ],
+              "join": "t before m becomes n",
+              "meaning": "of the mantras",
+              "confidence": "high"
+            },
+            {
+              "form": "abhikīlakam",
+              "parts": [
+                "abhikīlakam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the pin",
+              "confidence": "low",
+              "note": "The word is rare. Commentators explain it as the pin, or as what removes the pin."
+            }
+          ]
+        },
+        {
+          "printed": "so’pi kṣemamavāpnoti satataṃ jāpyatatparaḥ",
+          "easy": "so’pi kṣema-mavāpnoti satataṃ jāpya-tatparaḥ",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "also",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣemam",
+              "parts": [
+                "kṣemam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "safety",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnoti",
+              "parts": [
+                "avāpnoti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "satatam",
+              "parts": [
+                "satatam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "always",
+              "confidence": "high"
+            },
+            {
+              "form": "jāpyatatparaḥ",
+              "parts": [
+                "jāpya",
+                "tatparaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "given to repeating",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One should know all this as the opening of the pin of the mantras. One who is always given to repeating it also reaches safety.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "siddhyantyuccāṭanādīni vastūni sakalānyapi",
+          "easy": "siddhyantyuccā-ṭanādīni vastūni saka-lānyapi",
+          "words": [
+            {
+              "form": "siddhyanti",
+              "parts": [
+                "siddhyanti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "succeed",
+              "confidence": "high"
+            },
+            {
+              "form": "uccāṭanādīni",
+              "parts": [
+                "uccāṭana",
+                "ādīni"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "i + u becomes yu",
+              "meaning": "driving away and the rest",
+              "confidence": "high"
+            },
+            {
+              "form": "vastūni",
+              "parts": [
+                "vastūni"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "things",
+              "confidence": "high"
+            },
+            {
+              "form": "sakalāni",
+              "parts": [
+                "sakalāni"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                2
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "even",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "etena stuvatāṃ devi stotramātreṇa siddhyati",
+          "easy": "etena stuvatāṃ devi stotra-mātreṇa siddhyati",
+          "words": [
+            {
+              "form": "etena",
+              "parts": [
+                "etena"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "with this",
+              "confidence": "high"
+            },
+            {
+              "form": "stuvatām",
+              "parts": [
+                "stuvatām"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "of those who praise",
+              "confidence": "high"
+            },
+            {
+              "form": "devi",
+              "parts": [
+                "devi"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "O goddess",
+              "confidence": "low",
+              "note": "The page prints \"O goddess\". The words around it seem to want devīm, \"the goddess\", as the one who is praised."
+            },
+            {
+              "form": "stotramātreṇa",
+              "parts": [
+                "stotra",
+                "mātreṇa"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "by the hymn alone",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhyati",
+              "parts": [
+                "siddhyati"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "it succeeds",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Driving away and other such things all succeed for those who praise the goddess with this, by the hymn alone.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "na mantro nauṣadhaṃ tatra na kiñcidapi vidyate",
+          "easy": "na mantro nauṣadhaṃ tatra na kiñcidapi vidyate",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "mantraḥ",
+              "parts": [
+                "mantraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "a mantra",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "auṣadham",
+              "parts": [
+                "auṣadham"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + au becomes au",
+              "meaning": "a herb",
+              "confidence": "high"
+            },
+            {
+              "form": "tatra",
+              "parts": [
+                "tatra"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "there",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kiñcit",
+              "parts": [
+                "kiñcit"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "anything",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                5
+              ],
+              "join": "t before a becomes d",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "vidyate",
+              "parts": [
+                "vidyate"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "is found",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "vinā jāpyena siddhyeta sarvamuccāṭanādikam",
+          "easy": "vinā jāpyena siddhyeta sarva-muccāṭa-nādikam",
+          "words": [
+            {
+              "form": "vinā",
+              "parts": [
+                "vinā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "without",
+              "confidence": "high"
+            },
+            {
+              "form": "jāpyena",
+              "parts": [
+                "jāpyena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "repeating",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhyeta",
+              "parts": [
+                "siddhyeta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "would succeed",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "uccāṭanādikam",
+              "parts": [
+                "uccāṭana",
+                "ādikam"
+              ],
+              "at": [
+                3
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "driving away and the rest",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "No mantra, no herb and nothing else is found there. Without repeating them, driving away and all the rest would succeed.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "samagrāṇyapi siddhyanti lokaśaṅkāmimāṃ haraḥ",
+          "easy": "sama-grāṇyapi siddhyanti loka-śaṅkāmimāṃ haraḥ",
+          "words": [
+            {
+              "form": "samagrāṇi",
+              "parts": [
+                "samagrāṇi"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhyanti",
+              "parts": [
+                "siddhyanti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "succeed",
+              "confidence": "high"
+            },
+            {
+              "form": "lokaśaṅkām",
+              "parts": [
+                "loka",
+                "śaṅkām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "the doubt of people",
+              "confidence": "high"
+            },
+            {
+              "form": "imām",
+              "parts": [
+                "imām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "haraḥ",
+              "parts": [
+                "haraḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before h becomes ṃ",
+              "meaning": "Hara",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛtvā nimantrayāmāsa sarvamevamidaṃ śubham",
+          "easy": "kṛtvā nimantra-yāmāsa sarva-mevamidaṃ śubham",
+          "words": [
+            {
+              "form": "kṛtvā",
+              "parts": [
+                "kṛtvā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having made",
+              "confidence": "high"
+            },
+            {
+              "form": "nimantrayāmāsa",
+              "parts": [
+                "nimantrayāmāsa"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "invited",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śubham",
+              "parts": [
+                "śubham"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "good",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "All things succeed, even whole. Because of this doubt among people, Hara invited them and showed that all this is good.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "stotraṃ vai caṇḍikāyāstu tacca guptaṃ cakāra saḥ",
+          "easy": "stotraṃ vai caṇḍi-kāyāstu tacca guptaṃ cakāra saḥ",
+          "words": [
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "vai",
+              "parts": [
+                "vai"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "caṇḍikāyāḥ",
+              "parts": [
+                "caṇḍikāyāḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of Caṇḍikā",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before c becomes c",
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "guptam",
+              "parts": [
+                "guptam"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "secret",
+              "confidence": "high"
+            },
+            {
+              "form": "cakāra",
+              "parts": [
+                "cakāra"
+              ],
+              "at": [
+                5
+              ],
+              "join": "m before c becomes ṃ",
+              "meaning": "made",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "he",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "samāptirna ca puṇyasya tāṃ yathāvanniyantraṇām",
+          "easy": "samāptirna ca puṇyasya tāṃ yathāvan-niyantraṇām",
+          "words": [
+            {
+              "form": "samāptiḥ",
+              "parts": [
+                "samāptiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "an end",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before n becomes r",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "puṇyasya",
+              "parts": [
+                "puṇyasya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "of the merit",
+              "confidence": "high"
+            },
+            {
+              "form": "tām",
+              "parts": [
+                "tām"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "yathāvat",
+              "parts": [
+                "yathāvat"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "as it is taught",
+              "confidence": "high"
+            },
+            {
+              "form": "niyantraṇām",
+              "parts": [
+                "niyantraṇām"
+              ],
+              "at": [
+                4
+              ],
+              "join": "t before n becomes n",
+              "meaning": "the rule",
+              "confidence": "low",
+              "note": "It is unclear whether this is the rule to be kept or the restriction itself."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He made the hymn of Caṇḍikā secret. Its merit has no end. So one should keep the rule about it as it is taught.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-7",
+      "section": "hymn",
+      "number": 7,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "so’pi kṣemamavāpnoti sarvamevaṃ na saṃśayaḥ",
+          "easy": "so’pi kṣema-mavāpnoti sarvamevaṃ na saṃśayaḥ",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                0
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "too",
+              "confidence": "high"
+            },
+            {
+              "form": "kṣemam",
+              "parts": [
+                "kṣemam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "safety",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnoti",
+              "parts": [
+                "avāpnoti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "reaches",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "evam",
+              "parts": [
+                "evam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃśayaḥ",
+              "parts": [
+                "saṃśayaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "doubt",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛṣṇāyāṃ vā caturdaśyāmaṣṭamyāṃ vā samāhitaḥ",
+          "easy": "kṛṣṇāyāṃ vā caturdaśyā-maṣṭamyāṃ vā samāhitaḥ",
+          "words": [
+            {
+              "form": "kṛṣṇāyām",
+              "parts": [
+                "kṛṣṇāyām"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "in the dark half",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "caturdaśyām",
+              "parts": [
+                "caturdaśyām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the fourteenth day",
+              "confidence": "high"
+            },
+            {
+              "form": "aṣṭamyām",
+              "parts": [
+                "aṣṭamyām"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "on the eighth day",
+              "confidence": "high"
+            },
+            {
+              "form": "vā",
+              "parts": [
+                "vā"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "or",
+              "confidence": "high"
+            },
+            {
+              "form": "samāhitaḥ",
+              "parts": [
+                "samāhitaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "with a gathered mind",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "That person too reaches every safety, without doubt, who with a gathered mind, on the fourteenth or the eighth day of the dark half,",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-8",
+      "section": "hymn",
+      "number": 8,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "dadāti pratigṛhṇāti nānyathaiṣā prasīdati",
+          "easy": "dadāti prati-gṛhṇāti nānyathaiṣā prasīdati",
+          "words": [
+            {
+              "form": "dadāti",
+              "parts": [
+                "dadāti"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "gives",
+              "confidence": "high"
+            },
+            {
+              "form": "pratigṛhṇāti",
+              "parts": [
+                "pratigṛhṇāti"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "takes back",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "anyathā",
+              "parts": [
+                "anyathā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "in another way",
+              "confidence": "high"
+            },
+            {
+              "form": "eṣā",
+              "parts": [
+                "eṣā"
+              ],
+              "at": [
+                2
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "she",
+              "confidence": "high"
+            },
+            {
+              "form": "prasīdati",
+              "parts": [
+                "prasīdati"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is pleased",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "itthaṃrūpeṇa kīlena mahādevena kīlitam",
+          "easy": "itthaṃ-rūpeṇa kīlena mahā-devena kīlitam",
+          "words": [
+            {
+              "form": "itthaṃrūpeṇa",
+              "parts": [
+                "ittham",
+                "rūpeṇa"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "m before r becomes ṃ"
+              ],
+              "meaning": "of this form",
+              "confidence": "high"
+            },
+            {
+              "form": "kīlena",
+              "parts": [
+                "kīlena"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "with a pin",
+              "confidence": "high"
+            },
+            {
+              "form": "mahādevena",
+              "parts": [
+                "mahā",
+                "devena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "by the great god",
+              "confidence": "high"
+            },
+            {
+              "form": "kīlitam",
+              "parts": [
+                "kīlitam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "pinned",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "gives and takes back. In no other way is she pleased. With a pin of this form the great god has pinned it.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-9",
+      "section": "hymn",
+      "number": 9,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "yo niṣkīlāṃ vidhāyaināṃ nityaṃ japati saṃsphuṭam",
+          "easy": "yo niṣkīlāṃ vidhāyaināṃ nityaṃ japati saṃsphuṭam",
+          "words": [
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "niṣkīlām",
+              "parts": [
+                "niṣkīlām"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before n becomes o",
+              "meaning": "without the pin",
+              "confidence": "high"
+            },
+            {
+              "form": "vidhāya",
+              "parts": [
+                "vidhāya"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "having made",
+              "confidence": "high"
+            },
+            {
+              "form": "enām",
+              "parts": [
+                "enām"
+              ],
+              "at": [
+                2
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "it",
+              "confidence": "high"
+            },
+            {
+              "form": "nityam",
+              "parts": [
+                "nityam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before n becomes ṃ",
+              "meaning": "every day",
+              "confidence": "high"
+            },
+            {
+              "form": "japati",
+              "parts": [
+                "japati"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "saṃsphuṭam",
+              "parts": [
+                "saṃsphuṭam"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "clearly",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sa siddhaḥ sa gaṇaḥ so’pi gandharvo jāyate naraḥ",
+          "easy": "sa siddhaḥ sa gaṇaḥ so’pi gandharvo jāyate naraḥ",
+          "words": [
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "siddhaḥ",
+              "parts": [
+                "siddhaḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "perfect",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "gaṇaḥ",
+              "parts": [
+                "gaṇaḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "saḥ loses its ḥ before a consonant",
+              "meaning": "one of Śiva’s people",
+              "confidence": "high"
+            },
+            {
+              "form": "saḥ",
+              "parts": [
+                "saḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "that one",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                4
+              ],
+              "join": "aḥ + a becomes o, and the a falls silent",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "gandharvaḥ",
+              "parts": [
+                "gandharvaḥ"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "a heavenly singer",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyate",
+              "parts": [
+                "jāyate"
+              ],
+              "at": [
+                6
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "becomes",
+              "confidence": "high"
+            },
+            {
+              "form": "naraḥ",
+              "parts": [
+                "naraḥ"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "a person",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One who takes out the pin and then recites it clearly every day becomes perfect, one of Śiva’s own people, and even a heavenly singer.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-10",
+      "section": "hymn",
+      "number": 10,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "na caivāpyaṭatastasya bhayaṃ kvāpīha jāyate",
+          "easy": "na caivāpya-ṭatas-tasya bhayaṃ kvāpīha jāyate",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + e becomes ai",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "aṭataḥ",
+              "parts": [
+                "aṭataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "join": "i + a becomes ya",
+              "meaning": "going about",
+              "confidence": "high"
+            },
+            {
+              "form": "tasya",
+              "parts": [
+                "tasya"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "of that one",
+              "confidence": "high"
+            },
+            {
+              "form": "bhayam",
+              "parts": [
+                "bhayam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "fear",
+              "confidence": "high"
+            },
+            {
+              "form": "kvāpi",
+              "parts": [
+                "kvāpi"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "anywhere",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": [
+                "iha"
+              ],
+              "at": [
+                3
+              ],
+              "join": "i + i becomes ī",
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "jāyate",
+              "parts": [
+                "jāyate"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "arises",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "nāpamṛtyuvaśaṃ yāti mṛto mokṣamavāpnuyāt",
+          "easy": "nāpamṛtyu-vaśaṃ yāti mṛto mokṣa-mavāpnuyāt",
+          "words": [
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "apamṛtyuvaśam",
+              "parts": [
+                "apamṛtyu",
+                "vaśam"
+              ],
+              "at": [
+                0
+              ],
+              "join": "a + a becomes ā",
+              "meaning": "into the power of untimely death",
+              "confidence": "high"
+            },
+            {
+              "form": "yāti",
+              "parts": [
+                "yāti"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "goes",
+              "confidence": "high"
+            },
+            {
+              "form": "mṛtaḥ",
+              "parts": [
+                "mṛtaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "having died",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣam",
+              "parts": [
+                "mokṣam"
+              ],
+              "at": [
+                3
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "avāpnuyāt",
+              "parts": [
+                "avāpnuyāt"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "would gain",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Wherever that person goes, no fear arises anywhere here. They do not fall to an untimely death, and after death they gain freedom.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-11",
+      "section": "hymn",
+      "number": 11,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "jñātvā prārabhya kurvīta na kurvāṇo vinaśyati",
+          "easy": "jñātvā prārabhya kurvīta na kurvāṇo vinaśyati",
+          "words": [
+            {
+              "form": "jñātvā",
+              "parts": [
+                "jñātvā"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "having known",
+              "confidence": "high"
+            },
+            {
+              "form": "prārabhya",
+              "parts": [
+                "prārabhya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having begun",
+              "confidence": "high"
+            },
+            {
+              "form": "kurvīta",
+              "parts": [
+                "kurvīta"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "one should do",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kurvāṇaḥ",
+              "parts": [
+                "kurvāṇaḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "doing",
+              "confidence": "high"
+            },
+            {
+              "form": "vinaśyati",
+              "parts": [
+                "vinaśyati"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before v becomes o",
+              "meaning": "is lost",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tato jñātvaiva sampannamidaṃ prārabhyate budhaiḥ",
+          "easy": "tato jñātvaiva sampanna-midaṃ prārabhyate budhaiḥ",
+          "words": [
+            {
+              "form": "tataḥ",
+              "parts": [
+                "tataḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "jñātvā",
+              "parts": [
+                "jñātvā"
+              ],
+              "at": [
+                1
+              ],
+              "join": "aḥ before j becomes o",
+              "meaning": "having known",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + e becomes ai",
+              "meaning": "only",
+              "confidence": "high"
+            },
+            {
+              "form": "sampannam",
+              "parts": [
+                "sampannam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "prārabhyate",
+              "parts": [
+                "prārabhyate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "is begun",
+              "confidence": "high"
+            },
+            {
+              "form": "budhaiḥ",
+              "parts": [
+                "budhaiḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "by the wise",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "One should know this, then begin and do it. One who does not do it is lost. So the wise begin this only when they know it whole.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-12",
+      "section": "hymn",
+      "number": 12,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "saubhāgyādi ca yatkiñcid dṛśyate lalanājane",
+          "easy": "saubhāgyādi ca yatkiñcid dṛśyate lalanā-jane",
+          "words": [
+            {
+              "form": "saubhāgyādi",
+              "parts": [
+                "saubhāgya",
+                "ādi"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "good fortune and the like",
+              "confidence": "high"
+            },
+            {
+              "form": "ca",
+              "parts": [
+                "ca"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "and",
+              "confidence": "high"
+            },
+            {
+              "form": "yatkiñcit",
+              "parts": [
+                "yatkiñcit"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "whatever",
+              "confidence": "high"
+            },
+            {
+              "form": "dṛśyate",
+              "parts": [
+                "dṛśyate"
+              ],
+              "at": [
+                3
+              ],
+              "join": "t before d becomes d",
+              "meaning": "is seen",
+              "confidence": "high"
+            },
+            {
+              "form": "lalanājane",
+              "parts": [
+                "lalanā",
+                "jane"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "among women",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "tatsarvaṃ tatprasādena tena jāpyamidaṃ śubham",
+          "easy": "tatsarvaṃ tatpra-sādena tena jāpyamidaṃ śubham",
+          "words": [
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            },
+            {
+              "form": "sarvam",
+              "parts": [
+                "sarvam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "tatprasādena",
+              "parts": [
+                "tat",
+                "prasādena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before t becomes ṃ",
+              "meaning": "by her grace",
+              "confidence": "high"
+            },
+            {
+              "form": "tena",
+              "parts": [
+                "tena"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "jāpyam",
+              "parts": [
+                "jāpyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to be repeated",
+              "confidence": "high"
+            },
+            {
+              "form": "idam",
+              "parts": [
+                "idam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "śubham",
+              "parts": [
+                "śubham"
+              ],
+              "at": [
+                4
+              ],
+              "join": "m before ś becomes ṃ",
+              "meaning": "good",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whatever good fortune and the like is seen among women, all of it is by her grace. So this good hymn should be repeated.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-13",
+      "section": "hymn",
+      "number": 13,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "śanaistu japyamāne’smin stotre sampattiruccakaiḥ",
+          "easy": "śanaistu japya-māne’smin stotre sampatti-ruccakaiḥ",
+          "words": [
+            {
+              "form": "śanaiḥ",
+              "parts": [
+                "śanaiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "softly",
+              "confidence": "high"
+            },
+            {
+              "form": "tu",
+              "parts": [
+                "tu"
+              ],
+              "at": [
+                0
+              ],
+              "join": "ḥ before t becomes s",
+              "meaning": "but",
+              "confidence": "high"
+            },
+            {
+              "form": "japyamāne",
+              "parts": [
+                "japyamāne"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "being repeated",
+              "confidence": "high"
+            },
+            {
+              "form": "asmin",
+              "parts": [
+                "asmin"
+              ],
+              "at": [
+                1
+              ],
+              "join": "after e, the a falls silent",
+              "meaning": "when this",
+              "confidence": "high"
+            },
+            {
+              "form": "stotre",
+              "parts": [
+                "stotre"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "sampattiḥ",
+              "parts": [
+                "sampattiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "success",
+              "confidence": "high"
+            },
+            {
+              "form": "uccakaiḥ",
+              "parts": [
+                "uccakaiḥ"
+              ],
+              "at": [
+                3
+              ],
+              "join": "ḥ before u becomes r",
+              "meaning": "aloud",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "bhavatyeva samagrāpi tataḥ prārabhyameva tat",
+          "easy": "bhavatyeva samagrāpi tataḥ prārabhya-meva tat",
+          "words": [
+            {
+              "form": "bhavati",
+              "parts": [
+                "bhavati"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "is",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                0
+              ],
+              "join": "i + e becomes ye",
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "samagrā",
+              "parts": [
+                "samagrā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whole",
+              "confidence": "high"
+            },
+            {
+              "form": "api",
+              "parts": [
+                "api"
+              ],
+              "at": [
+                1
+              ],
+              "join": "ā + a becomes ā",
+              "meaning": "even",
+              "confidence": "high"
+            },
+            {
+              "form": "tataḥ",
+              "parts": [
+                "tataḥ"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "so",
+              "confidence": "high"
+            },
+            {
+              "form": "prārabhyam",
+              "parts": [
+                "prārabhyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "to be begun",
+              "confidence": "high"
+            },
+            {
+              "form": "eva",
+              "parts": [
+                "eva"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "indeed",
+              "confidence": "high"
+            },
+            {
+              "form": "tat",
+              "parts": [
+                "tat"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "that",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "When this hymn is repeated softly there is success, and when aloud it comes whole. So one should indeed begin it.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "kilaka-stotram-14",
+      "section": "hymn",
+      "number": 14,
+      "metre": "anushtubh",
+      "lines": [
+        {
+          "printed": "aiśvaryaṃ yatprasādena saubhāgyārogyasampadaḥ",
+          "easy": "aiśvaryaṃ yatpra-sādena saubhāgyā-rogya-sampadaḥ",
+          "words": [
+            {
+              "form": "aiśvaryam",
+              "parts": [
+                "aiśvaryam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "power",
+              "confidence": "high"
+            },
+            {
+              "form": "yatprasādena",
+              "parts": [
+                "yat",
+                "prasādena"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "by whose grace",
+              "confidence": "high"
+            },
+            {
+              "form": "saubhāgyārogyasampadaḥ",
+              "parts": [
+                "saubhāgya",
+                "ārogya",
+                "sampadaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "good fortune, health and riches",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "śatruhāniḥ paro mokṣaḥ stūyate sā na kiṃ janaiḥ",
+          "easy": "śatruhāniḥ paro mokṣaḥ stūyate sā na kiṃ janaiḥ",
+          "words": [
+            {
+              "form": "śatruhāniḥ",
+              "parts": [
+                "śatru",
+                "hāniḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the end of enemies",
+              "confidence": "high"
+            },
+            {
+              "form": "paraḥ",
+              "parts": [
+                "paraḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the highest",
+              "confidence": "high"
+            },
+            {
+              "form": "mokṣaḥ",
+              "parts": [
+                "mokṣaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "freedom",
+              "confidence": "high"
+            },
+            {
+              "form": "stūyate",
+              "parts": [
+                "stūyate"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "is praised",
+              "confidence": "high"
+            },
+            {
+              "form": "sā",
+              "parts": [
+                "sā"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "she",
+              "confidence": "high"
+            },
+            {
+              "form": "na",
+              "parts": [
+                "na"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "not",
+              "confidence": "high"
+            },
+            {
+              "form": "kim",
+              "parts": [
+                "kim"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "why",
+              "confidence": "high"
+            },
+            {
+              "form": "janaiḥ",
+              "parts": [
+                "janaiḥ"
+              ],
+              "at": [
+                7
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "by people",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "By her grace come power, good fortune, health and riches, the end of enemies and the highest freedom. Why do people not praise her?",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

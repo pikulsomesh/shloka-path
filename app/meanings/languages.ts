@@ -15,3 +15,9 @@ export const languages = {
 
 export type Language = keyof typeof languages
 export type OtherLanguage = Exclude<Language, 'en'>
+
+/** The language that a script belongs to. Roman and Devanagari are how Sanskrit is usually printed, so they say nothing about it. */
+export function languageOfScript(script: Script): OtherLanguage | undefined {
+  if (script === 'roman' || script === 'devanagari') return
+  return (Object.keys(languages) as Language[]).find((code): code is OtherLanguage => languages[code].script === script)
+}

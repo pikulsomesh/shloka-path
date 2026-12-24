@@ -2,13 +2,13 @@
   import type { Verse, Word } from '../../content/types'
   import Choice from '../lib/Choice.svelte'
   import DisplayButton from '../lib/DisplayButton.svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import { holdInView } from '../lib/scroll'
   import { settings, show } from '../lib/settings.svelte'
   import { texts, verseTitle } from '../lib/text'
   import VerseView from '../reader/VerseView.svelte'
   import WordDetails from '../reader/WordDetails.svelte'
   import { origins } from './origins'
+  import { t } from '../lib/labels'
 
   /** A moment of the day to open at, such as "sleep". */
   let { rest }: { rest: string[] } = $props()
@@ -34,28 +34,28 @@
 <p>Say one at its moment. Each takes less than a minute.</p>
 <nav aria-label="Moments of the day">
   <ul>
-    {#each sections as { id, title } (id)}<li><a href="#/prayers/{id}">{title}</a></li>{/each}
+    {#each sections as { id, title } (id)}<li><a class="chip" href="#/prayers/{id}">{title}</a></li>{/each}
   </ul>
 </nav>
 
 <div class="row">
   <Choice label="View" hideLabel options={views} bind:value={settings.view} />
-  <span class="tools"><ScriptButton /><DisplayButton /></span>
+  <span class="tools"><DisplayButton /></span>
 </div>
 
 {#each sections as section (section.id)}
   <section aria-labelledby="moment-{section.id}">
     <h2 id="moment-{section.id}">{section.title}</h2>
     {#each section.verses as verse (verse.id)}
-      <VerseView {verse} title={verseTitle(verse, section).replace('Verse', 'Prayer')} onpick={(line, words) => (picked = { verse, line, words })} />
+      <VerseView {verse} title={verse.number ? `Prayer ${verse.number}` : verseTitle(verse, section)} onpick={(line, words) => (picked = { verse, line, words })} />
       <details>
         <summary>About prayer {verse.number}</summary>
-        <p>{origins[verse.id]}</p>
+        <p>{t(origins[verse.id]!)}</p>
         {#if otherWordings(verse).length > 0}
           <p>Some people say a line differently. If your family does, keep to theirs.</p>
           <ul>
             {#each otherWordings(verse) as { reading, note, source } (reading)}
-              <li><span class="reading" lang="sa">{show(reading)}</span> {note} <span class="source">Seen in: {source}.</span></li>
+              <li><span class="reading" lang="sa">{show(reading)}</span> <span lang="en">{note}</span> <span class="source">Seen in: {source}.</span></li>
             {/each}
           </ul>
         {/if}
@@ -64,20 +64,16 @@
   </section>
 {/each}
 
-<p class="source">Claude chose these prayers and wrote the word breaks and meanings. No person has checked them yet.</p>
-
 {#if picked}
   {#key picked}<WordDetails {...picked} onclose={() => (picked = null)} />{/key}
 {/if}
 
 <style>
-  nav ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0.5rem 0; padding: 0; list-style: none; }
-  nav a { display: inline-block; line-height: 2.75rem; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; padding: 0; list-style: none; }
   /* The three choices and the buttons share one row, as on Read. */
   .row { display: flex; align-items: center; justify-content: space-between; }
   .row :global(.options span) { padding: 0 clamp(0.25rem, 1.2vw, 0.9rem); font-size: clamp(0.75rem, 3.3vw, 1rem); }
   .tools { display: flex; flex: none; }
-  .tools :global(.script) { min-width: 2.25rem; }
   h2 { margin-bottom: 0.75rem; scroll-margin-top: 1rem; }
   details { max-width: 40rem; margin-bottom: 1rem; }
   summary { min-height: 2.75rem; padding: 0.6rem 0; color: var(--accent); cursor: pointer; }

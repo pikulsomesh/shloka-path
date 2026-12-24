@@ -1,0 +1,392 @@
+{
+  "section": "sundara",
+  "title": "Sundarakāṇḍa",
+  "verses": [
+    {
+      "id": "nama-ramayanam-sundara-1",
+      "section": "sundara",
+      "number": 1,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "kapivarasantatasaṃsmṛta rāma tadgativighnadhvaṃsaka rāma",
+          "easy": "kapivara-santata-saṃsmṛta rāma tadgati-vighna-dhvaṃsaka rāma",
+          "words": [
+            {
+              "form": "kapivarasantatasaṃsmṛta",
+              "parts": [
+                "kapi",
+                "vara",
+                "santata",
+                "saṃsmṛta"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "always remembered by the best of monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "tadgativighnadhvaṃsaka",
+              "parts": [
+                "tat",
+                "gati",
+                "vighna",
+                "dhvaṃsaka"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "t before g becomes d"
+              ],
+              "meaning": "who destroyed the obstacles on Hanumān's way",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sītāprāṇādhāraka rāma duṣṭadaśānanadūṣita rāma",
+          "easy": "sītā-prāṇā-dhāraka rāma duṣṭa-daśānana-dūṣita rāma",
+          "words": [
+            {
+              "form": "sītāprāṇādhāraka",
+              "parts": [
+                "sītā",
+                "prāṇa",
+                "ādhāraka"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "who kept up Sītā's life",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "duṣṭadaśānanadūṣita",
+              "parts": [
+                "duṣṭa",
+                "daśa",
+                "ānana",
+                "dūṣita"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "reviled by the wicked ten-faced Rāvaṇa",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, always remembered by the best of monkeys. O Rāma, who destroyed the obstacles on Hanumān's way. O Rāma, who kept up Sītā's life. O Rāma, reviled by the wicked ten-faced Rāvaṇa.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "nama-ramayanam-sundara-2",
+      "section": "sundara",
+      "number": 2,
+      "metre": "song",
+      "lines": [
+        {
+          "printed": "śiṣṭahanūmadbhūṣita rāma sītāveditakākāvana rāma",
+          "easy": "śiṣṭa-hanūmad-bhūṣita rāma sītā-vedita-kākāvana rāma",
+          "words": [
+            {
+              "form": "śiṣṭahanūmadbhūṣita",
+              "parts": [
+                "śiṣṭa",
+                "hanūmat",
+                "bhūṣita"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "t before bh becomes d"
+              ],
+              "meaning": "honoured by the good Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "sītāveditakākāvana",
+              "parts": [
+                "sītā",
+                "vedita",
+                "kāka",
+                "avana"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose sparing of the crow Sītā told of",
+              "confidence": "medium",
+              "note": "Sītā told Hanumān how Rāma had spared a crow that hurt her. The copy has a short a in \"sīta\"."
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kṛtacūḍāmaṇidarśana rāma kapivaravacanāśvāsita rāma",
+          "easy": "kṛta-cūḍāmaṇi-darśana rāma kapivara-vacanā-śvāsita rāma",
+          "words": [
+            {
+              "form": "kṛtacūḍāmaṇidarśana",
+              "parts": [
+                "kṛta",
+                "cūḍāmaṇi",
+                "darśana"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who saw the crest jewel",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "kapivaravacanāśvāsita",
+              "parts": [
+                "kapi",
+                "vara",
+                "vacana",
+                "āśvāsita"
+              ],
+              "at": [
+                2
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "comforted by the words of the best of monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "O Rāma",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "easy": "rāma rāma jaya rājā rāma rāma rāma jaya sītā rāma",
+          "words": [
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "rājā",
+              "parts": [
+                "rājā"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "king",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                5
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                6
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "jaya",
+              "parts": [
+                "jaya"
+              ],
+              "at": [
+                7
+              ],
+              "meaning": "be victorious",
+              "confidence": "high"
+            },
+            {
+              "form": "sītā",
+              "parts": [
+                "sītā"
+              ],
+              "at": [
+                8
+              ],
+              "meaning": "Sītā",
+              "confidence": "high"
+            },
+            {
+              "form": "rāma",
+              "parts": [
+                "rāma"
+              ],
+              "at": [
+                9
+              ],
+              "meaning": "Rāma",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "metreNote": "A song. Each name is counted in beats, not in syllables.",
+      "meaning": "O Rāma, honoured by the good Hanumān. O Rāma, whose sparing of the crow Sītā told of. O Rāma, who saw the crest jewel. O Rāma, comforted by the words of the best of monkeys. Rāma, Rāma, victory to King Rāma. Rāma, Rāma, victory to Sītā and Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

@@ -2,7 +2,23 @@
 
 ## Not read a second time
 
-In all eight languages: the six short hymns (Acyutāṣṭakam, Jagannāthāṣṭakam, Madhurāṣṭakam and the three that follow the Suprabhatam), the opening and closing of the Lalitā Sahasranāma, and the entries that were translated again on 2026-12-22 after the English was corrected. The checks below came before them.
+The few entries that were translated again after the English was corrected on 2026-12-22. Everything else has been read by a second Claude, and nothing by a person.
+
+In Odia and Hindi: the whole Gīta Govinda and the Daśāvatāra hymn, translated on 2026-12-22 from the app's own English. The other six languages do not have them yet, so the English shows there.
+
+### How people address each other in the Gīta Govinda
+
+The English "you" does not show this, so it is a choice. A reader of each language should say whether it sounds right.
+
+| Who speaks | Hindi | Odia |
+|---|---|---|
+| The poet, and Rādhā's friend, to Kṛṣṇa | आप | ଆପଣ |
+| Rādhā and Kṛṣṇa to each other, and the friend to Rādhā | तुम | ତୁମେ |
+| About Kṛṣṇa | वे | ସେ, with a verb of respect |
+| About Rādhā, in the story | वे | ସେ, with a verb of respect |
+| About Rādhā, when her friend or Kṛṣṇa speaks | वह | ସେ, with a verb of respect |
+
+The refrain is called टेक in Hindi and ଘୋଷା in Odia, and a canto is सर्ग and ସର୍ଗ. Names of flowers and trees follow common use, such as ପଳାଶ for kiṃśuka and କିଆ for ketakī.
 
 ## Odia and Hindi
 
@@ -419,3 +435,519 @@ Not changed unless the last column says so. A reader of Telugu should decide.
 | Vishnu Sahasranama, name 838, meaning | లావుగా ఉన్నవాడు | 'The stout' is given by the daily word for 'fat' (also name 838, explanation, names-90, meaning, names-90, explanation, names-90, simple). It pairs well with 'thin', but as a title for God standing alone it may sound rude. Would 'sthuulamaina ruupam galavaadu' (of massive form) be better? |
 | Vishnu Sahasranama, name 569, meaning | కనికరం చూపనివాడు | 'Merciless' as a bare title says 'he who shows no pity'. Only the explanation says it is towards those who do evil. Should the title itself say so, as other titles do ('harsh to the wicked')? |
 | Vishnu Sahasranama, name 714-other, meaning | గర్వం గలవాడు | 'The proud', an alternative reading, is given by the word for ordinary pride, which is a fault. The note at name 714, uncertain explains it as exulting in his own joy. Should the title say that instead? |
+
+## The stories, the short hymns, and the opening and closing of the Lalitā Sahasranāma
+
+A second Claude for each language read these on 2026-12-22, after the checks above: the 45 stories behind names, the six short hymns, and the opening and closing of the Lalitā Sahasranāma. It corrected 346 of the 1,888 story entries, and 276 of the others. Typical faults: a "he" that could mean two people, sentences built like English ones, single words in the wrong case for their verse, and words with another everyday meaning (Naraka heard as "hell", a fast as "hunger strike", "repay" as revenge).
+
+Naraka is called Narakāsura in the languages where the bare name means hell. "League" is yojana, as in the Sanskrit.
+
+A question about the English: "as if" for the word iva in the Maṅgalāśāsanam should perhaps be "like".
+
+### More doubtful places in the Odia
+
+| Place | Words | Doubt |
+|---|---|---|
+| Lalita Sahasranama, opening 38, meaning and word | କଟାକ୍ଷ | Right for a sidelong glance in devotional prose and used in the names too, but in daily speech it often means a sarcastic remark. In the short hymns it was replaced by the plain word for a look; here it was left. |
+| Lalita Sahasranama, opening and closing, holy (śrī-) | ପୂଜନୀୟା | Means "to be worshipped, venerable" and is used throughout for "holy" goddess or Mother. A reader may find the plain honorific Śrī more natural when it comes so often. |
+| Lalita Sahasranama, closing 57, meaning | ଭେଦ କରିବା ପାପ | Follows the English "To make one is a sin"; the Sanskrit says that the person who makes a difference is a wrongdoer. Is the impersonal wording clear enough? |
+| Lalita Sahasranama, closing 42, meaning | ଅକ୍ଳାନ୍ତ ହୋଇ | Literally "having become unwearied" for "untiring". A phrase like "without laziness" may be closer to the Sanskrit atandrita. |
+| Jagannāthāṣṭakam 3, note | ନୀଳ ପାହାଡ଼ | The Blue Hill is translated in plain words. Readers in Odisha know the place as Nīḷācaḷa, and may want that name. |
+| Jagannāthāṣṭakam, refrain | ମୋର ପ୍ରଭୁ ଜଗନ୍ନାଥ ମୋ ନୟନପଥକୁ ଆସନ୍ତୁ | Every Odia reader knows this refrain in Sanskrit. Is "may he come to the path of my eyes" the wording wanted, or something nearer to the original nayana-patha-gāmī? |
+| Madhurāṣṭakam 2, meaning and word valitam | ବୁଲିପଡ଼ିବା | My replacement for "turning". The earlier wording said "turning to look", which adds something, but the new word is homely. |
+| Veṅkaṭeśa Prapatti 7, meaning and word saṃvāhane | ଘଷିଲେ | Used for pressing or massaging the feet; it means rubbing. A word for pressing may suit better. |
+| Story parikshit 2 | ପଣଜେଜେମା | Changed from ଅଣଜେଜେମା. In the usual order ପଣ- is great-grand and ଅଣ- one generation further, but name 971 in the app has ଅଣଜେଜେ for great-grandfather while names-104 has ପଣଜେଜେ. Choose one for the whole app. |
+| Story naraka, all parts | ନରକାସୁର | The demon's bare name, ନରକ, is also the everyday word for hell, so the full name Narakasura is used everywhere in the story. |
+| Story birth, kalanemi, mountain and others | ଗୋପାଳମାନେ | Used for cowherds, as in the rest of the app, but it is also a name of Krishna. A reader should say whether another word is better. |
+| Story mountain 1 and 3, keshin 2 | ଆସ; ଡର ନାହିଁ | The boy Krishna speaks to the cowherds, his elders among them, with the middle form. The respectful form is possible. |
+| Story draupadi 2 and wheel 4 | ତୁମେ; ଆପଣ | Draupadi calls Krishna by the close middle form, Arjuna by the respectful one. Both are natural, but a reader may want the same for both. |
+| Story dhruva 2 | ଭଲ ପିଲା ହ | 'Be good' is now the plain form a mother uses to a small son, like Uttara in the Parikshit story. Some families would use the middle form. |
+| Story keshin 2 | ହ୍ରେଷାରବ | Correct for neighing, but a bookish word. A home reader may want something simpler. |
+| Story rope 1 and 2 | ଉଦୂଖଳ | Bookish word for the mortar, kept because the names use it. |
+| Story parikshit title | ନିଃଶ୍ୱାସ | The everyday word for breath, although in Sanskrit it is only breathing out. |
+| Story ganga 3 | ବିଷ୍ଣୁଙ୍କ କଥାକୁ | The English 'his story' could be heard as the river's in Odia, which has one pronoun for he and she, so Vishnu is named. |
+
+### More doubtful places in the Hindi
+
+| Place | Words | Doubt |
+|---|---|---|
+| `venkatesha-mangalashasanam-13`, venkatesha-mangalashasanam, word śrīmatsundarajāmātṛmunimānasavāsine, `venkatesha-prapatti-15`, venkatesha-prapatti, word saumyopayantṛmuninā | सुंदर दूल्हा | The sage's name is translated literally, as in the English. दूल्हा is a homely word; सुंदर वर may sound more dignified. |
+| `achyutashtakam-colophon`, `jagannathashtakam-colophon` | पूज्य शंकराचार्य | English 'holy' for śrī. The Hindi says 'revered'; many readers would expect simply श्री शंकराचार्य. |
+| `jagannathashtakam-1`, `jagannathashtakam-8` | मेरी आँखों के पथ में आएँ | Literal picture of 'come into the path of my eyes'. Understandable but unusual; मेरे नेत्रों के सामने आएँ would be plainer. |
+| `lsn-closing-53`, lsn, word kundakesarapāṭalaiḥ | केसर | The Sanskrit may mean saffron or a tree flower. In Hindi केसर is heard as saffron, which agrees with the commentary, but entry 884 speaks of केसर के फूल. |
+| `lsn-closing-52`, lsn, word kahlāraiḥ | कुमुद | Used for kahlāra, 'water lilies'. The Sanskrit is often taken as a white or reddish scented water lily, and कुमुद is mostly the white one that opens at night. |
+| `venkatesha-stotram-1`, venkatesha-stotram, word kamalākucacūcukakuṅkumataḥ | कमला के स्तनों के केसर से | Literal, as in the English. A reader may prefer the more modest वक्ष, and कुंकुम instead of केसर for the Sanskrit kuṅkuma. |
+| `madhurashtakam-5` | वे जो बाहर निकालते हैं वह मधुर है | For vamita, 'what he gives out'. The English is veiled and the Hindi is equally vague; a reader may not understand it without the note. |
+| Story plough-1 to plough-3 | यमुना ... बहती रही, वह ... आई | Yamuna is spoken of in the plain singular, while Ganga in ganga-1 to ganga-3 has the respectful plural. It suits a comic story about a river, but a devotee may want the respectful form here too. |
+| Story naraka-1 to naraka-note | नरकासुर | English has only Naraka. The common Hindi name was kept, because the short form is also the everyday word for hell. |
+| Story plough-1 | मदिरा | English says only that he drank more than was good for him. The word for wine was added so that nobody thinks of water. |
+| Story wheel-5 | जिनके हाथ में पहिया है | Follows the wording of name 998 in the app. In the story itself he holds the discus, so a listener needs the note to see the link. |
+| Story axe-3 | क्षत्रियों से ख़ाली | English says warriors. The Hindi word names the warrior caste, as the usual Hindi telling does. |
+| Story fish-note | बताती है कि वह स्वयं ब्रह्मा जी हैं | The fish is feminine in Hindi grammar, while Brahma is masculine, so the sentence changes from one to the other. |
+| Story refuge-3 | उसे यहाँ ले आओ | Rama says the familiar "you" to Sugriva, who answers him with the respectful form. This fits their rank, but some tellings let Rama address his friend respectfully. |
+| Story keshin-1 | उसकी अयाल ... कर रही थी | The word for mane is feminine in common use, but some dictionaries may give it as masculine. |
+
+### More doubtful places in the Bengali
+
+| Place | Words | Doubt |
+|---|---|---|
+| `madhurashtakam-5`, madhurashtakam, word vamitam | তিনি মুখ থেকে যা বের করেন | 'What he gives out from his mouth' for vamita. In Bengali this comes close to 'what he spits or vomits'. Is it acceptable of God, or should a softer wording be found? |
+| `venkatesha-mangalashasanam-13`, `venkatesha-prapatti-15` | “সুন্দর বর” নামের মুনি | 'The sage of the Beautiful Bridegroom'. bor is a bridegroom but also a boon, so 'beautiful boon' can be heard. Would the Sanskrit name with a gloss be better? |
+| `lsn-closing-52`, lsn, word kahlāraiḥ | শাপলা | kahlara is given as shapla, a very homely word for water lily. Would the traditional name kahlar with a gloss suit a worship list better? |
+| `lsn-opening-31`, `lsn-opening-42` | সহস্র নামে চিহ্নিত | 'Bearing the mark of my names' is literal. Does a Bengali reader understand that the hymn is made up of these names? |
+| Lalita, closing (reused word ye) | যাঁরা | One respectful form serves both those present in the assembly and the enemies and cruel-eyed people in the closing, for whom যারা would fit. Can the shared word entry stay respectful? |
+| Story naraka 1, 2, note | নরকাসুর | The English has Naraka. The bare word also means "hell" in Bengali ("the defeat of hell"), so the common longer name Narakasura is used. Is that welcome although it adds "asura"? |
+| Story rama-birth 2, birth 1 | পুষ্পবৃষ্টি হল | The English says only "flowers fell". The Bengali now says that flowers rained down, as in praise from heaven, because the literal words sound like flowers dropping from a plant. |
+| Story man-lion 2, prahlada 1, prahlada 3 | তুই | The demon king speaks to his son with the intimate or harsh "you" throughout. In prahlada 1 he is still friendly; would the milder "you" suit that line better? |
+| Story rope 1 to 4 | তিনি | The child Krishna is spoken of with the respectful pronoun even while crawling and making mischief. Family storytellers often use the familiar one; is the respectful form too stiff here? |
+| Story kaliya 2, mountain 1, keshin 1 | গোপীরা কাঁদতে লাগল | The cowherds and herdswomen as a group now have the ordinary verb form everywhere. Would devotees expect the respectful form for the gopis? |
+| Story axe 3 | যোদ্ধাশূন্য | "Rid the earth of its warriors" is kept literal. Bengali readers know the phrase with kshatriya; should that word be used? |
+| Story plough 1 | বেশি পান করলেন | "Drank more than was good for him" leaves wine unsaid, as the English does; the next part calls him drunk. Is it clear enough, and not offensive? |
+| Story draupadi 2 | তুমি কি দেখতে পাচ্ছ না | Draupadi speaks to Krishna with the familiar "you", as to a friend, while other devotees use the respectful one. This seemed right for her and was left. |
+| Story wheel 5 | যাঁর হাতে রথের চাকা | The name is given as "chariot wheel in his hand", while the note says the word can also mean the discus, which he holds in this telling. Would a word covering both be better? |
+| Story hunter 2 | জরা | The hunter's name is also the ordinary Bengali word for old age. It is introduced as a name, so it was left. |
+
+### More doubtful places in the Gujarati
+
+| Place | Words | Doubt |
+|---|---|---|
+| Jagannathashtakam 2, meaning; Venkatesha Mangalashasanam, word apāṅgaiḥ | તીરછી નજર | The sidelong glance is a loving look in Sanskrit poetry, but in everyday Gujarati this can suggest flirting or disapproval. Would કટાક્ષ or a plain word for a kind look be better? |
+| Madhurashtakam 2, meaning; Jagannathashtakam 4, meaning | ચરિત્રો | Used for the deeds of the Lord. This is the traditional word, but today ચરિત્ર is mostly heard as moral character. Is the plural clear, or would લીલાઓ or કાર્યો be better? |
+| Venkatesha Stotram 1, meaning | કમલાનાં સ્તનો પરના કેસરથી | A literal translation of the Sanskrit and the English. Would a reader prefer the gentler વક્ષ, which the Lalita text uses for the Goddess? |
+| Story The demon horse, 3 and note | કેશી, કેશવ | The story derives Keshava from the killing of Keshi. The spelling follows the name meanings; is the link between the two names clear enough by ear? |
+| Story Four sons for Dasharatha, 1; On Hanuman's back, 3 | રાક્ષસોના રાજા | Ravana is now king of the rakshasas, as Gujarati tellings say, while the other demons stay asuras. Is this difference welcome? |
+| Story Three steps of land, 2 and 4 | ઠીંગણા | The plain word for a dwarf follows the name meanings, but it can sound disrespectful for God. Would Vaman alone be enough? |
+| Story Several notes | ટીકા | This is the traditional word for a commentary, but everyday Gujarati also hears criticism. Would bhashya be better for Shankara? |
+| Story The son with the axe, 3 | યોદ્ધાઓ | The English says warriors, so the Gujarati does too. Gujarati tellings usually say kshatriyas; would that be more natural? |
+| Story A bridge in five days, 2 | યોજન | The English league is given as yojan, the old Indian measure. Do younger readers need an explanation? |
+| Story The king and the angry sage, 3 | દૈત્ય | The demon made from the lock of hair is called daitya, although strictly it is a conjured being and not one of that family. Is there a better everyday word? |
+| Story The stolen earrings, all parts | નરકાસુર | The English says Naraka. The fuller name is used because narak alone means hell. Is that right everywhere? |
+| Story A hundred insults, 1 | તારો ... કરજે | Shishupala's mother now speaks to her nephew Krishna with the familiar form, as Yashoda does. Would readers prefer the respectful form? |
+| Story The river from his foot, title; The footprint on his chest, title | તેમના | These titles begin with a pronoun, as in English. Would naming Vishnu be clearer? |
+
+### More doubtful places in the Kannada
+
+| Place | Words | Doubt |
+|---|---|---|
+| Jagannāthāṣṭakam, refrain of every verse | ನನ್ನ ಕಣ್ಣುಗಳ ಹಾದಿಗೆ ಬರಲಿ | A literal rendering of "come into the path of my eyes". Is it felt as poetic, or would a plainer "may I see him" be more natural? |
+| Madhurāṣṭakam, 4, meaning (also word pītam) | ಅವನು ಕುಡಿಯುವುದು ಮಧುರ | In everyday Kannada "his drinking" said without an object can suggest alcohol. Should an object or a softer word be used? |
+| Veṅkaṭeśa Prapatti, 5, meaning | ಛತ್ರಿ | For the royal parasol on the soles. This is the everyday umbrella. Would a more literary compound be better? |
+| Veṅkaṭeśa Stotram, 1, meaning (also word kamalākucacūcukakuṅkumataḥ) | ಕಮಲೆಯ ಸ್ತನಗಳ ಕುಂಕುಮಕೇಸರಿಯಿಂದ | The plain word for breasts is exact, but is it too direct for a home app? A word such as "chest" would be softer. |
+| Lalita Sahasranama, opening, verses spoken by Agastya | ನೀನು | Agastya addresses his teacher Hayagriva with the familiar "you", as God is addressed elsewhere. Should a pupil use the respectful plural here? |
+| Lalita Sahasranama, closing-33, meaning | ಮೂರು ಲೋಕಗಳೂ ಮೋಹಗೊಳ್ಳುತ್ತವೆ | For "the three worlds are enchanted". The verb often means infatuation. Is it clear that charm, not desire, is meant? |
+| Story naraka, 2 | ಮುರ | The English has Muru; the Kannada uses the form Kannada readers know from the name Murari. Should it follow the English spelling? |
+| Story hunter, 2 | ಜರಾ | The hunter keeps the long final vowel of the Sanskrit. Kannada retellings usually shorten it; which spelling is expected? |
+| Story dwarf, 2 and 4 | ಕುಳ್ಳ ರೂಪ | The everyday word for a short man is used for Vamana, as in the name meanings. Is it respectful enough in a story? |
+| Story kapila, 2 and 3 | ಕಪಿಲ ಋಷಿ ... ಕುಳಿತಿದ್ದನು | Kapila has the singular used for God, since he is a part of Vishnu, while other sages have the respectful plural. Does that sound right? |
+| Story horse, 3 | ವೇದವನ್ನು ಪಠಿಸತೊಡಗಿದನು | The English says only that he began to chant; the Kannada adds the Veda as object, as the title implies. Is the addition acceptable? |
+| Story naraka, 1 and 3 | ಭೂದೇವಿ | The Earth is the goddess Bhudevi here but plainly the Earth in the boar and Kalanemi stories. Should all stories use one word? |
+| Story plough, 1 | ಮದ್ಯ | The plain word for alcoholic liquor is used of Balarama. Is a softer word better for a family story? |
+
+### More doubtful places in the Malayalam
+
+| Place | Words | Doubt |
+|---|---|---|
+| lsn, word tvayā, lsn, word bhavatā | അങ്ങയാൽ; എന്നെക്കൊണ്ട് | "By me" is എന്നെക്കൊണ്ട്, which can be heard as "making me do it", while "by you" is അങ്ങയാൽ. The matching എന്നാൽ also means "but". Which gloss is clearest? |
+| `lsn-dhyana-1`, lsn, word alipūrṇaratnacaṣakam | മദ്യം നിറച്ച രത്നചഷകം | Madyam is the ordinary word for liquor, here in the hands of the Goddess. Same question as Lalita names-74: is മധു or a softer word better? |
+| `lsn-closing-47`, `lsn-closing-83` | മൃഗത്തിനു തുല്യൻ | "Like an animal" translates paśu and is very blunt in Malayalam. The note explains the technical sense, but should the verse itself keep the word ‘പശു’ in quotation marks? |
+| `venkatesha-prapatti-14`, venkatesha-prapatti, word stanau | അമ്മയുടെ മുലകളിലേക്കെന്നപോലെ | The plain word for breasts is exact and natural for an infant, but some may prefer സ്തനങ്ങൾ in a hymn. Is it acceptable? |
+| `jagannathashtakam-5` | എല്ലാ ലോകങ്ങളുടെയും ബന്ധു | English "friend of all the worlds"; bandhu in Malayalam is a relative. Decide together with Suprabhatam 13. |
+| `lsn-closing-28` | വീട്ടുസമ്മാനം | A coined word for a "homely offering". Is it natural, or is ഒരു എളിയ കാഴ്ച better? |
+| Story man-lion, 3; dwarf, 2 and 4 | നരസിംഹം; കുള്ളൻ | The man-lion is named without an honorific, and the dwarf uses the blunt everyday word for a short man. Are both dignified enough for God in a family story? |
+| Story boar, title and 2 | വരാഹം | The stories say varaham, while the simple texts of the hymn say panni (pig). Should both use the same word? |
+| Story notes to fish, churning, promise and others | കഥനം | Used for 'telling' or 'version'. It is a literary word; would പാഠം or കഥാരൂപം be easier for families? |
+| Story four sons, 2 | ചൈത്രമാസത്തിലെ ഒൻപതാം ദിവസം | Follows the English 'ninth day'. A Malayalam reader may expect നവമി, the lunar day, and could take this for a calendar date. |
+| Story bow, 3 | ഇടിമുഴക്കംപോലുള്ള ശബ്ദത്തോടെ | The English has 'a noise like a storm', the Malayalam 'like thunder', which is more natural for a breaking bow. Is that acceptable? |
+| Story face that did not change, 3 | വെൺകുട | The English says only 'royal umbrella'. The Malayalam adds 'white', the traditional royal umbrella. Is that acceptable? |
+| Story a hundred insults, 4 | സ്വന്തം അഭയസ്ഥാനത്തെത്തി | 'Even this enemy came home' was literally 'reached his own house', which is wrong for a dead man, so it now says 'reached his own refuge'. Is there a warmer phrase? |
+| Story hunter's arrow, 1 | സ്വന്തം കുലത്തിലുള്ളവരെല്ലാം പോയ്മറഞ്ഞിരുന്നു | 'His people were gone' is now 'all of his clan had passed away', because the old wording could mean 'the people there had left'. The English is itself vague. |
+| Story notes to Hanuman, hunter's arrow and elephant | നമ്മുടെ പുസ്തകത്തിൽ; ഞങ്ങൾ ചേർത്തതാണ് | 'Our book' uses the 'we' that includes the reader, and 'the link is ours' the 'we' that excludes the reader. Is this mixture right? |
+| Story arranged the Vedas, 3 | വ്യാസന്റെ അച്ഛൻ | The English says only 'his father'. The name Vyasa is used here so that it cannot be read as the father of Narayana. |
+| Story footprint, 1 | ത്രിമൂർത്തികളിൽ | 'The three great gods' is rendered with the familiar word Trimurti. Is that acceptable, although the English does not use the term? |
+
+### More doubtful places in the Tamil
+
+| Place | Words | Doubt |
+|---|---|---|
+| Lalita Sahasranama, dhyana-1, note | அலி | The note quotes the Sanskrit word ali (wine, bee). In everyday Tamil the same letters mean a eunuch. The note says that the word is Sanskrit; is that enough? |
+| Lalita Sahasranama, closing-41 | பாரதி | Bharati, the goddess of speech, is best known in Tamil as the name of the poet Bharatiyar. The meaning now says பாரதி தேவி. Would சரஸ்வதி be clearer in the verse itself? |
+| Lalita Sahasranama, closing-80, meaning | நூற்றுக்கணக்கான கோடி யுகங்கள் | English has "ages" for kalpa. யுகம் is much shorter than a kalpa in strict usage. Is it acceptable as a loose word for a vast time? |
+| Lalita Sahasranama, closing-47, explanation | பசு | The set term pashu (bound soul, beast) is spelled like the everyday word for cow. The explanation glosses it as விலங்கு; would a reader still think of a cow? |
+| Lalita Sahasranama, opening-7 and others, explanation | வரைபடம் | Used for the sacred diagram, as in the names. Its everyday sense is a map. Would யந்திரம் or கோட்டு வடிவம் be better everywhere? |
+| Lalita Sahasranama, closing-31, meaning | ஒரு குதிரை மீதோ யானை மீதோ (ஏறி) ... | The verse breaks off because the next one is missing. Is the unfinished Tamil sentence clear to a reader? |
+| Venkatesha Prapatti, 16, meaning | சேர்த்துவைப்பவர் | For the go-between (ghatika), Lakshmi. In daily speech it is often said of someone who reconciles a couple. Would புருஷகாரம், the Srivaishnava term, be wanted beside it? |
+| Story refuge, 3 and 4 | விரதம் | Kept because the hymn file uses it for Suvrata, but its everyday sense is a religious fast. Would சபதம் or உறுதிமொழி be clearer for Rama's vow? |
+| Story waters, 2 and note | நரர் | The hymn file writes both நரன் and நரர் for Nara, the Self. The stories use the respectful நரர்; should all be made alike? |
+| Story draupadi, note | தர்மதேவர் | The English has only "Dharma". The bare word தர்மம் was heard as "charity" or "the right thing" in this sentence, so it now names the god. Is that reading of the English right? |
+| Story refuge and hanuman | சுக்ரீவன், விபீஷணன்; அனுமன் ... வந்தார் | Hanuman takes the respectful verb while Sugriva, Vibhishana and Lakshmana take the plain one. This is common in Tamil telling, but a reader may want them alike. |
+| Story man-lion, note | வாக்குப் பெற்றிருந்ததாக | The English says "promise". Tamil tellers would say வரம் (boon); the plainer word was kept to stay with the English. |
+| Story plough, 3 | திருமகள் | The English says "the goddess of fortune" here and Lakshmi elsewhere. Tamil follows it; should it be லட்சுமி for one name throughout? |
+| Story bridge, 2 | யோசனை | The proper word for the old measure (English "leagues"), but its everyday sense is "idea". தூரம் beside it should make it clear. |
+| Story churning, note | கழுத்து | The English says "throat". கழுத்து is "neck"; would தொண்டை or கண்டம் be better? |
+| Story draupadi, 2 | கோவிந்தா ... வாழ்பவரே ... காப்பாற்றுங்கள் | Familiar vocatives stand beside a respectful form and verb. This is normal in prayer, but a reader should confirm it. |
+
+### More doubtful places in the Telugu
+
+| Place | Words | Doubt |
+|---|---|---|
+| Madhurashtakam 2, meaning and word valitam | మలుపు | "Turning" is given by the word most often used for a bend in a road or a twist in a story. The note explains it, but the verse alone may puzzle. Would a word for a graceful bend of the body (vompu) be better? |
+| Madhurashtakam 4, meaning | తాగడం మధురం, తినడం మధురం | The daily words for drinking and eating are used of God. They suit the plain English and the note about a mother and child, but devotional prose often says aaraginchadam. Which is warmer? |
+| Jagannathashtakam, refrain | నా కనుల దారిలోకి వచ్చుగాక | A literal "come into the path of my eyes". It is understandable but not an idiom. Would "may he appear before my eyes" be more natural? |
+| Venkatesha Stotram 1, meaning and explanation | విజయవంతుడివై ఉండు | "Be victorious" said to God in the familiar imperative. The usual greeting is vijayii bhava itself or "may victory be yours". Which should stand here? |
+| Venkatesha Stotram 1, meaning; word kamalaakucacuucuka; Lalita dhyana, meaning | స్తనాలు | The plain word for breasts follows the English. Is it respectful enough for the Goddess in a home reader, or should it be vakshasthalam (chest)? |
+| Lalita Sahasranama, dhyana, meaning and word alipuurna | మధువుతో నిండిన రత్నపాత్ర | "Wine" is given by madhuvu, which many readers will take as honey. It is dignified and traditional, but the sense of wine may be lost. |
+| Lalita Sahasranama, opening and closing, word for the Tantras | తంత్ర గ్రంథాలలో | "Tantra books" is clear, but tantra alone often suggests black magic or trickery in everyday Telugu. Is the added word for books enough to prevent that? |
+| Lalita Sahasranama, closing, word satpaatram | దానానికి తగినవారని | "Worthy receiver" is spelled out as "fit for a gift". Would the common words paatrulu or arhulu read better? |
+| Story waters, 2 | నార | The Sanskrit word for the waters is, in everyday Telugu, the word for plant fibre. It stands in quotation marks and is explained; would the form 'naaramulu' be clearer? |
+| Story madhu, 1 and horse, 1 | మధువు | The demon's name is also the everyday word for honey or liquor. The text introduces him as a demon; is 'Madhu' with a masculine ending needed? |
+| Story bow, 2 | విల్లును రామునికి చూపించమని | The English 'show him the bow' can mean Rama or the sage. The Telugu says Rama; is that intended? |
+| Story balarama-birth, 2 | “లాగబడినవాడు” | A stiff passive for 'the one who was drawn away', kept because the Telugu active form would say that he does the pulling. Is there a warmer wording? |
+| Story axe, 4 | కఠినమైన కథ | 'A hard story' may also be heard as 'a story difficult to understand'. Would 'a harsh story' in a stronger word be better? |
+| Story dhruva, 3 | ఏడుగురు ఋషులను | 'Seven sages' is kept as an unnamed seven, while ganga and fish have the Seven Sages by their traditional title. Are they the same group? |
+| Story hundred, title | వంద అవమానాలు | The everyday word for insults may be heard as humiliations suffered. Would 'dooshanalu' (abusive words) suit better? |
+| Story elephant, title | మొరపెట్టుకున్న ఏనుగు | 'Who called' is now 'who cried out for help', because the bare verb sounded like calling a person over. Is the more devotional tone right? |
+| Story vyasa, title and 1 | క్రమపరిచినవాడు | 'Arranged' is now 'put in order', because the earlier verb is heard as 'installed, fitted'. Would 'divided', the usual Telugu account of Vyasa, be preferred? |
+
+## The explanations of the thousand names of Lalitā
+
+The 1,000 explanations, the 148 notes on what is in doubt, and the ten meanings whose English had changed were translated on 2026-12-22 by three workers for each language. One more Claude then read all 1,158 entries of its language and corrected them: Odia 219, Hindi 78, Bengali 98, Gujarati 79, Kannada 65, Malayalam 48, Tamil 154, Telugu 119. No person has read them.
+
+Most corrections make the three parts use one word for the same thing: the commentary, the damaged copy, the three guṇas, the channel and the crown. Others were everyday words heard wrongly, an unclear "he" or "she", and sentences built like English ones. What Bhāskararāya says is credited to him wherever the English does so, and "seems" and "is said to" are kept, because they mark a damaged scan.
+
+About the English: it writes both "Śrīcakra" and "Śrī Cakra", and explains the guṇas in several ways (activity, energy or restlessness for rajas). The translations use one spelling.
+
+### Doubtful explanations in the Odia
+
+| Name | Words | Doubt |
+|---|---|---|
+| 37 | କୁସୁମ ଫୁଲ | Safflower, the dye plant, is kusuma here, but the word also simply means flower. Will a reader know that one special plant is meant? |
+| 41 | ପେଣ୍ଡା | The word for the calves of the leg. Is it natural and polite enough for the limbs of the Goddess, or is ଜଙ୍ଘା better? The short meaning uses the same word. |
+| 41 | ଇନ୍ଦ୍ରଗୋପ ବା ସାଧବବୋହୂ | The everyday Odia name of the red velvet mite was added beside indragopa. Is it the right creature and helpful to the reader? |
+| 139; 208; 266; 763; 789; 961; 984 | ନିର୍ମଳତା, କ୍ରିୟାଶୀଳତା/ଚଞ୍ଚଳତା ଓ ଜଡ଼ତା | The three gunas as clarity, activity or restlessness, and heaviness. Is ଜଡ଼ତା (inertia) clear for heaviness, and is ନିର୍ମଳତା better than ସ୍ୱଚ୍ଛତା for clarity? |
+| 249 | ପ୍ରେତ | In everyday Odia this is a ghost. The text says that a corpse is meant; is that clear and respectful enough for Brahma, Vishnu and the others? |
+| 268; 656; 890 | କଳ୍ପର ଶେଷରେ | The English says the end of an age, which is a cosmic age. କଳ୍ପ is exact, but ଯୁଗ is more familiar; does a home reader understand କଳ୍ପ without a gloss? |
+| 301; 302; 740 | ଲଜ୍ଜା | Meant as modesty that holds one back from wrong. In everyday speech it can also be shame or embarrassment; is the explanation in the text enough? |
+| 336; 994 | ଗୋପାଳକ, ଗୋପାଳ | Words for a cowherd. ଗୋପାଳ is also a name of Krishna and a community; would another word be clearer? |
+| 386 | ଶିଖା | Stands for the crown of the head in the six limbs of worship, but can also be heard as flame or tuft of hair. Is it clear? |
+| 531 | ବୀର୍ଯ୍ୟ | The plain word for semen, given beside ଶୁକ୍ର. Is it suitable for a family reader, or is ଶୁକ୍ର alone enough? |
+| 677 | ବଳି | Explained as an offering placed before her, but in everyday Odia it is first of all animal sacrifice. Should the text say that this is not meant? |
+| 735 | ଶାମୁକା | The shell mistaken for silver is mother-of-pearl. Is ଶାମୁକା right, or should it be ଶୁକ୍ତି or ଝିନୁକ? |
+| 917 | ଫୋପାଡ଼ନ୍ତୁ … ଆପଣଙ୍କ ପାଦ | The poet speaks to the Mother with the formal ଆପଣ. Odia devotional verse often says ତୁମେ or ତୁ to her; which sounds right here? |
+| 959 | ଧର୍ମ ବଢ଼େ | The English says that goodness grows; the Odia keeps the word dharma. Can it be heard as religion only, in the narrow sense? |
+
+### Doubtful explanations in the Hindi
+
+| Name | Words | Doubt |
+|---|---|---|
+| 90 | जानने वाला, जानना और जाना गया | The triad knower, knowing and known is put in plain words. ज्ञाता, ज्ञान, ज्ञेय are the traditional terms, and a reader may find the plain ones clumsy. |
+| 97 | ‘समय’ यहाँ घड़ी वाला समय नहीं | These words are not in the English. They were added because समय is the everyday word for time; similar notes stand at names 125, 139, 140, 146, 205, 233 and 249. |
+| 139 | स्पष्टता, सक्रियता और भारीपन | The three gunas are described but not given their familiar names सत्त्व, रज and तम, which many devotees know better. |
+| 232 | नाचते हैं | Used of Shiva's great dance. नृत्य करते हैं is more dignified and is used for the same dance in name 571. |
+| 257 | वह जीवात्मा भी जो स्थूल शरीर में इस अवस्था को जीती है | जीवात्मा is now feminine everywhere, as in the word meanings already in the app. Some religious writers use it as masculine. |
+| 321 | उन्हीं के लिए तरसते हैं | तरसना can suggest being deprived. लालायित रहते हैं would be calmer. The same verb is used in names 200, 915 and 989. |
+| 330 | उत्तम मदिरा | मदिरा is a plain word for wine, used for ritual wine in several names. Some families may prefer a softer word. |
+| 426 | ‘वह तुम हो’ | The great saying is given only in Hindi. Many readers know it as तत्त्वमसि and may wish to see that too. |
+| 488 | ये बड़े दाँत | English says tusks. दाढ़ें is the traditional word, but in daily use it means molars. |
+| 509 | मेद, यानी चरबी | The body tissue is explained by the plain household word for fat. A reader may find it too blunt here. |
+| 515 | मुखों की संख्या चक्र-दर-चक्र बढ़ती जाती है | The form चक्र-दर-चक्र is modern and a little technical. एक चक्र से दूसरे चक्र तक would be softer. |
+| 664 | सफ़र | An Urdu word is used to explain यात्रा, which every Hindi reader already knows. The gloss could be dropped. |
+| 750 | महान अधीश्वरी | A learned word for ruler. महान स्वामिनी would be simpler and is used in neighbouring names. |
+| 899 | भंडासुर से उनका युद्ध | The demon is called भंडासुर here and in name 988, but भंड elsewhere. The verses in the app also use both. |
+| 950 | चंदन, फूल, धूप, दीप और नैवेद्य | English says scent and food. The Hindi uses the customary names of the five offerings, so scent has become sandalwood. |
+
+### Doubtful explanations in the Bengali
+
+| Name | Words | Doubt |
+|---|---|---|
+| 158; 208; 763; 789; 961; 984 | স্বচ্ছতা, উদ্যম ও ভার | The three gunas are now named as in the finished verse texts: clarity, energy, heaviness. Is bhar (weight) clear for tamas, or would jarata (inertia) be better? |
+| 140 | “কলা” মানে অংশ | kala alone is also "bananas" in everyday Bengali. It is glossed here and at names 611, 728 and 797; is the gloss enough each time? |
+| 97 | “সময়” হল অন্তরে করা পূজা | The technical word samaya is spelled exactly like the everyday word for time. It is explained at once; should the text also say that time is not meant? |
+| 152 | পূজার সুরাকেও “কারণ” বলা হয় | karan is the ordinary word for cause, and also the Tantric word for ritual wine. Is the play on the two senses clear to a home reader? |
+| 249 | “প্রেত” শব্দের অর্থ এখানে শব | pret is a ghost in everyday Bengali. The note says that a corpse is meant; is it respectful enough for Brahma, Vishnu and the others? |
+| 367 | নিজের আত্মার দিকে চায় | chay can be heard as "looks" or as "wants". Is "turns round and looks toward its own Self" understood in name 367? |
+| 427 | “অয়ি” একটি স্নেহের ডাক | ayi is known to most readers only from old songs and poems. Is "a tender call" enough to make its tone felt? |
+| 510 | “মধু” মানে মধুও, আবার সুরাও | The sentence says "madhu means madhu (honey), and also wine", because Bengali has the same word for honey. Does it sound empty? |
+| 531 | “শুক্ল” মানে শুক্র, অর্থাৎ প্রাণের বীজ | The word for semen is given together with "seed of life". Is this plain enough, and acceptable for reading aloud at home? |
+| 677 | নৈবেদ্য, অর্থাৎ “বলি” | bali in everyday Bengali is the killing of an animal in sacrifice, while the English says only "offerings". Is the gloss strong enough to prevent that thought? |
+| 704 | প্রাণীদের জিভে বাস করেন | jibh is the plain word for the tongue. Would rasana or kantha suit Sarasvati better? |
+| 834 | “শৃঙ্খলা” মানে শিকল | shrinkhala in everyday Bengali is discipline or order; for a chain people say shrinkhal. Will "shrinkhala means chain" puzzle a reader? |
+| 894; 895; 982 | “যোনি” মানে উৎস বা গর্ভ | The word is first of all anatomical in everyday Bengali. It is glossed as source or womb each time; is that comfortable for a home reader? |
+| 949 | মাটি, জল, আগুন, বায়ু ও আকাশ | akash (sky) is used for space as an element, as everywhere in these texts. Is it clear here, or should it be glossed once? |
+
+### Doubtful explanations in the Gujarati
+
+| Name | Words | Doubt |
+|---|---|---|
+| 24 | નાનું લાલચટક ટીંડોરું | The bimba fruit is explained by tindoru, the kitchen vegetable, which is right botanically. Does it sound too homely beside the lips of the Goddess? |
+| 136 | તિથિઓનાં દેવીઓ | The Nityas are called tithionan devio, with the respectful neuter plural, but in some entries (388, 468) the feminine plural stands. Which is more natural for several goddesses together? |
+| 139 | નિર્મળતા, ઊર્જા અને ભારેપણું | The three strands of nature follow the wording already in lsn-names-146 (also names 208, 763, 789, 961, 984). Is this clearer to readers than sattva, rajas and tamas, and is the everyday word for energy right for rajas? |
+| 221 | વીર્ય | Virya is explained as energy, but today it is mostly heard as semen; name 531 uses it in that sense for shukla. Is the explanation at name 221 clear and dignified enough? |
+| 249 | પ્રેત શબ્દનો અર્થ અહીં શબ છે | In everyday Gujarati pret is a ghost, so the entry says that a corpse is meant here. Is that enough, also for name 947, where the gods are simply called lifeless? |
+| 291 | ધર્મ, સમૃદ્ધિ, પ્રેમ અને મોક્ષ | Where the four aims are listed, kama is rendered with prem (love), as in lsn-names-69 (names 88, 291, 698, 872). Would kaam or sukhbhog, as at name 760, be the more familiar word for that aim? |
+| 461 | ભમર | Bhamar means eyebrow but also bumblebee (also names 17, 379, 521 to 527, 905, 995). Would bhramar or bhavaan be clearer or more elegant? |
+| 609 | નાના આકાશ | The small space within the heart is rendered with akash, which is mostly heard as sky. Would avakash, used at name 97, be better here and at name 855? |
+| 677 | બલિ, એટલે કે પૂજામાં ધરાતાં અર્પણ | Bali is heard today mostly as animal sacrifice. The entry explains it as offerings in general, as the English does. Is that clear enough? |
+| 823 | ઠંડો વિચાર | The English says that the absolute is no cold idea, but a parent. Does a cold thought work as an image in Gujarati, or would dry or lifeless be better? |
+| 905 | ટપકું | The bindu is called tapkun, a dot, here and at name 593, and bindu elsewhere. Is the plain word respectful enough for the centre of the Shri Chakra? |
+| 943 | વિમાન | Viman is an aeroplane in everyday Gujarati, so the entry says that here it is a chariot of the gods. Is this enough? |
+
+### Doubtful explanations in the Kannada
+
+| Name | Words | Doubt |
+|---|---|---|
+| 29 | ಗಲ್ಲ | Used for the chin, but in some regions the word means the cheek. Would "ಗದ್ದ" be clearer? |
+| 56 | ಶ್ರೀನಗರ, ಶ್ರೀಪುರ | A reader may think of the city in Kashmir. Is the added name "ಶ್ರೀಪುರ" enough to show that this is the city of the Goddess? |
+| 382 | ಮಿಲನ | The word for the rite of union can sound openly sexual. Is it modest enough for a prayer book? |
+| 575 | ಮದ್ಯ, ಕುಡಿದವಳಂತೆ | The Goddess (also under 576) is said to be like one who has drunk wine. The English says so too, but is the plain verb respectful enough here? |
+| 531 | ವೀರ್ಯ | Used for the bodily "seed" over which she presides. A reader may instead understand strength or valour. |
+| 795 | ಹಾಲಾಗಿ ಕರೆಯುವವಳು | "ಕರೆ" means both to milk and to call. Is the sense of milking clear at once? |
+| 84 | ನೆನೆಯುತ್ತಾರೆ | Used here and under about thirty other names when Bhāskararāya recalls a text or story. The verb can also mean to get wet or to be soaked; does it read naturally here? |
+| 139 | ಸ್ಪಷ್ಟತೆ, ಚಲನಶಕ್ತಿ, ಜಡಭಾರ | Plain words, here and under names 208, 763 and 789, for the three guṇas. Would readers prefer to see "ಸತ್ತ್ವ, ರಜಸ್, ತಮಸ್" beside them? |
+
+### Doubtful explanations in the Malayalam
+
+| Name | Words | Doubt |
+|---|---|---|
+| 26 | വെറ്റിലമുറുക്ക് | This is the homely word for chewing betel. Would the more formal word for the betel offering suit the Goddess better? |
+| 103 | കൽപ്പന | It is used for a command, but many readers will first think of imagination. Is the sense of command clear? |
+| 205 | പൂജായന്ത്രം | The plain word for a yantra also means a machine, so this compound is used throughout, also for the Śrīcakra. Does it sound natural? |
+| 320 | കൊതിക്കുന്നവൾ | The Goddess's longing for her beloved is rendered with a word used every day for craving, often for food. Does it sound worthy of her, or would a gentler word for longing be better? |
+| 434 | ചാറ് | Used for sandalwood paste, as in the short meaning. Does it sound natural, or do readers think of gravy or juice? |
+| 531 | ശുക്ലം | The everyday sense is semen, and the entry uses it for one of the body's tissues. Is it acceptable in a text read by a family? |
+| 677 | ബലി | Everyday Malayalam hears this first as the rite for dead ancestors, or as animal sacrifice. Is it clear that a food offering is meant? |
+| 712 | ഈ | The name is a single vowel that also means "this" in Malayalam. Is it plain to a reader that the letter itself is meant? |
+| 722 | ദേവിക്കു ഗുരുവിനോടു പ്രിയമാണ് | Rewritten so that the affection between the Goddess and the teacher runs both ways. Does it sound natural and respectful? |
+
+### Doubtful explanations in the Tamil
+
+| Name | Words | Doubt |
+|---|---|---|
+| 224 | சித்தி | Siddhi is explained as 'powers that yogis gain', but the everyday sense is 'aunt'. The last sentence now says பேறு (attainment). Is that clear? |
+| 916 | ‘தீ’யைத் தருபவள் | Dhī (insight) is spelled like the Tamil word for fire. The entry says it is not fire. Is that note natural, or should the word be left out? |
+| 341-343 | களம், களத்தை அறிபவர் | 'Field' in the Gita sense. களம் is more often a threshing floor or battlefield. Would க்ஷேத்திரம் alone be better known? |
+| 139, 208, 763, 961, 984 | இழைகள்; தெளிவு, செயல்துடிப்பு, மந்தம் | The three gunas are glossed as strands named clarity, activity and heaviness. Should the familiar சத்துவம், ரஜஸ், தமஸ் stand beside them? |
+| 291, 698, 760, 873 | அறம், பொருள், இன்பம், விடுதலை | The Tamil set terms are now used for the four aims in the names, but the explanation of verse 69 still says செழிப்பு and காதல். Should that verse be changed too? |
+| 92 | நற்குடும்பத்துப் பெண் | The simile of the woman of good family kept behind a curtain. Does it sound like praise of seclusion to a modern reader? |
+| 286 | வர்ணங்களும் ஆசிரமங்களும் | ஆசிரமம் is explained as a stage of life but is usually heard as a hermitage. Is the gloss enough? |
+| 382 | கூடல் சடங்கு | For 'a rite of union kept private'. Is கூடல் discreet enough, or would சேர்க்கை or இணைவு be better? |
+| 575 | கிறக்கத்தோடும் தளர்வோடும் | For 'drowsy and slow, as if from sweet wine'. Is கிறக்கம் respectful enough for the Goddess? |
+| 442, 606, 706 | முருகன் | Skanda is always called முருகன், as in the short meanings. Should ஸ்கந்தன் or கந்தன் be mentioned too? |
+| 674, 887, 888 | அந்தணர் | Used everywhere for 'brahmin'. Is this the most neutral word for present-day readers, or should it be பிராமணர்? |
+| 70 | தண்டம் என்னும் கோலை | The staff of Dandanatha. தண்டம் alone can mean a fine or a waste, so 'staff' is added. Would தண்டாயுதம் be more natural? |
+| 431, 158 | மதம், மத | The Sanskrit word for intoxication or pride is the everyday word for religion. Name 158 has 'here'. Is the sense clear in both? |
+| 177 | பாத | The Sanskrit word for the cancelling of a mistake is written like the word for foot. Would leaving out the Sanskrit word be better? |
+| 26, 82, 489, 547, 766, 910 | பாடபேதம் | Now used everywhere for 'another reading', because பாடம் is heard as 'lesson'. Do home readers know it, or is வேறு வாசிப்பு plainer? |
+
+### Doubtful explanations in the Telugu
+
+| Name | Words | Doubt |
+|---|---|---|
+| 90-96, 439, 441, 714, 897 | “కుల” | The Tantric term is, in everyday Telugu, the word for caste. It stands in quotation marks and is explained as family, group or line of worship. Is that enough, or should one note say outright that caste is not meant? |
+| 109 | శివశక్తుల కలయికపై గొప్ప ఆసక్తి గలది / శివునితో ఏకమై ఉండడమే | The new explanation speaks of oneness with Śiva and calls the meeting her festival, while the existing title says great interest in the union. Should the title use the words for devotion and oneness too? |
+| 152, 510, 575, 717 | మద్యం | Ritual wine is given by the plain word for alcoholic drink. It is exact, but may jar in a book of devotion. Would a more literary word such as madhuvu or sura be better, although madhuvu can be heard as honey? |
+| 157, 181 | చిలుకుతుంది | The English says that she churns restless wanting, or death itself, because of the Sanskrit root. In Telugu one churns curds, so the picture may seem odd. Would a word for crushing or subduing be better? |
+| 177 | “బాధ” అంటే పొరపాటు తొలగిపోవడం అని కూడా అర్థం | Bādha as the cancelling of a mistake is a term of logic. In Telugu the word means only pain. The text says that this is one more meaning, but is the example of shell and silver clear? |
+| 3, 21, 75, 242 | భాస్కరరాయలకు వినిపిస్తుంది / చూస్తారు / వింటారు | Bhāskararāya hears or sees a second sense in a name. The three parts keep this picture with different verbs. Is it natural in Telugu prose, or should it always be the plain wording that he also gives this meaning? |
+| 333 | వారుణి, ఆమె తూలడం | Her swaying is given by the verb often used of a drunk person. It matches the existing title, but a verb for gentle swaying (uugadam) may be more respectful in both. |
+| 410 | “పై స్థాయిలో ఉన్నది”, శివునికన్నా ఉన్నతమైనది | Parā is explained as devoted to Śiva and also higher than Śiva. Is the second sense worded respectfully enough for a Śaiva reader? |
+| 420 | “తనను గానం చేసేవారిని కాపాడేది” | Would readers expect the traditional wording, she who protects those who chant (japam), rather than those who sing? |
+| 531 | వీర్యం, “శుక్ల”, శుక్రం | The bodily seed is named by three words: the Sanskrit of the name, the explanation and the existing title. Is one plain word enough, and is it discreet enough for a family book? |
+| 548 | “విమర్శ” | The Tantric term means self-awareness, while the everyday word means criticism. I added “here” before the explanation. Is that enough? |
+| 139, 763, 789, 961, 984 | నిర్మలత్వం, చురుకుదనం, మందకొడితనం | The three guṇas are given by plain words, as in the existing text. Would readers rather see sattvam, rajassu and tamassu beside them? |
+| 674 | దేవతలలో బ్రాహ్మణుడైన శివుని దేవేరి | The new title follows the changed English and replaces the old one, a brahmin’s knowledge. A reader may be surprised that Śiva is called a brahmin. The explanation gives the reason, but is the title clear alone? |
+| 712 | ఒకే అచ్చులో ఒక పూర్తి నామం | The name is the single vowel ī. In Telugu that letter is also the common word for this. Is the name recognised as a sound with a meaning of its own? |
+| 919 | ఒక శరీర ద్రవ్యాన్ని | The note says only that the word can stand for a bodily substance used in some rites, as the English does. Is this discreet and clear enough, or would it puzzle a reader? |
+
+## The Devī Māhātmya and the Vedic texts, in Odia and Hindi
+
+On 2026-12-22 the 588 verses of the Devī Māhātmya and the 470 passages with meanings in the eleven Vedic books were translated from the app's English. A second Claude for each language read them all and corrected 110 in Odia and 71 in Hindi. A few passages were redone after that, when their English was corrected, and nobody has read those a second time: Devī Māhātmya 2.47 and 8.31, Śrī Sūkta 27 (closing verses), Kaṭha 6.17, Kena 1.3 and Gaṇapati Atharvaśīrṣa 17. No person has read any of them.
+
+The weapon śakti is बरछी and ବର୍ଚ୍ଛା, so that it is not heard as power. Bali is चढ़ावा and ନୈବେଦ୍ୟ, not animal sacrifice. The absolute is ब्रह्म and ବ୍ରହ୍ମ, never the name of the creator. In 8.31 the text does not settle before whom Kālī walks, so neither language says.
+
+### Doubtful places in these books in Odia
+
+| Place | Words | Doubt |
+|---|---|---|
+| Devi Mahatmyam 1.60 | ବିନୟ | Used for modesty (Sanskrit hrī), because ଲଜ୍ଜା already stands for lajjā in the same verse. In everyday Odia it means humility. |
+| Devi Mahatmyam 2.17 | ଦୁଇ ସନ୍ଧ୍ୟା | For the two twilights, dawn and dusk. In everyday Odia ସନ୍ଧ୍ୟା is only the evening, so a reader may hear two evenings. |
+| Devi Mahatmyam 3.21 | ମଇଁଷି | Used for the buffalo form of the asura. It is the general word, but many use it for the female; ମହିଷ would also fit his name. |
+| Devi Mahatmyam 5.3 | ଶୁମ୍ଭ ନିଜେ ବସିଲା | The English and Sanskrit change from they to he himself without a name. The Odia now names Śumbha, the elder and the ruler. |
+| Devi Mahatmyam 5.20 | ଧୈର୍ଯ୍ୟ | For patience (kṣānti). The word can also mean steadiness or fortitude, and some readers may expect କ୍ଷମା here. |
+| Devi Mahatmyam 5.21 | ଜନ୍ମ ଓ ପ୍ରକାରଭେଦ | For birth and kind (jāti). The usual word ଜାତି was avoided because it is heard as caste; ପ୍ରକାରଭେଦ is clear but bookish. |
+| Devi Mahatmyam 6.12 | ତଳ ମାଢ଼ି | For the lower jaw. The word can also mean the gum; the earlier ଥୋଡ଼ି means chin. |
+| Devi Mahatmyam 7.16 | ମହାସୁର ଚଣ୍ଡ | The English says only the great asura beside Muṇḍa. The Odia now names Caṇḍa, since 7.19 shows that he is the other fighter. |
+| Devi Mahatmyam 9.23 | ଜଳନ୍ତା ହୁଳା | For a firebrand (maholkā). ଉଲ୍କା was replaced because it is heard as a meteor, but the Sanskrit allows that sense too, and ହୁଳା is homely. |
+| Devi Mahatmyam 11.49 | ଭଅଁର | For bees, so that the name ଭ୍ରାମରୀ is understood. The ordinary word for a honey bee is ମହୁମାଛି. |
+| Devi Mahatmyam 13.8 | ରକ୍ତ ଛିଞ୍ଚା ନୈବେଦ୍ୟ | For offerings (bali) sprinkled with their own blood. ନୈବେଦ୍ୟ usually means food offered to a deity, so the two words may sound odd together. |
+| Purusha Suktam (Rigveda) 1.14 | ସ୍ୱର୍ଗ | "The sky unfolded" from his head is given as "heaven". This is the usual sense of dyauh, but a reader may expect the everyday word for sky. |
+| Sri Suktam 1.6 | ଭିତରର ମାୟାରୁ ଓ ବାହାରୁ ଆସୁଥିବା ଦୁର୍ଭାଗ୍ୟ | The Sanskrit line is hard and is explained in several ways. Does the Odia read clearly as misfortune from delusion within and misfortune from outside? |
+| Sri Rudram, Namakam 1.2 | ବାଣ, ଶର | "Arrow" and "shaft" are given with two words that both mean arrow in Odia, so the verse seems to praise the same thing twice. |
+| Sri Rudram, Namakam 4.4 | ମହାନ, ଛୋଟ | The word for "small" was changed because the earlier one can also mean petty or mean. Is the plain word respectful enough in a homage? |
+| Sri Rudram, Chamakam 1.4 | ଗଣ୍ଠି | The word for "joints" also means a knot, and in speech a swelling of the joints. A reader may prefer a clearer word. |
+| Sri Rudram, Chamakam 4.3 | ସରୁ ସୁଆଁ, ବଣୁଆ ସୁଆଁ, କାଙ୍ଗୁ | Names of three millets. Someone who knows the crops should confirm that these are the local names and that they are not confused. |
+| Ganapati Atharvashirsha 1.2 | ଉଚିତ | "What is right" (rta) is given with a word that means proper or fitting. The Sanskrit is closer to true order. The same word stands in Shanti Mantras 1.3 and 1.5. |
+| Isha Upanishad 1.1 | ତ୍ୟାଗ କରି ତାହାକୁ ଭୋଗ କର | "Enjoy it by letting go" is literal. The word for enjoy can suggest sensual pleasure or suffering a result, so a reader may want a softer verb. |
+| Isha Upanishad 1.9 to 1.11 | ଅଜ୍ଞାନତା, ଜ୍ଞାନ | Avidya and vidya are given as ignorance and knowledge, as in the English. Many explain them as rites and meditation, so "crosses death by ignorance" may puzzle a reader. |
+| Katha Upanishad 1.6 | ଦେଖ | "Look back" uses the familiar form, as if he speaks to himself. If he is speaking to his father, as many explain it, the respectful form is needed. |
+| Katha Upanishad 2.1 | ଶ୍ରେୟ, ପ୍ରିୟ | "The good" and "the pleasant" keep the Sanskrit terms. The second usually means "dear" in Odia, and the first can mean credit, so a short gloss might help. |
+| Shanti Mantras 1.8 | ପବିତ୍ର ବାଣୀ | "Sacred word" for brahma in the peace chant. Many readers will expect ବ୍ରହ୍ମ here; the Odia follows the English. Devi Suktam 1.6 uses the same phrase. |
+| Devi Suktam, Ratri 1.3 | ଉଷାଙ୍କୁ ତାଙ୍କ ସ୍ଥାନରେ ରଖିଲେ | Night put her sister Dawn "in her place". The English and the Odia can both mean Dawn's own place or Night's place; which is meant should be settled. |
+| Devi Suktam, Ratri 1.7 | ଘନ ଅଳଙ୍କାରରେ ସଜ୍ଜିତ | The darkness is "thick with ornament", probably the stars. Does the Odia read as an image of the night sky, or only as jewellery? |
+| Bhagya Suktam 1.1 | ଭଗଦେବ | The god Bhaga is called ଭଗଦେବ in all seven verses, since ଭଗ alone has a coarse everyday sense. Is the longer name natural? |
+| Bhagya Suktam 1.4 | ଅନୁଗ୍ରହ | For the goodwill (sumati) of the gods. ଶୁଭେଚ୍ଛା was replaced because it is heard as a greeting; ଅନୁଗ୍ରହ is closer to grace or favour. |
+| Mantra Pushpam 1.2 | ଆଶ୍ରୟ | For the "resting place" (āyatana) of the waters in verses 1.2 to 1.8. The word also means shelter or refuge; a reader may prefer ଆଧାର or ନିବାସ. |
+
+### Doubtful places in these books in Hindi
+
+| Place | Words | Doubt |
+|---|---|---|
+| Devi Mahatmyam 1.60 | शील | Used for modesty (Sanskrit hrī), because लज्जा already stands for lajjā in the same verse. In everyday Hindi it means good character; a reader may prefer संकोच. |
+| Devi Mahatmyam 1.39 | हे मनुष्यों में बाघ | Literal for "tiger among men", as chosen elsewhere in the app. Hindi readers may find नरश्रेष्ठ more natural as praise of a king. |
+| Devi Mahatmyam 2.42 | पचास नियुत | The number word niyuta is kept as in the English, and few home readers will know it. Its value differs between sources (a hundred thousand or a million). |
+| Devi Mahatmyam 5.3 | शुंभ स्वयं सँभाल बैठा | The English and Sanskrit change from "they" to "he himself" without a name. The Hindi now names Śumbha, the elder and the ruler, so that "he" is clear. |
+| Devi Mahatmyam 5.10 | नैर्ऋति | The name (Nairṛti) is not explained in either language, and is hard to read and to say. A short gloss may help. |
+| Devi Mahatmyam 5.21 | जन्म और प्रकार | For "birth and kind" (jāti). The usual word जाति was avoided because it is heard as caste; प्रकार is clear but a little flat. |
+| Devi Mahatmyam 7.16 | महान असुर चंड ने | The English says only "the great asura" beside Muṇḍa. The Hindi now names Caṇḍa, since 7.19 shows that he is the other fighter. |
+| Devi Mahatmyam 9.23 | बड़ी जलती मशाल | For "a great firebrand" (maholkā). The Sanskrit word can also be a great meteor, for which Hindi would say उल्का. |
+| Devi Mahatmyam 11.22 | अंधकारमयी | For "the dark one" (tāmasī). 1.68 uses तामसी for the same word; that keeps the link to tamas, but in everyday Hindi it can sound like blame. |
+| Śrī Sūkta 1.10 | पशुओं और अन्न की संपदा, शोभा और यश मुझमें निवास करें | The English takes the wealth of cattle and food as an explanation of beauty and glory; the Hindi reads as a list of separate things. A reader may prefer to join them. |
+| Śrī Sūkta, closing 1.33 | सहनशीलता | Used for the name Kṣamā, which can also mean forgiveness or the Earth. The app's chosen word for patience is kept, but Hindi readers may expect क्षमा. |
+| Śrī Rudram, Namakam 1.12 | म्यान | The word means a sword's sheath, as the English says, but the sentence before is about arrows, so it may surprise a reader. |
+| Śrī Rudram, Namakam 4.1 to 4.8 | सभा-रूपी, अश्व-रूपी, रथ-रूपी, कुम्हार-रूपी | The pattern for 'you who are ...' is literary and repeated many times. A reader should say whether 'आप सब, जो कुम्हार हैं' would be more natural. |
+| Śrī Rudram, Chamakam 2.1 | वेग | For 'force' (Sanskrit ama). The Hindi word is mostly heard as speed; बल is plainer, but it already stands for strength elsewhere in the hymn. |
+| Gaṇapati Atharvaśīrṣa 1.2 | उचित | For ṛta, 'what is right'. The word can be heard as merely 'suitable'. The same word is used in the Śānti Mantras, while Chamakam 3.2 keeps ऋत for 'order'. |
+| Kaṭha Upaniṣad, valli 2.18 | यह चेतन | For 'the knowing one'. The word means 'conscious, living'; a reader may prefer ज्ञानमय आत्मा. |
+| Kaṭha Upaniṣad, valli 2.23 and elsewhere | आत्मा ... चुनती है | Self is feminine, as in ordinary Hindi, while the Person and Lord are masculine plural for the same being. Vedānta prose sometimes treats the Self as masculine. |
+| Kaṭha Upaniṣad, valli 2.25 | चटनी | For the sauce poured over food. It is homely and follows the English, but some readers may find it too light for Death. |
+| Śānti Mantras 1.5 | आप दोनों ... थामे रहते हैं | Speech and mind are addressed with the respectful आप, like the Shining one just before. A reader may find तुम दोनों more natural for one's own speech and mind. |
+| Devī Sūkta 1.2 | उमड़ते हुए सोम | For 'the swelling Soma' (āhanas), a rare word that others read as 'pressed out'. The Hindi can suggest a flood or a rush of feeling. |
+| Devī Sūkta 1.6 | संघर्ष जगाती हूँ | For 'stir up contest' (samad). संघर्ष is also heard as hardship or struggle; युद्ध would be stronger than the English. |
+| Rātri Sūkta 1.3 | अपनी बहन उषा को अपना स्थान दे दिया | The English 'put her sister Dawn in her place' can mean Night's place or Dawn's own place. The Hindi says that Night gave up her own place to Dawn. |
+| Rātri Sūkta 1.6 | रात की लहरों की देवी | For ūrmyā, a name of Night linked to waves. The Hindi is literal and may puzzle a home reader. |
+| Rātri Sūkta 1.7 | घने अलंकरण वाला अंधकार | For darkness 'thick with ornament' (the stars are probably meant). Literal and rather bookish. |
+| Rātri Sūkta 1.8 | लाया हूँ | The singer speaks in the masculine form, as in the rest of the app. A woman reciting the hymn may notice it. |
+| Bhagya Sūkta 1.1 to 1.6 | भग देव | देव is added to the name Bhaga, because the bare word भग has a coarse sense in Hindi. In Devī Sūkta 1.2 the same form is used. |
+| Mantra Puṣpam 1.2 to 1.8 | आश्रय | For 'resting place' (āyatana). The word also means shelter or support; आधार or निवास-स्थान are other choices. |
+| Īśa Upaniṣad, verse 3 in both versions | आसुरी | For 'demonic' worlds (asurya). In everyday Hindi आसुरी is mostly said of character; असुरों के लोक would be plainer. |
+
+## The new hymns and the lists of names, in Odia and Hindi
+
+On 2026-12-22 67 hymns and name lists were translated from the app's English: the daily hymns, the hymns to Śiva, the Goddess, Gaṇeśa, Hanumān, Skanda, the planets and the teacher, and eleven lists of names, about 12,000 different entries in each language. A second Claude for each part read them all and corrected 224 in Odia and 169 in Hindi. Typical faults: words with another everyday meaning, unclear pronouns, glosses that only repeated the Sanskrit, and sentences built like English ones. After that, 57 entries were redone because their English was corrected, and nobody has read those a second time.
+
+The same day 29 hymns to Viṣṇu, Kṛṣṇa and Rāma followed, about 3,900 entries in each language, and the Nārāyaṇa, Durgā and Medhā Sūktas. The second reading corrected 71 in Odia and 48 in Hindi. No person has read any of these texts.
+
+The Odia word for verse is now written ଶ୍ଳୋକ everywhere, as in the app's menus.
+
+### Odia
+
+| Where | Words | Doubt |
+|---|---|---|
+| Shiva Sahasranama 148 | ଯାହାଙ୍କଠାରେ ଧୂଳି ନାହିଁ | Without dust is translated literally. A reader may not feel that dust here means impurity or passion. |
+| Shiva Tandava 9 | ସେ ଭବକୁ ଛେଦନ କରନ୍ତି | Bhava here is becoming, repeated birth, but the same word is a name of Shiva. The word gloss explains it and the verse does not. |
+| Shiva Tandava 4 | ତରଳ କେଶର | Used for liquid saffron. The word can also mean a mane or the stamens of a flower, and the note speaks of red powder; perhaps kunkuma is clearer. |
+| Shiva Sahasranama 142 | ଏକ ମିନିଟ | The old measure kala is given as the modern minute, as in the English. A reader may prefer the Sanskrit name of the measure. The same in Surya 108 Names 5. |
+| Subrahmanya 108 Names 1 | ଛଅ କୃତ୍ତିକା, ଯେଉଁମାନେ କୃତ୍ତିକା ନକ୍ଷତ୍ରପୁଞ୍ଜ | The Pleiades have the same name in Odia as the six mothers, so the explanation sounds repetitive. |
+| Lalita Trishati 23 | ମଦିରାରେ ଅଳସ | Used for "languid with wine". In everyday Odia the word for "languid" mostly means "lazy"; poets use it for soft, heavy eyes. Is it understood in the good sense here? |
+| Lalita Trishati 7 | ଅଳେଇଚ | Used for "cardamom" in place of the Sanskrit word. Is this the most usual spelling? |
+| Lalita Trishati 37 | ଅଭିଳାଷିଣୀ | Used for "the longing one". Does it sound respectful for the Goddess? |
+| Uma Maheshvara 11 and Vedasara Shiva Stava 2 | ନେତ୍ର ବିଷମ | Used for "uneven eyes", that is, three in number. In everyday Odia the word also means "severe, dreadful"; a phrase such as "odd in number" may be clearer. Another hymn uses the same word. |
+| Vishvanathashtakam 7 | ଗଭୀର ସମାଧିରେ | Used for "deep stillness". The word is right for meditation but also means a grave or tomb; is it clear here? |
+| Shiva Raksha 10 | ଗ୍ରହ | Used for "seizing spirits". The everyday sense is "planet"; the added words "that seize" are meant to prevent this. Are they enough? |
+| Annapurna Stotram 7 | ନୀଳ ପରି ଗାଢ଼ | Used for "dark as indigo". The word for indigo is also the plain word for blue, so it may be heard as "dark like blue". |
+| Shiva Sahasranama 66 | କାହଳ ବାଦ୍ୟ | The English here calls the kāhala a drum, but in Shiva Manasa Puja 3 it calls it a horn. In Odia the similar word କାହାଳୀ is a horn. The translation says only "instrument". |
+| Shiva Sahasranama 42 | କାମନା | The name kāma is given as "desire", as in the English. A reader may expect the god Kāma instead, whom Śiva burned. |
+| Shiva Sahasranama 113 | ପ୍ରାଣୀମାନଙ୍କର ଘର | The Sanskrit bhūta can mean living beings or spirits. The names say "living beings" and only the note mentions spirits. |
+| Shiva Aparadha Kshamapana 6 | ଗୁଡ଼ | The English says "sugar", the Sanskrit says guḍa, which is jaggery. The translation follows the Sanskrit, also in the note on the five nectars, where many readers expect sugar. |
+| Shiva Mahimna 9 | ଢୀଠ | Used for "bold" of talkativeness. It is close to the Sanskrit, but a reader should say whether the word and its spelling are familiar in Odia. |
+| Lingashtakam 9 | ପାଠ କରନ୍ତି | The person who recites has the respectful verb here and the plain one (ପାଠ କରେ) in the closing verse of the Shiva Panchakshara, though the Sanskrit lines are the same. One form may be better for all. |
+| Soundarya Lahari 87 | “ସମୟ” ମାର୍ଗ | Samaya, the name of an inner way of worship, is the same word as the everyday Odia "time". It stands in quotation marks; is that enough? |
+| Soundarya Lahari 90 and Ardhanarishvara 5 | ସ୍ୱର୍ଗର ମନ୍ଦାର | ମନ୍ଦାର is the everyday Odia name of the hibiscus, so "of heaven" was added for the heavenly mandāra flower, as the app does in the Vishnu Sahasranama. Is it clear? |
+| Soundarya Lahari 58 | ତୀର ଯୋଖାଯାଇଥିବାର | Used for an arrow set on the bow. The verb is also used for measuring or weighing; is it clear here? |
+| Soundarya Lahari 69 | ସ୍ୱରକ୍ରମ | Used for the three grāmas, the scales of old music. A reader who knows music may prefer ଗ୍ରାମ, which in everyday Odia means village. |
+| Soundarya Lahari 80 | କାଞ୍ଚୁଲା | Used for the bodice. Is it understood today, and as respectful as the rest of the verse? |
+| Dakshinamurti 8 | ଫଳ ଓ ତାହାର କାରଣ | Changed from କାର୍ଯ୍ୟ ଓ କାରଣ, because କାର୍ଯ୍ୟ is everyday "work". The older pair is the usual term in philosophy; which is better here? |
+| Daridrya Dahana 5 | ତମରେ ଗଢ଼ା | "Made of darkness" uses the name of the quality tamas, which only the explanation makes clear. Would ଅନ୍ଧକାରରେ ଗଢ଼ା read better in the verse? |
+| Bilvashtakam 3 | ଭୟଙ୍କର ପାପ | The Sanskrit has aghora, which by itself means "not terrible" and is also a name of Śiva. The English and the Odia take it as "terrible"; is that how the line is understood? |
+| Devi Kavacham 1 | ସାଞ୍ଜୁ | Used for "armour". Is this older word still known to home readers, or would the word kavacha itself with a short explanation be clearer? |
+| Devi Kavacham 47 | ପୂରା ଶହେ ବର୍ଷ | The meaning says "a full hundred years", as the English does, but the word gloss for sāgram says "and more". The Sanskrit is "a hundred years and more", so the English meaning may need a change. |
+| Ganga Stotram 5 | ଧନ୍ୟା | Used for English "rich" (dhanyā). In Odia it means "blessed, praiseworthy", which suits the Sanskrit better than wealth; confirm that this is wanted. Same in verse 12. |
+| Mahishasura Mardini 8 | ଚିତ୍କାର କରୁଥିବା ବାଳକମାନଙ୍କ ସ୍ୱରରେ | "Shouting boys" is translated literally, but boys on a battlefield may puzzle a reader. The Sanskrit word baṭuka is itself unclear here. |
+| Mahishasura Mardini 18 | ସେବା କରେ | The person who recites or serves has the plain verb form in the hymns from Mahishasura Mardini on, but the respectful form in Devi Kavacham, Ganga Stotram and Kanakadhara. One form for all the hymns may be better. |
+| Ganesha Bhujangam 7 | ଅନ୍ୟ କୂଳ | "The far shore" as a name of the highest is given literally as "the other bank". Alone it may not suggest the goal beyond this world. |
+| Guru Ashtakam 1 | ତା’ପରେ କ’ଣ? | The refrain "What then?" is translated as "what after that?". It fits the explanation, but a phrase meaning "so what, what is the use?" may be more natural in Odia. |
+| Guru Stotram 5 | “ଅଟ” | The formal verb "are" is used to explain asi in "you are That". Everyday Odia leaves the verb out, so a reader may want the Sanskrit word asi beside it. |
+| Navagraha Pidahara Stotram 4 and 8 | ଶକୁନ-ସଙ୍କେତ | Used for "omen". It joins two words and may sound made up; the simple word for omen may be enough. |
+| Shani Stotram 3, explanation | ଏକା ପାଗର ଭାଗୀଦାର | "All living beings share the same weather" is translated word for word. An Odia reader may take it as real weather and miss the meaning "the same hard times". |
+| Subrahmanya Bhujangam 1, explanation | ଯାହାଙ୍କୁ ସିଂହ ସମ୍ମାନ କରେ | The verse says "the five-faced one" honours him, and that word also means lion. Neither the English nor the Odia explains the wordplay, so the lion comes as a surprise. |
+| Subrahmanya Bhujangam 27, word antyajānām | ଶେଷରେ ରଖାଯାଇଥିବା ଜାତିରେ ଜନ୍ମିତ ଲୋକଙ୍କୁ | A careful phrase for "born into the castes placed last". Is it clear, and is it respectful enough? |
+| Durga 108 names, 1 and Lakshmi 108 names, 8 | ସତ୍ୟମୟୀ | Used for satī, "the true one". The usual Odia sense of satī is a faithful wife, and readers may expect that word. |
+| Hanuman 108 names, 2 | ଗୁଣିଗାରେଡ଼ି | A homely word for the spells of enemies. It is clear, but may sound too colloquial in a list of holy names. |
+| Lakshmi 108 names, 3 and closing verses | କ୍ଷୀର ସାଗର | Written as two words here, but as one word in the Navagraha Stotram. Choose one spelling for the ocean of milk. |
+| Hari Stotram 8 | ଆସକ୍ତି ଓ ଦ୍ୱେଷର ଅତୀତ | Used for "beyond like and dislike". The Sanskrit pair rāga and dveṣa was changed because ରାଗ is everyday Odia for anger; is ଆସକ୍ତି the best word here? |
+| Gajendra Moksha 14 | ଅସତ୍ୟ ସେହିପରି ଆପଣଙ୍କ ସୂଚନା ଦିଏ | "The unreal" is given as ଅସତ୍ୟ, which in everyday Odia is first of all a lie. ଅସତ୍ or ମିଥ୍ୟା ଜଗତ may be clearer. |
+| Gajendra Moksha 11 and 16 | କର୍ମରୁ ମୁକ୍ତି | The same Sanskrit word naiṣkarmya is "action without attachment" in verse 11 and "freedom from action" in verse 16, as in the English. A reader may want one sense for both. |
+| Gopi Gita 19 | ଆମେ ରଖିବୁ | The Sanskrit is a careful "we would place" or "we place". The Odia future may sound like a plan; is it natural here? |
+| Krishnashtakam 7 | କେଶର | Used for the red kuṅkuma on the breasts. In Odia କେଶର can also be a mane or the stamens of a flower; କୁଙ୍କୁମ may be clearer. |
+| Durga Suktam 8 and Narayana Suktam 14 | ଆମେ ଜାଣୁ | The English is a wish, "may we know". The Odia form can also be heard as "we know". The Sri Suktam in the app has the same wording, so all would change together to ଜାଣିପାରୁ. |
+| Narayana Suktam 3 | ଅଚ୍ୟୁତ | Used for "unfailing". Most readers will hear only the name of Vishnu, not the meaning "one who never falls". |
+| Govinda Damodara 6 | ଖନେଇ ଯାଉଥିବା କଣ୍ଠ | Used for the stumbling voices of the caged mynas. Is it natural for birds that are learning to speak? |
+| Rama Bhujangam 24 and Ranganathashtakam 4 | ସ୍ୱର୍ଗର ମନ୍ଦାର | ମନ୍ଦାର is the everyday Odia name of the hibiscus, so "of heaven" was added for the heavenly mandāra. Is the addition clear and wanted? |
+| Lakshmi Nrisimha Karavalambam 10 | ହତଚେତନ | Used for "dazed" with sinking in the ocean of rebirth. The word can also mean fully unconscious; is it too strong for someone who is praying? |
+| Lakshmi Nrisimha Pancharatnam 1 | ମୂଳ ରୂପ | Used for "the thing reflected", the face as against its image in the mirror. Is it understood without the explanation? |
+| Narayana Kavacham 5 and 7 | ସ୍ଥାପନ କରନ୍ତୁ | Used for nyāsa, the placing of syllables on the body. A reader who knows the rite may expect the word ନ୍ୟାସ. |
+| Narayana Kavacham 22 | ସନ୍ଧିରେ | Used for the meeting of day and night. The word also means joint, treaty and the joints of the body in verse 9; is it clear here? |
+| Rama Bhujangam 18 | ଗଣ୍ୟ | Used for "that person counts". It is the Sanskrit word itself; does it sound natural alone, or would "worthy of being counted" be better? |
+| Ramashtakam of Vyasa 3 | ସମଭାବାପନ୍ନ | Used for "even" (samam), the same toward all. It may be bookish for a home reader. |
+| Shikshashtakam 8 | ଛଳିଆ | Used for "rogue" (lampaṭa), said of Kṛṣṇa in love. It means a trickster; is the tone affectionate enough? |
+
+### Hindi
+
+| Where | Words | Doubt |
+|---|---|---|
+| Bhaja Govindam 13 | हे चंचल मन वाले / हे बावले | The same Sanskrit word vatula is "restless one" in the verse and "crazed one" in the word list. The Hindi follows the English both times; one sense could be chosen. |
+| Shiva Tandava 4 | सघन दिखते हैं | For "dense" (medura) with the elephant hide. The Hindi is literal and a reader may find it odd to say of a person; a word for dark or thickly covered might read better. |
+| Shiva Sahasranama 135 | अनेक आत्माओं वाले | For "of many selves" (naikatma). A reader may hear "having many souls"; "of many forms" would be easier, but another name in the verse already says that. |
+| Aditya Hridayam 10 | उनका बीज सोना है | For "his seed is gold". It is literal, and the point, that he is the golden source, may not be clear to a home reader. |
+| Annapurna Stotram 6 | कश्मीर और त्रिपुरा की अधीश्वरी | Beside Kashmir, a reader will take त्रिपुरा for the Indian state. The name may instead mean the goddess Tripurā or the three cities; the English leaves this open. |
+| Lalita Trishati, names 41 | पिंजरे की तोती | तोती, the female parrot, keeps the feminine of the Sanskrit but is rare in everyday Hindi. The usual word is तोता, or मादा तोता. |
+| Lalita Trishati, names 37 | लालसा वाली | For "the longing one" (lampaṭā). लालसा often sounds like greed or craving, so a gentler word for longing may suit the Goddess better. |
+| Shiva Raksha 10 | ग्रह, जो लोगों को पकड़ लेते हैं | ग्रह usually means planet. The added clause explains the seizing spirits, but some readers may still think of planets. |
+| Lalita Trishati, closing 36 | दाल और पुए | The English has "soups and cakes". दाल and पुए suit the Sanskrit sūpa and apūpa and an Indian meal, but are more exact than the English. |
+| Shiva Sahasranama 35, 11 and 96 | आत्म-स्वरूप | The name mahātmā, "the great self", is given as "of the great self-nature", because the plain महात्मा means a saintly person in everyday Hindi. It is a little technical; "महान आत्मा" may be plainer. |
+| Shiva Sahasranama 46 | जिनका चिह्न ऊपर की ओर खड़ा है | Uses "sign", as the English does, for ūrdhvaliṅga. The reader may not see that the liṅga is meant; the word लिंग could be used instead. |
+| Shiva Sahasranama 50 | परम गति | The name gati, "the goal", is given with the usual religious phrase "the highest goal". "लक्ष्य" would be plainer and adds no "highest". |
+| Shiva Sahasranama 66 | काहल ढोल | Follows the English "kāhala drum", but the kāhala in Shiva Manasa Puja 3 is translated as a horn (नरसिंघा). One instrument should be chosen if the same one is meant. |
+| Shiva Sahasranama 98 | ऊँचे; निचले | "The higher; the lower" for para and apara. निचले can sound disrespectful for a god; the Sanskrit pair पर and अपर with a gloss may be better. |
+| Shiva Mahimna 20 | ज़ामिन | Used for "the one who vouches". It is an exact but Urdu legal word (surety); some devotional readers may prefer a more Sanskritic phrase such as "भरोसा दिलाने वाला". |
+| Shiva Mahimna 38 | किन्नर | Correct for the heavenly musicians, but in today's Hindi the word also means transgender people. The explanation gives the old sense; the meaning and the word gloss do not. |
+| Shiva Aparadha 9 | दिगंबर | Used for "naked" (nagna). It is the respectful word for Śiva, but it also names a Jain order; the gloss adds "without clothes", the verse meaning does not. |
+| Soundarya Lahari 33 | योनि | The English "womb" here is a code word for a hidden syllable. In everyday Hindi this word is mainly the female organ; it is the traditional term, but a reader may prefer another. |
+| Soundarya Lahari 30 and 33 | हे नित्या | "Eternal one" keeps the Sanskrit name. A home reader may take it as an ordinary girl's name; "हे सनातन देवी" would be plainer. |
+| Soundarya Lahari 34 | आश्रित, आश्रय | Used for "the one who depends" and "the one depended on". Correct, but the two words look alike and may be hard to tell apart when heard. |
+| Soundarya Lahari 52 | बरौनियाँ | I changed "पलकें" to this exact word for eyelashes. Many Hindi speakers say "पलकें" for lashes too and may find that softer. |
+| Ardhanarishvara 1 and Daridrya Dahana 1 | गोरा, गोरे | Camphor-white Śiva is described with the everyday word for a fair complexion. "श्वेत" or "उज्ज्वल" may sound more reverent. |
+| Chandrashekhara 1 to 10 | चंद्रमुकुटधारी | A clear but unusual compound for "moon-crowned one". The familiar name "चंद्रशेखर" may be better in the repeated line. |
+| Jyotirlinga list 2 and Jyotirlinga hymn 10 | भीमशंकर | This follows the Sanskrit verse. The temple in Maharashtra is normally written "भीमाशंकर" in Hindi, so readers may think it a misspelling. |
+| Devi Kavacham 38 | अच्छाई, ऊर्जा और भारीपन | Goodness, energy and heaviness stand for sattva, rajas and tamas. In Hindi the plain words sound odd in a prayer; सत्त्व, रज और तम may be better, as the explanation has them. |
+| Kanakadhara 9 | दया की पवन | पवन is used here as a feminine noun. Dictionaries make it masculine, though feminine use is common in speech. दया का पवन or दया की हवा are the other choices. |
+| Devi Kshamapana 2 | माता कभी बुरी नहीं होती | The famous line keeps kuputra and kumata side by side. Hindi readers may prefer the well known words कुपुत्र and कुमाता to बुरा पुत्र and बुरी माता. |
+| Ganga Stotram 11 | चांडाल | This is the traditional word for the Sanskrit shvapaca, but it is a caste name and is also used as an insult. A softer wording may be wanted. |
+| Ganesha Ashtakam 4 | किन्नर | In Hindi today this word mostly means transgender people. The word list explains the heavenly musicians, but the verse meaning does not. |
+| Mahishasura Mardini 8 | चिल्लाते बालकों से गुँजा दिया | The Sanskrit word batuka is obscure here, and the shouting boys on the battlefield puzzle a reader. The Hindi follows the English. |
+| Guru Stotram 1 and 4 | वह पद दिखाया | पद can mean place, word, foot or rank. It fits the Sanskrit tat-padam, but a reader may take it as rank or foot; स्थान would be narrower. |
+| Hanuman 108 names 1 | मज़बूत ठोड़ी वाले | The English says "of the strong jaw". The Hindi word means chin, which is the usual Hindi explanation of the name; जबड़ा would be the literal jaw. Which is better? |
+| Subrahmanya Ashtakam 1 to 8 | हे वल्ली सहित नाथ | This refrain keeps the Sanskrit word order for "lord who is with Vallī". It is understandable but bookish; would हे वल्ली के नाथ sound more natural? |
+| Ganesha 108 names 1 and 2, Shiva 108 names 12 | अविनाशी | The English for avyaya is "unchanging"; the Hindi word means "imperishable". It is a usual rendering, but अपरिवर्तनीय would be closer to the English. |
+| Navagraha Pidahara 4 and 8 | संकेत और अचरज; शकुन | The same Sanskrit word, utpāta, is "a sign and wonder" for Mercury and "an omen" for Rāhu, as in the English. In everyday Hindi शकुन often means a good omen, while the Sanskrit is an alarming one; would अपशकुन be too strong? |
+| Subrahmanya Bhujangam 12 | काल का डंडा | Changed from मृत्यु का दंड, which reads as "death penalty". डंडा is plain and perhaps homely; the learned word is कालदंड. |
+| Saraswati 108 names 17 | नीले पैरों वाली | Changed from जंघाओं, which means thighs in Hindi, while the Sanskrit is the lower leg and the English says legs. पैर can also be heard as feet. |
+| Shiva 108 names 3 | साँवले कंठ वाले | "Dark-throated" uses the word for a dusky complexion. A reader may expect नीले कंठ वाले, but blue is not in the English here. |
+| Damodarashtakam 3 | आप अपने गाँव को ... डुबो देते हैं | The English begins with "he" and ends with "I bow to you". The Hindi now says "you" throughout, so that both are clearly the same person. Is that right here? |
+| Govinda Damodara 47 | शंख मुनि के साथ | The verse says only "with Shankha". Read alone, the Hindi word means a conch, so "muni" was added to show that this is a person, the priest of King Hamsadhvaja in the story. Is that how the story is known? |
+| Govindashtakam 5 | चिंतन जान लेता है कि वे भले हैं | For cintitasadbhavam the English has "thought finds that he is good". The Sanskrit sadbhava can also mean "true being", which may suit the verse better than the plain Hindi word for a good person. |
+| Haristotram 8 | गुण प्रकृति के तीन सूत्र हैं | The three qualities of nature are called three threads here, but simply three gunas in the Gajendra Moksha. Will readers understand "threads"? |
+| Narayana Kavacham 18 | यज्ञ मुझे लोगों की कही बातों से बचाएँ | Yajña is here the name of a descent of Viṣṇu, but यज्ञ alone will be read as "the sacrifice". A word such as भगवान यज्ञ might make it clear. |
+| Narayana Kavacham 5 and 6 | हृदय और छाती पर, | The sentence runs on into the next verse, as in the English. A reader who opens verse 5 alone may find it unfinished. |
+| Lakshmi Nrisimha Karavalambam 8 | काम उसका फूल है | For "love" (anaṅga). काम is exact beside कर्म and इंद्रियाँ, but in everyday Hindi it also means "work". |
+| Nama Ramayanam, Yuddha 2 | अहिरावण और महिरावण से निपटने वाले | निपटने वाले, "who dealt with", is a rather everyday phrase in a praise; the English is just as vague and does not say that Rāma killed them. |
+| Shikshashtakam 8 | वे छलिया जैसा चाहें, वैसा करें | छलिया is warm and usual for Kṛṣṇa, but softer than the Sanskrit lampaṭa, "libertine". Is the softer word right here? |

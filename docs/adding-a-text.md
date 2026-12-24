@@ -4,12 +4,12 @@ You write one plain text file. The app needs no code change.
 
 ## Steps
 
-1. [Start a new file from the template](https://github.com/pikulsomesh/shloka-path/new/main?filename=texts/new-text.txt&value=title%3A%20Name%20of%20the%20text%0Asource%3A%20Where%20you%20took%20it%20from%2C%20such%20as%20a%20book%2C%20its%20edition%20and%20page%0Alicence%3A%20Public%20domain%0A%0A%23%20Title%20of%20the%20first%20part%0A%0A%2F%2F%20A%20heading%2C%20or%20any%20Sanskrit%20line%20that%20is%20not%20verse%2C%20starts%20with%20an%20arrow.%0A%3E%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%83%0A%0A%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%B0%E0%A4%A7%E0%A4%B0%E0%A4%82%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%82%20%E0%A4%B6%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%82%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%8D%20%E0%A5%A4%0A%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%B5%E0%A4%A6%E0%A4%A8%E0%A4%82%20%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A5%87%E0%A4%A4%E0%A5%8D%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%98%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%AF%E0%A5%87%20%E0%A5%A5%20%E0%A5%A7%20%E0%A5%A5%0Ameaning%3A%20What%20the%20verse%20means%2C%20on%20one%20line.%20You%20can%20leave%20this%20out.%0A). GitHub opens it with an example filled in.
+1. [Start a new file from the template](https://github.com/pikulsomesh/shloka-path/new/main?filename=texts/new-text.txt&value=title%3A%20Name%20of%20the%20text%0Asource%3A%20Where%20you%20took%20it%20from%2C%20such%20as%20a%20book%2C%20its%20edition%20and%20page%0Alicence%3A%20Public%20domain%0Alanguage%3A%20sa%0A%0A%23%20Title%20of%20the%20first%20part%0A%0A%2F%2F%20A%20heading%2C%20or%20any%20Sanskrit%20line%20that%20is%20not%20verse%2C%20starts%20with%20an%20arrow.%0A%3E%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%83%0A%0A%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%B0%E0%A4%A7%E0%A4%B0%E0%A4%82%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%82%20%E0%A4%B6%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%82%20%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%8D%20%E0%A5%A4%0A%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%B5%E0%A4%A6%E0%A4%A8%E0%A4%82%20%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A5%87%E0%A4%A4%E0%A5%8D%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%98%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%AF%E0%A5%87%20%E0%A5%A5%20%E0%A5%A7%20%E0%A5%A5%0Ameaning%3A%20What%20the%20verse%20means%2C%20on%20one%20line.%20You%20can%20leave%20this%20out.%0A). GitHub opens it with an example filled in.
 2. Rename the file, such as `narayana-kavacha.txt`. Use small letters, digits and hyphens. The name becomes part of every verse's address, so it cannot change later.
 3. Replace the example with your text, then press **Commit changes** and choose **Create a new branch and start a pull request**.
 4. Wait about a minute. A job drafts the text and leaves a comment on the pull request that says what to check.
 5. If the comment lists something under "Must be fixed", edit your file in the same pull request. The job then drafts it again.
-6. When `check` is green, merge. The text goes live, marked "Unreviewed".
+6. When `check` is green, merge. The text goes live.
 
 Only people who can write to this repository can start the job. Anyone else can suggest a text in an issue.
 
@@ -19,15 +19,19 @@ The source must allow it. Old and traditional verses are free to use, but a mode
 
 ## The file
 
-The top has three lines that must be there, then an empty line.
+The top has four lines that must be there, then an empty line.
 
 | Line | Meaning |
 |---|---|
 | `title:` | Name shown in the app |
 | `source:` | Where the text came from |
 | `licence:` | Such as `Public domain` or `CC BY-SA 4.0` |
+| `language:` | `sa` for Sanskrit, `or` for Odia or `awa` for Awadhi. The app names every language but Sanskrit beside the title |
 | `script:` | Optional: `devanagari`, `iast`, `itrans` or `hk` (Harvard-Kyoto). Without it, the job works it out |
 | `order:` | Optional: place in the list of texts. Without it, the text goes last |
+| `kind:` | Optional: its shelf in the list of texts, one of `names`, `scripture`, `venkatesha`, `hymns` or `prayers`. Without it, `hymns` |
+
+In the Library, a book also has a deity, a finer kind such as Suktams, and one line on what it is. Add them for `text/<id>` (or `book/<id>` for a long book) in `content/library.json`. The names to use are in `app/library/filing.ts`. Until then the book stands under its kind alone.
 
 After that:
 
@@ -40,7 +44,7 @@ After that:
 | `> line` | Prose, such as a heading or closing line. It is not checked for metre |
 | `अर्जुन उवाच` | A speaker, on its own line above the verse |
 | `meaning: ...` | Under a verse: what it means, on one line |
-| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre |
+| `metre: vasantatilaka` | Under a verse: the metre, if the job gets it wrong. The names are in [metre.ts](../app/lib/metre.ts). Use `prose` for no metre, and `names` for a list with one name on each line |
 | `metre note: ...` | Under a verse: why a line really has too many or too few syllables |
 | `// ...` | A note to yourself, which the job skips |
 
@@ -53,6 +57,21 @@ A hyphen inside a word is kept as an "easy to say" break. The job adds breaks on
 - It drafts the "easy to say" breaks from syllables and from words in the texts already here.
 - It works out how each word looked before it met the next one, such as `namaḥ` from `namo`.
 - **It does not divide compounds by meaning.** Those words are marked uncertain until someone divides them. A division copied from another text is marked "likely", never "sure".
+
+## Dividing the words by meaning
+
+This step needs someone who knows Sanskrit, or Claude, and can wait until after the text is live. For a few words, edit `parts`, `confidence` and `note` in `content/texts/<name>/`.
+
+For a whole chapter, write a short draft instead and let [draft-passage.ts](../tools/draft-passage.ts) build the file. The draft lists each line, then its words with their parts and a short meaning. The format is explained at the top of that tool, and [padma-purana-6-40.txt](../content/drafts/padma-purana-6-40.txt) is a full example. It refuses a division that does not join back into the printed line. The file it makes replaces the drafted one, so keep the same verse ids.
+
+## Keeping the app quick to open
+
+Nothing has to be set. Only the Viṣṇu Sahasranāma comes with the app. Of every other text it starts with an outline, made by `tools/outlines.ts`: which verses there are, their metre and how many lines each has. The words and meanings are fetched when they are first needed, and saved on the device after the first visit. [chapters.ts](../app/lib/chapters.ts) explains how.
+
+- A page is drawn once the text that its address names is here. If a page always needs other texts, name them in `needs` in its `plugin.ts`.
+- Code that reads `line.printed`, `line.words` or `verse.meaning` while a page is drawn starts the fetching, and is drawn again by itself when they arrive. Code that reads them once, such as for making a file, first waits for `fetchVerses(ids)` or `fetchAll()`.
+- Do not read words when a file is first loaded, outside a function. That would fetch every text before the first page is drawn.
+- Name a part `<nn>-chapter.json` when a text is so long that its chapters should be fetched one at a time.
 
 ## Correcting a text
 

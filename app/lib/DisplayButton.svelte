@@ -1,12 +1,19 @@
 <script lang="ts">
+  import type { Snippet } from 'svelte'
   import DisplayOptions from './DisplayOptions.svelte'
+  import { gear } from './icons'
 
-  /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
-  let { sanskrit = true }: { sanskrit?: boolean } = $props()
-
-  /** The "Aa" button. Its choices open over the page, below the nearest positioned block. */
+  /** The gear on a reading page. The same choices as in Settings open over the page, below the nearest positioned block. */
+  interface Props {
+    /** Choices of this page alone, before the others. */
+    page?: Snippet
+    /** Off for a book in another language, where the choices about Sanskrit spelling change nothing. */
+    sanskrit?: boolean
+  }
+  let { page, sanskrit = true }: Props = $props()
   let open = $state(false)
   let button: HTMLButtonElement
+  let panel: HTMLElement
   const id = $props.id()
 
   function onkeydown(event: KeyboardEvent) {
@@ -15,17 +22,26 @@
     open = false
     button.focus()
   }
+
+  /** A tap anywhere else closes it. */
+  function onpointerdown({ target }: PointerEvent) {
+    if (open && target instanceof Node && !panel.contains(target) && !button.contains(target)) open = false
+  }
 </script>
 
-<svelte:window {onkeydown} />
+<svelte:window {onkeydown} {onpointerdown} />
 
-<button bind:this={button} type="button" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
-  <span aria-hidden="true">Aa</span><span class="hidden">Display</span>
+<button bind:this={button} type="button" aria-label="Reading settings" title="Reading settings" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d={gear} /></svg>
 </button>
-<div {id} class="card" hidden={!open}><DisplayOptions {sanskrit} /></div>
+<div {id} bind:this={panel} class="card panel" hidden={!open}><DisplayOptions {sanskrit} {page} /></div>
 
 <style>
-  button { flex: none; min-width: 2.25rem; padding: 0; border: 0; background: none; color: var(--accent); font: 700 1.2rem/2.75rem var(--verse); text-align: end; cursor: pointer; }
-  .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  div { position: absolute; z-index: 2; inset: 100% 0 auto; max-height: 65vh; margin: 0; padding: 0.25rem 1.25rem; overflow: auto; box-shadow: 0 0.75rem 2rem rgb(24 14 8 / 0.25); }
+  button { display: inline-grid; flex: none; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
+  svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  /* Below the gear at the right, and as wide as its three groups need. On a phone it takes the whole width. */
+  .panel { position: absolute; z-index: 2; inset: 100% 0 auto auto; box-sizing: border-box; width: min(100%, 68rem); max-height: calc(100dvh - 9rem); margin: 0; padding: 0.25rem 1.5rem; overflow: auto; text-align: start; color: var(--ink); box-shadow: 0 0.75rem 2rem rgb(24 14 8 / 0.25); }
+  @media (max-width: 40rem) {
+    .panel { padding-inline: 1.25rem; }
+  }
 </style>

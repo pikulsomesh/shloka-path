@@ -3,15 +3,16 @@
   import { welcome } from '../help/welcome.svelte'
   import { isKnown } from './format'
   import { lastExport, needsBackup, progress } from './progress.svelte'
+  import { t } from '../lib/labels'
 
-  const days = (count: number) => (count === 1 ? '1 day' : `${count} days`)
+  const days = (count: number) => (count === 1 ? t('1 day') : t`${count} days`)
 
   const remind = $derived(progress.state === 'ready' && needsBackup(progress.saved.events, lastExport()))
   const rest = $derived.by(() => {
     const { days: count, restDaysLeft: left, practisedToday } = progress.streak
     if (count === 0) return ''
-    if (left === 0) return practisedToday ? 'Practise tomorrow to keep it going.' : 'Practise today to keep it going.'
-    return `You can rest for ${days(left)} and keep it.`
+    if (left === 0) return practisedToday ? t('Practise tomorrow to keep it going.') : t('Practise today to keep it going.')
+    return t`You can rest for ${days(left)} and keep it.`
   })
 
   // Someone who has practised, here or on a synced device, needs no welcome.
@@ -35,7 +36,7 @@
     {#if progress.state === 'unsaved'}
       <p role="alert">This browser is not letting the app save, so your progress will be lost when you close it. A private window can cause this.</p>
     {:else if remind}
-      <p>Browsers can clear saved progress. <a href="#/settings">Export a copy to keep it safe</a>.</p>
+      <p>Browsers can clear saved progress. <a class="go" href="#/settings/data">Export a copy to keep it safe</a></p>
     {/if}
   </section>
 {/if}

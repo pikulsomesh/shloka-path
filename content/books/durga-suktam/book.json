@@ -1,0 +1,28 @@
+{
+  "id": "durga-suktam",
+  "title": "Durgā Sūkta",
+  "about": "The Vedic prayer to Agni and the goddess Durgā to be carried across every trouble",
+  "order": 62,
+  "source": "The Taittirīya Āraṇyaka, edited by Rājendralāla Mitra, Calcutta 1872, scan on the Internet Archive",
+  "licence": "Public domain",
+  "edition": "Taittirīya Āraṇyaka 10.1, of the Kṛṣṇa Yajurveda: the seven verses at the end of the section, and the Durgā Gāyatrī from earlier in it. The text and its tone marks are from the edition by Rājendralāla Mitra, with Sāyaṇa’s commentary, Bibliotheca Indica, Calcutta 1872.",
+  "gaps": [
+    "The words and the tone marks were read from a scan of the printed book.",
+    "Verses 6 and 7 are obscure, and their English meaning is one way of reading them.",
+    "The numbers are this app’s own.",
+    "The English meanings were written for this app.",
+    "There is no recorded chanting. This text is recited with Vedic tones, and the voice this app uses for its recordings cannot keep them."
+  ],
+  "divisions": [
+    {
+      "id": "text",
+      "title": "The whole hymn",
+      "note": "Taittirīya school of the Kṛṣṇa Yajurveda, seven verses and the Durgā Gāyatrī, with tone marks.",
+      "chapters": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

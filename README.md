@@ -5,10 +5,11 @@ A free web app for learning to recite Sanskrit verses, starting with the Viá¹£á¹
 **Open it:** <https://pikulsomesh.github.io/shloka-path/>
 
 - [What is live and what is next](docs/status.md)
+- [Languages of the app](docs/languages.md)
 - [Decisions](docs/decisions.md)
 - [Credits and sources](docs/credits.md)
 
-Word breaks and audio are labelled "unreviewed" until a person has checked them. To suggest a correction, [open an issue](https://github.com/pikulsomesh/shloka-path/issues/new).
+To suggest a correction, [open an issue](https://github.com/pikulsomesh/shloka-path/issues/new).
 
 ## Run it
 

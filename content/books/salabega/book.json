@@ -1,0 +1,94 @@
+{
+  "id": "salabega",
+  "title": "Songs of Sālabega",
+  "about": "Fourteen songs to Jagannāth and Kr̥ṣṇa by the 17th-century poet Sālabega, sung in Odisha",
+  "order": 22,
+  "language": "or",
+  "script": "odia",
+  "source": "Odia Wikisource, the pages by Sālabega, and one page of Typical Selections from Oriya Literature",
+  "licence": "CC BY-SA 4.0",
+  "edition": "By Sālabega, of the 17th century. This is the wording that volunteers typed at Odia Wikisource. For thirteen songs they do not name a printed edition. These songs were passed on by singing, so the words differ from singer to singer.",
+  "state": "The Odia text of fourteen songs, with an English meaning for each verse.",
+  "gaps": [
+    "These are not all his songs. Printed collections hold more, but we found no copy of them that is clearly free to use.",
+    "The English meanings were written for this app.",
+    "In many songs Sālabega calls himself a “Yavana by birth”, a word used then for a Muslim. In one song he says that his father was a Mughal’s son and his mother a Brahmin."
+  ],
+  "divisionName": "Part",
+  "divisions": [
+    {
+      "id": "1",
+      "title": "Song",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Āhe nīḷa śaïḷa: O blue mountain",
+          "note": "Other printings of this song differ in a few words."
+        },
+        {
+          "id": "2",
+          "title": "Āhe nīḷagiri: O Lord of the blue mountain",
+          "note": "The last word of verse 6, for the jewel on his chest, is not clear to us."
+        },
+        {
+          "id": "3",
+          "title": "Āhe Rāmahari: The road to the Lion Gate"
+        },
+        {
+          "id": "4",
+          "title": "Āhe nīḷācaḷabāsī: Adrift on an ocean of grief",
+          "note": "The first half of verse 1 is hard to read, and its meaning here is a guess."
+        },
+        {
+          "id": "5",
+          "title": "Jagabandhu he gosāiṁ: Wait on your chariot until I come",
+          "note": "Verse 5 may also mean “give me the command to go to Vrindavan”. We removed one stray letter that is not Odia from a word in verse 3."
+        },
+        {
+          "id": "6",
+          "title": "Keṇe gheni jāucha Jagannāthaṅku: Where are you taking Jagannath?",
+          "note": "Wikisource has a second copy of this song with small differences in the refrain and verses 1 and 3."
+        },
+        {
+          "id": "7",
+          "title": "Cāla sakhi: Come, friend, let us see him",
+          "note": "“The ocean’s fruits” in verse 2 probably means pearls. Wikisource has a second copy with small differences."
+        },
+        {
+          "id": "8",
+          "title": "Kāḷiā dhana: Dark One, my treasure",
+          "note": "One word in verse 1, translated “through and through”, is a guess."
+        },
+        {
+          "id": "9",
+          "title": "Dīnabandhu ho: Why do you not hear?",
+          "note": "The page has no verse numbers. The division into verses is ours."
+        },
+        {
+          "id": "10",
+          "title": "Ekā to bhakata jībana: The devotee alone is your life",
+          "note": "Here Salabega speaks of his own birth. The page has no verse numbers. They are ours."
+        },
+        {
+          "id": "11",
+          "title": "Kāhim̐ pāim̐ cakāḍoḷā: Why are you displeased with me?"
+        },
+        {
+          "id": "12",
+          "title": "Jībanare thibi jebe: If I live I shall go to Vrindavan",
+          "note": "The second half of verse 3 is hard to read, and its meaning here is a guess. An anthology of the 1920s has another wording of this song."
+        },
+        {
+          "id": "13",
+          "title": "Br̥ndābane baṁśī: Who played the flute?",
+          "note": "An anthology of the 1920s has another wording of this song, with the verses in a different order."
+        },
+        {
+          "id": "14",
+          "title": "Śyāmagorā: Dark one, fair one",
+          "note": "From an anthology of the 1920s. The words are as typed on Wikisource, and may differ from the print in places."
+        }
+      ]
+    }
+  ]
+}

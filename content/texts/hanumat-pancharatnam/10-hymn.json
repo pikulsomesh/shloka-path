@@ -1,0 +1,809 @@
+{
+  "section": "hymn",
+  "title": "Hanumat Pañcaratnam",
+  "verses": [
+    {
+      "id": "hanumat-pancharatnam-1",
+      "section": "hymn",
+      "number": 1,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "vītākhilaviṣayecchaṃ jātānandāśrupulakamatyaccham",
+          "easy": "vītākhila-viṣayecchaṃ jātā-nandāśru-pulaka-matyaccham",
+          "words": [
+            {
+              "form": "vītākhilaviṣayeccham",
+              "parts": [
+                "vīta",
+                "akhila",
+                "viṣaya",
+                "iccham"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā",
+                "a + i becomes e"
+              ],
+              "meaning": "from whom all desire for the things of the senses has gone",
+              "confidence": "high"
+            },
+            {
+              "form": "jātānandāśrupulakam",
+              "parts": [
+                "jāta",
+                "ānanda",
+                "aśru",
+                "pulakam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā",
+                "a + a becomes ā"
+              ],
+              "join": "m before j becomes ṃ",
+              "meaning": "in whom tears of joy and thrills have risen",
+              "confidence": "high"
+            },
+            {
+              "form": "atyaccham",
+              "parts": [
+                "ati",
+                "accham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "i + a becomes ya"
+              ],
+              "meaning": "perfectly clear",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam",
+          "easy": "sītā-pati-dūtādyaṃ vātātma-jamadya bhāvaye hṛdyam",
+          "words": [
+            {
+              "form": "sītāpatidūtādyam",
+              "parts": [
+                "sītā",
+                "pati",
+                "dūta",
+                "ādyam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "first among the messengers of Sītā's husband",
+              "confidence": "high"
+            },
+            {
+              "form": "vātātmajam",
+              "parts": [
+                "vāta",
+                "ātma",
+                "jam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "join": "m before v becomes ṃ",
+              "meaning": "the son of the Wind",
+              "confidence": "high"
+            },
+            {
+              "form": "adya",
+              "parts": [
+                "adya"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "today",
+              "confidence": "high"
+            },
+            {
+              "form": "bhāvaye",
+              "parts": [
+                "bhāvaye"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "I hold in mind",
+              "confidence": "high"
+            },
+            {
+              "form": "hṛdyam",
+              "parts": [
+                "hṛdyam"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "dear to the heart",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Today I hold in my mind the son of the Wind, dear to the heart. All desire for the things of the senses has left him. Tears of joy come to him and his hair stands on end. He is perfectly clear, the first among the messengers of Rāma, Sītā's husband.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "hanumat-pancharatnam-2",
+      "section": "hymn",
+      "number": 2,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam",
+          "easy": "taruṇā-ruṇa-mukha-kamalaṃ karuṇā-rasa-pūra-pūritā-pāṅgam",
+          "words": [
+            {
+              "form": "taruṇāruṇamukhakamalam",
+              "parts": [
+                "taruṇa",
+                "aruṇa",
+                "mukha",
+                "kamalam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "whose lotus face is red as the young sun",
+              "confidence": "high"
+            },
+            {
+              "form": "karuṇārasapūrapūritāpāṅgam",
+              "parts": [
+                "karuṇā",
+                "rasa",
+                "pūra",
+                "pūrita",
+                "apāṅgam"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "join": "m before k becomes ṃ",
+              "meaning": "the corners of whose eyes are filled with a flood of compassion",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "sañjīvanamāśāse mañjulamahimānamañjanābhāgyam",
+          "easy": "sañjīvana-māśāse mañjula-mahimāna-mañjanā-bhāgyam",
+          "words": [
+            {
+              "form": "sañjīvanam",
+              "parts": [
+                "sañjīvanam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "who gives back life",
+              "confidence": "medium",
+              "note": "The page has sajīvanam, which is one beat short."
+            },
+            {
+              "form": "āśāse",
+              "parts": [
+                "āśāse"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "I hope for",
+              "confidence": "high"
+            },
+            {
+              "form": "mañjulamahimānam",
+              "parts": [
+                "mañjula",
+                "mahimānam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "whose greatness is lovely",
+              "confidence": "high"
+            },
+            {
+              "form": "añjanābhāgyam",
+              "parts": [
+                "añjanā",
+                "bhāgyam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "the good fortune of Añjanā",
+              "confidence": "high"
+            }
+          ],
+          "variants": [
+            {
+              "reading": "sajīvanamāśāse mañjulamahimānamañjanābhāgyam",
+              "source": "Śaṅkarācārya's hymns, volume 2, on Wikisource",
+              "note": "As the page prints it. The metre needs a heavy first syllable, so the app prints sañjīvanam."
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "His lotus face is red as the young sun, and the corners of his eyes are full of a flood of compassion. He gave back life. His greatness is lovely. He is the good fortune of Añjanā. In him I put my hope.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "hanumat-pancharatnam-3",
+      "section": "hymn",
+      "number": 3,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "śambaravairiśarātigamambujadalavipulalocanodāram",
+          "easy": "śambara-vairi-śarātiga-mambuja-dala-vipula-locano-dāram",
+          "words": [
+            {
+              "form": "śambaravairiśarātigam",
+              "parts": [
+                "śambara",
+                "vairi",
+                "śara",
+                "atigam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "who has gone past the arrows of Love, enemy of Śambara",
+              "confidence": "high"
+            },
+            {
+              "form": "ambujadalavipulalocanodāram",
+              "parts": [
+                "ambuja",
+                "dala",
+                "vipula",
+                "locana",
+                "udāram"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + u becomes o"
+              ],
+              "meaning": "noble, with eyes wide as lotus petals",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambe",
+          "easy": "kambu-gala-manila-diṣṭaṃ bimba-jvalito-ṣṭhameka-mavalambe",
+          "words": [
+            {
+              "form": "kambugalam",
+              "parts": [
+                "kambu",
+                "galam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "whose neck is like a conch",
+              "confidence": "high"
+            },
+            {
+              "form": "aniladiṣṭam",
+              "parts": [
+                "anila",
+                "diṣṭam"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "the good fortune of the Wind",
+              "confidence": "medium",
+              "note": "Diṣṭa can mean \"good fortune\" or \"what is appointed\"."
+            },
+            {
+              "form": "bimbajvalitoṣṭham",
+              "parts": [
+                "bimba",
+                "jvalita",
+                "oṣṭham"
+              ],
+              "at": [
+                1
+              ],
+              "inside": [
+                "a + o becomes o before oṣṭha, lip, which is allowed"
+              ],
+              "join": "m before b becomes ṃ",
+              "meaning": "whose lips glow like bimba fruit",
+              "confidence": "high"
+            },
+            {
+              "form": "ekam",
+              "parts": [
+                "ekam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "on the one",
+              "confidence": "high"
+            },
+            {
+              "form": "avalambe",
+              "parts": [
+                "avalambe"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I lean",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He is past the reach of the arrows of Love. His eyes are wide and noble, like lotus petals. His neck is like a conch, and his lips glow like bimba fruit. He is the Wind's good fortune. On him alone I lean.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "hanumat-pancharatnam-4",
+      "section": "hymn",
+      "number": 4,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+          "easy": "dūrīkṛta-sītārtiḥ praka-ṭīkṛta-rāma-vaibhava-sphūrtiḥ",
+          "words": [
+            {
+              "form": "dūrīkṛtasītārtiḥ",
+              "parts": [
+                "dūrīkṛta",
+                "sītā",
+                "ārtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "ā + ā becomes ā"
+              ],
+              "meaning": "which drove away Sītā's pain",
+              "confidence": "high"
+            },
+            {
+              "form": "prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+              "parts": [
+                "prakaṭīkṛta",
+                "rāma",
+                "vaibhava",
+                "sphūrtiḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "which made the glory of Rāma's power plain",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+          "easy": "dārita-daśa-mukha-kīrtiḥ purato mama bhātu hanumato mūrtiḥ",
+          "words": [
+            {
+              "form": "dāritadaśamukhakīrtiḥ",
+              "parts": [
+                "dārita",
+                "daśa",
+                "mukha",
+                "kīrtiḥ"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "which tore apart the fame of the ten-faced one",
+              "confidence": "high"
+            },
+            {
+              "form": "purataḥ",
+              "parts": [
+                "purataḥ"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "in front",
+              "confidence": "high"
+            },
+            {
+              "form": "mama",
+              "parts": [
+                "mama"
+              ],
+              "at": [
+                2
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "of me",
+              "confidence": "high"
+            },
+            {
+              "form": "bhātu",
+              "parts": [
+                "bhātu"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "may it shine",
+              "confidence": "high"
+            },
+            {
+              "form": "hanumataḥ",
+              "parts": [
+                "hanumataḥ"
+              ],
+              "at": [
+                4
+              ],
+              "meaning": "of Hanumān",
+              "confidence": "high"
+            },
+            {
+              "form": "mūrtiḥ",
+              "parts": [
+                "mūrtiḥ"
+              ],
+              "at": [
+                5
+              ],
+              "join": "aḥ before m becomes o",
+              "meaning": "the form",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "He took away Sītā's pain. He made the glory of Rāma's power known. He tore apart the fame of ten-faced Rāvaṇa. May the form of Hanumān shine before me.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "hanumat-pancharatnam-5",
+      "section": "hymn",
+      "number": 5,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam",
+          "easy": "vānara-nikarā-dhyakṣaṃ dānava-kula-kumuda-ravi-kara-sadṛkṣam",
+          "words": [
+            {
+              "form": "vānaranikarādhyakṣam",
+              "parts": [
+                "vānara",
+                "nikara",
+                "adhyakṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "the chief of the hosts of monkeys",
+              "confidence": "high"
+            },
+            {
+              "form": "dānavakulakumudaravikarasadṛkṣam",
+              "parts": [
+                "dānava",
+                "kula",
+                "kumuda",
+                "ravi",
+                "kara",
+                "sadṛkṣam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before d becomes ṃ",
+              "meaning": "like the sun's rays to the night-lotuses of the demon race",
+              "confidence": "high",
+              "note": "Night-lotuses close when the sun comes up."
+            }
+          ],
+          "variants": [
+            {
+              "reading": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛśam",
+              "source": "Śaṅkarācārya's hymns, volume 2, on Wikisource",
+              "note": "The same sense. The metre and the rhyme need sadṛkṣam, so the app prints that."
+            }
+          ]
+        },
+        {
+          "printed": "dīnajanāvanadīkṣaṃ pavanatapaḥpākapuñjamadrākṣam",
+          "easy": "dīna-janāvana-dīkṣaṃ pavana-tapaḥ-pāka-puñja-madrākṣam",
+          "words": [
+            {
+              "form": "dīnajanāvanadīkṣam",
+              "parts": [
+                "dīna",
+                "jana",
+                "avana",
+                "dīkṣam"
+              ],
+              "at": [
+                0
+              ],
+              "inside": [
+                "a + a becomes ā"
+              ],
+              "meaning": "sworn to protect the helpless",
+              "confidence": "high"
+            },
+            {
+              "form": "pavanatapaḥpākapuñjam",
+              "parts": [
+                "pavana",
+                "tapaḥ",
+                "pāka",
+                "puñjam"
+              ],
+              "at": [
+                1
+              ],
+              "join": "m before p becomes ṃ",
+              "meaning": "the ripened store of the Wind's austerities",
+              "confidence": "high"
+            },
+            {
+              "form": "adrākṣam",
+              "parts": [
+                "adrākṣam"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "I have seen",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "I have seen him: the chief of the hosts of monkeys, like the sun's rays to the night-lotuses that are the demon race, sworn to protect the helpless, the ripened store of the Wind's austerities.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    },
+    {
+      "id": "hanumat-pancharatnam-6",
+      "section": "hymn",
+      "number": 6,
+      "metre": "giti",
+      "lines": [
+        {
+          "printed": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam",
+          "easy": "etat-pavana-sutasya stotraṃ yaḥ paṭhati pañca-ratnākhyam",
+          "words": [
+            {
+              "form": "etat",
+              "parts": [
+                "etat"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "this",
+              "confidence": "high"
+            },
+            {
+              "form": "pavanasutasya",
+              "parts": [
+                "pavana",
+                "sutasya"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "of the son of the Wind",
+              "confidence": "high"
+            },
+            {
+              "form": "stotram",
+              "parts": [
+                "stotram"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "hymn",
+              "confidence": "high"
+            },
+            {
+              "form": "yaḥ",
+              "parts": [
+                "yaḥ"
+              ],
+              "at": [
+                2
+              ],
+              "join": "m before y becomes ṃ",
+              "meaning": "who",
+              "confidence": "high"
+            },
+            {
+              "form": "paṭhati",
+              "parts": [
+                "paṭhati"
+              ],
+              "at": [
+                3
+              ],
+              "meaning": "recites",
+              "confidence": "high"
+            },
+            {
+              "form": "pañcaratnākhyam",
+              "parts": [
+                "pañca",
+                "ratna",
+                "ākhyam"
+              ],
+              "at": [
+                4
+              ],
+              "inside": [
+                "a + ā becomes ā"
+              ],
+              "meaning": "called the five jewels",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "printed": "ciramiha nikhilānbhogānbhuktvā śrīrāmabhaktibhāgbhavati",
+          "easy": "ciramiha nikhilān-bhogān-bhuktvā śrīrāma-bhaktibhāg-bhavati",
+          "words": [
+            {
+              "form": "ciram",
+              "parts": [
+                "ciram"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "for long",
+              "confidence": "high"
+            },
+            {
+              "form": "iha",
+              "parts": [
+                "iha"
+              ],
+              "at": [
+                0
+              ],
+              "meaning": "here",
+              "confidence": "high"
+            },
+            {
+              "form": "nikhilān",
+              "parts": [
+                "nikhilān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "all",
+              "confidence": "high"
+            },
+            {
+              "form": "bhogān",
+              "parts": [
+                "bhogān"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "good things",
+              "confidence": "high"
+            },
+            {
+              "form": "bhuktvā",
+              "parts": [
+                "bhuktvā"
+              ],
+              "at": [
+                1
+              ],
+              "meaning": "having enjoyed",
+              "confidence": "high"
+            },
+            {
+              "form": "śrīrāmabhaktibhāk",
+              "parts": [
+                "śrī",
+                "rāma",
+                "bhakti",
+                "bhāk"
+              ],
+              "at": [
+                2
+              ],
+              "meaning": "one who shares in devotion to Rāma",
+              "confidence": "high"
+            },
+            {
+              "form": "bhavati",
+              "parts": [
+                "bhavati"
+              ],
+              "at": [
+                2
+              ],
+              "join": "k before bh becomes g",
+              "meaning": "becomes",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "breaks": "unreviewed",
+        "audio": "unreviewed"
+      },
+      "meaning": "Whoever recites this hymn to the son of the Wind, called the five jewels, enjoys all good things here for long, and comes to share in devotion to Rāma.",
+      "meaningSource": "Drafted by Claude from the Sanskrit. Not reviewed"
+    }
+  ]
+}

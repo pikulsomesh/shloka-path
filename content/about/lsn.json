@@ -2,6 +2,41 @@
   "review": "unreviewed",
   "text": [
     {
+      "title": "Who speaks, and why",
+      "claims": [
+        {
+          "text": "The sage Agastya asks Hayagrīva why he left out the thousand names when he told the story of Lalitā. Hayagrīva says that he held them to be a secret, and tells them because Agastya asks with devotion.",
+          "from": [
+            {
+              "label": "verse 8 of the opening",
+              "href": "#/read/lsn-opening-8"
+            },
+            {
+              "label": "verse 13 of the opening",
+              "href": "#/read/lsn-opening-13"
+            }
+          ]
+        },
+        {
+          "text": "Hayagrīva says that the goddesses of speech, led by Vaśinī, made the hymn because Lalitā told them to.",
+          "from": [
+            {
+              "label": "verse 28 of the opening",
+              "href": "#/read/lsn-opening-28"
+            },
+            {
+              "label": "verse 31 of the opening",
+              "href": "#/read/lsn-opening-31"
+            },
+            {
+              "label": "verse 32 of the opening",
+              "href": "#/read/lsn-opening-32"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "What the names tell",
       "claims": [
         {
@@ -52,14 +87,78 @@
       ]
     },
     {
-      "title": "What this app leaves out",
+      "title": "How it is recited",
       "claims": [
         {
-          "text": "Only the 183 verses of names are here. The opening dialogue, the meditation verses and the closing promises are not. What follows about them comes from other books.",
+          "text": "It asks to be recited daily, after worship of the Śrīcakra. Someone who cannot do that may sing it on holy days, such as the ninth or fourteenth day of the bright half, a Friday and above all the full moon.",
           "from": [
             {
-              "label": "the text in this app",
-              "href": "#/read/lsn-names-1"
+              "label": "verse 6 of the closing",
+              "href": "#/read/lsn-closing-6"
+            },
+            {
+              "label": "verse 7 of the closing",
+              "href": "#/read/lsn-closing-7"
+            },
+            {
+              "label": "verse 20 of the closing",
+              "href": "#/read/lsn-closing-20"
+            },
+            {
+              "label": "verse 21 of the closing",
+              "href": "#/read/lsn-closing-21"
+            }
+          ]
+        },
+        {
+          "text": "It sets a limit on who may be taught it: a pure worshipper with devotion, and never someone without trust. Families and teachers differ in how they follow this today, so ask yours.",
+          "from": [
+            {
+              "label": "verse 14 of the opening",
+              "href": "#/read/lsn-opening-14"
+            },
+            {
+              "label": "verse 15 of the opening",
+              "href": "#/read/lsn-opening-15"
+            },
+            {
+              "label": "verse 16 of the opening",
+              "href": "#/read/lsn-opening-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What the closing verses promise",
+      "claims": [
+        {
+          "text": "They promise long life, children, relief from illness, and the aims of life. These are promises of faith, not medical advice.",
+          "from": [
+            {
+              "label": "verse 3 of the closing",
+              "href": "#/read/lsn-closing-3"
+            },
+            {
+              "label": "verse 4 of the closing",
+              "href": "#/read/lsn-closing-4"
+            }
+          ]
+        },
+        {
+          "text": "Some verses are hard to read today. They promise power over a woman one longs for, and harm to enemies.",
+          "from": [
+            {
+              "label": "verse 29 of the closing",
+              "href": "#/read/lsn-closing-29"
+            },
+            {
+              "label": "verse 30 of the closing",
+              "href": "#/read/lsn-closing-30"
+            },
+            {
+              "label": "verse 34 of the closing",
+              "href": "#/read/lsn-closing-34"
             }
           ]
         }
@@ -68,26 +167,8 @@
   ],
   "later": [
     {
-      "title": "Who speaks, and why",
+      "title": "Where it comes from",
       "claims": [
-        {
-          "text": "In the opening dialogue, the sage Agastya asks Hayagrīva why he left out the thousand names when he told the story of Lalitā. Hayagrīva says he took them to be a secret, and teaches them because Agastya asks with devotion.",
-          "from": [
-            {
-              "label": "D. S. Sarma, Sri Lalita-Sahasranama, 1961",
-              "href": "https://ambuda.org/proofing/llitaashsrnaamaavlih-saanuvaadaa/download/text"
-            }
-          ]
-        },
-        {
-          "text": "Hayagrīva says the goddesses of speech, led by Vāsinī, composed the names because Lalitā told them to.",
-          "from": [
-            {
-              "label": "D. S. Sarma, Sri Lalita-Sahasranama, 1961",
-              "href": "https://ambuda.org/proofing/llitaashsrnaamaavlih-saanuvaadaa/download/text"
-            }
-          ]
-        },
         {
           "text": "The hymn is counted as part of the Brahmāṇḍa Purāṇa.",
           "from": [
@@ -95,43 +176,6 @@
               "label": "Wikipedia on the Lalitā Sahasranāma",
               "href": "https://en.wikipedia.org/wiki/Lalita_Sahasranama"
             },
-            {
-              "label": "Kamakoti’s summary of the Brahmāṇḍa Purāṇa",
-              "href": "https://kamakoti.org/kamakoti/brahmandapurana/bookview.php?chapnum=28"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "How it is recited",
-      "claims": [
-        {
-          "text": "The closing part places it after worship of the Śrī Cakra. It names Fridays, full moons, and the ninth and fourteenth lunar days as especially good.",
-          "from": [
-            {
-              "label": "Kamakoti’s summary of the Brahmāṇḍa Purāṇa",
-              "href": "https://kamakoti.org/kamakoti/brahmandapurana/bookview.php?chapnum=28"
-            }
-          ]
-        },
-        {
-          "text": "The text itself limits who may be taught it: only a pure and devoted worshipper. Families and teachers differ in how they follow this today, so ask yours.",
-          "from": [
-            {
-              "label": "D. S. Sarma, Sri Lalita-Sahasranama, 1961",
-              "href": "https://ambuda.org/proofing/llitaashsrnaamaavlih-saanuvaadaa/download/text"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "What the closing part promises",
-      "claims": [
-        {
-          "text": "It promises long life, children, relief from illness, and the four aims of life. These are promises of faith, not medical advice.",
-          "from": [
             {
               "label": "Kamakoti’s summary of the Brahmāṇḍa Purāṇa",
               "href": "https://kamakoti.org/kamakoti/brahmandapurana/bookview.php?chapnum=28"

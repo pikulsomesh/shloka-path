@@ -1,19 +1,17 @@
 <script lang="ts">
+  import { writeTime } from '../lib/dates'
   import '../progress/buttons.css'
   import { syncing } from './sync.svelte'
 
-  /** Deleting is offered only in Settings, where there is room to explain it. */
-  let { canDelete = false }: { canDelete?: boolean } = $props()
-
   let asking = $state(false)
 
-  const time = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' })
+  const time = (at: Date | number) => writeTime(at, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }, [])
 </script>
 
 {#if syncing.state === 'on'}
   <p>
     Signed in as {syncing.email}.
-    {#if syncing.syncedAt}<span data-testid="synced">Last synced {time.format(syncing.syncedAt)}.</span>{/if}
+    {#if syncing.syncedAt}<span data-testid="synced">Last synced {time(syncing.syncedAt)}.</span>{/if}
   </p>
   {#if asking}
     <div class="confirm" role="group" aria-label="Delete my account">
@@ -33,7 +31,7 @@
     <div class="actions">
       <button type="button" class="progress-button" onclick={syncing.syncNow} disabled={syncing.busy}>Sync now</button>
       <button type="button" class="progress-button" onclick={() => syncing.signOut()} disabled={syncing.busy}>Sign out</button>
-      {#if canDelete}<button type="button" class="progress-button" onclick={() => (asking = true)} disabled={syncing.busy}>Delete my account</button>{/if}
+      <button type="button" class="progress-button" onclick={() => (asking = true)} disabled={syncing.busy}>Delete my account</button>
     </div>
   {/if}
 {:else if syncing.state === 'deleting'}
@@ -55,7 +53,7 @@
 {:else}
   <p>
     Practise on your phone and carry on from your laptop. What syncs is kept in a record at Google that no other learner
-    can open. The app works without signing in too.
+    can open. Your notes, recordings, birth star and pasted verses stay on this device. The app works without signing in too.
   </p>
   <p>New here? The same button makes your account.</p>
   <div class="actions">

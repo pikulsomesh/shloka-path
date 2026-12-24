@@ -33,9 +33,102 @@ const IRREGULAR = [
   // saptarṣayaḥ would be regular. The metre needs the extra syllable, and grammar allows it before ṛ.
   ['sapta', 'ṛṣayaḥ', 'saptaṛṣayaḥ', 'a and ṛ stay apart, which is allowed before ṛ'],
   ['rājan', 'tasya', 'rājantasya', 'n stays before t (irregular; usually ṃs)'],
+  // In the Āditya Hṛdayam these stay apart, because the metre needs both syllables.
+  ['mārtāṇḍaḥ', 'aṃśumān', 'mārtāṇḍaaṃśumān', 'ḥ drops, and the two vowels stay apart to keep the metre (irregular)'],
+  ['tamobhedī', 'ṛgyajuḥsāmapāragaḥ', 'tamobhedīṛgyajuḥsāmapāragaḥ', 'ī and ṛ stay apart, because of the pause'],
+  ['sahasrāṃśo', 'ādityāya', 'sahasrāṃśoādityāya', 'o stays before ā, because of the pause'],
+  // Tulsīdās keeps ṃ here, because the metre needs the long syllable.
+  ['akhaṇḍam', 'ajam', 'akhaṇḍaṃajam', 'm becomes ṃ before a, against the usual rule, to keep the metre'],
+  // Pauses in the hymns to Gaṇeśa and the guru, where the metre needs both syllables.
+  ['ca', 'ekadantam', 'caekadantam', 'a and e stay apart, because of the pause'],
+  ['sarve', 'ūcuḥ', 'sarveūcuḥ', 'e stays before ū, because of the pause'],
+  ['ca', 'ṛṣīṇām', 'caṛṣīṇām', 'a and ṛ stay apart, which is allowed before ṛ'],
+  ['ca', 'ṛṇahartā', 'caṛṇahartā', 'a and ṛ stay apart, because of the pause'],
+  ['tridhā', 'ṛgyajuḥsāmamūrtiḥ', 'tridhāṛgyajuḥsāmamūrtiḥ', 'ā and ṛ stay apart, which is allowed before ṛ'],
+  // Printed joined in the Subrahmaṇya Bhujaṅgam, where other texts print the n unchanged.
+  ['hatendrāriṣaṇḍān', 'jagattrāṇaśauṇḍān', 'hatendrāriṣaṇḍāñjagattrāṇaśauṇḍān', 'n before j becomes ñ'],
+  ['pracaṇḍān', 'śraye', 'pracaṇḍāñśraye', 'n before ś becomes ñ'],
+  ['jayānandabhūman', 'jaya', 'jayānandabhūmañjaya', 'n before j becomes ñ'],
+  ['jayāpāradhāman', 'jaya', 'jayāpāradhāmañjaya', 'n before j becomes ñ'],
+  ['chāyā', 'churaṇa', 'chāyācchuraṇa', 'ch may become cch after a long vowel too'],
+  // The vowels that ai leaves behind. No other word in these texts needs it.
+  ['kasyai', 'unnatyai', 'kasyāunnatyai', 'ai before u becomes ā'],
+  ['mahimnaḥ', 'stavapāṭhasya', 'mahimnastavapāṭhasya', 'ḥ may drop before st'],
+  ['om', 'asya', 'oṃasya', 'oṃ keeps its ṃ, because of the pause'],
+  // In the Devī hymns.
+  ['devi', 'ādyaśakti', 'deviādyaśakti', 'i stays before ā, because of the pause'],
+  ['mahāduḥkhabhīruḥ', 'papāta', 'mahāduḥkhabhīrupapāta', 'ḥ is missing before p, as the copies print it (irregular)'],
+  ['nakhān', 'śūleśvarī', 'nakhāñchūleśvarī', 'n + ś becomes ñch'],
+  // In the Nārāyaṇa Kavaca the metre needs a single ch here.
+  ['mama', 'chindhi', 'mamachindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chindhi', 'chindhi', 'chindhichindhi', 'ch stays single after a short vowel here, to keep the metre'],
+  ['chatacandra', 'chādaya', 'chatacandrachādaya', 'ch stays single after a short vowel here, to keep the metre'],
+  ['carman', 'śatacandra', 'carmañchatacandra', 'n + ś becomes ñch'],
+  ['prahāpayan', 'lokabhayam', 'prahāpayaṃllokabhayam', 'n before l becomes a nasal l, written ṃl'],
+  ['asatā', 'chāyayā', 'asatācchāyayā', 'ch may become cch after a long vowel too'],
+  ['nānā', 'chidra', 'nānācchidra', 'ch may become cch after a long vowel too'],
+  // Printed with n unchanged, which is allowed.
+  ['svāmin', 'jagaddharaṇa', 'svāminjagaddharaṇa', null],
+  ['devāsuragaṇān', 'lokān', 'devāsuragaṇānlokān', null],
+  ['bhavān', 'lokatātaḥ', 'bhavānlokatātaḥ', null],
+  // The edition writes n before st as it is written before t.
+  ['amuṣmin', 'stave', 'amuṣmiṃstave', 'n before st becomes ṃ here (irregular)'],
 ] as const
-/** Words whose ḥ stands for an older r, which returns before a soft sound. */
-const HIDDEN_R = /punaḥ$/
+/**
+ * Pairs around the pause in the middle of a line, mostly of the Śiva Sahasranāma, where the metre needs both vowels. The value
+ * is what a final aḥ turns into there.
+ */
+const APART: Record<string, '' | 'a' | 'o'> = {
+  'hāṭakanibhapītāmbara abhayam': '',
+  'sajjana ṛṣi': '',
+  // Each name of the Nāma Rāmāyaṇam ends with a pause.
+  'rāma avanītanayākāmita': '',
+  'rāma agastyānugrahavardhita': '',
+  'rāma ahimahirāvaṇacāraṇa': '',
+  'rāma abhiṣiktavibhīṣaṇanuta': '',
+  'rāma aśvamedhakratudīkṣita': '',
+  'rāma āyodhyakajanamuktida': '',
+  'jñātvā antakāle': '',
+  'ca udagraḥ': '',
+  'ca ārdracarmāmbarāvṛtaḥ': '',
+  'vibhāgajñaḥ atulyaḥ': 'o',
+  'śriyāvāsī upadeśakaraḥ': '',
+  'ca atidīptaḥ': '',
+  'bījakartā adhyātmānugataḥ': '',
+  'mahājvālaḥ atidhūmraḥ': 'o',
+  'ca indriyam': '',
+  // In the Devī Kavacam.
+  'devī īśvarī': '',
+  'aindrī āgneyyām': '',
+  'kaumārī aiśānyām': '',
+  'ca uttaroṣṭhe': '',
+  'devī udare': '',
+  'eva ajitaḥ': '',
+  'ca abhigamyaḥ': '',
+  'devaḥ anukārī': 'a',
+  'vṛddhaḥ ativṛddhaḥ': 'o',
+  'karasthālī ūrdhvasaṃhananaḥ': '',
+  'sūkṣmātmā amṛtaḥ': '',
+  // The same pause in the hymns to Śiva.
+  'ca acchidraiḥ': '',
+  'kariṣyāmi ekabilvam': '',
+  'dṛṣṭvā ekabilvam': '',
+  'koṭidānāni aśvamedhaśatāni': '',
+  'dantyaśvakoṭidānāni aśvamedhaśatāni': '',
+  'yajñakoṭisahasrāṇi ekabilvam': '',
+  'āyātu ekabilvam': '',
+  'eva oṅkārāya': '',
+  'namanti ṛṣayaḥ': '',
+  'pāhi āpanna': '',
+  'apekṣante indram': '',
+  // Hymn of the names of Durgā.
+  'jayā ādyā': '',
+  'ca anekāstrasya': '',
+  'ca anantā': '',
+}
+/** Words whose ḥ stands for an older r, which returns before a soft sound. The second kind are only whole words. */
+const HIDDEN_R = /(punaḥ|jaganmātaḥ)$/
+const HIDDEN_R_WORDS = new Set(['prātaḥ', 'mātaḥ', 'bhrātaḥ'])
 
 const isSoft = (sound: string) => isVowel(sound) || (isConsonant(sound) && !HARD.has(sound))
 
@@ -66,9 +159,16 @@ export function join(first: string, second: string, word = first): Join {
   for (const [one, two, joined, change] of IRREGULAR)
     if (first.endsWith(one) && second === two) return { text: first.slice(0, -one.length) + joined, change }
 
+  for (const [pair, apart] of Object.entries(APART)) {
+    const [one, two] = pair.split(' ') as [string, string]
+    if (second !== two || (word !== one && !first.endsWith(one))) continue
+    return { text: (apart ? a.slice(0, -2).join('') + apart : first) + second, change: 'the two vowels stay apart, because of the pause' }
+  }
+
   if (isVowel(last)) {
     if (next === 'ch' && !'āīūeo'.includes(last)) return make(last, 'cch', 'ch after a short vowel becomes cch')
     if (!isVowel(next)) return same
+    if (word === 'no' && next !== 'a') return same // na + u, whose o never changes
     if ((last === 'e' || last === 'o') && next === 'a') return make(`${last}’`, '', `after ${last}, the a falls silent`)
     if (last === 'e' && next !== 'a') return make('a', next, `e before ${next} becomes a`)
     if (last === 'au') return make('āv', next, `au before ${next} becomes āv`)
@@ -78,14 +178,14 @@ export function join(first: string, second: string, word = first): Join {
 
   if (last === 'ḥ') {
     if (word === 'saḥ' && isConsonant(next)) return { text: `${first.slice(0, -1)}${second}`, change: 'saḥ loses its ḥ before a consonant' }
+    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
     if (HARD.has(next)) {
       const hiss = next === 't' || next === 'th' ? 's' : next === 'c' || next === 'ch' ? 'ś' : null
       return hiss ? make(hiss, next, `ḥ before ${next} becomes ${hiss}`) : same
     }
     const stem = a.slice(0, -2).join('')
     const rest = b.slice(1).join('')
-    if (HIDDEN_R.test(first)) return make('r', next, `ḥ before ${next} becomes r`)
-    if (word === 'eṣaḥ' && isConsonant(next)) return make('', next, `ḥ drops before ${next}`)
+    if (HIDDEN_R.test(first) || HIDDEN_R_WORDS.has(word)) return make('r', next, `ḥ before ${next} becomes r`)
     if (before === 'a') {
       if (next === 'a') return { text: `${stem}o’${rest}`, change: 'aḥ + a becomes o, and the a falls silent' }
       if (isVowel(next)) return { text: `${stem}a${next}${rest}`, change: `ḥ drops before ${next}` }
@@ -112,11 +212,13 @@ export function join(first: string, second: string, word = first): Join {
 
   if (last === 't') {
     if (NASAL.has(next)) return make('n', next, `t before ${next} becomes n`)
-    if (next === 'c' || next === 'j' || next === 'l') return make(next, next, `t before ${next} becomes ${next}`)
+    if (next === 'c' || next === 'j' || next === 'l' || next === 'ṭ' || next === 'ḍ') return make(next, next, `t before ${next} becomes ${next}`)
+    if (next === 'ch') return make('c', 'ch', 't before ch becomes c')
     if (next === 'ś') return make('c', 'ch', 't + ś becomes cch')
-    if (next === 'h') throw new Error(`No rule for ${first} + ${second}`)
+    if (next === 'h') return make('d', 'dh', 't + h becomes ddh')
   }
-  if (last === 'k' && (next === 'm' || next === 'n')) return make('ṅ', next, `k before ${next} becomes ṅ`)
+  if (last === 'k' && next === 'h') return make('g', 'gh', 'k + h becomes ggh')
+  if (last === 'k' && NASAL.has(next)) return make('ṅ', next, `k before ${next} becomes ṅ`)
   if (last === 'ṭ' && NASAL.has(next)) return make('ṇ', next, `ṭ before ${next} becomes ṇ`)
   // A final n doubles here in general, but the parts of padam + an + uttamam look the same, so only this word is listed.
   if (first.endsWith('śrīman') && isVowel(next)) return make('nn', next, `n after a short vowel doubles before ${next}`)
@@ -128,6 +230,8 @@ export function join(first: string, second: string, word = first): Join {
   // Not in compounds such as an + ādi, where the first part is no word of its own.
   if (last === 'n' && word !== 'an' && 'aiu'.includes(before!) && isVowel(next)) return make('nn', next, `n doubles between a short vowel and ${next}`)
   if (last === 'n' && (next === 't' || next === 'th')) return make('ṃs', next, `n before ${next} becomes ṃs`)
+  if (last === 'n' && (next === 'j' || next === 'jh')) return make('ñ', next, `n before ${next} becomes ñ`)
+  if (last === 'n' && next === 'l') return make('ṃl', next, 'n before l becomes a nasal l, written ṃl')
   return same
 }
 
@@ -135,7 +239,17 @@ export function join(first: string, second: string, word = first): Join {
 const SPECIAL: Record<string, Join> = {
   'parame sthī': { text: 'parameṣṭhī', change: 's after e becomes ṣ, and the th after it becomes ṭh' },
   'su senaḥ': { text: 'suṣeṇaḥ', change: 's after u becomes ṣ, and the n after it becomes ṇ' },
+  'dviṣaṭ netraḥ': { text: 'dviṣaṇṇetraḥ', change: 'ṭ before n becomes ṇ, and turns the n after it into ṇ too' },
   'para ayanam': { text: 'parāyaṇam', change: 'a + a becomes ā, and the r turns n into ṇ' },
+  'mahā oṣṭhaḥ': { text: 'mahoṣṭhaḥ', change: 'ā + o becomes o before oṣṭha, lip, which is allowed' },
+  'lambita oṣṭhaḥ': { text: 'lambitoṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'tāmra oṣṭhaḥ': { text: 'tāmroṣṭhaḥ', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'uttara oṣṭhe': { text: 'uttaroṣṭhe', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'jvalita oṣṭham': { text: 'jvalitoṣṭham', change: 'a + o becomes o before oṣṭha, lip, which is allowed' },
+  'yaśas karam': { text: 'yaśaskaram', change: null },
+  'namas kṛtām': { text: 'namaskṛtām', change: null },
+  'namas karomi': { text: 'namaskaromi', change: null },
+  'manas karam': { text: 'manaskaram', change: null },
   'vācaḥ patiḥ': { text: 'vācaspatiḥ', change: 'ḥ before p becomes s in this title' },
 }
 

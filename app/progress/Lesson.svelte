@@ -1,7 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import ScriptButton from '../lib/ScriptButton.svelte'
   import Recall from '../by-heart/Recall.svelte'
+  import CheckLink from '../chant-check/CheckLink.svelte'
   import type { Verse } from '../../content/types'
   import { sharedPlayer } from '../player/player.svelte'
   import { recordedVerse } from '../player/source'
@@ -10,19 +10,23 @@
   import { nextStep, wordsOf } from './path'
   import { progress } from './progress.svelte'
   import Rate from './Rate.svelte'
-  import Unreviewed from './Unreviewed.svelte'
   import VerseText from './VerseText.svelte'
-  import { levelOf, titleOf, verseAfter } from './verses'
+  import { canCheck, levelOf, titleOf, verseAfter } from './verses'
+  import { t } from '../lib/labels'
 
   let { verse }: { verse: Verse } = $props()
 
-  const names: Record<Step, string> = { hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory' }
+  // labels
+  const names: Record<Step, string> = {
+    hear: 'Hear it', pieces: 'In pieces', line: 'Whole lines', memory: 'From memory',
+  }
   const recorded = $derived(recordedVerse(verse.id)?.lines.length ?? 0)
   const hearing = $derived.by(() => {
-    if (recorded === 0) return 'There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.'
-    if (recorded < verse.lines.length) return 'Only part of this verse has a recording. Listen to that part, and read the rest slowly.'
-    return 'Listen and follow the pieces with your eyes. Hear it as often as you like.'
+    if (recorded === 0) return t('There is no recording of this verse yet. Read it slowly to yourself, a piece at a time.')
+    if (recorded < verse.lines.length) return t('Only part of this verse has a recording. Listen to that part, and read the rest slowly.')
+    return t('Listen and follow the pieces with your eyes. Hear it as often as you like.')
   })
+  // labels
   const advice: Record<'pieces' | 'line', string> = {
     pieces: 'Say it aloud, pausing at each hyphen. Then join the pieces.',
     line: 'Say each line aloud in one breath, without pausing inside words.',
@@ -65,18 +69,18 @@
     await progress.record({ kind: 'step', verse: verse.id, step, rating, ...(hard.length > 0 && { words: hard }) })
     if (rating === 'missed') {
       // The exercise for the last step says what to do next by itself.
-      if (step !== 'memory') message = 'Try this step once more, as slowly as you like.'
+      if (step !== 'memory') message = t('Try this step once more, as slowly as you like.')
       return
     }
     // Only the last step leads back to one that was skipped, so only there does the learner need to be told.
     const skipped = step === 'memory' && nextStep(progress.done, verse.id)
-    message = skipped ? `Saved. “${names[skipped]}” is still to do.` : ''
+    message = skipped ? t`Saved. “${t(names[skipped])}” is still to do.` : ''
     step = steps[steps.indexOf(step) + 1] ?? nextStep(progress.done, verse.id) ?? 'done'
   }
 </script>
 
-<p class="back"><a href="#/practise">All levels</a></p>
-<div class="head"><h1>{titleOf(verse)}</h1><ScriptButton /></div>
+<p class="back"><a href="#/practise/text/{levelOf(verse)?.textId}">All levels</a></p>
+<h1>{titleOf(verse)}</h1>
 {#if !verse.number || levelOf(verse)?.number}<p class="level">{levelOf(verse)?.title}</p>{/if}
 
 <ol class="steps">
@@ -84,7 +88,7 @@
     <li>
       <button type="button" aria-current={step === name ? 'step' : undefined} onclick={() => open(name)}>
         <span aria-hidden="true">{finished?.has(name) ? '✓' : index + 1}</span>
-        {names[name]}{#if finished?.has(name)}<span class="hidden">, done</span>{/if}
+        {t(names[name])}{#if finished?.has(name)}<span class="hidden">, done</span>{/if}
       </button>
     </li>
   {/each}
@@ -96,19 +100,22 @@
   <VerseText {verse} view="whole" />
   <p>You have finished this verse. Open any step above to practise it again.</p>
   {#if next}<p><a class="progress-button main" href="#/practise/{next.id}">Next: {titleOf(next)}</a></p>{/if}
+  {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
 {:else if step === 'memory'}
   <Recall {verse} whole={finished?.has('memory')} save={rate} />
+  {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
 {:else}
   <div class="work">
-    <p class="advice">{step === 'hear' ? hearing : advice[step]}</p>
+    <p class="advice">{step === 'hear' ? hearing : t(advice[step])}</p>
     <VerseText {verse} view={step === 'line' ? 'whole' : 'pieces'} />
-    {#if step !== 'line'}<Unreviewed {verse} />{/if}
     <div class="act">
       {#if step === 'hear'}
         {#if recorded > 0}<div class="player"><VersePlayer verse={verse.id} /></div>{/if}
         <button type="button" class="progress-button main" onclick={heard}>{recorded > 0 ? 'I have heard it' : 'I have read it'}</button>
         {#if failed}<p role="alert">That could not be saved. Try again.</p>{/if}
+        {#if canCheck(verse)}<CheckLink verse={verse.id} />{/if}
       {:else}
+        {#if canCheck(verse)}<CheckLink verse={verse.id} main />{/if}
         {#key step}<Rate {words} save={rate} />{/key}
       {/if}
     </div>
@@ -117,7 +124,6 @@
 
 <style>
   .back { margin: 0 0 0.25rem; }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .steps { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.25rem; max-width: 40rem; }
   .steps button {
     display: flex; flex-direction: column; align-items: center;

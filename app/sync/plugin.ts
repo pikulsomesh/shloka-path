@@ -1,8 +1,7 @@
 import type { Plugin } from '../lib/plugin'
-import { syncEnabled } from './config'
-import SyncPanel from './SyncPanel.svelte'
 import { syncing } from './sync.svelte'
 
 syncing.start()
 
-export default { settings: syncEnabled ? [{ component: SyncPanel, order: 70 }] : [] } satisfies Plugin
+// Signing in, and all about the account, is in AccountButton.svelte, at the top of every page.
+export default {} satisfies Plugin

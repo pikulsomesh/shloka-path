@@ -1,9 +1,7 @@
 import type { Plugin } from '../lib/plugin'
-import Book from './Book.svelte'
-import { LANGUAGES } from './languages'
-import { books } from './list'
+import { settings } from '../lib/settings.svelte'
 
 export default {
-  pages: [{ route: 'book', component: Book, parent: 'read' }],
-  links: books.map((book, i) => ({ on: 'read' as const, label: book.title, about: book.language === 'sa' ? book.about : `${LANGUAGES[book.language]}. ${book.about}`, href: book.href, order: 60 + i })),
+  // A chapter read in pages has its own way out, so the menu makes room for it.
+  pages: [{ route: 'book', load: () => import('./Book.svelte'), parent: 'read', quiet: (rest) => !!rest[2] && settings.pages !== 'scroll' }],
 } satisfies Plugin

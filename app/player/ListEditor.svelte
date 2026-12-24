@@ -2,12 +2,13 @@
   import { describePart, movePart, type PlayList } from './lists'
   import { heardTexts, playerSession } from './session.svelte'
   import { catalog } from './source'
+  import { t } from '../lib/labels'
 
   /** Changes are saved as they are made, so there is nothing to confirm. */
   let { list }: { list: PlayList } = $props()
 
   const session = playerSession()
-  let text = $state(heardTexts[0]?.id ?? '')
+  let text = $state(heardTexts()[0]?.id ?? '')
   const verses = $derived(catalog.items.filter((item) => item.verse.text.id === text && item.lines.length > 0).map((item) => item.verse))
   const sections = $derived([...new Map(verses.map((verse) => [verse.sectionId, verse.section]))])
   // Undefined means the first and last verse of the text.
@@ -68,7 +69,7 @@
   <label class="field">
     <span>Add from</span>
     <select value={text} onchange={(event) => chooseText(event.currentTarget.value)}>
-      {#each heardTexts as { id, title } (id)}<option value={id}>{title}</option>{/each}
+      {#each heardTexts() as { id, title } (id)}<option value={id}>{title}</option>{/each}
     </select>
   </label>
   <div class="pair">
@@ -90,7 +91,7 @@
       <button type="button" class="outline" onclick={() => (asking = false)}>Keep it</button>
     </p>
   {:else}
-    <button type="button" class="plain" onclick={() => (asking = true)}>Delete this list</button>
+    <button type="button" class="plain chip" onclick={() => (asking = true)}>Delete this list</button>
   {/if}
 </section>
 
@@ -100,7 +101,8 @@
   .field { display: grid; gap: 0.35rem; min-width: 0; }
   .field span { color: var(--muted); }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-  input, select {
+  select { width: 100%; }
+  input {
     width: 100%;
     min-height: 2.75rem;
     padding: 0 0.6rem;
@@ -116,6 +118,6 @@
   .tools button { width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 50%; background: none; font-size: 1.1rem; cursor: pointer; }
   .tools button:disabled { opacity: 0.4; cursor: default; }
   .outline { min-height: 2.75rem; padding: 0 1.25rem; border: 1px solid var(--accent); border-radius: 1.4rem; background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
-  .plain { min-height: 2.75rem; border: 0; background: none; color: var(--accent); cursor: pointer; justify-self: start; padding: 0; }
+  .plain { justify-self: start; }
   .ask { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 </style>

@@ -1,3 +1,5 @@
+import { settings } from '../lib/settings.svelte'
+import { meaningFilesOf } from './meanings.svelte'
 import type { BookIndex, IndexedChapter, PackedChapter } from './types'
 
 const urls = import.meta.glob<string>('./packed/*/*.json', { query: '?url', import: 'default', eager: true })
@@ -58,7 +60,7 @@ export async function savedPart(book: string, division?: string): Promise<number
 
 /** Saves the whole book by opening each of its files once, because the service worker keeps what is opened. */
 export async function saveBook(book: string, progress: (part: number) => void, division?: string): Promise<void> {
-  const files = filesOf(book, division)
+  const files = [...filesOf(book, division), ...meaningFilesOf(book, settings.meanings)]
   let next = 0
   let done = 0
   const worker = async () => {
@@ -74,6 +76,6 @@ export async function saveBook(book: string, progress: (part: number) => void, d
 
 export async function removeBook(book: string, division?: string): Promise<void> {
   const cache = await caches.open(CACHE)
-  const files = new Set(filesOf(book, division).filter((url) => !division || url !== urlOf(book, 'index')).map((url) => new URL(url, location.href).pathname))
+  const files = new Set(filesOf(book, division).filter((url) => !division || url !== urlOf(book, 'index')).concat(division ? [] : meaningFilesOf(book)).map((url) => new URL(url, location.href).pathname))
   for (const request of await cache.keys()) if (files.has(new URL(request.url).pathname)) await cache.delete(request)
 }
