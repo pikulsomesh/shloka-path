@@ -951,3 +951,29 @@ The Odia word for verse is now written ଶ୍ଳୋକ everywhere, as in the app
 | Lakshmi Nrisimha Karavalambam 8 | काम उसका फूल है | For "love" (anaṅga). काम is exact beside कर्म and इंद्रियाँ, but in everyday Hindi it also means "work". |
 | Nama Ramayanam, Yuddha 2 | अहिरावण और महिरावण से निपटने वाले | निपटने वाले, "who dealt with", is a rather everyday phrase in a praise; the English is just as vague and does not say that Rāma killed them. |
 | Shikshashtakam 8 | वे छलिया जैसा चाहें, वैसा करें | छलिया is warm and usual for Kṛṣṇa, but softer than the Sanskrit lampaṭa, "libertine". Is the softer word right here? |
+
+## The Mahābhārata, in Odia
+
+All 96,781 verses were translated by Claude from the English in this app. 123 random verses were compared with the English by another reading, also by Claude, and no mistake in the sense was found. The whole was not read a second time.
+
+Settled wording:
+
+- Sañjaya and Vidura say ଆପଣ to Dhṛtarāṣṭra, and he ତୁମେ to them. Bhīṣma says ତୁମେ to Yudhiṣṭhira through Books 12 and 13. Arjuna says ଆପଣ to Kṛṣṇa, who says ତୁମେ to him. Kṛṣṇa says ଆପଣ to Yudhiṣṭhira. Husbands say ତୁମେ to their wives, who say ଆପଣ.
+- Dhṛtarāṣṭra speaks plainly of his own sons. In Book 8, chapter 73, Arjuna says ତୁ to Yudhiṣṭhira, because Kṛṣṇa has told him that this word is itself the insult.
+- Animals in fables are told of plainly, unless they teach dharma or go to heaven.
+- Man-lion (the descent of Viṣṇu) ନୃସିଂହ; lion among men ପୁରୁଷସିଂହ; tiger among men ପୁରୁଷବ୍ୟାଘ୍ର; barbarians ମ୍ଳେଚ୍ଛ; steward (Vidura) କ୍ଷତ୍ତା; Sairandhrī ସୈରିନ୍ଧ୍ରୀ; thirty gods ତେତିଶ ଦେବତା, as Odia counts them.
+
+Doubtful places, where the Odia follows the English:
+
+| Verse | Doubt |
+| --- | --- |
+| 3.213.42 | The Sanskrit has "the end of merit", the English "the end of evil". |
+| 6.3.34 | The wells "bellow" in the English; the Sanskrit says that they leap. |
+| 7.10.53 | Mānada may be a title, "giver of honour", and not the name of a fourth son. |
+| 7.69.18 | The English asks whether there is no sin; the Sanskrit says that there is none. |
+| 8.63.6 | The Sanskrit has "your mighty son", the English "the son of the Sūta". |
+| 12.98.30 | "Accused along with his ministers" is uncertain. |
+| 13.61.21 | The man who "lends money" may be one who makes debts. |
+| 13.97.19 | The enemies "do not lay claim" to the land; the Sanskrit rather says that they do not praise it. |
+| 13.146.55 | The Sanskrit has "with feet unwashed", the English "when his feet are well washed", which fits the rule better. |
+| 13.158.10 | "Shaking them off" is uncertain. |
