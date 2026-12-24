@@ -32,7 +32,8 @@ test('two festivals on one day share a card', async ({ page }) => {
   await page.goto('./')
   const card = page.getByRole('region', { name: 'Festival days' })
   await expect(card.getByRole('heading')).toHaveText(['Gītā Jayantī is today for Vaishnavas', 'Vaikuṇṭha Ekādaśī is today for Vaishnavas'])
-  await expect(page.locator('main .filled')).toHaveCount(1)
+  // One main thing to do. The install button below stands outside the cards.
+  await expect(page.locator('main section .filled')).toHaveCount(1)
 })
 
 test('festival days follow the chosen city', async ({ page }) => {

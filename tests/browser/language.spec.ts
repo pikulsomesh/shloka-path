@@ -68,7 +68,7 @@ test('the words are fetched only when they are chosen, and then work offline', a
   try {
     const fetched = () => site.requests.filter((path) => /^assets\/labels-.*\.json$/.test(path))
     await page.goto(site.url)
-    await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
+    await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 60_000 })
     expect(fetched()).toEqual([])
     await page.goto(`${site.url}#/settings`)
     await page.getByRole('main').getByLabel('Language', { exact: true }).selectOption('or')

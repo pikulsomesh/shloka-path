@@ -154,6 +154,6 @@ test('the Ekadashi pages fit the screen', async ({ page }) => {
 test('on the day itself, the full reading has the only filled button on Today', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2027-01-02T18:00:00Z'))
   await page.goto('./')
-  await expect(page.locator('main .filled')).toHaveText(['Start the full reading'])
-  await expect(page.locator('main .filled, main .progress-button.main')).toHaveCount(1)
+  await expect(page.locator('main section .filled')).toHaveText(['Start the full reading'])
+  await expect(page.locator('main section .filled, main .progress-button.main')).toHaveCount(1)
 })

@@ -1,28 +1,27 @@
 <script lang="ts">
+  import { t } from '../lib/labels'
   import { scripts } from '../lib/scripts'
   import { settings, show } from '../lib/settings.svelte'
-  import { texts } from '../lib/text'
   import Meaning from '../meanings/Meaning.svelte'
-  import { nameSource } from '../meanings/sources'
   import TranslationNote from '../meanings/TranslationNote.svelte'
   import { progress } from '../progress/progress.svelte'
   import { nameOfDay } from './name'
 
-  const today = $derived(nameOfDay(progress.today))
-  const name = $derived(today.name)
+  const name = $derived(nameOfDay(progress.today))
+  const address = $derived(name.n ? name.key : name.key.split('/')[0])
 </script>
 
 <section class="card" aria-labelledby="name-of-day">
   <h2 id="name-of-day">Name of the day</h2>
   <p class="sanskrit" lang={scripts[settings.script].lang}>{show(name.roman)}</p>
-  <p class="meaning"><Meaning source={nameSource(name)} english={name.meaning} /></p>
-  <TranslationNote of={[[nameSource(name), name.meaning]]} />
-  {#if name.meaningSource !== 'editorial'}
+  <p class="meaning"><Meaning source={name.source} english={name.meaning} /></p>
+  <TranslationNote of={[[name.source, name.meaning]]} />
+  {#if name.text.id === 'vsn' && name.meaningSource !== 'editorial'}
     <p class="source">{name.meaningSource === 'editorial-from-sastry' ? 'Meaning based on Sastry’s commentary' : 'Meaning by R. A. Sastry, 1927'}</p>
   {/if}
   <p class="links">
-    <a class="go" href="#/read/{today.key}">Name {name.n} of the {texts[0]?.title}, verse {name.verse}</a>
-    <a class="go" href="#/japa/{today.key}">Repeat it 108 times</a>
+    <a class="go" href="#/read/{address}">{name.n ? t`Name ${name.n} of the ${name.text.title}, verse ${name.verse}` : t`${name.text.title}, verse ${name.verse}`}</a>
+    <a class="go" href="#/japa/{name.key}">Repeat it 108 times</a>
   </p>
 </section>
 

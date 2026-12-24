@@ -13,8 +13,8 @@ const test = base.extend<{ site: Awaited<ReturnType<typeof serveCopy>> }>({
   },
 })
 
-/** A first visit saves more than 500 files, which takes a busy machine some seconds. */
-const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
+/** A first visit saves more than 500 files. Firefox on a GitHub Windows machine writes only about five in a second while it is busy. */
+const saved = (page: Page) => expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 60_000 })
 const appCopies = (page: Page) =>
   page.evaluate(async () => (await caches.keys()).filter((name) => name.startsWith('shloka-path-app-')))
 

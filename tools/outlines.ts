@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path'
 import type { Plugin } from 'vite'
 import type { Outline } from '../app/lib/chapters'
 import type { Part } from '../content/types'
+import { listedNames, type ListedNames } from './list-names.ts'
 
 export const outlineOf = ({ section, title, verses }: Part): Outline => ({
   section,
@@ -14,6 +15,7 @@ export const outlineOf = ({ section, title, verses }: Part): Outline => ({
 /**
  * Lets the app load a file of a text with ?outline: which verses it has, without their words. And text.json?parts: every
  * file of the text by its name, except the chapters, which are fetched one at a time. See app/lib/chapters.ts.
+ * With ?listed it gives the names in a list of 108, for the name of the day.
  */
 export function outlines(): Plugin {
   return {
@@ -25,8 +27,9 @@ export function outlines(): Plugin {
         this.addWatchFile(path)
         return JSON.parse(readFileSync(path, 'utf8')) as Part
       }
-      let found: Outline | Record<string, Part>
+      let found: Outline | Record<string, Part> | ListedNames
       if (query === 'outline') found = outlineOf(part(file!))
+      else if (query === 'listed') found = listedNames(part(file!))
       else if (query === 'parts') {
         const folder = dirname(file!)
         const names = readdirSync(folder).filter((name) => /^\d.*(?<!-chapter)\.json$/.test(name))

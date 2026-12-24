@@ -21,7 +21,7 @@ test('meanings in Odia stand beside Sanskrit in Roman and work offline', async (
     await page.reload()
   }
   await page.goto(site.url)
-  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 60_000 })
   expect(translations()).toEqual([])
   await page.goto(`${site.url}#/settings`)
   await page.getByLabel('Language', { exact: true }).selectOption({ label: 'ଓଡ଼ିଆ · Odia' })

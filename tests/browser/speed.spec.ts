@@ -38,7 +38,7 @@ longPage('the commentary opens without a connection', async ({ page }) => {
   // The site goes away, so only what was saved can open. This works in the test version of Safari too.
   const site = await serveCopy()
   await page.goto(site.url)
-  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 20_000 })
+  await expect(page.locator('[data-offline=ready]')).toBeVisible({ timeout: 60_000 })
   site.close()
   // One visit, at a new address. Reloading would return to the saved place in the text, which does not open the word again.
   await page.goto(`${site.url}?again#/read/vsn-names-1/1`)

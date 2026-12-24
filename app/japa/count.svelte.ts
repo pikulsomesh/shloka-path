@@ -45,6 +45,8 @@ class Japa {
   failed = $state(false)
 
   item = $derived(findItem(this.#saved.item) ?? findItem(suggestions[0]!)!)
+  /** Its key, which is known before the words of its text are here. */
+  key = $derived(this.#saved.item)
   vibrate = $derived(this.#saved.vibrate)
   started = $derived(Object.keys(this.#saved.open))
 
