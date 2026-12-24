@@ -17,7 +17,20 @@ test('a long book shows its meanings in Odia, and fetches only that file', async
   const verse = page.locator('.block', { hasText: 'sarva-maṅgala-māṅgalye' }).first()
   await expect(verse.locator('.meaning [lang="or"]')).toContainText('ନାରାୟଣୀ')
   await expect(verse.locator('.meaning [lang="en"]')).toHaveCount(0)
-  expect(new Set(files)).toEqual(new Set(['book-devi-mahatmyam-in-or']))
+  expect(new Set(files)).toEqual(new Set(['book-devi-mahatmyam-1-02-in-or']))
+})
+
+test('a chapter of a very long book fetches only its own piece of the Odia, and the next chapters theirs', async ({ page }) => {
+  await read(page, { meanings: 'or', pages: 'scroll' })
+  const files = translations(page)
+  await page.goto('#/book/ramcharitmanas/bala/1-10')
+  await expect(page.locator('.block .meaning [lang="or"]').first()).toBeVisible()
+  await expect(page.locator('.block .meaning [lang="en"]')).toHaveCount(0)
+  expect(new Set(files)).toEqual(new Set(['book-ramcharitmanas-bala-01-in-or']))
+  await page.goto('#/book/ramcharitmanas/uttara/121-130')
+  await expect(page.locator('.block .meaning [lang="or"]').first()).toBeVisible()
+  await expect(page.locator('.block .meaning [lang="en"]')).toHaveCount(0)
+  expect(new Set(files).size).toBe(2)
 })
 
 test('the meaning follows the chosen language while a page of a Vedic text is open', async ({ page }) => {

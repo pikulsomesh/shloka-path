@@ -22,7 +22,8 @@
   import { loadChapter, loadIndex } from './load'
   import OdiaLettersButton from './OdiaLettersButton.svelte'
   import { odia, odiaLetters } from './odia-letters.svelte'
-  import { bookMeaning, loadBookMeanings, meaningsOf, nameOfBlock } from './meanings.svelte'
+  import { bookMeaning, loadBookMeanings, meaningsOf } from './meanings.svelte'
+  import { nameOfBlock } from './name-of-block'
   import { keepPlaceIn } from './place'
   import type { BookVerse } from '../../tools/books/format'
   import type { BookIndex, IndexedChapter, PackedChapter } from './types'
@@ -48,7 +49,7 @@
   const items = $derived(blocks?.map((block, i) => ({ id: String(i), block, i })) ?? [])
   type Item = (typeof items)[number]
   /** The last part of the address: the verse's number, or its place where it has none. */
-  const nameOf = ({ block, i }: Item) => nameOfBlock(block, i)
+  const nameOf = ({ i }: Pick<Item, 'i'>) => nameOfBlock(blocks!, i)
   let start = $derived(Math.max(0, items.findIndex((item) => nameOf(item) === verse)))
   const toned = $derived(blocks?.some(({ lines }) => lines.some(hasTones)) ?? false)
   const bookLanguage = $derived(index?.language ?? 'sa')
@@ -66,7 +67,7 @@
   })
 
   $effect(() => {
-    void loadBookMeanings(book.id)
+    if (here) void loadBookMeanings(book.id, here.entry.file)
   })
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
@@ -87,14 +88,14 @@
       if ((block.language ?? bookLanguage) !== 'sa' || !block.lines.length) return []
       const words = block.lines[0]!.split(' ')
       const verse: PlayerVerse = {
-        id: `book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
+        id: `book/${book.id}/${division}/${chapter}/${nameOf({ i })}`,
         label: block.number ? t`Verse ${block.number}` : `${words.slice(0, 3).join(' ')}${words.length > 3 ? '…' : ''}`,
         text: { id: `book/${book.id}`, title: book.title, sanskrit: true },
         sectionId: `${division}/${chapter}`,
         section,
         metre: block.prose ? 'prose' : undefined,
         lines: linesOf(block),
-        page: `#/book/${book.id}/${division}/${chapter}/${nameOf({ id: '', block, i })}`,
+        page: `#/book/${book.id}/${division}/${chapter}/${nameOf({ i })}`,
       }
       return { verse, block: i }
     })
@@ -124,7 +125,7 @@
       recordedIn(book.id, index.divisions.length, division, chapter, blocks).then((lines) => (recorded = lines), () => {})
       await tick()
       if (settings.pages !== 'scroll') return
-      const target = verse ? blocks.findIndex(({ number }, i) => number === verse || `x${i}` === verse) : -1
+      const target = verse ? blocks.findIndex((_, i, all) => nameOfBlock(all, i) === verse) : -1
       const block = target >= 0 && document.getElementById(`block-${target}`)
       if (block) void holdInView(block)
       else keepPlaceIn(book.id, `${division}/${chapter}`)
@@ -154,7 +155,7 @@
     waiting = setTimeout(() => {
       if (!blocks || settings.pages !== 'scroll') return
       const top = blocks.findIndex((_, i) => (document.getElementById(`block-${i}`)?.getBoundingClientRect().bottom ?? 0) > 80)
-      if (top >= 0) keepPlaceIn(book.id, top === 0 ? `${division}/${chapter}` : `${division}/${chapter}/${blocks[top]!.number ?? `x${top}`}`)
+      if (top >= 0) keepPlaceIn(book.id, top === 0 ? `${division}/${chapter}` : `${division}/${chapter}/${nameOfBlock(blocks, top)}`)
     }, 300)
   }
 
@@ -223,7 +224,7 @@
       {/each}
       {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
-        {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOfBlock(block, i)}`, block.meaning))}
+        {const meaning = $derived(bookMeaning(book.id, here!.entry.file, `${division}/${chapter}/${nameOf({ i })}`, block.meaning))}
         <p class="meaning"><Translated {...meaning} /></p>
       {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
@@ -231,7 +232,7 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id, here.entry.file)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}
