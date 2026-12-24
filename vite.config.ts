@@ -40,8 +40,8 @@ export default defineConfig({
           const [, language, text] = /content\/meanings\/(\w+)\/([\w-]+)\.json$/.exec(file) ?? []
           const [, book, part] = /app\/books\/packed\/([\w-]+)\/([\w-]+)\.json$/.exec(file) ?? []
           if (book) return `assets/book-${book}-${part}-[hash][extname]`
-          const [, into, long] = /content\/book-meanings\/(\w+)\/([\w-]+)\.json$/.exec(file) ?? []
-          if (into) return `assets/book-${long}-in-${into}-[hash][extname]`
+          const [, into, long, piece] = /app\/books\/packed-in\/(\w+)\/([\w-]+)\/([\w-]+)\.json$/.exec(file) ?? []
+          if (into) return `assets/book-${long}-${piece}-in-${into}-[hash][extname]`
           return language ? `assets/meanings-${language}-${text}-[hash][extname]` : 'assets/[name]-[hash][extname]'
         },
       },

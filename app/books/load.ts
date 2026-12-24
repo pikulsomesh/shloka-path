@@ -51,7 +51,7 @@ export async function savedPart(book: string, division?: string): Promise<number
   try {
     const cache = await caches.open(CACHE)
     const kept = new Set((await cache.keys()).map(({ url }) => new URL(url).pathname))
-    const files = filesOf(book, division)
+    const files = [...filesOf(book, division), ...meaningFilesOf(book, settings.meanings, division)]
     return files.filter((url) => kept.has(new URL(url, location.href).pathname)).length / files.length
   } catch {
     return undefined
@@ -60,7 +60,7 @@ export async function savedPart(book: string, division?: string): Promise<number
 
 /** Saves the whole book by opening each of its files once, because the service worker keeps what is opened. */
 export async function saveBook(book: string, progress: (part: number) => void, division?: string): Promise<void> {
-  const files = [...filesOf(book, division), ...meaningFilesOf(book, settings.meanings)]
+  const files = [...filesOf(book, division), ...meaningFilesOf(book, settings.meanings, division)]
   let next = 0
   let done = 0
   const worker = async () => {
@@ -76,6 +76,6 @@ export async function saveBook(book: string, progress: (part: number) => void, d
 
 export async function removeBook(book: string, division?: string): Promise<void> {
   const cache = await caches.open(CACHE)
-  const files = new Set(filesOf(book, division).filter((url) => !division || url !== urlOf(book, 'index')).concat(division ? [] : meaningFilesOf(book)).map((url) => new URL(url, location.href).pathname))
+  const files = new Set(filesOf(book, division).filter((url) => !division || url !== urlOf(book, 'index')).concat(meaningFilesOf(book, undefined, division)).map((url) => new URL(url, location.href).pathname))
   for (const request of await cache.keys()) if (files.has(new URL(request.url).pathname)) await cache.delete(request)
 }

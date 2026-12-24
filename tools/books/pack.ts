@@ -1,15 +1,18 @@
-// Packs the long books for the app: an index for each, and its chapters in files of about 200 KB. vite.config.ts runs
-// this first, so the packed files are never edited or committed.
+// Packs the long books for the app: an index for each, and its chapters in files of about 200 KB. The translated meanings
+// are packed beside them, one file for each file of chapters, so that a chapter never fetches those of the whole book.
+// vite.config.ts runs this first, so the packed files are never edited or committed.
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { BookInfo } from '../../content/books.types.ts'
 import type { BookIndex, PackedChapter } from '../../app/books/types.ts'
+import { currentTranslations, languagesOf } from '../book-translations.ts'
 import { readChapter } from './format.ts'
 
 const SIZE = 200_000
 const root = fileURLToPath(new URL('../../content/books/', import.meta.url))
 const out = fileURLToPath(new URL('../../app/books/packed/', import.meta.url))
+const outIn = fileURLToPath(new URL('../../app/books/packed-in/', import.meta.url))
 
 const save = (path: string, data: unknown) => {
   const text = JSON.stringify(data)
@@ -48,10 +51,31 @@ export function packBook(info: BookInfo, chapterSource: (division: string, chapt
   return { index: { ...info, divisions, ...(complete && { meanings: true as const }) }, files }
 }
 
+/** The translated meanings of a book, in files with the same names as those of its chapters. */
+export function packMeanings(files: Record<string, Record<string, unknown>>, translations: Record<string, string>): Record<string, Record<string, string>> {
+  const fileOf = new Map(Object.entries(files).flatMap(([file, chapters]) => Object.keys(chapters).map((chapter) => [chapter, file] as const)))
+  const packed: Record<string, Record<string, string>> = {}
+  for (const [address, text] of Object.entries(translations)) (packed[fileOf.get(address.slice(0, address.lastIndexOf('/')))!] ??= {})[address] = text
+  return packed
+}
+
+function saveMeanings(book: string, files: Record<string, Record<string, unknown>>): void {
+  for (const language of languagesOf(book)) {
+    const folder = join(outIn, language, book)
+    mkdirSync(folder, { recursive: true })
+    const packed = packMeanings(files, currentTranslations(language, book))
+    for (const old of readdirSync(folder)) if (!packed[old.replace('.json', '')]) rmSync(join(folder, old))
+    for (const [name, meanings] of Object.entries(packed)) save(join(folder, `${name}.json`), meanings)
+  }
+}
+
 export function packBooks(): void {
   const ids = existsSync(root) ? readdirSync(root, { withFileTypes: true }).filter((entry) => entry.isDirectory()).map((entry) => entry.name) : []
   mkdirSync(out, { recursive: true })
   for (const old of readdirSync(out)) if (old !== 'list.json' && !ids.includes(old)) rmSync(join(out, old), { recursive: true })
+  mkdirSync(outIn, { recursive: true })
+  for (const language of readdirSync(outIn))
+    for (const old of readdirSync(join(outIn, language))) if (!ids.includes(old) || !languagesOf(old).includes(language)) rmSync(join(outIn, language, old), { recursive: true })
   const list = ids.flatMap((id) => {
     const info: BookInfo = JSON.parse(readFileSync(join(root, id, 'book.json'), 'utf8'))
     if (info.id !== id) throw new Error(`content/books/${id}/book.json has the id "${info.id}"`)
@@ -68,6 +92,7 @@ export function packBooks(): void {
     for (const old of readdirSync(folder)) if (!wanted.has(old)) rmSync(join(folder, old))
     save(join(folder, 'index.json'), index)
     for (const [name, chapters] of Object.entries(files)) save(join(folder, `${name}.json`), chapters)
+    saveMeanings(id, files)
     const language = info.language ?? 'sa'
     const bytes = (start = '') => Object.entries(files).reduce((sum, [name, chapters]) => sum + (name.startsWith(start) ? Buffer.byteLength(JSON.stringify(chapters)) : 0), 0)
     const alone = index.divisions.flatMap(({ id: division, alone, chapters }) => (alone ? [{ id, division, ...alone, language, chapters: chapters.length, bytes: bytes(`${division}-`) }] : []))

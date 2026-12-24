@@ -67,7 +67,7 @@
   })
 
   $effect(() => {
-    void loadBookMeanings(book.id)
+    if (here) void loadBookMeanings(book.id, here.entry.file)
   })
 
   /** A metre that breaks the line in the right place. The books do not name their metres. */
@@ -224,7 +224,7 @@
       {/each}
       {#if placeOf.has(i)}<ChantFrom items={chanted} at={placeOf.get(i)!} />{/if}
       {#if block.meaning && (settings.pages === 'scroll' || settings.withMeaning === 'on')}
-        {const meaning = $derived(bookMeaning(book.id, `${division}/${chapter}/${nameOf({ i })}`, block.meaning))}
+        {const meaning = $derived(bookMeaning(book.id, here!.entry.file, `${division}/${chapter}/${nameOf({ i })}`, block.meaning))}
         <p class="meaning"><Translated {...meaning} /></p>
       {/if}
       {#if block.number}<span class="number"><span class="sr-only">Verse{' '}</span>{block.number}</span>{/if}
@@ -232,7 +232,7 @@
 {/snippet}
 
 {#if blocks && here && settings.pages !== 'scroll'}
-  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
+  <Pages title={sayName(book.title)} {items} {start} {place} {onturn} close="#/book/{book.id}" list="#/book/{book.id}/{division}" redraw={[blocks, odia.letters, meaningsOf(book.id, here.entry.file)]} letters={!inOdia} sanskrit={bookLanguage === 'sa'}>
     {#snippet choices()}{#if toned}{@render tones()}{/if}{#if inOdia}<OdiaLettersButton />{/if}{/snippet}
     {#snippet item({ block, i })}
       {#if i === 0}{@render intro(here.entry)}{@render aboutTones()}{/if}

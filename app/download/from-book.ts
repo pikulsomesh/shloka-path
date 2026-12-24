@@ -30,7 +30,7 @@ function langIn(language: string, written: string): string {
 /** Books do not name their metres, so a line is split in half where its length is that of a known metre. */
 const HALVES: Record<number, string> = { 16: 'anushtubh', 22: 'trishtubh', 24: 'jagati', 28: 'vasantatilaka', 30: 'malini', 34: 'mandakranta', 38: 'shardulavikridita', 42: 'sragdhara' }
 
-function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, address: string): Block[][] {
+function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, file: string, address: string): Block[][] {
   return chapter.map((block, b) => {
     const language = block.language ?? bookLanguage
     const out: Block[] = []
@@ -48,7 +48,7 @@ function versesOf(chapter: PackedChapter, bookLanguage: string, book: string, ad
       } else out.push(sanskritLine({ printed: line, easy: line, words: [] }, 'printed', HALVES[countSyllables(line)] ?? 'prose', i === block.lines.length - 1 ? '॥' : '।'))
     }
     if (block.meaning) {
-      out.push({ kind: 'meaning', ...bookMeaning(book, `${address}/${nameOfBlock(chapter, b)}`, block.meaning) })
+      out.push({ kind: 'meaning', ...bookMeaning(book, file, `${address}/${nameOfBlock(chapter, b)}`, block.meaning) })
     }
     return out
   })
@@ -76,8 +76,8 @@ export function copyOfBook(index: BookIndex, part: Part): Copy {
     group: sayName(group),
     title: [t`Chapter ${chapter.id}`, chapter.title && sayName(chapter.title)].filter(Boolean).join(': '),
     load: async () => {
-      await loadBookMeanings(index.id)
-      const verses = versesOf(await loadChapter(index.id, division, chapter), language, index.id, `${division}/${chapter.id}`)
+      await loadBookMeanings(index.id, chapter.file)
+      const verses = versesOf(await loadChapter(index.id, division, chapter), language, index.id, chapter.file, `${division}/${chapter.id}`)
       return chapter.note ? [[{ kind: 'note', lang: menuLanguage(), text: sayNote(chapter.note) }], ...verses] : verses
     },
   }))
