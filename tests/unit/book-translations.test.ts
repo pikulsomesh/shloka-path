@@ -23,3 +23,9 @@ test.for(['hi', 'or'])('every meaning of the Devi Mahatmyam is translated in %s'
   const missing = englishOfBook('devi-mahatmyam').filter(({ address, english }) => all[address]?.[0] !== fingerprint(english))
   expect(missing.map(({ address }) => address)).toEqual([])
 })
+
+test.for(['lakshmi-purana', 'salabega'])('every meaning of %s is translated in Odia', (book) => {
+  const all = bookTranslations('or', book)
+  const missing = englishOfBook(book).filter(({ address, english }) => all[address]?.[0] !== fingerprint(english))
+  expect(missing.map(({ address }) => address)).toEqual([])
+})

@@ -33,3 +33,12 @@ test('a language without a translation of the book keeps the English', async ({ 
   await expect(page.locator('.block', { hasText: 'sarva-maṅgala-māṅgalye' }).first().locator('.meaning [lang="en"]')).toContainText('You who are the good in all that is good')
   expect(files).toEqual([])
 })
+
+test('the Odia books show their meanings in modern Odia', async ({ page }) => {
+  await read(page, { meanings: 'or', pages: 'scroll' })
+  await page.goto('#/book/lakshmi-purana/1/1/1')
+  await expect(page.locator('.block .meaning [lang="or"]').first()).toContainText('ଆପଣଙ୍କୁ ପ୍ରଣାମ')
+  await page.goto('#/book/salabega/1/1/1')
+  await expect(page.locator('.block .meaning [lang="or"]').first()).toContainText('ମତ୍ତ ହାତୀ')
+  await expect(page.locator('.block .meaning [lang="en"]')).toHaveCount(0)
+})
