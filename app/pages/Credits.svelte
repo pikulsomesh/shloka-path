@@ -124,7 +124,9 @@
   Varakhedi and his team made the e-text, and Dominik Wujastyk and Patrick Mc Allister prepared it for
   <a class="within" href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
-  signs and verse numbers regular, and left out the footnotes. Our version is shared under the same licence.
+  signs and verse numbers regular, and left out the footnotes. We wrote the English meanings from the Sanskrit.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/tree/main/content/sources/mahabharata/doubts">Verses that are hard to read in the source are listed</a>.
+  Our version is shared under the same licence.
 </p>
 <p>
   The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
