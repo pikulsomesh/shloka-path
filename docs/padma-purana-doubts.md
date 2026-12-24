@@ -1,6 +1,6 @@
 # Padma Purāṇa: verses that are hard or look damaged in the source
 
-The Sanskrit text stands as the source has it. The English meanings were written by Claude on 23 December 2026 from the Sanskrit alone, without a published translation. All 50,347 were then read a second time against the Sanskrit, also by Claude, and 878 were corrected. No printed edition was compared, and no person has checked them.
+The Sanskrit text stands as the source has it. The English meanings were written by Claude on 23 December 2026 from the Sanskrit alone, without a published translation. All 50,347 were then read a second time against the Sanskrit, also by Claude, and 878 were corrected. No printed edition was compared.
 
 Each line names a verse by chapter and number. "Read as" and "source has" give the word the meaning follows, where the printed word looks like a typing mistake. "Uncertain" marks a verse whose meaning says in the app that its wording is uncertain. "Doubt" marks a verse that could also mean something else. A printed edition would settle most of these.
 
