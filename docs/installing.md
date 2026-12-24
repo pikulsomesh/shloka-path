@@ -1,6 +1,6 @@
 # Installing on each device
 
-The Help page (`#/help/install`) shows only the steps for the reader's own device and browser. The code is `app/lib/device.ts` (what the reader is using) and `app/help/guides.ts` (the steps). Tests: `tests/unit/install.test.ts` and `tests/browser/install.spec.ts`.
+Home has an “Install the app” button below the name of the day (`app/help/InstallButton.svelte`). It opens the browser’s install window, or this page where the browser offers none. The Help page (`#/help/install`) shows only the steps for the reader's own device and browser. The code is `app/lib/device.ts` (what the reader is using) and `app/help/guides.ts` (the steps). Tests: `tests/unit/install.test.ts` and `tests/browser/install.spec.ts`.
 
 | Device | Browser | Way to install | Install button in the app | Source, read December 2026 |
 |---|---|---|---|---|

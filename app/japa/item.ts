@@ -5,7 +5,7 @@ import type { Hit } from '../reader/search'
 
 /** Something to repeat: one name, or one printed line. */
 export interface Item {
-  /** "<verse id>/<name number>", or "<verse id>/line-<n>" counting from 1. It is also the address after #/japa/. */
+  /** "<verse id>/<name number>", or counting from 1, "<verse id>/line-<n>" or "<verse id>/word-<n>". It is also the address after #/japa/. */
   key: string
   verse: Verse
   roman: string
@@ -28,7 +28,9 @@ export function findItem(key: string): Item | undefined {
     const line = verse.lines[Number(lineNumber) - 1]
     return line && { key, verse, roman: line.printed, line, meaning: verse.lines.length === 1 ? verse.meaning : undefined, source: verseSource(verse) }
   }
-  const word = verse.lines.flatMap(({ words }) => words).find(({ name }) => name !== undefined && String(name) === part)
+  const words = verse.lines.flatMap(({ words }) => words)
+  const wordNumber = /^word-([1-9]\d*)$/.exec(part)?.[1]
+  const word = wordNumber ? words[Number(wordNumber) - 1] : words.find(({ name }) => name !== undefined && String(name) === part)
   return word && { key, verse, roman: word.form, name: word.name, meaning: nameOf(word)?.meaning ?? word.meaning, source: sourceOf(word) }
 }
 

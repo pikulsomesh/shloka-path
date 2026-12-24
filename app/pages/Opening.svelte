@@ -3,7 +3,6 @@
   import Days from '../ekadashi/Days.svelte'
   import StartReading from '../ekadashi/StartReading.svelte'
   import { currentDay } from '../ekadashi/today.svelte'
-  import { install } from '../help/install.svelte'
   import { welcome } from '../help/welcome.svelte'
   import { t } from '../lib/labels'
   import Lotus from '../lib/Lotus.svelte'
@@ -63,7 +62,6 @@
     <span class="more">
       <a class="chip" href="#/library">See every book</a>
       <a class="chip" href="#/help/marks">How to read the marks</a>
-      {#if !install.installed}<a class="chip" href="#/help/install">Install the app</a>{/if}
       <button type="button" class="chip" onclick={() => welcome.close()}>Not now</button>
     </span>
     {#if syncEnabled && !syncing.signedIn}

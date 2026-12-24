@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest'
-import { nameOfDay } from '../../../app/daily/name'
+import { books, nameOfDay } from '../../../app/daily/name'
 import { findItem, keyOf, suggestions } from '../../../app/japa/item'
 import { names } from '../../../app/lib/text'
 import { addDays } from '../../../app/progress/days'
@@ -32,15 +32,35 @@ describe('what can be repeated', () => {
 })
 
 describe('the name of the day', () => {
-  test('goes through all 1,000 names in order, and each is in its verse', () => {
-    const seen = names.map((_, i) => nameOfDay(addDays('2026-12-21', i)))
-    expect(seen.map(({ name }) => name.n)).toEqual(names.map(({ n }) => n))
-    for (const { name, key } of seen) expect(findItem(key)?.name, key).toBe(name.n)
+  const from = (count: number) => Array.from({ length: count }, (_, i) => nameOfDay(addDays('2026-12-24', i)))
+
+  test('every name can be repeated, has a meaning, and is one name', () => {
+    for (const { key, roman, meaning, n } of books.flatMap((book) => book.map((name) => name()))) {
+      expect(findItem(key), key).toMatchObject(n ? { name: n } : { roman })
+      expect(meaning, key).toBeTruthy()
+      expect(['and', 'also', 'thus', 'so'], key).not.toContain(meaning)
+    }
   })
 
-  test('begins again, and works before the first day', () => {
-    expect(nameOfDay(addDays('2026-12-21', 1000)).name.n).toBe(1)
-    expect(nameOfDay('2026-12-20').name.n).toBe(1000)
+  test('a name said between oṃ and namaḥ brings the meaning of the name', () => {
+    expect(findItem('hanuman-108-names-1/line-1')?.roman).toBe('oṃ āñjaneyāya namaḥ')
+    expect(findItem('shiva-108-names-1/word-1')).toMatchObject({ roman: 'śivaḥ', meaning: 'the auspicious' })
+  })
+
+  test('is the same for one day, and comes from every book in turn', () => {
+    expect(nameOfDay('2026-12-24')).toEqual(nameOfDay('2026-12-24'))
+    const used = new Set(from(2 * books.length).map(({ text }) => text.id))
+    expect(used.size).toBe(books.length)
+    expect(nameOfDay('2020-01-01').roman).toBeTruthy()
+  })
+
+  test('changes its book every day, and a name does not come back before the others of its book', () => {
+    const drawn = from(1500)
+    drawn.slice(1).forEach(({ text }, i) => expect(text.id).not.toBe(drawn[i]!.text.id))
+    const times = new Map<string, number>()
+    for (const { key } of drawn) times.set(key, (times.get(key) ?? 0) + 1)
+    // 1,500 days are 136 rounds, so they touch at most three passes through a list of about a hundred.
+    expect(Math.max(...times.values())).toBeLessThanOrEqual(3)
   })
 })
 

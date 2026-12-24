@@ -45,3 +45,24 @@ test('the install button opens the browser’s own window, and the steps stay if
   await page.evaluate(() => dispatchEvent(new Event('appinstalled')))
   await expect(section.getByText('You are using the installed app.')).toBeVisible()
 })
+
+test('Home has the install button right below the name of the day, until the app is installed', async ({ page }) => {
+  await page.goto('./')
+  const link = page.getByRole('link', { name: 'Install the app' })
+  await expect(link).toHaveAttribute('href', '#/help/install')
+  await expect(page.locator('section[aria-labelledby="name-of-day"] + p').getByRole('link')).toHaveText('Install the app')
+
+  await page.evaluate(() => {
+    const offer = Object.assign(new Event('beforeinstallprompt', { cancelable: true }), {
+      prompt: async () => { document.title = 'asked' },
+    })
+    dispatchEvent(offer)
+  })
+  await page.getByRole('button', { name: 'Install the app' }).click()
+  await expect(page).toHaveTitle('asked')
+  // The browser asks only once, so after a refusal the button leads to the steps.
+  await expect(link).toBeVisible()
+  await page.evaluate(() => dispatchEvent(new Event('appinstalled')))
+  await expect(link).toHaveCount(0)
+  await expect(page.getByRole('region', { name: 'Name of the day' })).toBeVisible()
+})
