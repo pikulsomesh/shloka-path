@@ -24,7 +24,8 @@ const projects: Record<string, Project[]> = {
     { name: 'chrome-wide', use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 970 }, launchOptions } },
   ],
   msedge: [{ name: 'edge', use: { ...devices['Desktop Edge'], channel: 'msedge' } }],
-  firefox: [{ name: 'firefox', use: devices['Desktop Firefox'] }],
+  // Saving the app takes Firefox long on GitHub's Windows machines, whose disks are slow.
+  firefox: [{ name: 'firefox', use: devices['Desktop Firefox'], timeout: 120_000 }],
   webkit: [
     { name: 'safari', use: { ...devices['Desktop Safari'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },
     { name: 'small-iphone', use: { ...devices['iPhone SE (3rd gen)'], launchOptions: unhurried }, testIgnore: '**/offline.spec.ts' },

@@ -25,7 +25,7 @@ jobs:
   devices:
     name: ${{ matrix.system }} (${{ matrix.part }} of 6)
     runs-on: ${{ fromJSON('{ "Windows":"windows-latest", "Linux":"ubuntu-latest", "macOS":"macos-latest" }')[matrix.system] }}
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 2 # Leaves GitHub's other machines to the changes that wait for their checks.

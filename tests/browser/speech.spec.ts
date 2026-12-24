@@ -23,7 +23,7 @@ test.afterAll(() => host.close())
 test.beforeEach(() => void (asked = []))
 
 /** Read from the settings of the test, because the page may be reloading itself just now. */
-const onIphone = () => !!test.info().project.use.userAgent?.includes('iPhone')
+const onOneCore = () => /iPhone|iPad/.test(test.info().project.use.userAgent ?? '')
 
 /** The page opens a second time, at an address where it may use several processor cores. */
 async function open(page: Page, address = './#/speech-test') {
@@ -31,8 +31,8 @@ async function open(page: Page, address = './#/speech-test') {
     globalThis.speechTestModel = model
   }, testModel(`http://localhost:${(host.address() as AddressInfo).port}/`))
   await page.goto(address)
-  // iPhones stay on one core, so they stay at the normal address.
-  if (!onIphone()) await page.waitForURL(/isolated/)
+  // iPhones and iPads stay on one core, so they stay at the normal address.
+  if (!onOneCore()) await page.waitForURL(/isolated/)
   await page.waitForLoadState()
   await expect(page.getByRole('heading', { name: 'Speech checking trial' })).toBeVisible()
 }
@@ -150,7 +150,7 @@ async function timed(page: Page) {
 }
 
 test('times the model on several cores, and leaves the rest of the app alone', async ({ page }) => {
-  test.skip(onIphone(), 'iPhones use one core.')
+  test.skip(onOneCore(), 'iPhones and iPads use one core.')
   await open(page)
   await timed(page)
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Home' }).click()
