@@ -5,15 +5,15 @@
   "order": 31,
   "language": "awa",
   "script": "devanagari",
-  "source": "The open collection DharmicData by Bhavy Khatri, taken from the Ramcharitmanas site of IIT Kanpur. The last section of each of the books 2 to 7, which it lacks, comes from the open package hindu-devotional-texts 0.8.0, which also has most of the English meanings. The closing verses of Ayodhyā 326, Araṇya 46 and Laṅkā 121, which neither has, come from Hindi Wikisource, pages 738, 807, 1069 and 1070 of the edition printed by the Belvedere Press, Prayag, in 1925",
+  "source": "The open collection DharmicData by Bhavy Khatri, taken from the Ramcharitmanas site of IIT Kanpur. The last section of each of the books 2 to 7, which it lacks, comes from the open package hindu-devotional-texts 0.8.0. The closing verses of Ayodhyā 326, Araṇya 46 and Laṅkā 121, which neither has, come from Hindi Wikisource, pages 738, 807, 1069 and 1070 of the edition printed by the Belvedere Press, Prayag, in 1925",
   "licence": "The poem is old and free to use. DharmicData: Open Database License (ODbL) 1.0, which also covers this copy of the text. hindu-devotional-texts: MIT. Hindi Wikisource: CC BY-SA 4.0",
   "edition": "The sources do not name the printed edition. The dohas are numbered as in the copies commonly read today: 361, 326, 46, 30, 60, 121 and 130 in the seven books.",
   "gaps": [
     "The closing verses of Ayodhyā 326 and Araṇya 46 come from scanned pages. Slips of the scan were corrected with the help of the explanation printed below each verse.",
     "The two Sanskrit verses at the very end of the poem were misspelled in the source. Their spelling was corrected with the 1925 print.",
-    "Clear slips of typing were corrected, such as मुददित for मुदित. A missing word was filled in from the 1925 print in two lines: जोग in Bāl 206 and तोहि in Sundar 32."
+    "Slips of typing were corrected in more than 250 places, such as मुददित for मुदित and मानु for भानु, nearly all with the help of the 1925 print. A missing word was filled in from that print in five lines: हर in Bāl 145, जोग in Bāl 206, गति in Ayodhyā 318, जाइ in Kishkindhā 2 and तोहि in Sundar 32."
   ],
-  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. Of the English meanings, 1,073 come from an open package, and the other 483 were written for this app. Each one covers the lines above it, back to the meaning before.",
+  "state": "The language is Awadhi. The opening verses of each book and two hymns are in Sanskrit, and each is marked. The English meanings were written for this app, one for each verse. A chaupai passage is divided into verses of two lines, or three where the number of lines is odd.",
   "divisions": [
     {
       "id": "bala",

@@ -12,6 +12,16 @@ function chaptersAsked(page: Page): string[] {
   return asked
 }
 
+/**
+ * Keeps these files from the page. The answer brings the connection back, but only once the page is opened again. The
+ * page also asks for a missing chapter by itself, which on a slow machine came before the tap on "Try again".
+ */
+async function cutOff(page: Page, files: string): Promise<() => void> {
+  let off = true
+  await page.route(files, (route) => (off ? route.abort() : route.continue()))
+  return () => page.on('request', (request) => { if (request.isNavigationRequest()) off = false })
+}
+
 test.use({ serviceWorkers: 'block' })
 longPage.use({ serviceWorkers: 'block' })
 
@@ -108,11 +118,11 @@ test('a full screen of verses still fits when a chapter arrives late', async ({ 
 })
 
 test('a page whose chapter cannot be fetched says so', async ({ page }) => {
-  await page.route('**/02-chapter-*', (route) => route.abort())
+  const connect = await cutOff(page, '**/02-chapter-*')
   await page.goto('./#/read/gita-1-47')
   await next(page).click()
   await expect(page.getByRole('alert')).toContainText('could not be fetched')
-  await page.unroute('**/02-chapter-*')
+  connect()
   await page.getByRole('button', { name: 'Try again' }).click()
   await expect(page.locator('#gita-2-1')).toContainText('Madhusūdana spoke')
 })
@@ -134,10 +144,10 @@ test('pages that show one verse draw it when its chapter arrives', async ({ page
 })
 
 test('a chapter that cannot be fetched says so, and can be tried again', async ({ page }) => {
-  await page.route('**/05-chapter-*', (route) => route.abort())
+  const connect = await cutOff(page, '**/05-chapter-*')
   await page.goto('./#/read/gita-5-1')
   await expect(page.getByRole('alert')).toContainText('could not be fetched')
-  await page.unroute('**/05-chapter-*')
+  connect()
   await page.getByRole('button', { name: 'Try again' }).click()
   await expect(page.locator('#gita-5-1')).toContainText('saṃnyāsaṃ')
 })

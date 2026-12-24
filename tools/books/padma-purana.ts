@@ -251,7 +251,7 @@ if (import.meta.main) {
     source: 'Sanskrit Wikisource, where above all the user Puranastudy added it',
     licence: 'CC BY-SA 4.0',
     edition: `The text as it stands on Sanskrit Wikisource, in seven parts with ${chapters.length} chapters. Its pages were last changed between 2015 and ${newest.slice(0, 4)}, and were read on 22 December 2026. Notes at the end of the first and the last part say that the text was typed from an edition by Khemraj Shri Krishna Das, 1984, for the Vedic Literature Collection of Maharishi University of Management. We have not compared it with that book. Other versions of the Purāṇa have five or six parts, in another order, so a chapter number from another book may not match.`,
-    state: 'The whole text is here in Sanskrit. The chapters on the 26 Ekādaśīs of the year, 38 to 63 of the Uttara Khaṇḍa, also have English meanings. The other chapters have none yet, and word breaks are only in chapter 40.',
+    state: 'The whole Sanskrit text, with an English meaning for every verse. Word breaks are only in chapter 40 of the Uttara Khaṇḍa.',
     gaps: [
       `The end of ${cut.length} chapters is missing in the source: ${list(cut)}.`,
       `The text was compared with the number of verses in the source’s own table of contents. ${agree} of the ${counted} chapters that could be compared agree, and most of the others differ by a few verses or by a slip in the table.`,

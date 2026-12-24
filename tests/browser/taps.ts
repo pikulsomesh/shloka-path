@@ -36,20 +36,20 @@ export async function printTaps(page: Page, { status, expectedStatus, title }: T
 }
 
 /**
- * Taps a link far down a long page, such as the next chapter. The verses on the way take their real height only when the
- * page gets there, and the letters may arrive late, so the link can move just after the scroll and the tap would miss it.
- * A reader taps what stands still, and so does this: once the link has kept its place on the screen for half a second.
+ * Taps something once it has kept its place on the screen for half a second, as a reader does. A tap aimed earlier can miss:
+ * the verses above a link far down a long page take their real height only when the page gets there, letters may arrive
+ * late, and the panel behind "Aa" moves up by 44 pixels just after its other letters open.
  */
-export async function tapFarDown(link: Locator): Promise<void> {
-  const page = link.page()
+export async function tapWhenStill(target: Locator): Promise<void> {
+  const page = target.page()
   await page.evaluate(() => document.fonts.ready)
-  const place = async () => (await link.boundingBox())?.y
+  const place = async () => (await target.boundingBox())?.y
   await expect(async () => {
-    await link.scrollIntoViewIfNeeded()
+    await target.scrollIntoViewIfNeeded()
     const before = await place()
     await page.waitForTimeout(500)
-    await expect(link).toBeInViewport()
+    await expect(target).toBeInViewport()
     expect(await place()).toBe(before)
   }).toPass({ timeout: 15_000 })
-  await link.click()
+  await target.click()
 }

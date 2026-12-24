@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect } from '@playwright/test'
 import { test } from './scroll'
-import { noteTaps, printTaps, tapFarDown } from './taps'
+import { noteTaps, printTaps, tapWhenStill } from './taps'
 
 test.beforeEach(({ page }) => noteTaps(page))
 test.afterEach(({ page }, info) => printTaps(page, info))
@@ -45,7 +45,7 @@ test('the pages of the Odia books have no accessibility faults and fit the scree
 test('a chapter of the Odia Bhagabata turns to the next one', async ({ page }) => {
   await page.goto('#/book/odia-bhagabata/10/1')
   await expect(page.locator('#block-0')).toBeVisible()
-  await tapFarDown(page.getByRole('link', { name: /Chapter 2/ }))
+  await tapWhenStill(page.getByRole('link', { name: /Chapter 2/ }))
   await expect(page.getByRole('heading', { level: 1 })).toContainText('2')
 })
 

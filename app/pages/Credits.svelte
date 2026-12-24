@@ -105,7 +105,8 @@
   The complete Padma Purāṇa was typed by Naresh Prasad Singh, and proofread by Maya Nand Sastri and Rashmi Sharma, for the
   <a class="within" href="https://vedicreserve.miu.edu/puran.htm">Vedic Literature Collection</a> of Maharishi University of Management. We took it from
   <a class="within" href="https://sa.wikisource.org/wiki/पद्मपुराणम्">Sanskrit Wikisource</a>, where it is shared under
-  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings of 25 chapters.
+  <a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. We made its signs, spacing and verse numbers regular, and wrote the English meanings from the Sanskrit.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/docs/padma-purana-doubts.md">Verses that are hard to read in the source are listed</a>.
   <a class="within" href="https://github.com/pikulsomesh/shloka-path/blob/main/content/sources/padma-purana/pages.tsv">Every page used is listed</a>.
 </p>
 <p>
@@ -123,7 +124,9 @@
   Varakhedi and his team made the e-text, and Dominik Wujastyk and Patrick Mc Allister prepared it for
   <a class="within" href="https://github.com/sarit/SARIT-corpus">SARIT</a>, which shares it under
   <a class="within" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. We changed it to this app’s spelling, made its
-  signs and verse numbers regular, and left out the footnotes. Our version is shared under the same licence.
+  signs and verse numbers regular, and left out the footnotes. We wrote the English meanings from the Sanskrit.
+  <a class="within" href="https://github.com/pikulsomesh/shloka-path/tree/main/content/sources/mahabharata/doubts">Verses that are hard to read in the source are listed</a>.
+  Our version is shared under the same licence.
 </p>
 <p>
   The Gīta Govinda, with its Daśāvatāra hymn, follows the edition of M. R. Telang and V. L. Panshikar (Bombay, 1899), typed by
@@ -141,14 +144,14 @@
   the Lakṣmī Purāṇa into six parts and wrote the English meanings of both.
 </p>
 <p>
-  The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā, the last section of six books of the
-  Rāmcharitmānas and most of its English meanings are from the package
+  The Hanumān Chālīsā and the Rāmcharitmānas are by Tulsīdās and in Awadhi. The Chālīsā and the last section of six
+  books of the Rāmcharitmānas are from the package
   <a class="within" href="https://www.npmjs.com/package/hindu-devotional-texts">hindu-devotional-texts</a> (MIT). The rest of the
   Rāmcharitmānas is from <a class="within" href="https://github.com/bhavykhatri/DharmicData">DharmicData</a>. The closing
   verses of three sections are from <a class="within" href="https://hi.wikisource.org/wiki/विषयसूची:रामचरितमानस.pdf">Hindi Wikisource</a>
   (<a class="within" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Our copy of the poem is shared under the
-  same licence, the <a class="within" href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The meanings
-  of the Chālīsā and the missing ones of the Rāmcharitmānas were written for this app.
+  same licence, the <a class="within" href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The English
+  meanings of both were written for this app.
 </p>
 <p>
   The songs of Sālabega, also in Odia, were typed by the volunteers of
