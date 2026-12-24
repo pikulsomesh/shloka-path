@@ -54,4 +54,7 @@ test('the Odia books show their meanings in modern Odia', async ({ page }) => {
   await page.goto('#/book/salabega/1/1/1')
   await expect(page.locator('.block .meaning [lang="or"]').first()).toContainText('ମତ୍ତ ହାତୀ')
   await expect(page.locator('.block .meaning [lang="en"]')).toHaveCount(0)
+  await page.goto('#/book/odia-bhagabata/12/13/1')
+  await expect(page.locator('.block .meaning [lang="or"]').first()).toContainText('ସୂତ ଖୁସି ମନରେ')
+  await expect(page.locator('.block .meaning [lang="en"]')).toHaveCount(0)
 })

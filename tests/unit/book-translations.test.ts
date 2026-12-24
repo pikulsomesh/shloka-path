@@ -23,7 +23,7 @@ test('every meaning of every book has an address of its own, also where a number
   expect(englishOfBook('ramayana').filter(({ address }) => address.startsWith('1/28/21')).map(({ address }) => address)).toEqual(['1/28/21', '1/28/21-2'])
 })
 
-const COMPLETE = [['hi', 'devi-mahatmyam'], ['or', 'bhagavata'], ['or', 'devi-mahatmyam'], ['or', 'hanuman-chalisa'], ['or', 'lakshmi-purana'], ['or', 'ramcharitmanas'], ['or', 'salabega']] as const
+const COMPLETE = [['hi', 'devi-mahatmyam'], ['or', 'bhagavata'], ['or', 'devi-mahatmyam'], ['or', 'hanuman-chalisa'], ['or', 'lakshmi-purana'], ['or', 'odia-bhagabata'], ['or', 'ramcharitmanas'], ['or', 'salabega']] as const
 
 test.for(COMPLETE)('every meaning is translated: %s of %s', ([language, book]) => {
   const done = currentTranslations(language, book)
