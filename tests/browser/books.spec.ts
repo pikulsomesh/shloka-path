@@ -1,6 +1,6 @@
 import { expect, test as pages } from '@playwright/test'
 import { test } from './scroll'
-import { noteTaps, printTaps, tapFarDown } from './taps'
+import { noteTaps, printTaps, tapWhenStill } from './taps'
 
 test.beforeEach(({ page }) => noteTaps(page))
 test.afterEach(({ page }, info) => printTaps(page, info))
@@ -10,7 +10,7 @@ test('a long book opens from its list, turns pages and remembers the place', asy
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Padma Purāṇa')
   await page.getByRole('link', { name: 'Start reading' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sṛṣṭi Khaṇḍa 1')
-  await tapFarDown(page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Chapter 2' }))
+  await tapWhenStill(page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Chapter 2' }))
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sṛṣṭi Khaṇḍa 2')
   await page.goto('#/book/padma-purana')
   await expect(page.getByRole('link', { name: /^Continue: .* 2$/ })).toBeVisible()
@@ -69,7 +69,7 @@ test('a book whose chapters have names turns pages and remembers the place', asy
   await page.goto('#/book/ramcharitmanas')
   await page.getByRole('link', { name: 'Start reading' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 1 to 10')
-  await tapFarDown(page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Dohas 11 to 20' }).first())
+  await tapWhenStill(page.getByRole('navigation', { name: 'Chapters' }).getByRole('link', { name: 'Dohas 11 to 20' }).first())
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bāl Kāṇḍ, Dohas 11 to 20')
   await page.goto('#/book/ramcharitmanas')
   await expect(page.getByRole('link', { name: 'Continue: Bāl Kāṇḍ, Dohas 11 to 20' })).toBeVisible()
