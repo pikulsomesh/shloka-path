@@ -1,7 +1,6 @@
 import { readdirSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { fingerprint } from '../../app/meanings/fingerprint'
-import { bookTranslations, englishOfBook } from '../../tools/book-translations'
+import { bookTranslations, currentTranslations, englishOfBook } from '../../tools/book-translations'
 
 const LETTERS: Record<string, RegExp> = { hi: /\p{Script=Devanagari}/u, or: /\p{Script=Oriya}/u }
 const root = new URL('../../content/book-meanings/', import.meta.url)
@@ -18,8 +17,15 @@ test.for(files)('the meanings in %s of %s fit the book and are in one script', (
   }
 })
 
-test.for(['hi', 'or'])('every meaning of the Devi Mahatmyam is translated in %s', (language) => {
-  const all = bookTranslations(language, 'devi-mahatmyam')
-  const missing = englishOfBook('devi-mahatmyam').filter(({ address, english }) => all[address]?.[0] !== fingerprint(english))
-  expect(missing.map(({ address }) => address)).toEqual([])
+test('every meaning of every book has an address of its own, also where a number stands twice', () => {
+  const books = readdirSync('content/books', { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(({ name }) => name)
+  for (const book of books) expect(() => englishOfBook(book), book).not.toThrow()
+  expect(englishOfBook('ramayana').filter(({ address }) => address.startsWith('1/28/21')).map(({ address }) => address)).toEqual(['1/28/21', '1/28/21-2'])
+})
+
+const COMPLETE = [['hi', 'devi-mahatmyam'], ['or', 'devi-mahatmyam'], ['or', 'hanuman-chalisa'], ['or', 'ramcharitmanas']] as const
+
+test.for(COMPLETE)('every meaning is translated: %s of %s', ([language, book]) => {
+  const done = currentTranslations(language, book)
+  expect(englishOfBook(book).filter(({ address }) => !done[address]).map(({ address }) => address)).toEqual([])
 })
